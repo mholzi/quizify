@@ -1,0 +1,3323 @@
+{
+  "name": "Sciences",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "science",
+  "questions": [
+    {
+      "id": "sci_fr_001",
+      "question": "Quelle montagne d'Auvergne a servi en 1648 à montrer que la pression de l'air diminue avec l'altitude ?",
+      "answers": [
+        {
+          "text": "Le Cantal",
+          "correct": false
+        },
+        {
+          "text": "Le puy de Dôme",
+          "correct": true
+        },
+        {
+          "text": "Le puy de Sancy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sur la proposition de Pascal, son beau-frère Florin Périer a emporté un baromètre à mercure : la colonne a baissé à mesure qu'il montait.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_002",
+      "question": "Quel chimiste français a découvert en 1875 le gallium, élément prédit par Mendeleïev ?",
+      "answers": [
+        {
+          "text": "Marcellin Berthelot",
+          "correct": false
+        },
+        {
+          "text": "Henri Moissan",
+          "correct": false
+        },
+        {
+          "text": "Paul-Émile Lecoq de Boisbaudran",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il l'a baptisé d'après la Gaule, Gallia. Ce métal fond dans la main, à environ 30 °C.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_003",
+      "question": "Quelle étoile est la plus brillante du ciel nocturne ?",
+      "answers": [
+        {
+          "text": "Sirius",
+          "correct": true
+        },
+        {
+          "text": "Bételgeuse",
+          "correct": false
+        },
+        {
+          "text": "Polaris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle appartient à la constellation du Grand Chien. Son lever avec le Soleil en été a donné le mot « canicule ».",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_004",
+      "question": "Pourquoi ajoute-t-on un 29 février tous les quatre ans ?",
+      "answers": [
+        {
+          "text": "La Lune tourne plus vite",
+          "correct": false
+        },
+        {
+          "text": "L'année dure environ 365 jours et un quart",
+          "correct": true
+        },
+        {
+          "text": "Le calendrier a été décalé par Jules César",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En quatre ans, les quarts de journée en trop forment un jour. Les années séculaires non divisibles par 400 y font exception.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_005",
+      "question": "Quel gaz se dégage quand on verse du vinaigre sur du bicarbonate de soude ?",
+      "answers": [
+        {
+          "text": "L'hydrogène",
+          "correct": false
+        },
+        {
+          "text": "Le chlore",
+          "correct": false
+        },
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la réaction du « volcan » des classes de sciences. On retrouve ce gaz dans les boissons gazeuses.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_006",
+      "question": "Quelle spationaute a été la première Française dans l'espace, en 1996 ?",
+      "answers": [
+        {
+          "text": "Claudie Haigneré",
+          "correct": true
+        },
+        {
+          "text": "Sophie Adenot",
+          "correct": false
+        },
+        {
+          "text": "Nicole Fontaine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle s'appelait alors Claudie André-Deshays et a séjourné seize jours à bord de la station russe Mir.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_007",
+      "question": "Quel astronome et prêtre belge a publié en 1927 une solution d'un Univers en expansion ?",
+      "answers": [
+        {
+          "text": "Ernest Solvay",
+          "correct": false
+        },
+        {
+          "text": "Georges Lemaître",
+          "correct": true
+        },
+        {
+          "text": "Edwin Hubble",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Professeur à Louvain, il a ensuite proposé l'idée d'un « atome primitif » à l'origine de l'Univers, ancêtre du modèle du Big Bang.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_008",
+      "question": "De quoi le noyau d'un atome est-il composé ?",
+      "answers": [
+        {
+          "text": "D'électrons et de protons",
+          "correct": false
+        },
+        {
+          "text": "D'électrons et de neutrons",
+          "correct": false
+        },
+        {
+          "text": "De protons et de neutrons",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les électrons, bien plus légers, tournent autour. Un atome est essentiellement fait de vide.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_009",
+      "question": "Quelle formule résume la loi de conservation de la masse, attribuée à Lavoisier ?",
+      "answers": [
+        {
+          "text": "Rien ne se perd, rien ne se crée, tout se transforme",
+          "correct": true
+        },
+        {
+          "text": "Tout se perd, rien ne se crée, tout s'use",
+          "correct": false
+        },
+        {
+          "text": "Rien ne se perd, tout se crée, rien ne change",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La phrase est une version resserrée de sa pensée : il pesait scrupuleusement réactifs et produits, et leur masse totale restait identique.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_010",
+      "question": "Quel mathématicien français, mort à vingt ans lors d'un duel en 1832, a posé les bases de la théorie des groupes ?",
+      "answers": [
+        {
+          "text": "Joseph Liouville",
+          "correct": false
+        },
+        {
+          "text": "Évariste Galois",
+          "correct": true
+        },
+        {
+          "text": "Augustin Cauchy",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La veille du duel, il a mis par écrit l'essentiel de ses idées. Elles ont été comprises des décennies plus tard.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_011",
+      "question": "Qu'est-ce qu'une année-lumière ?",
+      "answers": [
+        {
+          "text": "La durée d'un jour sur Vénus",
+          "correct": false
+        },
+        {
+          "text": "Le temps que met la Terre à tourner autour du Soleil",
+          "correct": false
+        },
+        {
+          "text": "La distance parcourue par la lumière en un an",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle vaut environ 9 460 milliards de kilomètres. C'est donc une unité de distance, non de durée.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_012",
+      "question": "Quel phénomène explique que la sirène d'une ambulance paraisse plus aiguë quand elle approche, puis plus grave quand elle s'éloigne ?",
+      "answers": [
+        {
+          "text": "L'effet Doppler",
+          "correct": true
+        },
+        {
+          "text": "L'effet Joule",
+          "correct": false
+        },
+        {
+          "text": "L'effet de serre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les ondes sonores se resserrent devant la source et s'étirent derrière. Les astronomes utilisent le même effet avec la lumière des galaxies.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_013",
+      "question": "Quel groupe sanguin est considéré comme donneur universel pour les globules rouges ?",
+      "answers": [
+        {
+          "text": "A positif",
+          "correct": false
+        },
+        {
+          "text": "O négatif",
+          "correct": true
+        },
+        {
+          "text": "AB positif",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il ne porte aucun des antigènes A, B ou Rhésus. Karl Landsteiner a découvert les groupes A, B et O en 1901.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_014",
+      "question": "Quel mathématicien russe a démontré la conjecture de Poincaré et refusé la médaille Fields ?",
+      "answers": [
+        {
+          "text": "Andreï Kolmogorov",
+          "correct": false
+        },
+        {
+          "text": "Mikhaïl Gromov",
+          "correct": false
+        },
+        {
+          "text": "Grigori Perelman",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a publié sa preuve en ligne en 2002 et 2003. Il a aussi refusé le million de dollars du prix du Millénaire.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_015",
+      "question": "Qu'observe-t-on au centre de l'ombre d'un petit disque éclairé par une source ponctuelle, ce qui a conforté la théorie ondulatoire de Fresnel ?",
+      "answers": [
+        {
+          "text": "Un point lumineux",
+          "correct": true
+        },
+        {
+          "text": "Une tache sombre",
+          "correct": false
+        },
+        {
+          "text": "Un anneau coloré",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Poisson avait jugé ce résultat absurde pour réfuter Fresnel, mais Arago l'a observé en 1818 : on parle de tache de Poisson ou d'Arago.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_016",
+      "question": "Quelle idée Louis de Broglie a-t-il avancée dans sa thèse de 1924 ?",
+      "answers": [
+        {
+          "text": "Le noyau contient des électrons",
+          "correct": false
+        },
+        {
+          "text": "Les électrons se comportent aussi comme des ondes",
+          "correct": true
+        },
+        {
+          "text": "La lumière n'est faite que de particules",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle lui a valu le prix Nobel de physique 1929 et a ouvert la voie à la mécanique ondulatoire de Schrödinger.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_017",
+      "question": "Quel élément Marie et Pierre Curie ont-ils annoncé en juillet 1898, en l'honneur de la patrie de Marie ?",
+      "answers": [
+        {
+          "text": "Le francium",
+          "correct": false
+        },
+        {
+          "text": "Le curium",
+          "correct": false
+        },
+        {
+          "text": "Le polonium",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marie, née Skłodowska à Varsovie, tenait à rappeler la Pologne alors privée d'État. Le radium suivit en décembre 1898, extrait à partir de tonnes de pechblende.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_018",
+      "question": "Quelle valeur le zéro absolu a-t-il en degrés Celsius ?",
+      "answers": [
+        {
+          "text": "−273,15 °C",
+          "correct": true
+        },
+        {
+          "text": "−100 °C",
+          "correct": false
+        },
+        {
+          "text": "−459,67 °C",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À cette température, qui vaut 0 kelvin, l'agitation thermique est minimale. On peut s'en approcher mais pas l'atteindre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_019",
+      "question": "Quelle chercheuse a dirigé la réalisation du célèbre « cliché 51 », qui a révélé la structure en hélice de l'ADN ?",
+      "answers": [
+        {
+          "text": "Barbara McClintock",
+          "correct": false
+        },
+        {
+          "text": "Rosalind Franklin",
+          "correct": true
+        },
+        {
+          "text": "Dorothy Hodgkin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Watson et Crick ont vu ce cliché sans qu'elle le sache ; ils ont reçu le prix Nobel en 1962, avec Maurice Wilkins. Franklin était morte en 1958.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_020",
+      "question": "Quel neurochirurgien a cartographié le cortex cérébral en dessinant un « homoncule », à l'Institut neurologique de Montréal ?",
+      "answers": [
+        {
+          "text": "Santiago Ramón y Cajal",
+          "correct": false
+        },
+        {
+          "text": "Paul Broca",
+          "correct": false
+        },
+        {
+          "text": "Wilder Penfield",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En stimulant le cerveau de patients éveillés, il a montré que chaque région commande une partie précise du corps.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_021",
+      "question": "Comment s'appelait le premier satellite français, lancé en 1965 depuis le Sahara ?",
+      "answers": [
+        {
+          "text": "Astérix",
+          "correct": true
+        },
+        {
+          "text": "Obélix",
+          "correct": false
+        },
+        {
+          "text": "Idéfix",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fusée Diamant l'a mis en orbite depuis Hammaguir, en Algérie : la France devenait la troisième puissance spatiale.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_022",
+      "question": "De combien l'accélération de la pesanteur terrestre est-elle à peu près, à la surface du sol ?",
+      "answers": [
+        {
+          "text": "98 m/s²",
+          "correct": false
+        },
+        {
+          "text": "9,8 m/s²",
+          "correct": true
+        },
+        {
+          "text": "1,6 m/s²",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un objet lâché gagne donc environ 10 m/s de vitesse à chaque seconde, en négligeant l'air. Sur la Lune, la valeur est six fois plus faible.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_023",
+      "question": "Quel chimiste suisse a synthétisé le LSD en 1938 chez Sandoz, à Bâle ?",
+      "answers": [
+        {
+          "text": "Paul Müller",
+          "correct": false
+        },
+        {
+          "text": "Auguste Piccard",
+          "correct": false
+        },
+        {
+          "text": "Albert Hofmann",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il n'a découvert ses effets qu'en 1943, après en avoir absorbé accidentellement une trace. Il cherchait à l'origine un stimulant circulatoire.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_024",
+      "question": "Sur quel problème de théorie des nombres Sophie Germain a-t-elle obtenu la première avancée générale ?",
+      "answers": [
+        {
+          "text": "Le dernier théorème de Fermat",
+          "correct": true
+        },
+        {
+          "text": "L'hypothèse de Riemann",
+          "correct": false
+        },
+        {
+          "text": "La conjecture de Goldbach",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a montré un cas particulier pour les nombres premiers p tels que 2p + 1 est aussi premier. On parle de « nombres premiers de Sophie Germain ».",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_025",
+      "question": "Quel anatomiste né à Bruxelles a publié en 1543 un grand traité fondé sur la dissection du corps humain ?",
+      "answers": [
+        {
+          "text": "Ambroise Paré",
+          "correct": false
+        },
+        {
+          "text": "André Vésale",
+          "correct": true
+        },
+        {
+          "text": "William Harvey",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son « De humani corporis fabrica » a corrigé de nombreuses erreurs héritées de Galien, qui avait surtout disséqué des animaux.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_026",
+      "question": "En 2018, quel nom l'Union astronomique internationale a-t-elle recommandé d'associer à celui de Hubble pour la loi d'expansion de l'Univers ?",
+      "answers": [
+        {
+          "text": "Einstein",
+          "correct": false
+        },
+        {
+          "text": "Friedmann",
+          "correct": false
+        },
+        {
+          "text": "Lemaître",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On parle depuis de loi de Hubble-Lemaître : le Belge avait publié le résultat deux ans avant l'Américain.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_027",
+      "question": "Quel est le nom de la galaxie qui contient le Soleil ?",
+      "answers": [
+        {
+          "text": "La Voie lactée",
+          "correct": true
+        },
+        {
+          "text": "Le Grand Nuage",
+          "correct": false
+        },
+        {
+          "text": "Andromède",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle compte plusieurs centaines de milliards d'étoiles. Son nom vient du grec : selon le mythe, c'est du lait jailli du sein d'Héra.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_028",
+      "question": "Quel bacille Alexandre Yersin, médecin d'origine suisse formé à l'Institut Pasteur, a-t-il identifié à Hong Kong en 1894 ?",
+      "answers": [
+        {
+          "text": "Celui de la tuberculose",
+          "correct": false
+        },
+        {
+          "text": "Celui de la peste",
+          "correct": true
+        },
+        {
+          "text": "Celui du choléra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le bacille porte son nom : Yersinia pestis. Yersin s'est ensuite installé au Viêt Nam, où il a fondé l'école de médecine de Hanoï.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_029",
+      "question": "Quel sismologue américain a donné son nom à l'échelle de magnitude qu'il a imaginée en 1935 ?",
+      "answers": [
+        {
+          "text": "Wilhelm Röntgen",
+          "correct": false
+        },
+        {
+          "text": "Alfred Wegener",
+          "correct": false
+        },
+        {
+          "text": "Charles Richter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque degré correspond à une amplitude d'onde dix fois plus grande. Il a travaillé avec Beno Gutenberg.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_030",
+      "question": "Quel non-métal est liquide à température et pression ordinaires ?",
+      "answers": [
+        {
+          "text": "Le brome",
+          "correct": true
+        },
+        {
+          "text": "Le soufre",
+          "correct": false
+        },
+        {
+          "text": "L'iode",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est un liquide brun-rouge à l'odeur piquante. Seul le mercure est un métal liquide dans ces conditions.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_031",
+      "question": "Quel nom Lavoisier a-t-il donné, vers 1777, au gaz de l'air qui entretient la combustion ?",
+      "answers": [
+        {
+          "text": "Le phlogistique",
+          "correct": false
+        },
+        {
+          "text": "L'oxygène",
+          "correct": true
+        },
+        {
+          "text": "L'azote",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot signifie « qui engendre les acides » en grec : Lavoisier croyait à tort que ce gaz entrait dans tous les acides. Il a aussi renversé la théorie du phlogistique.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_032",
+      "question": "Quel est le symbole chimique de l'or ?",
+      "answers": [
+        {
+          "text": "Or",
+          "correct": false
+        },
+        {
+          "text": "Ag",
+          "correct": false
+        },
+        {
+          "text": "Au",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vient du latin aurum. Le symbole de l'argent, Ag, vient de argentum.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_033",
+      "question": "Quel effet les frères Pierre et Jacques Curie ont-ils découvert en 1880 sur des cristaux de quartz comprimés ?",
+      "answers": [
+        {
+          "text": "L'apparition de charges électriques",
+          "correct": true
+        },
+        {
+          "text": "Un changement de couleur",
+          "correct": false
+        },
+        {
+          "text": "Un échauffement important",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la piézoélectricité, utilisée dans les montres à quartz et dans les briquets. Pierre Curie avait alors 21 ans.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_034",
+      "question": "Quel type de cellules de la rétine perçoit les couleurs ?",
+      "answers": [
+        {
+          "text": "Les bâtonnets",
+          "correct": false
+        },
+        {
+          "text": "Les cônes",
+          "correct": true
+        },
+        {
+          "text": "Les neurones",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les bâtonnets, plus nombreux, permettent de voir en faible lumière, mais en noir et blanc.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_035",
+      "question": "Où Jacques Piccard et Don Walsh ont-ils plongé en 1960 à bord du bathyscaphe Trieste ?",
+      "answers": [
+        {
+          "text": "Dans la fosse de Porto Rico",
+          "correct": false
+        },
+        {
+          "text": "Sous la banquise arctique",
+          "correct": false
+        },
+        {
+          "text": "Dans la fosse des Mariannes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont atteint environ 10 900 mètres de profondeur. Le bathyscaphe avait été conçu par le père de Jacques, Auguste Piccard.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_036",
+      "question": "Avec quelle base l'adénine s'apparie-t-elle dans l'ADN ?",
+      "answers": [
+        {
+          "text": "La thymine",
+          "correct": true
+        },
+        {
+          "text": "La guanine",
+          "correct": false
+        },
+        {
+          "text": "La cytosine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A avec T, C avec G : cet appariement permet de copier la molécule fidèlement.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_037",
+      "question": "Quel astronome danois a établi en 1676, à Paris, que la lumière a une vitesse finie ?",
+      "answers": [
+        {
+          "text": "Tycho Brahe",
+          "correct": false
+        },
+        {
+          "text": "Ole Rømer",
+          "correct": true
+        },
+        {
+          "text": "Niels Bohr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait remarqué que les éclipses de la lune Io de Jupiter arrivaient en retard quand la Terre s'éloignait de la planète.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_038",
+      "question": "Comment l'Institut Pasteur a-t-il été financé à sa création, en 1887 ?",
+      "answers": [
+        {
+          "text": "Par une loterie nationale",
+          "correct": false
+        },
+        {
+          "text": "Par un impôt sur le vin",
+          "correct": false
+        },
+        {
+          "text": "Par une souscription internationale",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des dons sont venus de nombreux pays, de grandes fortunes comme de simples particuliers. L'institut a été inauguré à Paris en novembre 1888.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_039",
+      "question": "Que se passe-t-il quand on rapproche les deux pôles nord de deux aimants ?",
+      "answers": [
+        {
+          "text": "Ils se repoussent",
+          "correct": true
+        },
+        {
+          "text": "Rien ne se passe",
+          "correct": false
+        },
+        {
+          "text": "Ils s'attirent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les pôles de même nom se repoussent, les pôles de noms contraires s'attirent. On ne peut pas isoler un pôle seul.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_040",
+      "question": "Quel astronome, premier directeur de l'Observatoire de Paris, a découvert en 1675 la grande division des anneaux de Saturne ?",
+      "answers": [
+        {
+          "text": "Christiaan Huygens",
+          "correct": false
+        },
+        {
+          "text": "Jean-Dominique Cassini",
+          "correct": true
+        },
+        {
+          "text": "Charles Messier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né dans le comté de Nice, alors italien, il est devenu français et a fondé une dynastie d'astronomes. La division porte son nom.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_041",
+      "question": "Quel chimiste russe a publié en 1869 une classification périodique des éléments qui lui a permis de prédire des éléments encore inconnus ?",
+      "answers": [
+        {
+          "text": "Antoine Lavoisier",
+          "correct": false
+        },
+        {
+          "text": "Marie Curie",
+          "correct": false
+        },
+        {
+          "text": "Dmitri Mendeleïev",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a laissé des cases vides pour des éléments à découvrir, et leurs propriétés se sont révélées proches de ses prévisions.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_042",
+      "question": "Quel virus l'équipe de Françoise Barré-Sinoussi et Luc Montagnier a-t-elle isolé à l'Institut Pasteur en 1983 ?",
+      "answers": [
+        {
+          "text": "Le VIH, agent du sida",
+          "correct": true
+        },
+        {
+          "text": "Le virus de la grippe",
+          "correct": false
+        },
+        {
+          "text": "Le virus de l'hépatite B",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces deux chercheurs ont reçu le prix Nobel de médecine en 2008 pour cette découverte.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_043",
+      "question": "Quel nutriment la peau fabrique-t-elle avec l'aide du soleil, et qui aide à fixer le calcium dans les os ?",
+      "answers": [
+        {
+          "text": "La vitamine C",
+          "correct": false
+        },
+        {
+          "text": "La vitamine D",
+          "correct": true
+        },
+        {
+          "text": "La vitamine A",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa carence provoque le rachitisme chez l'enfant.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_044",
+      "question": "Quelle réaction se produit au cœur du Soleil ?",
+      "answers": [
+        {
+          "text": "La combustion du charbon",
+          "correct": false
+        },
+        {
+          "text": "La fission de l'uranium",
+          "correct": false
+        },
+        {
+          "text": "La fusion de l'hydrogène en hélium",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque seconde, le Soleil transforme environ 600 millions de tonnes d'hydrogène en hélium.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_045",
+      "question": "De quel savant les coordonnées « cartésiennes » tirent-elles leur nom ?",
+      "answers": [
+        {
+          "text": "René Descartes",
+          "correct": true
+        },
+        {
+          "text": "Pierre de Fermat",
+          "correct": false
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cartesius était le nom latin de Descartes, qui a relié algèbre et géométrie dans « La Géométrie » (1637).",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_046",
+      "question": "Quelle formule exprime la loi d'Ohm ?",
+      "answers": [
+        {
+          "text": "U = I / R",
+          "correct": false
+        },
+        {
+          "text": "U = R × I",
+          "correct": true
+        },
+        {
+          "text": "U = R / I",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La tension en volts vaut la résistance en ohms multipliée par l'intensité en ampères. Georg Ohm l'a établie en 1827.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_047",
+      "question": "Quel phénomène, dû à la façon dont l'atmosphère retient la chaleur du sol, Joseph Fourier a-t-il décrit dès 1824 ?",
+      "answers": [
+        {
+          "text": "L'effet Doppler",
+          "correct": false
+        },
+        {
+          "text": "L'effet Joule",
+          "correct": false
+        },
+        {
+          "text": "L'effet de serre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait compris que l'atmosphère retient une partie de la chaleur renvoyée par le sol. Svante Arrhenius l'a chiffré en 1896.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_048",
+      "question": "Quel astronaute a posé le premier le pied sur la Lune, en juillet 1969 ?",
+      "answers": [
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Buzz Aldrin",
+          "correct": false
+        },
+        {
+          "text": "Michael Collins",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il l'a fait lors de la mission Apollo 11 ; Aldrin l'a suivi, et Collins est resté en orbite lunaire.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_049",
+      "question": "Quel mathématicien britannique a démontré en 1995 le célèbre dernier théorème de Fermat ?",
+      "answers": [
+        {
+          "text": "Alan Turing",
+          "correct": false
+        },
+        {
+          "text": "Andrew Wiles",
+          "correct": true
+        },
+        {
+          "text": "John Nash",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fermat avait écrit vers 1637 qu'il avait une preuve, mais que la marge de son livre était trop étroite. Il a fallu plus de 350 ans pour la trouver.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_050",
+      "question": "Quel âge la Terre a-t-elle à peu près ?",
+      "answers": [
+        {
+          "text": "450 millions d'années",
+          "correct": false
+        },
+        {
+          "text": "45 milliards d'années",
+          "correct": false
+        },
+        {
+          "text": "4,5 milliards d'années",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Clair Patterson l'a établi en 1956 en mesurant le plomb d'un météorite.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_051",
+      "question": "Sous quel pseudonyme masculin Sophie Germain écrivait-elle à Lagrange ?",
+      "answers": [
+        {
+          "text": "Monsieur Le Blanc",
+          "correct": true
+        },
+        {
+          "text": "Monsieur Dupré",
+          "correct": false
+        },
+        {
+          "text": "Monsieur de Sophie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lagrange l'a encouragée, puis a découvert avec surprise qu'il s'adressait à une femme. Elle a aussi correspondu avec Gauss sous ce nom.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_052",
+      "question": "Comment l'Union astronomique internationale a-t-elle reclassé Pluton en 2006 ?",
+      "answers": [
+        {
+          "text": "En astéroïde",
+          "correct": false
+        },
+        {
+          "text": "En planète naine",
+          "correct": true
+        },
+        {
+          "text": "En comète",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La décision a été prise à Prague. Pluton n'a pas « fait le ménage » sur son orbite, ce qu'exige la définition d'une planète.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_053",
+      "question": "Quel mathématicien né à Turin et mort à Paris a donné son nom à cinq points d'équilibre gravitationnel où l'on place certains observatoires spatiaux ?",
+      "answers": [
+        {
+          "text": "Pierre de Fermat",
+          "correct": false
+        },
+        {
+          "text": "Adrien-Marie Legendre",
+          "correct": false
+        },
+        {
+          "text": "Joseph-Louis Lagrange",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En ces points, l'attraction de deux astres et la force centrifuge s'équilibrent : un petit objet y garde une position fixe par rapport aux deux autres.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_054",
+      "question": "De quel savant du XVIIe siècle l'unité de pression du Système international porte-t-elle le nom ?",
+      "answers": [
+        {
+          "text": "Blaise Pascal",
+          "correct": true
+        },
+        {
+          "text": "Robert Boyle",
+          "correct": false
+        },
+        {
+          "text": "Evangelista Torricelli",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un pascal est une toute petite pression : la pression atmosphérique normale vaut environ 101 325 pascals.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_055",
+      "question": "À peu près combien de temps dure un jour sur Jupiter ?",
+      "answers": [
+        {
+          "text": "Environ trois jours",
+          "correct": false
+        },
+        {
+          "text": "Environ dix heures",
+          "correct": true
+        },
+        {
+          "text": "Environ vingt-quatre heures",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est la rotation la plus rapide de toutes les planètes, qui aplatit nettement la planète aux pôles.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_056",
+      "question": "Le son peut-il se propager dans le vide ?",
+      "answers": [
+        {
+          "text": "Oui, mais plus vite",
+          "correct": false
+        },
+        {
+          "text": "Oui, mais très faiblement",
+          "correct": false
+        },
+        {
+          "text": "Non",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a besoin d'un milieu matériel, comme l'air, l'eau ou un solide. Dans l'espace, les explosions sont silencieuses.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_057",
+      "question": "Quel physicien franco-polonais a reçu le prix Nobel de physique 1992 pour l'invention de détecteurs de particules ?",
+      "answers": [
+        {
+          "text": "Georges Charpak",
+          "correct": true
+        },
+        {
+          "text": "Pierre-Gilles de Gennes",
+          "correct": false
+        },
+        {
+          "text": "Serge Haroche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sa chambre proportionnelle multifilaire, mise au point au CERN, a aussi servi à l'imagerie médicale.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_058",
+      "question": "Quelle maladie a frappé l'équipage de Jacques Cartier pendant l'hiver 1535-1536, à Stadaconé, sur le site de Québec ?",
+      "answers": [
+        {
+          "text": "La malaria",
+          "correct": false
+        },
+        {
+          "text": "Le scorbut",
+          "correct": true
+        },
+        {
+          "text": "Le choléra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Iroquoiens leur ont fait boire une infusion d'annedda, riche en vitamine C. Le scorbut est dû à une carence en cette vitamine.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_059",
+      "question": "Qui a découvert le premier pulsar en 1967, alors étudiante en thèse à Cambridge ?",
+      "answers": [
+        {
+          "text": "Henrietta Leavitt",
+          "correct": false
+        },
+        {
+          "text": "Vera Rubin",
+          "correct": false
+        },
+        {
+          "text": "Jocelyn Bell Burnell",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ces signaux réguliers l'ont d'abord fait penser à des messages extraterrestres. Son directeur de thèse a reçu seul le Nobel de physique 1974.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_060",
+      "question": "Quel savant français a imaginé, en 1814, une intelligence capable de prédire tout l'avenir en connaissant l'état présent de l'Univers ?",
+      "answers": [
+        {
+          "text": "Pierre-Simon de Laplace",
+          "correct": true
+        },
+        {
+          "text": "Henri Poincaré",
+          "correct": false
+        },
+        {
+          "text": "Joseph Fourier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On parle du « démon de Laplace ». La physique quantique, puis la théorie du chaos, ont ruiné cette vision d'un monde entièrement prévisible.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_061",
+      "question": "Quel astronome polonais a publié en 1543 un ouvrage plaçant le Soleil au centre du monde ?",
+      "answers": [
+        {
+          "text": "Johannes Kepler",
+          "correct": false
+        },
+        {
+          "text": "Nicolas Copernic",
+          "correct": true
+        },
+        {
+          "text": "Galilée",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le livre aurait été remis à l'auteur sur son lit de mort. Il a lancé ce que l'on appelle la révolution copernicienne.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_062",
+      "question": "Quel naturaliste suisse a défendu en 1837, à Neuchâtel, la théorie des glaciations ?",
+      "answers": [
+        {
+          "text": "Jean-Baptiste Lamarck",
+          "correct": false
+        },
+        {
+          "text": "Horace-Bénédict de Saussure",
+          "correct": false
+        },
+        {
+          "text": "Louis Agassiz",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait remarqué que les blocs erratiques et les roches rayées témoignaient d'immenses glaciers. Il s'est ensuite installé aux États-Unis, à Harvard.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_063",
+      "question": "Quelle particule a été annoncée en juillet 2012 au CERN ?",
+      "answers": [
+        {
+          "text": "Le boson de Higgs",
+          "correct": true
+        },
+        {
+          "text": "Le neutrino",
+          "correct": false
+        },
+        {
+          "text": "Le quark top",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette particule donne leur masse aux autres. Peter Higgs et François Englert ont reçu le Nobel en 2013.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_064",
+      "question": "Quelle couche de la Terre est liquide et produit le champ magnétique ?",
+      "answers": [
+        {
+          "text": "La croûte",
+          "correct": false
+        },
+        {
+          "text": "Le noyau externe",
+          "correct": true
+        },
+        {
+          "text": "Le manteau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le fer liquide y circule et agit comme une dynamo. C'est ce champ qui oriente les boussoles.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_065",
+      "question": "Quelle étoile, après le Soleil, est la plus proche de la Terre ?",
+      "answers": [
+        {
+          "text": "Sirius",
+          "correct": false
+        },
+        {
+          "text": "Alpha de la Grande Ourse",
+          "correct": false
+        },
+        {
+          "text": "Proxima du Centaure",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est à un peu plus de quatre années-lumière. La lumière qui nous en vient est partie il y a quatre ans.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_066",
+      "question": "Quel est le plus long os du corps humain ?",
+      "answers": [
+        {
+          "text": "Le fémur",
+          "correct": true
+        },
+        {
+          "text": "Le tibia",
+          "correct": false
+        },
+        {
+          "text": "L'humérus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il représente environ le quart de la taille d'un adulte.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_067",
+      "question": "En quel métal était fait le mètre étalon déposé aux Archives nationales en 1799 ?",
+      "answers": [
+        {
+          "text": "L'or",
+          "correct": false
+        },
+        {
+          "text": "Le platine",
+          "correct": true
+        },
+        {
+          "text": "Le laiton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le « mètre des Archives » fut remplacé en 1889 par une barre en platine iridié, conservée près de Paris.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_068",
+      "question": "Quels sont les trois osselets de l'oreille moyenne ?",
+      "answers": [
+        {
+          "text": "Le marteau, la tige et la bague",
+          "correct": false
+        },
+        {
+          "text": "L'enclume, l'étrier et le pilon",
+          "correct": false
+        },
+        {
+          "text": "Le marteau, l'enclume et l'étrier",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils transmettent et amplifient les vibrations du tympan vers l'oreille interne.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_069",
+      "question": "Pour ses travaux sur quoi Sophie Germain a-t-elle obtenu en 1816 le prix de l'Académie des sciences ?",
+      "answers": [
+        {
+          "text": "Les vibrations des plaques élastiques",
+          "correct": true
+        },
+        {
+          "text": "Les nombres premiers",
+          "correct": false
+        },
+        {
+          "text": "Les marées océaniques",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il lui a fallu s'y reprendre à trois concours, de 1811 à 1816. Ses travaux ont fondé la théorie des plaques et des coques.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_070",
+      "question": "Environ combien de neurones le cerveau humain compte-t-il ?",
+      "answers": [
+        {
+          "text": "Environ 86 millions",
+          "correct": false
+        },
+        {
+          "text": "Environ 86 milliards",
+          "correct": true
+        },
+        {
+          "text": "Environ 860 milliards",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cette estimation date de 2009 ; elle a corrigé le chiffre de cent milliards longtemps répété.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_071",
+      "question": "Quel est le plus grand organe du corps humain ?",
+      "answers": [
+        {
+          "text": "L'intestin",
+          "correct": false
+        },
+        {
+          "text": "Le foie",
+          "correct": false
+        },
+        {
+          "text": "La peau",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chez un adulte, elle couvre près de deux mètres carrés.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_072",
+      "question": "Quelle idée Georges Cuvier a-t-il imposée vers 1796 grâce aux ossements fossiles du Muséum ?",
+      "answers": [
+        {
+          "text": "Des espèces ont définitivement disparu",
+          "correct": true
+        },
+        {
+          "text": "Les fossiles sont des jeux de la nature",
+          "correct": false
+        },
+        {
+          "text": "Toutes les espèces se transforment lentement",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En comparant des squelettes d'éléphants vivants et de mammouths, il a établi la réalité de l'extinction. Il est considéré comme le fondateur de la paléontologie des vertébrés.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_073",
+      "question": "Dans quelle ville a ouvert en 1931 le Jardin botanique voulu par le frère Marie-Victorin ?",
+      "answers": [
+        {
+          "text": "Ottawa",
+          "correct": false
+        },
+        {
+          "text": "Montréal",
+          "correct": true
+        },
+        {
+          "text": "Québec",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le frère Marie-Victorin, botaniste, a aussi publié la « Flore laurentienne » en 1935, première grande synthèse sur les plantes du Québec.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_074",
+      "question": "Quelle famille d'éléments regroupe le fluor, le chlore, le brome et l'iode ?",
+      "answers": [
+        {
+          "text": "Les alcalins",
+          "correct": false
+        },
+        {
+          "text": "Les gaz nobles",
+          "correct": false
+        },
+        {
+          "text": "Les halogènes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom signifie « qui engendre le sel » : ils forment des sels avec les métaux.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_075",
+      "question": "Quel élément a été repéré dans le spectre du Soleil, lors de l'éclipse de 1868 observée notamment par le Français Jules Janssen, avant d'être trouvé sur Terre ?",
+      "answers": [
+        {
+          "text": "L'hélium",
+          "correct": true
+        },
+        {
+          "text": "Le néon",
+          "correct": false
+        },
+        {
+          "text": "L'argon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom vient du grec helios, le Soleil. Il n'a été isolé sur Terre qu'en 1895.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_076",
+      "question": "Quelle astronome américaine a découvert la relation entre la période et la luminosité des céphéides, outil de mesure des distances des galaxies ?",
+      "answers": [
+        {
+          "text": "Cecilia Payne",
+          "correct": false
+        },
+        {
+          "text": "Henrietta Leavitt",
+          "correct": true
+        },
+        {
+          "text": "Annie Cannon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a publié ce résultat en 1912. Hubble s'en est servi pour montrer que les nébuleuses spirales sont des galaxies lointaines.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_077",
+      "question": "Quelle fonction le médecin Paul Broca a-t-il associée à l'aire cérébrale qui porte son nom ?",
+      "answers": [
+        {
+          "text": "L'équilibre",
+          "correct": false
+        },
+        {
+          "text": "La vision",
+          "correct": false
+        },
+        {
+          "text": "La production du langage",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 1861, il a examiné le cerveau d'un patient qui ne pouvait dire que « tan » et en a conclu que cette zone du lobe frontal gauche était en cause.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_078",
+      "question": "Quelle chercheuse de l'Institut Curie a découvert le francium en 1939 ?",
+      "answers": [
+        {
+          "text": "Marguerite Perey",
+          "correct": true
+        },
+        {
+          "text": "Irène Joliot-Curie",
+          "correct": false
+        },
+        {
+          "text": "Lise Meitner",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ancienne assistante de Marie Curie, elle a découvert cet élément très instable, 87e du tableau, et l'a nommé d'après son pays.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_079",
+      "question": "Quel est le matériau naturel le plus dur sur l'échelle de Mohs ?",
+      "answers": [
+        {
+          "text": "Le quartz",
+          "correct": false
+        },
+        {
+          "text": "Le diamant",
+          "correct": true
+        },
+        {
+          "text": "Le corindon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vaut 10 sur l'échelle de Mohs. Le talc, à 1, est le plus tendre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_080",
+      "question": "Quel physiologiste français a défini au XIXe siècle la notion de « milieu intérieur » ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "François Magendie",
+          "correct": false
+        },
+        {
+          "text": "Claude Bernard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a montré que l'organisme maintient ses constantes, comme la température ou le taux de sucre, ce que l'on appelle aujourd'hui l'homéostasie.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_081",
+      "question": "Quelle théorie Alfred Wegener a-t-il proposée en 1912 ?",
+      "answers": [
+        {
+          "text": "La dérive des continents",
+          "correct": true
+        },
+        {
+          "text": "La Terre creuse",
+          "correct": false
+        },
+        {
+          "text": "La tectonique des plaques",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait remarqué que l'Amérique du Sud et l'Afrique s'emboîtent. Son idée a été rejetée avant d'être confirmée par la tectonique des plaques, dans les années 1960.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_082",
+      "question": "Dans quelle ville suisse Einstein travaillait-il au bureau des brevets quand il a publié ses travaux de 1905 ?",
+      "answers": [
+        {
+          "text": "Genève",
+          "correct": false
+        },
+        {
+          "text": "Berne",
+          "correct": true
+        },
+        {
+          "text": "Zurich",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette année-là, il a publié sur l'effet photoélectrique, le mouvement brownien et la relativité restreinte, avec la célèbre relation E = mc².",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_083",
+      "question": "Quel physicien allemand a découvert les rayons X en 1895 ?",
+      "answers": [
+        {
+          "text": "Max Planck",
+          "correct": false
+        },
+        {
+          "text": "Heinrich Hertz",
+          "correct": false
+        },
+        {
+          "text": "Wilhelm Röntgen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa première radiographie fut celle de la main de son épouse, avec son alliance. Il a reçu le premier prix Nobel de physique, en 1901.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_084",
+      "question": "Quel savant français est monté en ballon à plus de 7 000 mètres en 1804 pour étudier l'atmosphère ?",
+      "answers": [
+        {
+          "text": "Joseph Louis Gay-Lussac",
+          "correct": true
+        },
+        {
+          "text": "Jacques Charles",
+          "correct": false
+        },
+        {
+          "text": "Jean-Baptiste Biot",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a mesuré la température, l'humidité et le magnétisme terrestre à cette altitude. Il a aussi établi des lois sur les gaz.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_085",
+      "question": "Quel officier ingénieur français a établi en 1785 la loi de la force entre deux charges électriques ?",
+      "answers": [
+        {
+          "text": "André-Marie Ampère",
+          "correct": false
+        },
+        {
+          "text": "Charles-Augustin de Coulomb",
+          "correct": true
+        },
+        {
+          "text": "Alessandro Volta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait mesuré cette force avec une balance de torsion. L'unité de charge électrique porte son nom.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_086",
+      "question": "Quel animal figure dans la célèbre expérience de pensée de Schrödinger sur la superposition quantique ?",
+      "answers": [
+        {
+          "text": "Un chien",
+          "correct": false
+        },
+        {
+          "text": "Une souris",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le chat, enfermé dans une boîte avec un dispositif à déclenchement aléatoire, est à la fois vivant et mort tant qu'on n'ouvre pas. Schrödinger voulait en fait en montrer l'absurdité.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_087",
+      "question": "Que compte-t-on, gravés en lettres d'or sous le premier étage de la tour Eiffel ?",
+      "answers": [
+        {
+          "text": "72 noms de savants, ingénieurs et industriels",
+          "correct": true
+        },
+        {
+          "text": "72 noms d'ouvriers du chantier",
+          "correct": false
+        },
+        {
+          "text": "72 noms de souscripteurs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y trouve Lavoisier, Laplace, Ampère, Foucault ou Fresnel. Gustave Eiffel voulait honorer la science française du XIXe siècle.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_088",
+      "question": "Que ne laisse pas s'échapper un trou noir ?",
+      "answers": [
+        {
+          "text": "La gravité",
+          "correct": false
+        },
+        {
+          "text": "La lumière",
+          "correct": true
+        },
+        {
+          "text": "La chaleur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Au-delà de l'horizon des événements, même la lumière ne peut plus ressortir, d'où le nom.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_089",
+      "question": "Quel scientifique a découvert les groupes sanguins A, B et O en 1901 ?",
+      "answers": [
+        {
+          "text": "Jonas Salk",
+          "correct": false
+        },
+        {
+          "text": "Paul Ehrlich",
+          "correct": false
+        },
+        {
+          "text": "Karl Landsteiner",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a reçu le prix Nobel de médecine en 1930. Sans lui, les transfusions sanguines resteraient très risquées.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_090",
+      "question": "Qui a décrit la circulation du sang en 1628 ?",
+      "answers": [
+        {
+          "text": "William Harvey",
+          "correct": true
+        },
+        {
+          "text": "Ambroise Paré",
+          "correct": false
+        },
+        {
+          "text": "André Vésale",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a calculé que le cœur envoie plus de sang en une heure que le corps n'en contient : le sang tourne donc en circuit fermé.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_091",
+      "question": "Quelle est la plus grande planète du Système solaire ?",
+      "answers": [
+        {
+          "text": "Neptune",
+          "correct": false
+        },
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Saturne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle pourrait contenir plus de mille Terres. Sa Grande Tache rouge est une tempête observée depuis plus de trois siècles.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_092",
+      "question": "Environ tous les combien d'années la comète de Halley repasse-t-elle près de la Terre ?",
+      "answers": [
+        {
+          "text": "Environ tous les 760 ans",
+          "correct": false
+        },
+        {
+          "text": "Environ tous les 7 ans",
+          "correct": false
+        },
+        {
+          "text": "Environ tous les 76 ans",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Edmond Halley a prédit son retour en 1758, seize ans après sa mort. Son dernier passage date de 1986 ; le prochain est attendu en 2061.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_093",
+      "question": "Quel métal a le point de fusion le plus élevé, d'environ 3 400 °C ?",
+      "answers": [
+        {
+          "text": "Le tungstène",
+          "correct": true
+        },
+        {
+          "text": "Le platine",
+          "correct": false
+        },
+        {
+          "text": "Le titane",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est pourquoi on l'utilisait pour les filaments des anciennes ampoules à incandescence.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_094",
+      "question": "Quel astronome britannique a lancé l'expression « Big Bang » à la radio en 1949 ?",
+      "answers": [
+        {
+          "text": "Stephen Hawking",
+          "correct": false
+        },
+        {
+          "text": "Fred Hoyle",
+          "correct": true
+        },
+        {
+          "text": "Arthur Eddington",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hoyle défendait une autre théorie, celle d'un univers stationnaire. L'expression, qu'il n'a pas vraiment voulue comme une moquerie, est restée.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_095",
+      "question": "Quel moine a étudié l'hérédité en croisant des pois dans le jardin de son monastère ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Charles Darwin",
+          "correct": false
+        },
+        {
+          "text": "Gregor Mendel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses lois, publiées en 1866, sont longtemps restées inconnues. Elles n'ont été redécouvertes qu'en 1900.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_096",
+      "question": "Que démontre le pendule de Foucault, présenté à Paris en 1851 ?",
+      "answers": [
+        {
+          "text": "La rotation de la Terre sur elle-même",
+          "correct": true
+        },
+        {
+          "text": "La force de la gravité",
+          "correct": false
+        },
+        {
+          "text": "La rotondité de la Terre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le plan d'oscillation semble tourner : il fait un tour complet en environ 32 heures à Paris, et en 24 heures à un pôle.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_097",
+      "question": "Quelle couleur le papier tournesol prend-il dans un acide ?",
+      "answers": [
+        {
+          "text": "Bleu",
+          "correct": false
+        },
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Vert",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tournesol vient d'un lichen. Dans une solution basique, il devient bleu.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_098",
+      "question": "Quelle planète Urbain Le Verrier a-t-il prédite par le calcul en 1846 ?",
+      "answers": [
+        {
+          "text": "Uranus",
+          "correct": false
+        },
+        {
+          "text": "Pluton",
+          "correct": false
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Johann Galle l'a trouvée à Berlin la nuit même où il a reçu la lettre de Le Verrier, à moins d'un degré de la position annoncée.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_099",
+      "question": "Quelle hormone, sécrétée par les glandes surrénales, accélère le cœur en cas de peur ?",
+      "answers": [
+        {
+          "text": "L'adrénaline",
+          "correct": true
+        },
+        {
+          "text": "L'insuline",
+          "correct": false
+        },
+        {
+          "text": "La mélatonine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle prépare le corps à fuir ou à combattre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_100",
+      "question": "Pourquoi les astronautes flottent-ils dans une station spatiale en orbite ?",
+      "answers": [
+        {
+          "text": "Les parois les aspirent",
+          "correct": false
+        },
+        {
+          "text": "Ils sont en chute libre permanente autour de la Terre",
+          "correct": true
+        },
+        {
+          "text": "Il n'y a plus de gravité à cette altitude",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À 400 km d'altitude, la gravité vaut encore près de 90 % de sa valeur au sol. La station et ses occupants tombent ensemble.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_101",
+      "question": "Quelle physicienne autrichienne a donné avec Otto Frisch, en 1938-1939, la première explication de la fission nucléaire ?",
+      "answers": [
+        {
+          "text": "Marie Curie",
+          "correct": false
+        },
+        {
+          "text": "Maria Goeppert Mayer",
+          "correct": false
+        },
+        {
+          "text": "Lise Meitner",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son collègue Otto Hahn a reçu seul le prix Nobel de chimie 1944. L'élément 109, le meitnerium, lui rend hommage.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_102",
+      "question": "Quelle découverte a valu le prix Nobel de chimie 1935 à Irène et Frédéric Joliot-Curie ?",
+      "answers": [
+        {
+          "text": "La radioactivité artificielle",
+          "correct": true
+        },
+        {
+          "text": "Le radium",
+          "correct": false
+        },
+        {
+          "text": "La fission de l'uranium",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En bombardant de l'aluminium avec des particules alpha, ils ont fabriqué un isotope radioactif du phosphore. Irène était la fille de Marie Curie : mère et fille, deux lauréates.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_103",
+      "question": "Contre quelle maladie Edward Jenner a-t-il inventé la vaccination en 1796 ?",
+      "answers": [
+        {
+          "text": "La rage",
+          "correct": false
+        },
+        {
+          "text": "La variole",
+          "correct": true
+        },
+        {
+          "text": "La peste",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a utilisé la variole de la vache, la « vaccine ». Pasteur a plus tard généralisé le mot « vaccin » en son honneur.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_104",
+      "question": "Dans quelle constellation trouve-t-on l'astérisme surnommé « la Casserole » ?",
+      "answers": [
+        {
+          "text": "Orion",
+          "correct": false
+        },
+        {
+          "text": "Cassiopée",
+          "correct": false
+        },
+        {
+          "text": "La Grande Ourse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En prolongeant de cinq fois le bord de la casserole, on trouve l'étoile Polaire, qui indique le nord.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_105",
+      "question": "Quel pH une solution neutre a-t-elle à 25 °C ?",
+      "answers": [
+        {
+          "text": "7",
+          "correct": true
+        },
+        {
+          "text": "14",
+          "correct": false
+        },
+        {
+          "text": "0",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En dessous de 7, la solution est acide ; au-dessus, elle est basique.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_106",
+      "question": "Quelle unité du Système international mesure l'activité d'une source radioactive et porte le nom d'un savant français ?",
+      "answers": [
+        {
+          "text": "Le gray",
+          "correct": false
+        },
+        {
+          "text": "Le becquerel",
+          "correct": true
+        },
+        {
+          "text": "Le sievert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un becquerel correspond à une désintégration par seconde. Le sievert et le gray, eux, rendent hommage à un Suédois et à un Britannique.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_107",
+      "question": "De quel élément chimique sont faits à la fois le diamant et le graphite ?",
+      "answers": [
+        {
+          "text": "Le calcium",
+          "correct": false
+        },
+        {
+          "text": "Le silicium",
+          "correct": false
+        },
+        {
+          "text": "Le carbone",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seule change la disposition des atomes. Le diamant est le matériau naturel le plus dur, le graphite l'un des plus tendres.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_108",
+      "question": "À quoi servait au départ le catalogue de Charles Messier, publié à partir de 1774 ?",
+      "answers": [
+        {
+          "text": "À ne pas confondre des nébuleuses avec des comètes",
+          "correct": true
+        },
+        {
+          "text": "À prévoir des éclipses",
+          "correct": false
+        },
+        {
+          "text": "À repérer des astéroïdes dangereux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Messier chassait les comètes. Ses objets flous, de M1 à M110, sont devenus la liste préférée des astronomes amateurs.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_109",
+      "question": "Qui a inventé la pile électrique en 1800 ?",
+      "answers": [
+        {
+          "text": "Luigi Galvani",
+          "correct": false
+        },
+        {
+          "text": "Alessandro Volta",
+          "correct": true
+        },
+        {
+          "text": "André-Marie Ampère",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il empilait des disques de zinc et de cuivre séparés par du carton imbibé d'eau salée, d'où le mot « pile ». L'unité de tension, le volt, lui rend hommage.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_110",
+      "question": "Quel paléontologue français a codécouvert Lucy en 1974, en Éthiopie ?",
+      "answers": [
+        {
+          "text": "Henri Breuil",
+          "correct": false
+        },
+        {
+          "text": "André Leroi-Gourhan",
+          "correct": false
+        },
+        {
+          "text": "Yves Coppens",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce squelette d'australopithèque a environ 3,2 millions d'années. Son nom vient d'une chanson des Beatles qui passait dans le camp.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_111",
+      "question": "Quel est l'élément le plus abondant dans l'écorce terrestre ?",
+      "answers": [
+        {
+          "text": "L'oxygène",
+          "correct": true
+        },
+        {
+          "text": "Le fer",
+          "correct": false
+        },
+        {
+          "text": "Le silicium",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il représente presque la moitié de la masse de l'écorce, surtout sous forme d'oxydes comme la silice.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_112",
+      "question": "Pourquoi les antibiotiques n'agissent-ils pas sur les virus ?",
+      "answers": [
+        {
+          "text": "Ils sont trop faibles contre ces microbes",
+          "correct": false
+        },
+        {
+          "text": "Ils ne s'attaquent qu'aux bactéries",
+          "correct": true
+        },
+        {
+          "text": "Les microbes en question sont trop gros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un virus n'a pas de métabolisme propre : il se sert de la cellule qu'il infecte. Les antibiotiques ne servent donc à rien contre la grippe.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_113",
+      "question": "Combien de cavités le cœur humain compte-t-il ?",
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Deux oreillettes et deux ventricules. Il bat environ cent mille fois par jour.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_114",
+      "question": "Quel nutriment apporte le plus d'énergie par gramme ?",
+      "answers": [
+        {
+          "text": "Les lipides",
+          "correct": true
+        },
+        {
+          "text": "Les protéines",
+          "correct": false
+        },
+        {
+          "text": "Les glucides",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Neuf kilocalories par gramme, contre quatre pour les glucides et pour les protéines.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_115",
+      "question": "Quel polytechnicien français a publié en 1824 les « Réflexions sur la puissance motrice du feu », acte fondateur de la thermodynamique ?",
+      "answers": [
+        {
+          "text": "Denis Papin",
+          "correct": false
+        },
+        {
+          "text": "Sadi Carnot",
+          "correct": true
+        },
+        {
+          "text": "James Watt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a compris qu'une machine thermique ne peut pas transformer toute la chaleur en travail. Il est mort du choléra en 1832, à 36 ans.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_116",
+      "question": "Qu'a découvert Galilée en 1610 en observant Jupiter avec sa lunette ?",
+      "answers": [
+        {
+          "text": "Des anneaux",
+          "correct": false
+        },
+        {
+          "text": "Une grande tache rouge",
+          "correct": false
+        },
+        {
+          "text": "Quatre grandes lunes en orbite",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Io, Europe, Ganymède et Callisto : leur mouvement autour de Jupiter prouvait que tout ne tourne pas autour de la Terre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_117",
+      "question": "Quel physicien danois a montré en 1820 qu'un courant électrique dévie l'aiguille d'une boussole ?",
+      "answers": [
+        {
+          "text": "Hans Christian Ørsted",
+          "correct": true
+        },
+        {
+          "text": "Alessandro Volta",
+          "correct": false
+        },
+        {
+          "text": "Michael Faraday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ampère a répété l'expérience en quelques jours à Paris et en a tiré que deux fils parcourus par un courant s'attirent ou se repoussent.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_118",
+      "question": "Quel physicien français a découvert la radioactivité en 1896 en observant un sel d'uranium ?",
+      "answers": [
+        {
+          "text": "Pierre Curie",
+          "correct": false
+        },
+        {
+          "text": "Henri Becquerel",
+          "correct": true
+        },
+        {
+          "text": "Paul Langevin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Des plaques photographiques rangées dans un tiroir, sous le sel, s'étaient voilées sans aucune exposition à la lumière. Il partagea le prix Nobel de physique 1903 avec les Curie.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_119",
+      "question": "Quel organite cellulaire le Belge Christian de Duve a-t-il découvert, ce qui lui a valu le prix Nobel de médecine 1974 ?",
+      "answers": [
+        {
+          "text": "L'appareil de Golgi",
+          "correct": false
+        },
+        {
+          "text": "La mitochondrie",
+          "correct": false
+        },
+        {
+          "text": "Le lysosome",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le lysosome digère les déchets de la cellule. Il l'a découvert en 1955 avec des méthodes de centrifugation.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_120",
+      "question": "À cheval sur quels pays le CERN est-il installé ?",
+      "answers": [
+        {
+          "text": "La France et la Suisse",
+          "correct": true
+        },
+        {
+          "text": "La Suisse et l'Italie",
+          "correct": false
+        },
+        {
+          "text": "La Belgique et la France",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le laboratoire a été fondé en 1954 près de Genève ; c'est là que Tim Berners-Lee a imaginé le Web en 1989.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_121",
+      "question": "Qu'est-ce qui provoque les saisons sur Terre ?",
+      "answers": [
+        {
+          "text": "L'activité du Soleil",
+          "correct": false
+        },
+        {
+          "text": "L'inclinaison de l'axe de rotation de la Terre",
+          "correct": true
+        },
+        {
+          "text": "La distance de la Terre au Soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'axe est incliné d'environ 23,4 degrés. La Terre est d'ailleurs au plus près du Soleil début janvier, en plein hiver dans l'hémisphère nord.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_122",
+      "question": "Quelle origine du Système solaire Laplace a-t-il proposée à la fin du XVIIIe siècle ?",
+      "answers": [
+        {
+          "text": "Une comète géante qui explose",
+          "correct": false
+        },
+        {
+          "text": "La collision de deux étoiles",
+          "correct": false
+        },
+        {
+          "text": "Une nébuleuse en rotation qui se contracte",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette « hypothèse nébulaire » est proche du modèle actuel : planètes et Soleil naissent d'un même disque de gaz et de poussière.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_123",
+      "question": "Quel est le plus petit os du corps humain ?",
+      "answers": [
+        {
+          "text": "L'étrier",
+          "correct": true
+        },
+        {
+          "text": "Le coccyx",
+          "correct": false
+        },
+        {
+          "text": "Le marteau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se trouve dans l'oreille moyenne et mesure à peine trois millimètres.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_124",
+      "question": "Entre quelles villes Delambre et Méchain ont-ils mesuré le méridien de Paris pour définir le mètre ?",
+      "answers": [
+        {
+          "text": "Lille et Madrid",
+          "correct": false
+        },
+        {
+          "text": "Dunkerque et Barcelone",
+          "correct": true
+        },
+        {
+          "text": "Brest et Marseille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expédition a duré de 1792 à 1798, en pleine Révolution, au milieu de suspicions : les deux astronomes ont même été arrêtés comme espions.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_125",
+      "question": "Quel gaz constitue environ 78 % de l'air ?",
+      "answers": [
+        {
+          "text": "L'oxygène",
+          "correct": false
+        },
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": false
+        },
+        {
+          "text": "L'azote",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'oxygène n'en représente qu'environ 21 %. Le reste est surtout de l'argon.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_126",
+      "question": "Quel pigment rouge transporte l'oxygène dans le sang ?",
+      "answers": [
+        {
+          "text": "L'hémoglobine",
+          "correct": true
+        },
+        {
+          "text": "La chlorophylle",
+          "correct": false
+        },
+        {
+          "text": "La mélanine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle contient du fer, ce qui donne au sang sa couleur et son goût métallique.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_127",
+      "question": "Que représente le numéro atomique d'un élément ?",
+      "answers": [
+        {
+          "text": "La masse de l'atome",
+          "correct": false
+        },
+        {
+          "text": "Le nombre de protons de son noyau",
+          "correct": true
+        },
+        {
+          "text": "Le nombre de neutrons",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est ce nombre qui définit l'élément : l'hydrogène en a 1, le carbone 6, l'oxygène 8.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_128",
+      "question": "À quoi sert la série de Fourier ?",
+      "answers": [
+        {
+          "text": "À calculer la vitesse d'une onde",
+          "correct": false
+        },
+        {
+          "text": "À mesurer la température d'un solide",
+          "correct": false
+        },
+        {
+          "text": "À décomposer un signal périodique en somme de sinus et de cosinus",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette idée est au cœur du son numérique, du MP3 et de l'imagerie médicale. Fourier l'avait inventée pour étudier la chaleur.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_129",
+      "question": "Quel chimiste, aussi fermier général, a été guillotiné en 1794 sous la Terreur ?",
+      "answers": [
+        {
+          "text": "Antoine Lavoisier",
+          "correct": true
+        },
+        {
+          "text": "Jean-Baptiste Lamarck",
+          "correct": false
+        },
+        {
+          "text": "Pierre-Simon Laplace",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son collègue Lagrange aurait dit : « Il ne leur a fallu qu'un instant pour faire tomber cette tête, et cent années ne suffiront peut-être pas pour en reproduire une semblable. »",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_130",
+      "question": "Où se font les échanges gazeux dans les poumons ?",
+      "answers": [
+        {
+          "text": "Dans le diaphragme",
+          "correct": false
+        },
+        {
+          "text": "Dans les alvéoles pulmonaires",
+          "correct": true
+        },
+        {
+          "text": "Dans la trachée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les poumons comptent des centaines de millions d'alvéoles, dont la surface totale atteint plusieurs dizaines de mètres carrés.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_131",
+      "question": "Quel phénomène la loi de Snell-Descartes décrit-elle ?",
+      "answers": [
+        {
+          "text": "La diffusion du son",
+          "correct": false
+        },
+        {
+          "text": "La chute des corps",
+          "correct": false
+        },
+        {
+          "text": "La réfraction de la lumière",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle relie les angles d'un rayon lumineux qui passe d'un milieu à un autre, par exemple de l'air à l'eau. Cela explique pourquoi une paille semble brisée dans un verre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_132",
+      "question": "Quel élément chimique de numéro 99, nommé d'après un physicien célèbre, a été identifié dans les retombées d'un essai nucléaire américain de 1952 ?",
+      "answers": [
+        {
+          "text": "L'einsteinium",
+          "correct": true
+        },
+        {
+          "text": "Le fermium",
+          "correct": false
+        },
+        {
+          "text": "Le nobélium",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'essai « Ivy Mike » a produit en un instant des noyaux lourds. La découverte est restée secrète jusqu'en 1955.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_133",
+      "question": "Quelle galaxie spirale, visible à l'œil nu, est la plus proche de la Voie lactée ?",
+      "answers": [
+        {
+          "text": "Le Triangle",
+          "correct": false
+        },
+        {
+          "text": "Andromède",
+          "correct": true
+        },
+        {
+          "text": "Le Tourbillon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est à environ 2,5 millions d'années-lumière. Les deux galaxies sont en route pour fusionner dans plusieurs milliards d'années.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_134",
+      "question": "Quelle relation la deuxième loi de Newton établit-elle ?",
+      "answers": [
+        {
+          "text": "F = m + a",
+          "correct": false
+        },
+        {
+          "text": "F = m / a",
+          "correct": false
+        },
+        {
+          "text": "F = m × a",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une force donne à un objet une accélération d'autant plus faible que sa masse est grande.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_135",
+      "question": "Quel quatrième état de la matière forme le cœur des étoiles et les éclairs ?",
+      "answers": [
+        {
+          "text": "Le plasma",
+          "correct": true
+        },
+        {
+          "text": "Le gel",
+          "correct": false
+        },
+        {
+          "text": "Le condensat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est un gaz dont les atomes ont perdu des électrons. La grande majorité de la matière visible de l'Univers est à l'état de plasma.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_136",
+      "question": "Quelle fraction de la distance entre le pôle Nord et l'équateur, mesurée en passant par Paris, le mètre représentait-il à l'origine ?",
+      "answers": [
+        {
+          "text": "Un cent-millionième",
+          "correct": false
+        },
+        {
+          "text": "Un dix-millionième",
+          "correct": true
+        },
+        {
+          "text": "Un millionième",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette distance est un quart de méridien. La mesure réelle s'est avérée un peu courte, de l'ordre d'un cinquième de millimètre.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_137",
+      "question": "Quel savant français a publié en 1809 la « Philosophie zoologique », une des premières théories de l'évolution ?",
+      "answers": [
+        {
+          "text": "Étienne Geoffroy Saint-Hilaire",
+          "correct": false
+        },
+        {
+          "text": "Georges Cuvier",
+          "correct": false
+        },
+        {
+          "text": "Jean-Baptiste Lamarck",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il pensait que les caractères acquis se transmettent, ce qui s'est révélé faux. Il a pourtant été l'un des premiers à utiliser le mot « biologie » et à regrouper les invertébrés.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_138",
+      "question": "Quelle est la couche la plus fine de la Terre ?",
+      "answers": [
+        {
+          "text": "La croûte",
+          "correct": true
+        },
+        {
+          "text": "Le manteau",
+          "correct": false
+        },
+        {
+          "text": "Le noyau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle fait de 5 à 70 kilomètres d'épaisseur : comparée à la Terre, c'est la peau d'une pomme.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_139",
+      "question": "Contre quelle maladie le BCG, mis au point par Calmette et Guérin à l'Institut Pasteur de Lille, protège-t-il ?",
+      "answers": [
+        {
+          "text": "La poliomyélite",
+          "correct": false
+        },
+        {
+          "text": "La tuberculose",
+          "correct": true
+        },
+        {
+          "text": "La rougeole",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le sigle signifie « bacille de Calmette et Guérin ». Le vaccin a été donné à un nouveau-né pour la première fois en 1921.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_140",
+      "question": "En quelle année la Convention du mètre a-t-elle été signée à Paris par dix-sept États ?",
+      "answers": [
+        {
+          "text": "1799",
+          "correct": false
+        },
+        {
+          "text": "1919",
+          "correct": false
+        },
+        {
+          "text": "1875",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a créé le Bureau international des poids et mesures, installé à Sèvres. Le Système international s'est construit à partir de cet accord.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_141",
+      "question": "Pour quelle découverte Einstein a-t-il reçu le prix Nobel de physique ?",
+      "answers": [
+        {
+          "text": "L'effet photoélectrique",
+          "correct": true
+        },
+        {
+          "text": "L'équivalence masse-énergie",
+          "correct": false
+        },
+        {
+          "text": "La relativité générale",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le comité a préféré un résultat confirmé en laboratoire. La relativité paraissait encore trop spéculative.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_142",
+      "question": "Que prouvaient les flacons à col de cygne de Pasteur, vers 1860 ?",
+      "answers": [
+        {
+          "text": "L'air n'a aucun rôle dans la putréfaction",
+          "correct": false
+        },
+        {
+          "text": "Les microbes viennent de l'air, ils ne naissent pas spontanément",
+          "correct": true
+        },
+        {
+          "text": "Les microbes naissent de la matière morte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le bouillon restait limpide tant que le col recourbé retenait les poussières de l'air. Cette expérience a enterré la théorie de la génération spontanée.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_143",
+      "question": "Que relie la célèbre équation d'Einstein E = mc² ?",
+      "answers": [
+        {
+          "text": "La force et la distance",
+          "correct": false
+        },
+        {
+          "text": "La vitesse et le temps",
+          "correct": false
+        },
+        {
+          "text": "L'énergie et la masse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une petite masse équivaut à une énorme énergie. C'est ce qu'exploitent le Soleil et les centrales nucléaires.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_144",
+      "question": "Quel physicien français a confirmé en 1908 l'existence des atomes grâce à ses mesures sur le mouvement brownien ?",
+      "answers": [
+        {
+          "text": "Jean Perrin",
+          "correct": true
+        },
+        {
+          "text": "Paul Langevin",
+          "correct": false
+        },
+        {
+          "text": "Louis de Broglie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a reçu le prix Nobel de physique en 1926. C'est lui qui a nommé « nombre d'Avogadro » la constante qui compte les atomes d'une mole.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_145",
+      "question": "Quelles sont les trois couleurs primaires de la lumière, en synthèse additive ?",
+      "answers": [
+        {
+          "text": "Rouge, jaune, bleu",
+          "correct": false
+        },
+        {
+          "text": "Rouge, vert, bleu",
+          "correct": true
+        },
+        {
+          "text": "Cyan, magenta, jaune",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les écrans mélangent ces trois lumières. Les imprimantes, elles, utilisent le cyan, le magenta et le jaune.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_146",
+      "question": "Quelle hypothèse explique la disparition des dinosaures non aviens il y a environ 66 millions d'années ?",
+      "answers": [
+        {
+          "text": "Un âge glaciaire",
+          "correct": false
+        },
+        {
+          "text": "Une épidémie",
+          "correct": false
+        },
+        {
+          "text": "La chute d'un astéroïde",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le cratère de Chicxulub, au Mexique, en est la trace. Walter et Luis Alvarez ont lancé l'idée en 1980 après avoir trouvé de l'iridium dans les roches.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_147",
+      "question": "Quel isotope sert à dater des restes organiques de quelques milliers d'années ?",
+      "answers": [
+        {
+          "text": "Le carbone 14",
+          "correct": true
+        },
+        {
+          "text": "L'hydrogène 3",
+          "correct": false
+        },
+        {
+          "text": "L'uranium 235",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa demi-vie est d'environ 5 730 ans. Willard Libby a reçu le Nobel de chimie en 1960 pour cette méthode.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_148",
+      "question": "Quelle égalité d'Euler relie les nombres e, i, π, 1 et 0 ?",
+      "answers": [
+        {
+          "text": "e^(iπ) − 1 = 0",
+          "correct": false
+        },
+        {
+          "text": "e^(iπ) + 1 = 0",
+          "correct": true
+        },
+        {
+          "text": "e^(iπ) × i = 1",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le physicien Richard Feynman l'appelait « la formule la plus remarquable des mathématiques ». Euler était un mathématicien bâlois.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_149",
+      "question": "Qui a été le premier Français dans l'espace, en 1982 ?",
+      "answers": [
+        {
+          "text": "Michel Tognini",
+          "correct": false
+        },
+        {
+          "text": "Patrick Baudry",
+          "correct": false
+        },
+        {
+          "text": "Jean-Loup Chrétien",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est parti à bord d'un vaisseau soviétique Soyouz vers la station Saliout 7.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_150",
+      "question": "Quel astrophysicien québécois, né à Montréal en 1932, a popularisé l'astronomie avec « Patience dans l'azur » ?",
+      "answers": [
+        {
+          "text": "Hubert Reeves",
+          "correct": true
+        },
+        {
+          "text": "Jean-Pierre Luminet",
+          "correct": false
+        },
+        {
+          "text": "Trinh Xuan Thuan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a répandu l'idée que les atomes de notre corps ont été forgés dans les étoiles : « nous sommes des poussières d'étoiles ».",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_151",
+      "question": "Quel animal avait mordu Joseph Meister, le premier être humain vacciné contre la rage par Pasteur en 1885 ?",
+      "answers": [
+        {
+          "text": "Un rat",
+          "correct": false
+        },
+        {
+          "text": "Un chien",
+          "correct": true
+        },
+        {
+          "text": "Un renard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le garçon de neuf ans, venu d'Alsace, fut traité en quelques injections de moelle de lapin atténuée. Il est ensuite resté gardien de l'Institut Pasteur.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_152",
+      "question": "Quel objet a servi de définition au kilogramme jusqu'en 2019 ?",
+      "answers": [
+        {
+          "text": "Un cube d'or déposé à Londres",
+          "correct": false
+        },
+        {
+          "text": "Un litre d'eau pure pesé à Genève",
+          "correct": false
+        },
+        {
+          "text": "Un cylindre de platine iridié conservé près de Paris",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce cylindre, surnommé le « Grand K », perdait ou gagnait quelques microgrammes. Le kilogramme est depuis défini à partir de la constante de Planck.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_153",
+      "question": "Quel âge Buffon a-t-il publié en 1778 pour la Terre, après avoir fait refroidir des boulets de fer chauffés ?",
+      "answers": [
+        {
+          "text": "75 000 ans",
+          "correct": true
+        },
+        {
+          "text": "4,5 milliards d'années",
+          "correct": false
+        },
+        {
+          "text": "6 000 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'était déjà bien au-delà des chronologies bibliques. Dans ses notes, Buffon envisageait même des durées beaucoup plus longues.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_154",
+      "question": "Quelle est à peu près la vitesse du son dans l'air à 20 °C ?",
+      "answers": [
+        {
+          "text": "34 mètres par seconde",
+          "correct": false
+        },
+        {
+          "text": "340 mètres par seconde",
+          "correct": true
+        },
+        {
+          "text": "3 400 mètres par seconde",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Soit environ 1 200 km/h. Dans l'eau, le son va quatre à cinq fois plus vite, et plus encore dans l'acier.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_155",
+      "question": "Quel physicien français a mesuré la vitesse de la lumière en 1849 avec une roue dentée, entre Suresnes et Montmartre ?",
+      "answers": [
+        {
+          "text": "Léon Foucault",
+          "correct": false
+        },
+        {
+          "text": "André-Marie Ampère",
+          "correct": false
+        },
+        {
+          "text": "Hippolyte Fizeau",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a obtenu environ 313 000 km/s. Foucault, avec un miroir tournant, s'est rapproché de la vraie valeur en 1862.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_156",
+      "question": "Combien de kilomètres la lumière parcourt-elle en une seconde dans le vide ?",
+      "type": "estimate",
+      "answer": 299792,
+      "min": 0,
+      "max": 500000,
+      "unit": "kilomètres",
+      "difficulty": "medium",
+      "fun_fact": "299 792,458 km/s : ce n'est plus une mesure mais une définition. Depuis 1983, le mètre est défini à partir de cette valeur, et c'est la vitesse de la lumière qui est fixée.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_157",
+      "question": "Combien de chromosomes une cellule du corps humain compte-t-elle ?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 2,
+      "max": 200,
+      "unit": "chromosomes",
+      "difficulty": "easy",
+      "fun_fact": "23 paires. La fougère Ophioglossum reticulatum en porte plus de 1 200, bien plus que tout autre être vivant connu.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_158",
+      "question": "Combien de minutes la lumière du Soleil met-elle pour atteindre la Terre ?",
+      "type": "estimate",
+      "answer": 8,
+      "min": 1,
+      "max": 60,
+      "unit": "minutes",
+      "difficulty": "medium",
+      "fun_fact": "Environ 8 minutes et 20 secondes. Cette énergie avait auparavant mis des dizaines de milliers d'années à sortir du cœur du Soleil jusqu'à sa surface.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_159",
+      "question": "Quelle est la température à la surface du Soleil ?",
+      "type": "estimate",
+      "answer": 5500,
+      "min": 1000,
+      "max": 20000,
+      "unit": "degrés Celsius",
+      "difficulty": "medium",
+      "fun_fact": "La couronne solaire, au-dessus, dépasse le million de degrés, et la raison de cet écart reste débattue.",
+      "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_160",
+      "question": "À quelle température l'eau bout-elle au sommet de l'Everest ?",
+      "type": "estimate",
+      "answer": 70,
+      "min": 0,
+      "max": 100,
+      "unit": "degrés Celsius",
+      "difficulty": "hard",
+      "fun_fact": "Environ 70 °C, car la pression de l'air y est tombée à un tiers de celle du niveau de la mer. Un œuf n'y durcit jamais vraiment : il manque la chaleur.",
+      "category": "Sciences"
+    }
+  ]
+}
