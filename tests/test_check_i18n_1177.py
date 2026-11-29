@@ -79,7 +79,9 @@ def test_each_rule_finds_what_it_is_for(tmp_path: Path) -> None:
                 "lineLine1": "A"}}
     es = {"a": {"ok": "¿Comodines...?", "okOne": "1 cosa", "missingDe": "x",
                 "name": "Hola {name}", "lineLine1": "A"}}
-    _seed(tmp_path, {"en": en, "de": de, "es": es})
+    fr = {"a": {"ok": "Démarrer", "okOne": "1 chose", "missingDe": "x",
+                "name": "Salut {name}", "lineLine1": "A"}}
+    _seed(tmp_path, {"en": en, "de": de, "es": es, "fr": fr})
     check = _checker()
     report = check.run(tmp_path)
     count = report.count
@@ -116,7 +118,7 @@ def test_the_glossary_is_not_a_language() -> None:
     finally:
         views._available_ui_languages.cache_clear()
     assert "glossary" not in languages
-    assert set(languages) == {"de", "en", "es"}
+    assert set(languages) == {"de", "en", "es", "fr"}
 
 
 def test_the_glossary_carries_the_decisions_of_the_issue() -> None:
@@ -127,6 +129,9 @@ def test_the_glossary_carries_the_decisions_of_the_issue() -> None:
     assert terms["game leader"]["es"] == "anfitrión"
     assert terms["remove a player"]["es"] == "quitar"
     assert "vosotros" in glossary["voice"]["es"]
+    assert terms["game leader"]["fr"] == "animateur"
+    assert terms["remove a player"]["fr"] == "retirer"
+    assert "vous" in glossary["voice"]["fr"]
     assert glossary["limits"]["button"]["max"] == 22
     assert glossary["limits"]["pill"]["max"] == 18
     assert glossary["limits"]["tvHeading"]["max"] == 28

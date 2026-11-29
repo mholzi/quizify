@@ -60,6 +60,7 @@ GZIP_TARGETS: tuple[str, ...] = (
     "i18n/de.json",
     "i18n/en.json",
     "i18n/es.json",
+    "i18n/fr.json",
     "site.webmanifest",
 )
 

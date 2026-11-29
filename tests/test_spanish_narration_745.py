@@ -141,13 +141,13 @@ class TestSpanishPhraseTable:
         assert "es" in tts_phrases.SUPPORTED_LANGUAGES
         assert tts_phrases.normalize_language("es") == "es"
 
-    def test_all_three_languages_carry_the_same_keys(self) -> None:
+    def test_all_languages_carry_the_same_keys(self) -> None:
         keys = {
             lang: set(table)
             for lang, table in tts_phrases._PHRASES.items()
         }
-        assert set(keys) == {"de", "en", "es"}
-        assert keys["es"] == keys["en"] == keys["de"]
+        assert set(keys) == {"de", "en", "es", "fr"}
+        assert keys["es"] == keys["en"] == keys["de"] == keys["fr"]
 
     @pytest.mark.parametrize(
         ("key", "kwargs", "expected"),
@@ -181,7 +181,7 @@ class TestSpanishPhraseTable:
         assert tts_phrases.join_names("es", ["Ana", "Hierro"]) == "Ana y Hierro"
 
     def test_unknown_language_still_falls_back_to_english(self) -> None:
-        assert tts_phrases.phrase("fr", "final_round") == "Last question!"
+        assert tts_phrases.phrase("pt", "final_round") == "Last question!"
 
 
 # ---------------------------------------------------------------------------

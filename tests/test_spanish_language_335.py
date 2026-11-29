@@ -98,8 +98,8 @@ def test_sorted_pack_languages_known_order() -> None:
 
 
 def test_sorted_pack_languages_unknown_appended() -> None:
-    pv = {"a": _DE_PACK, "z": {"language": "fr", "question_count": 1, "name": "x"}}
-    assert views._sorted_pack_languages(pv) == ["de", "fr"]
+    pv = {"a": _DE_PACK, "z": {"language": "pt", "question_count": 1, "name": "x"}}
+    assert views._sorted_pack_languages(pv) == ["de", "pt"]
 
 
 def test_resolve_default_lang() -> None:
@@ -109,7 +109,7 @@ def test_resolve_default_lang() -> None:
     assert views._resolve_default_lang("en") == "en"
     assert views._resolve_default_lang("") == "en"
     assert views._resolve_default_lang(None) == "en"
-    assert views._resolve_default_lang("fr") == "en"  # unknown → en
+    assert views._resolve_default_lang("pt") == "en"  # unknown → en
 
 
 def test_language_chip_meta_fallback() -> None:

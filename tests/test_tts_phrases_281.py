@@ -74,10 +74,10 @@ class TestPhraseRendering:
 
 class TestFallbacks:
     def test_unknown_language_falls_back_to_english(self) -> None:
-        # French is not translated here → English template. (Spanish was an
-        # untranslated language until #745; it is a first-class one now.)
+        # Portuguese is not translated here → English template. (Spanish was
+        # an untranslated language until #745, French until #1260.)
         assert tts_phrases.phrase(
-            "fr", "nobody"
+            "pt", "nobody"
         ) == "Nobody got this question."
 
     def test_unknown_key_within_known_language_uses_english(self) -> None:
@@ -112,7 +112,7 @@ class TestJoinNames:
         assert tts_phrases.join_names("de", ["Alice", "Bob"]) == "Alice und Bob"
 
     def test_join_names_unknown_language_uses_english_and(self) -> None:
-        assert tts_phrases.join_names("fr", ["A", "B"]) == "A and B"
+        assert tts_phrases.join_names("pt", ["A", "B"]) == "A and B"
 
 
 class TestNormalizeLanguage:
@@ -121,9 +121,11 @@ class TestNormalizeLanguage:
         assert tts_phrases.normalize_language("en") == "en"
         # Spanish joined the shipped set in #745.
         assert tts_phrases.normalize_language("es") == "es"
+        # French joined the shipped set in #1260.
+        assert tts_phrases.normalize_language("fr") == "fr"
 
     def test_unknown_and_none_default_to_english(self) -> None:
-        assert tts_phrases.normalize_language("fr") == "en"
+        assert tts_phrases.normalize_language("pt") == "en"
         assert tts_phrases.normalize_language(None) == "en"
         assert tts_phrases.normalize_language("") == "en"
 

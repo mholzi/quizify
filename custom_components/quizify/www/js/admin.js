@@ -43,10 +43,23 @@
     // reload (e.g. player-end "Neues Spiel starten" → /quizify/admin) always
     // resolves back to the HA language rather than a stale per-device choice.
     let selectedLanguage = (function () {
+        // The host's UI language IS the game language here: the language chip
+        // row drives start_game, and a game is filtered to packs of that
+        // language. French has a full UI bundle (#1260) but no French pack
+        // yet, so a French Home Assistant must not land on 'fr' — the pool
+        // would be empty. A language the server did not render a chip for
+        // (it renders one per language present in the loaded packs) is not
+        // playable and falls back to English. de/en/es keep their own path.
+        function playable(code) {
+            if (code !== 'fr') return code;
+            var chips = document.getElementById('language-chips');
+            return (chips && chips.querySelector('.chip[data-value="fr"]')) ? 'fr' : 'en';
+        }
         function normalize(code) {
             var c = String(code || '').toLowerCase();
             if (c.indexOf('de') === 0) return 'de';
             if (c.indexOf('es') === 0) return 'es';
+            if (c.indexOf('fr') === 0) return playable('fr');
             return 'en';
         }
         var meta = document.querySelector('meta[name="quizify-ha-lang"]');
@@ -54,7 +67,7 @@
         // Guard against an unsubstituted {{HA_LANG}} token leaking through.
         if (haLang && haLang.indexOf('{') === -1) return normalize(haLang);
         if (window.QuizifyI18n && QuizifyI18n.detectBrowserLanguage) {
-            return QuizifyI18n.detectBrowserLanguage();
+            return playable(QuizifyI18n.detectBrowserLanguage());
         }
         return 'en';
     })();
@@ -974,7 +987,7 @@
         // flag over every Spanish game. An unknown code falls back to the
         // globe rather than to some language's flag — wrong-but-plausible is
         // worse here than visibly neutral.
-        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸' };
+        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸', fr: '🇫🇷' };
         var langFlag = LANG_FLAGS[selectedLanguage] || '🌐';
         var parts = [];
         if (preset) parts.push(preset.label);

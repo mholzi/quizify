@@ -117,7 +117,7 @@
      * before the bundle arrives, or a dashboard that cannot reach it.
      */
     var I18N_URL = '/quizify/static/i18n/';
-    var SUPPORTED_LANGS = { en: true, de: true, es: true };
+    var SUPPORTED_LANGS = { en: true, de: true, es: true, fr: true };
     var KEYS = {
         start: 'admin.startGame', skip: 'admin.reveal', next: 'admin.nextQuestion',
         resume: 'admin.resume', again: 'admin.playAgainSame', closeBets: 'admin.closeBets',

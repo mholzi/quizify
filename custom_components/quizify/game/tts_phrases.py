@@ -1,7 +1,7 @@
 """Localized TTS announcement phrases for Quizify (issue #281).
 
 Spoken announcements are composed here and rendered per language. Quizify's
-default game language is German; German, English and Spanish are all complete,
+default game language is German; German, English, Spanish and French are all complete,
 and English is the *authoritative* fallback — any missing language or key falls
 back to English, and a translated template that fails to format also falls back
 to English so a malformed string can never break a live game.
@@ -10,6 +10,9 @@ Spanish was added in #745: the integration already shipped twelve Spanish
 question packs and a full Spanish UI, so a Spanish evening showed Spanish on
 every screen and was narrated in English. The three sets are held to the same
 bar — a host talking in the room, not a translated string table.
+
+French was added in #1260 with the French UI bundle: a group is addressed as
+"vous", a single player as "tu", and a streak is "N d'affilée".
 
 Templates are ``str.format`` strings; placeholders like ``{name}`` are filled
 by the caller. ``{names}`` may hold a single name or several joined by
@@ -27,10 +30,10 @@ from __future__ import annotations
 DEFAULT_LANGUAGE = "en"
 
 # Languages we ship spoken phrases for. These mirror the languages the UI and
-# the question packs ship in (de/en/es) so a game is narrated in the language
+# the question packs ship in (de/en/es/fr) so a game is narrated in the language
 # it is played in; everything else falls back to English via
 # ``normalize_language``.
-SUPPORTED_LANGUAGES = ("de", "en", "es")
+SUPPORTED_LANGUAGES = ("de", "en", "es", "fr")
 
 # Word joining names in a spoken list ("Marco and Anna" / "Marco und Anna" /
 # "Marco y Anna"). Spanish swaps "y" for "e" before an i- sound — see
@@ -39,6 +42,7 @@ _AND: dict[str, str] = {
     "en": "and",
     "de": "und",
     "es": "y",
+    "fr": "et",
 }
 
 # str.format templates per language. Keys must be identical across languages;
@@ -138,6 +142,34 @@ _PHRASES: dict[str, dict[str, str]] = {
         "hot_seat_started": "La silla es para {name} por {points} puntos.",
         "wager_open": "Ronda final. ¡Haced vuestras apuestas!",
         "lightning_started": "¡Ronda relámpago! Ahora manda la velocidad.",
+    },
+    "fr": {
+        # The setup's probe button (#1185): one reveal, as a game says it.
+        "probe": (
+            "La bonne réponse est l’anguille "
+            "européenne. Lena a trouvé et enchaîne maintenant 3 bonnes réponses."
+        ),
+        "question": "Question {round} sur {total} : {text}",
+        "options": "Les réponses possibles sont : {options}.",
+        "answer": "La bonne réponse est {answer}.",
+        "got_it_single": "{names} a trouvé.",
+        "got_it_multi": "{names} ont trouvé.",
+        "nobody": "Personne n’a trouvé cette question.",
+        "leader_change": "{name} prend la tête !",
+        "tie_at_top": "Égalité en tête.",
+        "player_joined": "{name} rejoint la partie !",
+        "countdown": "Plus que {seconds} secondes !",
+        "game_start": "C’est parti pour Quizify ! Bonne chance !",
+        "final_round": "Dernière question !",
+        "game_over": "La partie est terminée.",
+        "game_over_winner": (
+            "La partie est terminée ! {name} l’emporte avec {score} points."
+        ),
+        "streak_now_single": "{names} enchaîne maintenant {streak} d’affilée.",
+        "streak_now_multi": "{names} enchaînent maintenant {streak} d’affilée.",
+        "hot_seat_started": "Le fauteuil va à {name} pour {points} points.",
+        "wager_open": "Manche finale. Placez vos mises !",
+        "lightning_started": "Manche éclair ! Place à la vitesse.",
     },
 }
 
