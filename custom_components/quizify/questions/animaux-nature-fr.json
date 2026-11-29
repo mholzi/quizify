@@ -1,0 +1,3323 @@
+{
+  "name": "Animaux et nature",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "nature",
+  "questions": [
+    {
+      "id": "nat_fr_001",
+      "question": "Quel est le mammifère terrestre le plus lourd ?",
+      "answers": [
+        {
+          "text": "Le rhinocéros blanc",
+          "correct": false
+        },
+        {
+          "text": "L'éléphant d'Afrique",
+          "correct": true
+        },
+        {
+          "text": "L'hippopotame",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un mâle adulte dépasse largement les six tonnes. L'hippopotame, pourtant impressionnant, reste loin derrière.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_002",
+      "question": "Quel mammifère est capable de voler en battant des ailes ?",
+      "answers": [
+        {
+          "text": "L'écureuil volant",
+          "correct": false
+        },
+        {
+          "text": "Le colugo",
+          "correct": false
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les écureuils volants et les colugos ne font que planer. Les chauves-souris forment l'ordre des chiroptères, avec plus d'un millier d'espèces.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_003",
+      "question": "Quel mammifère pond des œufs ?",
+      "answers": [
+        {
+          "text": "L'ornithorynque",
+          "correct": true
+        },
+        {
+          "text": "Le koala",
+          "correct": false
+        },
+        {
+          "text": "Le tatou",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'ornithorynque et les échidnés sont les seuls mammifères ovipares, regroupés sous le nom de monotrèmes. Les petits sont pourtant allaités.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_004",
+      "question": "De quoi se nourrit presque exclusivement le panda géant ?",
+      "answers": [
+        {
+          "text": "De feuilles d'eucalyptus",
+          "correct": false
+        },
+        {
+          "text": "De bambou",
+          "correct": true
+        },
+        {
+          "text": "De canne à sucre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son tube digestif est celui d'un carnivore, mais il passe la plus grande partie de la journée à mâcher des tiges de bambou.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_005",
+      "question": "Comment s'appelle le petit du sanglier ?",
+      "answers": [
+        {
+          "text": "Le porcelet",
+          "correct": false
+        },
+        {
+          "text": "Le faon",
+          "correct": false
+        },
+        {
+          "text": "Le marcassin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les marcassins naissent avec un pelage rayé de bandes claires qui les camoufle dans le sous-bois. Elles disparaissent au bout de quelques mois.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_006",
+      "question": "À quel groupe d'animaux appartient le dauphin ?",
+      "answers": [
+        {
+          "text": "Aux mammifères",
+          "correct": true
+        },
+        {
+          "text": "Aux poissons",
+          "correct": false
+        },
+        {
+          "text": "Aux reptiles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il respire de l'air par son évent, met au monde un petit vivant et l'allaite, même s'il passe toute sa vie dans l'eau.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_007",
+      "question": "Que contient la bosse d'un dromadaire ?",
+      "answers": [
+        {
+          "text": "De l'eau",
+          "correct": false
+        },
+        {
+          "text": "De la graisse",
+          "correct": true
+        },
+        {
+          "text": "De l'air",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La bosse est une réserve d'énergie. L'animal l'utilise quand la nourriture manque, et elle s'affaisse quand il a maigri.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_008",
+      "question": "Où le tout jeune kangourou poursuit-il son développement ?",
+      "answers": [
+        {
+          "text": "Dans un terrier",
+          "correct": false
+        },
+        {
+          "text": "Dans un nid d'herbes",
+          "correct": false
+        },
+        {
+          "text": "Dans la poche de sa mère",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À la naissance, il est à peine plus gros qu'un haricot et rejoint seul la poche. Il y reste plusieurs mois, accroché à une tétine.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_009",
+      "question": "Quel mammifère marin porte une longue défense torsadée qui peut dépasser deux mètres ?",
+      "answers": [
+        {
+          "text": "Le narval",
+          "correct": true
+        },
+        {
+          "text": "Le morse",
+          "correct": false
+        },
+        {
+          "text": "Le dugong",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette « corne » est en réalité une canine gauche qui perce la lèvre. On la surnomme parfois la licorne des mers.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_010",
+      "question": "Que fait la marmotte des Alpes pendant la mauvaise saison ?",
+      "answers": [
+        {
+          "text": "Elle migre vers le sud",
+          "correct": false
+        },
+        {
+          "text": "Elle hiberne dans son terrier",
+          "correct": true
+        },
+        {
+          "text": "Elle chasse sous la neige",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Toute la famille s'entasse dans un terrier bouché, pendant des mois. Les battements du cœur et la température du corps chutent fortement.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_011",
+      "question": "Quel grand animal des Alpes, aux cornes annelées, n'a survécu au XIXe siècle que dans une petite colonie du Grand Paradis ?",
+      "answers": [
+        {
+          "text": "Le chamois",
+          "correct": false
+        },
+        {
+          "text": "Le mouflon",
+          "correct": false
+        },
+        {
+          "text": "Le bouquetin des Alpes",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tous les bouquetins des Alpes actuels descendent de cette poignée d'animaux protégés en Italie, puis réintroduits dans toute la chaîne.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_012",
+      "question": "Que font les cerfs de leurs bois chaque année ?",
+      "answers": [
+        {
+          "text": "Ils les perdent puis les refont",
+          "correct": true
+        },
+        {
+          "text": "Ils les gardent toute leur vie",
+          "correct": false
+        },
+        {
+          "text": "Ils les muent comme une peau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Contrairement aux cornes, qui poussent sans cesse, les bois tombent à la fin de l'hiver. Ils repoussent en quelques mois, recouverts d'un velours.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_013",
+      "question": "Quel rongeur, emblème du Canada, bâtit des huttes et des barrages ?",
+      "answers": [
+        {
+          "text": "La loutre",
+          "correct": false
+        },
+        {
+          "text": "Le castor",
+          "correct": true
+        },
+        {
+          "text": "Le rat musqué",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses incisives orangées ne cessent de pousser. Ses barrages créent des étangs qui profitent à de nombreuses autres espèces.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_014",
+      "question": "Comment appelle-t-on au Québec le plus grand cervidé du monde ?",
+      "answers": [
+        {
+          "text": "Le wapiti",
+          "correct": false
+        },
+        {
+          "text": "Le caribou",
+          "correct": false
+        },
+        {
+          "text": "L'orignal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'orignal peut peser plus de 500 kilos pour les plus gros mâles. En Europe, la même espèce s'appelle l'élan.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_015",
+      "question": "Quel carnivore d'Afrique vit en clans dominés par des femelles ?",
+      "answers": [
+        {
+          "text": "La hyène tachetée",
+          "correct": true
+        },
+        {
+          "text": "Le chacal",
+          "correct": false
+        },
+        {
+          "text": "Le lycaon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chez la hyène tachetée, les femelles sont plus grandes que les mâles et passent avant eux à la curée. Son fameux « rire » exprime l'excitation ou la peur.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_016",
+      "question": "Quel groupe de primates vit à l'état sauvage presque uniquement à Madagascar ?",
+      "answers": [
+        {
+          "text": "Les gibbons",
+          "correct": false
+        },
+        {
+          "text": "Les lémuriens",
+          "correct": true
+        },
+        {
+          "text": "Les ouistitis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Isolés sur l'île depuis des dizaines de millions d'années, ils se sont diversifiés en une centaine d'espèces, du minuscule microcèbe à l'indri.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_017",
+      "question": "Quel mammifère porte des écailles de kératine sur tout le corps ?",
+      "answers": [
+        {
+          "text": "Le tatou",
+          "correct": false
+        },
+        {
+          "text": "Le porc-épic",
+          "correct": false
+        },
+        {
+          "text": "Le pangolin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Menacé, le pangolin se roule en boule. Cette protection, efficace contre les lions, ne résiste pas aux braconniers.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_018",
+      "question": "Quel grand singe vit dans les forêts de Bornéo et de Sumatra ?",
+      "answers": [
+        {
+          "text": "L'orang-outan",
+          "correct": true
+        },
+        {
+          "text": "Le gorille",
+          "correct": false
+        },
+        {
+          "text": "Le bonobo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom signifie « homme de la forêt » en malais. Il passe presque toute sa vie dans les arbres.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_019",
+      "question": "Dans quel pays vit le bonobo à l'état sauvage, au sud du fleuve Congo ?",
+      "answers": [
+        {
+          "text": "Au Gabon",
+          "correct": false
+        },
+        {
+          "text": "En République démocratique du Congo",
+          "correct": true
+        },
+        {
+          "text": "Au Cameroun",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il n'existe nulle part ailleurs. Ce proche cousin du chimpanzé règle souvent ses conflits par des gestes d'apaisement plutôt que par la force.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_020",
+      "question": "Quel est le plus gros rongeur du monde ?",
+      "answers": [
+        {
+          "text": "Le castor",
+          "correct": false
+        },
+        {
+          "text": "Le porc-épic",
+          "correct": false
+        },
+        {
+          "text": "Le capybara",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce rongeur semi-aquatique d'Amérique du Sud dépasse facilement cinquante kilos. On le croise aussi en Guyane voisine.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_021",
+      "question": "Quel grand félin, aux pinceaux de poils sur les oreilles, vit dans le Jura et les Vosges ?",
+      "answers": [
+        {
+          "text": "Le lynx boréal",
+          "correct": true
+        },
+        {
+          "text": "La panthère des neiges",
+          "correct": false
+        },
+        {
+          "text": "Le chat de Pallas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Éliminé de France au XIXe siècle, il est revenu grâce à des lâchers en Suisse puis dans les Vosges. Il chasse surtout des chevreuils.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_022",
+      "question": "Par quel massif français le loup est-il revenu naturellement au début des années 1990, depuis l'Italie ?",
+      "answers": [
+        {
+          "text": "Le Morvan",
+          "correct": false
+        },
+        {
+          "text": "Le Mercantour",
+          "correct": true
+        },
+        {
+          "text": "Les Vosges",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les premiers loups ont été identifiés dans les Alpes-Maritimes en 1992. Depuis, l'espèce s'est étendue vers d'autres massifs.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_023",
+      "question": "De quelle couleur est la peau de l'ours polaire ?",
+      "answers": [
+        {
+          "text": "Blanche",
+          "correct": false
+        },
+        {
+          "text": "Rose",
+          "correct": false
+        },
+        {
+          "text": "Noire",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ses poils sont transparents et creux, ils paraissent blancs. La peau noire dessous absorbe au mieux la chaleur du soleil.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_024",
+      "question": "Quel sens est particulièrement développé chez le chien ?",
+      "answers": [
+        {
+          "text": "L'odorat",
+          "correct": true
+        },
+        {
+          "text": "La vue",
+          "correct": false
+        },
+        {
+          "text": "Le goût",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nez compte des dizaines de fois plus de récepteurs olfactifs que celui d'un humain. Il lui sert à pister, à reconnaître et à communiquer.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_025",
+      "question": "À quoi servent surtout les moustaches du chat ?",
+      "answers": [
+        {
+          "text": "À garder l'équilibre",
+          "correct": false
+        },
+        {
+          "text": "À sentir l'espace autour de lui",
+          "correct": true
+        },
+        {
+          "text": "À rien de précis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces vibrisses, très sensibles, détectent les moindres courants d'air et les obstacles, surtout dans la pénombre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_026",
+      "question": "Comment les dauphins repèrent-ils leurs proies dans une eau trouble ?",
+      "answers": [
+        {
+          "text": "À l'odeur",
+          "correct": false
+        },
+        {
+          "text": "Grâce à leur vue perçante",
+          "correct": false
+        },
+        {
+          "text": "Par écholocation",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils émettent des clics et analysent les échos qui reviennent. Ils obtiennent ainsi une image sonore précise de leur entourage.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_027",
+      "question": "À quelle famille appartient l'orque ?",
+      "answers": [
+        {
+          "text": "Celle des dauphins",
+          "correct": true
+        },
+        {
+          "text": "Celle des baleines à fanons",
+          "correct": false
+        },
+        {
+          "text": "Celle des requins",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le plus grand des dauphins. Aux îles Crozet, des groupes sont connus pour chasser les jeunes éléphants de mer sur le rivage.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_028",
+      "question": "Quel grand mammifère marin vient se reproduire sur les plages des îles Kerguelen ?",
+      "answers": [
+        {
+          "text": "Le morse",
+          "correct": false
+        },
+        {
+          "text": "L'éléphant de mer",
+          "correct": true
+        },
+        {
+          "text": "Le phoque de Weddell",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les mâles, qui peuvent peser plusieurs tonnes, s'affrontent pour contrôler des harems de femelles. Leur nom vient de leur nez en forme de petite trompe.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_029",
+      "question": "Que mange surtout une coccinelle, alliée du jardinier ?",
+      "answers": [
+        {
+          "text": "De la sève",
+          "correct": false
+        },
+        {
+          "text": "Des feuilles",
+          "correct": false
+        },
+        {
+          "text": "Des pucerons",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une seule coccinelle peut dévorer des centaines de pucerons au cours de sa vie. Les éleveurs bio en lâchent dans leurs cultures.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_030",
+      "question": "Combien de vertèbres cervicales possède une girafe ?",
+      "answers": [
+        {
+          "text": "Sept",
+          "correct": true
+        },
+        {
+          "text": "Quatorze",
+          "correct": false
+        },
+        {
+          "text": "Vingt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est autant que l'humain, comme presque tous les mammifères. Simplement, chez la girafe, chacune mesure plus de dix centimètres.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_031",
+      "question": "Qu'est-ce qui excite vraiment un taureau dans l'arène ?",
+      "answers": [
+        {
+          "text": "La couleur rouge",
+          "correct": false
+        },
+        {
+          "text": "Le mouvement de la cape",
+          "correct": true
+        },
+        {
+          "text": "Le bruit de la foule",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les bovins distinguent mal le rouge. C'est le tissu qui bouge, quelle que soit sa couleur, qui déclenche la charge.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_032",
+      "question": "Pourquoi le paresseux descend-il de son arbre environ une fois par semaine ?",
+      "answers": [
+        {
+          "text": "Pour boire",
+          "correct": false
+        },
+        {
+          "text": "Pour chasser",
+          "correct": false
+        },
+        {
+          "text": "Pour faire ses besoins",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il y consacre beaucoup d'énergie et s'expose aux prédateurs. Sa fourrure abrite pourtant des algues qui le camouflent.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_033",
+      "question": "Les chauves-souris sont-elles aveugles ?",
+      "answers": [
+        {
+          "text": "Non, elles voient aussi",
+          "correct": true
+        },
+        {
+          "text": "Oui, complètement",
+          "correct": false
+        },
+        {
+          "text": "Elles ne voient que le jour",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Toutes les espèces voient, certaines très bien. Beaucoup y ajoutent l'écholocation pour chasser dans le noir.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_034",
+      "question": "Quel petit carnivore des montagnes est brun l'été, blanc l'hiver, avec le bout de la queue toujours noir ?",
+      "answers": [
+        {
+          "text": "Le blaireau",
+          "correct": false
+        },
+        {
+          "text": "L'hermine",
+          "correct": true
+        },
+        {
+          "text": "La fouine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette fourrure d'hiver est restée longtemps un luxe de cour. L'hermine figure encore sur les armoiries de la Bretagne.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_035",
+      "question": "Quel petit mammifère de nos jardins passe l'hiver roulé en boule dans un tas de feuilles ?",
+      "answers": [
+        {
+          "text": "Le lérot",
+          "correct": false
+        },
+        {
+          "text": "La taupe",
+          "correct": false
+        },
+        {
+          "text": "Le hérisson",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vit sur ses réserves de graisse. Un réveil trop fréquent lui coûte l'énergie qu'il ne retrouvera pas avant le printemps.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_036",
+      "question": "Comment appelle-t-on un animal qui se nourrit à la fois de viande et de végétaux ?",
+      "answers": [
+        {
+          "text": "Un omnivore",
+          "correct": true
+        },
+        {
+          "text": "Un herbivore",
+          "correct": false
+        },
+        {
+          "text": "Un insectivore",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'ours brun, le sanglier ou le renard sont omnivores, tout comme les humains. Ils profitent de ce qui est disponible selon la saison.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_037",
+      "question": "Quel est le plus grand oiseau du monde ?",
+      "answers": [
+        {
+          "text": "Le nandou",
+          "correct": false
+        },
+        {
+          "text": "L'autruche",
+          "correct": true
+        },
+        {
+          "text": "Le casoar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle ne vole pas, mais court à environ 70 km/h. Son œuf est le plus gros de tous les oiseaux.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_038",
+      "question": "Quel oiseau est le plus rapide en piqué ?",
+      "answers": [
+        {
+          "text": "L'aigle royal",
+          "correct": false
+        },
+        {
+          "text": "Le martinet noir",
+          "correct": false
+        },
+        {
+          "text": "Le faucon pèlerin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lors de son piqué sur une proie, il dépasse les 300 km/h. C'est l'animal le plus rapide de la planète dans ces conditions.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_039",
+      "question": "Comment appelle-t-on les oiseaux non volants de l'Antarctique ?",
+      "answers": [
+        {
+          "text": "Des manchots",
+          "correct": true
+        },
+        {
+          "text": "Des pingouins",
+          "correct": false
+        },
+        {
+          "text": "Des albatros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les manchots vivent dans l'hémisphère sud. Les pingouins, eux, sont du Nord : le grand pingouin y a disparu au XIXe siècle.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_040",
+      "question": "Qui couve l'œuf chez le manchot empereur ?",
+      "answers": [
+        {
+          "text": "La femelle",
+          "correct": false
+        },
+        {
+          "text": "Le mâle",
+          "correct": true
+        },
+        {
+          "text": "Les deux à tour de rôle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pendant l'hiver austral, par exemple en Terre Adélie, il le garde sur ses pieds, sans manger, pendant que la femelle part pêcher.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_041",
+      "question": "Quel oiseau migrateur effectue le plus long trajet, d'un pôle à l'autre ?",
+      "answers": [
+        {
+          "text": "L'hirondelle rustique",
+          "correct": false
+        },
+        {
+          "text": "La cigogne blanche",
+          "correct": false
+        },
+        {
+          "text": "La sterne arctique",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle voit deux étés par an et parcourt chaque année des dizaines de milliers de kilomètres entre l'Arctique et l'Antarctique.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_042",
+      "question": "Quel oiseau pond ses œufs dans le nid d'autres espèces ?",
+      "answers": [
+        {
+          "text": "Le coucou gris",
+          "correct": true
+        },
+        {
+          "text": "Le moineau",
+          "correct": false
+        },
+        {
+          "text": "Le corbeau freux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le poussin éclos pousse les œufs de ses hôtes hors du nid. Les parents adoptifs l'élèvent sans se douter de la supercherie.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_043",
+      "question": "Quel oiseau peut voler sur place et même en marche arrière ?",
+      "answers": [
+        {
+          "text": "Le martin-pêcheur",
+          "correct": false
+        },
+        {
+          "text": "Le colibri",
+          "correct": true
+        },
+        {
+          "text": "L'hirondelle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses ailes battent plusieurs dizaines de fois par seconde. On en trouve aussi aux Antilles françaises, où ils butinent les fleurs d'hibiscus.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_044",
+      "question": "Quel groupe d'oiseaux peut tourner la tête sur environ 270 degrés ?",
+      "answers": [
+        {
+          "text": "Les perroquets",
+          "correct": false
+        },
+        {
+          "text": "Les pigeons",
+          "correct": false
+        },
+        {
+          "text": "Les rapaces nocturnes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les chouettes et hiboux ont quatorze vertèbres cervicales, deux fois plus que nous. Leurs yeux sont fixes dans l'orbite, d'où ce besoin de tourner la tête.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_045",
+      "question": "Quel oiseau gris du Gabon est célèbre pour imiter la voix humaine ?",
+      "answers": [
+        {
+          "text": "Le perroquet jaco",
+          "correct": true
+        },
+        {
+          "text": "Le canari",
+          "correct": false
+        },
+        {
+          "text": "Le pic vert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vivant dans les forêts d'Afrique de l'Ouest et du Centre, il est très recherché et gravement menacé par le commerce illégal.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_046",
+      "question": "Quel oiseau marin, plonge en piqué et niche en colonie sur les Sept-Îles, en Bretagne ?",
+      "answers": [
+        {
+          "text": "Le macareux moine",
+          "correct": false
+        },
+        {
+          "text": "Le fou de Bassan",
+          "correct": true
+        },
+        {
+          "text": "Le cormoran huppé",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est la seule colonie de France. Il plonge en piqué dans la mer, ailes repliées, pour attraper des maquereaux.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_047",
+      "question": "Quel oiseau, qui se nourrit d'os, les lâche d'en haut sur les rochers pour les briser ?",
+      "answers": [
+        {
+          "text": "Le vautour fauve",
+          "correct": false
+        },
+        {
+          "text": "L'aigle royal",
+          "correct": false
+        },
+        {
+          "text": "Le gypaète barbu",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Disparu des Alpes au début du XXe siècle, il y a été réintroduit à partir des années 1980. Les os représentent l'essentiel de son régime.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_048",
+      "question": "Pourquoi les flamants roses de Camargue sont-ils roses ?",
+      "answers": [
+        {
+          "text": "À cause des pigments de leur nourriture",
+          "correct": true
+        },
+        {
+          "text": "C'est leur couleur de naissance",
+          "correct": false
+        },
+        {
+          "text": "À cause du soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les poussins sont gris. La couleur vient des pigments de petites crevettes et d'algues que l'oiseau filtre dans l'eau.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_049",
+      "question": "Quel oiseau migrateur, voyageant en formation en V, traverse la France chaque automne ?",
+      "answers": [
+        {
+          "text": "Le pélican",
+          "correct": false
+        },
+        {
+          "text": "La grue cendrée",
+          "correct": true
+        },
+        {
+          "text": "Le héron cendré",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des milliers de grues font escale au lac du Der, en Champagne, avant de rejoindre l'Espagne ou l'Afrique du Nord.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_050",
+      "question": "Quel grand oiseau blanc du Grand Nord est l'emblème aviaire du Québec ?",
+      "answers": [
+        {
+          "text": "Le geai bleu",
+          "correct": false
+        },
+        {
+          "text": "Le huard",
+          "correct": false
+        },
+        {
+          "text": "Le harfang des neiges",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Contrairement à la plupart des chouettes, il chasse de jour. Certains hivers, il descend jusque sur les champs du sud du Québec.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_051",
+      "question": "Quel oiseau plongeur au cri lugubre a donné son surnom à la pièce canadienne d'un dollar ?",
+      "answers": [
+        {
+          "text": "Le huard",
+          "correct": true
+        },
+        {
+          "text": "Le harfang",
+          "correct": false
+        },
+        {
+          "text": "Le cormoran",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'appelle « huard » au Canada français et « loon » en anglais, d'où le « loonie ». Son cri résonne sur les lacs du Québec.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_052",
+      "question": "Quel oiseau, emblème de la Nouvelle-Calédonie, ne vole pas et aboie plutôt qu'il ne chante ?",
+      "answers": [
+        {
+          "text": "Le kiwi",
+          "correct": false
+        },
+        {
+          "text": "Le cagou",
+          "correct": true
+        },
+        {
+          "text": "Le notou",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On ne le trouve que sur la Grande Terre. Il lève sa huppe quand il est excité et pousse un cri qui rappelle l'aboiement d'un chien.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_053",
+      "question": "Que sont les pelotes de réjection ?",
+      "answers": [
+        {
+          "text": "Des nids de martinets",
+          "correct": false
+        },
+        {
+          "text": "Des œufs de couleuvre",
+          "correct": false
+        },
+        {
+          "text": "Des boules d'os et de poils rejetées par les rapaces",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les rapaces nocturnes avalent leurs proies entières et recrachent ce qu'ils ne digèrent pas. Les naturalistes les ouvrent pour connaître leur régime.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_054",
+      "question": "Quel oiseau blanc est étroitement associé à l'Alsace ?",
+      "answers": [
+        {
+          "text": "La cigogne blanche",
+          "correct": true
+        },
+        {
+          "text": "Le héron garde-bœufs",
+          "correct": false
+        },
+        {
+          "text": "L'aigrette garzette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Presque disparue de la région dans les années 1970, elle a été sauvée par un programme d'élevage et de réintroduction.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_055",
+      "question": "Quel oiseau de montagne devient presque tout blanc en hiver ?",
+      "answers": [
+        {
+          "text": "Le tétras lyre",
+          "correct": false
+        },
+        {
+          "text": "Le lagopède alpin",
+          "correct": true
+        },
+        {
+          "text": "Le merle de roche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son plumage change trois fois dans l'année pour s'accorder à la roche, aux alpages puis à la neige. Il vit sur les crêtes des Alpes et des Pyrénées.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_056",
+      "question": "Quel est le plus grand reptile du monde ?",
+      "answers": [
+        {
+          "text": "Le crocodile du Nil",
+          "correct": false
+        },
+        {
+          "text": "Le dragon de Komodo",
+          "correct": false
+        },
+        {
+          "text": "Le crocodile marin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il vit des côtes de l'Inde au nord de l'Australie et traverse volontiers de larges bras de mer.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_057",
+      "question": "Comment s'appelle la transformation d'un têtard en grenouille ?",
+      "answers": [
+        {
+          "text": "La métamorphose",
+          "correct": true
+        },
+        {
+          "text": "La mue",
+          "correct": false
+        },
+        {
+          "text": "La mutation",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le têtard respire d'abord par des branchies, puis ses poumons et ses pattes apparaissent, tandis que sa queue disparaît.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_058",
+      "question": "À quoi sert surtout le changement de couleur du caméléon ?",
+      "answers": [
+        {
+          "text": "À se fondre dans chaque décor",
+          "correct": false
+        },
+        {
+          "text": "À communiquer et à réguler sa température",
+          "correct": true
+        },
+        {
+          "text": "À attraper ses proies",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le camouflage n'est pas le but principal. Sur l'île de Madagascar, les mâles s'affichent en couleurs vives pour impressionner leurs rivaux.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_059",
+      "question": "Quel serpent venimeux vit en France métropolitaine ?",
+      "answers": [
+        {
+          "text": "La couleuvre à collier",
+          "correct": false
+        },
+        {
+          "text": "L'orvet",
+          "correct": false
+        },
+        {
+          "text": "La vipère aspic",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les couleuvres sont inoffensives. La vipère a la pupille verticale et la tête triangulaire, mais fuit presque toujours l'humain.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_060",
+      "question": "Qu'est-ce que l'orvet, que l'on prend souvent pour un serpent ?",
+      "answers": [
+        {
+          "text": "Un lézard sans pattes",
+          "correct": true
+        },
+        {
+          "text": "Un amphibien",
+          "correct": false
+        },
+        {
+          "text": "Un ver",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a des paupières mobiles, ce que les serpents n'ont pas, et peut perdre sa queue en cas de danger.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_061",
+      "question": "Quelle est la plus grande tortue marine, qui pond sur les plages de Guyane ?",
+      "answers": [
+        {
+          "text": "La tortue verte",
+          "correct": false
+        },
+        {
+          "text": "La tortue luth",
+          "correct": true
+        },
+        {
+          "text": "La tortue imbriquée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa carapace est une peau coriace sans plaques. Elle se nourrit surtout de méduses, et parcourt des milliers de kilomètres entre ses lieux de ponte.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_062",
+      "question": "Sur quel atoll de l'océan Indien vit une immense population de tortues géantes ?",
+      "answers": [
+        {
+          "text": "Tromelin",
+          "correct": false
+        },
+        {
+          "text": "Clipperton",
+          "correct": false
+        },
+        {
+          "text": "Aldabra",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cet atoll des Seychelles, classé à l'UNESCO, abrite des dizaines de milliers de tortues. Ses habitantes broutent le gazon ras des îlots.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_063",
+      "question": "Pourquoi les grenouilles venimeuses de Guyane ont-elles des couleurs vives ?",
+      "answers": [
+        {
+          "text": "Pour avertir les prédateurs",
+          "correct": true
+        },
+        {
+          "text": "Pour se camoufler dans la forêt",
+          "correct": false
+        },
+        {
+          "text": "Pour résister au soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur peau sécrète des toxines. Les couleurs voyantes préviennent que ces proies ne sont pas à manger.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_064",
+      "question": "Quel amphibien mexicain peut régénérer des pattes entières ?",
+      "answers": [
+        {
+          "text": "Le crapaud accoucheur",
+          "correct": false
+        },
+        {
+          "text": "L'axolotl",
+          "correct": true
+        },
+        {
+          "text": "La grenouille rieuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il garde ses branchies externes toute sa vie. Les chercheurs l'étudient pour comprendre comment il réussit à refaire un membre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_065",
+      "question": "Qu'est-ce qui détermine le sexe des bébés tortues marines ?",
+      "answers": [
+        {
+          "text": "La taille de l'œuf",
+          "correct": false
+        },
+        {
+          "text": "La phase de la Lune",
+          "correct": false
+        },
+        {
+          "text": "La température du sable",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Plus le nid est chaud, plus les femelles sont nombreuses. Le réchauffement climatique menace donc l'équilibre des populations.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_066",
+      "question": "Quel lézard d'Amérique centrale peut courir à la surface de l'eau ?",
+      "answers": [
+        {
+          "text": "Le basilic",
+          "correct": true
+        },
+        {
+          "text": "L'iguane vert",
+          "correct": false
+        },
+        {
+          "text": "Le gecko",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le surnomme le lézard Jésus-Christ. Ses larges pattes arrière créent des poches d'air qui le soutiennent quelques secondes.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_067",
+      "question": "Pourquoi un serpent tire-t-il la langue ?",
+      "answers": [
+        {
+          "text": "Pour boire",
+          "correct": false
+        },
+        {
+          "text": "Pour capter des odeurs",
+          "correct": true
+        },
+        {
+          "text": "Pour intimider",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il ramène les particules à son organe de Jacobson, dans le palais. La langue fourchue lui indique même d'où vient la piste.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_068",
+      "question": "Comment marche le crabe ?",
+      "answers": [
+        {
+          "text": "À reculons",
+          "correct": false
+        },
+        {
+          "text": "Tout droit",
+          "correct": false
+        },
+        {
+          "text": "De côté",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les articulations de ses pattes ne se plient que dans une direction. Aller de côté est donc pour lui le plus pratique.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_069",
+      "question": "Quel est le plus grand animal de la planète ?",
+      "answers": [
+        {
+          "text": "La baleine bleue",
+          "correct": true
+        },
+        {
+          "text": "Le requin-baleine",
+          "correct": false
+        },
+        {
+          "text": "L'éléphant d'Afrique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se nourrit presque uniquement de krill, de minuscules crevettes. Elle en avale plusieurs tonnes par jour en saison.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_070",
+      "question": "Quel est le plus grand poisson du monde ?",
+      "answers": [
+        {
+          "text": "Le grand requin blanc",
+          "correct": false
+        },
+        {
+          "text": "Le requin-baleine",
+          "correct": true
+        },
+        {
+          "text": "L'espadon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il filtre le plancton et ne représente aucun danger pour l'humain. Il fréquente les eaux tièdes du monde entier.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_071",
+      "question": "Combien de bras possède une pieuvre ?",
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        },
+        {
+          "text": "Huit",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les calmars et les seiches en ont dix, dont deux tentacules spécialisés. La pieuvre n'a que ses huit bras.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_072",
+      "question": "Chez l'hippocampe, qui porte les œufs ?",
+      "answers": [
+        {
+          "text": "Le mâle",
+          "correct": true
+        },
+        {
+          "text": "La femelle",
+          "correct": false
+        },
+        {
+          "text": "Aucun, ils flottent librement",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La femelle dépose ses œufs dans la poche du mâle. C'est lui qui les garde et qui donne naissance aux petits.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_073",
+      "question": "Avec quel animal vit le poisson-clown en association ?",
+      "answers": [
+        {
+          "text": "Le corail",
+          "correct": false
+        },
+        {
+          "text": "L'anémone de mer",
+          "correct": true
+        },
+        {
+          "text": "L'étoile de mer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'abrite parmi les tentacules urticants sans être piqué, protégé par son mucus. L'anémone profite de ses restes.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_074",
+      "question": "Quel territoire français d'outre-mer possède un lagon classé à l'UNESCO en 2008 pour sa biodiversité ?",
+      "answers": [
+        {
+          "text": "La Polynésie française",
+          "correct": false
+        },
+        {
+          "text": "La Réunion",
+          "correct": false
+        },
+        {
+          "text": "La Nouvelle-Calédonie",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est l'un des plus vastes lagons du monde, avec des récifs variés, des mangroves et d'importantes populations de dugongs.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_075",
+      "question": "Par quel organe une baleine respire-t-elle ?",
+      "answers": [
+        {
+          "text": "Par l'évent",
+          "correct": true
+        },
+        {
+          "text": "Par les branchies",
+          "correct": false
+        },
+        {
+          "text": "Par la bouche",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'évent se trouve sur le dessus de la tête. Le « souffle » visible est de la vapeur d'eau condensée et de l'eau projetée.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_076",
+      "question": "Où se reproduisent les anguilles européennes ?",
+      "answers": [
+        {
+          "text": "En Méditerranée",
+          "correct": false
+        },
+        {
+          "text": "Dans la mer des Sargasses",
+          "correct": true
+        },
+        {
+          "text": "Dans la Loire",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les larves traversent l'Atlantique pendant des mois. On pêche les jeunes civelles à l'embouchure de la Loire ou de la Gironde.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_077",
+      "question": "Quel poisson remonte les rivières pour pondre là où il est né ?",
+      "answers": [
+        {
+          "text": "Le brochet",
+          "correct": false
+        },
+        {
+          "text": "Le thon rouge",
+          "correct": false
+        },
+        {
+          "text": "Le saumon atlantique",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vit en mer mais retrouve sa rivière natale, guidé par l'odeur. Cet effort épuise une grande partie des reproducteurs.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_078",
+      "question": "Quel petit cétacé blanc vit dans l'estuaire du Saint-Laurent, isolé depuis la dernière glaciation ?",
+      "answers": [
+        {
+          "text": "Le béluga",
+          "correct": true
+        },
+        {
+          "text": "Le narval",
+          "correct": false
+        },
+        {
+          "text": "Le rorqual commun",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On peut l'observer depuis Tadoussac. Cette population, séparée des autres, est aujourd'hui fragile.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_079",
+      "question": "Comment une perle se forme-t-elle ?",
+      "answers": [
+        {
+          "text": "À partir d'un œuf non éclos",
+          "correct": false
+        },
+        {
+          "text": "Autour d'un corps étranger enrobé de nacre",
+          "correct": true
+        },
+        {
+          "text": "Par cristallisation du sel marin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'huître isole le grain de sable ou l'intrus avec des couches de nacre. Les perles noires de Tahiti viennent d'huîtres élevées dans les lagons de Polynésie.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_080",
+      "question": "Que peut faire une étoile de mer qui perd un bras ?",
+      "answers": [
+        {
+          "text": "Rien, il est perdu",
+          "correct": false
+        },
+        {
+          "text": "S'en servir comme appât",
+          "correct": false
+        },
+        {
+          "text": "Le régénérer",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Certaines espèces repoussent même un individu entier à partir d'un seul bras, à condition qu'il reste un morceau du centre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_081",
+      "question": "Comment s'appellent les grandes algues brunes qui forment des forêts sous-marines le long de la Bretagne ?",
+      "answers": [
+        {
+          "text": "Les laminaires",
+          "correct": true
+        },
+        {
+          "text": "Les posidonies",
+          "correct": false
+        },
+        {
+          "text": "Les zostères",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On les récolte pour l'industrie. Les posidonies et zostères, elles, sont de vraies plantes à fleurs et non des algues.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_082",
+      "question": "Quelle plante marine forme de vastes herbiers en Méditerranée ?",
+      "answers": [
+        {
+          "text": "La laminaire",
+          "correct": false
+        },
+        {
+          "text": "La posidonie",
+          "correct": true
+        },
+        {
+          "text": "Le varech",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est une plante à fleurs, protégée, qui fixe les fonds et freine l'érosion des plages. Ses feuilles mortes forment des banquettes sur le sable.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_083",
+      "question": "Pourquoi le sang de la pieuvre est-il bleu ?",
+      "answers": [
+        {
+          "text": "À cause du fer",
+          "correct": false
+        },
+        {
+          "text": "À cause d'un colorant alimentaire",
+          "correct": false
+        },
+        {
+          "text": "À cause du cuivre qu'il contient",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle transporte l'oxygène grâce à l'hémocyanine, à base de cuivre. Elle fonctionne bien dans l'eau froide et pauvre en oxygène.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_084",
+      "question": "Quel poisson plat naît avec un œil de chaque côté, avant qu'un œil ne migre ?",
+      "answers": [
+        {
+          "text": "La sole",
+          "correct": true
+        },
+        {
+          "text": "La raie",
+          "correct": false
+        },
+        {
+          "text": "Le maquereau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Au cours de la métamorphose, l'animal se couche sur un flanc et l'œil du dessous passe de l'autre côté de la tête.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_085",
+      "question": "Quel poisson réputé disparu a été retrouvé vivant en 1938 au large de l'Afrique du Sud, puis aux Comores ?",
+      "answers": [
+        {
+          "text": "Le dipneuste",
+          "correct": false
+        },
+        {
+          "text": "Le cœlacanthe",
+          "correct": true
+        },
+        {
+          "text": "L'esturgeon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce « fossile vivant » ressemble à des espèces connues seulement par des fossiles de plus de soixante millions d'années.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_086",
+      "question": "Combien de pattes a un insecte adulte ?",
+      "answers": [
+        {
+          "text": "Huit",
+          "correct": false
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les araignées en ont huit, ce ne sont donc pas des insectes. Les insectes ont aussi trois parties du corps : tête, thorax, abdomen.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_087",
+      "question": "Combien de pattes a une araignée ?",
+      "answers": [
+        {
+          "text": "Huit",
+          "correct": true
+        },
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les araignées sont des arachnides. Elles ont deux parties du corps et n'ont jamais d'antennes.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_088",
+      "question": "Comment s'appelle la larve du papillon ?",
+      "answers": [
+        {
+          "text": "L'asticot",
+          "correct": false
+        },
+        {
+          "text": "La chenille",
+          "correct": true
+        },
+        {
+          "text": "Le ver blanc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Après plusieurs mues, elle forme une chrysalide, dans laquelle son corps se réorganise complètement.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_089",
+      "question": "Quel animal produit la soie utilisée pour le tissu ?",
+      "answers": [
+        {
+          "text": "La chenille processionnaire",
+          "correct": false
+        },
+        {
+          "text": "L'araignée-loup",
+          "correct": false
+        },
+        {
+          "text": "Le ver à soie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce papillon de nuit file un cocon d'un seul fil pouvant mesurer plus d'un kilomètre. Lyon a longtemps été la capitale de la soie.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_090",
+      "question": "Comment les abeilles indiquent-elles où se trouve une source de nourriture ?",
+      "answers": [
+        {
+          "text": "Par une danse",
+          "correct": true
+        },
+        {
+          "text": "Par un chant",
+          "correct": false
+        },
+        {
+          "text": "Par des cris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La direction de la danse indique celle du soleil, et sa durée la distance. Cette découverte a valu un prix Nobel à Karl von Frisch.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_091",
+      "question": "Quel papillon orange et noir voyage entre le Québec et le Mexique ?",
+      "answers": [
+        {
+          "text": "Le machaon",
+          "correct": false
+        },
+        {
+          "text": "Le monarque",
+          "correct": true
+        },
+        {
+          "text": "Le vulcain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Aucun individu ne fait l'aller-retour : le voyage s'étale sur plusieurs générations, mais la dernière revient toujours au même endroit.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_092",
+      "question": "Combien de reines vivent normalement dans une ruche ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Plusieurs dizaines",
+          "correct": false
+        },
+        {
+          "text": "Une seule",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle pond des milliers d'œufs par jour au printemps. Les ouvrières sont toutes ses filles.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_093",
+      "question": "Quelle fourmi d'Amérique du Sud cultive un champignon dans son nid ?",
+      "answers": [
+        {
+          "text": "La fourmi coupeuse de feuilles",
+          "correct": true
+        },
+        {
+          "text": "La fourmi charpentière",
+          "correct": false
+        },
+        {
+          "text": "La fourmi rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle ne mange pas les feuilles qu'elle transporte, mais s'en sert pour nourrir un champignon qu'elle élève. On la rencontre en Guyane.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_094",
+      "question": "Quel est l'un des plus grands coléoptères d'Europe ?",
+      "answers": [
+        {
+          "text": "Le hanneton commun",
+          "correct": false
+        },
+        {
+          "text": "Le lucane cerf-volant",
+          "correct": true
+        },
+        {
+          "text": "Le capricorne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les mandibules du mâle ressemblent à des bois de cerf. La larve vit plusieurs années dans le bois mort.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_095",
+      "question": "À quel groupe d'animaux appartient le scorpion ?",
+      "answers": [
+        {
+          "text": "Aux insectes",
+          "correct": false
+        },
+        {
+          "text": "Aux crustacés",
+          "correct": false
+        },
+        {
+          "text": "Aux arachnides",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est parent des araignées et des tiques. Son venin lui sert surtout à capturer ses proies.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_096",
+      "question": "Au bout de combien d'années certaines cigales d'Amérique du Nord sortent-elles de terre en masse ?",
+      "answers": [
+        {
+          "text": "Treize ou dix-sept ans",
+          "correct": true
+        },
+        {
+          "text": "Trois ou cinq ans",
+          "correct": false
+        },
+        {
+          "text": "Vingt-cinq ou trente ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ces cycles de nombres premiers compliqueraient la vie de leurs prédateurs, selon une hypothèse courante.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_097",
+      "question": "Que signifie « diptère », nom de l'ordre des mouches et des moustiques ?",
+      "answers": [
+        {
+          "text": "Deux pattes",
+          "correct": false
+        },
+        {
+          "text": "Deux ailes",
+          "correct": true
+        },
+        {
+          "text": "Deux yeux",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur deuxième paire d'ailes s'est transformée en minuscules balanciers, qui stabilisent leur vol.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_098",
+      "question": "Quel insecte s'oriente grâce à la Voie lactée pour rouler sa boule ?",
+      "answers": [
+        {
+          "text": "La luciole",
+          "correct": false
+        },
+        {
+          "text": "Le grillon",
+          "correct": false
+        },
+        {
+          "text": "Le bousier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Des chercheurs ont montré qu'il garde son cap en repérant la bande lumineuse de la Voie lactée. Sans elle, il tourne en rond.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_099",
+      "question": "Quel insecte venu d'Asie, repéré en France au début des années 2000, attaque les abeilles ?",
+      "answers": [
+        {
+          "text": "Le frelon asiatique",
+          "correct": true
+        },
+        {
+          "text": "Le frelon européen",
+          "correct": false
+        },
+        {
+          "text": "Le bourdon terrestre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il serait arrivé dans un chargement de poteries chinoises. Il se nourrit surtout d'insectes et capture des abeilles devant leurs ruches.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_100",
+      "question": "Qu'est-ce que la pollinisation ?",
+      "answers": [
+        {
+          "text": "L'absorption de l'eau par les racines",
+          "correct": false
+        },
+        {
+          "text": "Le transport du pollen d'une fleur à l'autre",
+          "correct": true
+        },
+        {
+          "text": "La chute des graines",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est assurée par les insectes, le vent ou parfois des oiseaux ou des chauves-souris. Sans elle, la plupart des fruits ne se formeraient pas.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_101",
+      "question": "Que fait le ver de terre dans le sol ?",
+      "answers": [
+        {
+          "text": "Il dévore les racines",
+          "correct": false
+        },
+        {
+          "text": "Il le rend stérile",
+          "correct": false
+        },
+        {
+          "text": "Il l'aère et le fertilise",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En creusant ses galeries, il fait circuler l'eau et l'air. Ses déjections enrichissent la terre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_102",
+      "question": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+      "answers": [
+        {
+          "text": "Le dioxyde de carbone",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène",
+          "correct": false
+        },
+        {
+          "text": "L'azote",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Grâce à la lumière, elles en tirent des sucres et rejettent de l'oxygène.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_103",
+      "question": "Quel pigment donne leur couleur verte aux feuilles ?",
+      "answers": [
+        {
+          "text": "La mélanine",
+          "correct": false
+        },
+        {
+          "text": "La chlorophylle",
+          "correct": true
+        },
+        {
+          "text": "L'hémoglobine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est elle qui capte la lumière du soleil pour la photosynthèse.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_104",
+      "question": "Que se passe-t-il à l'automne dans les feuilles des arbres caducs ?",
+      "answers": [
+        {
+          "text": "Elles gèlent de l'intérieur",
+          "correct": false
+        },
+        {
+          "text": "Elles absorbent plus d'eau",
+          "correct": false
+        },
+        {
+          "text": "La chlorophylle disparaît et révèle d'autres pigments",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les jaunes et les oranges étaient déjà là, cachés par le vert. Le rouge, lui, est fabriqué à l'automne, ce qui donne leurs couleurs aux forêts du Québec.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_105",
+      "question": "Quel arbre produit le sirop d'érable ?",
+      "answers": [
+        {
+          "text": "L'érable à sucre",
+          "correct": true
+        },
+        {
+          "text": "Le bouleau",
+          "correct": false
+        },
+        {
+          "text": "Le chêne rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On récolte la sève au printemps. Il en faut environ quarante litres pour obtenir un litre de sirop.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_106",
+      "question": "Quelle plante carnivore referme ses feuilles sur les insectes ?",
+      "answers": [
+        {
+          "text": "Le nénuphar",
+          "correct": false
+        },
+        {
+          "text": "La dionée attrape-mouche",
+          "correct": true
+        },
+        {
+          "text": "Le lierre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle ne se referme que si un insecte touche deux fois ses poils sensibles en peu de temps. Elle n'est originaire que de quelques côtes américaines.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_107",
+      "question": "Quel arbre, qui stocke de l'eau dans un tronc énorme, symbolise la savane africaine ?",
+      "answers": [
+        {
+          "text": "Le palmier",
+          "correct": false
+        },
+        {
+          "text": "Le teck",
+          "correct": false
+        },
+        {
+          "text": "Le baobab",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il existe huit espèces de baobabs : six à Madagascar, une en Afrique continentale et une en Australie.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_108",
+      "question": "Quel conifère perd ses aiguilles en hiver ?",
+      "answers": [
+        {
+          "text": "Le mélèze",
+          "correct": true
+        },
+        {
+          "text": "Le sapin",
+          "correct": false
+        },
+        {
+          "text": "L'épicéa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mélèze se couvre d'or en automne dans les Alpes. C'est l'un des rares conifères à perdre toutes ses aiguilles chaque année.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_109",
+      "question": "Comment appelle-t-on les arbres qui perdent leurs feuilles chaque année ?",
+      "answers": [
+        {
+          "text": "Des arbres persistants",
+          "correct": false
+        },
+        {
+          "text": "Des arbres caducs",
+          "correct": true
+        },
+        {
+          "text": "Des résineux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le chêne ou le hêtre sont caducs. Le houx ou le lierre gardent leur feuillage en hiver.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_110",
+      "question": "Quel champignon est responsable de la plupart des intoxications mortelles en Europe ?",
+      "answers": [
+        {
+          "text": "Le cèpe de Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "L'amanite tue-mouches",
+          "correct": false
+        },
+        {
+          "text": "L'amanite phalloïde",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle ressemble à des espèces comestibles, et la cuisson ne détruit pas son poison.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_111",
+      "question": "Comment s'appelle l'association entre les champignons et les racines des arbres ?",
+      "answers": [
+        {
+          "text": "La mycorhize",
+          "correct": true
+        },
+        {
+          "text": "Le lichen",
+          "correct": false
+        },
+        {
+          "text": "La nodulation",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le champignon apporte de l'eau et des minéraux, l'arbre lui donne des sucres. Elle relie de nombreux arbres sous terre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_112",
+      "question": "À quelle famille de plantes appartient la vanille, cultivée à Madagascar et à La Réunion ?",
+      "answers": [
+        {
+          "text": "Aux palmiers",
+          "correct": false
+        },
+        {
+          "text": "Aux orchidées",
+          "correct": true
+        },
+        {
+          "text": "Aux légumineuses",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 1841, un jeune esclave de La Réunion, Edmond Albius, a trouvé comment la féconder à la main, ce qui permit sa culture hors du Mexique.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_113",
+      "question": "Quelle fleur blanche et laineuse pousse en haute montagne et est protégée ?",
+      "answers": [
+        {
+          "text": "La gentiane",
+          "correct": false
+        },
+        {
+          "text": "Le crocus",
+          "correct": false
+        },
+        {
+          "text": "L'edelweiss",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa pilosité la protège du froid et du soleil à haute altitude.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_114",
+      "question": "Quel arbre européen, toxique, peut dépasser mille ans ?",
+      "answers": [
+        {
+          "text": "L'if",
+          "correct": true
+        },
+        {
+          "text": "Le hêtre",
+          "correct": false
+        },
+        {
+          "text": "Le bouleau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Certains ifs des cimetières normands ont plus de mille ans. Presque toutes ses parties contiennent des substances toxiques, sauf la chair rouge de l'arille.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_115",
+      "question": "Quelle plante de Sumatra porte la plus grande fleur isolée du monde ?",
+      "answers": [
+        {
+          "text": "Le lotus",
+          "correct": false
+        },
+        {
+          "text": "La rafflésie",
+          "correct": true
+        },
+        {
+          "text": "Le tournesol géant",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle dépasse un mètre de large et dégage une odeur de viande en décomposition, qui attire les mouches pollinisatrices.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_116",
+      "question": "À quelle famille appartient le bambou ?",
+      "answers": [
+        {
+          "text": "Les palmiers",
+          "correct": false
+        },
+        {
+          "text": "Les arbres",
+          "correct": false
+        },
+        {
+          "text": "Les graminées",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est une très grande herbe. Certaines espèces poussent de plusieurs dizaines de centimètres par jour.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_117",
+      "question": "Quelle plante a donné la quinine contre le paludisme ?",
+      "answers": [
+        {
+          "text": "Le quinquina",
+          "correct": true
+        },
+        {
+          "text": "Le caféier",
+          "correct": false
+        },
+        {
+          "text": "Le théier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deux pharmaciens français, Pelletier et Caventou, l'ont isolée en 1820.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_118",
+      "question": "Quel arbre produit la noix de coco ?",
+      "answers": [
+        {
+          "text": "Le bananier",
+          "correct": false
+        },
+        {
+          "text": "Le cocotier",
+          "correct": true
+        },
+        {
+          "text": "Le manguier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La noix flotte et peut dériver sur les océans, ce qui explique que le cocotier colonise les rivages tropicaux.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_119",
+      "question": "Qu'est-ce qu'un bananier, d'un point de vue botanique ?",
+      "answers": [
+        {
+          "text": "Un palmier",
+          "correct": false
+        },
+        {
+          "text": "Un arbre",
+          "correct": false
+        },
+        {
+          "text": "Une immense herbe",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son « tronc » est un faux tronc, formé de gaines de feuilles enroulées. On le cultive en grand en Martinique et en Guadeloupe.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_120",
+      "question": "À quelle famille appartient l'ananas ?",
+      "answers": [
+        {
+          "text": "Aux broméliacées",
+          "correct": true
+        },
+        {
+          "text": "Aux palmiers",
+          "correct": false
+        },
+        {
+          "text": "Aux orchidées",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'ananas est un fruit composé, formé par la fusion de nombreux petits fruits. On le cultive à La Réunion et en Martinique.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_121",
+      "question": "Quel arbre de la savane ouest-africaine donne un beurre très utilisé en cosmétique ?",
+      "answers": [
+        {
+          "text": "Le palmier à huile",
+          "correct": false
+        },
+        {
+          "text": "Le karité",
+          "correct": true
+        },
+        {
+          "text": "Le baobab",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il met plus d'une dizaine d'années à porter ses premiers fruits. Les femmes de nombreux pays d'Afrique de l'Ouest en tirent leur beurre.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_122",
+      "question": "Quelle plante pousse sur les branches des arbres et porte des baies blanches ?",
+      "answers": [
+        {
+          "text": "Le lierre",
+          "correct": false
+        },
+        {
+          "text": "Le houx",
+          "correct": false
+        },
+        {
+          "text": "Le gui",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est une plante hémiparasite qui puise l'eau et les sels minéraux dans l'arbre. Les grives propagent ses graines.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_123",
+      "question": "Quel arbre domine la forêt des Landes, plantée en grande partie au XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Le pin maritime",
+          "correct": true
+        },
+        {
+          "text": "Le chêne vert",
+          "correct": false
+        },
+        {
+          "text": "Le hêtre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'a planté pour fixer les dunes et assainir les marais. Il fournit aussi la résine.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_124",
+      "question": "Quelle est la plus vaste forêt tropicale du monde ?",
+      "answers": [
+        {
+          "text": "Le bassin du Congo",
+          "correct": false
+        },
+        {
+          "text": "L'Amazonie",
+          "correct": true
+        },
+        {
+          "text": "Bornéo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Guyane française en couvre un petit coin et reste presque entièrement boisée.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_125",
+      "question": "Dans quel bassin fluvial d'Afrique centrale trouve-t-on la deuxième plus grande forêt tropicale du monde ?",
+      "answers": [
+        {
+          "text": "Le Niger",
+          "correct": false
+        },
+        {
+          "text": "Le Zambèze",
+          "correct": false
+        },
+        {
+          "text": "Le Congo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle abrite des gorilles, des okapis et des éléphants de forêt, entre autres, sur plusieurs pays dont la RDC et le Gabon.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_126",
+      "question": "Quel est le plus vaste désert chaud du monde ?",
+      "answers": [
+        {
+          "text": "Le Sahara",
+          "correct": true
+        },
+        {
+          "text": "Le Gobi",
+          "correct": false
+        },
+        {
+          "text": "Le Kalahari",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'étend sur plusieurs pays où l'on parle français, du Maroc au Tchad. Une grande partie n'est pas faite de dunes, mais de roche ou de cailloux.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_127",
+      "question": "Qu'est-ce qu'une mangrove ?",
+      "answers": [
+        {
+          "text": "Une prairie tropicale",
+          "correct": false
+        },
+        {
+          "text": "Une forêt d'arbres qui poussent les pieds dans l'eau salée",
+          "correct": true
+        },
+        {
+          "text": "Un récif de corail",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On en trouve en Guadeloupe, en Guyane et à Mayotte. Elle protège les côtes et sert de nurserie à de nombreux poissons.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_128",
+      "question": "Quel lac, le plus profond du monde, se trouve en Sibérie ?",
+      "answers": [
+        {
+          "text": "Le Tanganyika",
+          "correct": false
+        },
+        {
+          "text": "Le Léman",
+          "correct": false
+        },
+        {
+          "text": "Le Baïkal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il contient environ un cinquième de l'eau douce de surface liquide de la planète. Le Tanganyika, en Afrique, vient juste derrière.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_129",
+      "question": "Quel est le plus vaste parc national de France ?",
+      "answers": [
+        {
+          "text": "Le Parc amazonien de Guyane",
+          "correct": true
+        },
+        {
+          "text": "La Vanoise",
+          "correct": false
+        },
+        {
+          "text": "Les Écrins",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il protège une immense forêt tropicale, où vivent aussi des communautés amérindiennes.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_130",
+      "question": "Quel est le plus ancien parc national de France, créé en 1963 dans les Alpes ?",
+      "answers": [
+        {
+          "text": "Les Écrins",
+          "correct": false
+        },
+        {
+          "text": "La Vanoise",
+          "correct": true
+        },
+        {
+          "text": "Le Mercantour",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a contribué à sauver le bouquetin. Il touche le parc italien du Grand Paradis, qui forme avec lui un grand espace protégé.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_131",
+      "question": "Quelle zone humide du sud de la France abrite des flamants roses et des chevaux blancs ?",
+      "answers": [
+        {
+          "text": "La Brenne",
+          "correct": false
+        },
+        {
+          "text": "La Dombes",
+          "correct": false
+        },
+        {
+          "text": "La Camargue",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est le delta du Rhône, un mélange d'étangs, de sansouïres et de marais, au carrefour de nombreux oiseaux migrateurs.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_132",
+      "question": "Quelle force provoque surtout les marées ?",
+      "answers": [
+        {
+          "text": "L'attraction de la Lune",
+          "correct": true
+        },
+        {
+          "text": "Le vent",
+          "correct": false
+        },
+        {
+          "text": "Les courants chauds",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Soleil joue aussi un rôle. Le Mont-Saint-Michel connaît parmi les plus grandes marées d'Europe.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_133",
+      "question": "Quelle est l'origine des aurores boréales ?",
+      "answers": [
+        {
+          "text": "Le reflet de la banquise",
+          "correct": false
+        },
+        {
+          "text": "Des particules du Soleil qui frappent la haute atmosphère",
+          "correct": true
+        },
+        {
+          "text": "Des orages polaires",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On les voit surtout près des pôles, y compris dans le nord du Québec, quand le Soleil est actif.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_134",
+      "question": "Quelle couche de l'atmosphère nous protège d'une partie des UV du Soleil ?",
+      "answers": [
+        {
+          "text": "La couche d'argon",
+          "correct": false
+        },
+        {
+          "text": "La couche d'hélium",
+          "correct": false
+        },
+        {
+          "text": "La couche d'ozone",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se trouve dans la stratosphère. Elle s'est amincie à cause de certains gaz industriels avant d'être protégée par un traité mondial.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_135",
+      "question": "Quel volcan de l'île de La Réunion entre régulièrement en éruption ?",
+      "answers": [
+        {
+          "text": "Le piton de la Fournaise",
+          "correct": true
+        },
+        {
+          "text": "La Soufrière",
+          "correct": false
+        },
+        {
+          "text": "La montagne Pelée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est l'un des volcans les plus actifs du monde, au contraire de ses voisins de l'océan Indien. La Soufrière et la Pelée sont aux Antilles.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_136",
+      "question": "Quel volcan a détruit la ville de Saint-Pierre, en Martinique, en 1902 ?",
+      "answers": [
+        {
+          "text": "La Soufrière",
+          "correct": false
+        },
+        {
+          "text": "La montagne Pelée",
+          "correct": true
+        },
+        {
+          "text": "Le Vésuve",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une nuée ardente a rasé la ville en quelques minutes. Il y eut seulement quelques survivants.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_137",
+      "question": "Qu'est-ce qu'une espèce endémique ?",
+      "answers": [
+        {
+          "text": "Une espèce rare",
+          "correct": false
+        },
+        {
+          "text": "Une espèce disparue",
+          "correct": false
+        },
+        {
+          "text": "Une espèce que l'on ne trouve que dans une région donnée",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Madagascar et la Nouvelle-Calédonie en abritent un grand nombre, à cause de leur isolement.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_138",
+      "question": "Qu'appelle-t-on une espèce invasive ?",
+      "answers": [
+        {
+          "text": "Une espèce introduite qui prolifère aux dépens des espèces locales",
+          "correct": true
+        },
+        {
+          "text": "Une espèce venimeuse",
+          "correct": false
+        },
+        {
+          "text": "Une espèce migratrice",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle arrive souvent par l'activité humaine. Sans prédateur naturel, elle peut bouleverser tout un milieu.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_139",
+      "question": "Pourquoi y a-t-il des saisons ?",
+      "answers": [
+        {
+          "text": "À cause de la distance au Soleil",
+          "correct": false
+        },
+        {
+          "text": "À cause de l'inclinaison de l'axe de la Terre",
+          "correct": true
+        },
+        {
+          "text": "À cause de la Lune",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Terre est même un peu plus proche du Soleil en janvier, en plein hiver dans l'hémisphère nord.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_140",
+      "question": "Quel vent froid et sec souffle dans la vallée du Rhône ?",
+      "answers": [
+        {
+          "text": "La tramontane",
+          "correct": false
+        },
+        {
+          "text": "Le foehn",
+          "correct": false
+        },
+        {
+          "text": "Le mistral",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il peut atteindre plus de cent kilomètres par heure en rafales. Les arbres de Provence en gardent une inclinaison.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_141",
+      "question": "Quel vent chaud et sec descend des Alpes ?",
+      "answers": [
+        {
+          "text": "Le foehn",
+          "correct": true
+        },
+        {
+          "text": "Le sirocco",
+          "correct": false
+        },
+        {
+          "text": "La bise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il fait grimper la température et fait fondre la neige. La bise, elle, est un vent froid de Suisse.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_142",
+      "question": "Comment estimer la distance d'un orage ?",
+      "answers": [
+        {
+          "text": "Avec la couleur de l'éclair",
+          "correct": false
+        },
+        {
+          "text": "En comptant les secondes entre l'éclair et le tonnerre",
+          "correct": true
+        },
+        {
+          "text": "En observant le vent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois secondes équivalent à environ un kilomètre, car le son avance bien moins vite que la lumière.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_143",
+      "question": "Dans quel sens tournent les cyclones de l'hémisphère sud, comme ceux qui touchent La Réunion ?",
+      "answers": [
+        {
+          "text": "Dans le sens inverse",
+          "correct": false
+        },
+        {
+          "text": "Ils ne tournent pas",
+          "correct": false
+        },
+        {
+          "text": "Dans le sens des aiguilles d'une montre",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans l'hémisphère nord, c'est l'inverse. La rotation de la Terre dévie les vents.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_144",
+      "question": "Quel vent sec et poussiéreux souffle du Sahara vers l'Afrique de l'Ouest en hiver ?",
+      "answers": [
+        {
+          "text": "L'harmattan",
+          "correct": true
+        },
+        {
+          "text": "La mousson",
+          "correct": false
+        },
+        {
+          "text": "Le sirocco",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il charge l'air de poussière, assèche la peau et baisse la visibilité.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_145",
+      "question": "Quel instrument mesure la pression atmosphérique ?",
+      "answers": [
+        {
+          "text": "L'hygromètre",
+          "correct": false
+        },
+        {
+          "text": "Le baromètre",
+          "correct": true
+        },
+        {
+          "text": "L'anémomètre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En 1648, Blaise Pascal a fait mesurer la pression au sommet du puy de Dôme pour montrer qu'elle diminue avec l'altitude.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_146",
+      "question": "Comment se forme la grêle ?",
+      "answers": [
+        {
+          "text": "De la neige qui fond puis regèle",
+          "correct": false
+        },
+        {
+          "text": "Par condensation sur le sol",
+          "correct": false
+        },
+        {
+          "text": "Des gouttes montent et descendent dans le nuage, se couvrant de glace",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un grêlon coupé en deux montre des couches, comme un oignon. Elles correspondent à autant de voyages dans le nuage d'orage.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_147",
+      "question": "Pourquoi le ciel est-il bleu ?",
+      "answers": [
+        {
+          "text": "L'atmosphère diffuse surtout la lumière bleue",
+          "correct": true
+        },
+        {
+          "text": "Il reflète la mer",
+          "correct": false
+        },
+        {
+          "text": "À cause de la couche d'ozone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les courtes longueurs d'onde se dispersent plus que les autres. Au coucher du soleil, la lumière traverse plus d'air et le ciel rougit.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_148",
+      "question": "Quel phénomène météo a plongé dans le noir une grande partie du Québec en janvier 1998 ?",
+      "answers": [
+        {
+          "text": "Un ouragan",
+          "correct": false
+        },
+        {
+          "text": "Une tempête de verglas",
+          "correct": true
+        },
+        {
+          "text": "Une tornade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des pylônes entiers se sont effondrés sous le poids de la glace. Des millions de personnes sont restées privées d'électricité en plein hiver.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_149",
+      "question": "Qu'est-ce qu'El Niño ?",
+      "answers": [
+        {
+          "text": "Un cyclone du Pacifique",
+          "correct": false
+        },
+        {
+          "text": "Un vent froid des Andes",
+          "correct": false
+        },
+        {
+          "text": "Un réchauffement des eaux du Pacifique tropical",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce phénomène revient tous les deux à sept ans et perturbe la météo dans une grande partie du monde.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_150",
+      "question": "Quel naturaliste français du XVIIIe siècle a écrit une monumentale « Histoire naturelle » ?",
+      "answers": [
+        {
+          "text": "Buffon",
+          "correct": true
+        },
+        {
+          "text": "Cuvier",
+          "correct": false
+        },
+        {
+          "text": "Lamarck",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Intendant du Jardin du roi, il a beaucoup contribué à diffuser la science auprès du grand public.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_151",
+      "question": "Quel explorateur des océans a donné à son navire le nom de Calypso ?",
+      "answers": [
+        {
+          "text": "Paul-Émile Victor",
+          "correct": false
+        },
+        {
+          "text": "Jacques-Yves Cousteau",
+          "correct": true
+        },
+        {
+          "text": "Alain Bombard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 1943, il avait mis au point le scaphandre autonome avec Émile Gagnan. Ses films ont fait connaître les fonds marins à des millions de personnes.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_152",
+      "question": "Quel entomologiste français a observé les insectes dans ses « Souvenirs entomologiques » ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Jean-Baptiste de Lamarck",
+          "correct": false
+        },
+        {
+          "text": "Jean-Henri Fabre",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Né dans l'Aveyron, il a passé des années à étudier les insectes sur le terrain, à Sérignan, dans le Vaucluse.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_153",
+      "question": "Quelle science étudie les oiseaux ?",
+      "answers": [
+        {
+          "text": "L'ornithologie",
+          "correct": true
+        },
+        {
+          "text": "L'entomologie",
+          "correct": false
+        },
+        {
+          "text": "L'ichtyologie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'entomologie étudie les insectes, et l'ichtyologie les poissons.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_154",
+      "question": "Quelle science étudie les plantes ?",
+      "answers": [
+        {
+          "text": "La zoologie",
+          "correct": false
+        },
+        {
+          "text": "La botanique",
+          "correct": true
+        },
+        {
+          "text": "La géologie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom vient du grec « botanê », l'herbe ou le fourrage.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_155",
+      "question": "Comment appelle-t-on les animaux actifs surtout la nuit ?",
+      "answers": [
+        {
+          "text": "Des animaux diurnes",
+          "correct": false
+        },
+        {
+          "text": "Des animaux crépusculaires",
+          "correct": false
+        },
+        {
+          "text": "Des animaux nocturnes",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chouette, la chauve-souris et le hérisson sortent à la tombée de la nuit.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_156",
+      "question": "Quelle est la longueur de la plus grande baleine bleue mesurée de façon fiable ?",
+      "type": "estimate",
+      "answer": 33,
+      "min": 5,
+      "max": 60,
+      "unit": "mètres",
+      "difficulty": "medium",
+      "fun_fact": "Sa langue pèse à elle seule autant qu'un éléphant adulte. Les longueurs plus grandes citées à l'époque de la chasse à la baleine étaient presque toujours estimées à l'œil sur le pont.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_157",
+      "question": "Quelle vitesse de pointe un guépard atteint-il sur un court sprint ?",
+      "type": "estimate",
+      "answer": 120,
+      "min": 20,
+      "max": 200,
+      "unit": "km/h",
+      "difficulty": "easy",
+      "fun_fact": "Il ne la tient qu'une vingtaine de secondes avant de surchauffer. La plupart des chasses se jouent donc en moins de 300 mètres.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_158",
+      "question": "Combien de mois dure la gestation d'une éléphante ?",
+      "type": "estimate",
+      "answer": 22,
+      "min": 1,
+      "max": 36,
+      "unit": "mois",
+      "difficulty": "medium",
+      "fun_fact": "C'est la plus longue gestation de tous les mammifères terrestres. Le petit pèse déjà environ 120 kilos à la naissance.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_159",
+      "question": "Quelle est la plus grande profondeur atteinte par un manchot empereur lors d'une plongée enregistrée ?",
+      "type": "estimate",
+      "answer": 564,
+      "min": 50,
+      "max": 1000,
+      "unit": "mètres",
+      "difficulty": "hard",
+      "fun_fact": "À cette profondeur, la pression dépasse 50 bars. Le manchot laisse ses poumons s'affaisser et vit sur l'oxygène stocké dans son sang et ses muscles.",
+      "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_160",
+      "question": "Quelle part de la surface de la Terre les océans recouvrent-ils ?",
+      "type": "estimate",
+      "answer": 71,
+      "min": 0,
+      "max": 100,
+      "unit": "pour cent",
+      "difficulty": "easy",
+      "fun_fact": "Seule une petite partie des fonds est cartographiée en détail : nous connaissons mieux la surface de Mars que celle du plancher océanique.",
+      "category": "Animaux et nature"
+    }
+  ]
+}

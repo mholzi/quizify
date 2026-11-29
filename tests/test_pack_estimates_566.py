@@ -53,7 +53,10 @@ class EstimateSet:
 
 
 ESTIMATE_SETS: tuple[EstimateSet, ...] = (
-    EstimateSet(theme="nature", packs=("tiere-natur", "animals-nature", "naturaleza-es")),
+    EstimateSet(
+        theme="nature",
+        packs=("tiere-natur", "animals-nature", "naturaleza-es", "animaux-nature-fr"),
+    ),
     EstimateSet(
         theme="geography",
         packs=("geographie", "geography", "geografia-es", "geographie-fr"),

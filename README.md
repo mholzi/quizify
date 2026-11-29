@@ -52,7 +52,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-One Themes, Four Languages** — 8,670 questions across 61 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving) in German, English and Spanish, plus two French packs (Geography, History). Mix them, filter them, swap mid-session.
+**Twenty-One Themes, Four Languages** — 8,830 questions across 62 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving) in German, English and Spanish, plus three French packs (Geography, History, Animals & Nature). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -341,12 +341,12 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **8,670 questions across 61 themed packs in 21 themes**, in German, English and Spanish, plus French Geography and History packs.
+Quizify ships with **8,830 questions across 62 themed packs in 21 themes**, in German, English and Spanish, plus French Geography, History and Animals & Nature packs.
 
 | Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français |
 |-------|-------------|-------------|-------------|-------------|
 | 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 160 |
-| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | – |
+| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | 160 |
 | 🎬 **Popkultur / Pop Culture / Cultura Pop** | 159 | 160 | 160 | – |
 | ⚽ **Sport / Deportes** | 158 | 160 | 159 | – |
 | 🎵 **Musik / Music / Música** | 158 | 158 | 160 | – |
@@ -369,7 +369,7 @@ Quizify ships with **8,670 questions across 61 themed packs in 21 themes**, in G
 
 Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed in 1.10.0 — every row in the table above ships in all three languages, World Cup, Estimation, Picture Round and the two holiday packs included. The Estimation packs hold slider questions rather than multiple choice — see [How to Play](#the-experience); every themed pack now carries five slider questions of its own (#566) on top of its written ones.
 
-French has two packs so far. Geography (`geographie-fr`, 160 questions) and History (`histoire-fr`, 160 questions) are written in French rather than translated, with Belgian, Swiss, Québécois and African angles next to French ones; the other themes follow, and the admin offers French as a game language as soon as a French pack is loaded.
+French has three packs so far. Geography (`geographie-fr`, 160 questions), History (`histoire-fr`, 160 questions) and Animals & Nature (`animaux-nature-fr`, 160 questions) are written in French rather than translated, with Belgian, Swiss, Québécois and African angles next to French ones; the other themes follow, and the admin offers French as a game language as soon as a French pack is loaded.
 
 Some rows only show up when they are due. The **Halloween** packs carry a season window for all of October, the **Sankt Martin** pack (German only) one from 4 to 11 November, the English **Thanksgiving** pack one from 19 to 28 November, the **Christmas** packs one from 1 to 26 December and the **New Year's Eve** packs one from 27 December to 6 January; inside its window a seasonal pack is pinned as the featured pack on the setup screen and its card in the picker gets a badge. Outside it, the pack is still selectable like any other — it simply stops asking for attention. The World Cup packs use the same mechanism for June and July.
 
@@ -581,7 +581,7 @@ Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a J
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with two French packs (Geography and History). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers the same three languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with three French packs (Geography, History and Animals & Nature). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers the same three languages.
 </details>
 
 <details>
