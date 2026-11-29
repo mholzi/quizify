@@ -58,7 +58,7 @@ def test_readme_names_every_shipped_language() -> None:
     languages = {p.get("language") for p in _shipped_packs()}
     readme = README.read_text(encoding="utf-8").lower()
 
-    names = {"de": "german", "en": "english", "es": "spanish"}
+    names = {"de": "german", "en": "english", "es": "spanish", "fr": "french"}
     for code in sorted(languages):
         assert code in names, (
             f"Pack language {code!r} has no README wording yet — add it to this "

@@ -1,0 +1,3323 @@
+{
+  "name": "Géographie",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "geography",
+  "questions": [
+    {
+      "id": "geo_fr_001",
+      "question": "Quelle chaîne de montagnes traverse le Maroc, l'Algérie et la Tunisie ?",
+      "answers": [
+        {
+          "text": "L'Atlas",
+          "correct": true
+        },
+        {
+          "text": "Les Pyrénées",
+          "correct": false
+        },
+        {
+          "text": "Le Drakensberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom de l'Atlas vient du titan de la mythologie grecque condamné à porter la voûte du ciel.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_002",
+      "question": "Quel petit pays est enclavé entre la Belgique, la France et l'Allemagne ?",
+      "answers": [
+        {
+          "text": "Le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Le Liechtenstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Luxembourg est un grand-duché : son chef d'État est un grand-duc, et il n'existe plus d'autre grand-duché au monde.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_003",
+      "question": "Dans quelle région française se trouve le Mont-Saint-Michel ?",
+      "answers": [
+        {
+          "text": "La Normandie",
+          "correct": true
+        },
+        {
+          "text": "La Bretagne",
+          "correct": false
+        },
+        {
+          "text": "Les Pays de la Loire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La baie connaît des marées parmi les plus fortes d'Europe continentale : la mer monte et descend sur plus de dix mètres.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_004",
+      "question": "Quel gaz forme la plus grande part de l'air que nous respirons ?",
+      "answers": [
+        {
+          "text": "L'azote",
+          "correct": true
+        },
+        {
+          "text": "L'oxygène",
+          "correct": false
+        },
+        {
+          "text": "Le gaz carbonique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'azote représente environ 78 % de l'air, l'oxygène seulement 21 %.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_005",
+      "question": "Quelle ville, perchée au-dessus du Saint-Laurent, abrite le Parlement de la province francophone du Canada ?",
+      "answers": [
+        {
+          "text": "Québec",
+          "correct": true
+        },
+        {
+          "text": "Montréal",
+          "correct": false
+        },
+        {
+          "text": "Ottawa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Montréal est bien plus grande, mais c'est Québec qui abrite le gouvernement de la province. Fondée par Champlain en 1608, c'est l'une des plus anciennes villes d'Amérique du Nord.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_006",
+      "question": "Quelle ville est la capitale du Kazakhstan ?",
+      "answers": [
+        {
+          "text": "Astana",
+          "correct": true
+        },
+        {
+          "text": "Almaty",
+          "correct": false
+        },
+        {
+          "text": "Tachkent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Almaty a été la capitale jusqu'en 1997. Astana a porté un autre nom entre 2019 et 2022 avant de retrouver le sien.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_007",
+      "question": "Quel département français d'outre-mer se trouve en Amérique du Sud ?",
+      "answers": [
+        {
+          "text": "La Guyane",
+          "correct": true
+        },
+        {
+          "text": "La Martinique",
+          "correct": false
+        },
+        {
+          "text": "La Guadeloupe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le centre spatial de Kourou, en Guyane, lance les fusées européennes. Sa position proche de l'équateur aide beaucoup les lancements.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_008",
+      "question": "Quel désert longe la côte atlantique du sud-ouest de l'Afrique, entre l'Angola et l'Afrique du Sud ?",
+      "answers": [
+        {
+          "text": "Le Namib",
+          "correct": true
+        },
+        {
+          "text": "Le Kalahari",
+          "correct": false
+        },
+        {
+          "text": "Le Karoo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est l'un des plus vieux déserts du monde. Ses dunes rouges s'élèvent parmi les plus hautes de la planète.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_009",
+      "question": "Quel est le seul pays qui occupe un continent à lui tout seul ?",
+      "answers": [
+        {
+          "text": "L'Australie",
+          "correct": true
+        },
+        {
+          "text": "Madagascar",
+          "correct": false
+        },
+        {
+          "text": "L'Islande",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Australie est à la fois un pays, une île et un continent.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_010",
+      "question": "Les chutes d'Iguazú se trouvent à la frontière entre l'Argentine et quel autre pays ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": false
+        },
+        {
+          "text": "Le Chili",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces chutes sont formées de près de 270 cascades. La plus grande est la Gorge du Diable.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_011",
+      "question": "Quelle ville est la capitale de l'Australie ?",
+      "answers": [
+        {
+          "text": "Canberra",
+          "correct": true
+        },
+        {
+          "text": "Sydney",
+          "correct": false
+        },
+        {
+          "text": "Melbourne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sydney et Melbourne se disputaient le titre : on a fini par construire Canberra entre les deux.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_012",
+      "question": "Avec la Suisse, quel pays a un drapeau carré ?",
+      "answers": [
+        {
+          "text": "Le Vatican",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Le Liechtenstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le drapeau de Monaco ressemble presque à celui de l'Indonésie : seules les proportions changent.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_013",
+      "question": "Nouméa est la capitale de quel territoire français du Pacifique ?",
+      "answers": [
+        {
+          "text": "La Nouvelle-Calédonie",
+          "correct": true
+        },
+        {
+          "text": "La Polynésie française",
+          "correct": false
+        },
+        {
+          "text": "Wallis-et-Futuna",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un immense lagon entoure la Grande Terre. Il est inscrit au patrimoine mondial de l'Unesco.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_014",
+      "question": "Quelle ville est la capitale politique de la Côte d'Ivoire ?",
+      "answers": [
+        {
+          "text": "Yamoussoukro",
+          "correct": true
+        },
+        {
+          "text": "Abidjan",
+          "correct": false
+        },
+        {
+          "text": "Bouaké",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Yamoussoukro est la capitale officielle depuis 1983, mais Abidjan reste le grand centre économique du pays.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_015",
+      "question": "Quel volcan de Sicile est l'un des plus actifs d'Europe ?",
+      "answers": [
+        {
+          "text": "L'Etna",
+          "correct": true
+        },
+        {
+          "text": "Le Vésuve",
+          "correct": false
+        },
+        {
+          "text": "Le Teide",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses éruptions sont si fréquentes que les Siciliens vivent avec lui comme avec un voisin.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_016",
+      "question": "Quel phénomène climatique réchauffe périodiquement les eaux du Pacifique près du Pérou ?",
+      "answers": [
+        {
+          "text": "El Niño",
+          "correct": true
+        },
+        {
+          "text": "La Niña",
+          "correct": false
+        },
+        {
+          "text": "La mousson",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom espagnol signifie « l'enfant » : les pêcheurs péruviens le remarquaient autour de Noël.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_017",
+      "question": "Quelle ville est la capitale de la Birmanie (Myanmar) depuis 2006 ?",
+      "answers": [
+        {
+          "text": "Naypyidaw",
+          "correct": true
+        },
+        {
+          "text": "Rangoun",
+          "correct": false
+        },
+        {
+          "text": "Mandalay",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le gouvernement a quitté Rangoun pour cette ville construite au milieu du pays, loin de tout.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_018",
+      "question": "Quel est le deuxième plus grand pays du monde par sa superficie ?",
+      "answers": [
+        {
+          "text": "Le Canada",
+          "correct": true
+        },
+        {
+          "text": "La Chine",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À elle seule, la province de Québec est plus de deux fois plus vaste que la France.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_019",
+      "question": "Pourquoi y a-t-il des saisons sur Terre ?",
+      "answers": [
+        {
+          "text": "Parce que l'axe de la Terre est incliné",
+          "correct": true
+        },
+        {
+          "text": "Parce que la Terre s'éloigne puis se rapproche du Soleil",
+          "correct": false
+        },
+        {
+          "text": "Parce que la Lune cache le Soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quand l'hémisphère nord penche vers le Soleil, c'est l'été chez nous et l'hiver dans le sud.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_020",
+      "question": "Qu'est-ce que le Gulf Stream ?",
+      "answers": [
+        {
+          "text": "Un courant marin chaud de l'Atlantique",
+          "correct": true
+        },
+        {
+          "text": "Un vent glacial du Canada",
+          "correct": false
+        },
+        {
+          "text": "Un fleuve américain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il adoucit le climat de l'Europe de l'Ouest : à latitude égale, il y fait bien moins froid qu'au Canada.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_021",
+      "question": "Quelle ville est la capitale constitutionnelle de la Bolivie ?",
+      "answers": [
+        {
+          "text": "Sucre",
+          "correct": true
+        },
+        {
+          "text": "La Paz",
+          "correct": false
+        },
+        {
+          "text": "Santa Cruz",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le gouvernement siège pourtant à La Paz, plus haut dans les Andes. La Bolivie a donc deux capitales.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_022",
+      "question": "Quel est le plus grand lac naturel entièrement situé en France ?",
+      "answers": [
+        {
+          "text": "Le lac du Bourget",
+          "correct": true
+        },
+        {
+          "text": "Le lac d'Annecy",
+          "correct": false
+        },
+        {
+          "text": "Le lac de Serre-Ponçon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lamartine y a situé son poème « Le Lac ». Le lac de Serre-Ponçon, lui, est une retenue artificielle.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_023",
+      "question": "Quel est le plus grand pays enclavé du monde, sans accès à la mer ?",
+      "answers": [
+        {
+          "text": "Le Kazakhstan",
+          "correct": true
+        },
+        {
+          "text": "La Mongolie",
+          "correct": false
+        },
+        {
+          "text": "L'Ouzbékistan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pour atteindre l'océan, il faut traverser au moins un autre pays. Les rivières du Kazakhstan se perdent dans des lacs intérieurs.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_024",
+      "question": "Quel volcan a enseveli Pompéi en l'an 79 ?",
+      "answers": [
+        {
+          "text": "Le Vésuve",
+          "correct": true
+        },
+        {
+          "text": "L'Etna",
+          "correct": false
+        },
+        {
+          "text": "Le Stromboli",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les cendres ont conservé la ville presque intacte pendant près de dix-sept siècles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_025",
+      "question": "Quel bras de mer sépare Madagascar du continent africain ?",
+      "answers": [
+        {
+          "text": "Le canal du Mozambique",
+          "correct": true
+        },
+        {
+          "text": "Le détroit de Bab el-Mandeb",
+          "correct": false
+        },
+        {
+          "text": "Le détroit d'Ormuz",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Large d'environ 400 km à son point le plus étroit, il a longtemps isolé l'île du reste de l'Afrique.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_026",
+      "question": "Quelle ville est la capitale de la Tanzanie ?",
+      "answers": [
+        {
+          "text": "Dodoma",
+          "correct": true
+        },
+        {
+          "text": "Dar es Salaam",
+          "correct": false
+        },
+        {
+          "text": "Zanzibar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dar es Salaam est la plus grande ville du pays, mais la capitale officielle est Dodoma, plus au centre.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_027",
+      "question": "Quelle ville est le siège du gouvernement fédéral suisse ?",
+      "answers": [
+        {
+          "text": "Berne",
+          "correct": true
+        },
+        {
+          "text": "Zurich",
+          "correct": false
+        },
+        {
+          "text": "Genève",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Suisses disent « ville fédérale » : leur Constitution ne parle pas vraiment de capitale. Zurich est la plus grande ville, Berne la plus discrète.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_028",
+      "question": "Quelle ville belge est surnommée « la Venise du Nord » pour ses canaux ?",
+      "answers": [
+        {
+          "text": "Bruges",
+          "correct": true
+        },
+        {
+          "text": "Gand",
+          "correct": false
+        },
+        {
+          "text": "Malines",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bruges a été un grand port marchand au Moyen Âge, avant que son accès à la mer ne s'envase.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_029",
+      "question": "Quel est le plus long fleuve de France ?",
+      "answers": [
+        {
+          "text": "La Loire",
+          "correct": true
+        },
+        {
+          "text": "La Seine",
+          "correct": false
+        },
+        {
+          "text": "Le Rhône",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Loire mesure environ 1 000 km. Elle est connue pour ses nombreux châteaux, de Chambord à Chenonceau.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_030",
+      "question": "Quel fleuve traverse Vienne, Budapest et Belgrade ?",
+      "answers": [
+        {
+          "text": "Le Danube",
+          "correct": true
+        },
+        {
+          "text": "Le Rhin",
+          "correct": false
+        },
+        {
+          "text": "L'Elbe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Danube traverse dix pays, plus qu'aucun autre fleuve du monde.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_031",
+      "question": "Quel pays abrite le parc du Serengeti, célèbre pour la grande migration des gnous ?",
+      "answers": [
+        {
+          "text": "La Tanzanie",
+          "correct": true
+        },
+        {
+          "text": "L'Ouganda",
+          "correct": false
+        },
+        {
+          "text": "Le Botswana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque année, plus d'un million de gnous parcourent des centaines de kilomètres à la recherche de pâturages frais.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_032",
+      "question": "Quel pays est si étroit et allongé qu'il fait plus de 4 000 km de long pour moins de 400 km de large ?",
+      "answers": [
+        {
+          "text": "Le Chili",
+          "correct": true
+        },
+        {
+          "text": "La Norvège",
+          "correct": false
+        },
+        {
+          "text": "Le Vietnam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il s'étire entre la cordillère des Andes et l'océan Pacifique, du désert d'Atacama à la Terre de Feu.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_033",
+      "question": "Dans quel pays se trouve la cité rose de Petra, creusée dans la roche ?",
+      "answers": [
+        {
+          "text": "La Jordanie",
+          "correct": true
+        },
+        {
+          "text": "La Syrie",
+          "correct": false
+        },
+        {
+          "text": "L'Égypte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Petra était la capitale des Nabatéens, un peuple de marchands de caravanes.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_034",
+      "question": "Quelle ville s'appelait Saïgon jusqu'en 1976 ?",
+      "answers": [
+        {
+          "text": "Hô Chi Minh-Ville",
+          "correct": true
+        },
+        {
+          "text": "Hanoï",
+          "correct": false
+        },
+        {
+          "text": "Da Nang",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les habitants continuent souvent de la nommer Saïgon, surtout dans la vie de tous les jours.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_035",
+      "question": "Quelle île du Pacifique, au nord de l'Australie et partagée entre deux États, est la deuxième plus grande du monde ?",
+      "answers": [
+        {
+          "text": "La Nouvelle-Guinée",
+          "correct": true
+        },
+        {
+          "text": "Bornéo",
+          "correct": false
+        },
+        {
+          "text": "Madagascar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle abrite l'une des plus riches forêts tropicales du monde, avec des milliers d'espèces qu'on ne trouve qu'ici.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_036",
+      "question": "Quel pays compte plus de fuseaux horaires que tous les autres, grâce à ses territoires d'outre-mer ?",
+      "answers": [
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "La Russie",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De la Polynésie à la Réunion, les territoires français se répartissent sur presque tous les fuseaux du globe.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_037",
+      "question": "Quel désert d'Amérique du Sud est l'un des plus secs de la planète ?",
+      "answers": [
+        {
+          "text": "L'Atacama",
+          "correct": true
+        },
+        {
+          "text": "Le Kalahari",
+          "correct": false
+        },
+        {
+          "text": "Le Gobi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans certaines zones de l'Atacama, il peut s'écouler des années sans une goutte de pluie. Les astronomes y installent leurs télescopes.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_038",
+      "question": "Quel fleuve traverse la Chine, le Laos, la Thaïlande, le Cambodge et le Vietnam ?",
+      "answers": [
+        {
+          "text": "Le Mékong",
+          "correct": true
+        },
+        {
+          "text": "Le Gange",
+          "correct": false
+        },
+        {
+          "text": "L'Irrawaddy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Mékong se divise en neuf bras dans son delta, que les Vietnamiens appellent « les neuf dragons ».",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_039",
+      "question": "Quel est le seul pays d'Amérique du Sud où l'on parle portugais ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "La Colombie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Portugal et l'Espagne s'étaient partagé le Nouveau Monde en 1494, par le traité de Tordesillas.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_040",
+      "question": "Que signifie à l'origine le mot iroquoien « kanata », dont vient le nom du Canada ?",
+      "answers": [
+        {
+          "text": "Village",
+          "correct": true
+        },
+        {
+          "text": "Rivière",
+          "correct": false
+        },
+        {
+          "text": "Terre froide",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jacques Cartier a compris ce mot en 1535 : les guides lui désignaient un village, et il a donné le nom à tout le pays.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_041",
+      "question": "Quel est le point culminant du Massif central ?",
+      "answers": [
+        {
+          "text": "Le puy de Sancy",
+          "correct": true
+        },
+        {
+          "text": "Le puy de Dôme",
+          "correct": false
+        },
+        {
+          "text": "Le plomb du Cantal",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il dépasse à peine 1 880 m, dans une région de volcans éteints en Auvergne.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_042",
+      "question": "Dans quelle ville siège le Parlement européen pour ses sessions plénières ?",
+      "answers": [
+        {
+          "text": "Strasbourg",
+          "correct": true
+        },
+        {
+          "text": "Bruxelles",
+          "correct": false
+        },
+        {
+          "text": "Luxembourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les commissions se réunissent à Bruxelles et le secrétariat est installé à Luxembourg : les députés font donc la navette entre trois villes.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_043",
+      "question": "Quelle est la capitale du Burkina Faso ?",
+      "answers": [
+        {
+          "text": "Ouagadougou",
+          "correct": true
+        },
+        {
+          "text": "Bobo-Dioulasso",
+          "correct": false
+        },
+        {
+          "text": "Niamey",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bobo-Dioulasso est la deuxième ville du pays. Ouagadougou accueille chaque année un grand festival de cinéma africain, le Fespaco.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_044",
+      "question": "Quel est le point culminant de la Belgique ?",
+      "answers": [
+        {
+          "text": "Le signal de Botrange",
+          "correct": true
+        },
+        {
+          "text": "Le mont Kemmel",
+          "correct": false
+        },
+        {
+          "text": "Le mont de l'Enclus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il se trouve dans les Hautes Fagnes, près de la frontière allemande : un pays plat, mais pas partout.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_045",
+      "question": "Quel est le plus haut sommet situé entièrement en Suisse ?",
+      "answers": [
+        {
+          "text": "Le Dom",
+          "correct": true
+        },
+        {
+          "text": "Le Cervin",
+          "correct": false
+        },
+        {
+          "text": "La Jungfrau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Cervin et la Dufourspitze, plus hauts encore, sont à la frontière avec l'Italie. Le Dom domine la vallée de Zermatt, dans le Valais.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_046",
+      "question": "Quel territoire canadien, créé en 1999, porte un nom inuktitut qui signifie « notre terre » ?",
+      "answers": [
+        {
+          "text": "Le Nunavut",
+          "correct": true
+        },
+        {
+          "text": "Le Yukon",
+          "correct": false
+        },
+        {
+          "text": "Les Territoires du Nord-Ouest",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il couvre plus de deux millions de km² mais il compte très peu de routes : on s'y déplace surtout en avion.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_047",
+      "question": "Comment appelle-t-on la zone où un fleuve se divise en plusieurs bras avant de se jeter dans la mer ?",
+      "answers": [
+        {
+          "text": "Un delta",
+          "correct": true
+        },
+        {
+          "text": "Un estuaire",
+          "correct": false
+        },
+        {
+          "text": "Un affluent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot vient de la lettre grecque delta, car le delta du Nil a la forme d'un triangle.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_048",
+      "question": "Quelle chaîne de montagnes forme une frontière naturelle entre la France et l'Espagne ?",
+      "answers": [
+        {
+          "text": "Les Pyrénées",
+          "correct": true
+        },
+        {
+          "text": "Le Jura",
+          "correct": false
+        },
+        {
+          "text": "Les Vosges",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elles s'étendent sur environ 430 km, de l'Atlantique à la Méditerranée.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_049",
+      "question": "Quel fleuve du monde débite le plus d'eau ?",
+      "answers": [
+        {
+          "text": "L'Amazone",
+          "correct": true
+        },
+        {
+          "text": "Le Nil",
+          "correct": false
+        },
+        {
+          "text": "Le Mississippi",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Amazone déverse à lui seul environ un cinquième de toute l'eau douce que les fleuves apportent aux océans.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_050",
+      "question": "Quel est le plus haut sommet d'Amérique du Sud ?",
+      "answers": [
+        {
+          "text": "L'Aconcagua",
+          "correct": true
+        },
+        {
+          "text": "Le Chimborazo",
+          "correct": false
+        },
+        {
+          "text": "Le Huascarán",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Aconcagua, en Argentine, culmine près de 7 000 m : c'est aussi le point culminant des Amériques.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_051",
+      "question": "Quelle ville est la capitale de l'Algérie ?",
+      "answers": [
+        {
+          "text": "Alger",
+          "correct": true
+        },
+        {
+          "text": "Oran",
+          "correct": false
+        },
+        {
+          "text": "Constantine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Casbah d'Alger, sa vieille ville en pente, est inscrite au patrimoine mondial.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_052",
+      "question": "Quel petit pays d'Afrique de l'Ouest est presque entièrement entouré par le Sénégal ?",
+      "answers": [
+        {
+          "text": "La Gambie",
+          "correct": true
+        },
+        {
+          "text": "La Guinée-Bissau",
+          "correct": false
+        },
+        {
+          "text": "Le Togo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Gambie est un mince couloir de terre de part et d'autre du fleuve du même nom.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_053",
+      "question": "Quel pays d'Europe du Nord est surnommé « le pays des mille lacs » ?",
+      "answers": [
+        {
+          "text": "La Finlande",
+          "correct": true
+        },
+        {
+          "text": "La Suède",
+          "correct": false
+        },
+        {
+          "text": "La Lettonie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En réalité, il y en a bien plus : on en compte près de 188 000.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_054",
+      "question": "Quel est le plus petit pays d'Afrique par sa superficie ?",
+      "answers": [
+        {
+          "text": "Les Seychelles",
+          "correct": true
+        },
+        {
+          "text": "La Gambie",
+          "correct": false
+        },
+        {
+          "text": "Les Comores",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cet archipel de l'océan Indien compte plus d'une centaine d'îles. Le français y est l'une des trois langues officielles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_055",
+      "question": "Quel lac les villes de Genève et de Lausanne bordent-elles ?",
+      "answers": [
+        {
+          "text": "Le lac Léman",
+          "correct": true
+        },
+        {
+          "text": "Le lac de Constance",
+          "correct": false
+        },
+        {
+          "text": "Le lac Majeur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Léman, que les Genevois appellent aussi lac de Genève, est partagé entre la Suisse et la France. C'est l'un des plus grands lacs d'Europe occidentale.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_056",
+      "question": "Quelle est la saison en Australie au mois de décembre ?",
+      "answers": [
+        {
+          "text": "L'été",
+          "correct": true
+        },
+        {
+          "text": "L'hiver",
+          "correct": false
+        },
+        {
+          "text": "Le printemps",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans l'hémisphère sud, les saisons sont inversées par rapport à celles de l'Europe : on y fête Noël à la plage.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_057",
+      "question": "Quel grand fleuve d'Afrique de l'Ouest, qui naît en Guinée, arrose Bamako et décrit une grande boucle à travers le Sahel ?",
+      "answers": [
+        {
+          "text": "Le Niger",
+          "correct": true
+        },
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "La Volta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se jette dans le golfe de Guinée par un immense delta, au Nigeria. Les géographes européens ont mis des siècles à comprendre où il se jetait : ce n'est qu'en 1830 que les frères Lander ont suivi son cours jusqu'à la mer.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_058",
+      "question": "Quel est le point le plus bas des terres émergées ?",
+      "answers": [
+        {
+          "text": "La mer Morte",
+          "correct": true
+        },
+        {
+          "text": "La vallée de la Mort",
+          "correct": false
+        },
+        {
+          "text": "Le lac Assal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les rives de la mer Morte sont à plus de 400 m sous le niveau de la mer. Sa forte teneur en sel permet de flotter sans effort.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_059",
+      "question": "Quel détroit sépare la France de l'Angleterre à l'endroit le plus étroit ?",
+      "answers": [
+        {
+          "text": "Le pas de Calais",
+          "correct": true
+        },
+        {
+          "text": "Le détroit de Gibraltar",
+          "correct": false
+        },
+        {
+          "text": "Le Bosphore",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Entre Calais et Douvres il n'y a qu'environ 33 km. Par temps clair, on voit la côte d'en face.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_060",
+      "question": "Quel pays d'Afrique s'est appelé le Zaïre de 1971 à 1997 ?",
+      "answers": [
+        {
+          "text": "La République démocratique du Congo",
+          "correct": true
+        },
+        {
+          "text": "La République du Congo",
+          "correct": false
+        },
+        {
+          "text": "L'Angola",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a repris le nom de Congo en 1997. Ne le confondez pas avec son voisin, la République du Congo, dont la capitale est Brazzaville.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_061",
+      "question": "Qu'est-ce qu'un atoll ?",
+      "answers": [
+        {
+          "text": "Une île corallienne en anneau autour d'un lagon",
+          "correct": true
+        },
+        {
+          "text": "Un volcan sous-marin",
+          "correct": false
+        },
+        {
+          "text": "Un récif au pied d'une falaise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Darwin a expliqué leur formation : un volcan s'enfonce lentement sous l'eau pendant que les coraux continuent de croître vers la surface.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_062",
+      "question": "Que mesure la latitude ?",
+      "answers": [
+        {
+          "text": "La distance par rapport à l'équateur",
+          "correct": true
+        },
+        {
+          "text": "La distance par rapport au méridien de Greenwich",
+          "correct": false
+        },
+        {
+          "text": "La hauteur au-dessus de la mer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On la mesure en degrés : de 0° à l'équateur jusqu'à 90° aux pôles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_063",
+      "question": "Quel sommet est le point culminant des Alpes ?",
+      "answers": [
+        {
+          "text": "Le mont Blanc",
+          "correct": true
+        },
+        {
+          "text": "Le Cervin",
+          "correct": false
+        },
+        {
+          "text": "Le mont Rose",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mont Blanc domine Chamonix. Le tracé exact de la frontière entre la France et l'Italie à son sommet fait encore l'objet de désaccords.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_064",
+      "question": "Quel est le plus grand pays du monde par sa superficie ?",
+      "answers": [
+        {
+          "text": "La Russie",
+          "correct": true
+        },
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "La Chine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Russie s'étend sur deux continents, de la Baltique au Pacifique.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_065",
+      "question": "Quel pays himalayen abrite huit des dix plus hauts sommets du monde ?",
+      "answers": [
+        {
+          "text": "Le Népal",
+          "correct": true
+        },
+        {
+          "text": "Le Bhoutan",
+          "correct": false
+        },
+        {
+          "text": "L'Inde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux autres, le K2 et le Nanga Parbat, sont situés au Pakistan.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_066",
+      "question": "Quelle province canadienne est la seule à être officiellement bilingue ?",
+      "answers": [
+        {
+          "text": "Le Nouveau-Brunswick",
+          "correct": true
+        },
+        {
+          "text": "L'Ontario",
+          "correct": false
+        },
+        {
+          "text": "Le Manitoba",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Québec, lui, est officiellement français seulement : le Nouveau-Brunswick reconnaît le français et l'anglais.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_067",
+      "question": "Quel océan est bordé par la « ceinture de feu », où se concentrent la plupart des volcans et des séismes ?",
+      "answers": [
+        {
+          "text": "Le Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": false
+        },
+        {
+          "text": "L'Atlantique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette zone en forme de fer à cheval suit les côtes de l'Asie, de l'Alaska et des Amériques.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_068",
+      "question": "Quel est le plus vaste pays d'Afrique ?",
+      "answers": [
+        {
+          "text": "L'Algérie",
+          "correct": true
+        },
+        {
+          "text": "La République démocratique du Congo",
+          "correct": false
+        },
+        {
+          "text": "Le Soudan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Algérie est passée en tête en 2011, quand le Soudan s'est séparé en deux États.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_069",
+      "question": "Quel océan est plus vaste que toutes les terres émergées réunies ?",
+      "answers": [
+        {
+          "text": "Le Pacifique",
+          "correct": true
+        },
+        {
+          "text": "L'Atlantique",
+          "correct": false
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Pacifique couvre à lui seul environ un tiers de la surface du globe.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_070",
+      "question": "Dans quel pays se trouve Dakar ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": true
+        },
+        {
+          "text": "Le Mali",
+          "correct": false
+        },
+        {
+          "text": "La Côte d'Ivoire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dakar occupe la presqu'île du Cap-Vert, la pointe la plus occidentale de l'Afrique continentale.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_071",
+      "question": "Quel canal relie la Méditerranée à la mer Rouge ?",
+      "answers": [
+        {
+          "text": "Le canal de Suez",
+          "correct": true
+        },
+        {
+          "text": "Le canal de Panama",
+          "correct": false
+        },
+        {
+          "text": "Le canal de Kiel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Inauguré en 1869, le canal a été creusé par une compagnie française, dirigée par Ferdinand de Lesseps.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_072",
+      "question": "Quelle capitale européenne est arrosée par la Vltava ?",
+      "answers": [
+        {
+          "text": "Prague",
+          "correct": true
+        },
+        {
+          "text": "Vienne",
+          "correct": false
+        },
+        {
+          "text": "Budapest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des dizaines de ponts franchissent la Vltava à Prague, dont le célèbre pont Charles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_073",
+      "question": "Quel pays compte trois langues officielles : le néerlandais, le français et l'allemand ?",
+      "answers": [
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "Le Luxembourg",
+          "correct": false
+        },
+        {
+          "text": "La Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'allemand n'est parlé que dans une petite région de l'est du pays, près de la frontière allemande.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_074",
+      "question": "Quelle est la plus grande île du Canada ?",
+      "answers": [
+        {
+          "text": "L'île de Baffin",
+          "correct": true
+        },
+        {
+          "text": "Terre-Neuve",
+          "correct": false
+        },
+        {
+          "text": "L'île de Vancouver",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'île de Baffin est la cinquième plus grande île du monde. Elle se trouve en grande partie au nord du cercle polaire arctique.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_075",
+      "question": "Quelle ville belge est l'un des grands centres mondiaux du négoce de diamants ?",
+      "answers": [
+        {
+          "text": "Anvers",
+          "correct": true
+        },
+        {
+          "text": "Gand",
+          "correct": false
+        },
+        {
+          "text": "Liège",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une grande partie des diamants bruts du monde passe par le quartier diamantaire d'Anvers, près de la gare centrale.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_076",
+      "question": "Qu'est-ce qui a creusé les fjords de Norvège ?",
+      "answers": [
+        {
+          "text": "Des glaciers",
+          "correct": true
+        },
+        {
+          "text": "Des rivières souterraines",
+          "correct": false
+        },
+        {
+          "text": "Des séismes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À l'ère glaciaire, la glace creusait des vallées profondes, ensuite envahies par la mer quand elle a fondu.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_077",
+      "question": "Quel est le plus long fleuve d'Asie ?",
+      "answers": [
+        {
+          "text": "Le Yangzi Jiang",
+          "correct": true
+        },
+        {
+          "text": "Le fleuve Jaune",
+          "correct": false
+        },
+        {
+          "text": "Le Mékong",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le nomme aussi le fleuve Bleu. Il se jette dans la mer de Chine orientale, près de Shanghai.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_078",
+      "question": "Qu'est-ce qu'une mousson ?",
+      "answers": [
+        {
+          "text": "Un vent saisonnier qui change de sens et apporte de fortes pluies",
+          "correct": true
+        },
+        {
+          "text": "Un vent glacial du pôle",
+          "correct": false
+        },
+        {
+          "text": "Une tempête de sable",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot vient d'un terme arabe qui désigne une saison. En Inde, la mousson d'été apporte la majeure partie des pluies de l'année.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_079",
+      "question": "Quelle est la capitale du Bhoutan ?",
+      "answers": [
+        {
+          "text": "Thimphou",
+          "correct": true
+        },
+        {
+          "text": "Katmandou",
+          "correct": false
+        },
+        {
+          "text": "Paro",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce petit royaume de l'Himalaya mesure son « bonheur national brut » plutôt que sa seule richesse.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_080",
+      "question": "À la pointe de quel continent se trouve le cap Horn ?",
+      "answers": [
+        {
+          "text": "L'Amérique du Sud",
+          "correct": true
+        },
+        {
+          "text": "L'Afrique",
+          "correct": false
+        },
+        {
+          "text": "L'Antarctique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le passage du cap Horn était redouté des marins à cause de ses tempêtes. Des centaines de navires y ont fait naufrage.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_081",
+      "question": "Saint-Pierre-et-Miquelon se trouve au large de quelle île canadienne ?",
+      "answers": [
+        {
+          "text": "Terre-Neuve",
+          "correct": true
+        },
+        {
+          "text": "L'île du Prince-Édouard",
+          "correct": false
+        },
+        {
+          "text": "Cap-Breton",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce petit archipel est le dernier vestige de la Nouvelle-France : il est resté français alors que le reste a été perdu.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_082",
+      "question": "Qu'est-ce que la taïga ?",
+      "answers": [
+        {
+          "text": "Une immense forêt de conifères des régions froides",
+          "correct": true
+        },
+        {
+          "text": "Un désert de pierres",
+          "correct": false
+        },
+        {
+          "text": "Une plaine herbeuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La taïga est la plus grande forêt du monde. Elle s'étend du Canada à la Sibérie.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_083",
+      "question": "Quel pays africain s'appelait la Haute-Volta jusqu'en 1984 ?",
+      "answers": [
+        {
+          "text": "Le Burkina Faso",
+          "correct": true
+        },
+        {
+          "text": "Le Niger",
+          "correct": false
+        },
+        {
+          "text": "Le Tchad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son nouveau nom, choisi par Thomas Sankara, veut dire à peu près « le pays des hommes intègres ».",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_084",
+      "question": "Quel vent chaud du Sahara apporte parfois du sable rouge jusqu'en Europe ?",
+      "answers": [
+        {
+          "text": "Le sirocco",
+          "correct": true
+        },
+        {
+          "text": "Le mistral",
+          "correct": false
+        },
+        {
+          "text": "Le blizzard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce sable, déposé par la pluie, colore parfois les voitures et les rues du sud de la France.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_085",
+      "question": "Quel est le plus grand lac d'Afrique ?",
+      "answers": [
+        {
+          "text": "Le lac Victoria",
+          "correct": true
+        },
+        {
+          "text": "Le lac Tanganyika",
+          "correct": false
+        },
+        {
+          "text": "Le lac Malawi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois pays se partagent ses rives : l'Ouganda, le Kenya et la Tanzanie.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_086",
+      "question": "Quelle chaîne de montagnes sépare traditionnellement l'Europe de l'Asie ?",
+      "answers": [
+        {
+          "text": "L'Oural",
+          "correct": true
+        },
+        {
+          "text": "Les Carpates",
+          "correct": false
+        },
+        {
+          "text": "Les Pyrénées",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Oural s'étend sur environ 2 500 km du nord au sud, à travers la Russie.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_087",
+      "question": "Comment appelle-t-on les terres gagnées sur la mer aux Pays-Bas ?",
+      "answers": [
+        {
+          "text": "Des polders",
+          "correct": true
+        },
+        {
+          "text": "Des deltas",
+          "correct": false
+        },
+        {
+          "text": "Des lagunes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une partie du pays se trouve sous le niveau de la mer. La province de Flevoland est entièrement un ancien fond marin.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_088",
+      "question": "Quelle île de l'océan Indien abrite les lémuriens, qui n'existent presque nulle part ailleurs à l'état sauvage ?",
+      "answers": [
+        {
+          "text": "Madagascar",
+          "correct": true
+        },
+        {
+          "text": "La Réunion",
+          "correct": false
+        },
+        {
+          "text": "Maurice",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Madagascar s'est détachée de l'Afrique il y a des dizaines de millions d'années : sa faune et sa flore ont évolué à part.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_089",
+      "question": "Quel est le plus grand lac entièrement situé en Suisse ?",
+      "answers": [
+        {
+          "text": "Le lac de Neuchâtel",
+          "correct": true
+        },
+        {
+          "text": "Le lac Léman",
+          "correct": false
+        },
+        {
+          "text": "Le lac de Zurich",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Léman est plus grand, mais la France en possède une partie. Le lac de Neuchâtel, lui, est suisse de rive à rive.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_090",
+      "question": "Quel désert s'étend sur la Mongolie et le nord de la Chine ?",
+      "answers": [
+        {
+          "text": "Le Gobi",
+          "correct": true
+        },
+        {
+          "text": "Le Taklamakan",
+          "correct": false
+        },
+        {
+          "text": "Le Thar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y a découvert les premiers œufs de dinosaures fossiles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_091",
+      "question": "Quel archipel du Pacifique a inspiré la théorie de l'évolution à Charles Darwin ?",
+      "answers": [
+        {
+          "text": "Les Galápagos",
+          "correct": true
+        },
+        {
+          "text": "Les Hawaï",
+          "correct": false
+        },
+        {
+          "text": "Les Fidji",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Darwin y a visité plusieurs îles en 1835. Les pinsons aux becs différents l'ont mis sur la voie.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_092",
+      "question": "Comment appelle-t-on un sol gelé en permanence dans les régions froides ?",
+      "answers": [
+        {
+          "text": "Le pergélisol",
+          "correct": true
+        },
+        {
+          "text": "La moraine",
+          "correct": false
+        },
+        {
+          "text": "La toundra",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Quand il dégèle, il libère de grandes quantités de méthane, un gaz à effet de serre.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_093",
+      "question": "Combien de pays voisins l'Allemagne compte-t-elle ?",
+      "answers": [
+        {
+          "text": "Neuf",
+          "correct": true
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        },
+        {
+          "text": "Onze",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce sont le Danemark, la Pologne, la Tchéquie, l'Autriche, la Suisse, la France, le Luxembourg, la Belgique et les Pays-Bas.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_094",
+      "question": "Quelle ville américaine, fondée par des Français, est célèbre pour son Vieux Carré ?",
+      "answers": [
+        {
+          "text": "La Nouvelle-Orléans",
+          "correct": true
+        },
+        {
+          "text": "Boston",
+          "correct": false
+        },
+        {
+          "text": "Savannah",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Louisiane a été vendue par la France aux États-Unis en 1803. Elle doit son nom au roi Louis XIV.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_095",
+      "question": "Quelle est la capitale de la Mongolie ?",
+      "answers": [
+        {
+          "text": "Oulan-Bator",
+          "correct": true
+        },
+        {
+          "text": "Karakorum",
+          "correct": false
+        },
+        {
+          "text": "Astana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oulan-Bator est réputée être la capitale la plus froide du monde.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_096",
+      "question": "Quelle est la plus grande île du monde qui ne soit pas un continent ?",
+      "answers": [
+        {
+          "text": "Le Groenland",
+          "correct": true
+        },
+        {
+          "text": "Madagascar",
+          "correct": false
+        },
+        {
+          "text": "Bornéo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Groenland est recouvert à plus de 80 % par une calotte glaciaire.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_097",
+      "question": "Quelle ville est la capitale de l'Éthiopie ?",
+      "answers": [
+        {
+          "text": "Addis-Abeba",
+          "correct": true
+        },
+        {
+          "text": "Asmara",
+          "correct": false
+        },
+        {
+          "text": "Nairobi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom, en amharique, veut dire « nouvelle fleur ».",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_098",
+      "question": "Quelle ville est la capitale du Cameroun ?",
+      "answers": [
+        {
+          "text": "Yaoundé",
+          "correct": true
+        },
+        {
+          "text": "Douala",
+          "correct": false
+        },
+        {
+          "text": "Garoua",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Douala, le grand port, est la capitale économique. Yaoundé est la capitale politique, dans les hauteurs du centre-sud.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_099",
+      "question": "Quel est le plus long glacier des Alpes ?",
+      "answers": [
+        {
+          "text": "Le glacier d'Aletsch",
+          "correct": true
+        },
+        {
+          "text": "La mer de Glace",
+          "correct": false
+        },
+        {
+          "text": "Le glacier du Rhône",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le glacier d'Aletsch, en Suisse, mesure plus de vingt kilomètres. Il est inscrit au patrimoine mondial de l'Unesco.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_100",
+      "question": "Quel lac, à plus de 3 800 m d'altitude, est partagé entre le Pérou et la Bolivie ?",
+      "answers": [
+        {
+          "text": "Le lac Titicaca",
+          "correct": true
+        },
+        {
+          "text": "Le lac Poopó",
+          "correct": false
+        },
+        {
+          "text": "Le lac Maracaibo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est l'un des plus hauts lacs navigables du monde. Ses habitants fabriquent des îles flottantes en roseau.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_101",
+      "question": "Quel tropique traverse le Brésil, le Chili et l'Australie ?",
+      "answers": [
+        {
+          "text": "Le tropique du Capricorne",
+          "correct": true
+        },
+        {
+          "text": "Le tropique du Cancer",
+          "correct": false
+        },
+        {
+          "text": "Le cercle polaire antarctique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se situe dans l'hémisphère sud : le Soleil y passe au-dessus de nos têtes au solstice de décembre.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_102",
+      "question": "Quel est le plus long fleuve d'Europe ?",
+      "answers": [
+        {
+          "text": "La Volga",
+          "correct": true
+        },
+        {
+          "text": "Le Danube",
+          "correct": false
+        },
+        {
+          "text": "Le Rhin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Volga coule entièrement en Russie et se jette dans la mer Caspienne.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_103",
+      "question": "Quelle ville de la Garonne est surnommée « la ville rose » ?",
+      "answers": [
+        {
+          "text": "Toulouse",
+          "correct": true
+        },
+        {
+          "text": "Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "Albi",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette couleur vient de la brique rouge des bâtiments, faite avec l'argile de la région.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_104",
+      "question": "Quel est le plus haut sommet d'Afrique ?",
+      "answers": [
+        {
+          "text": "Le Kilimandjaro",
+          "correct": true
+        },
+        {
+          "text": "Le mont Kenya",
+          "correct": false
+        },
+        {
+          "text": "Le mont Stanley",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Kilimandjaro est un volcan éteint de Tanzanie, couvert de neige malgré sa position proche de l'équateur.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_105",
+      "question": "Quel est le plus vaste pays d'Afrique ayant le français pour langue officielle ?",
+      "answers": [
+        {
+          "text": "La République démocratique du Congo",
+          "correct": true
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": false
+        },
+        {
+          "text": "Le Niger",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La RD Congo est aussi le deuxième plus grand pays d'Afrique, derrière l'Algérie.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_106",
+      "question": "Sur quel fleuve se trouvent les chutes Victoria ?",
+      "answers": [
+        {
+          "text": "Le Zambèze",
+          "correct": true
+        },
+        {
+          "text": "Le Congo",
+          "correct": false
+        },
+        {
+          "text": "Le Limpopo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur nom local, Mosi-oa-Tunya, veut dire « la fumée qui gronde ».",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_107",
+      "question": "Quel fleuve sépare Kinshasa de Brazzaville ?",
+      "answers": [
+        {
+          "text": "Le fleuve Congo",
+          "correct": true
+        },
+        {
+          "text": "Le Niger",
+          "correct": false
+        },
+        {
+          "text": "Le Zambèze",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux capitales se font face de chaque côté du fleuve : hors Rome et le Vatican, ce sont les deux capitales nationales les plus proches du monde.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_108",
+      "question": "Quel continent n'a aucune population permanente ?",
+      "answers": [
+        {
+          "text": "L'Antarctique",
+          "correct": true
+        },
+        {
+          "text": "L'Océanie",
+          "correct": false
+        },
+        {
+          "text": "L'Arctique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seuls des scientifiques y séjournent, dans des bases de recherche. Les glaces de l'Antarctique renferment environ 70 % de l'eau douce du globe.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_109",
+      "question": "Combien de Grands Lacs compte-t-on entre le Canada et les États-Unis ?",
+      "answers": [
+        {
+          "text": "Cinq",
+          "correct": true
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce sont les lacs Supérieur, Michigan, Huron, Érié et Ontario. Le lac Supérieur est le plus grand lac d'eau douce du monde par sa surface.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_110",
+      "question": "Comment s'appelle le vent froid et violent qui souffle dans la vallée du Rhône vers la Méditerranée ?",
+      "answers": [
+        {
+          "text": "Le mistral",
+          "correct": true
+        },
+        {
+          "text": "Le sirocco",
+          "correct": false
+        },
+        {
+          "text": "La tramontane",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mistral peut dépasser 100 km/h. Les arbres de Provence se penchent dans son sens.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_111",
+      "question": "Que veut dire à peu près le mot « Québec » en langue algonquine ?",
+      "answers": [
+        {
+          "text": "Là où la rivière se rétrécit",
+          "correct": true
+        },
+        {
+          "text": "La grande eau",
+          "correct": false
+        },
+        {
+          "text": "La terre des ancêtres",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom désigne le point où le Saint-Laurent se resserre, au pied du cap Diamant.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_112",
+      "question": "Quel petit pays alpin est « doublement enclavé » : tous ses voisins n'ont eux-mêmes aucun accès à la mer ?",
+      "answers": [
+        {
+          "text": "Le Liechtenstein",
+          "correct": true
+        },
+        {
+          "text": "Andorre",
+          "correct": false
+        },
+        {
+          "text": "Le Luxembourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ses deux voisins sont la Suisse et l'Autriche. Dans le monde, seul l'Ouzbékistan est dans le même cas.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_113",
+      "question": "Quel sommet d'Alaska est le plus haut d'Amérique du Nord ?",
+      "answers": [
+        {
+          "text": "Le Denali",
+          "correct": true
+        },
+        {
+          "text": "Le mont Logan",
+          "correct": false
+        },
+        {
+          "text": "Le mont Whitney",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a longtemps porté le nom de mont McKinley, avant de reprendre officiellement son nom d'origine en 2015.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_114",
+      "question": "Qu'est-ce qui provoque les marées ?",
+      "answers": [
+        {
+          "text": "L'attraction de la Lune et du Soleil",
+          "correct": true
+        },
+        {
+          "text": "Le vent qui souffle sur la mer",
+          "correct": false
+        },
+        {
+          "text": "Les courants qui viennent des pôles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Lune joue le rôle principal parce qu'elle est beaucoup plus proche de la Terre que le Soleil.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_115",
+      "question": "Quel détroit traverse Istanbul ?",
+      "answers": [
+        {
+          "text": "Le Bosphore",
+          "correct": true
+        },
+        {
+          "text": "Les Dardanelles",
+          "correct": false
+        },
+        {
+          "text": "Le détroit de Messine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Istanbul est à cheval sur deux continents : l'Europe d'un côté du Bosphore, l'Asie de l'autre.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_116",
+      "question": "Dans quel territoire français d'outre-mer se trouvent Tahiti et Bora-Bora ?",
+      "answers": [
+        {
+          "text": "La Polynésie française",
+          "correct": true
+        },
+        {
+          "text": "La Nouvelle-Calédonie",
+          "correct": false
+        },
+        {
+          "text": "Wallis-et-Futuna",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses cinq archipels sont éparpillés sur une étendue d'océan aussi vaste que l'Europe.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_117",
+      "question": "Quelle partie de l'Antarctique la France revendique-t-elle ?",
+      "answers": [
+        {
+          "text": "La Terre Adélie",
+          "correct": true
+        },
+        {
+          "text": "La Terre de Feu",
+          "correct": false
+        },
+        {
+          "text": "La Terre de Baffin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dumont d'Urville lui a donné le nom de son épouse, Adèle, en 1840. Le traité sur l'Antarctique gèle toutes les revendications.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_118",
+      "question": "Quel est le plus grand désert chaud du monde ?",
+      "answers": [
+        {
+          "text": "Le Sahara",
+          "correct": true
+        },
+        {
+          "text": "Le Kalahari",
+          "correct": false
+        },
+        {
+          "text": "Le désert d'Arabie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa superficie est comparable à celle des États-Unis. Il y a quelques milliers d'années, c'était une savane verdoyante.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_119",
+      "question": "Quel royaume de montagne est entièrement enclavé dans l'Afrique du Sud ?",
+      "answers": [
+        {
+          "text": "Le Lesotho",
+          "correct": true
+        },
+        {
+          "text": "L'Eswatini",
+          "correct": false
+        },
+        {
+          "text": "Le Zimbabwe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Lesotho est le seul pays du monde dont tout le territoire se situe à plus de 1 000 m d'altitude.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_120",
+      "question": "Entre quels deux Grands Lacs se trouvent les chutes du Niagara ?",
+      "answers": [
+        {
+          "text": "Le lac Érié et le lac Ontario",
+          "correct": true
+        },
+        {
+          "text": "Le lac Huron et le lac Michigan",
+          "correct": false
+        },
+        {
+          "text": "Le lac Supérieur et le lac Huron",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La rivière Niagara relie les deux lacs. Les chutes reculent lentement vers l'amont, au fil des siècles.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_121",
+      "question": "Quel pays d'Afrique de l'Ouest s'appelait le Dahomey jusqu'en 1975 ?",
+      "answers": [
+        {
+          "text": "Le Bénin",
+          "correct": true
+        },
+        {
+          "text": "Le Togo",
+          "correct": false
+        },
+        {
+          "text": "Le Ghana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom de Bénin vient du golfe du même nom, et non de l'ancien royaume du Bénin, qui se trouvait plus à l'est, au Nigeria.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_122",
+      "question": "Quel fleuve naît en Suisse, longe la frontière franco-allemande et se jette dans la mer du Nord ?",
+      "answers": [
+        {
+          "text": "Le Rhin",
+          "correct": true
+        },
+        {
+          "text": "Le Rhône",
+          "correct": false
+        },
+        {
+          "text": "La Meuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Rhône et le Rhin naissent tous deux dans les Alpes suisses, près du Gothard. L'un se jette dans la Méditerranée, l'autre dans la mer du Nord.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_123",
+      "question": "Que peut-on trouver dans la toundra ?",
+      "answers": [
+        {
+          "text": "Une plaine froide, sans arbres, au sol gelé en profondeur",
+          "correct": true
+        },
+        {
+          "text": "Une forêt tropicale humide",
+          "correct": false
+        },
+        {
+          "text": "Un désert de sable chaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seule la couche supérieure du sol dégèle en été.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_124",
+      "question": "Quel lac russe contient à lui seul environ un cinquième de l'eau douce liquide de la surface du globe ?",
+      "answers": [
+        {
+          "text": "Le Baïkal",
+          "correct": true
+        },
+        {
+          "text": "Le Ladoga",
+          "correct": false
+        },
+        {
+          "text": "Le lac Onega",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Baïkal est aussi le lac le plus ancien du monde : il existe depuis plus de vingt millions d'années.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_125",
+      "question": "Pourquoi le sommet du Chimborazo, en Équateur, est-il plus éloigné du centre de la Terre que celui de l'Everest ?",
+      "answers": [
+        {
+          "text": "Parce que la Terre est renflée au niveau de l'équateur",
+          "correct": true
+        },
+        {
+          "text": "Parce que le Chimborazo est un volcan en pleine croissance",
+          "correct": false
+        },
+        {
+          "text": "Parce que l'Everest s'enfonce peu à peu dans le sol",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Everest est plus haut par rapport au niveau de la mer, mais la Terre est un peu aplatie aux pôles. Le Chimborazo gagne donc quelques kilomètres de distance.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_126",
+      "question": "Quelle ville est la capitale de la Nouvelle-Zélande ?",
+      "answers": [
+        {
+          "text": "Wellington",
+          "correct": true
+        },
+        {
+          "text": "Auckland",
+          "correct": false
+        },
+        {
+          "text": "Christchurch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wellington est la capitale d'État la plus australe du monde.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_127",
+      "question": "Quelle île des Antilles est partagée entre la France et les Pays-Bas ?",
+      "answers": [
+        {
+          "text": "Saint-Martin",
+          "correct": true
+        },
+        {
+          "text": "Saint-Barthélemy",
+          "correct": false
+        },
+        {
+          "text": "La Guadeloupe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les deux moitiés se partagent l'île depuis le traité de Concordia, en 1648. On passe de l'une à l'autre sans contrôle.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_128",
+      "question": "Quel est le plus haut sommet des Pyrénées ?",
+      "answers": [
+        {
+          "text": "L'Aneto",
+          "correct": true
+        },
+        {
+          "text": "Le Vignemale",
+          "correct": false
+        },
+        {
+          "text": "Le Mont-Perdu",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Aneto se trouve en Espagne, dans le massif de la Maladeta. Le Vignemale est le plus haut sommet des Pyrénées françaises.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_129",
+      "question": "Quel est le point culminant de l'île de La Réunion ?",
+      "answers": [
+        {
+          "text": "Le piton des Neiges",
+          "correct": true
+        },
+        {
+          "text": "Le piton de la Fournaise",
+          "correct": false
+        },
+        {
+          "text": "Le Maïdo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le piton de la Fournaise, lui, est l'un des volcans les plus actifs de la planète. Il entre régulièrement en éruption.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_130",
+      "question": "Quelle ville néerlandaise abrite le gouvernement sans être la capitale ?",
+      "answers": [
+        {
+          "text": "La Haye",
+          "correct": true
+        },
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Utrecht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Amsterdam est la capitale selon la Constitution, mais le gouvernement, le Parlement et la cour de justice siègent à La Haye.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_131",
+      "question": "Quelle est la plus longue frontière terrestre du monde entre deux pays ?",
+      "answers": [
+        {
+          "text": "Celle entre le Canada et les États-Unis",
+          "correct": true
+        },
+        {
+          "text": "Celle entre la Russie et la Chine",
+          "correct": false
+        },
+        {
+          "text": "Celle entre le Kazakhstan et la Russie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle mesure près de 9 000 km, y compris la frontière entre le Canada et l'Alaska.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_132",
+      "question": "Quel est le lac le plus profond d'Afrique ?",
+      "answers": [
+        {
+          "text": "Le lac Tanganyika",
+          "correct": true
+        },
+        {
+          "text": "Le lac Victoria",
+          "correct": false
+        },
+        {
+          "text": "Le lac Tchad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Avec près de 1 500 m de profondeur, il est le deuxième lac le plus profond du monde, derrière le Baïkal.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_133",
+      "question": "Qu'est-ce qu'un isthme ?",
+      "answers": [
+        {
+          "text": "Une bande de terre étroite qui relie deux terres plus grandes",
+          "correct": true
+        },
+        {
+          "text": "Un groupe d'îles",
+          "correct": false
+        },
+        {
+          "text": "Un détroit entre deux mers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'isthme de Panama relie l'Amérique du Nord à l'Amérique du Sud.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_134",
+      "question": "L'Afrique du Sud a trois capitales : Pretoria, Le Cap et laquelle ?",
+      "answers": [
+        {
+          "text": "Bloemfontein",
+          "correct": true
+        },
+        {
+          "text": "Johannesburg",
+          "correct": false
+        },
+        {
+          "text": "Durban",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pretoria abrite l'exécutif, Le Cap le Parlement et Bloemfontein la justice.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_135",
+      "question": "Quel est le département le plus vaste de la France métropolitaine ?",
+      "answers": [
+        {
+          "text": "La Gironde",
+          "correct": true
+        },
+        {
+          "text": "Les Landes",
+          "correct": false
+        },
+        {
+          "text": "La Dordogne",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Gironde s'étend de l'estuaire de la Gironde au bassin d'Arcachon, avec Bordeaux pour préfecture.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_136",
+      "question": "Quelle ville est la capitale du Maroc ?",
+      "answers": [
+        {
+          "text": "Rabat",
+          "correct": true
+        },
+        {
+          "text": "Casablanca",
+          "correct": false
+        },
+        {
+          "text": "Marrakech",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Casablanca est la plus grande ville du pays et Marrakech la plus visitée, mais le roi et le gouvernement siègent à Rabat.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_137",
+      "question": "Dans quel pays se trouvent les ruines de Carthage ?",
+      "answers": [
+        {
+          "text": "La Tunisie",
+          "correct": true
+        },
+        {
+          "text": "L'Algérie",
+          "correct": false
+        },
+        {
+          "text": "La Libye",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Carthage est aujourd'hui un quartier résidentiel de la banlieue de Tunis.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_138",
+      "question": "Quel est le plus petit État du monde par sa superficie ?",
+      "answers": [
+        {
+          "text": "Le Vatican",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Saint-Marin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Vatican tient sur environ 44 hectares : on en fait le tour à pied en moins d'une heure.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_139",
+      "question": "Quelle ville est la capitale du Belize ?",
+      "answers": [
+        {
+          "text": "Belmopan",
+          "correct": true
+        },
+        {
+          "text": "Belize City",
+          "correct": false
+        },
+        {
+          "text": "Dangriga",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Belmopan a été construite à l'intérieur des terres après un ouragan qui avait ravagé la ville côtière de Belize City en 1961.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_140",
+      "question": "Quelle ville suisse accueille le siège européen des Nations unies ?",
+      "answers": [
+        {
+          "text": "Genève",
+          "correct": true
+        },
+        {
+          "text": "Lausanne",
+          "correct": false
+        },
+        {
+          "text": "Bâle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Genève héberge aussi le Comité international de la Croix-Rouge et l'Organisation mondiale de la santé.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_141",
+      "question": "Quel immense rocher rouge domine le centre de l'Australie ?",
+      "answers": [
+        {
+          "text": "Uluru",
+          "correct": true
+        },
+        {
+          "text": "Kata Tjuta",
+          "correct": false
+        },
+        {
+          "text": "Le mont Augustus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Aborigènes Anangu le considèrent comme sacré. On l'a longtemps appelé Ayers Rock.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_142",
+      "question": "Quel est le pays des fjords, ces longues vallées glaciaires envahies par la mer ?",
+      "answers": [
+        {
+          "text": "La Norvège",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark",
+          "correct": false
+        },
+        {
+          "text": "L'Estonie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un fjord est une vallée creusée par un glacier, puis noyée par la mer quand la glace a fondu.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_143",
+      "question": "Quel fleuve arrose à la fois Montréal et Québec ?",
+      "answers": [
+        {
+          "text": "Le Saint-Laurent",
+          "correct": true
+        },
+        {
+          "text": "L'Outaouais",
+          "correct": false
+        },
+        {
+          "text": "Le Mississippi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jacques Cartier a remonté le Saint-Laurent dès 1535. Le fleuve a été la grande porte d'entrée de la Nouvelle-France.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_144",
+      "question": "Quel pays d'Afrique centrale et orientale est surnommé « le pays des mille collines » ?",
+      "answers": [
+        {
+          "text": "Le Rwanda",
+          "correct": true
+        },
+        {
+          "text": "Le Burundi",
+          "correct": false
+        },
+        {
+          "text": "L'Ouganda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Rwanda est un pays de hauts plateaux : sa capitale, Kigali, s'étale sur plusieurs collines.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_145",
+      "question": "Quelle ville est la capitale de l'Islande ?",
+      "answers": [
+        {
+          "text": "Reykjavik",
+          "correct": true
+        },
+        {
+          "text": "Akureyri",
+          "correct": false
+        },
+        {
+          "text": "Oslo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Reykjavik est la capitale d'État la plus septentrionale du monde. Son nom veut dire « baie des fumées ».",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_146",
+      "question": "Comment s'appelle le vent chaud et sec qui descend des Alpes vers les vallées ?",
+      "answers": [
+        {
+          "text": "Le foehn",
+          "correct": true
+        },
+        {
+          "text": "Le mistral",
+          "correct": false
+        },
+        {
+          "text": "Le sirocco",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En allemand, le mot « Föhn » désigne aussi le sèche-cheveux.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_147",
+      "question": "Dans quel pays se trouve la ville de Tombouctou ?",
+      "answers": [
+        {
+          "text": "Le Mali",
+          "correct": true
+        },
+        {
+          "text": "Le Niger",
+          "correct": false
+        },
+        {
+          "text": "La Mauritanie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Au Moyen Âge, Tombouctou était un grand carrefour du commerce caravanier et un centre de savoir. On y a conservé des centaines de milliers de manuscrits.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_148",
+      "question": "Quelle montagne en forme de pyramide, à la frontière entre la Suisse et l'Italie, est l'une des plus célèbres des Alpes ?",
+      "answers": [
+        {
+          "text": "Le Cervin",
+          "correct": true
+        },
+        {
+          "text": "L'Eiger",
+          "correct": false
+        },
+        {
+          "text": "La Jungfrau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Cervin domine Zermatt. Sa face nord a été vaincue en 1865, au prix de quatre morts parmi les premiers vainqueurs.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_149",
+      "question": "Quel pays entoure Monaco du côté de la terre ?",
+      "answers": [
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Monaco n'a qu'une seule frontière terrestre, longue de quelques kilomètres, et elle est avec la France.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_150",
+      "question": "Que veut dire le mot latin « australis », qui a donné son nom à l'Australie ?",
+      "answers": [
+        {
+          "text": "Du sud",
+          "correct": true
+        },
+        {
+          "text": "De l'ouest",
+          "correct": false
+        },
+        {
+          "text": "Lointain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Avant d'être connue, la « Terra Australis » était une terre imaginée par les géographes de l'Antiquité, censée équilibrer les terres du nord.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_151",
+      "question": "Quelle langue nationale suisse est la moins parlée des quatre ?",
+      "answers": [
+        {
+          "text": "Le romanche",
+          "correct": true
+        },
+        {
+          "text": "L'italien",
+          "correct": false
+        },
+        {
+          "text": "Le français",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le romanche se parle surtout dans le canton des Grisons, dans de petites vallées de montagne.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_152",
+      "question": "Quelle île de la Méditerranée a pour chef-lieu Ajaccio ?",
+      "answers": [
+        {
+          "text": "La Corse",
+          "correct": true
+        },
+        {
+          "text": "La Sardaigne",
+          "correct": false
+        },
+        {
+          "text": "La Sicile",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Corse est plus proche de la côte toscane que de la Côte d'Azur.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_153",
+      "question": "Quel pays porte officiellement le nom de « Confédération helvétique » ?",
+      "answers": [
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le sigle CH vient du latin Confoederatio Helvetica, choisi pour ne favoriser aucune des langues du pays.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_154",
+      "question": "Quelle île des Antilles abrite à la fois Haïti et la République dominicaine ?",
+      "answers": [
+        {
+          "text": "Hispaniola",
+          "correct": true
+        },
+        {
+          "text": "Cuba",
+          "correct": false
+        },
+        {
+          "text": "La Jamaïque",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haïti, où le français est langue officielle, occupe le tiers ouest de l'île.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_155",
+      "question": "Quel est le deuxième plus haut sommet du monde ?",
+      "answers": [
+        {
+          "text": "Le K2",
+          "correct": true
+        },
+        {
+          "text": "Le Kangchenjunga",
+          "correct": false
+        },
+        {
+          "text": "Le Lhotse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le K2 se dresse à la frontière entre le Pakistan et la Chine. Il passe pour plus difficile à gravir que l'Everest.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_156",
+      "question": "Quelle est l'altitude du mont Everest ?",
+      "type": "estimate",
+      "answer": 8849,
+      "min": 5000,
+      "max": 12000,
+      "unit": "mètres",
+      "difficulty": "easy",
+      "fun_fact": "L'altitude officielle de 8 849 m a été fixée en 2020 par la Chine et le Népal, qui ne s'accordaient pas à quatre mètres près selon qu'on compte ou non la neige.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_157",
+      "question": "Quelle est la longueur de l'équateur ?",
+      "type": "estimate",
+      "answer": 40075,
+      "min": 10000,
+      "max": 100000,
+      "unit": "kilomètres",
+      "difficulty": "easy",
+      "fun_fact": "Le mètre a d'abord été défini comme la dix-millionième partie de la distance du pôle Nord à l'équateur, mesurée à travers Paris.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_158",
+      "question": "Quelle est la longueur du Nil ?",
+      "type": "estimate",
+      "answer": 6650,
+      "min": 1000,
+      "max": 10000,
+      "unit": "kilomètres",
+      "difficulty": "medium",
+      "fun_fact": "On dispute à l'Amazone le titre de plus long fleuve du monde : tout dépend du point où l'on place la source.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_159",
+      "question": "Sur combien de fuseaux horaires s'étend la Russie ?",
+      "type": "estimate",
+      "answer": 11,
+      "min": 1,
+      "max": 24,
+      "unit": "fuseaux horaires",
+      "difficulty": "medium",
+      "fun_fact": "Quand le jour se lève à Kaliningrad, il fait déjà nuit au Kamtchatka. Deux fuseaux ont été supprimés en 2010 et rétablis en 2014.",
+      "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_160",
+      "question": "Quelle est la profondeur du point le plus bas de la fosse des Mariannes ?",
+      "type": "estimate",
+      "answer": 10935,
+      "min": 1000,
+      "max": 15000,
+      "unit": "mètres",
+      "difficulty": "hard",
+      "fun_fact": "L'Everest tiendrait dedans, avec plus de deux kilomètres d'eau encore au-dessus de son sommet.",
+      "category": "Géographie"
+    }
+  ]
+}

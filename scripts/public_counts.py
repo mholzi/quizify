@@ -36,11 +36,13 @@ _REPO = Path(__file__).resolve().parent.parent
 _PACKS = _REPO / "custom_components" / "quizify" / "questions"
 _README = _REPO / "README.md"
 
-# One entry per theme: the pack files that carry its three languages. Kept
+# One entry per theme: the pack files that carry its languages (de, en, es,
+# then an optional fourth slot for fr; a missing slot counts as zero). Kept
 # explicit rather than derived from filenames — `sport-de`/`sport-en`/
 # `deportes-es` share no stem, and guessing would silently drop a language.
-THEMES: list[tuple[str, tuple[str, str, str]]] = [
-    ("Geographie / Geography", ("geographie", "geography", "geografia-es")),
+THEMES: list[tuple[str, tuple[str, ...]]] = [
+    ("Geographie / Geography",
+     ("geographie", "geography", "geografia-es", "geographie-fr")),
     ("Tiere & Natur / Animals & Nature",
      ("tiere-natur", "animals-nature", "naturaleza-es")),
     ("Popkultur / Pop Culture", ("popkultur", "pop-culture", "cultura-pop-es")),
@@ -97,11 +99,12 @@ def summary() -> dict[str, object]:
         "packs": len(counts),
         "questions": sum(counts.values()),
         "themes": len(THEMES),
-        "languages": 3,
+        "languages": 4,
         "per_theme": [
-            {"theme": theme, "de": counts.get(de, 0),
-             "en": counts.get(en, 0), "es": counts.get(es, 0)}
-            for theme, (de, en, es) in THEMES
+            {"theme": theme, "de": counts.get(names[0], 0),
+             "en": counts.get(names[1], 0), "es": counts.get(names[2], 0),
+             "fr": counts.get(names[3], 0) if len(names) > 3 else 0}
+            for theme, names in THEMES
         ],
         "unlisted_packs": unlisted,
         "missing_packs": missing,
@@ -133,9 +136,9 @@ def main(argv: list[str] | None = None) -> int:
         print()
     else:
         print(f"{s['questions']:,} questions across {s['packs']} themed packs "
-              f"in {s['themes']} themes, three languages")
+              f"in {s['themes']} themes, {s['languages']} languages")
         for row in rows:
-            print(f"  {row['theme']:36s} {row['de']:4d} {row['en']:4d} {row['es']:4d}")
+            print(f"  {row['theme']:36s} {row['de']:4d} {row['en']:4d} {row['es']:4d} {row['fr']:4d}")
         if unlisted:
             print("  ! packs in no theme:", ", ".join(unlisted))
         if missing:
