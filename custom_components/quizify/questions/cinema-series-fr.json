@@ -1,0 +1,3323 @@
+{
+  "name": "Cinéma & séries",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "popculture",
+  "questions": [
+    {
+      "id": "film_fr_001",
+      "question": "Quels frères, industriels de la photographie, ont organisé en décembre 1895 à Paris la première projection publique et payante du cinématographe ?",
+      "answers": [
+        {
+          "text": "Les frères Lumière",
+          "correct": true
+        },
+        {
+          "text": "Les frères Pathé",
+          "correct": false
+        },
+        {
+          "text": "Les frères Goncourt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La séance a eu lieu le 28 décembre 1895 au Salon indien du Grand Café, boulevard des Capucines. Le billet coûtait un franc.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_002",
+      "question": "Quel court film de 1895 montre des ouvriers franchissant le portail d'une usine ?",
+      "answers": [
+        {
+          "text": "L'Arrivée d'un train en gare de La Ciotat",
+          "correct": false
+        },
+        {
+          "text": "L'Arroseur arrosé",
+          "correct": false
+        },
+        {
+          "text": "La Sortie de l'usine Lumière à Lyon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Louis Lumière en a tourné plusieurs versions. Le film dure moins d'une minute.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_003",
+      "question": "Quel gag, filmé en 1895, est souvent cité comme l'une des toutes premières fictions comiques du cinéma ?",
+      "answers": [
+        {
+          "text": "Le Bain de Charlot",
+          "correct": false
+        },
+        {
+          "text": "L'Arroseur arrosé",
+          "correct": true
+        },
+        {
+          "text": "La Tarte à la crème",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un jardinier est victime d'un garnement qui bloque son tuyau d'arrosage. Le film dure moins d'une minute, et son gag a été refait d'innombrables fois.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_004",
+      "question": "Quel illusionniste devenu cinéaste a réalisé « Le Voyage dans la Lune » en 1902 ?",
+      "answers": [
+        {
+          "text": "Ferdinand Zecca",
+          "correct": false
+        },
+        {
+          "text": "Georges Méliès",
+          "correct": true
+        },
+        {
+          "text": "Émile Reynaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y joue lui-même le professeur Barbenfouillis, chef de l'expédition. L'image de la fusée dans l'œil de la Lune est restée célèbre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_005",
+      "question": "Quel théâtre parisien, consacré à la magie, Georges Méliès dirigeait-il avant de se lancer dans le cinéma ?",
+      "answers": [
+        {
+          "text": "Le théâtre Robert-Houdin",
+          "correct": true
+        },
+        {
+          "text": "Le théâtre Mogador",
+          "correct": false
+        },
+        {
+          "text": "Le Grand Guignol",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Méliès l'avait racheté en 1888. Il y a présenté ses premiers films et il s'est servi de ses talents de prestidigitateur pour inventer les trucages.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_006",
+      "question": "Dans quelle commune proche de Paris Méliès a-t-il fait construire en 1897 son studio de verre ?",
+      "answers": [
+        {
+          "text": "Joinville-le-Pont",
+          "correct": false
+        },
+        {
+          "text": "Boulogne-Billancourt",
+          "correct": false
+        },
+        {
+          "text": "Montreuil",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le studio ressemblait à une grande serre. Il fallait de la lumière naturelle pour filmer, car les projecteurs électriques n'existaient pas encore.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_007",
+      "question": "Quel animal sert d'emblème à la maison de production et de distribution Pathé ?",
+      "answers": [
+        {
+          "text": "L'aigle",
+          "correct": false
+        },
+        {
+          "text": "Le lion",
+          "correct": false
+        },
+        {
+          "text": "Le coq",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le coq gaulois, symbole national, figure sur les films de la maison depuis le début du XXe siècle.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_008",
+      "question": "Quelle fleur est l'emblème de la société Gaumont ?",
+      "answers": [
+        {
+          "text": "La rose",
+          "correct": false
+        },
+        {
+          "text": "La marguerite",
+          "correct": true
+        },
+        {
+          "text": "Le lys",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle serait un hommage à la mère de Léon Gaumont, prénommée Marguerite.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_009",
+      "question": "Qui a fondé en 1936 la Cinémathèque française, avec Georges Franju ?",
+      "answers": [
+        {
+          "text": "Henri Langlois",
+          "correct": true
+        },
+        {
+          "text": "André Bazin",
+          "correct": false
+        },
+        {
+          "text": "Henri-Georges Clouzot",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Henri Langlois a sauvé de la destruction des milliers de films, surtout muets, que les studios jugeaient sans valeur.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_010",
+      "question": "Quelle revue, fondée en 1951 notamment par André Bazin, a compté Truffaut, Godard, Rohmer et Chabrol parmi ses critiques avant qu'ils ne passent derrière la caméra ?",
+      "answers": [
+        {
+          "text": "Les Cahiers du cinéma",
+          "correct": true
+        },
+        {
+          "text": "Positif",
+          "correct": false
+        },
+        {
+          "text": "Première",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les critiques des Cahiers ont ensuite formé le cœur de la Nouvelle Vague. La revue concurrente Positif est née un an plus tard, en 1952.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_011",
+      "question": "Quel cinéaste a réalisé en 1927 le monumental « Napoléon », dont la fin se projette sur trois écrans côte à côte ?",
+      "answers": [
+        {
+          "text": "Marcel L'Herbier",
+          "correct": false
+        },
+        {
+          "text": "René Clair",
+          "correct": false
+        },
+        {
+          "text": "Abel Gance",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gance appelait ce procédé la Polyvision. Les trois images juxtaposées forment un triptyque géant.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_012",
+      "question": "Quel réalisateur a signé « Sous les toits de Paris » (1930), l'un des premiers grands succès du cinéma parlant français ?",
+      "answers": [
+        {
+          "text": "Marcel Carné",
+          "correct": false
+        },
+        {
+          "text": "René Clair",
+          "correct": true
+        },
+        {
+          "text": "Julien Duvivier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le quartier du film est entièrement reconstitué en studio. René Clair a été élu à l'Académie française en 1960.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_013",
+      "question": "Quel cinéaste, mort à 29 ans en 1934, n'a laissé que deux longs métrages, « Zéro de conduite » et « L'Atalante » ?",
+      "answers": [
+        {
+          "text": "Jean Grémillon",
+          "correct": false
+        },
+        {
+          "text": "Jean Vigo",
+          "correct": true
+        },
+        {
+          "text": "Jacques Feyder",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "« Zéro de conduite » a été interdit en France jusqu'en 1945. Gravement malade, Vigo est mort peu après la sortie de « L'Atalante ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_014",
+      "question": "Quel film de 1937, avec Jean Gabin et Erich von Stroheim, met en scène des officiers prisonniers de guerre en 1914-1918 ?",
+      "answers": [
+        {
+          "text": "La Grande Illusion",
+          "correct": true
+        },
+        {
+          "text": "Quai des brumes",
+          "correct": false
+        },
+        {
+          "text": "La Bête humaine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est un film de Jean Renoir. Selon une formule célèbre, Orson Welles aurait cité ce film parmi ceux qu'il sauverait si un seul devait survivre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_015",
+      "question": "Quel film de Jean Renoir, accueilli froidement en 1939, est depuis cité parmi les plus grands films de l'histoire ?",
+      "answers": [
+        {
+          "text": "Le Crime de monsieur Lange",
+          "correct": false
+        },
+        {
+          "text": "French Cancan",
+          "correct": false
+        },
+        {
+          "text": "La Règle du jeu",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il décrit un week-end de chasse où maîtres et domestiques mêlent leurs intrigues amoureuses. Les censeurs l'ont jugé démoralisant.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_016",
+      "question": "Quel peintre impressionniste était le père du cinéaste Jean Renoir ?",
+      "answers": [
+        {
+          "text": "Claude Monet",
+          "correct": false
+        },
+        {
+          "text": "Edgar Degas",
+          "correct": false
+        },
+        {
+          "text": "Pierre-Auguste Renoir",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean Renoir lui a consacré un livre, « Renoir, mon père », paru en 1962.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_017",
+      "question": "Quel film de Marcel Carné, tourné sous l'Occupation et sorti en 1945, se passe parmi les artistes du boulevard du Crime ?",
+      "answers": [
+        {
+          "text": "Les Visiteurs du soir",
+          "correct": false
+        },
+        {
+          "text": "Les Enfants du paradis",
+          "correct": true
+        },
+        {
+          "text": "Le Jour se lève",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est composé de deux époques, « Le Boulevard du crime » et « L'Homme blanc ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_018",
+      "question": "Quel poète a écrit les dialogues de « Quai des brumes » et du « Jour se lève » ?",
+      "answers": [
+        {
+          "text": "Jacques Prévert",
+          "correct": true
+        },
+        {
+          "text": "Louis Aragon",
+          "correct": false
+        },
+        {
+          "text": "Paul Éluard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Prévert est aussi l'auteur du recueil « Paroles », paru en 1946.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_019",
+      "question": "Qui prononce « Atmosphère ! Atmosphère ! » dans « Hôtel du Nord » (1938) de Marcel Carné ?",
+      "answers": [
+        {
+          "text": "Arletty",
+          "correct": true
+        },
+        {
+          "text": "Edwige Feuillère",
+          "correct": false
+        },
+        {
+          "text": "Danielle Darrieux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La réplique est devenue proverbiale en français, bien au-delà du film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_020",
+      "question": "Quel auteur marseillais a écrit les pièces « Marius », « Fanny » et « César » ?",
+      "answers": [
+        {
+          "text": "Jean Giono",
+          "correct": false
+        },
+        {
+          "text": "Alphonse Daudet",
+          "correct": false
+        },
+        {
+          "text": "Marcel Pagnol",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La trilogie se déroule autour d'un bar du Vieux-Port de Marseille. Pagnol l'a ensuite portée lui-même à l'écran.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_021",
+      "question": "Qui a réalisé en 1990 « La Gloire de mon père » et « Le Château de ma mère », d'après les souvenirs d'enfance de Marcel Pagnol ?",
+      "answers": [
+        {
+          "text": "Claude Berri",
+          "correct": false
+        },
+        {
+          "text": "Yves Robert",
+          "correct": true
+        },
+        {
+          "text": "Gérard Oury",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux films suivent les vacances en Provence du petit Marcel. Ils sont sortis la même année.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_022",
+      "question": "Qui joue Ugolin, le neveu amoureux de Manon, dans les deux films de Claude Berri tirés de Pagnol, « Jean de Florette » et « Manon des sources » ?",
+      "answers": [
+        {
+          "text": "Gérard Depardieu",
+          "correct": false
+        },
+        {
+          "text": "Daniel Auteuil",
+          "correct": true
+        },
+        {
+          "text": "Yves Montand",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Daniel Auteuil a reçu le César du meilleur acteur en 1987 pour « Manon des sources ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_023",
+      "question": "Quel film américain a reçu la toute première Palme d'or, en 1955 ?",
+      "answers": [
+        {
+          "text": "Marty",
+          "correct": true
+        },
+        {
+          "text": "Sur les quais",
+          "correct": false
+        },
+        {
+          "text": "Un tramway nommé Désir",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Avant 1955, la récompense suprême du festival de Cannes s'appelait le Grand Prix. « Marty » a aussi remporté l'Oscar du meilleur film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_024",
+      "question": "En quelle année s'est tenue la première édition du festival de Cannes ?",
+      "answers": [
+        {
+          "text": "1939",
+          "correct": false
+        },
+        {
+          "text": "1951",
+          "correct": false
+        },
+        {
+          "text": "1946",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La première édition était prévue pour septembre 1939, mais la guerre l'a annulée la veille de l'ouverture.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_025",
+      "question": "Dans quel film de 1959 apparaît pour la première fois le personnage d'Antoine Doinel, joué par Jean-Pierre Léaud ?",
+      "answers": [
+        {
+          "text": "À bout de souffle",
+          "correct": false
+        },
+        {
+          "text": "Zazie dans le métro",
+          "correct": false
+        },
+        {
+          "text": "Les Quatre Cents Coups",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est dédié à la mémoire d'André Bazin, mort l'année précédente, qui avait recueilli Truffaut adolescent.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_026",
+      "question": "Quel film de Jean-Luc Godard (1960) réunit Jean-Paul Belmondo et l'Américaine Jean Seberg sur les Champs-Élysées ?",
+      "answers": [
+        {
+          "text": "Pierrot le fou",
+          "correct": false
+        },
+        {
+          "text": "À bout de souffle",
+          "correct": true
+        },
+        {
+          "text": "Le Mépris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été tourné caméra à l'épaule, en quelques semaines, avec peu de moyens. Truffaut en a écrit le scénario de départ.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_027",
+      "question": "Quelle réalisatrice a signé « Cléo de 5 à 7 » (1962), qui suit une chanteuse dans Paris pendant une heure et demie ?",
+      "answers": [
+        {
+          "text": "Agnès Varda",
+          "correct": true
+        },
+        {
+          "text": "Nelly Kaplan",
+          "correct": false
+        },
+        {
+          "text": "Marguerite Duras",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Agnès Varda a reçu un Oscar d'honneur en 2017.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_028",
+      "question": "Quel film d'Agnès Varda, avec Sandrine Bonnaire dans le rôle d'une jeune vagabonde, a obtenu le Lion d'or à Venise en 1985 ?",
+      "answers": [
+        {
+          "text": "Sans toit ni loi",
+          "correct": true
+        },
+        {
+          "text": "Jacquot de Nantes",
+          "correct": false
+        },
+        {
+          "text": "Les Glaneurs et la Glaneuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film commence par la découverte du corps de l'héroïne dans un fossé, puis reconstitue ses dernières semaines.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_029",
+      "question": "Quelle écrivaine a écrit le scénario d'« Hiroshima mon amour » (1959), réalisé par Alain Resnais ?",
+      "answers": [
+        {
+          "text": "Françoise Sagan",
+          "correct": false
+        },
+        {
+          "text": "Simone de Beauvoir",
+          "correct": false
+        },
+        {
+          "text": "Marguerite Duras",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le projet était à l'origine un documentaire sur la bombe atomique.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_030",
+      "question": "Quel cinéaste a signé la série des « Six contes moraux », dont « Ma nuit chez Maud » et « Le Genou de Claire » ?",
+      "answers": [
+        {
+          "text": "Claude Lelouch",
+          "correct": false
+        },
+        {
+          "text": "Éric Rohmer",
+          "correct": true
+        },
+        {
+          "text": "Jacques Rivette",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Critique aux Cahiers du cinéma, Rohmer en est devenu le rédacteur en chef en 1957.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_031",
+      "question": "Quel ancien critique des Cahiers a tourné « Le Beau Serge » (1958), l'un des tout premiers longs métrages de la Nouvelle Vague ?",
+      "answers": [
+        {
+          "text": "Jacques Rivette",
+          "correct": false
+        },
+        {
+          "text": "Claude Chabrol",
+          "correct": true
+        },
+        {
+          "text": "Louis Malle",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a ensuite réalisé des dizaines de films, dont « Le Boucher » en 1970.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_032",
+      "question": "Quel film, entièrement chanté, a reçu la Palme d'or en 1964 ?",
+      "answers": [
+        {
+          "text": "Les Parapluies de Cherbourg",
+          "correct": true
+        },
+        {
+          "text": "Les Demoiselles de Rochefort",
+          "correct": false
+        },
+        {
+          "text": "Peau d'âne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Michel Legrand en a composé la musique, et Catherine Deneuve y joue Geneviève.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_033",
+      "question": "Quel cinéaste a créé le personnage de monsieur Hulot, grand gaillard distrait à la pipe et à l'imperméable ?",
+      "answers": [
+        {
+          "text": "Pierre Étaix",
+          "correct": false
+        },
+        {
+          "text": "Fernandel",
+          "correct": false
+        },
+        {
+          "text": "Jacques Tati",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tati interprète lui-même Hulot dans « Les Vacances de monsieur Hulot », « Mon oncle », « Playtime » et « Trafic ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_034",
+      "question": "Quel film de Jacques Tati, sorti en 1958, a reçu l'Oscar du meilleur film étranger ?",
+      "answers": [
+        {
+          "text": "Playtime",
+          "correct": false
+        },
+        {
+          "text": "Les Vacances de monsieur Hulot",
+          "correct": false
+        },
+        {
+          "text": "Mon oncle",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il oppose la maison ultramoderne des Arpel au vieux quartier populaire où vit Hulot.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_035",
+      "question": "Pour quel film de 1967, tourné en 70 mm, Jacques Tati a-t-il fait construire une ville de décors surnommée Tativille ?",
+      "answers": [
+        {
+          "text": "Trafic",
+          "correct": false
+        },
+        {
+          "text": "Playtime",
+          "correct": true
+        },
+        {
+          "text": "Parade",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le tournage a coûté si cher que Tati a dû vendre ses droits et s'est retrouvé ruiné.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_036",
+      "question": "Dans quel département se trouve la station balnéaire de Saint-Marc-sur-Mer, où Tati a tourné « Les Vacances de monsieur Hulot » ?",
+      "answers": [
+        {
+          "text": "La Loire-Atlantique",
+          "correct": true
+        },
+        {
+          "text": "Le Finistère",
+          "correct": false
+        },
+        {
+          "text": "La Vendée",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film date de 1953. L'hôtel de la Plage et la petite route côtière y sont devenus des lieux de pèlerinage pour cinéphiles.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_037",
+      "question": "Quel acteur, surnommé « Bébel », a joué dans « L'Homme de Rio » et « Le Magnifique » ?",
+      "answers": [
+        {
+          "text": "Jean-Paul Belmondo",
+          "correct": true
+        },
+        {
+          "text": "Alain Delon",
+          "correct": false
+        },
+        {
+          "text": "Jean Gabin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il faisait lui-même la plupart de ses cascades, ce qui a fait sa légende.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_038",
+      "question": "Quel acteur joue le tueur à gages Jef Costello dans « Le Samouraï » (1967) de Jean-Pierre Melville ?",
+      "answers": [
+        {
+          "text": "Lino Ventura",
+          "correct": false
+        },
+        {
+          "text": "Jean-Louis Trintignant",
+          "correct": false
+        },
+        {
+          "text": "Alain Delon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Presque muet, imperméable et chapeau mou, le personnage a marqué le polar français. Melville a retrouvé Delon dans « Le Cercle rouge » en 1970.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_039",
+      "question": "Quel cinéaste italien a dirigé Alain Delon dans « Rocco et ses frères » (1960) puis dans « Le Guépard » (1963) ?",
+      "answers": [
+        {
+          "text": "Federico Fellini",
+          "correct": false
+        },
+        {
+          "text": "Luchino Visconti",
+          "correct": true
+        },
+        {
+          "text": "Michelangelo Antonioni",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Le Guépard » a obtenu la Palme d'or à Cannes en 1963.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_040",
+      "question": "Quel réalisateur espagnol a dirigé Catherine Deneuve dans « Belle de jour » (1967) ?",
+      "answers": [
+        {
+          "text": "Pedro Almodóvar",
+          "correct": false
+        },
+        {
+          "text": "Luis Buñuel",
+          "correct": true
+        },
+        {
+          "text": "Carlos Saura",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film a obtenu le Lion d'or à Venise en 1967.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_041",
+      "question": "Quel film de François Truffaut (1980), situé dans un théâtre parisien sous l'Occupation, a remporté dix Césars ?",
+      "answers": [
+        {
+          "text": "Le Dernier Métro",
+          "correct": true
+        },
+        {
+          "text": "Les Uns et les Autres",
+          "correct": false
+        },
+        {
+          "text": "Le Dernier Combat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Catherine Deneuve et Gérard Depardieu en sont les vedettes.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_042",
+      "question": "Dans quel film de 1990, réalisé par Jean-Paul Rappeneau, Gérard Depardieu porte-t-il un très long nez ?",
+      "answers": [
+        {
+          "text": "Le Hussard sur le toit",
+          "correct": false
+        },
+        {
+          "text": "Germinal",
+          "correct": false
+        },
+        {
+          "text": "Cyrano de Bergerac",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a reçu le prix d'interprétation à Cannes en 1990 et le César du meilleur acteur en 1991.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_043",
+      "question": "Quel film de 1956, réalisé par Roger Vadim, a fait de Brigitte Bardot une star internationale ?",
+      "answers": [
+        {
+          "text": "Les Bijoutiers du clair de lune",
+          "correct": false
+        },
+        {
+          "text": "En cas de malheur",
+          "correct": false
+        },
+        {
+          "text": "Et Dieu… créa la femme",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'action se déroule à Saint-Tropez, qui y gagne sa réputation de station mondaine.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_044",
+      "question": "Quel trompettiste américain a improvisé la musique d'« Ascenseur pour l'échafaud » (1958) de Louis Malle ?",
+      "answers": [
+        {
+          "text": "Louis Armstrong",
+          "correct": false
+        },
+        {
+          "text": "Miles Davis",
+          "correct": true
+        },
+        {
+          "text": "Chet Baker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a enregistrée en une nuit à Paris, en regardant les images du film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_045",
+      "question": "Quelle actrice chante « Le Tourbillon de la vie » dans « Jules et Jim » (1962) ?",
+      "answers": [
+        {
+          "text": "Jeanne Moreau",
+          "correct": true
+        },
+        {
+          "text": "Simone Signoret",
+          "correct": false
+        },
+        {
+          "text": "Anna Karina",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson est signée Serge Rezvani, qui l'a publiée sous le nom de Cyrus Bassiak.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_046",
+      "question": "Quelle actrice française a reçu l'Oscar de la meilleure actrice en 1960 pour « Les Chemins de la haute ville » (« Room at the Top ») ?",
+      "answers": [
+        {
+          "text": "Simone Signoret",
+          "correct": true
+        },
+        {
+          "text": "Jeanne Moreau",
+          "correct": false
+        },
+        {
+          "text": "Michèle Morgan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle avait obtenu l'année précédente le prix d'interprétation féminine à Cannes pour le même film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_047",
+      "question": "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2008 pour avoir incarné Édith Piaf ?",
+      "answers": [
+        {
+          "text": "Audrey Tautou",
+          "correct": false
+        },
+        {
+          "text": "Sophie Marceau",
+          "correct": false
+        },
+        {
+          "text": "Marion Cotillard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la première fois qu'un Oscar de la meilleure actrice récompense un rôle joué en français.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_048",
+      "question": "Pour quel film de 1996 Juliette Binoche a-t-elle reçu l'Oscar du meilleur second rôle féminin ?",
+      "answers": [
+        {
+          "text": "Chocolat",
+          "correct": false
+        },
+        {
+          "text": "Le Patient anglais",
+          "correct": true
+        },
+        {
+          "text": "Les Amants du Pont-Neuf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle y joue l'infirmière Hana, qui soigne un grand brûlé dans une villa italienne.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_049",
+      "question": "Quel acteur français a reçu l'Oscar du meilleur acteur en 2012 pour un film muet en noir et blanc ?",
+      "answers": [
+        {
+          "text": "Gad Elmaleh",
+          "correct": false
+        },
+        {
+          "text": "Jean Dujardin",
+          "correct": true
+        },
+        {
+          "text": "Vincent Cassel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film a aussi remporté l'Oscar du meilleur film et celui du meilleur réalisateur, pour Michel Hazanavicius.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_050",
+      "question": "Quel acteur joue l'adjudant Cruchot dans « Le Gendarme de Saint-Tropez » (1964) ?",
+      "answers": [
+        {
+          "text": "Louis de Funès",
+          "correct": true
+        },
+        {
+          "text": "Bourvil",
+          "correct": false
+        },
+        {
+          "text": "Fernandel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Six films de la série sortent entre 1964 et 1982.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_051",
+      "question": "Quel film de Gérard Oury (1966) réunit Bourvil et Louis de Funès en pleine Occupation, avec des aviateurs britanniques en fuite ?",
+      "answers": [
+        {
+          "text": "Le Corniaud",
+          "correct": false
+        },
+        {
+          "text": "La Folie des grandeurs",
+          "correct": false
+        },
+        {
+          "text": "La Grande Vadrouille",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bourvil y est un peintre en bâtiment, de Funès le chef d'orchestre de l'Opéra de Paris.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_052",
+      "question": "Dans quel film de 1973 de Gérard Oury un industriel raciste se retrouve déguisé en rabbin ?",
+      "answers": [
+        {
+          "text": "La Zizanie",
+          "correct": false
+        },
+        {
+          "text": "L'Aile ou la Cuisse",
+          "correct": false
+        },
+        {
+          "text": "Les Aventures de Rabbi Jacob",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Louis de Funès joue Victor Pivert, et la danse de la « Salomon » est restée culte.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_053",
+      "question": "Dans « Les Visiteurs » (1993), quel acteur joue le chevalier Godefroy de Montmirail, projeté au XXe siècle ?",
+      "answers": [
+        {
+          "text": "Gérard Depardieu",
+          "correct": false
+        },
+        {
+          "text": "Jean Reno",
+          "correct": true
+        },
+        {
+          "text": "Jean-Pierre Marielle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Christian Clavier joue son écuyer Jacquouille la Fripouille et a coécrit le scénario avec le réalisateur Jean-Marie Poiré.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_054",
+      "question": "Quel acteur-réalisateur a signé « Bienvenue chez les Ch'tis » (2008), où un postier est muté dans le Nord ?",
+      "answers": [
+        {
+          "text": "Dany Boon",
+          "correct": true
+        },
+        {
+          "text": "Kad Merad",
+          "correct": false
+        },
+        {
+          "text": "Franck Dubosc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film se déroule à Bergues. Kad Merad y joue Philippe Abrams, le directeur de la poste.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_055",
+      "question": "Quel acteur a reçu le César du meilleur acteur en 2012 pour « Intouchables » ?",
+      "answers": [
+        {
+          "text": "Omar Sy",
+          "correct": true
+        },
+        {
+          "text": "François Cluzet",
+          "correct": false
+        },
+        {
+          "text": "Jean Dujardin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le premier acteur noir à recevoir ce César.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_056",
+      "question": "Quel acteur joue François Pignon, l'invité de « Le Dîner de cons » (1998) ?",
+      "answers": [
+        {
+          "text": "Thierry Lhermitte",
+          "correct": false
+        },
+        {
+          "text": "Michel Blanc",
+          "correct": false
+        },
+        {
+          "text": "Jacques Villeret",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film de Francis Veber est tiré d'une pièce de théâtre créée en 1993.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_057",
+      "question": "Quel film de 2001, tourné en grande partie à Montmartre, suit une serveuse qui s'amuse à embellir la vie de ceux qu'elle croise ?",
+      "answers": [
+        {
+          "text": "Un long dimanche de fiançailles",
+          "correct": false
+        },
+        {
+          "text": "Le Fabuleux Destin d'Amélie Poulain",
+          "correct": true
+        },
+        {
+          "text": "Delicatessen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le café des Deux Moulins, rue Lepic, existe vraiment. Il a vu défiler de nombreux touristes après la sortie du film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_058",
+      "question": "Quel duo de cinéastes a réalisé « Delicatessen » (1991) et « La Cité des enfants perdus » (1995) ?",
+      "answers": [
+        {
+          "text": "Les frères Dardenne",
+          "correct": false
+        },
+        {
+          "text": "Jean-Pierre Jeunet et Marc Caro",
+          "correct": true
+        },
+        {
+          "text": "Éric Toledano et Olivier Nakache",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean-Pierre Jeunet a ensuite tourné seul « Alien, la résurrection » puis « Amélie Poulain ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_059",
+      "question": "Quelle voiture blanche est transformée en bolide dans « Taxi » (1998) ?",
+      "answers": [
+        {
+          "text": "Une Peugeot 406",
+          "correct": true
+        },
+        {
+          "text": "Une Citroën XM",
+          "correct": false
+        },
+        {
+          "text": "Une Renault Safrane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Luc Besson a écrit le film, réalisé par Gérard Pirès, qui se passe à Marseille.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_060",
+      "question": "Quelle troupe de café-théâtre est à l'origine de « Les Bronzés » (1978) ?",
+      "answers": [
+        {
+          "text": "Les Charlots",
+          "correct": false
+        },
+        {
+          "text": "Les Inconnus",
+          "correct": false
+        },
+        {
+          "text": "Le Splendid",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film réunit Michel Blanc, Josiane Balasko, Thierry Lhermitte, Gérard Jugnot, Christian Clavier et Marie-Anne Chazel.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_061",
+      "question": "Pour quel film de Bertrand Blier Michel Blanc a-t-il reçu le prix d'interprétation à Cannes en 1986 ?",
+      "answers": [
+        {
+          "text": "Les Valseuses",
+          "correct": false
+        },
+        {
+          "text": "Trop belle pour toi",
+          "correct": false
+        },
+        {
+          "text": "Tenue de soirée",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il y joue face à Gérard Depardieu et Miou-Miou.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_062",
+      "question": "Quel dialoguiste a écrit les répliques de « Les Tontons flingueurs » (1963) ?",
+      "answers": [
+        {
+          "text": "Francis Veber",
+          "correct": false
+        },
+        {
+          "text": "Michel Audiard",
+          "correct": true
+        },
+        {
+          "text": "Jean-Loup Dabadie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lino Ventura y joue Fernand Naudin. La réplique « Les cons, ça ose tout. C'est même à ça qu'on les reconnaît » en est restée célèbre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_063",
+      "question": "Dans quel film de 1972 un violoniste distrait, reconnaissable à ses chaussures dépareillées, est pris pour un espion ?",
+      "answers": [
+        {
+          "text": "Le Grand Blond avec une chaussure noire",
+          "correct": true
+        },
+        {
+          "text": "Le Distrait",
+          "correct": false
+        },
+        {
+          "text": "La Course du lièvre à travers les champs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pierre Richard y joue François Perrin. Le film a eu une suite, « Le Retour du grand blond », en 1974.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_064",
+      "question": "Dans « La vie est un long fleuve tranquille » (1988), quelles deux familles voient leurs enfants échangés à la naissance ?",
+      "answers": [
+        {
+          "text": "Les Groseille et les Le Quesnoy",
+          "correct": true
+        },
+        {
+          "text": "Les Bouvier et les Morel",
+          "correct": false
+        },
+        {
+          "text": "Les Duchemin et les Pignon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Benoît Magimel y joue Momo Groseille, enfant.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_065",
+      "question": "Quel réalisateur a signé « Nikita », « Léon » et « Le Cinquième Élément » ?",
+      "answers": [
+        {
+          "text": "Jean-Jacques Beineix",
+          "correct": false
+        },
+        {
+          "text": "Jacques Audiard",
+          "correct": false
+        },
+        {
+          "text": "Luc Besson",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Luc Besson a aussi fondé la société de production EuropaCorp en 2000.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_066",
+      "question": "Quel film de 1988, sur l'apnée, a ouvert le festival de Cannes avant de devenir culte en France ?",
+      "answers": [
+        {
+          "text": "Subway",
+          "correct": false
+        },
+        {
+          "text": "Le Grand Bleu",
+          "correct": true
+        },
+        {
+          "text": "Nikita",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean-Marc Barr, Jean Reno et Rosanna Arquette en sont les vedettes, avec une musique d'Éric Serra.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_067",
+      "question": "Quel film de 1995, tourné en noir et blanc dans une cité de banlieue, a valu à Mathieu Kassovitz le prix de la mise en scène à Cannes ?",
+      "answers": [
+        {
+          "text": "Ma 6-T va crack-er",
+          "correct": false
+        },
+        {
+          "text": "La Haine",
+          "correct": true
+        },
+        {
+          "text": "Le Péril jeune",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vincent Cassel, Hubert Koundé et Saïd Taghmaoui en sont les trois héros.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_068",
+      "question": "Quel réalisateur a signé « Un prophète » (2009), Grand Prix à Cannes et neuf Césars ?",
+      "answers": [
+        {
+          "text": "Jacques Audiard",
+          "correct": true
+        },
+        {
+          "text": "Cédric Klapisch",
+          "correct": false
+        },
+        {
+          "text": "Olivier Assayas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a ensuite reçu la Palme d'or en 2015 pour « Dheepan ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_069",
+      "question": "Quel film de 2007, tourné en français par l'Américain Julian Schnabel, raconte l'histoire d'un journaliste paralysé qui dicte un livre en clignant d'un œil ?",
+      "answers": [
+        {
+          "text": "Intouchables",
+          "correct": false
+        },
+        {
+          "text": "Amour",
+          "correct": false
+        },
+        {
+          "text": "Le Scaphandre et le Papillon",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Julian Schnabel a reçu pour ce film le prix de la mise en scène à Cannes. Le héros dicte son livre en clignant de la paupière gauche.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_070",
+      "question": "Quel réalisateur de théâtre et de cinéma a signé « La Reine Margot » (1994), avec Isabelle Adjani ?",
+      "answers": [
+        {
+          "text": "Bertrand Tavernier",
+          "correct": false
+        },
+        {
+          "text": "Claude Sautet",
+          "correct": false
+        },
+        {
+          "text": "Patrice Chéreau",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Virna Lisi a reçu le prix d'interprétation féminine à Cannes pour avoir joué Catherine de Médicis.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_071",
+      "question": "Quel dessinateur a créé Astérix en 1959 avec René Goscinny ?",
+      "answers": [
+        {
+          "text": "Hergé",
+          "correct": false
+        },
+        {
+          "text": "Albert Uderzo",
+          "correct": true
+        },
+        {
+          "text": "Morris",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Astérix a fait ses débuts dans le magazine « Pilote » le 29 octobre 1959.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_072",
+      "question": "Quel acteur-réalisateur, ancien des Nuls, a réalisé « Astérix et Obélix : Mission Cléopâtre » (2002) ?",
+      "answers": [
+        {
+          "text": "Alain Chabat",
+          "correct": true
+        },
+        {
+          "text": "Dany Boon",
+          "correct": false
+        },
+        {
+          "text": "Gérard Jugnot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il y joue lui-même Jules César. Monica Bellucci est Cléopâtre et Jamel Debbouze l'architecte Numérobis.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_073",
+      "question": "Quel réalisateur a signé « Les Triplettes de Belleville » (2003), film d'animation presque sans paroles ?",
+      "answers": [
+        {
+          "text": "Sylvain Chomet",
+          "correct": true
+        },
+        {
+          "text": "Michel Ocelot",
+          "correct": false
+        },
+        {
+          "text": "Marjane Satrapi",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film a été nommé à deux Oscars, pour le meilleur film d'animation et pour la chanson « Belleville Rendez-vous ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_074",
+      "question": "Quel cinéaste a créé « Kirikou et la Sorcière » (1998), conte inspiré de traditions d'Afrique de l'Ouest ?",
+      "answers": [
+        {
+          "text": "Paul Grimault",
+          "correct": false
+        },
+        {
+          "text": "René Laloux",
+          "correct": false
+        },
+        {
+          "text": "Michel Ocelot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La musique est de Youssou N'Dour.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_075",
+      "question": "Quel film d'animation en noir et blanc, adapté d'une bande dessinée autobiographique iranienne, a reçu le Prix du jury à Cannes en 2007 ?",
+      "answers": [
+        {
+          "text": "Valse avec Bachir",
+          "correct": false
+        },
+        {
+          "text": "Persepolis",
+          "correct": true
+        },
+        {
+          "text": "Ernest et Célestine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marjane Satrapi l'a coréalisé avec Vincent Paronnaud.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_076",
+      "question": "Quel film d'animation, écrit avec Jacques Prévert et achevé par Paul Grimault en 1980, a profondément marqué Isao Takahata et Hayao Miyazaki ?",
+      "answers": [
+        {
+          "text": "La Planète sauvage",
+          "correct": false
+        },
+        {
+          "text": "Le Roi et l'Oiseau",
+          "correct": true
+        },
+        {
+          "text": "Les Maîtres du temps",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Une première version, sortie en 1952 sans l'accord de Grimault sous le titre « La Bergère et le Ramoneur », l'avait fâché.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_077",
+      "question": "Quelle espèce animale est Célestine, la petite héroïne des albums de Gabrielle Vincent ?",
+      "answers": [
+        {
+          "text": "Une souris",
+          "correct": true
+        },
+        {
+          "text": "Une lapine",
+          "correct": false
+        },
+        {
+          "text": "Une chatte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ernest, lui, est un ours. Le film de 2012 a obtenu le César du meilleur film d'animation.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_078",
+      "question": "Quel dessin animé de l'ORTF, diffusé à partir de 1968, met en scène des oiseaux qui pompent sans cesse ?",
+      "answers": [
+        {
+          "text": "Les Mystérieuses Cités d'or",
+          "correct": false
+        },
+        {
+          "text": "Les Zinzins de l'espace",
+          "correct": false
+        },
+        {
+          "text": "Les Shadoks",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur devise : « S'il n'y a pas de solution, c'est qu'il n'y a pas de problème ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_079",
+      "question": "Quel pays a coproduit avec la France la série d'animation « Les Mystérieuses Cités d'or » (1982) ?",
+      "answers": [
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle suit Esteban, Zia et Tao à la recherche d'une cité d'or en Amérique du Sud.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_080",
+      "question": "Quel acteur-auteur a créé, écrit et réalisé « Kaamelott » et y joue le roi Arthur ?",
+      "answers": [
+        {
+          "text": "Dany Boon",
+          "correct": false
+        },
+        {
+          "text": "Alexandre Astier",
+          "correct": true
+        },
+        {
+          "text": "Kad Merad",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La série est née de courtes séquences d'environ trois minutes diffusées sur M6 à partir de 2005.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_081",
+      "question": "Quel acteur joue Perceval, le chevalier simplet de la série « Kaamelott » ?",
+      "answers": [
+        {
+          "text": "Franck Pitiot",
+          "correct": true
+        },
+        {
+          "text": "Jean-Christophe Hembert",
+          "correct": false
+        },
+        {
+          "text": "Lionnel Astier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hembert joue Karadoc et Lionnel Astier Léodagan. Le « C'est pas faux ! » de Perceval est devenu culte.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_082",
+      "question": "Quelle chaîne a lancé en 2005 la série policière « Engrenages », située au Palais de justice de Paris ?",
+      "answers": [
+        {
+          "text": "Canal+",
+          "correct": true
+        },
+        {
+          "text": "France 2",
+          "correct": false
+        },
+        {
+          "text": "TF1",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle suit la capitaine Laure Berthaud et le juge Roban, et compte huit saisons jusqu'en 2020.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_083",
+      "question": "Quel service secret français est le cadre du « Bureau des légendes » ?",
+      "answers": [
+        {
+          "text": "La DGSI",
+          "correct": false
+        },
+        {
+          "text": "La DRM",
+          "correct": false
+        },
+        {
+          "text": "La DGSE",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mathieu Kassovitz y joue un agent infiltré, de retour d'une longue mission en Syrie.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_084",
+      "question": "Quel écrivain a créé le gentleman-cambrioleur qui inspire la série « Lupin » (2021) avec Omar Sy ?",
+      "answers": [
+        {
+          "text": "Gaston Leroux",
+          "correct": false
+        },
+        {
+          "text": "Maurice Leblanc",
+          "correct": true
+        },
+        {
+          "text": "Georges Simenon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Arsène Lupin est né en 1905 dans une nouvelle publiée dans le magazine « Je sais tout ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_085",
+      "question": "À quoi le titre de la série « Dix pour cent » fait-il référence ?",
+      "answers": [
+        {
+          "text": "À la TVA sur les billets de cinéma",
+          "correct": false
+        },
+        {
+          "text": "À la commission d'un agent artistique",
+          "correct": true
+        },
+        {
+          "text": "À la part de cachet reversée au producteur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La série suit une agence d'agents d'artistes à Paris, avec des acteurs célèbres qui jouent leur propre rôle. Netflix l'a diffusée sous le titre « Call My Agent! ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_086",
+      "question": "Quelle période historique est au cœur de la série « Un village français » ?",
+      "answers": [
+        {
+          "text": "L'Occupation",
+          "correct": true
+        },
+        {
+          "text": "La Révolution",
+          "correct": false
+        },
+        {
+          "text": "La guerre d'Algérie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La série suit les habitants d'un village du Jura de 1940 à 1945, et dure sept saisons.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_087",
+      "question": "Quels frères belges ont reçu deux Palmes d'or, en 1999 pour « Rosetta » et en 2005 pour « L'Enfant » ?",
+      "answers": [
+        {
+          "text": "Joel et Ethan Coen",
+          "correct": false
+        },
+        {
+          "text": "Paolo et Vittorio Taviani",
+          "correct": false
+        },
+        {
+          "text": "Jean-Pierre et Luc Dardenne",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils viennent de Seraing, près de Liège, où ils tournent souvent.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_088",
+      "question": "Quel film belge de 1992, en noir et blanc, prend la forme d'un faux documentaire sur un tueur suivi par une équipe de tournage ?",
+      "answers": [
+        {
+          "text": "Toto le héros",
+          "correct": false
+        },
+        {
+          "text": "Le Huitième Jour",
+          "correct": false
+        },
+        {
+          "text": "C'est arrivé près de chez vous",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Benoît Poelvoorde y joue le tueur. Le film a été présenté à Cannes à la Semaine de la critique.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_089",
+      "question": "Quel réalisateur belge a signé « Toto le héros » (1991) et « Le Huitième Jour » (1996) ?",
+      "answers": [
+        {
+          "text": "Bouli Lanners",
+          "correct": false
+        },
+        {
+          "text": "Jaco Van Dormael",
+          "correct": true
+        },
+        {
+          "text": "Lucas Belvaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pour « Le Huitième Jour », Daniel Auteuil et Pascal Duquenne ont partagé le prix d'interprétation masculine à Cannes.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_090",
+      "question": "Quel film de la Belge Chantal Akerman a été classé plus grand film de tous les temps par le sondage de la revue « Sight and Sound » en 2022 ?",
+      "answers": [
+        {
+          "text": "Jeanne Dielman, 23 quai du commerce, 1080 Bruxelles",
+          "correct": true
+        },
+        {
+          "text": "Les Rendez-vous d'Anna",
+          "correct": false
+        },
+        {
+          "text": "Toute une nuit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film, sorti en 1975, suit pendant trois jours le quotidien d'une femme au foyer.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_091",
+      "question": "Dans quelle commune du bord du lac Léman Jean-Luc Godard a-t-il passé ses dernières décennies ?",
+      "answers": [
+        {
+          "text": "Rolle",
+          "correct": true
+        },
+        {
+          "text": "Montreux",
+          "correct": false
+        },
+        {
+          "text": "Nyon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Né à Paris, le cinéaste avait aussi la nationalité suisse.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_092",
+      "question": "Dans quel pays Charlie Chaplin s'est-il installé en 1952 pour y vivre jusqu'à sa mort ?",
+      "answers": [
+        {
+          "text": "En Italie",
+          "correct": false
+        },
+        {
+          "text": "En Angleterre",
+          "correct": false
+        },
+        {
+          "text": "En Suisse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a vécu à Corsier-sur-Vevey. Son manoir est devenu en 2016 un musée, Chaplin's World.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_093",
+      "question": "Quel animal figure sur le trophée principal du festival de Locarno ?",
+      "answers": [
+        {
+          "text": "Un lion",
+          "correct": false
+        },
+        {
+          "text": "Un léopard",
+          "correct": true
+        },
+        {
+          "text": "Un ours",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lion d'or à Venise, Ours d'or à Berlin, Léopard d'or à Locarno.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_094",
+      "question": "Quel film de 2010 de Denis Villeneuve, adapté d'une pièce de Wajdi Mouawad, a été nommé à l'Oscar du meilleur film en langue étrangère ?",
+      "answers": [
+        {
+          "text": "Polytechnique",
+          "correct": false
+        },
+        {
+          "text": "Incendies",
+          "correct": true
+        },
+        {
+          "text": "Maelström",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pièce de Mouawad date de 2003.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_095",
+      "question": "Quel Québécois a réalisé « Blade Runner 2049 » (2017) puis le premier « Dune » (2021) ?",
+      "answers": [
+        {
+          "text": "Denis Villeneuve",
+          "correct": true
+        },
+        {
+          "text": "Xavier Dolan",
+          "correct": false
+        },
+        {
+          "text": "Jean-Marc Vallée",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Dune » a remporté six Oscars aux cérémonies de 2022.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_096",
+      "question": "Quel jeune Québécois a présenté à vingt ans « J'ai tué ma mère » à Cannes en 2009 ?",
+      "answers": [
+        {
+          "text": "Denys Arcand",
+          "correct": false
+        },
+        {
+          "text": "Philippe Falardeau",
+          "correct": false
+        },
+        {
+          "text": "Xavier Dolan",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a reçu ensuite le Prix du jury à Cannes en 2014 pour « Mommy », ex aequo avec Godard.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_097",
+      "question": "Quel film québécois de Denys Arcand a reçu l'Oscar du meilleur film en langue étrangère en 2004 ?",
+      "answers": [
+        {
+          "text": "Jésus de Montréal",
+          "correct": false
+        },
+        {
+          "text": "Le Déclin de l'empire américain",
+          "correct": false
+        },
+        {
+          "text": "Les Invasions barbares",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est la suite du « Déclin de l'empire américain » (1986). Marie-Josée Croze y a obtenu le prix d'interprétation féminine à Cannes.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_098",
+      "question": "Quel sport pratiquent les héros de la comédie québécoise « Les Boys » (1997) ?",
+      "answers": [
+        {
+          "text": "Le curling",
+          "correct": false
+        },
+        {
+          "text": "Le hockey sur glace",
+          "correct": true
+        },
+        {
+          "text": "Le baseball",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quatre films ont été tournés, le dernier en 2005, avant une série télévisée.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_099",
+      "question": "Dans « La Grande Séduction » (2003), quelle personne les habitants d'un village de pêcheurs isolé veulent-ils garder, pour décrocher l'implantation d'une usine ?",
+      "answers": [
+        {
+          "text": "Un médecin",
+          "correct": true
+        },
+        {
+          "text": "Un prêtre",
+          "correct": false
+        },
+        {
+          "text": "Un instituteur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un remake anglophone, « The Grand Seduction », est sorti en 2013 avec Brendan Gleeson.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_100",
+      "question": "Quel réalisateur québécois a signé « C.R.A.Z.Y. » (2005) puis « Dallas Buyers Club » (2013) ?",
+      "answers": [
+        {
+          "text": "Jean-Marc Vallée",
+          "correct": true
+        },
+        {
+          "text": "Robert Lepage",
+          "correct": false
+        },
+        {
+          "text": "Denis Côté",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Matthew McConaughey et Jared Leto ont reçu un Oscar pour « Dallas Buyers Club ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_101",
+      "question": "Quel organisme public canadien, fondé en 1939 et installé à Montréal, a produit les films d'animation de Norman McLaren ?",
+      "answers": [
+        {
+          "text": "Téléfilm Canada",
+          "correct": false
+        },
+        {
+          "text": "La Cinémathèque québécoise",
+          "correct": false
+        },
+        {
+          "text": "L'Office national du film",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Norman McLaren, né en Écosse, y a reçu l'Oscar du meilleur court métrage documentaire en 1953 pour « Voisins ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_102",
+      "question": "Quel cinéaste sénégalais, surnommé le « père du cinéma africain », a réalisé « La Noire de… » en 1966 ?",
+      "answers": [
+        {
+          "text": "Souleymane Cissé",
+          "correct": false
+        },
+        {
+          "text": "Ousmane Sembène",
+          "correct": true
+        },
+        {
+          "text": "Idrissa Ouédraogo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait d'abord été écrivain, avec le roman « Le Docker noir » en 1956.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_103",
+      "question": "Dans quelle ville se tient le Fespaco, grand festival du cinéma africain ?",
+      "answers": [
+        {
+          "text": "Dakar",
+          "correct": false
+        },
+        {
+          "text": "Ouagadougou",
+          "correct": true
+        },
+        {
+          "text": "Abidjan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fondé en 1969, le festival décerne l'Étalon de Yennenga.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_104",
+      "question": "Quel réalisateur malien a remporté le Prix du jury à Cannes en 1987 avec « Yeelen » ?",
+      "answers": [
+        {
+          "text": "Souleymane Cissé",
+          "correct": true
+        },
+        {
+          "text": "Cheick Oumar Sissoko",
+          "correct": false
+        },
+        {
+          "text": "Abderrahmane Sissako",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "« Yeelen » signifie « la lumière » en bambara.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_105",
+      "question": "Quel film de 2014 du Mauritanien Abderrahmane Sissako, sur l'occupation d'une ville malienne par des djihadistes, a reçu sept Césars en 2015 ?",
+      "answers": [
+        {
+          "text": "Bamako",
+          "correct": false
+        },
+        {
+          "text": "Atlantique",
+          "correct": false
+        },
+        {
+          "text": "Timbuktu",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a obtenu notamment les Césars du meilleur film et du meilleur réalisateur.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_106",
+      "question": "Quelle réalisatrice franco-sénégalaise a reçu le Grand Prix à Cannes en 2019 avec « Atlantique » ?",
+      "answers": [
+        {
+          "text": "Alice Diop",
+          "correct": false
+        },
+        {
+          "text": "Maïmouna Doucouré",
+          "correct": false
+        },
+        {
+          "text": "Mati Diop",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est la nièce de Djibril Diop Mambéty, auteur de « Touki Bouki ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_107",
+      "question": "Quel film de Gillo Pontecorvo, Lion d'or à Venise en 1966, reconstitue la lutte pour l'indépendance de l'Algérie ?",
+      "answers": [
+        {
+          "text": "Z",
+          "correct": false
+        },
+        {
+          "text": "La Bataille d'Alger",
+          "correct": true
+        },
+        {
+          "text": "L'Aveu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été interdit en France pendant plusieurs années. Il est tourné avec de nombreux acteurs non professionnels.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_108",
+      "question": "Quel film de Rachid Bouchareb (2006) a valu un prix d'interprétation collectif à ses acteurs à Cannes ?",
+      "answers": [
+        {
+          "text": "Indigènes",
+          "correct": true
+        },
+        {
+          "text": "Hors-la-loi",
+          "correct": false
+        },
+        {
+          "text": "Little Senegal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jamel Debbouze, Samy Naceri, Roschdy Zem, Sami Bouajila et Bernard Blancan l'ont reçu ensemble.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_109",
+      "question": "Quel film de Fellini, avec Marcello Mastroianni en journaliste mondain à Rome, a remporté la Palme d'or en 1960 ?",
+      "answers": [
+        {
+          "text": "La Dolce Vita",
+          "correct": true
+        },
+        {
+          "text": "Huit et demi",
+          "correct": false
+        },
+        {
+          "text": "La Strada",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film date de 1960. Le nom d'un personnage, le photographe Paparazzo, a donné le mot « paparazzi ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_110",
+      "question": "Quel film de Martin Scorsese, avec Robert De Niro en vétéran du Vietnam insomniaque, a reçu la Palme d'or en 1976 ?",
+      "answers": [
+        {
+          "text": "Raging Bull",
+          "correct": false
+        },
+        {
+          "text": "Mean Streets",
+          "correct": false
+        },
+        {
+          "text": "Taxi Driver",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jury de Cannes était présidé par Tennessee Williams.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_111",
+      "question": "Quel film de Quentin Tarantino a reçu la Palme d'or en 1994 ?",
+      "answers": [
+        {
+          "text": "Reservoir Dogs",
+          "correct": false
+        },
+        {
+          "text": "Pulp Fiction",
+          "correct": true
+        },
+        {
+          "text": "Kill Bill",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le président du jury était Clint Eastwood.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_112",
+      "question": "Quel film sud-coréen de 2019 a obtenu la Palme d'or, puis l'Oscar du meilleur film ?",
+      "answers": [
+        {
+          "text": "Burning",
+          "correct": false
+        },
+        {
+          "text": "Parasite",
+          "correct": true
+        },
+        {
+          "text": "Mademoiselle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est le premier film non anglophone à recevoir l'Oscar du meilleur film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_113",
+      "question": "Quelle réalisatrice néo-zélandaise est la première femme à avoir reçu la Palme d'or, en 1993 ?",
+      "answers": [
+        {
+          "text": "Jane Campion",
+          "correct": true
+        },
+        {
+          "text": "Sofia Coppola",
+          "correct": false
+        },
+        {
+          "text": "Agnès Varda",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle l'a obtenue ex aequo avec « Adieu ma concubine » de Chen Kaige.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_114",
+      "question": "Quelle réalisatrice française a reçu la Palme d'or en 2023 pour « Anatomie d'une chute » ?",
+      "answers": [
+        {
+          "text": "Céline Sciamma",
+          "correct": false
+        },
+        {
+          "text": "Julia Ducournau",
+          "correct": false
+        },
+        {
+          "text": "Justine Triet",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est la troisième femme à avoir reçu la Palme d'or, après Jane Campion et Julia Ducournau.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_115",
+      "question": "Qui, outre le réalisateur Abdellatif Kechiche, a reçu la Palme d'or 2013 pour « La Vie d'Adèle » ?",
+      "answers": [
+        {
+          "text": "Le producteur, Brahim Chioua",
+          "correct": false
+        },
+        {
+          "text": "Le compositeur, Michel Legrand",
+          "correct": false
+        },
+        {
+          "text": "Les deux actrices, Léa Seydoux et Adèle Exarchopoulos",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le président du jury, Steven Spielberg, a tenu à associer les deux actrices au prix.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_116",
+      "question": "Quel film de Robert Enrico, avec Philippe Noiret et Romy Schneider, a reçu le premier César du meilleur film, en 1976 ?",
+      "answers": [
+        {
+          "text": "Que la fête commence",
+          "correct": false
+        },
+        {
+          "text": "Le Vieux Fusil",
+          "correct": true
+        },
+        {
+          "text": "L'important c'est d'aimer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le sculpteur César Baldaccini a donné son nom à la statuette et en a dessiné le modèle.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_117",
+      "question": "Quel film de Régis Wargnier, avec Catherine Deneuve, a reçu l'Oscar du meilleur film étranger en 1993 ?",
+      "answers": [
+        {
+          "text": "Indochine",
+          "correct": true
+        },
+        {
+          "text": "Le Hussard sur le toit",
+          "correct": false
+        },
+        {
+          "text": "Un cœur en hiver",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Catherine Deneuve a aussi été nommée à l'Oscar de la meilleure actrice.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_118",
+      "question": "Quel film de Claude Lelouch a reçu la Palme d'or en 1966 et l'Oscar du meilleur film étranger ?",
+      "answers": [
+        {
+          "text": "Un homme et une femme",
+          "correct": true
+        },
+        {
+          "text": "Vivre pour vivre",
+          "correct": false
+        },
+        {
+          "text": "Les Uns et les Autres",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a partagé la Palme d'or avec « Signore & signori » de Pietro Germi. La musique de Francis Lai est connue de tous.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_119",
+      "question": "Quel film de Costa-Gavras (1969), sur l'assassinat d'un député grec, a reçu l'Oscar du meilleur film étranger ?",
+      "answers": [
+        {
+          "text": "L'Aveu",
+          "correct": false
+        },
+        {
+          "text": "Missing",
+          "correct": false
+        },
+        {
+          "text": "Z",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi reçu l'Oscar du meilleur montage. Yves Montand y joue le député.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_120",
+      "question": "Quel film de François Truffaut (1973), sur un tournage, a reçu l'Oscar du meilleur film étranger ?",
+      "answers": [
+        {
+          "text": "L'Enfant sauvage",
+          "correct": false
+        },
+        {
+          "text": "La Nuit américaine",
+          "correct": true
+        },
+        {
+          "text": "Baisers volés",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le titre désigne un procédé qui permet de filmer en plein jour des scènes censées se passer la nuit.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_121",
+      "question": "Quel documentaire sous-marin de Jacques-Yves Cousteau et Louis Malle a reçu la Palme d'or en 1956 ?",
+      "answers": [
+        {
+          "text": "Voyage au bout du monde",
+          "correct": false
+        },
+        {
+          "text": "Le Monde du silence",
+          "correct": true
+        },
+        {
+          "text": "Le Monde sans soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a aussi remporté l'Oscar du meilleur documentaire.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_122",
+      "question": "Quel documentaire français de 2005, sur les manchots, a reçu l'Oscar du meilleur documentaire ?",
+      "answers": [
+        {
+          "text": "La Marche de l'empereur",
+          "correct": true
+        },
+        {
+          "text": "Microcosmos",
+          "correct": false
+        },
+        {
+          "text": "Home",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été tourné en Terre Adélie, en Antarctique, par Luc Jacquet.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_123",
+      "question": "Quel film de Louis Malle, inspiré de ses souvenirs de pensionnat sous l'Occupation, a reçu le Lion d'or en 1987 ?",
+      "answers": [
+        {
+          "text": "Lacombe Lucien",
+          "correct": false
+        },
+        {
+          "text": "Le Souffle au cœur",
+          "correct": false
+        },
+        {
+          "text": "Au revoir les enfants",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi reçu sept Césars.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_124",
+      "question": "Dans quelle ville est décerné le Lion d'or ?",
+      "answers": [
+        {
+          "text": "Cannes",
+          "correct": false
+        },
+        {
+          "text": "Berlin",
+          "correct": false
+        },
+        {
+          "text": "Venise",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Mostra, créée en 1932, est le plus ancien festival de cinéma du monde.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_125",
+      "question": "Quel film de 1941, réalisé par Orson Welles, s'ouvre sur le mot « Rosebud » murmuré par un mourant ?",
+      "answers": [
+        {
+          "text": "Le Troisième Homme",
+          "correct": false
+        },
+        {
+          "text": "Citizen Kane",
+          "correct": true
+        },
+        {
+          "text": "La Splendeur des Amberson",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Welles avait vingt-cinq ans au moment du tournage, et jouait le rôle principal.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_126",
+      "question": "Dans quel film de 1942 Humphrey Bogart dit-il « Here's looking at you, kid » ?",
+      "answers": [
+        {
+          "text": "Casablanca",
+          "correct": true
+        },
+        {
+          "text": "Le Faucon maltais",
+          "correct": false
+        },
+        {
+          "text": "Le Grand Sommeil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La phrase « Play it again, Sam » n'est jamais prononcée telle quelle dans le film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_127",
+      "question": "Quel film de 1939, avec Vivien Leigh dans le rôle de Scarlett O'Hara, se déroule pendant la guerre de Sécession ?",
+      "answers": [
+        {
+          "text": "Autant en emporte le vent",
+          "correct": true
+        },
+        {
+          "text": "Rebecca",
+          "correct": false
+        },
+        {
+          "text": "La Foire aux illusions",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hattie McDaniel est devenue la première actrice noire à recevoir un Oscar, pour un second rôle.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_128",
+      "question": "Quel film de Hitchcock (1960) contient une scène de douche devenue célèbre ?",
+      "answers": [
+        {
+          "text": "Les Oiseaux",
+          "correct": false
+        },
+        {
+          "text": "Fenêtre sur cour",
+          "correct": false
+        },
+        {
+          "text": "Psychose",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bernard Herrmann a composé une musique uniquement pour instruments à cordes.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_129",
+      "question": "Quel écrivain de science-fiction a coécrit avec Stanley Kubrick le scénario de « 2001 : l'Odyssée de l'espace » ?",
+      "answers": [
+        {
+          "text": "Isaac Asimov",
+          "correct": false
+        },
+        {
+          "text": "Arthur C. Clarke",
+          "correct": true
+        },
+        {
+          "text": "Ray Bradbury",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film date de 1968, bien avant l'arrivée de l'image de synthèse.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_130",
+      "question": "Quel réalisateur américain a signé « La Guerre des étoiles » en 1977 ?",
+      "answers": [
+        {
+          "text": "Steven Spielberg",
+          "correct": false
+        },
+        {
+          "text": "George Lucas",
+          "correct": true
+        },
+        {
+          "text": "Ridley Scott",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce film est devenu l'épisode IV de la saga après coup.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_131",
+      "question": "Quel film de 1982 raconte l'amitié d'un garçon et d'un extraterrestre resté sur Terre ?",
+      "answers": [
+        {
+          "text": "E.T. l'extra-terrestre",
+          "correct": true
+        },
+        {
+          "text": "Rencontres du troisième type",
+          "correct": false
+        },
+        {
+          "text": "Les Goonies",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film a été tourné dans l'ordre chronologique, ce qui est rare, afin d'aider les enfants acteurs.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_132",
+      "question": "Quel film de 1993 de Spielberg, tiré d'un roman de Michael Crichton, ressuscite des dinosaures à partir d'ADN conservé dans de l'ambre ?",
+      "answers": [
+        {
+          "text": "Le Monde perdu",
+          "correct": false
+        },
+        {
+          "text": "Godzilla",
+          "correct": false
+        },
+        {
+          "text": "Jurassic Park",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Michael Crichton avait aussi créé la série « Urgences » en 1994.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_133",
+      "question": "Quel acteur joue Vito Corleone dans « Le Parrain » (1972) ?",
+      "answers": [
+        {
+          "text": "Al Pacino",
+          "correct": false
+        },
+        {
+          "text": "Robert De Niro",
+          "correct": false
+        },
+        {
+          "text": "Marlon Brando",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Marlon Brando a refusé l'Oscar, et a envoyé à sa place une militante, Sacheen Littlefeather.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_134",
+      "question": "Dans quel film de 1994, avec Tom Hanks, entend-on que la vie est comme une boîte de chocolats ?",
+      "answers": [
+        {
+          "text": "Philadelphia",
+          "correct": false
+        },
+        {
+          "text": "Forrest Gump",
+          "correct": true
+        },
+        {
+          "text": "Big",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film a remporté six Oscars, dont celui du meilleur film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_135",
+      "question": "Quelle couleur de pilule Neo avale-t-il pour découvrir la vérité dans « Matrix » (1999) ?",
+      "answers": [
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Bleue",
+          "correct": false
+        },
+        {
+          "text": "Verte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'effet de ralenti autour des personnages, le « bullet time », est devenu célèbre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_136",
+      "question": "Qui a réalisé la trilogie du « Seigneur des anneaux » (2001-2003) ?",
+      "answers": [
+        {
+          "text": "Peter Jackson",
+          "correct": true
+        },
+        {
+          "text": "Sam Raimi",
+          "correct": false
+        },
+        {
+          "text": "Tim Burton",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les trois films ont été tournés en même temps, en Nouvelle-Zélande.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_137",
+      "question": "Comment les Français ont-ils surnommé le célèbre vagabond au chapeau melon et à la canne de Charlie Chaplin ?",
+      "answers": [
+        {
+          "text": "Pierrot",
+          "correct": false
+        },
+        {
+          "text": "Gavroche",
+          "correct": false
+        },
+        {
+          "text": "Charlot",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Français l'appellent Charlot depuis les années 1910.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_138",
+      "question": "Quel film Pixar de 1995 est le premier long métrage entièrement en images de synthèse ?",
+      "answers": [
+        {
+          "text": "Le Monde de Nemo",
+          "correct": false
+        },
+        {
+          "text": "Toy Story",
+          "correct": true
+        },
+        {
+          "text": "Les Indestructibles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Woody et Buzz l'Éclair en sont les héros.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_139",
+      "question": "Quel film d'animation japonais de 2001 a reçu l'Ours d'or à Berlin puis l'Oscar du meilleur film d'animation ?",
+      "answers": [
+        {
+          "text": "Princesse Mononoké",
+          "correct": false
+        },
+        {
+          "text": "Le Voyage de Chihiro",
+          "correct": true
+        },
+        {
+          "text": "Mon voisin Totoro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est de Hayao Miyazaki, cofondateur du studio Ghibli.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_140",
+      "question": "Quel film américain de 1960, avec Yul Brynner et Steve McQueen, est le remake d'un film de Kurosawa sorti en 1954 ?",
+      "answers": [
+        {
+          "text": "Les Sept Mercenaires",
+          "correct": true
+        },
+        {
+          "text": "La Grande Évasion",
+          "correct": false
+        },
+        {
+          "text": "Rio Bravo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film de Kurosawa s'appelle « Les Sept Samouraïs ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_141",
+      "question": "Quel film de 1957 d'Ingmar Bergman montre un chevalier jouant aux échecs avec la Mort ?",
+      "answers": [
+        {
+          "text": "Les Fraises sauvages",
+          "correct": false
+        },
+        {
+          "text": "Persona",
+          "correct": false
+        },
+        {
+          "text": "Le Septième Sceau",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film a reçu le Prix spécial du jury à Cannes en 1957.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_142",
+      "question": "Quels deux cinéastes japonais ont fondé en 1985 le studio Ghibli avec Toshio Suzuki ?",
+      "answers": [
+        {
+          "text": "Akira Kurosawa et Yasujirō Ozu",
+          "correct": false
+        },
+        {
+          "text": "Katsuhiro Otomo et Mamoru Oshii",
+          "correct": false
+        },
+        {
+          "text": "Hayao Miyazaki et Isao Takahata",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Ghibli » est un mot italien qui désigne un vent chaud venu du Sahara.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_143",
+      "question": "Quel film muet soviétique de 1925 contient la célèbre scène de l'escalier d'Odessa ?",
+      "answers": [
+        {
+          "text": "La Grève",
+          "correct": false
+        },
+        {
+          "text": "Le Cuirassé Potemkine",
+          "correct": true
+        },
+        {
+          "text": "Octobre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eisenstein est l'auteur du film, et de la théorie du montage.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_144",
+      "question": "Dans quel film Dark Vador révèle-t-il à Luke qu'il est son père ?",
+      "answers": [
+        {
+          "text": "L'Empire contre-attaque",
+          "correct": true
+        },
+        {
+          "text": "Un nouvel espoir",
+          "correct": false
+        },
+        {
+          "text": "Le Retour du Jedi",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film est sorti en 1980.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_145",
+      "question": "Dans quelle ville américaine se déroule « Sur écoute » (« The Wire ») ?",
+      "answers": [
+        {
+          "text": "Baltimore",
+          "correct": true
+        },
+        {
+          "text": "Chicago",
+          "correct": false
+        },
+        {
+          "text": "Detroit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "David Simon, ancien journaliste judiciaire, en est le créateur.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_146",
+      "question": "Qui est assassinée au début de « Twin Peaks » (1990), la série de David Lynch et Mark Frost ?",
+      "answers": [
+        {
+          "text": "Audrey Horne",
+          "correct": false
+        },
+        {
+          "text": "Shelly Johnson",
+          "correct": false
+        },
+        {
+          "text": "Laura Palmer",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Qui a tué Laura Palmer ? » a tenu les téléspectateurs en haleine.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_147",
+      "question": "Quel dessinateur a créé « Les Simpson » ?",
+      "answers": [
+        {
+          "text": "Seth MacFarlane",
+          "correct": false
+        },
+        {
+          "text": "Matt Groening",
+          "correct": true
+        },
+        {
+          "text": "Trey Parker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a donné à plusieurs personnages les prénoms de sa propre famille.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_148",
+      "question": "Comment s'appelle le vaisseau du Docteur dans « Doctor Who » ?",
+      "answers": [
+        {
+          "text": "Le Nautilus",
+          "correct": false
+        },
+        {
+          "text": "Le TARDIS",
+          "correct": true
+        },
+        {
+          "text": "L'Enterprise",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a l'apparence d'une cabine de police britannique bleue.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_149",
+      "question": "Dans quel domaine travaille Don Draper dans la série « Mad Men » ?",
+      "answers": [
+        {
+          "text": "La publicité",
+          "correct": true
+        },
+        {
+          "text": "La banque",
+          "correct": false
+        },
+        {
+          "text": "L'édition",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'action se passe à New York dans les années 1960.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_150",
+      "question": "De quel pays vient la série « Squid Game » (2021) ?",
+      "answers": [
+        {
+          "text": "Le Japon",
+          "correct": false
+        },
+        {
+          "text": "La Chine",
+          "correct": false
+        },
+        {
+          "text": "La Corée du Sud",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les participants jouent à « Un, deux, trois, soleil », un jeu d'enfants.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_151",
+      "question": "Comment appelle-t-on, au cinéma, un mouvement de caméra posée sur des rails ?",
+      "answers": [
+        {
+          "text": "Un panoramique",
+          "correct": false
+        },
+        {
+          "text": "Un fondu",
+          "correct": false
+        },
+        {
+          "text": "Un travelling",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot vient de l'anglais « to travel ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_152",
+      "question": "Comment s'appelle la claquette qu'on referme au début de chaque prise, avec le numéro de scène ?",
+      "answers": [
+        {
+          "text": "Le gobo",
+          "correct": false
+        },
+        {
+          "text": "Le clap",
+          "correct": true
+        },
+        {
+          "text": "Le fader",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le claquement permet de synchroniser l'image et le son.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_153",
+      "question": "Quel film de 1927 est considéré comme le premier long métrage parlant à succès ?",
+      "answers": [
+        {
+          "text": "Le Chanteur de jazz",
+          "correct": true
+        },
+        {
+          "text": "Metropolis",
+          "correct": false
+        },
+        {
+          "text": "L'Aurore",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Al Jolson y dit « Vous n'avez encore rien entendu ».",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_154",
+      "question": "Dans quelle ville de Provence les Lumière ont-ils filmé l'arrivée d'un train en gare ?",
+      "answers": [
+        {
+          "text": "La Ciotat",
+          "correct": true
+        },
+        {
+          "text": "Avignon",
+          "correct": false
+        },
+        {
+          "text": "Toulon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Ciotat abrite aussi l'Eden Théâtre, souvent présenté comme l'un des plus anciens cinémas du monde.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_155",
+      "question": "Quelle actrice joue Camille dans « Le Mépris » (1963) de Jean-Luc Godard ?",
+      "answers": [
+        {
+          "text": "Jeanne Moreau",
+          "correct": false
+        },
+        {
+          "text": "Anna Karina",
+          "correct": false
+        },
+        {
+          "text": "Brigitte Bardot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fritz Lang y joue son propre rôle de réalisateur.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_156",
+      "question": "Combien d'épisodes compte au total la série « Les Soprano » ?",
+      "type": "estimate",
+      "answer": 86,
+      "min": 10,
+      "max": 300,
+      "unit": "épisodes",
+      "difficulty": "medium",
+      "fun_fact": "Le créateur David Chase avait d'abord imaginé l'histoire comme un film sur un mafieux qui consulte une psychiatre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_157",
+      "question": "Combien d'épisodes compte au total la série « Game of Thrones » ?",
+      "type": "estimate",
+      "answer": 73,
+      "min": 10,
+      "max": 300,
+      "unit": "épisodes",
+      "difficulty": "medium",
+      "fun_fact": "Les six premières saisons comptent dix épisodes chacune. La dernière n'en compte que six, presque tous proches de la durée d'un film.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_158",
+      "question": "Combien d'épisodes compte au total la série « Breaking Bad » ?",
+      "type": "estimate",
+      "answer": 62,
+      "min": 10,
+      "max": 200,
+      "unit": "épisodes",
+      "difficulty": "medium",
+      "fun_fact": "Les seize derniers épisodes ont été diffusés en deux blocs de huit, avec près d'un an de pause entre les deux.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_159",
+      "question": "Quelle est la hauteur d'une statuette des Oscars, en centimètres ?",
+      "type": "estimate",
+      "answer": 34,
+      "min": 5,
+      "max": 100,
+      "unit": "cm",
+      "difficulty": "medium",
+      "fun_fact": "Depuis les années 1950, les lauréats doivent d'abord proposer leur statuette à l'Académie pour un dollar avant de pouvoir la vendre.",
+      "category": "Cinéma & séries"
+    },
+    {
+      "id": "film_fr_160",
+      "question": "À combien d'images par seconde défile un film de cinéma classique avec son ?",
+      "type": "estimate",
+      "answer": 24,
+      "min": 5,
+      "max": 120,
+      "unit": "images par seconde",
+      "difficulty": "easy",
+      "fun_fact": "À l'époque du muet, la cadence variait souvent entre 16 et 20 images par seconde. Le son a imposé une vitesse fixe.",
+      "category": "Cinéma & séries"
+    }
+  ]
+}
