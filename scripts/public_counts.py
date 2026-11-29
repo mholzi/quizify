@@ -57,7 +57,7 @@ THEMES: list[tuple[str, tuple[str, ...]]] = [
     ("Technik / Technology",
      ("technik-de", "tech-en", "tecnologia-es", "technologie-fr")),
     ("Film & Serien / Film & TV",
-     ("film-serien-de", "film-tv-en", "cine-series-es")),
+     ("film-serien-de", "film-tv-en", "cine-series-es", "cinema-series-fr")),
     ("Kunst & Literatur / Art & Literature",
      ("kunst-literatur-de", "art-literature-en", "arte-literatura-es")),
     ("Videospiele / Video Games",
