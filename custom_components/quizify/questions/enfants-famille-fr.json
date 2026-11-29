@@ -1,0 +1,3323 @@
+{
+  "name": "Enfants & famille",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "enfants_fr_001",
+      "question": "Que voit-on dans le ciel quand il pleut et qu'il y a du soleil en même temps ?",
+      "answers": [
+        {
+          "text": "Une étoile filante",
+          "correct": false
+        },
+        {
+          "text": "Une aurore",
+          "correct": false
+        },
+        {
+          "text": "Un arc-en-ciel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La lumière du Soleil se sépare en couleurs dans les gouttes d'eau.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_002",
+      "question": "Quel professeur un peu sourd invente un sous-marin en forme de requin pour Tintin ?",
+      "answers": [
+        {
+          "text": "Séraphin Lampion",
+          "correct": false
+        },
+        {
+          "text": "Le professeur Tournesol",
+          "correct": true
+        },
+        {
+          "text": "Le capitaine Haddock",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le professeur Tournesol invente aussi une fusée pour aller sur la Lune.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_003",
+      "question": "Combien de lettres compte l'alphabet français ?",
+      "answers": [
+        {
+          "text": "30",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "26",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y a 6 voyelles (a, e, i, o, u, y) et 20 consonnes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_004",
+      "question": "Comment s'appelle l'étoile au centre de notre système solaire ?",
+      "answers": [
+        {
+          "text": "La Lune",
+          "correct": false
+        },
+        {
+          "text": "Sirius",
+          "correct": false
+        },
+        {
+          "text": "Le Soleil",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Soleil est une étoile. Il nous donne de la lumière et de la chaleur.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_005",
+      "question": "Combien de temps met la Terre pour faire un tour complet sur elle-même ?",
+      "answers": [
+        {
+          "text": "24 heures",
+          "correct": true
+        },
+        {
+          "text": "365 jours",
+          "correct": false
+        },
+        {
+          "text": "12 heures",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est ce tour qui crée le jour et la nuit.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_006",
+      "question": "Quel capitaine voyage sous la mer à bord du Nautilus, dans le roman de Jules Verne ?",
+      "answers": [
+        {
+          "text": "Le capitaine Nemo",
+          "correct": true
+        },
+        {
+          "text": "Le capitaine Crochet",
+          "correct": false
+        },
+        {
+          "text": "Le capitaine Haddock",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Nautilus est un sous-marin imaginaire. Le roman s'appelle « Vingt mille lieues sous les mers ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_007",
+      "question": "Dans le dessin animé « Bob l'éponge », dans quoi vit Bob au fond de l'océan ?",
+      "answers": [
+        {
+          "text": "Un citron",
+          "correct": false
+        },
+        {
+          "text": "Un coquillage",
+          "correct": false
+        },
+        {
+          "text": "Un ananas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bob l'éponge travaille dans un restaurant, le Crabe Croustillant.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_008",
+      "question": "Comment s'appelle la partie colorée de l'œil ?",
+      "answers": [
+        {
+          "text": "La cornée",
+          "correct": false
+        },
+        {
+          "text": "L'iris",
+          "correct": true
+        },
+        {
+          "text": "La pupille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'iris peut être bleu, vert, marron ou gris.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_009",
+      "question": "Quelle fleur le Petit Prince protège-t-il sous un globe de verre ?",
+      "answers": [
+        {
+          "text": "Une rose",
+          "correct": true
+        },
+        {
+          "text": "Une tulipe",
+          "correct": false
+        },
+        {
+          "text": "Une marguerite",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Antoine de Saint-Exupéry a publié « Le Petit Prince » en 1943.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_010",
+      "question": "Parmi ces fruits, lequel est une vraie baie pour les botanistes ?",
+      "answers": [
+        {
+          "text": "La framboise",
+          "correct": false
+        },
+        {
+          "text": "La banane",
+          "correct": true
+        },
+        {
+          "text": "La fraise",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La fraise et la framboise ne sont pas de vraies baies, même si on les appelle souvent ainsi.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_011",
+      "question": "Comment s'appelle l'engin qui emmène les astronautes dans l'espace ?",
+      "answers": [
+        {
+          "text": "Un hélicoptère",
+          "correct": false
+        },
+        {
+          "text": "Un sous-marin",
+          "correct": false
+        },
+        {
+          "text": "Une fusée",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une fusée doit aller très vite pour quitter l'air de la Terre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_012",
+      "question": "Combien de cœurs une pieuvre a-t-elle ?",
+      "type": "estimate",
+      "answer": 3,
+      "min": 0,
+      "max": 20,
+      "unit": "cœurs",
+      "difficulty": "easy",
+      "fun_fact": "Elle en a trois : deux envoient le sang vers les branchies et un vers le reste du corps. Son sang est bleuté.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_013",
+      "question": "Dans quel continent se passe l'histoire de Kirikou, le petit garçon courageux ?",
+      "answers": [
+        {
+          "text": "L'Afrique",
+          "correct": true
+        },
+        {
+          "text": "L'Asie",
+          "correct": false
+        },
+        {
+          "text": "L'Amérique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Kirikou et la sorcière » est un film d'animation français sorti en 1998.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_014",
+      "question": "Quel nain de Blanche-Neige éternue tout le temps ?",
+      "answers": [
+        {
+          "text": "Timide",
+          "correct": false
+        },
+        {
+          "text": "Grincheux",
+          "correct": false
+        },
+        {
+          "text": "Atchoum",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les sept nains s'appellent Prof, Grincheux, Joyeux, Dormeur, Timide, Simplet et Atchoum.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_015",
+      "question": "Qu'est-ce qui a des dents mais ne mord jamais ?",
+      "answers": [
+        {
+          "text": "Un peigne",
+          "correct": true
+        },
+        {
+          "text": "Un chien",
+          "correct": false
+        },
+        {
+          "text": "Un crocodile",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est une devinette classique.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_016",
+      "question": "Quel canard de Disney porte une casquette de marin et se met souvent en colère ?",
+      "answers": [
+        {
+          "text": "Donald",
+          "correct": true
+        },
+        {
+          "text": "Picsou",
+          "correct": false
+        },
+        {
+          "text": "Dingo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Donald a trois neveux : Riri, Fifi et Loulou.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_017",
+      "question": "Que veulent dire les lettres CP à l'école ?",
+      "answers": [
+        {
+          "text": "Classe privée",
+          "correct": false
+        },
+        {
+          "text": "Cours de plein air",
+          "correct": false
+        },
+        {
+          "text": "Cours préparatoire",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au CP, on apprend à lire et à écrire. C'est la première classe de l'école élémentaire.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_018",
+      "question": "Combien font 7 × 8 ?",
+      "answers": [
+        {
+          "text": "54",
+          "correct": false
+        },
+        {
+          "text": "56",
+          "correct": true
+        },
+        {
+          "text": "63",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pour s'en souvenir : 5, 6, 7, 8 donne 56 = 7 × 8.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_019",
+      "question": "Dans quelle école de sorciers Harry Potter étudie-t-il ?",
+      "answers": [
+        {
+          "text": "Beauxbâtons",
+          "correct": false
+        },
+        {
+          "text": "Durmstrang",
+          "correct": false
+        },
+        {
+          "text": "Poudlard",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les élèves de Poudlard sont répartis en quatre maisons dont Gryffondor et Serpentard.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_020",
+      "question": "Quelle grosse pierre Obélix livre-t-il ?",
+      "answers": [
+        {
+          "text": "Des dolmens",
+          "correct": false
+        },
+        {
+          "text": "Des pyramides",
+          "correct": false
+        },
+        {
+          "text": "Des menhirs",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Obélix est tailleur de pierre et livreur de menhirs.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_021",
+      "question": "De quelle couleur sont les Schtroumpfs ?",
+      "answers": [
+        {
+          "text": "Rouges",
+          "correct": false
+        },
+        {
+          "text": "Bleus",
+          "correct": true
+        },
+        {
+          "text": "Verts",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Schtroumpfs mesurent « trois pommes » de haut et vivent dans des maisons en forme de champignons.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_022",
+      "question": "Quelle petite fille porte une galette à sa grand-mère en traversant la forêt ?",
+      "answers": [
+        {
+          "text": "La Belle au bois dormant",
+          "correct": false
+        },
+        {
+          "text": "Le Petit Chaperon rouge",
+          "correct": true
+        },
+        {
+          "text": "Le Petit Poucet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le conte a été écrit par Charles Perrault. Le petit chaperon est un capuchon rouge.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_023",
+      "question": "Dans la comptine, en quoi se transforme la souris verte qui courait dans l'herbe ?",
+      "answers": [
+        {
+          "text": "En grenouille",
+          "correct": false
+        },
+        {
+          "text": "En escargot tout chaud",
+          "correct": true
+        },
+        {
+          "text": "En papillon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La comptine est très ancienne, et on la chante souvent avec des gestes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_024",
+      "question": "Dans « Vice-versa », quelle émotion est de couleur jaune ?",
+      "answers": [
+        {
+          "text": "Colère",
+          "correct": false
+        },
+        {
+          "text": "Tristesse",
+          "correct": false
+        },
+        {
+          "text": "Joie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les autres émotions du film sont la tristesse, la peur, la colère et le dégoût.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_025",
+      "question": "Comment dit-on « merci » en espagnol ?",
+      "answers": [
+        {
+          "text": "Gracias",
+          "correct": true
+        },
+        {
+          "text": "Danke",
+          "correct": false
+        },
+        {
+          "text": "Grazie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On dit aussi « por favor » pour « s'il te plaît ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_026",
+      "question": "Quel animal est Bill, le compagnon du petit Boule ?",
+      "answers": [
+        {
+          "text": "Un lapin",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": false
+        },
+        {
+          "text": "Un chien",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bill est un cocker. Les aventures de Boule et Bill sont dessinées par Jean Roba.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_027",
+      "question": "Quel habitant du village gaulois est le barde que tout le monde empêche de chanter ?",
+      "answers": [
+        {
+          "text": "Ordralfabétix",
+          "correct": false
+        },
+        {
+          "text": "Assurancetourix",
+          "correct": true
+        },
+        {
+          "text": "Cétautomatix",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À la fin des banquets, les villageois l'attachent à un arbre pour avoir la paix.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_028",
+      "question": "Quelle planète est surnommée la planète bleue ?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "La Terre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vue de l'espace, la Terre est bleue, car elle est couverte d'eau en grande partie.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_029",
+      "question": "Quel métier Spirou exerce-t-il dans un grand hôtel au début de ses aventures ?",
+      "answers": [
+        {
+          "text": "Cuisinier",
+          "correct": false
+        },
+        {
+          "text": "Groom",
+          "correct": true
+        },
+        {
+          "text": "Jardinier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il porte un uniforme rouge avec un calot sur la tête.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_030",
+      "question": "Quel Français a inventé le braille, l'écriture en points pour les aveugles, à l'âge de quinze ans ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Louis Braille",
+          "correct": true
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Louis Braille a perdu la vue très jeune.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_031",
+      "question": "Comment s'appelle le petit chien blanc de Tintin ?",
+      "answers": [
+        {
+          "text": "Idéfix",
+          "correct": false
+        },
+        {
+          "text": "Milou",
+          "correct": true
+        },
+        {
+          "text": "Rantanplan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans les albums, les pensées de Milou apparaissent dans les bulles, mais les personnages ne l'entendent pas.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_032",
+      "question": "Dans « Au clair de la lune », que demande-t-on à Pierrot de prêter ?",
+      "answers": [
+        {
+          "text": "Son chapeau",
+          "correct": false
+        },
+        {
+          "text": "Son crayon",
+          "correct": false
+        },
+        {
+          "text": "Sa plume",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le voisin veut écrire un mot, car sa chandelle est morte.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_033",
+      "question": "Comment s'appelle le chien de Lucky Luke, qui n'est pas très malin ?",
+      "answers": [
+        {
+          "text": "Milou",
+          "correct": false
+        },
+        {
+          "text": "Rantanplan",
+          "correct": true
+        },
+        {
+          "text": "Idéfix",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rantanplan est connu pour être le chien le plus bête de l'Ouest, mais il est très gentil.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_034",
+      "question": "Quel animal vient chercher ta dent de lait sous l'oreiller, selon la tradition ?",
+      "answers": [
+        {
+          "text": "Le petit lapin",
+          "correct": false
+        },
+        {
+          "text": "La fée Clochette",
+          "correct": false
+        },
+        {
+          "text": "La petite souris",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle laisse souvent une pièce à la place de la dent.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_035",
+      "question": "En quel mois a lieu la rentrée des classes en France ?",
+      "answers": [
+        {
+          "text": "En septembre",
+          "correct": true
+        },
+        {
+          "text": "En janvier",
+          "correct": false
+        },
+        {
+          "text": "En juin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les grandes vacances d'été durent environ deux mois, en juillet et en août.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_036",
+      "question": "Comment s'appelle le chien d'Obélix ?",
+      "answers": [
+        {
+          "text": "Idéfix",
+          "correct": true
+        },
+        {
+          "text": "Rantanplan",
+          "correct": false
+        },
+        {
+          "text": "Milou",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Idéfix est tout petit, mais il pleure quand on abat un arbre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_037",
+      "question": "Quel animal jaune à taches noires a une très longue queue dans la jungle de Palombie ?",
+      "answers": [
+        {
+          "text": "Le Marsupilami",
+          "correct": true
+        },
+        {
+          "text": "Le Schtroumpf",
+          "correct": false
+        },
+        {
+          "text": "Le guépard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Marsupilami a été dessiné par André Franquin.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_038",
+      "question": "Quelle princesse Disney vit sous la mer et rêve de marcher sur terre ?",
+      "answers": [
+        {
+          "text": "Ariel",
+          "correct": true
+        },
+        {
+          "text": "Cendrillon",
+          "correct": false
+        },
+        {
+          "text": "Jasmine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son film s'appelle « La Petite Sirène », d'après un conte du Danois Hans Christian Andersen.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_039",
+      "question": "Dans « Aladdin », qui sort de la lampe magique ?",
+      "answers": [
+        {
+          "text": "Un dragon",
+          "correct": false
+        },
+        {
+          "text": "Une fée",
+          "correct": false
+        },
+        {
+          "text": "Un génie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le génie peut exaucer trois vœux.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_040",
+      "question": "Qui apporte les œufs en chocolat à Pâques, selon la tradition française ?",
+      "answers": [
+        {
+          "text": "Les cloches",
+          "correct": true
+        },
+        {
+          "text": "Le lapin",
+          "correct": false
+        },
+        {
+          "text": "Les poules",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les cloches des églises partent à Rome et reviennent en lâchant des œufs.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_041",
+      "question": "Quel os protège ton cerveau ?",
+      "answers": [
+        {
+          "text": "Le fémur",
+          "correct": false
+        },
+        {
+          "text": "Le crâne",
+          "correct": true
+        },
+        {
+          "text": "La côte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le crâne est composé de plusieurs os soudés ensemble.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_042",
+      "question": "Quel fruit endort Blanche-Neige quand elle le croque ?",
+      "answers": [
+        {
+          "text": "Une cerise",
+          "correct": false
+        },
+        {
+          "text": "Une poire",
+          "correct": false
+        },
+        {
+          "text": "Une pomme",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pomme a été ensorcelée par la méchante reine, mais un prince réveille Blanche-Neige.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_043",
+      "question": "Comment s'appelle le frère de Mario, qui porte une casquette et un habit verts ?",
+      "answers": [
+        {
+          "text": "Wario",
+          "correct": false
+        },
+        {
+          "text": "Yoshi",
+          "correct": false
+        },
+        {
+          "text": "Luigi",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mario et Luigi sont deux plombiers dans les jeux de Nintendo.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_044",
+      "question": "Combien d'yeux une abeille a-t-elle ?",
+      "type": "estimate",
+      "answer": 5,
+      "min": 0,
+      "max": 20,
+      "unit": "yeux",
+      "difficulty": "easy",
+      "fun_fact": "Elle a deux gros yeux sur les côtés de la tête et trois petits yeux sur le dessus.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_045",
+      "question": "De quel pays viennent les briques Lego ?",
+      "answers": [
+        {
+          "text": "Des États-Unis",
+          "correct": false
+        },
+        {
+          "text": "Du Japon",
+          "correct": false
+        },
+        {
+          "text": "Du Danemark",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lego vient de deux mots danois qui veulent dire « joue bien ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_046",
+      "question": "Dans la comptine, quel moine est invité à se réveiller pour sonner les matines ?",
+      "answers": [
+        {
+          "text": "Frère Jacques",
+          "correct": true
+        },
+        {
+          "text": "Frère Gaston",
+          "correct": false
+        },
+        {
+          "text": "Frère Pierre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Frère Jacques » se chante souvent en canon : plusieurs groupes chantent la même mélodie, l'un après l'autre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_047",
+      "question": "Quel animal demande au Petit Prince de l'apprivoiser ?",
+      "answers": [
+        {
+          "text": "Le renard",
+          "correct": true
+        },
+        {
+          "text": "Le serpent",
+          "correct": false
+        },
+        {
+          "text": "Le mouton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le renard lui apprend un secret : on ne voit bien qu'avec le cœur.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_048",
+      "question": "Quel animal a des pupilles rectangulaires ?",
+      "answers": [
+        {
+          "text": "Le chat",
+          "correct": false
+        },
+        {
+          "text": "La chèvre",
+          "correct": true
+        },
+        {
+          "text": "Le lion",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ses yeux lui permettent de bien voir autour d'elle, même en broutant.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_049",
+      "question": "Dans « Le Petit Poucet », que laisse tomber l'enfant la première fois pour retrouver son chemin ?",
+      "answers": [
+        {
+          "text": "Des cailloux blancs",
+          "correct": true
+        },
+        {
+          "text": "Des miettes de pain",
+          "correct": false
+        },
+        {
+          "text": "Des feuilles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La deuxième fois, il utilise des miettes de pain, mais les oiseaux les mangent.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_050",
+      "question": "Quel animal porte sa maison sur son dos ?",
+      "answers": [
+        {
+          "text": "L'escargot",
+          "correct": true
+        },
+        {
+          "text": "Le hérisson",
+          "correct": false
+        },
+        {
+          "text": "La fourmi",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La coquille de l'escargot grandit avec lui.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_051",
+      "question": "Quel druide prépare la potion magique du village gaulois ?",
+      "answers": [
+        {
+          "text": "Panoramix",
+          "correct": true
+        },
+        {
+          "text": "Abraracourcix",
+          "correct": false
+        },
+        {
+          "text": "Assurancetourix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pour sa potion, il cueille du gui avec une serpe d'or.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_052",
+      "question": "Comment s'appelle l'école des tout-petits, avant le CP ?",
+      "answers": [
+        {
+          "text": "Le collège",
+          "correct": false
+        },
+        {
+          "text": "La maternelle",
+          "correct": true
+        },
+        {
+          "text": "Le lycée",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On y apprend à dessiner, à chanter et à jouer avec les autres. En France, on y entre souvent vers trois ans.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_053",
+      "question": "Quel est le métier de Cétautomatix, dans le village d'Astérix ?",
+      "answers": [
+        {
+          "text": "Poissonnier",
+          "correct": false
+        },
+        {
+          "text": "Chef du village",
+          "correct": false
+        },
+        {
+          "text": "Forgeron",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il fabrique des épées, des casques et des boucliers.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_054",
+      "question": "Comment s'appelle le valet du capitaine Haddock au château de Moulinsart ?",
+      "answers": [
+        {
+          "text": "Nestor",
+          "correct": true
+        },
+        {
+          "text": "Séraphin",
+          "correct": false
+        },
+        {
+          "text": "Alfred",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Nestor est un valet très discret et très poli.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_055",
+      "question": "Tous les combien d'années février a-t-il 29 jours ?",
+      "answers": [
+        {
+          "text": "Tous les 4 ans",
+          "correct": true
+        },
+        {
+          "text": "Tous les 2 ans",
+          "correct": false
+        },
+        {
+          "text": "Tous les 10 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On appelle ces années les années bissextiles. Le jour en plus est le 29 février.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_056",
+      "question": "Laquelle de ces couleurs ne fait pas partie de l'arc-en-ciel ?",
+      "answers": [
+        {
+          "text": "Le vert",
+          "correct": false
+        },
+        {
+          "text": "Le marron",
+          "correct": true
+        },
+        {
+          "text": "Le violet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'arc-en-ciel va du rouge au violet, en passant par l'orange, le jaune, le vert et le bleu.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_057",
+      "question": "Quel héros à la forme de poire peut se transformer en n'importe quel objet ?",
+      "answers": [
+        {
+          "text": "Barbapapa",
+          "correct": true
+        },
+        {
+          "text": "Casimir",
+          "correct": false
+        },
+        {
+          "text": "Oui-Oui",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Barbapapa changent de forme et de taille quand ils veulent. Barbapapa est rose.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_058",
+      "question": "Comment appelle-t-on le petit du cheval ?",
+      "answers": [
+        {
+          "text": "Un poulain",
+          "correct": true
+        },
+        {
+          "text": "Un faon",
+          "correct": false
+        },
+        {
+          "text": "Un agneau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une jument donne naissance à un poulain, qui se met debout très vite.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_059",
+      "question": "Quel écrivain a inventé les histoires du Petit Nicolas, avec le dessinateur Sempé ?",
+      "answers": [
+        {
+          "text": "Hergé",
+          "correct": false
+        },
+        {
+          "text": "Charles Perrault",
+          "correct": false
+        },
+        {
+          "text": "René Goscinny",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "René Goscinny est aussi le scénariste d'Astérix.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_060",
+      "question": "Quel héros de bande dessinée est célèbre pour ses gaffes au journal de Spirou ?",
+      "answers": [
+        {
+          "text": "Lucky Luke",
+          "correct": false
+        },
+        {
+          "text": "Boule",
+          "correct": false
+        },
+        {
+          "text": "Gaston Lagaffe",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son dessinateur s'appelle André Franquin.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_061",
+      "question": "Quel sport se joue sur des balais volants dans « Harry Potter » ?",
+      "answers": [
+        {
+          "text": "Le tennis",
+          "correct": false
+        },
+        {
+          "text": "Le quidditch",
+          "correct": true
+        },
+        {
+          "text": "Le football",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y a quatre balles : le souaffle, deux cognards et le vif d'or.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_062",
+      "question": "Qui a écrit « Le Corbeau et le Renard » et « La Cigale et la Fourmi » ?",
+      "answers": [
+        {
+          "text": "Charles Perrault",
+          "correct": false
+        },
+        {
+          "text": "Jean de La Fontaine",
+          "correct": true
+        },
+        {
+          "text": "Victor Hugo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean de La Fontaine est né en 1621 à Château-Thierry.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_063",
+      "question": "Quel gâteau mange-t-on pour l'Épiphanie, avec une fève cachée dedans ?",
+      "answers": [
+        {
+          "text": "La bûche",
+          "correct": false
+        },
+        {
+          "text": "La galette des rois",
+          "correct": true
+        },
+        {
+          "text": "Le gâteau d'anniversaire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Celui qui trouve la fève devient le roi ou la reine et porte la couronne.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_064",
+      "question": "Quel animal a un pelage rayé de noir et de blanc ?",
+      "answers": [
+        {
+          "text": "Le panda",
+          "correct": false
+        },
+        {
+          "text": "Le tigre",
+          "correct": false
+        },
+        {
+          "text": "Le zèbre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque zèbre a ses propres rayures, comme nous avons nos empreintes digitales.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_065",
+      "question": "Quel animal est appelé « le roi des animaux » dans beaucoup de fables ?",
+      "answers": [
+        {
+          "text": "Le tigre",
+          "correct": false
+        },
+        {
+          "text": "Le lion",
+          "correct": true
+        },
+        {
+          "text": "L'ours",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le lion apparaît dans plusieurs fables de La Fontaine, comme « Le Lion et le Rat ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_066",
+      "question": "Combien de mois de l'année ont au moins 28 jours ?",
+      "answers": [
+        {
+          "text": "Douze",
+          "correct": true
+        },
+        {
+          "text": "Un",
+          "correct": false
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tous les mois ont au moins 28 jours, pas seulement février.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_067",
+      "question": "Dans quel pays vivent Astérix et Obélix, il y a très longtemps ?",
+      "answers": [
+        {
+          "text": "En Gaule",
+          "correct": true
+        },
+        {
+          "text": "À Rome",
+          "correct": false
+        },
+        {
+          "text": "En Grèce",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Gaule correspond surtout à la France d'aujourd'hui et à la Belgique.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_068",
+      "question": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?",
+      "answers": [
+        {
+          "text": "Du violet",
+          "correct": false
+        },
+        {
+          "text": "De l'orange",
+          "correct": false
+        },
+        {
+          "text": "Du vert",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le bleu et le rouge donnent du violet. Le rouge et le jaune donnent de l'orange.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_069",
+      "question": "Comment s'appelle le premier de la classe, qui porte des lunettes, dans « Le Petit Nicolas » ?",
+      "answers": [
+        {
+          "text": "Clotaire",
+          "correct": false
+        },
+        {
+          "text": "Eudes",
+          "correct": false
+        },
+        {
+          "text": "Agnan",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Agnan est le chouchou de la maîtresse, et ses camarades le taquinent souvent.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_070",
+      "question": "Dans « Le Monde de Nemo », quel poisson bleu oublie tout très vite ?",
+      "answers": [
+        {
+          "text": "Marin",
+          "correct": false
+        },
+        {
+          "text": "Bruce",
+          "correct": false
+        },
+        {
+          "text": "Dory",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dory aide Marin à retrouver son fils.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_071",
+      "question": "Quelle saison vient juste après l'été ?",
+      "answers": [
+        {
+          "text": "Le printemps",
+          "correct": false
+        },
+        {
+          "text": "L'automne",
+          "correct": true
+        },
+        {
+          "text": "L'hiver",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En automne, les feuilles tombent et les enfants retournent à l'école.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_072",
+      "question": "Dans la fable de La Fontaine, que tient le corbeau dans son bec ?",
+      "answers": [
+        {
+          "text": "Un fromage",
+          "correct": true
+        },
+        {
+          "text": "Un ver",
+          "correct": false
+        },
+        {
+          "text": "Une noix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le renard le flatte pour qu'il ouvre le bec et laisse tomber son repas.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_073",
+      "question": "Quel animal est Babar, le roi de la ville de Célesteville ?",
+      "answers": [
+        {
+          "text": "Un singe",
+          "correct": false
+        },
+        {
+          "text": "Un lion",
+          "correct": false
+        },
+        {
+          "text": "Un éléphant",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Babar est né sous la plume de Jean de Brunhoff en 1931.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_074",
+      "question": "Dans « La Belle au bois dormant », avec quel objet la princesse se pique-t-elle le doigt ?",
+      "answers": [
+        {
+          "text": "Un fuseau",
+          "correct": true
+        },
+        {
+          "text": "Une épine",
+          "correct": false
+        },
+        {
+          "text": "Une paire de ciseaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un fuseau sert à filer la laine. Dans le conte de Perrault, la princesse dort cent ans.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_075",
+      "question": "Dans le dessin animé français « Oggy et les cafards », quel animal est Oggy ?",
+      "answers": [
+        {
+          "text": "Un lapin",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": true
+        },
+        {
+          "text": "Un chien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Oggy habite avec trois cafards farceurs, Joey, Marky et Dee Dee.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_076",
+      "question": "Pendant un orage, que perçoit-on en premier ?",
+      "answers": [
+        {
+          "text": "Le tonnerre",
+          "correct": false
+        },
+        {
+          "text": "L'éclair",
+          "correct": true
+        },
+        {
+          "text": "Les deux en même temps",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La lumière va bien plus vite que le son : on voit l'éclair avant d'entendre le tonnerre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_077",
+      "question": "Combien de lunes Mars a-t-elle ?",
+      "type": "estimate",
+      "answer": 2,
+      "min": 0,
+      "max": 20,
+      "unit": "lunes",
+      "difficulty": "medium",
+      "fun_fact": "Elles s'appellent Phobos et Déimos. Elles sont toutes petites, en forme de pommes de terre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_078",
+      "question": "Quel oiseau de nuit pousse des « hou-hou » dans la forêt ?",
+      "answers": [
+        {
+          "text": "Le hibou",
+          "correct": true
+        },
+        {
+          "text": "Le canard",
+          "correct": false
+        },
+        {
+          "text": "Le moineau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les hiboux et les chouettes voient très bien dans le noir.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_079",
+      "question": "Pendant combien de temps faut-il se brosser les dents, à chaque fois ?",
+      "answers": [
+        {
+          "text": "Deux minutes",
+          "correct": true
+        },
+        {
+          "text": "Dix minutes",
+          "correct": false
+        },
+        {
+          "text": "Dix secondes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les dentistes conseillent de se brosser les dents deux fois par jour.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_080",
+      "question": "Dans le dessin animé « Tchoupi et Doudou », quel animal est Tchoupi ?",
+      "answers": [
+        {
+          "text": "Un pingouin",
+          "correct": true
+        },
+        {
+          "text": "Un ours",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tchoupi est un petit garçon pingouin qui vit des aventures avec son doudou.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_081",
+      "question": "Comment s'appelle la tortue de Boule et Bill ?",
+      "answers": [
+        {
+          "text": "Colette",
+          "correct": false
+        },
+        {
+          "text": "Cornélia",
+          "correct": false
+        },
+        {
+          "text": "Caroline",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Caroline vit dans le jardin avec Bill et Boule.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_082",
+      "question": "Quel petit animal roux vit avec Spirou et s'appelle Spip ?",
+      "answers": [
+        {
+          "text": "Un écureuil",
+          "correct": true
+        },
+        {
+          "text": "Un hamster",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Spip a un caractère curieux et il aide souvent Spirou.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_083",
+      "question": "Que mange-t-on pour la Chandeleur, le 2 février ?",
+      "answers": [
+        {
+          "text": "De la galette",
+          "correct": false
+        },
+        {
+          "text": "Des beignets",
+          "correct": false
+        },
+        {
+          "text": "Des crêpes",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On dit qu'il faut les faire sauter avec une pièce dans la main pour avoir de la chance.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_084",
+      "question": "Comment appelle-t-on le petit de la vache ?",
+      "answers": [
+        {
+          "text": "Un veau",
+          "correct": true
+        },
+        {
+          "text": "Un poulain",
+          "correct": false
+        },
+        {
+          "text": "Un chevreau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le veau boit le lait de sa mère.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_085",
+      "question": "Quels frères français ont lancé le premier ballon à air chaud en 1783 ?",
+      "answers": [
+        {
+          "text": "Les frères Wright",
+          "correct": false
+        },
+        {
+          "text": "Les frères Lumière",
+          "correct": false
+        },
+        {
+          "text": "Les frères Montgolfier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le premier vol d'hommes en ballon a eu lieu la même année, à Paris.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_086",
+      "question": "Combien d'os un adulte a-t-il, environ ?",
+      "answers": [
+        {
+          "text": "206",
+          "correct": true
+        },
+        {
+          "text": "306",
+          "correct": false
+        },
+        {
+          "text": "106",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un bébé en a plus, car certains os se soudent pendant la croissance.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_087",
+      "question": "Quel est le métier de Tintin ?",
+      "answers": [
+        {
+          "text": "Pilote",
+          "correct": false
+        },
+        {
+          "text": "Cuisinier",
+          "correct": false
+        },
+        {
+          "text": "Reporter",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hergé a créé Tintin en 1929. Il a toujours une houppe sur la tête.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_088",
+      "question": "Dans la fable de La Fontaine, que fait la cigale tout l'été ?",
+      "answers": [
+        {
+          "text": "Elle construit sa maison",
+          "correct": false
+        },
+        {
+          "text": "Elle dort",
+          "correct": false
+        },
+        {
+          "text": "Elle chante",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quand vient la bise, elle n'a plus rien à manger et va frapper chez la fourmi.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_089",
+      "question": "Quelle classe vient juste après le CP ?",
+      "answers": [
+        {
+          "text": "Le CE1",
+          "correct": true
+        },
+        {
+          "text": "Le CM1",
+          "correct": false
+        },
+        {
+          "text": "La sixième",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "CE1 veut dire « cours élémentaire, première année ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_090",
+      "question": "Comment s'appelle le château où vit le capitaine Haddock ?",
+      "answers": [
+        {
+          "text": "Versailles",
+          "correct": false
+        },
+        {
+          "text": "Moulinsart",
+          "correct": true
+        },
+        {
+          "text": "Chambord",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le château de Moulinsart, dans les albums, est inspiré du château de Cheverny, en France.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_091",
+      "question": "Dans « Hansel et Gretel », de quoi est faite la maison de la sorcière ?",
+      "answers": [
+        {
+          "text": "De pain d'épices et de bonbons",
+          "correct": true
+        },
+        {
+          "text": "De glace",
+          "correct": false
+        },
+        {
+          "text": "De briques",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les deux enfants se perdent dans la forêt et trouvent cette maison gourmande.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_092",
+      "question": "Quel animal est Trotro, le héros des livres de Bénédicte Guettier ?",
+      "answers": [
+        {
+          "text": "Un âne",
+          "correct": true
+        },
+        {
+          "text": "Un poney",
+          "correct": false
+        },
+        {
+          "text": "Un cheval",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Trotro est un petit âne gris. Ses aventures racontent la vie de tous les jours des tout-petits.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_093",
+      "question": "Dans « Ratatouille », quel animal veut devenir un grand cuisinier ?",
+      "answers": [
+        {
+          "text": "Un chat",
+          "correct": false
+        },
+        {
+          "text": "Un rat",
+          "correct": true
+        },
+        {
+          "text": "Un lapin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le rat s'appelle Rémy, et le film se passe à Paris.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_094",
+      "question": "Dans « Pierre et le Loup », quel instrument joue le rôle de l'oiseau ?",
+      "answers": [
+        {
+          "text": "La flûte",
+          "correct": true
+        },
+        {
+          "text": "Le violon",
+          "correct": false
+        },
+        {
+          "text": "La trompette",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans cette histoire de Prokofiev, chaque personnage a son instrument : le hautbois est le canard et les cors sont le loup.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_095",
+      "question": "Quel sens utilises-tu pour sentir une fleur ?",
+      "answers": [
+        {
+          "text": "L'odorat",
+          "correct": true
+        },
+        {
+          "text": "L'ouïe",
+          "correct": false
+        },
+        {
+          "text": "Le toucher",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nez détecte des milliers d'odeurs différentes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_096",
+      "question": "Comment appelle-t-on un animal qui mange surtout de la viande ?",
+      "answers": [
+        {
+          "text": "Un herbivore",
+          "correct": false
+        },
+        {
+          "text": "Un insectivore",
+          "correct": false
+        },
+        {
+          "text": "Un carnivore",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le lion et le loup sont des carnivores.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_097",
+      "question": "Quels frères allemands ont recueilli « Hansel et Gretel » et « Blanche-Neige » ?",
+      "answers": [
+        {
+          "text": "Les frères Lumière",
+          "correct": false
+        },
+        {
+          "text": "Les frères Montgolfier",
+          "correct": false
+        },
+        {
+          "text": "Les frères Grimm",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jacob et Wilhelm Grimm ont noté des contes que les gens se racontaient.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_098",
+      "question": "Combien de minutes dure un match de football, sans prolongation ?",
+      "answers": [
+        {
+          "text": "120",
+          "correct": false
+        },
+        {
+          "text": "90",
+          "correct": true
+        },
+        {
+          "text": "60",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y a deux mi-temps de 45 minutes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_099",
+      "question": "Comment appelle-t-on l'écriture des anciens Égyptiens, faite de petits dessins ?",
+      "answers": [
+        {
+          "text": "Le braille",
+          "correct": false
+        },
+        {
+          "text": "L'alphabet",
+          "correct": false
+        },
+        {
+          "text": "Les hiéroglyphes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Égyptiens écrivaient sur des feuilles de papyrus et sur les murs des temples.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_100",
+      "question": "Dans quelle ville de Provence se trouve le pont de la comptine « On y danse, on y danse » ?",
+      "answers": [
+        {
+          "text": "Marseille",
+          "correct": false
+        },
+        {
+          "text": "Avignon",
+          "correct": true
+        },
+        {
+          "text": "Nice",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le pont Saint-Bénézet est en partie détruit : il ne reste que quatre arches.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_101",
+      "question": "Quel bébé éléphant du cirque peut voler grâce à ses énormes oreilles ?",
+      "answers": [
+        {
+          "text": "Dumbo",
+          "correct": true
+        },
+        {
+          "text": "Babar",
+          "correct": false
+        },
+        {
+          "text": "Simba",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dumbo est un dessin animé de Disney sorti en 1941.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_102",
+      "question": "Combien de dents un adulte a-t-il quand toutes ses dents sont sorties ?",
+      "answers": [
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "28",
+          "correct": false
+        },
+        {
+          "text": "20",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les quatre dernières dents, au fond de la bouche, sont les dents de sagesse.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_103",
+      "question": "Quel animal est Pumbaa, l'ami de Simba dans « Le Roi Lion » ?",
+      "answers": [
+        {
+          "text": "Un hippopotame",
+          "correct": false
+        },
+        {
+          "text": "Un phacochère",
+          "correct": true
+        },
+        {
+          "text": "Un sanglier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pumbaa et son ami Timon, un suricate, chantent « Hakuna Matata ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_104",
+      "question": "Quel astronaute français a vécu plusieurs mois dans la Station spatiale internationale en 2016 et en 2021 ?",
+      "answers": [
+        {
+          "text": "Jean-Loup Chrétien",
+          "correct": false
+        },
+        {
+          "text": "Thomas Pesquet",
+          "correct": true
+        },
+        {
+          "text": "Claudie Haigneré",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Thomas Pesquet est parti deux fois dans l'espace et a pris de très belles photos de la Terre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_105",
+      "question": "Quelle forme a un panneau stop ?",
+      "answers": [
+        {
+          "text": "Un octogone",
+          "correct": true
+        },
+        {
+          "text": "Un carré",
+          "correct": false
+        },
+        {
+          "text": "Un triangle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un octogone a huit côtés.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_106",
+      "question": "Quelles sont les couleurs du drapeau belge ?",
+      "answers": [
+        {
+          "text": "Vert, jaune, rouge",
+          "correct": false
+        },
+        {
+          "text": "Bleu, blanc, rouge",
+          "correct": false
+        },
+        {
+          "text": "Noir, jaune, rouge",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les trois bandes du drapeau belge sont verticales.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_107",
+      "question": "Dans « Le Roi Lion », comment s'appelle le lionceau qui devient roi ?",
+      "answers": [
+        {
+          "text": "Scar",
+          "correct": false
+        },
+        {
+          "text": "Simba",
+          "correct": true
+        },
+        {
+          "text": "Mufasa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Simba grandit avec ses amis Timon et Pumbaa.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_108",
+      "question": "Comment s'appellent les deux policiers maladroits qui se ressemblent dans « Tintin » ?",
+      "answers": [
+        {
+          "text": "Les Dalton",
+          "correct": false
+        },
+        {
+          "text": "Dupond et Dupont",
+          "correct": true
+        },
+        {
+          "text": "Tournesol et Haddock",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ils portent un chapeau melon et une canne, et ils se trompent souvent.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_109",
+      "question": "À quelle température l'eau gèle-t-elle ?",
+      "answers": [
+        {
+          "text": "10 degrés",
+          "correct": false
+        },
+        {
+          "text": "0 degré",
+          "correct": true
+        },
+        {
+          "text": "100 degrés",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À 100 degrés, elle bout.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_110",
+      "question": "Combien de touches un piano standard a-t-il ?",
+      "type": "estimate",
+      "answer": 88,
+      "min": 20,
+      "max": 150,
+      "unit": "touches",
+      "difficulty": "medium",
+      "fun_fact": "Il y a 52 touches blanches et 36 touches noires.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_111",
+      "question": "Quel capitaine, ami de Tintin, s'écrie souvent « Mille sabords ! » ?",
+      "answers": [
+        {
+          "text": "Le commissaire Dupont",
+          "correct": false
+        },
+        {
+          "text": "Le professeur Tournesol",
+          "correct": false
+        },
+        {
+          "text": "Le capitaine Haddock",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le capitaine Haddock est un ancien marin. Il a le caractère vif.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_112",
+      "question": "Comment s'appelle le méchant sorcier qui veut attraper les Schtroumpfs ?",
+      "answers": [
+        {
+          "text": "Gargamel",
+          "correct": true
+        },
+        {
+          "text": "Mandrake",
+          "correct": false
+        },
+        {
+          "text": "Carabosse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son chat s'appelle Azraël, et il court toujours après les Schtroumpfs avec lui.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_113",
+      "question": "Dans « Le Chat botté », qui devient marquis de Carabas grâce à l'astuce du chat ?",
+      "answers": [
+        {
+          "text": "Le fils du meunier",
+          "correct": true
+        },
+        {
+          "text": "Le roi",
+          "correct": false
+        },
+        {
+          "text": "Le cuisinier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chat reçoit des bottes et un sac, puis il rend son maître riche.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_114",
+      "question": "Dans « Le Petit Prince », que demande l'enfant au pilote de lui dessiner ?",
+      "answers": [
+        {
+          "text": "Un lion",
+          "correct": false
+        },
+        {
+          "text": "Un mouton",
+          "correct": true
+        },
+        {
+          "text": "Un cheval",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le pilote essaie plusieurs fois, puis dessine une caisse avec le mouton à l'intérieur.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_115",
+      "question": "Quel ourson jaune adore le miel dans la forêt des Rêves bleus ?",
+      "answers": [
+        {
+          "text": "Baloo",
+          "correct": false
+        },
+        {
+          "text": "Winnie l'Ourson",
+          "correct": true
+        },
+        {
+          "text": "Paddington",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Winnie a pour amis Porcinet, Tigrou et Bourriquet.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_116",
+      "question": "Quel animal en papier colle-t-on dans le dos de quelqu'un le 1er avril ?",
+      "answers": [
+        {
+          "text": "Un poisson",
+          "correct": true
+        },
+        {
+          "text": "Un oiseau",
+          "correct": false
+        },
+        {
+          "text": "Un chat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la tradition du poisson d'avril.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_117",
+      "question": "De quelle couleur sont les Minions de « Moi, moche et méchant » ?",
+      "answers": [
+        {
+          "text": "Jaunes",
+          "correct": true
+        },
+        {
+          "text": "Verts",
+          "correct": false
+        },
+        {
+          "text": "Bleus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils adorent les bananes et parlent leur langue à eux.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_118",
+      "question": "Quelle planète est la plus proche du Soleil ?",
+      "answers": [
+        {
+          "text": "Vénus",
+          "correct": false
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mercure est aussi la plus petite planète du système solaire.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_119",
+      "question": "Quel peintre français a peint des nymphéas, des fleurs d'eau, dans son jardin de Giverny ?",
+      "answers": [
+        {
+          "text": "Paul Cézanne",
+          "correct": false
+        },
+        {
+          "text": "Claude Monet",
+          "correct": true
+        },
+        {
+          "text": "Auguste Renoir",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Monet a peint son bassin de nymphéas pendant plus de vingt ans.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_120",
+      "question": "Quels quatre frères bandits, de tailles différentes, poursuivent sans cesse Lucky Luke ?",
+      "answers": [
+        {
+          "text": "Les Dalton",
+          "correct": true
+        },
+        {
+          "text": "Les Pieds nickelés",
+          "correct": false
+        },
+        {
+          "text": "Les Dupondt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Joe, William, Jack et Averell portent des vêtements rayés.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_121",
+      "question": "Dans le roman de Jules Verne, en combien de jours Phileas Fogg parie-t-il de faire le tour du monde ?",
+      "answers": [
+        {
+          "text": "30 jours",
+          "correct": false
+        },
+        {
+          "text": "100 jours",
+          "correct": false
+        },
+        {
+          "text": "80 jours",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman est paru en 1872. Phileas Fogg voyage en bateau, en train et même à dos d'éléphant.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_122",
+      "question": "Comment s'appelle le chat du sorcier Gargamel ?",
+      "answers": [
+        {
+          "text": "Raminagrobis",
+          "correct": false
+        },
+        {
+          "text": "Azraël",
+          "correct": true
+        },
+        {
+          "text": "Garfield",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Azraël et son maître ne réussissent jamais à attraper les Schtroumpfs.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_123",
+      "question": "Quelle est la plus grande lune du système solaire ?",
+      "answers": [
+        {
+          "text": "Ganymède",
+          "correct": true
+        },
+        {
+          "text": "La Lune",
+          "correct": false
+        },
+        {
+          "text": "Titan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ganymède tourne autour de Jupiter. Elle est plus grosse que la planète Mercure.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_124",
+      "question": "Quel est le mois le plus court de l'année ?",
+      "answers": [
+        {
+          "text": "Juin",
+          "correct": false
+        },
+        {
+          "text": "Février",
+          "correct": true
+        },
+        {
+          "text": "Avril",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a 28 jours, et 29 les années bissextiles.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_125",
+      "question": "Comment s'appelle la force qui fait tomber les objets vers le sol ?",
+      "answers": [
+        {
+          "text": "L'électricité",
+          "correct": false
+        },
+        {
+          "text": "Le magnétisme",
+          "correct": false
+        },
+        {
+          "text": "La gravité",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sur la Lune, la gravité est six fois plus faible que sur Terre.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_126",
+      "question": "Quel animal change de couleur pour se cacher ?",
+      "answers": [
+        {
+          "text": "Le caméléon",
+          "correct": true
+        },
+        {
+          "text": "Le perroquet",
+          "correct": false
+        },
+        {
+          "text": "Le zèbre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa langue est très longue et attrape les insectes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_127",
+      "question": "Quelle planète est la plus chaude du système solaire ?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Mercure",
+          "correct": false
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vénus est plus chaude que Mercure, car son air épais garde la chaleur.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_128",
+      "question": "Quel journaliste maladroit est le meilleur ami de Spirou ?",
+      "answers": [
+        {
+          "text": "Gaston",
+          "correct": false
+        },
+        {
+          "text": "Lagaffe",
+          "correct": false
+        },
+        {
+          "text": "Fantasio",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Spirou et Fantasio vivent ensemble beaucoup d'aventures dans le monde entier.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_129",
+      "question": "Quelles sont les couleurs du drapeau français ?",
+      "answers": [
+        {
+          "text": "Bleu, jaune, rouge",
+          "correct": false
+        },
+        {
+          "text": "Bleu, blanc, rouge",
+          "correct": true
+        },
+        {
+          "text": "Vert, blanc, rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le bleu est du côté de la hampe, c'est-à-dire du côté du mât.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_130",
+      "question": "Dans la fable de La Fontaine, quel animal gagne la course contre le lièvre ?",
+      "answers": [
+        {
+          "text": "Le hérisson",
+          "correct": false
+        },
+        {
+          "text": "Le renard",
+          "correct": false
+        },
+        {
+          "text": "La tortue",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le lièvre pensait gagner facilement, alors il s'est arrêté pour se reposer. « Rien ne sert de courir ; il faut partir à point. »",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_131",
+      "question": "Comment s'appelle le chef du village gaulois, qui a peur que le ciel lui tombe sur la tête ?",
+      "answers": [
+        {
+          "text": "Assurancetourix",
+          "correct": false
+        },
+        {
+          "text": "Abraracourcix",
+          "correct": true
+        },
+        {
+          "text": "Cétautomatix",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Gaulois le portent sur un bouclier.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_132",
+      "question": "Quel cow-boy tire plus vite que son ombre ?",
+      "answers": [
+        {
+          "text": "Buffalo Bill",
+          "correct": false
+        },
+        {
+          "text": "Lucky Luke",
+          "correct": true
+        },
+        {
+          "text": "Davy Crockett",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lucky Luke est un héros de bande dessinée créé par le dessinateur belge Morris.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_133",
+      "question": "Combien de joueurs une équipe de volley-ball a-t-elle sur le terrain ?",
+      "answers": [
+        {
+          "text": "Six",
+          "correct": true
+        },
+        {
+          "text": "Cinq",
+          "correct": false
+        },
+        {
+          "text": "Onze",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les joueurs se placent de chaque côté d'un filet.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_134",
+      "question": "Dans « Là-haut », quel objet permet à la maison de Carl de s'envoler ?",
+      "answers": [
+        {
+          "text": "Un parachute",
+          "correct": false
+        },
+        {
+          "text": "Des hélices",
+          "correct": false
+        },
+        {
+          "text": "Des ballons",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carl veut aller aux chutes du Paradis, en Amérique du Sud.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_135",
+      "question": "Quel organe te permet de respirer ?",
+      "answers": [
+        {
+          "text": "Le foie",
+          "correct": false
+        },
+        {
+          "text": "Les poumons",
+          "correct": true
+        },
+        {
+          "text": "L'estomac",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quand tu inspires, tes poumons se remplissent d'air.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_136",
+      "question": "Dans quel pays est né Hergé, le créateur de Tintin ?",
+      "answers": [
+        {
+          "text": "En France",
+          "correct": false
+        },
+        {
+          "text": "En Belgique",
+          "correct": true
+        },
+        {
+          "text": "En Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son vrai nom est Georges Remi. Ses initiales à l'envers, R.G., se prononcent « Hergé ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_137",
+      "question": "Dans « Le Livre de la jungle », quel animal est Baloo, l'ami de Mowgli ?",
+      "answers": [
+        {
+          "text": "Un singe",
+          "correct": false
+        },
+        {
+          "text": "Un ours",
+          "correct": true
+        },
+        {
+          "text": "Un tigre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Baloo aime chanter « Il en faut peu pour être heureux ».",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_138",
+      "question": "Quel pays est célèbre pour ses moulins à vent et ses champs de tulipes ?",
+      "answers": [
+        {
+          "text": "La Belgique",
+          "correct": false
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": true
+        },
+        {
+          "text": "Le Danemark",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le parc de Keukenhof plante chaque printemps des millions de bulbes de tulipes.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_139",
+      "question": "Que veut dire « Hakuna Matata », la chanson du « Roi Lion », en swahili ?",
+      "answers": [
+        {
+          "text": "À bientôt",
+          "correct": false
+        },
+        {
+          "text": "Pas de soucis",
+          "correct": true
+        },
+        {
+          "text": "Bonne nuit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le swahili est une langue parlée dans plusieurs pays d'Afrique de l'Est.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_140",
+      "question": "Dans « Shrek », quel animal bavard accompagne l'ogre vert ?",
+      "answers": [
+        {
+          "text": "Un cheval",
+          "correct": false
+        },
+        {
+          "text": "Un chien",
+          "correct": false
+        },
+        {
+          "text": "Un âne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'âne se nomme Âne, et il parle sans arrêt.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_141",
+      "question": "De quelle couleur est le maillot du leader du Tour de France ?",
+      "answers": [
+        {
+          "text": "Vert",
+          "correct": false
+        },
+        {
+          "text": "Jaune",
+          "correct": true
+        },
+        {
+          "text": "Bleu",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le maillot jaune existe depuis 1919.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_142",
+      "question": "Quel célèbre artiste italien a peint la Joconde, exposée au musée du Louvre ?",
+      "answers": [
+        {
+          "text": "Léonard de Vinci",
+          "correct": true
+        },
+        {
+          "text": "Michel-Ange",
+          "correct": false
+        },
+        {
+          "text": "Picasso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Joconde est un des tableaux les plus visités au monde.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_143",
+      "question": "Combien de cases un échiquier a-t-il ?",
+      "type": "estimate",
+      "answer": 64,
+      "min": 10,
+      "max": 120,
+      "unit": "cases",
+      "difficulty": "hard",
+      "fun_fact": "Il y a 8 rangées de 8 cases, moitié blanches et moitié noires.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_144",
+      "question": "Quel copain du Petit Nicolas est toujours en train de manger ?",
+      "answers": [
+        {
+          "text": "Alceste",
+          "correct": true
+        },
+        {
+          "text": "Agnan",
+          "correct": false
+        },
+        {
+          "text": "Eudes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Alceste mange à toute heure : croissants, tartines, biscuits...",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_145",
+      "question": "Quelle planète semble rouler sur le côté en tournant autour du Soleil ?",
+      "answers": [
+        {
+          "text": "Neptune",
+          "correct": false
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son axe est presque couché, comme si elle roulait comme une balle.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_146",
+      "question": "Quelle auteure suédoise a créé Fifi Brindacier, la fille la plus forte du monde ?",
+      "answers": [
+        {
+          "text": "Tove Jansson",
+          "correct": false
+        },
+        {
+          "text": "Astrid Lindgren",
+          "correct": true
+        },
+        {
+          "text": "Selma Lagerlöf",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Fifi vit dans la villa Drôlederepos avec son cheval et son singe, monsieur Nilsson.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_147",
+      "question": "Dans « Les Trois Petits Cochons », avec quoi le troisième cochon construit-il sa maison ?",
+      "answers": [
+        {
+          "text": "Avec de la paille",
+          "correct": false
+        },
+        {
+          "text": "Avec des briques",
+          "correct": true
+        },
+        {
+          "text": "Avec du bois",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La maison de briques est la seule à résister au souffle du loup.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_148",
+      "question": "Qui est la petite amie de Mickey ?",
+      "answers": [
+        {
+          "text": "Daisy",
+          "correct": false
+        },
+        {
+          "text": "Clarabelle",
+          "correct": false
+        },
+        {
+          "text": "Minnie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mickey Mouse est apparu pour la première fois en 1928.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_149",
+      "question": "Quel jouet cow-boy est le meilleur ami de Buzz l'Éclair dans « Toy Story » ?",
+      "answers": [
+        {
+          "text": "Jessie",
+          "correct": false
+        },
+        {
+          "text": "Rex",
+          "correct": false
+        },
+        {
+          "text": "Woody",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Toy Story est le premier long métrage entièrement en images de synthèse. Il est sorti en 1995.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_150",
+      "question": "Quelle princesse Disney a de très longs cheveux magiques ?",
+      "answers": [
+        {
+          "text": "Belle",
+          "correct": false
+        },
+        {
+          "text": "Raiponce",
+          "correct": true
+        },
+        {
+          "text": "Mulan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses cheveux mesurent plusieurs mètres de long. Elle vit dans une grande tour.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_151",
+      "question": "Comment s'appelle le liquide rouge qui circule dans tes veines ?",
+      "answers": [
+        {
+          "text": "La sueur",
+          "correct": false
+        },
+        {
+          "text": "Le sang",
+          "correct": true
+        },
+        {
+          "text": "La salive",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le cœur envoie le sang dans tout le corps.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_152",
+      "question": "Quelle jeune fille perd une chaussure de verre en quittant le bal ?",
+      "answers": [
+        {
+          "text": "Cendrillon",
+          "correct": true
+        },
+        {
+          "text": "Raiponce",
+          "correct": false
+        },
+        {
+          "text": "Blanche-Neige",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le conte de Charles Perrault, sa marraine la fée transforme une citrouille en carrosse.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_153",
+      "question": "Qui passe le soir pour endormir les enfants en jetant du sable, dans la tradition ?",
+      "answers": [
+        {
+          "text": "Le lutin",
+          "correct": false
+        },
+        {
+          "text": "Le père Fouettard",
+          "correct": false
+        },
+        {
+          "text": "Le marchand de sable",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette tradition est connue en France et dans plusieurs pays d'Europe.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_154",
+      "question": "Quel Pokémon jaune lance des éclairs et accompagne Sacha ?",
+      "answers": [
+        {
+          "text": "Salamèche",
+          "correct": false
+        },
+        {
+          "text": "Bulbizarre",
+          "correct": false
+        },
+        {
+          "text": "Pikachu",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pikachu est la mascotte de la série de jeux et de dessins animés Pokémon.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_155",
+      "question": "Comment appelle-t-on l'endroit de l'école où l'on joue pendant la pause ?",
+      "answers": [
+        {
+          "text": "La cour de récréation",
+          "correct": true
+        },
+        {
+          "text": "La cantine",
+          "correct": false
+        },
+        {
+          "text": "La salle de classe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À la récréation, on peut jouer à la corde à sauter, aux billes ou au ballon.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_156",
+      "question": "Dans « La Reine des neiges », comment s'appelle le bonhomme de neige qui rêve de l'été ?",
+      "answers": [
+        {
+          "text": "Olaf",
+          "correct": true
+        },
+        {
+          "text": "Sven",
+          "correct": false
+        },
+        {
+          "text": "Kristoff",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Olaf a été fabriqué par les deux sœurs, Elsa et Anna, quand elles étaient petites.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_157",
+      "question": "Comment s'appelle le poissonnier du village d'Astérix ?",
+      "answers": [
+        {
+          "text": "Ordralfabétix",
+          "correct": true
+        },
+        {
+          "text": "Cétautomatix",
+          "correct": false
+        },
+        {
+          "text": "Agecanonix",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il se dispute souvent avec le forgeron au sujet de la fraîcheur de ses poissons.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_158",
+      "question": "Quel héros gaulois, grand mangeur de sangliers, est le meilleur ami d'Astérix ?",
+      "answers": [
+        {
+          "text": "Obélix",
+          "correct": true
+        },
+        {
+          "text": "Idéfix",
+          "correct": false
+        },
+        {
+          "text": "Panoramix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quand il était petit, Obélix est tombé dans la marmite de potion magique. Depuis, il n'en a plus besoin.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_159",
+      "question": "Quel Schtroumpf porte une barbe blanche et un bonnet rouge ?",
+      "answers": [
+        {
+          "text": "Le Schtroumpf costaud",
+          "correct": false
+        },
+        {
+          "text": "Le Grand Schtroumpf",
+          "correct": true
+        },
+        {
+          "text": "Le Schtroumpf farceur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tous les autres Schtroumpfs portent un bonnet blanc. Lui est le chef et le plus sage du village.",
+      "category": "Enfants & famille"
+    },
+    {
+      "id": "enfants_fr_160",
+      "question": "À quoi sert un compas ?",
+      "answers": [
+        {
+          "text": "À trouver le nord",
+          "correct": false
+        },
+        {
+          "text": "À tracer des cercles",
+          "correct": true
+        },
+        {
+          "text": "À mesurer le temps",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On pique la pointe sèche sur la feuille, et la mine trace le cercle.",
+      "category": "Enfants & famille"
+    }
+  ]
+}
