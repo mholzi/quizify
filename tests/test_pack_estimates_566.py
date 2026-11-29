@@ -98,7 +98,12 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="kids-family",
-        packs=("kinder-familie-de", "kids-family-en", "ninos-familia-es"),
+        packs=(
+            "kinder-familie-de",
+            "kids-family-en",
+            "ninos-familia-es",
+            "enfants-famille-fr",
+        ),
     ),
     # The holiday packs of #663. They carry no pictures, so they appear here
     # and not in the #554 registry — the slider questions are the only part of
