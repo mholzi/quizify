@@ -1,0 +1,3328 @@
+{
+  "name": "Noël",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "12-01",
+    "end": "12-26",
+    "label": "🎄 Temps de Noël"
+  },
+  "questions": [
+    {
+      "id": "noel_fr_001",
+      "question": "Que rappelle à l'origine le dessert roulé et glacé qu'on sert au réveillon ?",
+      "answers": [
+        {
+          "text": "La branche de houx de la crèche",
+          "correct": false
+        },
+        {
+          "text": "Le tronc du premier sapin décoré",
+          "correct": false
+        },
+        {
+          "text": "Le bois qu'on faisait brûler dans l'âtre la nuit de Noël",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Faire brûler une grosse bûche pendant les fêtes est une coutume ancienne en Europe ; le gâteau roulé, lui, est une invention de pâtissier bien plus récente.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_002",
+      "question": "Quel objet cache-t-on dans la galette des rois ?",
+      "answers": [
+        {
+          "text": "Une pièce d'or",
+          "correct": false
+        },
+        {
+          "text": "Une fève",
+          "correct": true
+        },
+        {
+          "text": "Un petit anneau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Autrefois c'était une vraie fève ; elle a été remplacée par de petites figurines de porcelaine, puis de plastique.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_003",
+      "question": "Que symbolisent les treize desserts de la tradition provençale ?",
+      "answers": [
+        {
+          "text": "Les treize bergers de la Nativité",
+          "correct": false
+        },
+        {
+          "text": "Les douze mois de l'année et le Nouvel An",
+          "correct": false
+        },
+        {
+          "text": "Le Christ et les douze apôtres",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nombre est fixe, mais le choix des desserts varie selon les familles et les villages.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_004",
+      "question": "Quel pain sucré, parfumé à la fleur d'oranger, figure parmi les treize desserts ?",
+      "answers": [
+        {
+          "text": "La pompe à l'huile",
+          "correct": true
+        },
+        {
+          "text": "Le kouglof",
+          "correct": false
+        },
+        {
+          "text": "Le pain d'épices",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la tradition, on la rompt à la main et jamais au couteau, sous peine de ruine.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_005",
+      "question": "Quels fruits secs composent les « quatre mendiants » des treize desserts ?",
+      "answers": [
+        {
+          "text": "Amandes, noisettes, figues sèches et raisins secs",
+          "correct": true
+        },
+        {
+          "text": "Noix, cacahuètes, abricots secs et bananes séchées",
+          "correct": false
+        },
+        {
+          "text": "Pistaches, noix de cajou, dattes et pruneaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leurs couleurs rappellent les robes de quatre ordres religieux mendiants.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_006",
+      "question": "Que signifie à l'origine le mot provençal « santoun » ?",
+      "answers": [
+        {
+          "text": "Petit berger",
+          "correct": false
+        },
+        {
+          "text": "Petite crèche",
+          "correct": false
+        },
+        {
+          "text": "Petit saint",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les santons sont de petites figurines d'argile peintes à la main qui peuplent la crèche provençale.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_007",
+      "question": "Dans quelle matière moule-t-on les santons de Provence ?",
+      "answers": [
+        {
+          "text": "Le plâtre",
+          "correct": false
+        },
+        {
+          "text": "L'argile",
+          "correct": true
+        },
+        {
+          "text": "La cire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Après le moulage, les santons sont séchés, cuits puis peints à la main.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_008",
+      "question": "Dans quelle ville se tient depuis 1803 la célèbre foire aux santons ?",
+      "answers": [
+        {
+          "text": "Avignon",
+          "correct": false
+        },
+        {
+          "text": "Aix-en-Provence",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque année avant Noël, des santonniers venus de toute la Provence y exposent leurs figurines.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_009",
+      "question": "Dans une crèche provençale, quel santon reste les bras levés d'émerveillement devant l'Enfant ?",
+      "answers": [
+        {
+          "text": "Le rémouleur",
+          "correct": false
+        },
+        {
+          "text": "Le meunier",
+          "correct": false
+        },
+        {
+          "text": "Le Ravi",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Ravi est le simple d'esprit du village, heureux de tout ce qu'il voit.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_010",
+      "question": "Comment appelle-t-on en Provence la bûche d'arbre fruitier qu'on allume le soir du 24 décembre et qu'on bénit avec du vin cuit ?",
+      "answers": [
+        {
+          "text": "Le chandelier de la Nativité",
+          "correct": false
+        },
+        {
+          "text": "Le tió de Nadal",
+          "correct": false
+        },
+        {
+          "text": "Le cacho-fio",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On la garde allumée plusieurs soirs, jusqu'au Nouvel An selon les familles.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_011",
+      "question": "Que fait-on germer à partir du 4 décembre, jour de la Sainte-Barbe, dans les familles provençales ?",
+      "answers": [
+        {
+          "text": "Du blé",
+          "correct": true
+        },
+        {
+          "text": "Des haricots",
+          "correct": false
+        },
+        {
+          "text": "Des pommes de pin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Si les pousses sont bien vertes à Noël, l'année à venir sera bonne, dit-on. Les soucoupes décorent la table du gros souper.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_012",
+      "question": "Quel Marseillais a créé en 1844 la pastorale qui porte désormais son nom ?",
+      "answers": [
+        {
+          "text": "Frédéric Mistral",
+          "correct": false
+        },
+        {
+          "text": "Marcel Pagnol",
+          "correct": false
+        },
+        {
+          "text": "Antoine Maurel",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Une pastorale est un spectacle de la Nativité où bergers et villageois parlent provençal.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_013",
+      "question": "D'où vient le mot « réveillon » ?",
+      "answers": [
+        {
+          "text": "Du verbe « réveiller » : on veille tard dans la nuit",
+          "correct": true
+        },
+        {
+          "text": "D'un ancien mot de cuisine signifiant « repas copieux »",
+          "correct": false
+        },
+        {
+          "text": "Du latin « revelatio », la révélation de l'Enfant",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À l'origine, on le prenait après la messe de minuit, au retour de l'église.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_014",
+      "question": "Quel fruit de mer, mangé cru, est un grand classique du réveillon en France ?",
+      "answers": [
+        {
+          "text": "L'huître",
+          "correct": true
+        },
+        {
+          "text": "Le bulot",
+          "correct": false
+        },
+        {
+          "text": "La moule",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les fêtes de fin d'année concentrent une grande part des ventes annuelles d'huîtres.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_015",
+      "question": "Quelle volaille aux marrons est un grand classique de la table de Noël en France ?",
+      "answers": [
+        {
+          "text": "Le canard laqué",
+          "correct": false
+        },
+        {
+          "text": "La dinde",
+          "correct": true
+        },
+        {
+          "text": "Le coq au vin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La dinde vient d'Amérique ; arrivée en Europe au XVIe siècle, elle a peu à peu pris la place de l'oie sur les tables de fête.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_016",
+      "question": "Quel coq castré, engraissé pour les fêtes, est une volaille de Noël réputée ?",
+      "answers": [
+        {
+          "text": "Le chapon",
+          "correct": true
+        },
+        {
+          "text": "Le coquelet",
+          "correct": false
+        },
+        {
+          "text": "Le faisan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le sert rôti, souvent farci, au réveillon ou à midi le 25.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_017",
+      "question": "Comment appelle-t-on, en Alsace, le petit bonhomme en brioche qu'on se partage à la Saint-Nicolas ?",
+      "answers": [
+        {
+          "text": "Le kougelhopf",
+          "correct": false
+        },
+        {
+          "text": "Le bredele",
+          "correct": false
+        },
+        {
+          "text": "Le mannele",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le mange le 6 décembre avec des mandarines et des chocolats.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_018",
+      "question": "Comment appelle-t-on les petits biscuits de Noël alsaciens, préparés en grande quantité avant l'Avent ?",
+      "answers": [
+        {
+          "text": "Les bredele",
+          "correct": true
+        },
+        {
+          "text": "Les calissons",
+          "correct": false
+        },
+        {
+          "text": "Les madeleines",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Anis, cannelle, amandes, citron : chaque famille a ses recettes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_019",
+      "question": "Quelle petite ville alsacienne revendique la plus ancienne mention écrite d'un sapin de Noël, en 1521 ?",
+      "answers": [
+        {
+          "text": "Colmar",
+          "correct": false
+        },
+        {
+          "text": "Obernai",
+          "correct": false
+        },
+        {
+          "text": "Sélestat",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un compte de la ville cite un forestier payé pour garder les jeunes arbres à partir de la Saint-Thomas.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_020",
+      "question": "En quelle année le marché de Noël de Strasbourg est-il attesté pour la première fois ?",
+      "answers": [
+        {
+          "text": "1670",
+          "correct": false
+        },
+        {
+          "text": "1470",
+          "correct": false
+        },
+        {
+          "text": "1570",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il s'appelle le Christkindelsmärik, « marché de l'Enfant Jésus ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_021",
+      "question": "Quel surnom Strasbourg a-t-elle adopté pour la période de son marché de Noël ?",
+      "answers": [
+        {
+          "text": "Capitale de Noël",
+          "correct": true
+        },
+        {
+          "text": "Cité des lumières",
+          "correct": false
+        },
+        {
+          "text": "Ville du Père Noël",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le marché s'étend sur plusieurs places autour de la cathédrale.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_022",
+      "question": "Sur quelle place de Strasbourg se dresse traditionnellement le grand sapin de Noël de la ville ?",
+      "answers": [
+        {
+          "text": "La place de l'Homme-de-Fer",
+          "correct": false
+        },
+        {
+          "text": "La place Kléber",
+          "correct": true
+        },
+        {
+          "text": "La place Broglie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La place porte le nom du général Kléber, né à Strasbourg.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_023",
+      "question": "Quel personnage effrayant accompagne le Christkindel dans la tradition alsacienne ?",
+      "answers": [
+        {
+          "text": "Hans Trapp",
+          "correct": true
+        },
+        {
+          "text": "Le chat de Noël",
+          "correct": false
+        },
+        {
+          "text": "Le Krampus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il menace les enfants désobéissants, tandis que le Christkindel distribue les friandises.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_024",
+      "question": "Comment s'appelle le compagnon de saint Nicolas, vêtu de noir, qui punit les enfants désobéissants dans l'est de la France ?",
+      "answers": [
+        {
+          "text": "Le Père Grincheux",
+          "correct": false
+        },
+        {
+          "text": "Le Père Frimas",
+          "correct": false
+        },
+        {
+          "text": "Le Père Fouettard",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pendant que saint Nicolas récompense les enfants sages, le Père Fouettard distribue des coups de verges (ou du charbon).",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_025",
+      "question": "Dans la légende de saint Nicolas, combien de petits enfants un boucher a-t-il mis au saloir avant que le saint ne les ressuscite ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La légende explique le Père Fouettard : le boucher devient le serviteur de saint Nicolas.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_026",
+      "question": "Où se trouve la basilique lorraine qui abrite une relique du saint patron de la Lorraine ?",
+      "answers": [
+        {
+          "text": "À Saint-Nicolas-de-Port",
+          "correct": true
+        },
+        {
+          "text": "À Lunéville",
+          "correct": false
+        },
+        {
+          "text": "À Domrémy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa basilique, de style gothique flamboyant, se visite encore pour la Saint-Nicolas.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_027",
+      "question": "Quel bonbon translucide, jaune doré et parfumé à un agrume, est la spécialité sucrée de Nancy ?",
+      "answers": [
+        {
+          "text": "La bergamote",
+          "correct": true
+        },
+        {
+          "text": "La dragée",
+          "correct": false
+        },
+        {
+          "text": "Le berlingot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nancy fête saint Nicolas chaque début décembre avec un grand défilé.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_028",
+      "question": "Quel biscuit épicé, moulé en motifs en relief, offre-t-on traditionnellement aux enfants belges à la Saint-Nicolas ?",
+      "answers": [
+        {
+          "text": "Le sablé breton",
+          "correct": false
+        },
+        {
+          "text": "Le spéculoos",
+          "correct": true
+        },
+        {
+          "text": "Le macaron de Nancy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses motifs viennent de moules en bois sculpté.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_029",
+      "question": "Quelle brioche sucrée, en forme d'Enfant Jésus emmailloté, mange-t-on à Noël en Wallonie et à Bruxelles ?",
+      "answers": [
+        {
+          "text": "Le kouglof",
+          "correct": false
+        },
+        {
+          "text": "Le cougnou",
+          "correct": true
+        },
+        {
+          "text": "Le panettone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'appelle aussi cougnolle, selon les régions.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_030",
+      "question": "Comment appelle-t-on saint Nicolas au Luxembourg ?",
+      "answers": [
+        {
+          "text": "Samichlaus",
+          "correct": false
+        },
+        {
+          "text": "Sinterklaas",
+          "correct": false
+        },
+        {
+          "text": "Kleeschen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est accompagné de Houseker, le pendant luxembourgeois du Père Fouettard.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_031",
+      "question": "Comment s'appelle l'acolyte vêtu de brun qui accompagne le Samichlaus en Suisse alémanique ?",
+      "answers": [
+        {
+          "text": "Le Krampus",
+          "correct": false
+        },
+        {
+          "text": "Le Schmutzli",
+          "correct": true
+        },
+        {
+          "text": "Hans Trapp",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il porte un sac et une verge : c'est le Père Fouettard des cantons alémaniques.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_032",
+      "question": "Quelle fête genevoise de décembre célèbre la victoire de la nuit du 11 au 12 décembre 1602 sur les troupes savoyardes ?",
+      "answers": [
+        {
+          "text": "L'Escalade",
+          "correct": true
+        },
+        {
+          "text": "La Fête des Vignerons",
+          "correct": false
+        },
+        {
+          "text": "Les Brandons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Savoyards avaient tenté d'escalader les remparts de la ville de nuit.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_033",
+      "question": "Qui a, selon la légende, versé une marmite de soupe brûlante sur un soldat savoyard en 1602 ?",
+      "answers": [
+        {
+          "text": "Dame Marguerite",
+          "correct": false
+        },
+        {
+          "text": "Mère Royaume",
+          "correct": true
+        },
+        {
+          "text": "Mère Michel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Aujourd'hui, on brise une marmite en chocolat remplie de légumes en massepain en criant « Ainsi périssent les ennemis de la République ! ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_034",
+      "question": "Quel pâté en croûte à la viande hachée est le plat emblématique du réveillon québécois ?",
+      "answers": [
+        {
+          "text": "Le pâté chinois",
+          "correct": false
+        },
+        {
+          "text": "La tourtière",
+          "correct": true
+        },
+        {
+          "text": "La poutine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On la mange après la messe de minuit, souvent avec du ketchup aux fruits.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_035",
+      "question": "Quel plat mijoté de porc, épaissi à la farine grillée, est servi au réveillon dans la tradition québécoise ?",
+      "answers": [
+        {
+          "text": "Le pot-au-feu",
+          "correct": false
+        },
+        {
+          "text": "Le cassoulet",
+          "correct": false
+        },
+        {
+          "text": "Le ragoût de boulettes et de pattes de cochon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se prépare avec des boulettes de viande hachée et des pattes de cochon.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_036",
+      "question": "Au Québec, que fait traditionnellement le père de famille à ses enfants le matin du jour de l'An ?",
+      "answers": [
+        {
+          "text": "Il les bénit",
+          "correct": true
+        },
+        {
+          "text": "Il leur lit un conte",
+          "correct": false
+        },
+        {
+          "text": "Il leur offre un billet de loterie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette bénédiction paternelle s'est beaucoup effacée, mais on la rappelle encore avec nostalgie.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_037",
+      "question": "Quelle formule de vœux québécoise complète « Bonne année, bonne santé et… » ?",
+      "answers": [
+        {
+          "text": "Le paradis à la fin de vos jours",
+          "correct": true
+        },
+        {
+          "text": "Une longue vie sans soucis",
+          "correct": false
+        },
+        {
+          "text": "Beaucoup d'argent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette formule accompagnait traditionnellement la bénédiction du jour de l'An.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_038",
+      "question": "Comment appelle-t-on au Québec la grande collecte de denrées pour les plus démunis avant les fêtes ?",
+      "answers": [
+        {
+          "text": "La guignolée",
+          "correct": true
+        },
+        {
+          "text": "La Chandeleur",
+          "correct": false
+        },
+        {
+          "text": "La tire Sainte-Catherine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À l'origine, on faisait la guignolée de porte en porte le 31 décembre, en chantant.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_039",
+      "question": "Qu'allume-t-on le soir du 24 décembre sur les digues du Mississippi, en Louisiane ?",
+      "answers": [
+        {
+          "text": "Des feux de joie",
+          "correct": true
+        },
+        {
+          "text": "Des lanternes flottantes",
+          "correct": false
+        },
+        {
+          "text": "Des feux d'artifice",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans la version cadienne du poème de Noël, le traîneau de Papa Noël est tiré par huit alligators.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_040",
+      "question": "Comment appelle-t-on en Guadeloupe et en Martinique les veillées de cantiques qui précèdent Noël ?",
+      "answers": [
+        {
+          "text": "Chanté Nwèl",
+          "correct": true
+        },
+        {
+          "text": "Le bal des rois",
+          "correct": false
+        },
+        {
+          "text": "La Mi-Carême",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Voisins et amis se retrouvent pour chanter des cantiques de Noël en créole.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_041",
+      "question": "Quelle liqueur d'écorces d'orange macérées dans du rhum accompagne les fêtes de Noël aux Antilles ?",
+      "answers": [
+        {
+          "text": "Le shrubb",
+          "correct": true
+        },
+        {
+          "text": "Le génépi",
+          "correct": false
+        },
+        {
+          "text": "Le pommeau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On le prépare des semaines à l'avance, avec des épices.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_042",
+      "question": "Quel poète a écrit en 1847 les paroles de « Minuit, chrétiens » ?",
+      "answers": [
+        {
+          "text": "Alphonse de Lamartine",
+          "correct": false
+        },
+        {
+          "text": "Victor Hugo",
+          "correct": false
+        },
+        {
+          "text": "Placide Cappeau",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il vivait à Roquemaure, dans le Gard ; le curé du lieu lui avait passé commande d'un poème de Noël.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_043",
+      "question": "Quel compositeur, auteur du ballet Giselle, a mis en musique « Minuit, chrétiens » ?",
+      "answers": [
+        {
+          "text": "Charles Gounod",
+          "correct": false
+        },
+        {
+          "text": "Adolphe Adam",
+          "correct": true
+        },
+        {
+          "text": "Hector Berlioz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson portait d'abord le titre de « Cantique de Noël ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_044",
+      "question": "Quel chanteur a créé « Petit Papa Noël » en 1946 ?",
+      "answers": [
+        {
+          "text": "Maurice Chevalier",
+          "correct": false
+        },
+        {
+          "text": "Charles Trenet",
+          "correct": false
+        },
+        {
+          "text": "Tino Rossi",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson a été écrite pour le film Destins, sorti en 1946.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_045",
+      "question": "Que demande l'enfant au Père Noël de ne pas oublier, dans « Petit Papa Noël » ?",
+      "answers": [
+        {
+          "text": "Son petit soulier",
+          "correct": true
+        },
+        {
+          "text": "Sa petite lettre",
+          "correct": false
+        },
+        {
+          "text": "Son gros cadeau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En France, c'est dans le soulier devant la cheminée que les enfants attendent leurs cadeaux.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_046",
+      "question": "Quel instrument, avec la musette, est invité à jouer dans le refrain d'« Il est né le divin Enfant » ?",
+      "answers": [
+        {
+          "text": "Le hautbois",
+          "correct": true
+        },
+        {
+          "text": "Le violon",
+          "correct": false
+        },
+        {
+          "text": "Le tambour",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hautbois et musettes sont des instruments de bergers, comme dans les pastorales.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_047",
+      "question": "Quel mot latin chante-t-on longuement dans le refrain des « Anges dans nos campagnes » ?",
+      "answers": [
+        {
+          "text": "Alléluia",
+          "correct": false
+        },
+        {
+          "text": "Gloria",
+          "correct": true
+        },
+        {
+          "text": "Hosanna",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le refrain reprend le chant des anges de l'Évangile de Luc : « Gloria in excelsis Deo ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_048",
+      "question": "Comment le sapin est-il surnommé dans la chanson « Mon beau sapin » ?",
+      "answers": [
+        {
+          "text": "Roi des forêts",
+          "correct": true
+        },
+        {
+          "text": "Géant de la montagne",
+          "correct": false
+        },
+        {
+          "text": "Joyau de Noël",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La mélodie vient d'un vieux chant allemand, « O Tannenbaum ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_049",
+      "question": "Quelle chanson de Noël française reprend la mélodie de « Jingle Bells » ?",
+      "answers": [
+        {
+          "text": "Vive le vent",
+          "correct": true
+        },
+        {
+          "text": "Petit Papa Noël",
+          "correct": false
+        },
+        {
+          "text": "Mon beau sapin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le texte français n'est pas une traduction : il chante le vent, la neige et les cloches.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_050",
+      "question": "Quel est le titre courant de la version française de « Stille Nacht » ?",
+      "answers": [
+        {
+          "text": "Minuit, chrétiens",
+          "correct": false
+        },
+        {
+          "text": "Douce nuit, sainte nuit",
+          "correct": true
+        },
+        {
+          "text": "Nuit de paix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le poème de Joseph Mohr date de 1816, la mélodie de Franz Xaver Gruber de 1818.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_051",
+      "question": "Quel est le titre de la version française d'« Adeste fideles » ?",
+      "answers": [
+        {
+          "text": "Peuple fidèle",
+          "correct": true
+        },
+        {
+          "text": "Il est né le divin Enfant",
+          "correct": false
+        },
+        {
+          "text": "Les anges dans nos campagnes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chant latin est connu dans toute l'Europe chrétienne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_052",
+      "question": "Dans le cantique « Entre le bœuf et l'âne gris », que fait le petit Fils ?",
+      "answers": [
+        {
+          "text": "Il pleure",
+          "correct": false
+        },
+        {
+          "text": "Il dort",
+          "correct": true
+        },
+        {
+          "text": "Il rit",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le refrain se chante comme une berceuse.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_053",
+      "question": "Quel compositeur baroque français a écrit une « Messe de minuit pour Noël » fondée sur des noëls populaires ?",
+      "answers": [
+        {
+          "text": "Marc-Antoine Charpentier",
+          "correct": true
+        },
+        {
+          "text": "François Couperin",
+          "correct": false
+        },
+        {
+          "text": "Jean-Baptiste Lully",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On y reconnaît des airs que le public connaissait par cœur.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_054",
+      "question": "Quel compositeur a publié en 1757 un célèbre « Nouveau livre de noëls » pour orgue ?",
+      "answers": [
+        {
+          "text": "Louis Marchand",
+          "correct": false
+        },
+        {
+          "text": "Louis-Claude Daquin",
+          "correct": true
+        },
+        {
+          "text": "Jean-Philippe Rameau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ces variations sur des noëls populaires se jouent encore chaque Noël.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_055",
+      "question": "Quel compositeur français, alors organiste de la Madeleine, a écrit un Oratorio de Noël en 1858 ?",
+      "answers": [
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Gabriel Fauré",
+          "correct": false
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'œuvre, pour solistes, chœur, orgue, harpe et cordes, se joue souvent à l'approche des fêtes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_056",
+      "question": "Quel compositeur romantique a écrit L'Enfance du Christ, créée en 1854 ?",
+      "answers": [
+        {
+          "text": "Jules Massenet",
+          "correct": false
+        },
+        {
+          "text": "Charles Gounod",
+          "correct": false
+        },
+        {
+          "text": "Hector Berlioz",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Berlioz avait d'abord fait passer l'un de ses mouvements pour l'œuvre d'un compositeur imaginaire du XVIIe siècle.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_057",
+      "question": "Quel écrivain français a adapté en 1844 le conte de Hoffmann dont est tiré le ballet « Casse-noisette » ?",
+      "answers": [
+        {
+          "text": "Alexandre Dumas",
+          "correct": true
+        },
+        {
+          "text": "Théophile Gautier",
+          "correct": false
+        },
+        {
+          "text": "Victor Hugo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est la version de Dumas, et non le texte de Hoffmann, qui a servi de base au livret de Tchaïkovski.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_058",
+      "question": "Quel instrument à clavier donne sa sonorité cristalline à la « Danse de la fée Dragée » de Tchaïkovski ?",
+      "answers": [
+        {
+          "text": "Le clavecin",
+          "correct": false
+        },
+        {
+          "text": "L'orgue positif",
+          "correct": false
+        },
+        {
+          "text": "Le célesta",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tchaïkovski avait découvert l'instrument à Paris, chez le facteur Mustel, et l'a fait venir pour la création.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_059",
+      "question": "Quel conte de Noël des Lettres de mon moulin met en scène un chapelain gourmand pendant la messe de minuit ?",
+      "answers": [
+        {
+          "text": "Les Trois Messes basses",
+          "correct": true
+        },
+        {
+          "text": "La Chèvre de monsieur Seguin",
+          "correct": false
+        },
+        {
+          "text": "Le Secret de maître Cornille",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le chapelain Dom Balaguère ne pense qu'au réveillon qui l'attend.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_060",
+      "question": "Quel écrivain danois a écrit « Le Sapin » (1844), un conte où l'arbre rêve de grandeur ?",
+      "answers": [
+        {
+          "text": "Jacob Grimm",
+          "correct": false
+        },
+        {
+          "text": "Charles Perrault",
+          "correct": false
+        },
+        {
+          "text": "Hans Christian Andersen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le sapin impatient de grandir finit au feu, une fois les fêtes passées.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_061",
+      "question": "Quel cadeau Jean Valjean offre-t-il à Cosette, dans la nuit de Noël, chez les Thénardier ?",
+      "answers": [
+        {
+          "text": "Un sac de bonbons",
+          "correct": false
+        },
+        {
+          "text": "Un pain d'épices",
+          "correct": false
+        },
+        {
+          "text": "Une grande poupée",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La scène se passe à Montfermeil, dans Les Misérables de Victor Hugo (1862).",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_062",
+      "question": "Quel réalisateur français a signé « Joyeux Noël » (2005), sur la trêve de Noël 1914 ?",
+      "answers": [
+        {
+          "text": "Luc Besson",
+          "correct": false
+        },
+        {
+          "text": "Jean-Pierre Jeunet",
+          "correct": false
+        },
+        {
+          "text": "Christian Carion",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film a été nommé à l'Oscar du meilleur film en langue étrangère pour la France.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_063",
+      "question": "Quelle troupe a créé en 1979 la pièce « Le Père Noël est une ordure » ?",
+      "answers": [
+        {
+          "text": "Les Nuls",
+          "correct": false
+        },
+        {
+          "text": "Le Splendid",
+          "correct": true
+        },
+        {
+          "text": "Les Inconnus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean-Marie Poiré en a tiré un film en 1982.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_064",
+      "question": "Dans le film « Le Père Noël est une ordure », dans quel service d'écoute téléphonique Pierre et Thérèse sont-ils bénévoles ?",
+      "answers": [
+        {
+          "text": "Allô Noël",
+          "correct": false
+        },
+        {
+          "text": "SOS Détresse-Amitié",
+          "correct": true
+        },
+        {
+          "text": "Les Restos du Cœur",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le nom parodie celui d'une vraie association d'écoute.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_065",
+      "question": "Quel est le titre français de « Home Alone » (1990) ?",
+      "answers": [
+        {
+          "text": "Papa, j'ai oublié la maison",
+          "correct": false
+        },
+        {
+          "text": "Maman, j'ai loupé le train",
+          "correct": false
+        },
+        {
+          "text": "Maman, j'ai raté l'avion",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le film, la famille McCallister s'envole pour Paris.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_066",
+      "question": "Quel compositeur a écrit la musique de L'Étrange Noël de monsieur Jack ?",
+      "answers": [
+        {
+          "text": "John Williams",
+          "correct": false
+        },
+        {
+          "text": "Danny Elfman",
+          "correct": true
+        },
+        {
+          "text": "Hans Zimmer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film (1993) est réalisé par Henry Selick d'après une idée de Tim Burton.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_067",
+      "question": "Quel film choral de Danièle Thompson, sorti en 1999, se déroule pendant les fêtes de Noël ?",
+      "answers": [
+        {
+          "text": "La Bûche",
+          "correct": true
+        },
+        {
+          "text": "Le Dîner de cons",
+          "correct": false
+        },
+        {
+          "text": "Le Prénom",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sabine Azéma, Emmanuelle Béart et Charlotte Gainsbourg y jouent trois sœurs.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_068",
+      "question": "Quel réalisateur a signé « Un conte de Noël » (2008), avec Catherine Deneuve ?",
+      "answers": [
+        {
+          "text": "Arnaud Desplechin",
+          "correct": true
+        },
+        {
+          "text": "Claude Lelouch",
+          "correct": false
+        },
+        {
+          "text": "François Ozon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film réunit à Noël une famille de Roubaix autour d'une maladie grave.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_069",
+      "question": "Qui a réalisé « Santa & Cie » (2017) et y joue le rôle du Père Noël ?",
+      "answers": [
+        {
+          "text": "Dany Boon",
+          "correct": false
+        },
+        {
+          "text": "Michel Hazanavicius",
+          "correct": false
+        },
+        {
+          "text": "Alain Chabat",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Père Noël y descend sur Terre pour sauver ses lutins tombés malades.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_070",
+      "question": "Quel ethnologue a consacré en 1952 un article célèbre au « Père Noël supplicié » ?",
+      "answers": [
+        {
+          "text": "Claude Lévi-Strauss",
+          "correct": true
+        },
+        {
+          "text": "Pierre Bourdieu",
+          "correct": false
+        },
+        {
+          "text": "Marcel Mauss",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il réagissait à l'affaire du Père Noël brûlé devant la cathédrale de Dijon en décembre 1951.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_071",
+      "question": "Devant quelle cathédrale le clergé a-t-il brûlé en effigie le Père Noël en décembre 1951 ?",
+      "answers": [
+        {
+          "text": "Celle de Reims",
+          "correct": false
+        },
+        {
+          "text": "Celle de Dijon",
+          "correct": true
+        },
+        {
+          "text": "Celle de Chartres",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les ecclésiastiques jugeaient ce personnage trop païen ; l'affaire a fait le tour de la presse.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_072",
+      "question": "Quelle ville de Gironde abrite le secrétariat du Père Noël de La Poste, qui répond aux lettres des enfants ?",
+      "answers": [
+        {
+          "text": "Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "Libourne",
+          "correct": true
+        },
+        {
+          "text": "Arcachon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le dispositif existe depuis 1962.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_073",
+      "question": "Quel grand magasin parisien abrite chaque année un immense sapin sous sa coupole, boulevard Haussmann ?",
+      "answers": [
+        {
+          "text": "Le Bon Marché",
+          "correct": false
+        },
+        {
+          "text": "Les Galeries Lafayette",
+          "correct": true
+        },
+        {
+          "text": "La Samaritaine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les vitrines animées des grands magasins font partie des rendez-vous parisiens de décembre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_074",
+      "question": "Dans quelle ville pose-t-on des lumignons aux fenêtres le 8 décembre ?",
+      "answers": [
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Nancy",
+          "correct": false
+        },
+        {
+          "text": "Grenoble",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fête honore la Vierge, protectrice de la ville.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_075",
+      "question": "Quelle statue, inaugurée en 1852, est à l'origine de la Fête des Lumières à Lyon ?",
+      "answers": [
+        {
+          "text": "Celle de Jeanne d'Arc",
+          "correct": false
+        },
+        {
+          "text": "Celle de Louis XIV place Bellecour",
+          "correct": false
+        },
+        {
+          "text": "Celle de la Vierge sur la chapelle de Fourvière",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Prévue en septembre, la cérémonie a été reportée au 8 décembre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_076",
+      "question": "Quelle ville ardéchoise est liée à l'histoire de la crème de marrons, inventée à la fin du XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Montélimar",
+          "correct": false
+        },
+        {
+          "text": "Privas",
+          "correct": true
+        },
+        {
+          "text": "Valence",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Clément Faugier y a lancé la crème de marrons.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_077",
+      "question": "Qu'y a-t-il, avec le chocolat, dans beaucoup de papillotes de Noël ?",
+      "answers": [
+        {
+          "text": "Une graine de sapin",
+          "correct": false
+        },
+        {
+          "text": "Une pièce d'un euro",
+          "correct": false
+        },
+        {
+          "text": "Une petite devinette ou citation sur papier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le papier brillant de la papillote sert aussi de petite surprise.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_078",
+      "question": "Quel fruit, longtemps rare et précieux, glissait-on dans le soulier des enfants le matin de Noël ?",
+      "answers": [
+        {
+          "text": "L'orange",
+          "correct": true
+        },
+        {
+          "text": "L'ananas",
+          "correct": false
+        },
+        {
+          "text": "La banane",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les agrumes d'hiver étaient un luxe ; on offre encore volontiers des clémentines à Noël.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_079",
+      "question": "Comment dit-on « eggnog » en français ?",
+      "answers": [
+        {
+          "text": "Punch blanc",
+          "correct": false
+        },
+        {
+          "text": "Lait de poule",
+          "correct": true
+        },
+        {
+          "text": "Crème de coq",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le sert froid ou chaud, avec ou sans alcool selon les régions.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_080",
+      "question": "Quelle ville bourguignonne est célèbre pour son pain d'épices ?",
+      "answers": [
+        {
+          "text": "Beaune",
+          "correct": false
+        },
+        {
+          "text": "Dijon",
+          "correct": true
+        },
+        {
+          "text": "Auxerre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La maison Mulot et Petitjean y fabrique du pain d'épices depuis 1796.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_081",
+      "question": "Quel village alsacien est surnommé le « village du pain d'épices » ?",
+      "answers": [
+        {
+          "text": "Kaysersberg",
+          "correct": false
+        },
+        {
+          "text": "Gertwiller",
+          "correct": true
+        },
+        {
+          "text": "Riquewihr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Plusieurs maisons y fabriquent encore du pain d'épices et un musée lui est consacré.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_082",
+      "question": "Complétez le dicton : « Noël au balcon, … »",
+      "answers": [
+        {
+          "text": "Carnaval aux champs",
+          "correct": false
+        },
+        {
+          "text": "Pâques au balcon",
+          "correct": false
+        },
+        {
+          "text": "Pâques aux tisons",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un Noël doux annoncerait un printemps froid ; ce n'est pas une règle météo fiable.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_083",
+      "question": "Sous quelle plante s'embrasse-t-on en France pour bien commencer l'année ?",
+      "answers": [
+        {
+          "text": "Le houx",
+          "correct": false
+        },
+        {
+          "text": "Le lierre",
+          "correct": false
+        },
+        {
+          "text": "Le gui",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Au gui l'an neuf » est une vieille formule de vœux.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_084",
+      "question": "Quelle plante aux baies rouges et aux feuilles piquantes orne les maisons à Noël ?",
+      "answers": [
+        {
+          "text": "Le houx",
+          "correct": true
+        },
+        {
+          "text": "Le laurier",
+          "correct": false
+        },
+        {
+          "text": "Le gui",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses feuilles vernissées restent vertes tout l'hiver.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_085",
+      "question": "Quel village mosellan revendique l'invention de la boule de Noël en verre soufflé, en 1858 ?",
+      "answers": [
+        {
+          "text": "Baccarat",
+          "correct": false
+        },
+        {
+          "text": "Saint-Louis-lès-Bitche",
+          "correct": false
+        },
+        {
+          "text": "Meisenthal",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On raconte qu'une sécheresse avait privé la région de pommes pour décorer l'arbre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_086",
+      "question": "Quel plat de fast-food est devenu un repas de Noël au Japon ?",
+      "answers": [
+        {
+          "text": "Le poulet frit",
+          "correct": true
+        },
+        {
+          "text": "Le hamburger",
+          "correct": false
+        },
+        {
+          "text": "La pizza",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une campagne publicitaire lancée en 1974 a installé la tradition : on réserve son poulet de Noël des semaines à l'avance.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_087",
+      "question": "Quel animal géant de la tradition islandaise dévore, dit-on, ceux qui n'ont pas reçu de vêtement neuf avant Noël ?",
+      "answers": [
+        {
+          "text": "Le chat de Noël",
+          "correct": true
+        },
+        {
+          "text": "Le loup de glace",
+          "correct": false
+        },
+        {
+          "text": "L'ours des neiges",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce Jólakötturinn pousse les Islandais à offrir au moins un vêtement neuf avant les fêtes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_088",
+      "question": "De quel pays est originaire l'étoile de Noël, cette plante à feuilles rouges ?",
+      "answers": [
+        {
+          "text": "Le Mexique",
+          "correct": true
+        },
+        {
+          "text": "L'Inde",
+          "correct": false
+        },
+        {
+          "text": "La Finlande",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle fleurit naturellement en hiver, d'où son nom de « flor de Nochebuena » en espagnol.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_089",
+      "question": "Dans quelle ville australienne se tient depuis 1938 le concert en plein air « Carols by Candlelight » ?",
+      "answers": [
+        {
+          "text": "Hobart",
+          "correct": false
+        },
+        {
+          "text": "Perth",
+          "correct": false
+        },
+        {
+          "text": "Melbourne",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On y chante à la bougie en plein été austral.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_090",
+      "question": "Comment dit-on « Joyeux Noël » en hawaïen ?",
+      "answers": [
+        {
+          "text": "Feliz Navidad",
+          "correct": false
+        },
+        {
+          "text": "Mele Kalikimaka",
+          "correct": true
+        },
+        {
+          "text": "Aloha Nui",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expression est une adaptation phonétique de « Merry Christmas » aux sons de la langue hawaïenne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_091",
+      "question": "Comment dit-on « Joyeux Noël » en italien ?",
+      "answers": [
+        {
+          "text": "Feliz Navidad",
+          "correct": false
+        },
+        {
+          "text": "Frohe Weihnachten",
+          "correct": false
+        },
+        {
+          "text": "Buon Natale",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Natale vient du même mot latin que « Noël ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_092",
+      "question": "Dans quelle langue dit-on « Nollaig Shona » pour souhaiter un joyeux Noël ?",
+      "answers": [
+        {
+          "text": "En irlandais",
+          "correct": true
+        },
+        {
+          "text": "En islandais",
+          "correct": false
+        },
+        {
+          "text": "En gallois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Nollaig » vient du latin « natalicia », comme « Noël ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_093",
+      "question": "Quelle province canadienne offre chaque année un sapin à la ville de Boston, en remerciement de l'aide reçue après l'explosion de 1917 ?",
+      "answers": [
+        {
+          "text": "Le Nouveau-Brunswick",
+          "correct": false
+        },
+        {
+          "text": "La Nouvelle-Écosse",
+          "correct": true
+        },
+        {
+          "text": "Le Québec",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'explosion avait détruit une partie de Halifax ; Boston avait envoyé des secours.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_094",
+      "question": "Qui apporte les cadeaux aux enfants tchèques le soir du 24 décembre ?",
+      "answers": [
+        {
+          "text": "Le Père Gel",
+          "correct": false
+        },
+        {
+          "text": "Ježíšek, l'Enfant Jésus",
+          "correct": true
+        },
+        {
+          "text": "Saint Nicolas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les enfants tchèques n'attendent pas le Père Noël : c'est l'Enfant Jésus, invisible, qui dépose les cadeaux.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_095",
+      "question": "Que mange-t-on au rythme des douze coups de minuit le 31 décembre en Espagne ?",
+      "answers": [
+        {
+          "text": "Douze grains de raisin",
+          "correct": true
+        },
+        {
+          "text": "Douze olives",
+          "correct": false
+        },
+        {
+          "text": "Douze dattes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque grain est censé apporter de la chance pour un mois de l'année à venir.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_096",
+      "question": "Quel jour les enfants espagnols reçoivent-ils traditionnellement leurs cadeaux, apportés par les Rois mages ?",
+      "answers": [
+        {
+          "text": "Le 24 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 25 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 6 janvier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La veille, la grande Cabalgata de Reyes défile dans les rues.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_097",
+      "question": "Quelle vieille femme apporte des cadeaux la nuit du 5 au 6 janvier en Italie ?",
+      "answers": [
+        {
+          "text": "Babbo Natale",
+          "correct": false
+        },
+        {
+          "text": "La Befana",
+          "correct": true
+        },
+        {
+          "text": "Santa Lucia",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle voyage sur un balai et laisse des friandises aux enfants sages.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_098",
+      "question": "Quelle rue de Naples est célèbre dans le monde entier pour ses boutiques de crèches ?",
+      "answers": [
+        {
+          "text": "La via Toledo",
+          "correct": false
+        },
+        {
+          "text": "La via Caracciolo",
+          "correct": false
+        },
+        {
+          "text": "La via San Gregorio Armeno",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On y trouve même des figurines satiriques de personnalités du moment.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_099",
+      "question": "De quelle ville italienne vient le pandoro, brioche haute en forme d'étoile à huit branches ?",
+      "answers": [
+        {
+          "text": "Turin",
+          "correct": false
+        },
+        {
+          "text": "Vérone",
+          "correct": true
+        },
+        {
+          "text": "Milan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le saupoudre de sucre glace pour évoquer les sommets enneigés.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_100",
+      "question": "Quel poisson séché est le plat du réveillon (consoada) au Portugal ?",
+      "answers": [
+        {
+          "text": "La sardine",
+          "correct": false
+        },
+        {
+          "text": "La morue",
+          "correct": true
+        },
+        {
+          "text": "Le thon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On la sert souvent avec des pommes de terre, des choux et des œufs durs.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_101",
+      "question": "Quel gâteau portugais, couronne de fruits confits où se cache une fève, est un cousin de la galette ?",
+      "answers": [
+        {
+          "text": "Le pastel de nata",
+          "correct": false
+        },
+        {
+          "text": "Le pão de ló",
+          "correct": false
+        },
+        {
+          "text": "Le bolo-rei",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom signifie « gâteau du roi ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_102",
+      "question": "Comment s'appelle en Espagne la grande brioche en couronne du jour des Rois ?",
+      "answers": [
+        {
+          "text": "L'ensaïmada",
+          "correct": false
+        },
+        {
+          "text": "Le roscón de Reyes",
+          "correct": true
+        },
+        {
+          "text": "Le turrón",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y cache une fève et une figurine.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_103",
+      "question": "Au Mexique, que doit offrir aux invités, le 2 février, celui qui a trouvé la figurine dans la rosca de reyes ?",
+      "answers": [
+        {
+          "text": "Des churros",
+          "correct": false
+        },
+        {
+          "text": "Des enchiladas",
+          "correct": false
+        },
+        {
+          "text": "Des tamales",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On retrouve donc la Chandeleur, mais avec des tamales plutôt que des crêpes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_104",
+      "question": "Quelle fête, le 2 février, clôt traditionnellement le cycle de Noël en France ?",
+      "answers": [
+        {
+          "text": "La Chandeleur",
+          "correct": true
+        },
+        {
+          "text": "Mardi gras",
+          "correct": false
+        },
+        {
+          "text": "La Saint-Valentin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On fait sauter des crêpes en tenant une pièce dans la main, pour attirer la prospérité.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_105",
+      "question": "Au Danemark, que gagne celui qui trouve l'amande entière cachée dans le riz au lait de Noël ?",
+      "answers": [
+        {
+          "text": "Un cochon en massepain",
+          "correct": true
+        },
+        {
+          "text": "Le droit d'ouvrir le premier cadeau",
+          "correct": false
+        },
+        {
+          "text": "Une pièce de monnaie en chocolat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce dessert s'appelle le risalamande, « riz à l'amande ».",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_106",
+      "question": "Que laisse-t-on à la table de la Wigilia polonaise pour accueillir un invité imprévu ?",
+      "answers": [
+        {
+          "text": "Un cadeau",
+          "correct": false
+        },
+        {
+          "text": "Un bol de lait",
+          "correct": false
+        },
+        {
+          "text": "Un couvert vide",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce couvert est dressé pour un voyageur ou pour un proche disparu.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_107",
+      "question": "Quel poisson est le plat emblématique du réveillon polonais ?",
+      "answers": [
+        {
+          "text": "La morue",
+          "correct": false
+        },
+        {
+          "text": "La carpe",
+          "correct": true
+        },
+        {
+          "text": "Le saumon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la garde parfois vivante dans la baignoire quelques jours avant le réveillon.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_108",
+      "question": "Quel pain azyme se partage à la Wigilia en échangeant des vœux ?",
+      "answers": [
+        {
+          "text": "La matza",
+          "correct": false
+        },
+        {
+          "text": "L'opłatek",
+          "correct": true
+        },
+        {
+          "text": "La challah",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chacun en rompt un morceau à celui de son voisin avant le repas.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_109",
+      "question": "Comment s'appelle la créature cornue qui accompagne saint Nicolas en Autriche et en Bavière ?",
+      "answers": [
+        {
+          "text": "Le Krampus",
+          "correct": true
+        },
+        {
+          "text": "Le Zwarte Piet",
+          "correct": false
+        },
+        {
+          "text": "Le Houseker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le 5 décembre au soir, des défilés de Krampus ont lieu dans les villages alpins.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_110",
+      "question": "Que signifie littéralement « Joulupukki », le nom finnois du Père Noël ?",
+      "answers": [
+        {
+          "text": "Bouc de Noël",
+          "correct": true
+        },
+        {
+          "text": "Père de l'hiver",
+          "correct": false
+        },
+        {
+          "text": "Vieil homme de Noël",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Joulupukki était à l'origine un personnage masqué à cornes qui effrayait les gens ; il est devenu distributeur de cadeaux.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_111",
+      "question": "Comment s'appelle la petite-fille qui accompagne Ded Moroz, le « Grand-père Gel » russe ?",
+      "answers": [
+        {
+          "text": "Snegourotchka",
+          "correct": true
+        },
+        {
+          "text": "Matriochka",
+          "correct": false
+        },
+        {
+          "text": "Babouchka",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ded Moroz apporte ses cadeaux dans la nuit du 31 décembre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_112",
+      "question": "Quel saint apporte les cadeaux aux enfants grecs le 1er janvier ?",
+      "answers": [
+        {
+          "text": "Saint Georges",
+          "correct": false
+        },
+        {
+          "text": "Saint Nicolas",
+          "correct": false
+        },
+        {
+          "text": "Saint Basile",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On mange alors la vasilopita, un gâteau où est cachée une pièce.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_113",
+      "question": "Dans quel pays la grande Église nationale fête-t-elle Noël le 6 janvier ?",
+      "answers": [
+        {
+          "text": "En Arménie",
+          "correct": true
+        },
+        {
+          "text": "En Roumanie",
+          "correct": false
+        },
+        {
+          "text": "En Grèce",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Église arménienne a conservé l'ancienne date commune de la Nativité et de l'Épiphanie.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_114",
+      "question": "Quel arbre aux fleurs rouges est surnommé « arbre de Noël » en Nouvelle-Zélande ?",
+      "answers": [
+        {
+          "text": "Le jacaranda",
+          "correct": false
+        },
+        {
+          "text": "Le pōhutukawa",
+          "correct": true
+        },
+        {
+          "text": "Le flamboyant",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il fleurit en décembre, en plein été austral.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_115",
+      "question": "Dans quel pays du Royaume-Uni Noël n'est-il devenu jour férié qu'en 1958 ?",
+      "answers": [
+        {
+          "text": "En Écosse",
+          "correct": true
+        },
+        {
+          "text": "Au pays de Galles",
+          "correct": false
+        },
+        {
+          "text": "En Irlande du Nord",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Église presbytérienne avait longtemps découragé la fête.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_116",
+      "question": "Comment appelle-t-on la grande fête écossaise du Nouvel An ?",
+      "answers": [
+        {
+          "text": "Beltane",
+          "correct": false
+        },
+        {
+          "text": "Samhain",
+          "correct": false
+        },
+        {
+          "text": "Hogmanay",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y chante « Auld Lang Syne », sur un poème de Robert Burns.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_117",
+      "question": "Que verse-t-on sur le pudding de Noël britannique avant de l'enflammer ?",
+      "answers": [
+        {
+          "text": "Du sirop d'érable",
+          "correct": false
+        },
+        {
+          "text": "De l'huile d'olive",
+          "correct": false
+        },
+        {
+          "text": "De l'alcool",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est préparé des semaines à l'avance.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_118",
+      "question": "Quel charbonnier légendaire apporte les cadeaux à Noël au Pays basque ?",
+      "answers": [
+        {
+          "text": "Le Ravi",
+          "correct": false
+        },
+        {
+          "text": "Le Tió",
+          "correct": false
+        },
+        {
+          "text": "Olentzero",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Olentzero est fêté dans les villages basques, de part et d'autre de la frontière.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_119",
+      "question": "Quel religieux a donné son nom à ce petit agrume d'hiver, hybride de mandarine ?",
+      "answers": [
+        {
+          "text": "Clément Rodier",
+          "correct": true
+        },
+        {
+          "text": "Clément Marot",
+          "correct": false
+        },
+        {
+          "text": "Clément Ader",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a obtenu ce fruit en Algérie, à Misserghin, au tournant du XXe siècle.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_120",
+      "question": "Quelle épice, écorce séchée d'un arbre, parfume le vin chaud et les biscuits de Noël ?",
+      "answers": [
+        {
+          "text": "La vanille",
+          "correct": false
+        },
+        {
+          "text": "La cannelle",
+          "correct": true
+        },
+        {
+          "text": "Le poivre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Avec le clou de girofle et la muscade, c'est l'épice reine des gâteaux de fêtes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_121",
+      "question": "De quel mot latin vient « Noël » ?",
+      "answers": [
+        {
+          "text": "Nox, « la nuit »",
+          "correct": false
+        },
+        {
+          "text": "Novellus, « nouveau »",
+          "correct": false
+        },
+        {
+          "text": "Natalis, « relatif à la naissance »",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Noël » a d'abord désigné la fête de la Nativité, puis un cri de joie des chants populaires.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_122",
+      "question": "Que désigne à l'origine le mot « crèche » ?",
+      "answers": [
+        {
+          "text": "Un abri de berger",
+          "correct": false
+        },
+        {
+          "text": "Une petite maison",
+          "correct": false
+        },
+        {
+          "text": "Une mangeoire pour animaux",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot a ensuite désigné l'établissement qui accueille les tout-petits.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_123",
+      "question": "Que signifie le mot grec « épiphanie », qui a donné son nom à la fête des Rois ?",
+      "answers": [
+        {
+          "text": "Naissance",
+          "correct": false
+        },
+        {
+          "text": "Manifestation",
+          "correct": true
+        },
+        {
+          "text": "Lumière",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fête célèbre la manifestation de l'Enfant aux mages.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_124",
+      "question": "Que sont, à l'origine, les « étrennes » ?",
+      "answers": [
+        {
+          "text": "Des fêtes de fin de moisson",
+          "correct": false
+        },
+        {
+          "text": "Des repas offerts aux pauvres à Noël",
+          "correct": false
+        },
+        {
+          "text": "Des cadeaux de bon augure offerts au début de l'année",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot vient du latin « strena », présent de bon augure.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_125",
+      "question": "Quel pape du IVe siècle est fêté le 31 décembre, jour du dernier réveillon de l'année ?",
+      "answers": [
+        {
+          "text": "Grégoire Ier",
+          "correct": false
+        },
+        {
+          "text": "Sylvestre Ier",
+          "correct": true
+        },
+        {
+          "text": "Léon III",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son nom est resté attaché au réveillon du Nouvel An dans plusieurs pays.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_126",
+      "question": "Quel saint fête-t-on le 26 décembre, jour férié en Alsace-Moselle ?",
+      "answers": [
+        {
+          "text": "Saint Étienne",
+          "correct": true
+        },
+        {
+          "text": "Saint Jean",
+          "correct": false
+        },
+        {
+          "text": "Saint Nicolas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Étienne est considéré comme le premier martyr chrétien.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_127",
+      "question": "Quelle fête romaine de décembre, faite de banquets et de petits cadeaux, est souvent citée comme ancêtre des réjouissances de Noël ?",
+      "answers": [
+        {
+          "text": "Les Saturnales",
+          "correct": true
+        },
+        {
+          "text": "Les Lupercales",
+          "correct": false
+        },
+        {
+          "text": "Les Floralies",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Romains s'y offraient notamment de petites figurines et des bougies.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_128",
+      "question": "Dans quelle ville est attesté, au IVe siècle, le plus ancien Noël fêté un 25 décembre ?",
+      "answers": [
+        {
+          "text": "À Jérusalem",
+          "correct": false
+        },
+        {
+          "text": "À Rome",
+          "correct": true
+        },
+        {
+          "text": "À Alexandrie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un calendrier romain compilé en 354 mentionne la date de 336.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_129",
+      "question": "Qui a été couronné empereur à Rome le jour de Noël de l'an 800 ?",
+      "answers": [
+        {
+          "text": "Pépin le Bref",
+          "correct": false
+        },
+        {
+          "text": "Clovis",
+          "correct": false
+        },
+        {
+          "text": "Charlemagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est le pape Léon III qui lui a posé la couronne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_130",
+      "question": "Quel roi des Francs, selon la tradition, fut baptisé à Reims par saint Remi un jour de Noël ?",
+      "answers": [
+        {
+          "text": "Dagobert",
+          "correct": false
+        },
+        {
+          "text": "Charles Martel",
+          "correct": false
+        },
+        {
+          "text": "Clovis",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le baptême de Clovis est resté un symbole des débuts de la France chrétienne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_131",
+      "question": "Quel duc de Normandie a été couronné roi d'Angleterre le jour de Noël 1066 ?",
+      "answers": [
+        {
+          "text": "Richard Cœur de Lion",
+          "correct": false
+        },
+        {
+          "text": "Harold Godwinson",
+          "correct": false
+        },
+        {
+          "text": "Guillaume le Conquérant",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le couronnement a eu lieu à l'abbaye de Westminster.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_132",
+      "question": "Quelle mission spatiale a lu la Genèse en direct à Noël 1968, depuis l'orbite lunaire ?",
+      "answers": [
+        {
+          "text": "Apollo 11",
+          "correct": false
+        },
+        {
+          "text": "Apollo 8",
+          "correct": true
+        },
+        {
+          "text": "Gemini 6",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'était la première fois que des humains tournaient autour de la Lune.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_133",
+      "question": "Quel dirigeant a démissionné le 25 décembre 1991, mettant fin à l'URSS ?",
+      "answers": [
+        {
+          "text": "Konstantin Tchernenko",
+          "correct": false
+        },
+        {
+          "text": "Mikhaïl Gorbatchev",
+          "correct": true
+        },
+        {
+          "text": "Boris Eltsine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Union soviétique a été dissoute le lendemain, 26 décembre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_134",
+      "question": "De quelle langue vient le nom américain « Santa Claus » ?",
+      "answers": [
+        {
+          "text": "De l'allemand",
+          "correct": false
+        },
+        {
+          "text": "Du néerlandais",
+          "correct": true
+        },
+        {
+          "text": "Du suédois",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sinterklaas, le saint Nicolas des Pays-Bas, a voyagé jusqu'à New York avec les colons.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_135",
+      "question": "Quel dessinateur américain a fixé les traits du Père Noël dans le magazine Harper's Weekly au XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Thomas Nast",
+          "correct": true
+        },
+        {
+          "text": "Norman Rockwell",
+          "correct": false
+        },
+        {
+          "text": "Walt Disney",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi installé la maison du Père Noël au pôle Nord.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_136",
+      "question": "Dans quel pays actuel se trouvait Myre, la ville dont Nicolas fut évêque ?",
+      "answers": [
+        {
+          "text": "En Italie",
+          "correct": false
+        },
+        {
+          "text": "En Turquie",
+          "correct": true
+        },
+        {
+          "text": "En Grèce",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses reliques ont été emportées à Bari, en Italie, en 1087.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_137",
+      "question": "Que jette saint Nicolas, selon la légende, par la fenêtre d'un père pauvre pour doter ses trois filles ?",
+      "answers": [
+        {
+          "text": "Des bourses d'or",
+          "correct": true
+        },
+        {
+          "text": "Des fruits",
+          "correct": false
+        },
+        {
+          "text": "Des pains",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette légende fait de lui le protecteur des enfants et des jeunes filles à marier.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_138",
+      "question": "Quel fruit ornait les « arbres de paradis » des mystères médiévaux, ancêtres du sapin décoré ?",
+      "answers": [
+        {
+          "text": "La cerise",
+          "correct": false
+        },
+        {
+          "text": "L'orange",
+          "correct": false
+        },
+        {
+          "text": "La pomme",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le 24 décembre était alors la fête d'Adam et Ève.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_139",
+      "question": "Que suivent les rois mages pour trouver l'Enfant ?",
+      "answers": [
+        {
+          "text": "Un berger",
+          "correct": false
+        },
+        {
+          "text": "Une étoile",
+          "correct": true
+        },
+        {
+          "text": "Une rivière",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette étoile est devenue le motif qui couronne le sapin.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_140",
+      "question": "Dans quelle ville est né Jésus selon les évangiles ?",
+      "answers": [
+        {
+          "text": "Jérusalem",
+          "correct": false
+        },
+        {
+          "text": "Nazareth",
+          "correct": false
+        },
+        {
+          "text": "Bethléem",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Joseph et Marie s'y rendent pour un recensement, selon l'Évangile de Luc.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_141",
+      "question": "Quels deux animaux la tradition place-t-elle près de l'Enfant, sans que les évangiles les mentionnent ?",
+      "answers": [
+        {
+          "text": "Le bœuf et l'âne",
+          "correct": true
+        },
+        {
+          "text": "Le cheval et le chien",
+          "correct": false
+        },
+        {
+          "text": "Le mouton et la chèvre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur présence s'inspire d'un verset du prophète Isaïe.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_142",
+      "question": "Quels sont, selon l'Évangile de Matthieu, les trois présents apportés par les mages ?",
+      "answers": [
+        {
+          "text": "L'or, l'argent et la soie",
+          "correct": false
+        },
+        {
+          "text": "L'encens, le miel et le blé",
+          "correct": false
+        },
+        {
+          "text": "L'or, l'encens et la myrrhe",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Matthieu ne dit pas qu'ils étaient trois rois : le chiffre vient du nombre des cadeaux.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_143",
+      "question": "Lequel de ces noms est celui d'un des trois rois mages de la tradition ?",
+      "answers": [
+        {
+          "text": "Octave",
+          "correct": false
+        },
+        {
+          "text": "Barnabé",
+          "correct": false
+        },
+        {
+          "text": "Balthazar",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces noms ne figurent pas dans l'Évangile ; ils apparaissent plus tard dans la tradition chrétienne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_144",
+      "question": "Comment appelle-t-on le temps de quatre semaines qui précède Noël ?",
+      "answers": [
+        {
+          "text": "La Pentecôte",
+          "correct": false
+        },
+        {
+          "text": "Le Carême",
+          "correct": false
+        },
+        {
+          "text": "L'Avent",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il commence le quatrième dimanche avant Noël.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_145",
+      "question": "À quelle date fête-t-on saint Nicolas ?",
+      "answers": [
+        {
+          "text": "Le 25 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er janvier",
+          "correct": false
+        },
+        {
+          "text": "Le 6 décembre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En Lorraine, en Belgique et en Suisse, ce jour compte autant que Noël pour les enfants.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_146",
+      "question": "Où les enfants français déposent-ils traditionnellement leurs souliers le soir du 24 décembre ?",
+      "answers": [
+        {
+          "text": "Devant la cheminée",
+          "correct": true
+        },
+        {
+          "text": "Sous la table",
+          "correct": false
+        },
+        {
+          "text": "Sur le balcon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On y retrouve le lendemain les petits cadeaux du Père Noël.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_147",
+      "question": "Comment appelle-t-on les cantiques populaires de Noël en langue française ?",
+      "answers": [
+        {
+          "text": "Des noëls",
+          "correct": true
+        },
+        {
+          "text": "Des gavottes",
+          "correct": false
+        },
+        {
+          "text": "Des complaintes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Des compositeurs comme Charpentier ou Daquin ont écrit des variations sur ces airs.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_148",
+      "question": "Qui vole Noël dans le célèbre conte du docteur Seuss ?",
+      "answers": [
+        {
+          "text": "Le Père Fouettard",
+          "correct": false
+        },
+        {
+          "text": "Le Grinch",
+          "correct": true
+        },
+        {
+          "text": "Le Krampus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le livre date de 1957.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_149",
+      "question": "Quel réalisateur a signé « Le Pôle express » (2004), d'après l'album de Chris Van Allsburg ?",
+      "answers": [
+        {
+          "text": "Robert Zemeckis",
+          "correct": true
+        },
+        {
+          "text": "Steven Spielberg",
+          "correct": false
+        },
+        {
+          "text": "Tim Burton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est tourné en capture de mouvement.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_150",
+      "question": "Qui est le héros riche et avare d'« Un chant de Noël » de Dickens ?",
+      "answers": [
+        {
+          "text": "Oliver Twist",
+          "correct": false
+        },
+        {
+          "text": "Ebenezer Scrooge",
+          "correct": true
+        },
+        {
+          "text": "David Copperfield",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il change de vie après la visite de quatre fantômes : son ancien associé et trois esprits.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_151",
+      "question": "Comment s'appelle l'ancien associé de Scrooge qui lui apparaît chargé de chaînes ?",
+      "answers": [
+        {
+          "text": "Jacob Marley",
+          "correct": true
+        },
+        {
+          "text": "Bob Cratchit",
+          "correct": false
+        },
+        {
+          "text": "Fezziwig",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il prévient Scrooge que trois esprits viendront le voir.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_152",
+      "question": "Comment s'appelle le petit garçon malade de la famille Cratchit ?",
+      "answers": [
+        {
+          "text": "Oliver",
+          "correct": false
+        },
+        {
+          "text": "Tiny Tim",
+          "correct": true
+        },
+        {
+          "text": "Pip",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa phrase « Que Dieu nous bénisse tous ! » est restée célèbre.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_153",
+      "question": "Comment appelle-t-on en français le renne au nez rouge de la chanson ?",
+      "answers": [
+        {
+          "text": "Rodolphe",
+          "correct": true
+        },
+        {
+          "text": "Comète",
+          "correct": false
+        },
+        {
+          "text": "Éclair",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été inventé en 1939 par Robert L. May pour un grand magasin américain.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_154",
+      "question": "Lequel de ces rennes ne figure pas parmi les huit du poème de 1823 ?",
+      "answers": [
+        {
+          "text": "Rudolph",
+          "correct": true
+        },
+        {
+          "text": "Comet",
+          "correct": false
+        },
+        {
+          "text": "Cupid",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rudolph n'est apparu qu'en 1939, comme neuvième renne.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_155",
+      "question": "Quels animaux tirent le traîneau du Père Noël ?",
+      "answers": [
+        {
+          "text": "Des rennes",
+          "correct": true
+        },
+        {
+          "text": "Des loups",
+          "correct": false
+        },
+        {
+          "text": "Des chevaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les rennes sont les seuls cervidés dont les mâles comme les femelles portent des bois.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_156",
+      "question": "Combien de cadeaux reçoit-on en tout si, dans la chanson « The Twelve Days of Christmas », chaque jour on reçoit de nouveau tous les cadeaux précédents ?",
+      "type": "estimate",
+      "answer": 364,
+      "min": 0,
+      "max": 1000,
+      "unit": "cadeaux",
+      "difficulty": "medium",
+      "fun_fact": "364, presque un par jour de l'année, dont douze perdrix dans un poirier.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_157",
+      "question": "En quelle année « Stille Nacht », dont « Douce nuit » est la version française, a-t-elle été chantée pour la première fois ?",
+      "type": "estimate",
+      "answer": 1818,
+      "min": 1700,
+      "max": 1950,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Elle a été interprétée à Oberndorf, en Autriche, la veille de Noël, avec une guitare.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_158",
+      "question": "Quelle hauteur a le bouc de paille de Gävle, que les Suédois dressent chaque année pendant l'Avent ?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 1,
+      "max": 60,
+      "unit": "mètres",
+      "difficulty": "hard",
+      "fun_fact": "Il est régulièrement incendié depuis les années 1960, malgré les gardes.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_159",
+      "question": "Combien de rennes le poème américain de 1823 « A Visit from St. Nicholas » nomme-t-il à l'attelage du Père Noël ?",
+      "type": "estimate",
+      "answer": 8,
+      "min": 0,
+      "max": 40,
+      "unit": "rennes",
+      "difficulty": "easy",
+      "fun_fact": "Rodolphe, le renne au nez rouge, n'y figure pas : il n'a été inventé qu'en 1939.",
+      "category": "Noël"
+    },
+    {
+      "id": "noel_fr_160",
+      "question": "Combien de cases compte un calendrier de l'Avent classique ?",
+      "type": "estimate",
+      "answer": 24,
+      "min": 0,
+      "max": 100,
+      "unit": "cases",
+      "difficulty": "easy",
+      "fun_fact": "Certains calendriers vont jusqu'à 25 cases, en incluant le jour de Noël.",
+      "category": "Noël"
+    }
+  ]
+}

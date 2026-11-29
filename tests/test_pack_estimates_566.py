@@ -91,7 +91,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     # by being listed rather than by their author remembering the rules.
     EstimateSet(
         theme="christmas",
-        packs=("weihnachten-de", "christmas-en", "navidad-es"),
+        packs=("weihnachten-de", "christmas-en", "navidad-es", "noel-fr"),
     ),
     EstimateSet(
         theme="new-year",
