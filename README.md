@@ -52,7 +52,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-One Themes, Three Languages** — 8,350 questions across 59 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving) in German, English and Spanish. Mix them, filter them, swap mid-session.
+**Twenty-One Themes, Four Languages** — 8,510 questions across 60 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving) in German, English and Spanish, plus a first French pack (Geography). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -341,33 +341,35 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **8,350 questions across 59 themed packs in 21 themes**, in German, English and Spanish.
+Quizify ships with **8,510 questions across 60 themed packs in 21 themes**, in German, English and Spanish, plus a French Geography pack.
 
-| Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español |
-|-------|-------------|-------------|-------------|
-| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 |
-| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 |
-| 🎬 **Popkultur / Pop Culture / Cultura Pop** | 159 | 160 | 160 |
-| ⚽ **Sport / Deportes** | 158 | 160 | 159 |
-| 🎵 **Musik / Music / Música** | 158 | 158 | 160 |
-| 🔬 **Wissenschaft / Science / Ciencia** | 159 | 159 | 159 |
-| 📜 **Geschichte / History / Historia** | 159 | 160 | 160 |
-| 🍔 **Essen & Trinken / Food & Drink / Comida** | 160 | 159 | 160 |
-| 💡 **Technik / Technology / Tecnología** | 158 | 160 | 159 |
-| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 |
-| 🎨 **Kunst & Literatur / Art & Literature / Arte y literatura** | 160 | 160 | 160 |
-| 🎮 **Videospiele / Video Games / Videojuegos** | 160 | 160 | 160 |
-| 🧸 **Kinder & Familie / Kids & Family / Niños y familia** | 160 | 160 | 160 |
-| 🏆 **Weltmeisterschaft / World Cup / Copa Mundial** | 157 | 159 | 160 |
-| 🎯 **Schätzfragen / Estimation / Estimación** | 40 | 40 | 40 |
-| 🖼️ **Bilderrätsel / Picture Round / Ronda de Imágenes** | 40 | 40 | 40 |
-| 🎄 **Weihnachten / Christmas / Navidad** | 160 | 160 | 160 |
-| 🎆 **Silvester / New Year's Eve / Nochevieja** | 160 | 160 | 160 |
-| 🎃 **Halloween** | 101 | 101 | 101 |
-| 🏮 **Sankt Martin** | 54 | – | – |
-| 🦃 **Thanksgiving** | – | 100 | – |
+| Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français |
+|-------|-------------|-------------|-------------|-------------|
+| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 160 |
+| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | – |
+| 🎬 **Popkultur / Pop Culture / Cultura Pop** | 159 | 160 | 160 | – |
+| ⚽ **Sport / Deportes** | 158 | 160 | 159 | – |
+| 🎵 **Musik / Music / Música** | 158 | 158 | 160 | – |
+| 🔬 **Wissenschaft / Science / Ciencia** | 159 | 159 | 159 | – |
+| 📜 **Geschichte / History / Historia** | 159 | 160 | 160 | – |
+| 🍔 **Essen & Trinken / Food & Drink / Comida** | 160 | 159 | 160 | – |
+| 💡 **Technik / Technology / Tecnología** | 158 | 160 | 159 | – |
+| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 | – |
+| 🎨 **Kunst & Literatur / Art & Literature / Arte y literatura** | 160 | 160 | 160 | – |
+| 🎮 **Videospiele / Video Games / Videojuegos** | 160 | 160 | 160 | – |
+| 🧸 **Kinder & Familie / Kids & Family / Niños y familia** | 160 | 160 | 160 | – |
+| 🏆 **Weltmeisterschaft / World Cup / Copa Mundial** | 157 | 159 | 160 | – |
+| 🎯 **Schätzfragen / Estimation / Estimación** | 40 | 40 | 40 | – |
+| 🖼️ **Bilderrätsel / Picture Round / Ronda de Imágenes** | 40 | 40 | 40 | – |
+| 🎄 **Weihnachten / Christmas / Navidad** | 160 | 160 | 160 | – |
+| 🎆 **Silvester / New Year's Eve / Nochevieja** | 160 | 160 | 160 | – |
+| 🎃 **Halloween** | 101 | 101 | 101 | – |
+| 🏮 **Sankt Martin** | 54 | – | – | – |
+| 🦃 **Thanksgiving** | – | 100 | – | – |
 
 Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed in 1.10.0 — every row in the table above ships in all three languages, World Cup, Estimation, Picture Round and the two holiday packs included. The Estimation packs hold slider questions rather than multiple choice — see [How to Play](#the-experience); every themed pack now carries five slider questions of its own (#566) on top of its written ones.
+
+French has its first pack, Geography (`geographie-fr`, 160 questions, written in French rather than translated, with Belgian, Swiss, Québécois and African angles next to French ones); the other themes follow, and the admin offers French as a game language as soon as a French pack is loaded.
 
 Some rows only show up when they are due. The **Halloween** packs carry a season window for all of October, the **Sankt Martin** pack (German only) one from 4 to 11 November, the English **Thanksgiving** pack one from 19 to 28 November, the **Christmas** packs one from 1 to 26 December and the **New Year's Eve** packs one from 27 December to 6 January; inside its window a seasonal pack is pinned as the featured pack on the setup screen and its card in the picker gets a badge. Outside it, the pack is still selectable like any other — it simply stops asking for attention. The World Cup packs use the same mechanism for June and July.
 
@@ -579,7 +581,7 @@ Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a J
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧) and Spanish (🇪🇸) — for both the UI and the question packs. The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers the same three languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with a first French pack (Geography). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers the same three languages.
 </details>
 
 <details>
