@@ -70,7 +70,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
         theme="technology",
         packs=("technik-de", "tech-en", "tecnologia-es", "technologie-fr"),
     ),
-    EstimateSet(theme="food", packs=("essen-de", "food-en", "comida-es")),
+    EstimateSet(
+        theme="food",
+        packs=("essen-de", "food-en", "comida-es", "cuisine-fr"),
+    ),
     EstimateSet(theme="sport", packs=("sport-de", "sport-en", "deportes-es")),
     EstimateSet(theme="world-cup", packs=("weltmeisterschaft", "world-cup", "copa-mundial-es")),
     EstimateSet(

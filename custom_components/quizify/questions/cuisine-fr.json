@@ -1,0 +1,3323 @@
+{
+  "name": "Cuisine",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "food",
+  "questions": [
+    {
+      "id": "cui_fr_001",
+      "question": "Quel lait sert à fabriquer le roquefort ?",
+      "answers": [
+        {
+          "text": "Le lait de chèvre",
+          "correct": false
+        },
+        {
+          "text": "Le lait de vache",
+          "correct": false
+        },
+        {
+          "text": "Le lait de brebis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il affine dans les caves naturelles du Combalou, où le champignon Penicillium roqueforti se développe. Le roquefort a été le premier fromage à obtenir une appellation d'origine, par la loi de 1925.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_002",
+      "question": "Quel fromage normand AOP est fabriqué au lait cru et moulé à la louche ?",
+      "answers": [
+        {
+          "text": "Le cantal",
+          "correct": false
+        },
+        {
+          "text": "Le camembert de Normandie",
+          "correct": true
+        },
+        {
+          "text": "Le munster",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le moulage à la louche, en plusieurs couches fines, laisse l'égouttage se faire en douceur. C'est ce qui distingue ce camembert des versions industrielles au lait pasteurisé.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_003",
+      "question": "Dans quel massif est fabriqué le comté ?",
+      "answers": [
+        {
+          "text": "Les Vosges",
+          "correct": false
+        },
+        {
+          "text": "Le Jura",
+          "correct": true
+        },
+        {
+          "text": "Le Massif central",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le comté est un fromage de montagne au lait cru de vache, pressé en grandes meules et affiné plusieurs mois en cave.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_004",
+      "question": "Dans quel canton suisse la raclette est-elle traditionnellement originaire ?",
+      "answers": [
+        {
+          "text": "Le Valais",
+          "correct": true
+        },
+        {
+          "text": "Le canton d'Appenzell",
+          "correct": false
+        },
+        {
+          "text": "Le canton de Genève",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On faisait fondre une demi-meule devant le feu et on raclait la partie fondue sur l'assiette, d'où le nom.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_005",
+      "question": "Quels deux fromages composent la fondue « moitié-moitié » de Suisse romande ?",
+      "answers": [
+        {
+          "text": "L'emmental et l'appenzell",
+          "correct": false
+        },
+        {
+          "text": "La tête de moine et le sbrinz",
+          "correct": false
+        },
+        {
+          "text": "Le gruyère et le vacherin fribourgeois",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le vacherin fribourgeois, plus fondant, adoucit le gruyère. Le tout se mange avec du pain, trempé dans le caquelon.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_006",
+      "question": "Comment appelle-t-on la frontière culturelle entre la Suisse alémanique et la Suisse romande, nommée d'après un plat de pommes de terre ?",
+      "answers": [
+        {
+          "text": "Le Röstigraben",
+          "correct": true
+        },
+        {
+          "text": "Le Fondugraben",
+          "correct": false
+        },
+        {
+          "text": "Le Rivellagraben",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce mot compose « Rösti », la galette de pommes de terre râpées, et « Graben », le fossé. Il désigne les différences de vote et de mentalité entre les deux régions.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_007",
+      "question": "Quel Suisse a mis au point le chocolat au lait en 1875 ?",
+      "answers": [
+        {
+          "text": "Daniel Peter",
+          "correct": true
+        },
+        {
+          "text": "Rodolphe Lindt",
+          "correct": false
+        },
+        {
+          "text": "Jean Tobler",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a utilisé le lait condensé mis au point par son voisin Henri Nestlé, à Vevey. Il lui a fallu des années d'essais pour marier lait et cacao.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_008",
+      "question": "Combien de fois les frites belges traditionnelles passent-elles dans le bain de friture ?",
+      "answers": [
+        {
+          "text": "Trois fois",
+          "correct": false
+        },
+        {
+          "text": "Deux fois",
+          "correct": true
+        },
+        {
+          "text": "Une seule fois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un premier bain à température modérée cuit l'intérieur, un second, plus chaud, fait la croûte dorée.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_009",
+      "question": "Quel ingrédient donne à la gaufre de Liège ses petits morceaux caramélisés ?",
+      "answers": [
+        {
+          "text": "Les raisins secs",
+          "correct": false
+        },
+        {
+          "text": "Le sucre perlé",
+          "correct": true
+        },
+        {
+          "text": "Les noisettes concassées",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La gaufre de Liège est une pâte levée, épaisse et dense, à la différence de la gaufre de Bruxelles, plus légère et rectangulaire.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_010",
+      "question": "Qui brasse les bières dites « trappistes » ?",
+      "answers": [
+        {
+          "text": "Des moines, dans l'enceinte ou sous le contrôle d'une abbaye trappiste",
+          "correct": true
+        },
+        {
+          "text": "Des brasseurs agréés par la Couronne belge",
+          "correct": false
+        },
+        {
+          "text": "Des confréries de vignerons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le label « Authentic Trappist Product » n'est accordé qu'aux brasseries d'abbayes. Les bénéfices servent à l'entretien de la communauté et à des œuvres sociales.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_011",
+      "question": "Comment fermente la bière belge de type lambic ?",
+      "answers": [
+        {
+          "text": "Spontanément, grâce aux levures sauvages de l'air",
+          "correct": true
+        },
+        {
+          "text": "Grâce à une levure de boulanger",
+          "correct": false
+        },
+        {
+          "text": "Grâce à une levure ajoutée après trois ans de garde",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le moût refroidit dans de grands bacs ouverts, où les micro-organismes de la région bruxelloise l'ensemencent. Il vieillit ensuite en fûts de bois.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_012",
+      "question": "Avec quelle boisson la carbonade flamande est-elle traditionnellement mijotée ?",
+      "answers": [
+        {
+          "text": "Du vin blanc",
+          "correct": false
+        },
+        {
+          "text": "De la bière brune",
+          "correct": true
+        },
+        {
+          "text": "Du cidre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le bœuf, les oignons et le pain d'épices tartiné de moutarde fondent doucement dans la bière.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_013",
+      "question": "Quel plat mijoté de Gand se prépare avec de la crème, des légumes et du poulet ou du poisson ?",
+      "answers": [
+        {
+          "text": "Le waterzooi",
+          "correct": true
+        },
+        {
+          "text": "Le stoemp",
+          "correct": false
+        },
+        {
+          "text": "La carbonade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot flamand évoque « eau qui bout ». Le nom vient du néerlandais « zooien », faire bouillir.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_014",
+      "question": "Quel chocolatier bruxellois a inventé la praline fourrée en 1912 ?",
+      "answers": [
+        {
+          "text": "Jean Neuhaus",
+          "correct": true
+        },
+        {
+          "text": "Joseph Draps",
+          "correct": false
+        },
+        {
+          "text": "Pierre Marcolini",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il l'a créée dans la galerie de la Reine, à Bruxelles : une coque de chocolat contenant une garniture, à la différence de l'amande enrobée de sucre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_015",
+      "question": "En quelle année la culture de la bière belge a-t-elle été inscrite au patrimoine culturel immatériel de l'UNESCO ?",
+      "answers": [
+        {
+          "text": "2021",
+          "correct": false
+        },
+        {
+          "text": "2016",
+          "correct": true
+        },
+        {
+          "text": "2005",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'inscription reconnaît un savoir-faire brassicole, mais aussi la place de la bière dans la vie sociale, de la table à l'abbaye.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_016",
+      "question": "Quel fromage garnit une poutine québécoise ?",
+      "answers": [
+        {
+          "text": "Le fromage en grains",
+          "correct": true
+        },
+        {
+          "text": "La mozzarella râpée",
+          "correct": false
+        },
+        {
+          "text": "Le gruyère en tranches",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Quand il est très frais, il « couine » sous la dent. La sauce brune chaude le ramollit sans le faire complètement fondre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_017",
+      "question": "À quelle saison coule la sève d'érable ?",
+      "answers": [
+        {
+          "text": "À la fin de l'hiver",
+          "correct": true
+        },
+        {
+          "text": "À la fin de l'automne",
+          "correct": false
+        },
+        {
+          "text": "En plein été",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il faut des nuits qui gèlent et des journées douces. Les érablières québécoises entrent alors en récolte, au « temps des sucres ».",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_018",
+      "question": "Quel dessert typique des cabanes à sucre est une tarte garnie de cassonade et de crème ?",
+      "answers": [
+        {
+          "text": "La tarte au sucre",
+          "correct": true
+        },
+        {
+          "text": "La tarte au citron meringuée",
+          "correct": false
+        },
+        {
+          "text": "La tarte Tatin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa garniture est sucrée, onctueuse et si dense qu'on la mange en petites parts.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_019",
+      "question": "Quel dessert québécois, un gâteau nappé de sirop chaud, doit son nom à la crise des années 1930 ?",
+      "answers": [
+        {
+          "text": "La crème caramel",
+          "correct": false
+        },
+        {
+          "text": "Le pouding chômeur",
+          "correct": true
+        },
+        {
+          "text": "Le pain perdu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La recette est née de la pauvreté : un gâteau simple, cuit dans une sauce de sucre bon marché plutôt qu'avec une crème.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_020",
+      "question": "Dans quoi les bagels de Montréal sont-ils bouillis avant la cuisson ?",
+      "answers": [
+        {
+          "text": "Dans du bouillon de volaille",
+          "correct": false
+        },
+        {
+          "text": "Dans du lait chaud",
+          "correct": false
+        },
+        {
+          "text": "Dans de l'eau additionnée de miel",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Roulés à la main, ils cuisent ensuite au four à bois. Résultat : un bagel plus petit, plus dense et plus sucré que son cousin new-yorkais.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_021",
+      "question": "Quelle partie du bœuf sert à préparer la viande fumée de Montréal ?",
+      "answers": [
+        {
+          "text": "La poitrine",
+          "correct": true
+        },
+        {
+          "text": "La joue",
+          "correct": false
+        },
+        {
+          "text": "Le filet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La poitrine est mise en saumure avec des épices, puis fumée et cuite à la vapeur. On la tranche à la main dans le pain de seigle.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_022",
+      "question": "Comment prépare-t-on la tire d'érable sur la neige ?",
+      "answers": [
+        {
+          "text": "On verse du sirop chaud sur de la neige",
+          "correct": true
+        },
+        {
+          "text": "On fait bouillir de la neige avec du sucre",
+          "correct": false
+        },
+        {
+          "text": "On bat du sirop avec de la crème fouettée",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le sirop épaissit au contact du froid et se laisse enrouler sur un bâtonnet. C'est un classique de la cabane à sucre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_023",
+      "question": "Comment obtient-on le cidre de glace québécois ?",
+      "answers": [
+        {
+          "text": "Avec du jus de pommes concentré par le gel hivernal",
+          "correct": true
+        },
+        {
+          "text": "En pressant des pommes surgelées en été",
+          "correct": false
+        },
+        {
+          "text": "En ajoutant des glaçons au cidre ordinaire",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'eau gelée est retirée, ce qui concentre les sucres. Il en faut beaucoup de pommes pour peu de bouteilles.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_024",
+      "question": "Que désigne le mot « bleuet » au Québec ?",
+      "answers": [
+        {
+          "text": "La framboise sauvage",
+          "correct": false
+        },
+        {
+          "text": "La mûre sauvage",
+          "correct": false
+        },
+        {
+          "text": "La myrtille sauvage",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En France, un bleuet est une fleur des champs. Le Lac-Saint-Jean est réputé pour ses bleuets, dont les habitants sont surnommés les Bleuets.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_025",
+      "question": "Quel repas les Québécois et les Belges appellent-ils « dîner » ?",
+      "answers": [
+        {
+          "text": "Le repas de midi",
+          "correct": true
+        },
+        {
+          "text": "Le petit-déjeuner",
+          "correct": false
+        },
+        {
+          "text": "Le repas du soir",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En Suisse romande aussi, on dîne à midi. Le « souper » est donc le repas du soir, et le « déjeuner » est pris le matin.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_026",
+      "question": "Quelle spécialité acadienne est une boule de pommes de terre râpées farcie de porc, cuite à l'eau ?",
+      "answers": [
+        {
+          "text": "La poutine râpée",
+          "correct": true
+        },
+        {
+          "text": "La poutine au fromage",
+          "correct": false
+        },
+        {
+          "text": "Le pâté chinois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce plat de l'Acadie du Nouveau-Brunswick n'a rien à voir avec la poutine du Québec, hormis le nom.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_027",
+      "question": "De quel nom le mot « cajun » est-il une déformation ?",
+      "answers": [
+        {
+          "text": "Canadien",
+          "correct": false
+        },
+        {
+          "text": "Acadien",
+          "correct": true
+        },
+        {
+          "text": "Cadien de Nantes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Acadiens, chassés de leur terre au XVIIIᵉ siècle, se sont installés en Louisiane. Leur cuisine mêle riz, épices et fruits de mer.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_028",
+      "question": "Le gumbo louisianais tire son nom d'un mot africain désignant quel légume ?",
+      "answers": [
+        {
+          "text": "Le gombo",
+          "correct": true
+        },
+        {
+          "text": "Le poivron",
+          "correct": false
+        },
+        {
+          "text": "L'aubergine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le gombo épaissit le plat grâce à sa texture mucilagineuse. Roux, saucisse et fruits de mer complètent la recette.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_029",
+      "question": "Comment cuit-on traditionnellement la semoule du couscous ?",
+      "answers": [
+        {
+          "text": "À la vapeur du bouillon",
+          "correct": true
+        },
+        {
+          "text": "À la poêle, à sec",
+          "correct": false
+        },
+        {
+          "text": "Dans l'eau bouillante, comme des pâtes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le couscoussier superpose la marmite du bouillon et le panier de semoule. Les grains gonflent doucement dans la vapeur parfumée.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_030",
+      "question": "Quel ensemble de pays a fait inscrire le couscous au patrimoine culturel immatériel de l'UNESCO en 2020 ?",
+      "answers": [
+        {
+          "text": "L'Algérie, la Libye et l'Égypte",
+          "correct": false
+        },
+        {
+          "text": "Le Maroc, le Sénégal et le Mali",
+          "correct": false
+        },
+        {
+          "text": "L'Algérie, le Maroc, la Mauritanie et la Tunisie",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'était une candidature commune : le couscous est un plat partagé, avec des variantes d'un pays à l'autre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_031",
+      "question": "Que désigne le mot « tajine » ?",
+      "answers": [
+        {
+          "text": "Un plat mijoté et le récipient conique qui le cuit",
+          "correct": true
+        },
+        {
+          "text": "Une semoule roulée à la main",
+          "correct": false
+        },
+        {
+          "text": "Un pain plat cuit sur une pierre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le couvercle conique fait retomber la vapeur sur les aliments. On cuit ainsi viande, légumes et fruits secs à feu doux.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_032",
+      "question": "Quel ingrédient principal compose la harissa ?",
+      "answers": [
+        {
+          "text": "Les piments rouges",
+          "correct": true
+        },
+        {
+          "text": "Les poivrons verts",
+          "correct": false
+        },
+        {
+          "text": "Les tomates séchées",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On y ajoute de l'ail, du carvi, du cumin et de l'huile d'olive. La harissa est un condiment emblématique de la cuisine tunisienne.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_033",
+      "question": "Quelle spécialité tunisienne, une feuille de pâte croustillante frite, cache souvent un œuf coulant et du thon ?",
+      "answers": [
+        {
+          "text": "Le makroud",
+          "correct": false
+        },
+        {
+          "text": "La chakchouka",
+          "correct": false
+        },
+        {
+          "text": "Le brik",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la mange avec les doigts, en veillant à ne pas faire éclater l'œuf. La feuille s'appelle la malsouka.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_034",
+      "question": "Quelle viande garnit traditionnellement la pastilla de Fès ?",
+      "answers": [
+        {
+          "text": "L'agneau",
+          "correct": false
+        },
+        {
+          "text": "Le bœuf",
+          "correct": false
+        },
+        {
+          "text": "Le pigeon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Entre des feuilles de pâte très fines, elle mêle viande, amandes, œufs, cannelle et sucre glace.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_035",
+      "question": "Que signifie littéralement « ras el-hanout » ?",
+      "answers": [
+        {
+          "text": "« Tête de la boutique »",
+          "correct": true
+        },
+        {
+          "text": "« Poudre de la reine »",
+          "correct": false
+        },
+        {
+          "text": "« Cœur du désert »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le mélange est composé du meilleur de ce que l'épicier peut offrir. Il contient parfois plus de vingt épices.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_036",
+      "question": "Quel thé sert de base au thé à la menthe marocain ?",
+      "answers": [
+        {
+          "text": "Le thé blanc",
+          "correct": false
+        },
+        {
+          "text": "Le thé vert",
+          "correct": true
+        },
+        {
+          "text": "Le thé noir fumé",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le sert très sucré, versé de haut dans de petits verres pour le faire mousser.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_037",
+      "question": "Quelle soupe marocaine, aux lentilles, pois chiches et tomates, rompt le jeûne du ramadan ?",
+      "answers": [
+        {
+          "text": "Le bissara",
+          "correct": false
+        },
+        {
+          "text": "La chorba aux vermicelles",
+          "correct": false
+        },
+        {
+          "text": "La harira",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle se mange avec des dattes et des sablés au miel. On l'épaissit souvent avec de la farine ou des œufs.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_038",
+      "question": "Quel ingrédient donne au mafé sa sauce épaisse et onctueuse ?",
+      "answers": [
+        {
+          "text": "La crème de noix de coco",
+          "correct": false
+        },
+        {
+          "text": "La pâte d'arachide",
+          "correct": true
+        },
+        {
+          "text": "Le lait de chèvre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mafé est un plat d'Afrique de l'Ouest, connu au Mali et au Sénégal. On le sert avec du riz.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_039",
+      "question": "Que signifie « thiéboudienne » en wolof ?",
+      "answers": [
+        {
+          "text": "Sauce aux légumes",
+          "correct": false
+        },
+        {
+          "text": "Riz au poisson",
+          "correct": true
+        },
+        {
+          "text": "Poisson grillé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce plat sénégalais associe poisson, légumes et riz rouge parfumé à la tomate. On le sert dans un grand plat commun.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_040",
+      "question": "Avec quelle racine prépare-t-on l'attiéké ivoirien ?",
+      "answers": [
+        {
+          "text": "Le manioc",
+          "correct": true
+        },
+        {
+          "text": "L'igname",
+          "correct": false
+        },
+        {
+          "text": "La patate douce",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pulpe est râpée, fermentée, puis cuite à la vapeur. On l'accompagne de poisson braisé et de tomates.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_041",
+      "question": "Avec quel fruit prépare-t-on l'alloco, un classique de la cuisine de rue ouest-africaine ?",
+      "answers": [
+        {
+          "text": "La mangue verte",
+          "correct": false
+        },
+        {
+          "text": "La papaye",
+          "correct": false
+        },
+        {
+          "text": "La banane plantain",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mûre, la banane plantain est frite jusqu'à devenir caramélisée. On la mange avec une sauce pimentée.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_042",
+      "question": "Quels ingrédients dominent le yassa, spécialité de Casamance au Sénégal ?",
+      "answers": [
+        {
+          "text": "La tomate et le gombo",
+          "correct": false
+        },
+        {
+          "text": "Les oignons et le citron",
+          "correct": true
+        },
+        {
+          "text": "Les arachides et le piment",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Poulet ou poisson mariné, puis mijoté dans les oignons fondus. Un citron frais donne sa vivacité au plat.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_043",
+      "question": "Que signifient les lettres « DG » dans le poulet DG, plat camerounais ?",
+      "answers": [
+        {
+          "text": "Dîner généreux",
+          "correct": false
+        },
+        {
+          "text": "Doux et gourmand",
+          "correct": false
+        },
+        {
+          "text": "Directeur général",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom viendrait des cadres qui l'offraient à leurs invités. Poulet, plantains frits et légumes en font un plat de fête.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_044",
+      "question": "Quel plat camerounais associe feuilles amères, pâte d'arachide et viande ou crevettes ?",
+      "answers": [
+        {
+          "text": "Le ndolé",
+          "correct": true
+        },
+        {
+          "text": "Le kedjenou",
+          "correct": false
+        },
+        {
+          "text": "Le thiéré",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les feuilles sont bouillies pour retirer une partie de leur amertume. Le ndolé se sert avec du plantain, du manioc ou du riz.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_045",
+      "question": "À base de quel fruit la sauce du poulet moambé, plat d'Afrique centrale, est-elle préparée ?",
+      "answers": [
+        {
+          "text": "La noix de cajou",
+          "correct": false
+        },
+        {
+          "text": "La noix de palme",
+          "correct": true
+        },
+        {
+          "text": "La noix de coco",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La pulpe de la noix de palme donne une sauce orange, riche et onctueuse. Le plat est connu au Congo et au Gabon.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_046",
+      "question": "De quelle plante est tiré le bissap, boisson d'Afrique de l'Ouest ?",
+      "answers": [
+        {
+          "text": "L'hibiscus",
+          "correct": true
+        },
+        {
+          "text": "La grenadine",
+          "correct": false
+        },
+        {
+          "text": "L'ibis rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les calices rouges sont infusés puis sucrés. On parfume parfois avec de la menthe ou du gingembre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_047",
+      "question": "Quelle poudre d'épices, héritée des travailleurs indiens, donne son nom à un plat mijoté de Guadeloupe et de Martinique ?",
+      "answers": [
+        {
+          "text": "La poudre de colombo",
+          "correct": true
+        },
+        {
+          "text": "Le massalé",
+          "correct": false
+        },
+        {
+          "text": "La poudre de curry rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Après l'abolition de l'esclavage, des engagés indiens sont arrivés aux Antilles. Ils ont apporté un mélange d'épices, désormais à la base de la cuisine créole.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_048",
+      "question": "Quel plat réunionnais associe des saucisses fumées dans une sauce de tomates, d'oignons, de gingembre et de piment ?",
+      "answers": [
+        {
+          "text": "Le civet de lièvre",
+          "correct": false
+        },
+        {
+          "text": "Le rougail saucisses",
+          "correct": true
+        },
+        {
+          "text": "Le carry poulet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rougail se sert avec du riz et des grains, lentilles ou haricots. On le cuisine à la poêle ou dans la marmite.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_049",
+      "question": "Quel poisson salé compose les accras antillais ?",
+      "answers": [
+        {
+          "text": "Le thon",
+          "correct": false
+        },
+        {
+          "text": "Le saumon",
+          "correct": false
+        },
+        {
+          "text": "La morue",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces beignets épicés se grignotent à l'apéritif. On les accompagne d'une sauce piquante.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_050",
+      "question": "Quel alcool compose le ti-punch, apéritif antillais ?",
+      "answers": [
+        {
+          "text": "Le rhum",
+          "correct": true
+        },
+        {
+          "text": "Le gin",
+          "correct": false
+        },
+        {
+          "text": "La vodka",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le prépare avec un trait de sirop de canne et un quartier de citron vert. Chacun ajuste les doses dans son verre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_051",
+      "question": "Qu'est-ce qui distingue le rhum agricole du rhum industriel ?",
+      "answers": [
+        {
+          "text": "Il est fabriqué avec des fruits tropicaux",
+          "correct": false
+        },
+        {
+          "text": "Il est distillé à partir de jus de canne frais",
+          "correct": true
+        },
+        {
+          "text": "Il est vieilli dans des fûts d'érable",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rhum industriel provient de la mélasse. Le rhum agricole de Martinique a été le premier rhum à obtenir une AOC, en 1996.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_052",
+      "question": "Quel jeune esclave de La Réunion a mis au point la pollinisation manuelle de la vanille en 1841 ?",
+      "answers": [
+        {
+          "text": "Nicolas Baudin",
+          "correct": false
+        },
+        {
+          "text": "Pierre Poivre",
+          "correct": false
+        },
+        {
+          "text": "Edmond Albius",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa technique, un geste du pouce, est toujours utilisée. Elle a permis à la vanille de se cultiver bien au-delà de son Mexique d'origine.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_053",
+      "question": "De quelle famille de plantes est la vanille ?",
+      "answers": [
+        {
+          "text": "Les fougères",
+          "correct": false
+        },
+        {
+          "text": "Les palmiers",
+          "correct": false
+        },
+        {
+          "text": "Les orchidées",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fleur ne reste ouverte qu'une journée. Elle doit être fécondée à la main hors du Mexique.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_054",
+      "question": "Quelle courge est la base de la soupe joumou haïtienne ?",
+      "answers": [
+        {
+          "text": "Le potimarron",
+          "correct": false
+        },
+        {
+          "text": "Le giraumon",
+          "correct": true
+        },
+        {
+          "text": "Le butternut",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette soupe symbolise l'indépendance d'Haïti, proclamée le 1er janvier 1804. L'UNESCO l'a inscrite au patrimoine immatériel en 2021.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_055",
+      "question": "Où se produit la seconde fermentation du champagne ?",
+      "answers": [
+        {
+          "text": "Dans une grande cuve",
+          "correct": false
+        },
+        {
+          "text": "Dans un fût de chêne",
+          "correct": false
+        },
+        {
+          "text": "Dans la bouteille",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le gaz carbonique reste prisonnier et crée les bulles. C'est la méthode champenoise, devenue « méthode traditionnelle » ailleurs.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_056",
+      "question": "De quelle abbaye champenoise Dom Pérignon était-il le moine cellérier ?",
+      "answers": [
+        {
+          "text": "Hautvillers",
+          "correct": true
+        },
+        {
+          "text": "Cîteaux",
+          "correct": false
+        },
+        {
+          "text": "Cluny",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le moine a contribué à l'art de l'assemblage. La phrase « J'ai bu des étoiles » qu'on lui prête relève de la légende.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_057",
+      "question": "Quel est le seul cépage blanc parmi les trois principaux cépages du champagne ?",
+      "answers": [
+        {
+          "text": "Le sauvignon",
+          "correct": false
+        },
+        {
+          "text": "Le riesling",
+          "correct": false
+        },
+        {
+          "text": "Le chardonnay",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux autres sont le pinot noir et le pinot meunier. Un blanc de blancs est fait uniquement de chardonnay.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_058",
+      "question": "Quel mot sur l'étiquette indique le champagne le plus sec ?",
+      "answers": [
+        {
+          "text": "Brut nature",
+          "correct": true
+        },
+        {
+          "text": "Extra-dry",
+          "correct": false
+        },
+        {
+          "text": "Demi-sec",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brut nature signifie qu'aucun sucre n'a été ajouté après le dégorgement. L'extra-dry, malgré son nom, est un peu plus doux que le brut.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_059",
+      "question": "Quel cépage donne les grands vins rouges de Bourgogne ?",
+      "answers": [
+        {
+          "text": "Le cabernet-sauvignon",
+          "correct": false
+        },
+        {
+          "text": "Le syrah",
+          "correct": false
+        },
+        {
+          "text": "Le pinot noir",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les vins blancs sont faits de chardonnay. Les crus se distinguent par la parcelle, le « climat ».",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_060",
+      "question": "Quel cépage rouge règne en Beaujolais ?",
+      "answers": [
+        {
+          "text": "Le grenache",
+          "correct": false
+        },
+        {
+          "text": "Le merlot",
+          "correct": false
+        },
+        {
+          "text": "Le gamay",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le gamay donne des vins fruités, souvent vinifiés en grappes entières.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_061",
+      "question": "Quel jour sort le beaujolais nouveau chaque année ?",
+      "answers": [
+        {
+          "text": "Le 11 novembre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er octobre",
+          "correct": false
+        },
+        {
+          "text": "Le troisième jeudi de novembre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce vin est mis en bouteille quelques semaines seulement après les vendanges. La date est fixée par la réglementation et fête dans toute la France.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_062",
+      "question": "Quelle forme de bouteille est spécifique aux vins d'Alsace ?",
+      "answers": [
+        {
+          "text": "La flûte, longue et mince",
+          "correct": true
+        },
+        {
+          "text": "La bourguignonne, évasée",
+          "correct": false
+        },
+        {
+          "text": "La bouteille bordelaise, à épaules",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle s'appelle la « flûte d'Alsace ». Sa forme est liée à la région depuis des siècles.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_063",
+      "question": "Quel cépage alsacien est réputé pour des arômes de litchi et de rose ?",
+      "answers": [
+        {
+          "text": "Le gewurztraminer",
+          "correct": true
+        },
+        {
+          "text": "Le sylvaner",
+          "correct": false
+        },
+        {
+          "text": "Le riesling",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son nom signifie « traminer épicé » en allemand. Il se marie bien avec les fromages forts, comme le munster.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_064",
+      "question": "Quel cépage donne le sancerre blanc ?",
+      "answers": [
+        {
+          "text": "Le muscadet",
+          "correct": false
+        },
+        {
+          "text": "Le sauvignon",
+          "correct": true
+        },
+        {
+          "text": "Le chenin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il pousse en bordure de Loire, sur des sols calcaires. Il s'accorde traditionnellement au crottin de Chavignol.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_065",
+      "question": "Quel champignon concentre le sucre des raisins du sauternes ?",
+      "answers": [
+        {
+          "text": "Botrytis cinerea",
+          "correct": true
+        },
+        {
+          "text": "Saccharomyces cerevisiae",
+          "correct": false
+        },
+        {
+          "text": "Penicillium roqueforti",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On l'appelle la pourriture noble. Il perfore la peau des grains, qui perdent de l'eau et deviennent riches en sucre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_066",
+      "question": "Pour quelle occasion le classement officiel des vins du Médoc a-t-il été établi en 1855 ?",
+      "answers": [
+        {
+          "text": "L'ouverture du port de Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "Le couronnement de Napoléon III",
+          "correct": false
+        },
+        {
+          "text": "L'Exposition universelle de Paris",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Napoléon III voulait présenter les meilleurs vins de Bordeaux. Seul changement depuis : Mouton Rothschild, promu premier cru classé en 1973.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_067",
+      "question": "Combien de fois le cognac est-il distillé ?",
+      "answers": [
+        {
+          "text": "Deux fois",
+          "correct": true
+        },
+        {
+          "text": "Quatre fois",
+          "correct": false
+        },
+        {
+          "text": "Une seule fois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette double distillation se fait en alambic charentais, en cuivre. L'eau-de-vie vieillit ensuite en fûts de chêne.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_068",
+      "question": "Quelle région est la patrie de l'armagnac ?",
+      "answers": [
+        {
+          "text": "La Gascogne",
+          "correct": true
+        },
+        {
+          "text": "La Champagne",
+          "correct": false
+        },
+        {
+          "text": "La Charente",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'armagnac est une eau-de-vie de vin, le plus souvent distillée une seule fois.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_069",
+      "question": "Quel aromate donne au pastis son goût caractéristique ?",
+      "answers": [
+        {
+          "text": "Le genièvre",
+          "correct": false
+        },
+        {
+          "text": "La menthe",
+          "correct": false
+        },
+        {
+          "text": "L'anis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le pastis marseillais a été lancé par Paul Ricard en 1932. La réglisse y apporte une note douce.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_070",
+      "question": "Pourquoi le pastis devient-il laiteux lorsqu'on y verse de l'eau ?",
+      "answers": [
+        {
+          "text": "Le sucre cristallise au contact de l'eau",
+          "correct": false
+        },
+        {
+          "text": "Les huiles essentielles d'anis ne se dissolvent plus dans l'alcool dilué",
+          "correct": true
+        },
+        {
+          "text": "L'alcool s'évapore et laisse du sucre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'anéthol, contenu dans l'anis, est soluble dans l'alcool pur mais pas dans l'eau. Il forme de fines gouttelettes qui troublent la boisson.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_071",
+      "question": "Quel ecclésiastique, maire de Dijon, a donné son nom à un apéritif au cassis ?",
+      "answers": [
+        {
+          "text": "Le chanoine Félix Kir",
+          "correct": true
+        },
+        {
+          "text": "Le cardinal Richelieu",
+          "correct": false
+        },
+        {
+          "text": "Le curé Mathieu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il servait le mélange de vin blanc et de crème de cassis à ses invités. L'apéritif classique se fait avec un aligoté.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_072",
+      "question": "Quel cuisinier de Talleyrand, premier chef célèbre, est connu pour ses pièces montées en sucre et en pâte d'amande ?",
+      "answers": [
+        {
+          "text": "Marie-Antoine Carême",
+          "correct": true
+        },
+        {
+          "text": "Auguste Escoffier",
+          "correct": false
+        },
+        {
+          "text": "Paul Bocuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a travaillé pour des rois, des tsars et des banquiers au début du XIXᵉ siècle. Il a codifié les sauces et le travail de la pâtisserie.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_073",
+      "question": "Quel chef a organisé la cuisine d'un grand restaurant en brigade, avec chef de partie, saucier et garde-manger ?",
+      "answers": [
+        {
+          "text": "Marie-Antoine Carême",
+          "correct": false
+        },
+        {
+          "text": "Auguste Escoffier",
+          "correct": true
+        },
+        {
+          "text": "Joël Robuchon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son Guide culinaire, publié en 1903, reste une référence pour les cuisiniers. Il visait aussi à réduire le bruit et le chaos des cuisines.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_074",
+      "question": "Auprès de quel hôtelier suisse Escoffier a-t-il travaillé au Savoy de Londres, puis au Ritz ?",
+      "answers": [
+        {
+          "text": "César Ritz",
+          "correct": true
+        },
+        {
+          "text": "Conrad Hilton",
+          "correct": false
+        },
+        {
+          "text": "Henri Nestlé",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ritz s'occupait de la salle, Escoffier des fourneaux. Leur duo a fait de la table d'hôtel un spectacle.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_075",
+      "question": "Pour quelle cantatrice Escoffier a-t-il imaginé la pêche Melba ?",
+      "answers": [
+        {
+          "text": "Maria Callas",
+          "correct": false
+        },
+        {
+          "text": "Nellie Melba",
+          "correct": true
+        },
+        {
+          "text": "Édith Piaf",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le dessert associe pêches pochées, glace à la vanille et coulis de framboise. Le toast Melba, très fin et sec, porte aussi son nom.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_076",
+      "question": "Quelle sauce mère est une émulsion de beurre fondu et de jaunes d'œufs ?",
+      "answers": [
+        {
+          "text": "La béchamel",
+          "correct": false
+        },
+        {
+          "text": "La hollandaise",
+          "correct": true
+        },
+        {
+          "text": "L'espagnole",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les cinq sauces mères d'Escoffier sont la béchamel, le velouté, l'espagnole, la tomate et la hollandaise. La mayonnaise, froide, est classée à part.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_077",
+      "question": "Quelle pâte sert à fabriquer l'éclair, le chou et la religieuse ?",
+      "answers": [
+        {
+          "text": "La pâte sablée",
+          "correct": false
+        },
+        {
+          "text": "La pâte brisée",
+          "correct": false
+        },
+        {
+          "text": "La pâte à choux",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle ne contient aucun agent levant : c'est la vapeur d'eau qui gonfle la pâte au four et crée un creux à remplir.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_078",
+      "question": "Quel dessert en forme de roue, en pâte à choux fourrée de crème pralinée, rend hommage à une course cycliste ?",
+      "answers": [
+        {
+          "text": "La religieuse",
+          "correct": false
+        },
+        {
+          "text": "Le Saint-Honoré",
+          "correct": false
+        },
+        {
+          "text": "Le Paris-Brest",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été créé en 1910 par un pâtissier de Maisons-Laffitte, en l'honneur de la course Paris-Brest-Paris. La forme annulaire évoque une roue.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_079",
+      "question": "Quel saint est le patron des boulangers et des pâtissiers ?",
+      "answers": [
+        {
+          "text": "Saint Honoré",
+          "correct": true
+        },
+        {
+          "text": "Saint Martin",
+          "correct": false
+        },
+        {
+          "text": "Saint Nicolas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Évêque d'Amiens, il a donné son nom à un gâteau de pâte feuilletée, de choux caramélisés et de crème chiboust.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_080",
+      "question": "Dans quelle ville de Sologne les demoiselles Tatin tenaient-elles un hôtel, à la fin du XIXᵉ siècle ?",
+      "answers": [
+        {
+          "text": "Lamotte-Beuvron",
+          "correct": true
+        },
+        {
+          "text": "Orléans",
+          "correct": false
+        },
+        {
+          "text": "Vierzon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La légende veut que la tarte renversée soit née d'une maladresse. D'autres récits évoquent une tarte déjà connue dans la région.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_081",
+      "question": "Quels ingrédients de base composent la coque du macaron ?",
+      "answers": [
+        {
+          "text": "Poudre d'amandes, sucre glace et blancs d'œufs",
+          "correct": true
+        },
+        {
+          "text": "Noisettes, lait et chocolat",
+          "correct": false
+        },
+        {
+          "text": "Farine, beurre et levure",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La coque est lisse, avec une « collerette » au bord. Le fourrage, ganache ou crème, est pris en sandwich.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_082",
+      "question": "De quelle ville lorraine la madeleine est-elle l'emblème ?",
+      "answers": [
+        {
+          "text": "Épinal",
+          "correct": false
+        },
+        {
+          "text": "Commercy",
+          "correct": true
+        },
+        {
+          "text": "Nancy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce petit gâteau en forme de coquille est lié à la ville depuis le XVIIIᵉ siècle. Proust l'a rendu célèbre en littérature.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_083",
+      "question": "Quelle ville est associée au canelé ?",
+      "answers": [
+        {
+          "text": "Strasbourg",
+          "correct": false
+        },
+        {
+          "text": "Nantes",
+          "correct": false
+        },
+        {
+          "text": "Bordeaux",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce petit gâteau à la croûte caramélisée et au cœur moelleux est parfumé au rhum et à la vanille. On le cuit dans un moule en cuivre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_084",
+      "question": "Que signifie « kouign-amann » en breton ?",
+      "answers": [
+        {
+          "text": "Gâteau au beurre",
+          "correct": true
+        },
+        {
+          "text": "Pain de sucre",
+          "correct": false
+        },
+        {
+          "text": "Tarte au miel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né à Douarnenez, dans le Finistère. Sa pâte levée est feuilletée avec beaucoup de beurre et de sucre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_085",
+      "question": "Quelle plante, aussi appelée blé noir, donne la farine des galettes bretonnes ?",
+      "answers": [
+        {
+          "text": "Le maïs",
+          "correct": false
+        },
+        {
+          "text": "Le seigle",
+          "correct": false
+        },
+        {
+          "text": "Le sarrasin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le sarrasin n'est pas un vrai blé, mais une plante à graines sans gluten. Les galettes se garnissent de jambon, œuf et fromage.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_086",
+      "question": "Quelle fête religieuse, le 2 février, est l'occasion traditionnelle de manger des crêpes ?",
+      "answers": [
+        {
+          "text": "L'Ascension",
+          "correct": false
+        },
+        {
+          "text": "La Toussaint",
+          "correct": false
+        },
+        {
+          "text": "La Chandeleur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La tradition veut qu'on fasse sauter la crêpe en tenant une pièce dans la main gauche. On prédit ainsi l'année à venir.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_087",
+      "question": "Quel fruit garnit le clafoutis traditionnel du Limousin ?",
+      "answers": [
+        {
+          "text": "La cerise noire",
+          "correct": true
+        },
+        {
+          "text": "La prune",
+          "correct": false
+        },
+        {
+          "text": "La pomme",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans la tradition limousine, les cerises ne sont pas dénoyautées. Les noyaux relèvent le goût d'une pointe d'amande.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_088",
+      "question": "Quel maître d'hôtel du prince de Condé s'est donné la mort en 1671, au château de Chantilly, par peur de manquer de poisson ?",
+      "answers": [
+        {
+          "text": "Carême",
+          "correct": false
+        },
+        {
+          "text": "Vatel",
+          "correct": true
+        },
+        {
+          "text": "Taillevent",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Louis XIV était l'invité du prince. La scène nous est connue par une lettre de Madame de Sévigné.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_089",
+      "question": "Dans quel ouvrage figure la phrase « Qu'ils mangent de la brioche », que l'on prête à tort à Marie-Antoinette ?",
+      "answers": [
+        {
+          "text": "Les Mémoires de Saint-Simon",
+          "correct": false
+        },
+        {
+          "text": "Les Confessions de Rousseau",
+          "correct": true
+        },
+        {
+          "text": "Les Lettres persanes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rousseau l'attribue à « une grande princesse », dans un texte rédigé quand la future reine était encore enfant. C'est donc une légende.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_090",
+      "question": "Quelle pâtisserie autrichienne en forme de croissant est l'ancêtre du croissant français ?",
+      "answers": [
+        {
+          "text": "Le kipferl",
+          "correct": true
+        },
+        {
+          "text": "Le strudel",
+          "correct": false
+        },
+        {
+          "text": "Le bretzel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le croissant feuilleté tel qu'on le connaît s'est affirmé à Paris au XIXᵉ puis au XXᵉ siècle. Le kipferl, lui, est une pâte plus proche du sablé.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_091",
+      "question": "Quelle exigence le décret de 1993 impose-t-il à la baguette dite « de tradition française » ?",
+      "answers": [
+        {
+          "text": "Elle doit cuire dans un four à bois",
+          "correct": false
+        },
+        {
+          "text": "Elle doit peser exactement 250 grammes",
+          "correct": false
+        },
+        {
+          "text": "Elle ne doit être surgelée à aucun stade de sa fabrication",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il interdit aussi les additifs. Cette appellation distingue la baguette artisanale du pain industriel.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_092",
+      "question": "Quel poisson de roche figure obligatoirement dans la bouillabaisse selon la charte marseillaise ?",
+      "answers": [
+        {
+          "text": "Le thon",
+          "correct": false
+        },
+        {
+          "text": "La rascasse",
+          "correct": true
+        },
+        {
+          "text": "Le bar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La charte de 1980 exige plusieurs poissons de roche. La rascasse est la seule dont la présence est incontournable.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_093",
+      "question": "Quelle sauce safranée à l'ail et au piment accompagne la bouillabaisse ?",
+      "answers": [
+        {
+          "text": "L'aïoli",
+          "correct": false
+        },
+        {
+          "text": "La sauce gribiche",
+          "correct": false
+        },
+        {
+          "text": "La rouille",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle se tartine sur des croûtons. Sa couleur rappelle celle du fer oxydé, d'où son nom.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_094",
+      "question": "Quelle garniture caractérise la pissaladière niçoise ?",
+      "answers": [
+        {
+          "text": "Des oignons confits, des anchois et des olives",
+          "correct": true
+        },
+        {
+          "text": "Des tomates et de la mozzarella",
+          "correct": false
+        },
+        {
+          "text": "Des courgettes et du chèvre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom vient du « pissalat », une crème d'anchois salés. La pâte est proche de celle du pain.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_095",
+      "question": "Quel ingrédient les puristes excluent-ils de la salade niçoise ?",
+      "answers": [
+        {
+          "text": "Les anchois",
+          "correct": false
+        },
+        {
+          "text": "Les pommes de terre",
+          "correct": true
+        },
+        {
+          "text": "Les œufs durs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les adeptes de la recette niçoise veulent surtout des légumes crus. Les légumes cuits n'y ont pas leur place.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_096",
+      "question": "Quel ingrédient donne son nom à la tapenade provençale ?",
+      "answers": [
+        {
+          "text": "Les olives noires",
+          "correct": false
+        },
+        {
+          "text": "Les anchois",
+          "correct": false
+        },
+        {
+          "text": "Les câpres",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En provençal, la câpre se dit « tapeno ». La tapenade associe aussi olives et anchois.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_097",
+      "question": "Quels deux ingrédients donnent son nom à l'aïoli ?",
+      "answers": [
+        {
+          "text": "L'ail et le citron",
+          "correct": false
+        },
+        {
+          "text": "L'ail et l'œuf",
+          "correct": false
+        },
+        {
+          "text": "L'ail et l'huile",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En provençal, « ai » désigne l'ail et « oli » l'huile. Le vrai aïoli se prépare au mortier.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_098",
+      "question": "Quel ingrédient distingue le pistou provençal du pesto génois ?",
+      "answers": [
+        {
+          "text": "Il se prépare sans ail",
+          "correct": false
+        },
+        {
+          "text": "Il ne contient pas de pignons",
+          "correct": true
+        },
+        {
+          "text": "Il contient des noix",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le pistou ne comporte que basilic, ail et huile d'olive. Il parfume la soupe du même nom.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_099",
+      "question": "Quel haricot sec est la base du cassoulet ?",
+      "answers": [
+        {
+          "text": "Le haricot vert",
+          "correct": false
+        },
+        {
+          "text": "Le haricot rouge",
+          "correct": false
+        },
+        {
+          "text": "Le haricot blanc",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le cassoulet doit son nom à la cassole, un récipient de terre. Il mijote longuement avec saucisse, porc et confit.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_100",
+      "question": "Comment le confit de canard est-il traditionnellement conservé ?",
+      "answers": [
+        {
+          "text": "Dans du vinaigre",
+          "correct": false
+        },
+        {
+          "text": "Dans du sel sec",
+          "correct": false
+        },
+        {
+          "text": "Dans sa propre graisse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La viande cuit lentement dans la graisse, qui la protège ensuite de l'air. C'est une méthode ancienne du Sud-Ouest.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_101",
+      "question": "Quel roi aurait souhaité que chaque paysan puisse mettre « la poule au pot » le dimanche ?",
+      "answers": [
+        {
+          "text": "Henri IV",
+          "correct": true
+        },
+        {
+          "text": "François Iᵉʳ",
+          "correct": false
+        },
+        {
+          "text": "Louis XIV",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La phrase est attribuée au roi, qui voulait un royaume prospère après les guerres de Religion. Le plat est devenu un symbole.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_102",
+      "question": "Quel ingrédient est absent de la quiche lorraine traditionnelle ?",
+      "answers": [
+        {
+          "text": "Les œufs",
+          "correct": false
+        },
+        {
+          "text": "Les lardons",
+          "correct": false
+        },
+        {
+          "text": "Le fromage",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La recette de base se compose d'œufs, de crème et de lardons. L'ajout de gruyère est une variante moderne.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_103",
+      "question": "Comment le chou de la choucroute est-il conservé ?",
+      "answers": [
+        {
+          "text": "Il est fumé",
+          "correct": false
+        },
+        {
+          "text": "Il est séché au soleil",
+          "correct": false
+        },
+        {
+          "text": "Il est fermenté dans du sel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chou finement râpé fermente dans son jus et dans le sel. Il devient acide et se conserve ainsi longtemps.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_104",
+      "question": "Quelle spécialité alsacienne est une fine pâte à pain cuite au four à bois, garnie de crème, d'oignons et de lardons ?",
+      "answers": [
+        {
+          "text": "Le baeckeoffe",
+          "correct": false
+        },
+        {
+          "text": "La flammekueche",
+          "correct": true
+        },
+        {
+          "text": "Le kouglof",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est aussi appelée tarte flambée. Sa cuisson est très rapide, car le four est très chaud.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_105",
+      "question": "Que signifie « baeckeoffe », en alsacien ?",
+      "answers": [
+        {
+          "text": "Le plat du dimanche",
+          "correct": false
+        },
+        {
+          "text": "La soupe du bûcheron",
+          "correct": false
+        },
+        {
+          "text": "Le four du boulanger",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les ménagères y laissaient mijoter viandes, pommes de terre et vin blanc dans une terrine. Le boulanger cuisait le plat dans son four.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_106",
+      "question": "Quel fromage savoyard fond sur les pommes de terre dans la tartiflette ?",
+      "answers": [
+        {
+          "text": "Le roquefort",
+          "correct": false
+        },
+        {
+          "text": "Le comté",
+          "correct": false
+        },
+        {
+          "text": "Le reblochon",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La recette moderne a été popularisée dans les années 1980 par le syndicat du reblochon.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_107",
+      "question": "Que signifie à l'origine « reblocher » en patois savoyard, d'où vient le nom du reblochon ?",
+      "answers": [
+        {
+          "text": "Salir le fromage à la main",
+          "correct": false
+        },
+        {
+          "text": "Faire cailler le lait",
+          "correct": false
+        },
+        {
+          "text": "Traire la vache une seconde fois",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les paysans trayaient à nouveau les vaches une fois le propriétaire parti. Ce lait plus gras donnait un fromage plus onctueux.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_108",
+      "question": "Quel fromage frais donne son élasticité à l'aligot ?",
+      "answers": [
+        {
+          "text": "La tomme fraîche",
+          "correct": true
+        },
+        {
+          "text": "Le fromage blanc",
+          "correct": false
+        },
+        {
+          "text": "La mozzarella",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la mêle, en tirant, à de la purée de pommes de terre. Le plat vient de l'Aubrac.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_109",
+      "question": "De quelle région le gratin dauphinois est-il originaire ?",
+      "answers": [
+        {
+          "text": "La Savoie",
+          "correct": false
+        },
+        {
+          "text": "Le Dauphiné",
+          "correct": true
+        },
+        {
+          "text": "La Normandie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses pommes de terre cuisent dans du lait, de la crème et de l'ail. La recette traditionnelle ne contient pas de fromage.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_110",
+      "question": "Pourquoi appelle-t-on « blanquette » un plat de veau en sauce ?",
+      "answers": [
+        {
+          "text": "La viande cuit sans être colorée, et la sauce reste blanche",
+          "correct": true
+        },
+        {
+          "text": "Elle se sert avec du riz blanc",
+          "correct": false
+        },
+        {
+          "text": "Elle est cuite dans du lait de brebis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La viande mijote dans un bouillon clair. La sauce est liée à la crème et au jaune d'œuf.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_111",
+      "question": "Avec quel beurre prépare-t-on les escargots de Bourgogne ?",
+      "answers": [
+        {
+          "text": "Du beurre de cacahuète",
+          "correct": false
+        },
+        {
+          "text": "Du beurre salé aux algues",
+          "correct": false
+        },
+        {
+          "text": "Du beurre à l'ail et au persil",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On remplit la coquille de ce beurre parfumé, puis on gratine.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_112",
+      "question": "Quelle couleur ont les pattes du poulet de Bresse ?",
+      "answers": [
+        {
+          "text": "Jaunes",
+          "correct": false
+        },
+        {
+          "text": "Noires",
+          "correct": false
+        },
+        {
+          "text": "Bleues",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses plumes blanches, sa crête rouge et ses pattes bleues rappellent le drapeau tricolore. Il fut la première volaille à obtenir une AOC, en 1957.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_113",
+      "question": "Quel liquide remplaçait le vinaigre dans la recette de la moutarde de Dijon mise au point en 1856 ?",
+      "answers": [
+        {
+          "text": "Le verjus",
+          "correct": true
+        },
+        {
+          "text": "L'eau de vie de marc",
+          "correct": false
+        },
+        {
+          "text": "Le jus de citron",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le verjus est le jus de raisins verts, acide mais plus doux que le vinaigre.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_114",
+      "question": "Quel diplomate aurait fait couronner le brie « roi des fromages » au congrès de Vienne en 1815 ?",
+      "answers": [
+        {
+          "text": "Chateaubriand",
+          "correct": false
+        },
+        {
+          "text": "Metternich",
+          "correct": false
+        },
+        {
+          "text": "Talleyrand",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'anecdote tient plus de la légende que de l'archive. Le brie de Meaux a cependant bien la réputation d'un fromage de roi.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_115",
+      "question": "Quel type de croûte caractérise le munster ?",
+      "answers": [
+        {
+          "text": "Une croûte cendrée, grise",
+          "correct": false
+        },
+        {
+          "text": "Une croûte fleurie, blanche",
+          "correct": false
+        },
+        {
+          "text": "Une croûte lavée, orangée",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le fromage est frotté à la saumure pendant l'affinage. Son odeur est forte, mais son goût est plus doux.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_116",
+      "question": "Avec quelle eau-de-vie lave-t-on l'époisses pendant l'affinage ?",
+      "answers": [
+        {
+          "text": "Le cognac",
+          "correct": false
+        },
+        {
+          "text": "Le marc de Bourgogne",
+          "correct": true
+        },
+        {
+          "text": "L'armagnac",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce lavage donne une croûte orangée et une pâte coulante. Le fromage est originaire de Bourgogne.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_117",
+      "question": "À l'origine, que séparait la raie noire qui traverse le morbier ?",
+      "answers": [
+        {
+          "text": "Le lait de la traite du matin et celui du soir",
+          "correct": true
+        },
+        {
+          "text": "La croûte et la pâte",
+          "correct": false
+        },
+        {
+          "text": "Le fromage de vache et celui de chèvre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les fromagers couvraient le caillé du matin d'une couche de cendre en attendant la traite du soir. Aujourd'hui on utilise du charbon végétal.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_118",
+      "question": "Quelle tarte du Nord est garnie de maroilles ?",
+      "answers": [
+        {
+          "text": "La tarte Tatin",
+          "correct": false
+        },
+        {
+          "text": "La quiche lorraine",
+          "correct": false
+        },
+        {
+          "text": "La flamiche",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le maroilles est un fromage à croûte lavée très odorant. La flamiche se sert chaude, avec de la bière.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_119",
+      "question": "Quel fromage de chèvre, né dans un village voisin de Sancerre, s'y marie traditionnellement ?",
+      "answers": [
+        {
+          "text": "Le rocamadour",
+          "correct": false
+        },
+        {
+          "text": "Le crottin de Chavignol",
+          "correct": true
+        },
+        {
+          "text": "Le picodon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se mange frais ou sec, affiné jusqu'à devenir dur.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_120",
+      "question": "Dans quel département est née en 1921 la célèbre « vache qui rit » ?",
+      "answers": [
+        {
+          "text": "Le Jura",
+          "correct": true
+        },
+        {
+          "text": "La Manche",
+          "correct": false
+        },
+        {
+          "text": "La Savoie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Léon Bel, un fromager de Lons-le-Saunier, a inventé ce fromage fondu en portions.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_121",
+      "question": "Quel plat de pâtes romain associe guanciale, œuf, pecorino et poivre ?",
+      "answers": [
+        {
+          "text": "Les pâtes cacio e pepe",
+          "correct": false
+        },
+        {
+          "text": "La carbonara",
+          "correct": true
+        },
+        {
+          "text": "L'amatriciana",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La recette romaine ne contient pas de crème. L'œuf et le fromage forment la sauce avec l'eau de cuisson.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_122",
+      "question": "Quelle viande est traditionnellement utilisée pour le vrai Wiener Schnitzel ?",
+      "answers": [
+        {
+          "text": "Le porc",
+          "correct": false
+        },
+        {
+          "text": "Le veau",
+          "correct": true
+        },
+        {
+          "text": "Le poulet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans la tradition viennoise, l'escalope de veau est panée puis frite dans du beurre clarifié.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_123",
+      "question": "Dans quelle ville est née la Sachertorte, gâteau au chocolat fourré de confiture d'abricot ?",
+      "answers": [
+        {
+          "text": "Berlin",
+          "correct": false
+        },
+        {
+          "text": "Zurich",
+          "correct": false
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été inventée en 1832 par le jeune Franz Sacher pour le prince Metternich.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_124",
+      "question": "Quel plat italien est un riz crémeux cuit en ajoutant le bouillon petit à petit ?",
+      "answers": [
+        {
+          "text": "La polenta",
+          "correct": false
+        },
+        {
+          "text": "Les gnocchis",
+          "correct": false
+        },
+        {
+          "text": "Le risotto",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pour qu'il devienne crémeux, on choisit un riz riche en amidon, comme l'arborio ou le carnaroli.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_125",
+      "question": "Quelle ville d'Espagne est le berceau de la paella ?",
+      "answers": [
+        {
+          "text": "Madrid",
+          "correct": false
+        },
+        {
+          "text": "Valence",
+          "correct": true
+        },
+        {
+          "text": "Barcelone",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La paella traditionnelle se cuit dans une large poêle plate, la paellera, au feu de bois.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_126",
+      "question": "Quel monastère de Lisbonne est lié à l'origine des pastéis de nata ?",
+      "answers": [
+        {
+          "text": "Le monastère des Hiéronymites, à Belém",
+          "correct": true
+        },
+        {
+          "text": "Le couvent du Christ à Tomar",
+          "correct": false
+        },
+        {
+          "text": "Le monastère de Batalha",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les moines utilisaient les blancs d'œufs pour l'empesage des vêtements et cuisinaient les jaunes en pâtisserie.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_127",
+      "question": "Quel lait est utilisé pour la feta AOP ?",
+      "answers": [
+        {
+          "text": "Le lait de bufflonne",
+          "correct": false
+        },
+        {
+          "text": "Le lait de vache",
+          "correct": false
+        },
+        {
+          "text": "Le lait de brebis, éventuellement mêlé de chèvre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle mûrit dans la saumure. Son nom vient de l'italien « fetta », la tranche.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_128",
+      "question": "Quel légume sert le plus souvent à préparer le kimchi coréen ?",
+      "answers": [
+        {
+          "text": "Le chou chinois",
+          "correct": true
+        },
+        {
+          "text": "Le concombre",
+          "correct": false
+        },
+        {
+          "text": "La carotte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est fermenté avec du piment, de l'ail et du gingembre. Le kimchi se mange à chaque repas en Corée.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_129",
+      "question": "Quelle épice, tirée des stigmates d'un crocus, est traditionnellement la plus chère au kilo ?",
+      "answers": [
+        {
+          "text": "La muscade",
+          "correct": false
+        },
+        {
+          "text": "La cannelle",
+          "correct": false
+        },
+        {
+          "text": "Le safran",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque fleur ne donne que trois stigmates, récoltés à la main.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_130",
+      "question": "Quelle plante donne la tequila ?",
+      "answers": [
+        {
+          "text": "L'agave bleu",
+          "correct": true
+        },
+        {
+          "text": "Le cactus géant",
+          "correct": false
+        },
+        {
+          "text": "La canne à sucre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La tequila est produite principalement dans l'État de Jalisco, au Mexique.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_131",
+      "question": "Dans quel pays la légende du chevrier Kaldi situe-t-elle la découverte du café ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": false
+        },
+        {
+          "text": "L'Éthiopie",
+          "correct": true
+        },
+        {
+          "text": "Le Yémen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon le récit, ses chèvres étaient excitées après avoir brouté des baies rouges. Il s'agit d'une légende, sans preuve.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_132",
+      "question": "De quelle plante viennent les thés vert, noir et blanc ?",
+      "answers": [
+        {
+          "text": "La verveine",
+          "correct": false
+        },
+        {
+          "text": "L'hibiscus",
+          "correct": false
+        },
+        {
+          "text": "Le théier, Camellia sinensis",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seule la transformation des feuilles diffère : oxydation, séchage, roulage.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_133",
+      "question": "Où récolte-t-on la fleur de sel ?",
+      "answers": [
+        {
+          "text": "À la surface des marais salants, à la main",
+          "correct": true
+        },
+        {
+          "text": "Au fond des mines de sel",
+          "correct": false
+        },
+        {
+          "text": "Sur les roches de la plage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle se forme en fines pellicules par temps sec et venteux. Le sel de Guérande en est un exemple.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_134",
+      "question": "Quelle plante-racine a permis à l'Europe de produire du sucre sur son sol après le blocus napoléonien ?",
+      "answers": [
+        {
+          "text": "La betterave sucrière",
+          "correct": true
+        },
+        {
+          "text": "La carotte",
+          "correct": false
+        },
+        {
+          "text": "Le panais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le blocus continental de 1806 coupait l'Europe du sucre de canne. La betterave est ensuite devenue une culture majeure.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_135",
+      "question": "Quel chimiste français a décrit en 1912 la réaction qui dore le pain et grille la viande ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Louis-Camille Maillard",
+          "correct": true
+        },
+        {
+          "text": "Antoine Lavoisier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette réaction entre sucres et acides aminés donne la couleur et le goût des croûtes.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_136",
+      "question": "Quel confiseur a inventé la conserve stérilisée en bocal au début du XIXᵉ siècle ?",
+      "answers": [
+        {
+          "text": "Nicolas Appert",
+          "correct": true
+        },
+        {
+          "text": "Denis Papin",
+          "correct": false
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait remporté un prix du gouvernement. La conservation par la chaleur s'appelle encore l'appertisation.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_137",
+      "question": "Quel pharmacien militaire a popularisé la pomme de terre en France au XVIIIᵉ siècle ?",
+      "answers": [
+        {
+          "text": "Denis Diderot",
+          "correct": false
+        },
+        {
+          "text": "Antoine Parmentier",
+          "correct": true
+        },
+        {
+          "text": "Olivier de Serres",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Prisonnier en Prusse pendant la guerre de Sept Ans, il y avait découvert ses qualités nutritives.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_138",
+      "question": "Quelle substance rend le piment piquant ?",
+      "answers": [
+        {
+          "text": "L'acide citrique",
+          "correct": false
+        },
+        {
+          "text": "La caféine",
+          "correct": false
+        },
+        {
+          "text": "La capsaïcine",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La capsaïcine est concentrée dans les membranes blanches du fruit, pas dans les graines.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_139",
+      "question": "Quel aliment ne se périme pratiquement jamais ?",
+      "answers": [
+        {
+          "text": "Le lait en poudre",
+          "correct": false
+        },
+        {
+          "text": "Le miel",
+          "correct": true
+        },
+        {
+          "text": "Le beurre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa faible teneur en eau et son acidité empêchent les micro-organismes de se développer.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_140",
+      "question": "Quelle céréale germée donne le malt utilisé pour brasser la bière ?",
+      "answers": [
+        {
+          "text": "Le seigle",
+          "correct": false
+        },
+        {
+          "text": "L'orge",
+          "correct": true
+        },
+        {
+          "text": "L'avoine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On fait germer les grains, puis on les sèche. Cela libère les sucres dont les levures ont besoin.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_141",
+      "question": "Quelle plante donne son amertume à la bière ?",
+      "answers": [
+        {
+          "text": "Le thym",
+          "correct": false
+        },
+        {
+          "text": "Le houblon",
+          "correct": true
+        },
+        {
+          "text": "Le laurier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le houblon sert aussi de conservateur naturel, grâce à ses résines.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_142",
+      "question": "Comment s'appelle le professionnel qui conseille et sert le vin au restaurant ?",
+      "answers": [
+        {
+          "text": "Le maître queux",
+          "correct": false
+        },
+        {
+          "text": "Le caviste",
+          "correct": false
+        },
+        {
+          "text": "Le sommelier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il goûte le vin, le décante si besoin et conseille les accords avec les mets.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_143",
+      "question": "Qu'est-ce qui distingue un sorbet d'une crème glacée ?",
+      "answers": [
+        {
+          "text": "Il ne contient ni lait ni crème",
+          "correct": true
+        },
+        {
+          "text": "Il contient des œufs",
+          "correct": false
+        },
+        {
+          "text": "Il est toujours aux agrumes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un sorbet se compose de fruits ou de sirop et d'eau.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_144",
+      "question": "Pourquoi les frères Michelin ont-ils publié leur premier guide en 1900 ?",
+      "answers": [
+        {
+          "text": "Pour inciter les automobilistes à voyager, donc à user leurs pneus",
+          "correct": true
+        },
+        {
+          "text": "Pour vendre des recettes de cuisine",
+          "correct": false
+        },
+        {
+          "text": "Pour promouvoir le vin de leur région",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il était d'abord offert aux conducteurs, avec des adresses de garagistes et d'hôtels.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_145",
+      "question": "Combien d'étoiles maximum le guide Michelin accorde-t-il à un restaurant ?",
+      "answers": [
+        {
+          "text": "Cinq",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une étoile signale une très bonne cuisine, deux une cuisine excellente, trois une cuisine exceptionnelle.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_146",
+      "question": "Quelle ville accueille le concours Bocuse d'Or depuis sa création en 1987 ?",
+      "answers": [
+        {
+          "text": "Lyon",
+          "correct": true
+        },
+        {
+          "text": "Paris",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le concours porte le nom de Paul Bocuse, chef lyonnais. Il se tient tous les deux ans.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_147",
+      "question": "Quel magistrat gastronome a écrit La Physiologie du goût, publiée en 1825 ?",
+      "answers": [
+        {
+          "text": "Alexandre Grimod de La Reynière",
+          "correct": false
+        },
+        {
+          "text": "Marie-Antoine Carême",
+          "correct": false
+        },
+        {
+          "text": "Jean Anthelme Brillat-Savarin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On lui attribue la phrase : « Dis-moi ce que tu manges, je te dirai ce que tu es. »",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_148",
+      "question": "Comment appelle-t-on une découpe en fins bâtonnets de légumes ?",
+      "answers": [
+        {
+          "text": "La julienne",
+          "correct": true
+        },
+        {
+          "text": "La brunoise",
+          "correct": false
+        },
+        {
+          "text": "La chiffonnade",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La brunoise, elle, est une découpe en tout petits dés.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_149",
+      "question": "Quels trois aromates composent le bouquet garni classique ?",
+      "answers": [
+        {
+          "text": "Le thym, le laurier et le persil",
+          "correct": true
+        },
+        {
+          "text": "La ciboulette, la sauge et le romarin",
+          "correct": false
+        },
+        {
+          "text": "Le basilic, la menthe et l'origan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le ficelle pour le retirer avant de servir.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_150",
+      "question": "Quel fromage suisse est célèbre pour ses trous ?",
+      "answers": [
+        {
+          "text": "La tête de moine",
+          "correct": false
+        },
+        {
+          "text": "Le vacherin",
+          "correct": false
+        },
+        {
+          "text": "L'emmental",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces trous s'appellent des « yeux ». Plus ils sont gros, plus le fromage est moelleux.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_151",
+      "question": "Comment s'appelle le poêlon de la fondue au fromage ?",
+      "answers": [
+        {
+          "text": "Le caquelon",
+          "correct": true
+        },
+        {
+          "text": "La cassole",
+          "correct": false
+        },
+        {
+          "text": "Le tajine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est en terre cuite ou en fonte. On le garde sur un réchaud pour que le fromage reste fondu.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_152",
+      "question": "Comment appelle-t-on la croûte de fromage grillée au fond du caquelon ?",
+      "answers": [
+        {
+          "text": "La chanoinesse",
+          "correct": false
+        },
+        {
+          "text": "La religieuse",
+          "correct": true
+        },
+        {
+          "text": "La cardinale",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la partie préférée de nombreux convives. On la détache à la fourchette.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_153",
+      "question": "Quel médecin zurichois a inventé le müesli ?",
+      "answers": [
+        {
+          "text": "Maximilian Bircher-Benner",
+          "correct": true
+        },
+        {
+          "text": "Albert Wander",
+          "correct": false
+        },
+        {
+          "text": "Henri Nestlé",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il le servait à ses patients, au début du XXᵉ siècle, comme élément d'un régime riche en fruits et en céréales.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_154",
+      "question": "Pendant quels mois traditionnellement mange-t-on les huîtres, selon l'adage ?",
+      "answers": [
+        {
+          "text": "Seulement en été",
+          "correct": false
+        },
+        {
+          "text": "Ceux dont le nom se termine par « e »",
+          "correct": false
+        },
+        {
+          "text": "Ceux dont le nom comporte un « r »",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De septembre à avril, la chair est plus ferme et savoureuse.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_155",
+      "question": "Quel animal est traditionnellement utilisé pour dénicher les truffes ?",
+      "answers": [
+        {
+          "text": "Le chien ou le cochon",
+          "correct": true
+        },
+        {
+          "text": "Le lapin ou le chat",
+          "correct": false
+        },
+        {
+          "text": "Le chevreuil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils repèrent l'odeur du champignon sous la terre, près des racines des chênes.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_156",
+      "question": "Quel pourcentage d'un concombre est constitué d'eau ?",
+      "type": "estimate",
+      "answer": 96,
+      "min": 0,
+      "max": 100,
+      "unit": "pour cent",
+      "difficulty": "easy",
+      "fun_fact": "Environ 96 %, davantage que dans une pastèque. C'est pourquoi il a si peu de goût tant qu'on ne l'a pas salé.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_157",
+      "question": "Combien de litres de lait faut-il, en moyenne, pour fabriquer un kilo de fromage à pâte dure ?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 50,
+      "unit": "litres",
+      "difficulty": "medium",
+      "fun_fact": "Environ dix, et plutôt quatorze à seize pour un fromage de longue maturation comme le parmesan. Le reste s'écoule sous forme de petit-lait.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_158",
+      "question": "Combien de mois le parmigiano reggiano doit-il affiner au minimum ?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 1,
+      "max": 60,
+      "unit": "mois",
+      "difficulty": "medium",
+      "fun_fact": "Douze, selon le cahier des charges de l'appellation. Un inspecteur frappe ensuite chaque meule à l'aide d'un petit marteau : celles qui sonnent faux perdent leur marquage.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_159",
+      "question": "À partir de quelle température le sucre de table commence-t-il à caraméliser ?",
+      "type": "estimate",
+      "answer": 160,
+      "min": 0,
+      "max": 400,
+      "unit": "degrés Celsius",
+      "difficulty": "medium",
+      "fun_fact": "Vers 160 °C, il commence à brunir, avant même d'avoir complètement fondu : le saccharose pur fond vers 186 °C.",
+      "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_160",
+      "question": "Combien d'unités Scoville un piment jalapeño atteint-il ?",
+      "type": "estimate",
+      "answer": 5000,
+      "min": 0,
+      "max": 100000,
+      "unit": "Scoville",
+      "difficulty": "hard",
+      "fun_fact": "Environ 5 000, entre 2 500 et 8 000 selon les variétés. L'échelle mesure la teneur en capsaïcine.",
+      "category": "Cuisine"
+    }
+  ]
+}
