@@ -73,7 +73,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="food", packs=("essen-de", "food-en", "comida-es")),
     EstimateSet(theme="sport", packs=("sport-de", "sport-en", "deportes-es")),
     EstimateSet(theme="world-cup", packs=("weltmeisterschaft", "world-cup", "copa-mundial-es")),
-    EstimateSet(theme="music", packs=("musik-de", "music-en", "musica-es")),
+    EstimateSet(
+        theme="music",
+        packs=("musik-de", "music-en", "musica-es", "musique-fr"),
+    ),
     EstimateSet(theme="pop-culture", packs=("popkultur", "pop-culture", "cultura-pop-es")),
     EstimateSet(theme="film", packs=("film-serien-de", "film-tv-en", "cine-series-es")),
     EstimateSet(
