@@ -1,0 +1,3323 @@
+{
+  "name": "Histoire",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "history",
+  "questions": [
+    {
+      "id": "hist_fr_001",
+      "question": "Quelle civilisation de l'Antiquité a bâti les pyramides de Gizeh ?",
+      "answers": [
+        {
+          "text": "Les Romains",
+          "correct": false
+        },
+        {
+          "text": "Les Mayas",
+          "correct": false
+        },
+        {
+          "text": "Les Égyptiens",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La plus grande, celle de Khéops, a été édifiée il y a environ 4 500 ans comme tombeau du pharaon.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_002",
+      "question": "En quelle année la Bastille a-t-elle été prise par la foule parisienne ?",
+      "answers": [
+        {
+          "text": "1789",
+          "correct": true
+        },
+        {
+          "text": "1779",
+          "correct": false
+        },
+        {
+          "text": "1799",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le 14 juillet 1789, la forteresse ne comptait que sept prisonniers. La fête nationale française ne date toutefois que de 1880.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_003",
+      "question": "Qui s'est couronné lui-même empereur des Français à Notre-Dame en 1804 ?",
+      "answers": [
+        {
+          "text": "Napoléon Bonaparte",
+          "correct": true
+        },
+        {
+          "text": "Charlemagne",
+          "correct": false
+        },
+        {
+          "text": "Louis XIV",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Napoléon a pris la couronne des mains du pape Pie VII pour la poser lui-même sur sa tête, devant toute l'assistance.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_004",
+      "question": "Quelle reine d'Égypte est célèbre pour ses liens avec Jules César puis avec Marc Antoine ?",
+      "answers": [
+        {
+          "text": "Hatchepsout",
+          "correct": false
+        },
+        {
+          "text": "Cléopâtre VII",
+          "correct": true
+        },
+        {
+          "text": "Néfertiti",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cléopâtre appartenait à la dynastie des Ptolémées, d'origine grecque, et parlait plusieurs langues, dont l'égyptien.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_005",
+      "question": "Quel navigateur a touché terre aux Bahamas en octobre 1492 au service de l'Espagne ?",
+      "answers": [
+        {
+          "text": "Vasco de Gama",
+          "correct": false
+        },
+        {
+          "text": "Fernand de Magellan",
+          "correct": false
+        },
+        {
+          "text": "Christophe Colomb",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Né à Gênes, Colomb pensait avoir atteint l'Asie par l'ouest et n'a jamais compris qu'il avait abordé un continent inconnu des Européens.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_006",
+      "question": "Quelle jeune Lorraine a conduit les troupes de Charles VII jusqu'à Orléans en 1429 ?",
+      "answers": [
+        {
+          "text": "Aliénor d'Aquitaine",
+          "correct": false
+        },
+        {
+          "text": "Agnès Sorel",
+          "correct": false
+        },
+        {
+          "text": "Jeanne d'Arc",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jeanne est arrivée devant Orléans fin avril ; le siège, commencé en octobre 1428, a été levé le 8 mai 1429. Elle avait alors dix-sept ans environ.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_007",
+      "question": "Quelle ville allemande était coupée en deux par un mur jusqu'en novembre 1989 ?",
+      "answers": [
+        {
+          "text": "Berlin",
+          "correct": true
+        },
+        {
+          "text": "Dresde",
+          "correct": false
+        },
+        {
+          "text": "Munich",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Berlin-Ouest formait une enclave au milieu de la RDA, ce qui a fait de la ville l'un des principaux points de tension de la guerre froide.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_008",
+      "question": "Quel conflit a connu les batailles de Verdun et de la Somme ?",
+      "answers": [
+        {
+          "text": "La guerre de Sécession",
+          "correct": false
+        },
+        {
+          "text": "La guerre de Cent Ans",
+          "correct": false
+        },
+        {
+          "text": "La Première Guerre mondiale",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La bataille de Verdun a duré presque dix mois en 1916 sur un front de quelques kilomètres seulement.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_009",
+      "question": "Quel roi de France était surnommé le Roi-Soleil ?",
+      "answers": [
+        {
+          "text": "Louis XVI",
+          "correct": false
+        },
+        {
+          "text": "François Ier",
+          "correct": false
+        },
+        {
+          "text": "Louis XIV",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Louis XIV a régné 72 ans, de 1643 à 1715, soit l'un des plus longs règnes de l'histoire européenne.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_010",
+      "question": "Quel peuple andin a bâti la cité de Machu Picchu au XVe siècle ?",
+      "answers": [
+        {
+          "text": "Les Incas",
+          "correct": true
+        },
+        {
+          "text": "Les Mayas",
+          "correct": false
+        },
+        {
+          "text": "Les Aztèques",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Perchée à près de 2 400 mètres d'altitude, la cité est restée inconnue des Espagnols et n'a été révélée au monde qu'en 1911.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_011",
+      "question": "Quel paquebot a sombré dans l'Atlantique Nord lors de son voyage inaugural, en avril 1912 ?",
+      "answers": [
+        {
+          "text": "Le Titanic",
+          "correct": true
+        },
+        {
+          "text": "Le Normandie",
+          "correct": false
+        },
+        {
+          "text": "Le Lusitania",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Environ 2 200 personnes se trouvaient à bord, mais les canots de sauvetage ne pouvaient en accueillir qu'à peu près la moitié.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_012",
+      "question": "En quelle année s'est terminée la Seconde Guerre mondiale en Europe ?",
+      "answers": [
+        {
+          "text": "1945",
+          "correct": true
+        },
+        {
+          "text": "1943",
+          "correct": false
+        },
+        {
+          "text": "1947",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La capitulation allemande a été signée à Reims le 7 mai, puis ratifiée à Berlin le 8 mai 1945. La guerre a continué dans le Pacifique jusqu'en septembre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_013",
+      "question": "Qui a lancé depuis Londres, le 18 juin 1940, un appel à poursuivre le combat ?",
+      "answers": [
+        {
+          "text": "Philippe Pétain",
+          "correct": false
+        },
+        {
+          "text": "Jean Moulin",
+          "correct": false
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Peu d'auditeurs ont entendu l'appel à la BBC ce soir-là, et aucun enregistrement du discours original n'a été conservé.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_014",
+      "question": "Quelle ville romaine a été ensevelie sous les cendres du Vésuve en l'an 79 ?",
+      "answers": [
+        {
+          "text": "Athènes",
+          "correct": false
+        },
+        {
+          "text": "Pompéi",
+          "correct": true
+        },
+        {
+          "text": "Carthage",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les cendres ont figé des maisons, des fresques et même du pain dans un four, ce qui fait de Pompéi un témoignage rare de la vie quotidienne antique.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_015",
+      "question": "Quel empereur romain a fondé Constantinople sur le Bosphore en 330 ?",
+      "answers": [
+        {
+          "text": "Constantin Ier",
+          "correct": true
+        },
+        {
+          "text": "Auguste",
+          "correct": false
+        },
+        {
+          "text": "Néron",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ville, bâtie sur l'ancienne Byzance, est restée capitale d'empire pendant plus de mille ans, jusqu'en 1453.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_016",
+      "question": "Dans quelle ville les États-Unis ont-ils adopté leur Déclaration d'indépendance en 1776 ?",
+      "answers": [
+        {
+          "text": "Philadelphie",
+          "correct": true
+        },
+        {
+          "text": "Boston",
+          "correct": false
+        },
+        {
+          "text": "New York",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le texte, rédigé surtout par Thomas Jefferson, a été adopté le 4 juillet 1776, date devenue la fête nationale américaine.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_017",
+      "question": "Quel pays a offert aux États-Unis la statue de la Liberté, inaugurée en 1886 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "Le Royaume-Uni",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La statue est l'œuvre du sculpteur Bartholdi. Sa structure interne a été conçue par l'ingénieur Gustave Eiffel.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_018",
+      "question": "Quel explorateur a fondé la ville de Québec en 1608 ?",
+      "answers": [
+        {
+          "text": "Robert de La Salle",
+          "correct": false
+        },
+        {
+          "text": "Samuel de Champlain",
+          "correct": true
+        },
+        {
+          "text": "Jacques Cartier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Champlain avait choisi un étroit passage du fleuve, d'où le nom : en algonquin, « québec » désigne un endroit où le fleuve se rétrécit.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_019",
+      "question": "Quel roi de France est mort guillotiné en janvier 1793 ?",
+      "answers": [
+        {
+          "text": "Charles X",
+          "correct": false
+        },
+        {
+          "text": "Louis XV",
+          "correct": false
+        },
+        {
+          "text": "Louis XVI",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Condamné par la Convention, il a été exécuté place de la Révolution, aujourd'hui place de la Concorde, à Paris.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_020",
+      "question": "Quel conflit a opposé le Nord et le Sud des États-Unis entre 1861 et 1865 ?",
+      "answers": [
+        {
+          "text": "La guerre de Sécession",
+          "correct": true
+        },
+        {
+          "text": "La guerre d'Indépendance",
+          "correct": false
+        },
+        {
+          "text": "La guerre de 1812",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a fait plus de morts parmi les soldats américains que n'importe quelle autre guerre menée par le pays.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_021",
+      "question": "Quel pharaon est célèbre pour sa tombe découverte presque intacte en 1922 ?",
+      "answers": [
+        {
+          "text": "Khéops",
+          "correct": false
+        },
+        {
+          "text": "Toutânkhamon",
+          "correct": true
+        },
+        {
+          "text": "Ramsès II",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'archéologue Howard Carter a ouvert la chambre funéraire dans la Vallée des Rois. Le jeune roi était monté sur le trône vers neuf ans.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_022",
+      "question": "Quel chef gaulois a capitulé devant Jules César après le siège d'Alésia, en 52 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Vercingétorix",
+          "correct": true
+        },
+        {
+          "text": "Ambiorix",
+          "correct": false
+        },
+        {
+          "text": "Brennus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Emmené à Rome, il y est resté prisonnier six ans avant d'être exécuté après le triomphe de César.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_023",
+      "question": "Quel événement a débuté le 1er septembre 1939 avec l'invasion de la Pologne ?",
+      "answers": [
+        {
+          "text": "La Seconde Guerre mondiale",
+          "correct": true
+        },
+        {
+          "text": "La guerre d'Espagne",
+          "correct": false
+        },
+        {
+          "text": "La guerre froide",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La France et le Royaume-Uni ont déclaré la guerre à l'Allemagne deux jours plus tard, le 3 septembre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_024",
+      "question": "Quel réseau commercial reliait la Chine à la Méditerranée depuis l'Antiquité ?",
+      "answers": [
+        {
+          "text": "La route des épices",
+          "correct": false
+        },
+        {
+          "text": "La route de l'ambre",
+          "correct": false
+        },
+        {
+          "text": "La route de la soie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom a été forgé au XIXe siècle par un géographe allemand : il s'agissait en réalité d'un faisceau de pistes où circulaient bien d'autres produits.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_025",
+      "question": "Quel dirigeant sud-africain a été libéré en 1990 après vingt-sept ans de prison ?",
+      "answers": [
+        {
+          "text": "Desmond Tutu",
+          "correct": false
+        },
+        {
+          "text": "Nelson Mandela",
+          "correct": true
+        },
+        {
+          "text": "Thabo Mbeki",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est devenu en 1994 le premier président de l'Afrique du Sud élu au suffrage universel de toute la population.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_026",
+      "question": "Quel pays a envoyé le premier homme dans l'espace, en avril 1961 ?",
+      "answers": [
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "L'Union soviétique",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Youri Gagarine a effectué un seul tour de la Terre en 108 minutes environ à bord de Vostok 1.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_027",
+      "question": "Quel Français a relancé les Jeux olympiques modernes, tenus à Athènes en 1896 ?",
+      "answers": [
+        {
+          "text": "Pierre de Coubertin",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Jules Rimet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Coubertin s'était inspiré du système éducatif britannique et voulait faire du sport un outil d'éducation et de rapprochement entre les peuples.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_028",
+      "question": "Quel château est devenu le siège de la cour de Louis XIV en 1682 ?",
+      "answers": [
+        {
+          "text": "Versailles",
+          "correct": true
+        },
+        {
+          "text": "Chambord",
+          "correct": false
+        },
+        {
+          "text": "Fontainebleau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le site n'était à l'origine qu'un pavillon de chasse construit par Louis XIII.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_029",
+      "question": "Quel grand mouvement artistique et intellectuel est né en Italie à partir du XIVe siècle ?",
+      "answers": [
+        {
+          "text": "La Renaissance",
+          "correct": true
+        },
+        {
+          "text": "Les Lumières",
+          "correct": false
+        },
+        {
+          "text": "Le baroque",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Florence en fut le premier foyer, grâce au mécénat de familles de banquiers comme les Médicis.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_030",
+      "question": "Quel siècle est surnommé le « siècle des Lumières » ?",
+      "answers": [
+        {
+          "text": "Le XVIe siècle",
+          "correct": false
+        },
+        {
+          "text": "Le XIXe siècle",
+          "correct": false
+        },
+        {
+          "text": "Le XVIIIe siècle",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Voltaire, Diderot, Rousseau ou Montesquieu défendaient la raison, la tolérance et la critique des pouvoirs établis.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_031",
+      "question": "Quel peuple venu de Scandinavie a mené des raids sur les côtes d'Europe du VIIIe au XIe siècle ?",
+      "answers": [
+        {
+          "text": "Les Goths",
+          "correct": false
+        },
+        {
+          "text": "Les Huns",
+          "correct": false
+        },
+        {
+          "text": "Les Vikings",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Certains se sont installés en France, où le roi Charles le Simple leur a cédé en 911 le territoire qui allait devenir la Normandie.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_032",
+      "question": "Quelle épidémie, arrivée en 1347, a emporté une part importante de la population européenne ?",
+      "answers": [
+        {
+          "text": "La variole",
+          "correct": false
+        },
+        {
+          "text": "La peste noire",
+          "correct": true
+        },
+        {
+          "text": "Le choléra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On estime que le continent a perdu entre un tiers et la moitié de ses habitants en quelques années.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_033",
+      "question": "Qui a été le premier président des États-Unis ?",
+      "answers": [
+        {
+          "text": "George Washington",
+          "correct": true
+        },
+        {
+          "text": "Benjamin Franklin",
+          "correct": false
+        },
+        {
+          "text": "Thomas Jefferson",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Élu en 1789, il a refusé un troisième mandat, ce qui a fixé un usage respecté pendant plus d'un siècle et demi.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_034",
+      "question": "Quel général carthaginois a franchi les Alpes avec des éléphants en 218 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Scipion",
+          "correct": false
+        },
+        {
+          "text": "Hannibal",
+          "correct": true
+        },
+        {
+          "text": "Hamilcar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seule une poignée d'éléphants a survécu à la traversée, mais Hannibal a quand même battu les Romains à Cannes en 216.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_035",
+      "question": "En quelle année Napoléon a-t-il été définitivement vaincu à Waterloo ?",
+      "answers": [
+        {
+          "text": "1812",
+          "correct": false
+        },
+        {
+          "text": "1815",
+          "correct": true
+        },
+        {
+          "text": "1805",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La bataille s'est déroulée le 18 juin 1815 en Belgique actuelle, à quelques kilomètres au sud de Bruxelles.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_036",
+      "question": "Quel navigateur portugais a atteint l'Inde par la mer en 1498 en contournant l'Afrique ?",
+      "answers": [
+        {
+          "text": "Bartolomeu Dias",
+          "correct": false
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "correct": false
+        },
+        {
+          "text": "Vasco de Gama",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a jeté l'ancre près de Calicut, ouvrant une route maritime directe entre l'Europe et l'Asie.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_037",
+      "question": "Quel événement a mis fin aux combats de la Première Guerre mondiale à 11 heures, le 11 novembre 1918 ?",
+      "answers": [
+        {
+          "text": "L'armistice de Rethondes",
+          "correct": true
+        },
+        {
+          "text": "Le traité de Versailles",
+          "correct": false
+        },
+        {
+          "text": "La conférence de Yalta",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'armistice a été signé dans un wagon-restaurant au cœur de la forêt de Compiègne. Le traité de Versailles n'est venu qu'en 1919.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_038",
+      "question": "Quelle reine a donné son nom à une longue époque de l'histoire britannique au XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Anne",
+          "correct": false
+        },
+        {
+          "text": "Victoria",
+          "correct": true
+        },
+        {
+          "text": "Élisabeth Ire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est montée sur le trône en 1837 à dix-huit ans et y est restée jusqu'à sa mort, en 1901.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_039",
+      "question": "Quel roi de Macédoine a conquis l'empire perse avant de mourir à 32 ans ?",
+      "answers": [
+        {
+          "text": "Alexandre le Grand",
+          "correct": true
+        },
+        {
+          "text": "Léonidas",
+          "correct": false
+        },
+        {
+          "text": "Philippe II",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son empire s'étendait de la Grèce à l'Inde, mais il s'est morcelé après sa mort, en 323 av. J.-C.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_040",
+      "question": "Quel dirigeant a pris la tête du gouvernement soviétique après la révolution d'Octobre 1917 ?",
+      "answers": [
+        {
+          "text": "Trotski",
+          "correct": false
+        },
+        {
+          "text": "Lénine",
+          "correct": true
+        },
+        {
+          "text": "Staline",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le calendrier russe étant alors en retard sur le nôtre, la « révolution d'Octobre » a eu lieu en novembre selon le calendrier grégorien.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_041",
+      "question": "Quelle tour a été construite pour l'Exposition universelle de 1889 à Paris ?",
+      "answers": [
+        {
+          "text": "La tour Montparnasse",
+          "correct": false
+        },
+        {
+          "text": "La tour Saint-Jacques",
+          "correct": false
+        },
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle devait être démontée au bout de vingt ans. Son utilité pour la télégraphie sans fil l'a sauvée.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_042",
+      "question": "Quel empire d'Amérique centrale avait pour capitale Tenochtitlan, sous l'actuelle Mexico ?",
+      "answers": [
+        {
+          "text": "L'empire inca",
+          "correct": false
+        },
+        {
+          "text": "L'empire aztèque",
+          "correct": true
+        },
+        {
+          "text": "L'empire maya",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hernán Cortés et ses alliés indigènes ont pris la ville en 1521 après un siège de plusieurs mois.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_043",
+      "question": "Quelle capitale européenne a été ravagée par un grand incendie en 1666 ?",
+      "answers": [
+        {
+          "text": "Londres",
+          "correct": true
+        },
+        {
+          "text": "Rome",
+          "correct": false
+        },
+        {
+          "text": "Paris",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le feu a détruit la vieille cathédrale Saint-Paul, que l'architecte Christopher Wren a remplacée par l'édifice actuel.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_044",
+      "question": "Quelle scientifique d'origine polonaise a reçu un prix Nobel de physique en 1903 puis un de chimie en 1911 ?",
+      "answers": [
+        {
+          "text": "Lise Meitner",
+          "correct": false
+        },
+        {
+          "text": "Marie Curie",
+          "correct": true
+        },
+        {
+          "text": "Irène Joliot-Curie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle reste à ce jour l'une des rares personnes à avoir été récompensée dans deux disciplines scientifiques différentes.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_045",
+      "question": "L'armée de terre cuite de Xi'an garde la tombe de quel premier empereur de Chine ?",
+      "answers": [
+        {
+          "text": "Kubilaï Khan",
+          "correct": false
+        },
+        {
+          "text": "Confucius",
+          "correct": false
+        },
+        {
+          "text": "Qin Shi Huang",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Découverte par des paysans en 1974, elle compte des milliers de soldats, tous différents les uns des autres.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_046",
+      "question": "Quel sculpteur-architecte... PLACEHOLDER",
+      "answers": [
+        {
+          "text": "y",
+          "correct": false
+        },
+        {
+          "text": "x",
+          "correct": true
+        },
+        {
+          "text": "z",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "x",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_047",
+      "question": "Quels traités de 1648 ont mis fin à la guerre de Trente Ans ?",
+      "answers": [
+        {
+          "text": "Les traités de Westphalie",
+          "correct": true
+        },
+        {
+          "text": "Les traités d'Utrecht",
+          "correct": false
+        },
+        {
+          "text": "Les traités de Vienne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont été négociés dans deux villes de Westphalie, Münster et Osnabrück, et ont posé les bases d'un équilibre entre États européens.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_048",
+      "question": "Quel roi de France a signé en 1598 l'édit qui accordait une liberté de culte limitée aux protestants ?",
+      "answers": [
+        {
+          "text": "Henri III",
+          "correct": false
+        },
+        {
+          "text": "Louis XIII",
+          "correct": false
+        },
+        {
+          "text": "Henri IV",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Henri IV, protestant converti au catholicisme, aurait dit que « Paris vaut bien une messe ».",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_049",
+      "question": "Quel philosophe des Lumières a écrit « Du contrat social », publié en 1762 ?",
+      "answers": [
+        {
+          "text": "Montesquieu",
+          "correct": false
+        },
+        {
+          "text": "Voltaire",
+          "correct": false
+        },
+        {
+          "text": "Jean-Jacques Rousseau",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né à Genève, Rousseau a ouvert son livre par la phrase : « L'homme est né libre, et partout il est dans les fers. »",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_050",
+      "question": "Quelle bataille de 1066 a fait de Guillaume de Normandie le roi d'Angleterre ?",
+      "answers": [
+        {
+          "text": "La bataille de Hastings",
+          "correct": true
+        },
+        {
+          "text": "La bataille d'Azincourt",
+          "correct": false
+        },
+        {
+          "text": "La bataille de Bouvines",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette conquête est racontée en images sur la tapisserie de Bayeux, longue de près de 70 mètres.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_051",
+      "question": "Quelle bataille livrée en 1214 près de Lille a renforcé l'autorité du roi Philippe Auguste ?",
+      "answers": [
+        {
+          "text": "La bataille de Poitiers",
+          "correct": false
+        },
+        {
+          "text": "La bataille de Crécy",
+          "correct": false
+        },
+        {
+          "text": "La bataille de Bouvines",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Philippe Auguste y a vaincu une coalition menée par l'empereur germanique Otton IV et le roi d'Angleterre Jean sans Terre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_052",
+      "question": "Quel texte, signé en 1215, a limité le pouvoir du roi d'Angleterre Jean sans Terre ?",
+      "answers": [
+        {
+          "text": "Le Bill of Rights",
+          "correct": false
+        },
+        {
+          "text": "La Grande Charte",
+          "correct": true
+        },
+        {
+          "text": "Le Domesday Book",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Imposée par les barons révoltés, elle est considérée comme l'une des sources de la tradition parlementaire britannique.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_053",
+      "question": "Quel congrès a redessiné la carte de l'Europe après la chute de Napoléon, en 1814 et 1815 ?",
+      "answers": [
+        {
+          "text": "Le congrès de Versailles",
+          "correct": false
+        },
+        {
+          "text": "Le congrès de Berlin",
+          "correct": false
+        },
+        {
+          "text": "Le congrès de Vienne",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le diplomate français Talleyrand a réussi à y faire revenir la France dans le jeu des grandes puissances.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_054",
+      "question": "Quel chancelier a mené l'unification allemande réalisée en 1871 sous l'autorité du roi de Prusse ?",
+      "answers": [
+        {
+          "text": "Otto von Bismarck",
+          "correct": true
+        },
+        {
+          "text": "Frédéric II",
+          "correct": false
+        },
+        {
+          "text": "Klemens von Metternich",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'empire allemand a été proclamé dans la galerie des Glaces du château de Versailles, en pleine guerre contre la France.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_055",
+      "question": "Quel chef des « Chemises rouges » a conquis la Sicile en 1860 au nom de l'unité italienne ?",
+      "answers": [
+        {
+          "text": "Giuseppe Mazzini",
+          "correct": false
+        },
+        {
+          "text": "Camillo de Cavour",
+          "correct": false
+        },
+        {
+          "text": "Giuseppe Garibaldi",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Garibaldi est parti de Gênes avec environ mille volontaires, d'où le nom d'« expédition des Mille ».",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_056",
+      "question": "Quel seigneur a fondé en 987 la dynastie qui a régné sur la France pendant plus de trois siècles ?",
+      "answers": [
+        {
+          "text": "Hugues Capet",
+          "correct": true
+        },
+        {
+          "text": "Pépin le Bref",
+          "correct": false
+        },
+        {
+          "text": "Charles Martel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses descendants directs ont occupé le trône jusqu'en 1328, avant que les branches des Valois puis des Bourbons ne prennent le relais.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_057",
+      "question": "Quel roi franc s'est fait baptiser à Reims à la fin du Ve siècle ?",
+      "answers": [
+        {
+          "text": "Clovis",
+          "correct": true
+        },
+        {
+          "text": "Charlemagne",
+          "correct": false
+        },
+        {
+          "text": "Dagobert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le baptême est traditionnellement daté de 496, mais les historiens discutent de la date exacte.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_058",
+      "question": "Quel souverain a été couronné empereur à Rome le jour de Noël de l'an 800 ?",
+      "answers": [
+        {
+          "text": "Louis le Pieux",
+          "correct": false
+        },
+        {
+          "text": "Clovis",
+          "correct": false
+        },
+        {
+          "text": "Charlemagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le pape Léon III qui l'a couronné, dans la basilique Saint-Pierre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_059",
+      "question": "Quelle ville de la Gaule romaine portait le nom de Lutèce ?",
+      "answers": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Reims",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lutèce s'étendait déjà sur la rive gauche de la Seine, où l'on peut encore voir les arènes et des thermes antiques.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_060",
+      "question": "Quelle ville du sud de la France a été fondée vers 600 av. J.-C. par des marins grecs venus de Phocée ?",
+      "answers": [
+        {
+          "text": "Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Toulouse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Grecs l'appelaient Massalia. C'est l'une des plus anciennes villes de France.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_061",
+      "question": "Quel réformateur, installé à Genève dès 1536, a profondément marqué le protestantisme ?",
+      "answers": [
+        {
+          "text": "Martin Luther",
+          "correct": false
+        },
+        {
+          "text": "Ulrich Zwingli",
+          "correct": false
+        },
+        {
+          "text": "Jean Calvin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né en Picardie, à Noyon, Calvin était un réfugié français qui a fait de Genève un grand centre du protestantisme.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_062",
+      "question": "Quel moine allemand est connu pour ses quatre-vingt-quinze thèses de 1517 contre la vente des indulgences ?",
+      "answers": [
+        {
+          "text": "Martin Luther",
+          "correct": true
+        },
+        {
+          "text": "Érasme",
+          "correct": false
+        },
+        {
+          "text": "Jan Hus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'imprimerie a diffusé ses textes très vite dans toute l'Europe, ce qui a donné à la Réforme une ampleur inédite.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_063",
+      "question": "Quel massacre de protestants a ensanglanté Paris à partir du 24 août 1572 ?",
+      "answers": [
+        {
+          "text": "La Terreur",
+          "correct": false
+        },
+        {
+          "text": "La Saint-Barthélemy",
+          "correct": true
+        },
+        {
+          "text": "Les dragonnades",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a commencé quelques jours après le mariage d'Henri de Navarre, futur Henri IV, avec Marguerite de Valois.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_064",
+      "question": "Quel pays serait né, selon la tradition, d'un pacte conclu en 1291 entre trois cantons de montagne ?",
+      "answers": [
+        {
+          "text": "Les Pays-Bas",
+          "correct": false
+        },
+        {
+          "text": "L'Autriche",
+          "correct": false
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fête nationale suisse, le 1er août, rappelle ce pacte, même si les historiens y voient surtout une alliance parmi d'autres.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_065",
+      "question": "Quel pays est devenu indépendant en 1830 après s'être détaché du royaume des Pays-Bas ?",
+      "answers": [
+        {
+          "text": "Le Luxembourg",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "La Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La révolution belge a éclaté à Bruxelles en août 1830, après une représentation à l'opéra, dit-on.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_066",
+      "question": "Qui est devenu le premier roi des Belges en 1831 ?",
+      "answers": [
+        {
+          "text": "Albert Ier",
+          "correct": false
+        },
+        {
+          "text": "Léopold Ier",
+          "correct": true
+        },
+        {
+          "text": "Léopold II",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce prince allemand de la maison de Saxe-Cobourg avait été marié à l'héritière du trône britannique avant de devenir roi de Belgique.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_067",
+      "question": "Quelle ville suisse a vu naître la Croix-Rouge en 1863 sur l'initiative d'Henry Dunant ?",
+      "answers": [
+        {
+          "text": "Genève",
+          "correct": true
+        },
+        {
+          "text": "Berne",
+          "correct": false
+        },
+        {
+          "text": "Lausanne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dunant avait été bouleversé par le sort des blessés après la bataille de Solférino, en 1859. Il a reçu en 1901 le premier prix Nobel de la paix.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_068",
+      "question": "Quel traité de 1763 a fait passer la Nouvelle-France sous domination britannique ?",
+      "answers": [
+        {
+          "text": "Le traité d'Utrecht",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Ryswick",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Paris",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a mis fin à la guerre de Sept Ans. La France n'a gardé en Amérique du Nord que deux petites îles au large de Terre-Neuve.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_069",
+      "question": "Quel site de Québec a vu s'affronter les généraux Wolfe et Montcalm en 1759 ?",
+      "answers": [
+        {
+          "text": "Les collines de Yorktown",
+          "correct": false
+        },
+        {
+          "text": "Les plaines d'Abraham",
+          "correct": true
+        },
+        {
+          "text": "Les hauteurs de Saratoga",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux généraux sont morts des suites de la bataille, qui n'a duré qu'une vingtaine de minutes.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_070",
+      "question": "Quel nom donne-t-on à la période de grandes réformes qu'a connue le Québec dans les années 1960 ?",
+      "answers": [
+        {
+          "text": "La crise d'Octobre",
+          "correct": false
+        },
+        {
+          "text": "La Révolution tranquille",
+          "correct": true
+        },
+        {
+          "text": "La Grande Noirceur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En quelques années, l'État québécois a pris en charge l'éducation et la santé, et il a nationalisé l'électricité en 1962-1963.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_071",
+      "question": "Quel ancien esclave a pris la tête de la révolution de Saint-Domingue, avant d'être arrêté par les Français en 1802 ?",
+      "answers": [
+        {
+          "text": "Henri Christophe",
+          "correct": false
+        },
+        {
+          "text": "Jean-Jacques Dessalines",
+          "correct": false
+        },
+        {
+          "text": "Toussaint Louverture",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est mort au fort de Joux, dans le Jura. L'indépendance d'Haïti a été proclamée en 1804 par son ancien lieutenant.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_072",
+      "question": "Quel homme politique a fait signer en 1848 le décret d'abolition définitive de l'esclavage dans les colonies françaises ?",
+      "answers": [
+        {
+          "text": "Victor Schœlcher",
+          "correct": true
+        },
+        {
+          "text": "Alphonse de Lamartine",
+          "correct": false
+        },
+        {
+          "text": "Georges Clemenceau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le décret a été signé le 27 avril 1848, peu après la proclamation de la Deuxième République.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_073",
+      "question": "En quelle année la loi séparant les Églises et l'État a-t-elle été votée en France ?",
+      "answers": [
+        {
+          "text": "1905",
+          "correct": true
+        },
+        {
+          "text": "1946",
+          "correct": false
+        },
+        {
+          "text": "1881",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette loi de laïcité reste le texte de référence en la matière, notamment son article premier sur la liberté de conscience.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_074",
+      "question": "Quelle affaire a divisé la France de 1894 à 1906 autour de la condamnation d'un capitaine de l'armée ?",
+      "answers": [
+        {
+          "text": "L'affaire Stavisky",
+          "correct": false
+        },
+        {
+          "text": "L'affaire du canal de Panama",
+          "correct": false
+        },
+        {
+          "text": "L'affaire Dreyfus",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le capitaine, accusé à tort d'espionnage au profit de l'Allemagne, a été réhabilité en 1906.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_075",
+      "question": "Quel gouvernement, élu en 1936, a instauré en France les congés payés et la semaine de quarante heures ?",
+      "answers": [
+        {
+          "text": "Le Front populaire",
+          "correct": true
+        },
+        {
+          "text": "Le Bloc national",
+          "correct": false
+        },
+        {
+          "text": "Le Cartel des gauches",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les premiers congés payés ont envoyé des milliers de familles à la mer ou à la campagne, souvent pour la première fois.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_076",
+      "question": "Quel traité signé en 1957 a fondé la Communauté économique européenne ?",
+      "answers": [
+        {
+          "text": "Le traité de Maastricht",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Rome",
+          "correct": true
+        },
+        {
+          "text": "Le traité de Paris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Six pays l'ont signé : la Belgique, la France, l'Italie, le Luxembourg, les Pays-Bas et l'Allemagne de l'Ouest.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_077",
+      "question": "Quel ministre français a lancé en 1950 l'idée de mettre en commun le charbon et l'acier européens ?",
+      "answers": [
+        {
+          "text": "Konrad Adenauer",
+          "correct": false
+        },
+        {
+          "text": "Jean Monnet",
+          "correct": false
+        },
+        {
+          "text": "Robert Schuman",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né au Luxembourg, Schuman est considéré comme l'un des pères de l'Europe. Le 9 mai, date de sa déclaration, est devenu la Journée de l'Europe.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_078",
+      "question": "Quelle ville belge a été le théâtre de trois grandes batailles de la Première Guerre mondiale, de 1914 à 1917 ?",
+      "answers": [
+        {
+          "text": "Ypres",
+          "correct": true
+        },
+        {
+          "text": "Gand",
+          "correct": false
+        },
+        {
+          "text": "Bruges",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Allemands y ont employé pour la première fois du gaz de chlore à grande échelle, en avril 1915.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_079",
+      "question": "Quelle année est surnommée « l'année de l'Afrique », en raison du nombre de pays qui y sont devenus indépendants ?",
+      "answers": [
+        {
+          "text": "1960",
+          "correct": true
+        },
+        {
+          "text": "1945",
+          "correct": false
+        },
+        {
+          "text": "1975",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une quinzaine de pays francophones, dont le Sénégal, le Mali, la Côte d'Ivoire et Madagascar, ont alors accédé à l'indépendance.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_080",
+      "question": "Quel poète est devenu en 1960 le premier président du Sénégal indépendant ?",
+      "answers": [
+        {
+          "text": "Félix Houphouët-Boigny",
+          "correct": false
+        },
+        {
+          "text": "Sékou Touré",
+          "correct": false
+        },
+        {
+          "text": "Léopold Sédar Senghor",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est entré à l'Académie française en 1983, premier Africain à y siéger.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_081",
+      "question": "Quel souverain de l'empire du Mali a marqué les esprits par son pèlerinage à La Mecque en 1324 ?",
+      "answers": [
+        {
+          "text": "Mansa Moussa",
+          "correct": true
+        },
+        {
+          "text": "Soundiata Keïta",
+          "correct": false
+        },
+        {
+          "text": "Askia Mohammed",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il aurait distribué tant d'or au Caire que le cours du métal y est resté déprimé pendant des années.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_082",
+      "question": "Quelle ville du Mali était aux XVe et XVIe siècles un grand centre du savoir islamique, riche en manuscrits ?",
+      "answers": [
+        {
+          "text": "Bamako",
+          "correct": false
+        },
+        {
+          "text": "Gao",
+          "correct": false
+        },
+        {
+          "text": "Tombouctou",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des centaines de milliers de manuscrits ont été conservés par des familles de savants jusqu'à nos jours.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_083",
+      "question": "Quelle cité fondée par les Phéniciens près de l'actuelle Tunis a affronté Rome lors des guerres puniques ?",
+      "answers": [
+        {
+          "text": "Tyr",
+          "correct": false
+        },
+        {
+          "text": "Alexandrie",
+          "correct": false
+        },
+        {
+          "text": "Carthage",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 146 av. J.-C., après trois guerres, Rome a détruit la ville, qu'elle a refondée plus tard comme cité romaine.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_084",
+      "question": "Dans quel défilé le roi Léonidas a-t-il retenu l'armée perse en 480 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Salamine",
+          "correct": false
+        },
+        {
+          "text": "Les Thermopyles",
+          "correct": true
+        },
+        {
+          "text": "Marathon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Léonidas y est mort avec ses Spartiates, et leur sacrifice a laissé une trace durable dans la mémoire grecque.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_085",
+      "question": "Quel général romain a franchi le Rubicon avec ses légions en janvier 49 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Jules César",
+          "correct": true
+        },
+        {
+          "text": "Marc Antoine",
+          "correct": false
+        },
+        {
+          "text": "Pompée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En franchissant cette petite rivière avec son armée, il enfreignait la loi et déclenchait une guerre civile.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_086",
+      "question": "En quelle année situe-t-on traditionnellement la chute de l'Empire romain d'Occident ?",
+      "answers": [
+        {
+          "text": "410",
+          "correct": false
+        },
+        {
+          "text": "476",
+          "correct": true
+        },
+        {
+          "text": "395",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette année-là, le chef germanique Odoacre a déposé le dernier empereur d'Occident, le très jeune Romulus Augustule.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_087",
+      "question": "En quelle année les Ottomans ont-ils pris Constantinople ?",
+      "answers": [
+        {
+          "text": "1204",
+          "correct": false
+        },
+        {
+          "text": "1492",
+          "correct": false
+        },
+        {
+          "text": "1453",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le sultan Mehmed II a pris la ville après un siège de près de deux mois, et elle est devenue la capitale de l'Empire ottoman.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_088",
+      "question": "Quel orfèvre de Mayence a mis au point vers 1450 l'imprimerie à caractères mobiles en Europe ?",
+      "answers": [
+        {
+          "text": "Johannes Gutenberg",
+          "correct": true
+        },
+        {
+          "text": "Albrecht Dürer",
+          "correct": false
+        },
+        {
+          "text": "Johannes Fust",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son ouvrage le plus célèbre est la Bible dite « à 42 lignes », imprimée à Mayence vers 1455.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_089",
+      "question": "Quel navigateur a lancé en 1519 l'expédition qui a réalisé le premier tour du monde ?",
+      "answers": [
+        {
+          "text": "Fernand de Magellan",
+          "correct": true
+        },
+        {
+          "text": "Christophe Colomb",
+          "correct": false
+        },
+        {
+          "text": "Francis Drake",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Magellan est mort aux Philippines en 1521 : c'est Juan Sebastián Elcano qui a ramené en 1522 les dix-huit survivants en Espagne.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_090",
+      "question": "Quel navigateur de Saint-Malo a pris possession du Canada au nom de François Ier en 1534 ?",
+      "answers": [
+        {
+          "text": "Samuel de Champlain",
+          "correct": false
+        },
+        {
+          "text": "Jacques Cartier",
+          "correct": true
+        },
+        {
+          "text": "Giovanni da Verrazzano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a planté une croix à Gaspé, ce qui a inquiété les Iroquoiens du Saint-Laurent qui y vivaient.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_091",
+      "question": "Quelle reine d'Angleterre a vu sa flotte vaincre l'Invincible Armada espagnole, en 1588 ?",
+      "answers": [
+        {
+          "text": "Victoria",
+          "correct": false
+        },
+        {
+          "text": "Élisabeth Ire",
+          "correct": true
+        },
+        {
+          "text": "Marie Tudor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La tempête a achevé le travail : une grande partie de la flotte espagnole a sombré sur le chemin du retour, autour de l'Écosse et de l'Irlande.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_092",
+      "question": "Quel général français, ami de Washington, s'est engagé aux côtés des insurgés américains dès 1777 ?",
+      "answers": [
+        {
+          "text": "Bonaparte",
+          "correct": false
+        },
+        {
+          "text": "La Fayette",
+          "correct": true
+        },
+        {
+          "text": "Rochambeau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il n'avait que 19 ans quand il est parti pour l'Amérique, malgré l'interdiction du roi.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_093",
+      "question": "Quel texte voté en août 1789 proclame que les hommes naissent libres et égaux en droits ?",
+      "answers": [
+        {
+          "text": "Le Code civil",
+          "correct": false
+        },
+        {
+          "text": "La Constitution de 1791",
+          "correct": false
+        },
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le texte a été voté par l'Assemblée nationale constituante le 26 août 1789, et le Conseil constitutionnel s'y réfère encore aujourd'hui.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_094",
+      "question": "Quelle bataille de 1805 est considérée comme la plus brillante victoire de Napoléon ?",
+      "answers": [
+        {
+          "text": "Austerlitz",
+          "correct": true
+        },
+        {
+          "text": "Trafalgar",
+          "correct": false
+        },
+        {
+          "text": "Waterloo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Napoléon y a battu les armées russe et autrichienne le 2 décembre 1805, un an jour pour jour après son sacre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_095",
+      "question": "Sur quelle île Napoléon a-t-il été exilé pour la dernière fois, à partir de 1815 ?",
+      "answers": [
+        {
+          "text": "Sainte-Hélène",
+          "correct": true
+        },
+        {
+          "text": "L'île d'Elbe",
+          "correct": false
+        },
+        {
+          "text": "La Corse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Située dans l'Atlantique Sud, à près de 2 000 kilomètres des côtes africaines, l'île est l'une des plus isolées au monde. Il y est mort en 1821.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_096",
+      "question": "Quelle ville de Crimée a accueilli en février 1945 une conférence entre Roosevelt, Churchill et Staline ?",
+      "answers": [
+        {
+          "text": "Yalta",
+          "correct": true
+        },
+        {
+          "text": "Téhéran",
+          "correct": false
+        },
+        {
+          "text": "Potsdam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les trois dirigeants y ont discuté de l'organisation de l'Europe d'après-guerre et de la création de l'ONU.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_097",
+      "question": "Quel nom de code portait l'opération de débarquement en Normandie du 6 juin 1944 ?",
+      "answers": [
+        {
+          "text": "Overlord",
+          "correct": true
+        },
+        {
+          "text": "Barbarossa",
+          "correct": false
+        },
+        {
+          "text": "Torch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Près de 156 000 soldats alliés ont débarqué ce jour-là sur cinq plages : Utah, Omaha, Gold, Juno et Sword.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_098",
+      "question": "Quelle ville japonaise a été frappée par la première bombe atomique utilisée en guerre, en août 1945 ?",
+      "answers": [
+        {
+          "text": "Kyoto",
+          "correct": false
+        },
+        {
+          "text": "Nagasaki",
+          "correct": false
+        },
+        {
+          "text": "Hiroshima",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'attaque a eu lieu le 6 août 1945 ; une seconde bombe a frappé Nagasaki trois jours plus tard.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_099",
+      "question": "Quelle crise d'octobre 1962 a fait craindre un conflit nucléaire entre les États-Unis et l'URSS ?",
+      "answers": [
+        {
+          "text": "Le blocus de Berlin",
+          "correct": false
+        },
+        {
+          "text": "La crise des missiles de Cuba",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Corée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La crise a duré treize jours et s'est dénouée par le retrait des missiles soviétiques de Cuba.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_100",
+      "question": "En quelle année l'Union soviétique a-t-elle été dissoute ?",
+      "answers": [
+        {
+          "text": "1985",
+          "correct": false
+        },
+        {
+          "text": "1991",
+          "correct": true
+        },
+        {
+          "text": "1989",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a cessé d'exister le 26 décembre 1991, laissant quinze États indépendants.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_101",
+      "question": "Quel chef mongol a unifié les tribus de la steppe et fondé un immense empire au début du XIIIe siècle ?",
+      "answers": [
+        {
+          "text": "Attila",
+          "correct": false
+        },
+        {
+          "text": "Gengis Khan",
+          "correct": true
+        },
+        {
+          "text": "Tamerlan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Après sa mort en 1227, ses descendants ont étendu l'empire de la Chine à l'Europe orientale.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_102",
+      "question": "Quel marchand vénitien a raconté son long voyage en Asie et son séjour à la cour de Kubilaï Khan ?",
+      "answers": [
+        {
+          "text": "Marco Polo",
+          "correct": true
+        },
+        {
+          "text": "Vasco de Gama",
+          "correct": false
+        },
+        {
+          "text": "Ibn Battuta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son récit, « Le Devisement du monde », a été rédigé vers 1298 avec un compagnon de prison, Rustichello de Pise.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_103",
+      "question": "Quelle période de l'histoire japonaise, de 1603 à 1868, a vu le pays rester largement fermé aux étrangers ?",
+      "answers": [
+        {
+          "text": "L'ère Meiji",
+          "correct": false
+        },
+        {
+          "text": "La période Heian",
+          "correct": false
+        },
+        {
+          "text": "L'époque d'Edo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seuls des marchands chinois et néerlandais pouvaient commercer, depuis le port de Nagasaki.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_104",
+      "question": "Quel conflit a opposé Athènes et Sparte à la fin du Ve siècle av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Les guerres médiques",
+          "correct": false
+        },
+        {
+          "text": "La guerre du Péloponnèse",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Troie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Athènes a fini par perdre la guerre, après un désastre en Sicile puis une défaite navale.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_105",
+      "question": "Quel général français a lancé « Vive le Québec libre ! » à Montréal en 1967 ?",
+      "answers": [
+        {
+          "text": "Valéry Giscard d'Estaing",
+          "correct": false
+        },
+        {
+          "text": "Georges Pompidou",
+          "correct": false
+        },
+        {
+          "text": "Charles de Gaulle",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La phrase, prononcée du balcon de l'hôtel de ville de Montréal le 24 juillet 1967, a provoqué un incident diplomatique avec le Canada.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_106",
+      "question": "Quel diplomate français a dirigé la construction du canal de Suez, ouvert en 1869 ?",
+      "answers": [
+        {
+          "text": "Georges Haussmann",
+          "correct": false
+        },
+        {
+          "text": "Ferdinand de Lesseps",
+          "correct": true
+        },
+        {
+          "text": "Gustave Eiffel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le canal raccourcit d'environ 7 000 kilomètres le trajet entre l'Europe et l'Inde par rapport à la route du cap de Bonne-Espérance.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_107",
+      "question": "En quelle année les Suissesses ont-elles obtenu le droit de vote au niveau fédéral ?",
+      "answers": [
+        {
+          "text": "1971",
+          "correct": true
+        },
+        {
+          "text": "1948",
+          "correct": false
+        },
+        {
+          "text": "1991",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une première votation, réservée aux hommes, avait refusé ce droit en 1959. La Suisse a été l'un des derniers pays européens à l'accorder.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_108",
+      "question": "Quel garde des Sceaux a défendu à l'Assemblée nationale, en 1981, la loi abolissant la peine de mort en France ?",
+      "answers": [
+        {
+          "text": "Maurice Schumann",
+          "correct": false
+        },
+        {
+          "text": "Jack Lang",
+          "correct": false
+        },
+        {
+          "text": "Robert Badinter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La loi a été promulguée le 9 octobre 1981. Avocat de formation, Badinter avait plaidé dans plusieurs affaires de peine capitale.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_109",
+      "question": "Quel roi de France est mort en 1270 lors d'une croisade à Tunis ?",
+      "answers": [
+        {
+          "text": "Philippe le Bel",
+          "correct": false
+        },
+        {
+          "text": "Louis IX",
+          "correct": true
+        },
+        {
+          "text": "Philippe Auguste",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Canonisé en 1297, il est le seul roi de France à avoir été reconnu saint par l'Église.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_110",
+      "question": "Quelle ville de Provence a été le siège de la papauté de 1309 à 1377 ?",
+      "answers": [
+        {
+          "text": "Aix-en-Provence",
+          "correct": false
+        },
+        {
+          "text": "Arles",
+          "correct": false
+        },
+        {
+          "text": "Avignon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les papes y ont bâti un immense palais, aujourd'hui classé au patrimoine mondial de l'UNESCO.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_111",
+      "question": "Quel pape a lancé en 1095 à Clermont l'appel à la première croisade ?",
+      "answers": [
+        {
+          "text": "Innocent III",
+          "correct": false
+        },
+        {
+          "text": "Urbain II",
+          "correct": true
+        },
+        {
+          "text": "Grégoire VII",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la tradition, la foule aurait répondu « Dieu le veut ! » Jérusalem a été prise en 1099.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_112",
+      "question": "Quel serment les députés du tiers état ont-ils prêté le 20 juin 1789, dans une salle voisine du château de Versailles ?",
+      "answers": [
+        {
+          "text": "Le serment de Strasbourg",
+          "correct": false
+        },
+        {
+          "text": "Le serment du Jeu de paume",
+          "correct": true
+        },
+        {
+          "text": "Le serment du Grütli",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont juré de ne pas se séparer avant d'avoir donné une constitution à la France.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_113",
+      "question": "Quel nom donne-t-on au texte de 1804 qui a unifié le droit privé français, sur ordre de Napoléon ?",
+      "answers": [
+        {
+          "text": "La Charte constitutionnelle",
+          "correct": false
+        },
+        {
+          "text": "Le Code civil",
+          "correct": true
+        },
+        {
+          "text": "Le Concordat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plusieurs pays, dont la Belgique, le Luxembourg et le Québec, ont gardé des traces de ce code dans leur droit.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_114",
+      "question": "Quelle découverte faite par l'armée de Bonaparte en Égypte, en 1799, a permis à Champollion de déchiffrer les hiéroglyphes ?",
+      "answers": [
+        {
+          "text": "La pierre de Rosette",
+          "correct": true
+        },
+        {
+          "text": "La stèle de Mérenptah",
+          "correct": false
+        },
+        {
+          "text": "Le papyrus d'Ani",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pierre porte le même texte en trois écritures : hiéroglyphes, démotique et grec ancien. Champollion a publié son déchiffrement en 1822.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_115",
+      "question": "Quel empereur a capitulé à Sedan en 1870 pendant la guerre contre la Prusse ?",
+      "answers": [
+        {
+          "text": "Louis-Philippe",
+          "correct": false
+        },
+        {
+          "text": "Napoléon III",
+          "correct": true
+        },
+        {
+          "text": "Napoléon Ier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa chute a entraîné la proclamation de la République à Paris, le 4 septembre 1870.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_116",
+      "question": "Quelle décision de Louis XIV, en 1685, a interdit le culte protestant en France ?",
+      "answers": [
+        {
+          "text": "Le traité de Ryswick",
+          "correct": false
+        },
+        {
+          "text": "La révocation de l'édit de Nantes",
+          "correct": true
+        },
+        {
+          "text": "Les dragonnades",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a poussé des dizaines de milliers de protestants à fuir vers la Suisse, l'Allemagne ou les Pays-Bas.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_117",
+      "question": "Quel Premier ministre a dirigé le Royaume-Uni pendant la Seconde Guerre mondiale, à partir de 1940 ?",
+      "answers": [
+        {
+          "text": "Neville Chamberlain",
+          "correct": false
+        },
+        {
+          "text": "Clement Attlee",
+          "correct": false
+        },
+        {
+          "text": "Winston Churchill",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Peu après sa nomination, il a promis aux Britanniques « du sang, de la peine, des larmes et de la sueur ».",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_118",
+      "question": "Quel président des États-Unis dirigeait le Nord pendant la guerre de Sécession ?",
+      "answers": [
+        {
+          "text": "Andrew Jackson",
+          "correct": false
+        },
+        {
+          "text": "Ulysses Grant",
+          "correct": false
+        },
+        {
+          "text": "Abraham Lincoln",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a prononcé en 1863 le discours de Gettysburg, qui ne dure que quelques minutes.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_119",
+      "question": "Dans quelle ville s'est tenu le procès des principaux dirigeants nazis, en 1945 et 1946 ?",
+      "answers": [
+        {
+          "text": "Munich",
+          "correct": false
+        },
+        {
+          "text": "Berlin",
+          "correct": false
+        },
+        {
+          "text": "Nuremberg",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le premier grand procès international pour crimes de guerre, mené par les quatre puissances alliées.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_120",
+      "question": "Quel droit la Nouvelle-Zélande a-t-elle été l'un des premiers pays à accorder à toutes ses citoyennes, en 1893 ?",
+      "answers": [
+        {
+          "text": "Le droit de vote aux élections nationales",
+          "correct": true
+        },
+        {
+          "text": "Le droit de divorcer",
+          "correct": false
+        },
+        {
+          "text": "Le droit de propriété",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Néo-Zélandaises, y compris les Maories, ont pu voter dès 1893, bien avant les Françaises et les Suissesses.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_121",
+      "question": "Quel maire du palais a arrêté en 732, près de Poitiers, une armée venue d'al-Andalus ?",
+      "answers": [
+        {
+          "text": "Pépin le Bref",
+          "correct": false
+        },
+        {
+          "text": "Charles Martel",
+          "correct": true
+        },
+        {
+          "text": "Eudes d'Aquitaine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Charles Martel était le grand-père de Charlemagne. Son fils Pépin le Bref est devenu roi des Francs en 751.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_122",
+      "question": "Quel traité de 843 a partagé l'empire de Charlemagne entre ses trois petits-fils ?",
+      "answers": [
+        {
+          "text": "Le traité de Mersen",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Saint-Clair-sur-Epte",
+          "correct": false
+        },
+        {
+          "text": "Le traité de Verdun",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce partage a posé les bases d'une Francie occidentale, d'une Francie orientale et d'une bande centrale vite disputée.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_123",
+      "question": "Quel texte de 842 compte parmi les premiers écrits en langue romane, ancêtre du français ?",
+      "answers": [
+        {
+          "text": "Le serment du Jeu de paume",
+          "correct": false
+        },
+        {
+          "text": "Les serments de Strasbourg",
+          "correct": true
+        },
+        {
+          "text": "La Chanson de Roland",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Deux petits-fils de Charlemagne y ont juré alliance, l'un en langue romane, l'autre en langue germanique, pour être compris des troupes de l'autre.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_124",
+      "question": "Quelle ordonnance de 1539 a imposé le français dans les actes de justice et d'administration ?",
+      "answers": [
+        {
+          "text": "L'édit de Nantes",
+          "correct": false
+        },
+        {
+          "text": "L'ordonnance de Villers-Cotterêts",
+          "correct": true
+        },
+        {
+          "text": "L'ordonnance de Moulins",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Signée par François Ier, elle a aussi instauré les registres de baptêmes tenus par les curés, ancêtres de l'état civil.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_125",
+      "question": "Quel roi de France a été fait prisonnier à la bataille de Pavie, en 1525 ?",
+      "answers": [
+        {
+          "text": "Henri II",
+          "correct": false
+        },
+        {
+          "text": "François Ier",
+          "correct": true
+        },
+        {
+          "text": "Louis XII",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il aurait écrit à sa mère : « Tout est perdu, fors l'honneur. » Il est resté captif à Madrid, avant de signer un traité de libération en 1526.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_126",
+      "question": "Quelle série de révoltes a secoué la France de 1648 à 1653 pendant la minorité de Louis XIV ?",
+      "answers": [
+        {
+          "text": "La Ligue",
+          "correct": false
+        },
+        {
+          "text": "La Jacquerie",
+          "correct": false
+        },
+        {
+          "text": "La Fronde",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeune Louis XIV a dû quitter Paris de nuit. Cette expérience l'a, dit-on, durablement marqué.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_127",
+      "question": "Quelle paix de 1713 a mis fin à la guerre de Succession d'Espagne ?",
+      "answers": [
+        {
+          "text": "La paix d'Aix-la-Chapelle",
+          "correct": false
+        },
+        {
+          "text": "La paix d'Utrecht",
+          "correct": true
+        },
+        {
+          "text": "La paix de Westphalie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un petit-fils de Louis XIV est resté roi d'Espagne, à condition que les couronnes de France et d'Espagne ne soient jamais réunies.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_128",
+      "question": "Quelle guerre de 1756 à 1763 est parfois présentée comme un premier conflit mondial, car elle s'est déroulée sur plusieurs continents ?",
+      "answers": [
+        {
+          "text": "La guerre de Trente Ans",
+          "correct": false
+        },
+        {
+          "text": "La guerre de Sept Ans",
+          "correct": true
+        },
+        {
+          "text": "La guerre de Succession d'Autriche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a opposé notamment la France et la Grande-Bretagne en Europe, en Amérique du Nord et en Inde.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_129",
+      "question": "Quel philosophe a dirigé avec d'Alembert « L'Encyclopédie », publiée à partir de 1751 ?",
+      "answers": [
+        {
+          "text": "Denis Diderot",
+          "correct": true
+        },
+        {
+          "text": "Voltaire",
+          "correct": false
+        },
+        {
+          "text": "Buffon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'ouvrage a fini par compter 17 volumes de texte, plus des volumes de planches, malgré les interdictions et les censures.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_130",
+      "question": "Le coup d'État de Bonaparte du 9 novembre 1799 porte le nom de quel mois révolutionnaire ?",
+      "answers": [
+        {
+          "text": "Germinal",
+          "correct": false
+        },
+        {
+          "text": "Thermidor",
+          "correct": false
+        },
+        {
+          "text": "Brumaire",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le calendrier républicain a été utilisé de 1793 à 1805 ; le coup d'État a eu lieu le 18 brumaire de l'an VIII.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_131",
+      "question": "Quel territoire d'Amérique du Nord la France a-t-elle vendu aux États-Unis en 1803 ?",
+      "answers": [
+        {
+          "text": "La Floride",
+          "correct": false
+        },
+        {
+          "text": "La Louisiane",
+          "correct": true
+        },
+        {
+          "text": "L'Acadie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le prix était de quinze millions de dollars, pour un territoire qui a doublé la superficie des États-Unis.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_132",
+      "question": "Quel soulèvement parisien du printemps 1871 a été écrasé pendant la « semaine sanglante » ?",
+      "answers": [
+        {
+          "text": "La Commune de Paris",
+          "correct": true
+        },
+        {
+          "text": "Les journées de Juin",
+          "correct": false
+        },
+        {
+          "text": "La Fronde",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a duré 72 jours, et la répression de la fin mai a fait plusieurs milliers de morts.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_133",
+      "question": "Quelle ville a été assiégée en 1683 par les Ottomans avant l'arrivée de l'armée de Jean III Sobieski ?",
+      "answers": [
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Budapest",
+          "correct": false
+        },
+        {
+          "text": "Belgrade",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La levée du siège est vue comme un tournant : les Ottomans n'ont plus jamais menacé aussi sérieusement l'Europe centrale.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_134",
+      "question": "Quelle bataille de 1954 a marqué la fin de la présence militaire française en Indochine ?",
+      "answers": [
+        {
+          "text": "Diên Biên Phu",
+          "correct": true
+        },
+        {
+          "text": "Hanoï",
+          "correct": false
+        },
+        {
+          "text": "Saïgon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le camp retranché est tombé le 7 mai 1954, après près de deux mois de siège.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_135",
+      "question": "Quels accords, signés à Évian en mars 1962, ont mis fin à la guerre d'Algérie ?",
+      "answers": [
+        {
+          "text": "Les accords de Matignon",
+          "correct": false
+        },
+        {
+          "text": "Les accords de Grenelle",
+          "correct": false
+        },
+        {
+          "text": "Les accords d'Évian",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le cessez-le-feu a pris effet le 19 mars. L'indépendance de l'Algérie a été proclamée le 5 juillet 1962, après un référendum.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_136",
+      "question": "Quel Premier ministre du Congo indépendant, en 1960, est devenu une figure de l'indépendance africaine ?",
+      "answers": [
+        {
+          "text": "Moïse Tshombé",
+          "correct": false
+        },
+        {
+          "text": "Patrice Lumumba",
+          "correct": true
+        },
+        {
+          "text": "Joseph Kasa-Vubu",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Congo, ancienne colonie belge, a connu une crise dès les premières semaines de son indépendance.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_137",
+      "question": "Quelle bataille de 1896 a vu l'Éthiopie vaincre une armée italienne ?",
+      "answers": [
+        {
+          "text": "La bataille d'Adoua",
+          "correct": true
+        },
+        {
+          "text": "La bataille de Magdala",
+          "correct": false
+        },
+        {
+          "text": "La bataille d'Omdurman",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Éthiopie de l'empereur Ménélik II est restée indépendante, alors que presque tout le reste du continent était sous domination coloniale.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_138",
+      "question": "Quel royaume ouest-africain avait pour capitale Abomey ?",
+      "answers": [
+        {
+          "text": "L'Empire ashanti",
+          "correct": false
+        },
+        {
+          "text": "Le royaume de Bénin",
+          "correct": false
+        },
+        {
+          "text": "Le Dahomey",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les palais royaux d'Abomey sont inscrits au patrimoine mondial de l'UNESCO, sur le territoire de l'actuel Bénin.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_139",
+      "question": "Quel pays d'Afrique australe porte le nom des ruines de pierre d'un royaume médiéval ?",
+      "answers": [
+        {
+          "text": "Le Botswana",
+          "correct": false
+        },
+        {
+          "text": "Le Zimbabwe",
+          "correct": true
+        },
+        {
+          "text": "La Zambie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le mot signifie à peu près « maisons de pierre » en langue shona. Le site, très étendu, date surtout des XIe au XVe siècles.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_140",
+      "question": "Quel navigateur portugais a doublé le cap de Bonne-Espérance en 1488 ?",
+      "answers": [
+        {
+          "text": "Vasco de Gama",
+          "correct": false
+        },
+        {
+          "text": "Pedro Álvares Cabral",
+          "correct": false
+        },
+        {
+          "text": "Bartolomeu Dias",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il l'avait d'abord baptisé « cap des Tempêtes ». C'est le roi Jean II qui lui a donné son nom actuel.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_141",
+      "question": "Quelle bataille navale de 1571 a vu une flotte de la Sainte Ligue vaincre la flotte ottomane ?",
+      "answers": [
+        {
+          "text": "La bataille d'Actium",
+          "correct": false
+        },
+        {
+          "text": "La bataille de Lépante",
+          "correct": true
+        },
+        {
+          "text": "La bataille de Trafalgar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'écrivain espagnol Cervantès y a été blessé à la main, ce qui lui a valu son surnom de « manchot de Lépante ».",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_142",
+      "question": "Quelle bataille navale de 31 av. J.-C. a vu Octave vaincre Marc Antoine et Cléopâtre ?",
+      "answers": [
+        {
+          "text": "La bataille des îles Égates",
+          "correct": false
+        },
+        {
+          "text": "La bataille d'Actium",
+          "correct": true
+        },
+        {
+          "text": "La bataille de Salamine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Octave est devenu le maître de Rome, puis a reçu en 27 av. J.-C. le titre d'Auguste.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_143",
+      "question": "Quelle dynastie a régné sur la Chine de 1368 à 1644 et fait bâtir la Cité interdite ?",
+      "answers": [
+        {
+          "text": "Les Tang",
+          "correct": false
+        },
+        {
+          "text": "Les Ming",
+          "correct": true
+        },
+        {
+          "text": "Les Qing",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Cité interdite, à Pékin, compte près d'un millier de bâtiments et a été construite au début du XVe siècle.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_144",
+      "question": "Quelle dynastie mongole a gouverné la Chine sous Kubilaï Khan, à la fin du XIIIe siècle ?",
+      "answers": [
+        {
+          "text": "Les Han",
+          "correct": false
+        },
+        {
+          "text": "Les Yuan",
+          "correct": true
+        },
+        {
+          "text": "Les Song",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Kubilaï a fait de Pékin, appelée Khanbaliq, la capitale de son empire.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_145",
+      "question": "Quel roi perse a fondé l'empire achéménide au VIe siècle av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Cyrus II",
+          "correct": true
+        },
+        {
+          "text": "Darius Ier",
+          "correct": false
+        },
+        {
+          "text": "Xerxès Ier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'empire achéménide, qui s'est étendu après lui jusqu'à l'Égypte et à l'Indus, était alors le plus vaste que le monde ait connu.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_146",
+      "question": "Quelle stèle de basalte, aujourd'hui conservée au Louvre, porte l'un des plus anciens recueils de lois écrites ?",
+      "answers": [
+        {
+          "text": "La pierre de Rosette",
+          "correct": false
+        },
+        {
+          "text": "Le code d'Hammurabi",
+          "correct": true
+        },
+        {
+          "text": "La stèle des Vautours",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a été découverte à Suse, en Iran, en 1901-1902, par une mission archéologique française.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_147",
+      "question": "Quel peuple de Mésopotamie est généralement crédité de l'invention de l'écriture cunéiforme ?",
+      "answers": [
+        {
+          "text": "Les Phéniciens",
+          "correct": false
+        },
+        {
+          "text": "Les Sumériens",
+          "correct": true
+        },
+        {
+          "text": "Les Hittites",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les premiers signes, gravés dans l'argile à l'aide d'un roseau taillé, datent d'environ 3300 av. J.-C.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_148",
+      "question": "Quel philosophe grec a été condamné à boire la ciguë à Athènes en 399 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Aristote",
+          "correct": false
+        },
+        {
+          "text": "Socrate",
+          "correct": true
+        },
+        {
+          "text": "Épicure",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il n'a laissé aucun écrit : sa pensée nous est connue surtout par les dialogues de son disciple Platon.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_149",
+      "question": "Quel général romain a vaincu Hannibal à Zama, en 202 av. J.-C. ?",
+      "answers": [
+        {
+          "text": "Pompée",
+          "correct": false
+        },
+        {
+          "text": "Fabius Maximus",
+          "correct": false
+        },
+        {
+          "text": "Scipion l'Africain",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cette bataille, livrée près de Carthage, a mis fin à la deuxième guerre punique.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_150",
+      "question": "Quel édit de 313 a accordé la liberté de culte aux chrétiens dans l'Empire romain ?",
+      "answers": [
+        {
+          "text": "L'édit de Thessalonique",
+          "correct": false
+        },
+        {
+          "text": "L'édit de Caracalla",
+          "correct": false
+        },
+        {
+          "text": "L'édit de Milan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a été pris par les empereurs Constantin et Licinius. Le christianisme n'est devenu religion officielle de l'Empire qu'à la fin du IVe siècle.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_151",
+      "question": "Quelle année marque le début du calendrier musulman, avec le départ du Prophète vers Médine ?",
+      "answers": [
+        {
+          "text": "711",
+          "correct": false
+        },
+        {
+          "text": "622",
+          "correct": true
+        },
+        {
+          "text": "570",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le départ vers Médine est appelé l'hégire. Le calendrier, fondé sur l'année lunaire, est plus court d'une dizaine de jours que l'année solaire.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_152",
+      "question": "Quelle ville, fondée en 762, est devenue la capitale des califes abbassides ?",
+      "answers": [
+        {
+          "text": "Le Caire",
+          "correct": false
+        },
+        {
+          "text": "Bagdad",
+          "correct": true
+        },
+        {
+          "text": "Damas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La ville a été fondée par le calife al-Mansûr, sur le Tigre. Elle est devenue un centre majeur du savoir, avec sa « Maison de la sagesse ».",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_153",
+      "question": "Quelle bataille de 1415 a vu l'armée anglaise d'Henri V écraser la chevalerie française ?",
+      "answers": [
+        {
+          "text": "La bataille de Crécy",
+          "correct": false
+        },
+        {
+          "text": "La bataille de Castillon",
+          "correct": false
+        },
+        {
+          "text": "La bataille d'Azincourt",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les archers anglais, équipés d'arcs longs, ont fait des ravages parmi les chevaliers enlisés dans la boue.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_154",
+      "question": "Quelle marche de 1930 a mené Gandhi sur des centaines de kilomètres jusqu'à la mer, en protestation contre un impôt colonial ?",
+      "answers": [
+        {
+          "text": "La marche des femmes",
+          "correct": false
+        },
+        {
+          "text": "La Longue Marche",
+          "correct": false
+        },
+        {
+          "text": "La marche du sel",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gandhi a ramassé une poignée de sel au bord de l'océan, geste de désobéissance symbolique contre le monopole britannique sur le sel.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_155",
+      "question": "Quel empereur moghol a fait bâtir le Taj Mahal à la mémoire de son épouse ?",
+      "answers": [
+        {
+          "text": "Shah Jahan",
+          "correct": true
+        },
+        {
+          "text": "Akbar",
+          "correct": false
+        },
+        {
+          "text": "Aurangzeb",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La construction a pris une vingtaine d'années, à partir de 1632, à Agra.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_156",
+      "question": "Combien d'années a duré la guerre de Cent Ans entre la France et l'Angleterre ?",
+      "type": "estimate",
+      "answer": 116,
+      "min": 50,
+      "max": 200,
+      "unit": "ans",
+      "difficulty": "hard",
+      "fun_fact": "De 1337 à 1453, avec de longues trêves. Le nom a été donné au XIXe siècle par des historiens qui ont regroupé plusieurs conflits en un seul.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_157",
+      "question": "Pendant combien d'années le mur de Berlin a-t-il séparé la ville en deux ?",
+      "type": "estimate",
+      "answer": 28,
+      "min": 1,
+      "max": 100,
+      "unit": "ans",
+      "difficulty": "medium",
+      "fun_fact": "Du 13 août 1961 au 9 novembre 1989.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_158",
+      "question": "Quelle était la hauteur d'origine de la pyramide de Khéops ?",
+      "type": "estimate",
+      "answer": 146,
+      "min": 20,
+      "max": 300,
+      "unit": "mètres",
+      "difficulty": "medium",
+      "fun_fact": "Elle est restée plus de 3 800 ans le plus haut édifice du monde. Il lui manque aujourd'hui environ 8 mètres, car son revêtement de calcaire poli a servi de matériau de construction.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_159",
+      "question": "Quelle est la longueur de la Grande Muraille de Chine en comptant tous ses tronçons ?",
+      "type": "estimate",
+      "answer": 21196,
+      "min": 1000,
+      "max": 50000,
+      "unit": "kilomètres",
+      "difficulty": "hard",
+      "fun_fact": "Ce chiffre vient d'un relevé chinois publié en 2012, le premier à compter toutes les phases de construction. La muraille n'est pas visible à l'œil nu depuis la Lune : elle est longue, mais large de quelques mètres seulement.",
+      "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_160",
+      "question": "Combien de jours se sont écoulés entre le décollage d'Apollo 11 et son amerrissage ?",
+      "type": "estimate",
+      "answer": 8,
+      "min": 1,
+      "max": 60,
+      "unit": "jours",
+      "difficulty": "easy",
+      "fun_fact": "Huit jours et trois heures. Armstrong et Aldrin n'ont passé qu'environ 22 heures sur la Lune, dont deux heures et demie à l'extérieur du module.",
+      "category": "Histoire"
+    }
+  ]
+}

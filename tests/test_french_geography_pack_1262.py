@@ -65,7 +65,7 @@ def test_admin_offers_french_with_the_real_pack() -> None:
 
 
 def test_french_pool_is_playable_with_the_real_pack() -> None:
-    pool = _loaded_bank().build_pool(category=None, difficulty=None, language="fr")
+    pool = _loaded_bank().build_pool(category=SLUG, difficulty=None, language="fr")
     assert len(pool) == len(_pack()["questions"])
     assert all(q.id.startswith("geo_fr_") for q in pool)
 
