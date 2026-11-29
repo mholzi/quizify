@@ -1,0 +1,3323 @@
+{
+  "name": "Technologie",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "tech",
+  "questions": [
+    {
+      "id": "tech_fr_001",
+      "question": "Pour aider qui Blaise Pascal a-t-il conçu, vers 1642, sa machine à calculer ?",
+      "answers": [
+        {
+          "text": "Son professeur de mathématiques au collège",
+          "correct": false
+        },
+        {
+          "text": "Le trésorier du roi Louis XIII",
+          "correct": false
+        },
+        {
+          "text": "Son père, chargé de lever les impôts à Rouen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pascal avait à peine vingt ans et a construit de nombreux prototypes avant d'aboutir à la machine qu'on appelle la Pascaline.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_002",
+      "question": "Quelles opérations la Pascaline effectuait-elle directement avec ses roues dentées ?",
+      "answers": [
+        {
+          "text": "Les quatre opérations et les racines carrées",
+          "correct": false
+        },
+        {
+          "text": "Seulement les multiplications",
+          "correct": false
+        },
+        {
+          "text": "Les additions et les soustractions",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pour multiplier, il fallait répéter les additions à la main, roue après roue.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_003",
+      "question": "Quel langage de programmation conçu vers 1970 par le Suisse Niklaus Wirth porte le nom d'un mathématicien français du XVIIe siècle ?",
+      "answers": [
+        {
+          "text": "Pascal",
+          "correct": true
+        },
+        {
+          "text": "Fermat",
+          "correct": false
+        },
+        {
+          "text": "Descartes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Wirth voulait un langage clair pour enseigner la programmation ; il l'a baptisé en hommage à l'inventeur de la machine à calculer mécanique.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_004",
+      "question": "Quel support le métier à tisser de Jacquard utilisait-il pour commander le dessin du tissu ?",
+      "answers": [
+        {
+          "text": "Des cartes perforées",
+          "correct": true
+        },
+        {
+          "text": "Des plaques de cuivre gravées",
+          "correct": false
+        },
+        {
+          "text": "Des fils de couleur noués",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un trou laisse passer une aiguille, l'absence de trou la bloque : c'est déjà un code à deux états, ancêtre des cartes de l'informatique.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_005",
+      "question": "Pour quel tissage, très présent à Lyon, le métier de Jacquard a-t-il d'abord été conçu ?",
+      "answers": [
+        {
+          "text": "Les étoffes de soie à motifs",
+          "correct": true
+        },
+        {
+          "text": "Les voiles de navire",
+          "correct": false
+        },
+        {
+          "text": "Les tapis de laine épais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jacquard est né à Lyon en 1752 ; son métier est présenté à Paris en 1801 puis breveté en 1804.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_006",
+      "question": "Quel mathématicien britannique s'est inspiré des cartes de Jacquard pour sa machine analytique ?",
+      "answers": [
+        {
+          "text": "Alan Turing",
+          "correct": false
+        },
+        {
+          "text": "Isaac Newton",
+          "correct": false
+        },
+        {
+          "text": "Charles Babbage",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Babbage voulait faire lire son programme à une machine sur des cartes perforées ; ce principe a ensuite servi aux premières machines statistiques du XIXe siècle.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_007",
+      "question": "Sur quel support Nicéphore Niépce a-t-il fixé la plus ancienne photographie conservée, vers 1826-1827 ?",
+      "answers": [
+        {
+          "text": "Une plaque de verre recouverte de gélatine",
+          "correct": false
+        },
+        {
+          "text": "Une feuille de papier au chlorure d'argent",
+          "correct": false
+        },
+        {
+          "text": "Une plaque d'étain enduite de bitume de Judée",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le bitume durcit là où la lumière le frappe ; le reste est lavé, et l'image apparaît. Elle montre les toits vus de la fenêtre de sa maison.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_008",
+      "question": "Qui a présenté le procédé de Daguerre à l'Académie des sciences de Paris en janvier 1839 ?",
+      "answers": [
+        {
+          "text": "François Arago",
+          "correct": true
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Joseph Niépce fils",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'État français a ensuite acheté le procédé pour l'offrir au monde, à l'exception de l'Angleterre où Daguerre avait déjà déposé un brevet.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_009",
+      "question": "Où a eu lieu, le 28 décembre 1895, la première projection publique payante du cinématographe des frères Lumière ?",
+      "answers": [
+        {
+          "text": "Sur la plage de La Ciotat",
+          "correct": false
+        },
+        {
+          "text": "Au sous-sol d'un café du boulevard des Capucines, à Paris",
+          "correct": true
+        },
+        {
+          "text": "Dans un théâtre de Lyon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le programme comptait une dizaine de films d'environ une minute chacun, dont la sortie de leur usine lyonnaise.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_010",
+      "question": "Quel procédé de photographie en couleurs les frères Lumière commercialisent-ils à partir de 1907 ?",
+      "answers": [
+        {
+          "text": "Le kodachrome",
+          "correct": false
+        },
+        {
+          "text": "Le technicolor",
+          "correct": false
+        },
+        {
+          "text": "L'autochrome",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La plaque était couverte de minuscules grains de fécule de pomme de terre teints en orange, vert et violet.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_011",
+      "question": "Combien de points compte la cellule de base de l'écriture braille ?",
+      "answers": [
+        {
+          "text": "Huit",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Six points, présents ou absents, donnent 63 signes différents, auxquels on ajoute l'espace.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_012",
+      "question": "Quel militaire a inspiré Louis Braille avec son « écriture nocturne » à points en relief ?",
+      "answers": [
+        {
+          "text": "Le capitaine d'artillerie Charles Barbier",
+          "correct": true
+        },
+        {
+          "text": "Le colonel Gustave Ferrié",
+          "correct": false
+        },
+        {
+          "text": "Le général Lafayette",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Barbier avait conçu ce code pour lire les ordres dans le noir sur le champ de bataille ; Braille l'a simplifié pour qu'un doigt puisse le lire d'un seul coup.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_013",
+      "question": "Quel annuaire le Minitel devait-il d'abord remplacer ?",
+      "answers": [
+        {
+          "text": "L'annuaire téléphonique en papier",
+          "correct": true
+        },
+        {
+          "text": "L'almanach des commerçants",
+          "correct": false
+        },
+        {
+          "text": "Le calendrier des postes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le terminal était distribué gratuitement ; l'annuaire électronique a vite été rejoint par la banque, les billets de train et les messageries.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_014",
+      "question": "En quelle année le service Minitel a-t-il définitivement fermé en France ?",
+      "answers": [
+        {
+          "text": "En 2012",
+          "correct": true
+        },
+        {
+          "text": "En 2005",
+          "correct": false
+        },
+        {
+          "text": "En 1999",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le service a fermé le 30 juin 2012, trente ans après son lancement national ; il avait été en ligne bien avant que le Web ne s'impose au grand public.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_015",
+      "question": "Quel numéro à quatre chiffres composait-on sur le Minitel pour accéder à de nombreux services ?",
+      "answers": [
+        {
+          "text": "Le 1717",
+          "correct": false
+        },
+        {
+          "text": "Le 3615",
+          "correct": true
+        },
+        {
+          "text": "Le 4242",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On payait à la minute, directement sur la facture de téléphone.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_016",
+      "question": "Quel réseau français à commutation de paquets, lancé en 1978, transportait les communications du Minitel ?",
+      "answers": [
+        {
+          "text": "Cyclades",
+          "correct": false
+        },
+        {
+          "text": "Transpac",
+          "correct": true
+        },
+        {
+          "text": "Numéris",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les données étaient découpées en paquets, comme sur Internet, mais le réseau restait un réseau français fermé.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_017",
+      "question": "Quels deux pays ont construit ensemble le Concorde ?",
+      "answers": [
+        {
+          "text": "La France et l'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "L'Italie et l'Espagne",
+          "correct": false
+        },
+        {
+          "text": "La France et le Royaume-Uni",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les deux pays se sont partagé le travail entre Toulouse et Bristol ; l'accord date de 1962.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_018",
+      "question": "Combien de temps durait environ une traversée de l'Atlantique entre Paris et New York en Concorde ?",
+      "answers": [
+        {
+          "text": "Environ 3 h 30",
+          "correct": true
+        },
+        {
+          "text": "Environ 1 h 30",
+          "correct": false
+        },
+        {
+          "text": "Environ 6 h",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un vol ordinaire en avion à réaction classique demande plus du double.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_019",
+      "question": "À quoi servait le nez mobile du Concorde, abaissé au décollage et à l'atterrissage ?",
+      "answers": [
+        {
+          "text": "À mieux voir la piste",
+          "correct": true
+        },
+        {
+          "text": "À réduire le bruit des moteurs",
+          "correct": false
+        },
+        {
+          "text": "À refroidir le fuselage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le profil très effilé cachait la vue du pilote vers l'avant ; en croisière, le nez se relevait pour fendre l'air.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_020",
+      "question": "Que signifie l'acronyme TGV ?",
+      "answers": [
+        {
+          "text": "Train à grande vitesse",
+          "correct": true
+        },
+        {
+          "text": "Transport grande vélocité",
+          "correct": false
+        },
+        {
+          "text": "Train de grande ville",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier TGV a circulé en 1981 entre Paris et Lyon.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_021",
+      "question": "Entre quelles villes a circulé le tout premier TGV commercial, en 1981 ?",
+      "answers": [
+        {
+          "text": "Paris et Lille",
+          "correct": false
+        },
+        {
+          "text": "Paris et Bordeaux",
+          "correct": false
+        },
+        {
+          "text": "Paris et Lyon",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ligne nouvelle a d'abord été ouverte en 1981 pour un premier tronçon, puis entièrement en 1983.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_022",
+      "question": "Pourquoi le prototype TGV 001 de 1972, propulsé par des turbines à gaz, a-t-il été abandonné ?",
+      "answers": [
+        {
+          "text": "Le choc pétrolier de 1973 a rendu cette énergie trop coûteuse",
+          "correct": true
+        },
+        {
+          "text": "Les turbines étaient trop silencieuses",
+          "correct": false
+        },
+        {
+          "text": "Elles ne dépassaient pas 100 km/h",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les TGV de série ont adopté la traction électrique, alimentée par les lignes aériennes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_023",
+      "question": "Quel pays a inauguré en 1964 le premier train à grande vitesse du monde, le Shinkansen ?",
+      "answers": [
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ligne Tokyo-Osaka a été ouverte quelques jours avant les Jeux olympiques de Tokyo.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_024",
+      "question": "Pourquoi la fusée Ariane décolle-t-elle de Kourou, en Guyane ?",
+      "answers": [
+        {
+          "text": "Près de l'équateur, la rotation de la Terre donne un surcroît de vitesse",
+          "correct": true
+        },
+        {
+          "text": "Pour éviter de survoler d'autres pays",
+          "correct": false
+        },
+        {
+          "text": "Parce que le ciel y est toujours dégagé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plus on est proche de l'équateur, plus la surface de la Terre tourne vite : la fusée gagne de la vitesse sans dépenser de carburant.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_025",
+      "question": "Quel organisme européen a développé la famille de lanceurs Ariane ?",
+      "answers": [
+        {
+          "text": "La NASA",
+          "correct": false
+        },
+        {
+          "text": "L'Agence spatiale européenne",
+          "correct": true
+        },
+        {
+          "text": "Roscosmos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier lancement d'Ariane 1 date du 24 décembre 1979, depuis Kourou.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_026",
+      "question": "Quel personnage de bande dessinée a donné son nom au premier satellite français, lancé en 1965 ?",
+      "answers": [
+        {
+          "text": "Lucky Luke",
+          "correct": false
+        },
+        {
+          "text": "Tintin",
+          "correct": false
+        },
+        {
+          "text": "Astérix",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le satellite a été lancé le 26 novembre 1965 par une fusée Diamant, ce qui a fait de la France la troisième puissance spatiale.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_027",
+      "question": "Depuis quel pays le premier satellite français a-t-il été lancé ?",
+      "answers": [
+        {
+          "text": "Depuis la Guyane",
+          "correct": false
+        },
+        {
+          "text": "Depuis les Landes",
+          "correct": false
+        },
+        {
+          "text": "Depuis l'Algérie",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La base de lancement de Hammaguir, dans le Sahara, a servi avant que le site de Kourou ne soit choisi.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_028",
+      "question": "Qui a été en 1982 le premier Français dans l'espace ?",
+      "answers": [
+        {
+          "text": "Patrick Baudry",
+          "correct": false
+        },
+        {
+          "text": "Thomas Pesquet",
+          "correct": false
+        },
+        {
+          "text": "Jean-Loup Chrétien",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a rejoint la station soviétique Saliout 7 à bord d'un Soyouz, huit jours d'un vol franco-soviétique.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_029",
+      "question": "Dans quelle ville suisse se trouve le siège du CERN ?",
+      "answers": [
+        {
+          "text": "À Berne",
+          "correct": false
+        },
+        {
+          "text": "À Zurich",
+          "correct": false
+        },
+        {
+          "text": "À Genève",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le laboratoire s'étend de part et d'autre de la frontière franco-suisse, à Meyrin et en France voisine.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_030",
+      "question": "Que signifiait à l'origine le sigle CERN ?",
+      "answers": [
+        {
+          "text": "Conseil européen pour la recherche nucléaire",
+          "correct": true
+        },
+        {
+          "text": "Centre européen de recherche numérique",
+          "correct": false
+        },
+        {
+          "text": "Comité d'étude des radiations naturelles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Conseil provisoire créé en 1952 a disparu, mais le sigle est resté quand l'organisation est devenue l'Organisation européenne pour la recherche nucléaire.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_031",
+      "question": "Quel besoin Tim Berners-Lee voulait-il résoudre en proposant le Web au CERN, en 1989 ?",
+      "answers": [
+        {
+          "text": "Partager facilement l'information entre chercheurs et ordinateurs de types différents",
+          "correct": true
+        },
+        {
+          "text": "Vendre des produits en ligne",
+          "correct": false
+        },
+        {
+          "text": "Envoyer des courriels plus vite",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier serveur était un ordinateur NeXT portant une étiquette qui interdisait de l'éteindre.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_032",
+      "question": "Quel ingénieur belge a travaillé avec Tim Berners-Lee au CERN sur les débuts du Web ?",
+      "answers": [
+        {
+          "text": "Georges Lemaître",
+          "correct": false
+        },
+        {
+          "text": "Paul Otlet",
+          "correct": false
+        },
+        {
+          "text": "Robert Cailliau",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a défendu le projet auprès de la direction du CERN et il a participé à la rédaction de la proposition de 1990.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_033",
+      "question": "Entre quels deux pays s'étend le tunnel circulaire du grand collisionneur de hadrons ?",
+      "answers": [
+        {
+          "text": "La Suisse et l'Italie",
+          "correct": false
+        },
+        {
+          "text": "La France et la Belgique",
+          "correct": false
+        },
+        {
+          "text": "La France et la Suisse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tunnel de 27 kilomètres de circonférence passe sous la frontière franco-suisse, à une centaine de mètres de profondeur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_034",
+      "question": "Quel Français a déposé en 1974 le brevet à l'origine de la carte à puce ?",
+      "answers": [
+        {
+          "text": "Michel Ugon",
+          "correct": false
+        },
+        {
+          "text": "Roland Moreno",
+          "correct": true
+        },
+        {
+          "text": "Louis Pouzin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La mémoire était sur la carte elle-même ; Michel Ugon, chez Bull, l'a ensuite dotée d'un microprocesseur. Les cartes bancaires françaises sont à puce depuis 1992.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_035",
+      "question": "Quel objet que tout le monde a dans son téléphone est une carte à puce ?",
+      "answers": [
+        {
+          "text": "La carte SIM",
+          "correct": true
+        },
+        {
+          "text": "Le haut-parleur",
+          "correct": false
+        },
+        {
+          "text": "La batterie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "SIM signifie « Subscriber Identity Module » : la puce identifie l'abonné auprès de l'opérateur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_036",
+      "question": "Sur quel principe fonctionnait le télégraphe de Claude Chappe, à la fin du XVIIIe siècle ?",
+      "answers": [
+        {
+          "text": "Des bras articulés sur des tours, lus à la longue-vue d'une tour à l'autre",
+          "correct": true
+        },
+        {
+          "text": "Des pigeons relayés de poste en poste",
+          "correct": false
+        },
+        {
+          "text": "Un fil électrique tendu d'une ville à l'autre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa première grande ligne, entre Paris et Lille, date de 1794 ; un message traversait le pays en quelques minutes par beau temps.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_037",
+      "question": "Quel ingénieur militaire a construit en 1769 le « fardier » à vapeur, souvent cité comme premier véhicule automobile ?",
+      "answers": [
+        {
+          "text": "Denis Papin",
+          "correct": false
+        },
+        {
+          "text": "James Watt",
+          "correct": false
+        },
+        {
+          "text": "Nicolas-Joseph Cugnot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Conçu pour tracter des canons, il est conservé au Conservatoire national des arts et métiers à Paris.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_038",
+      "question": "Quels premiers passagers ont volé dans une montgolfière à Versailles, en septembre 1783 ?",
+      "answers": [
+        {
+          "text": "Un cheval et un âne",
+          "correct": false
+        },
+        {
+          "text": "Un mouton, un canard et un coq",
+          "correct": true
+        },
+        {
+          "text": "Deux chiens et un chat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Louis XVI a assisté au vol ; les animaux ont atterri sains et saufs après une huitaine de minutes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_039",
+      "question": "Qui a réalisé en novembre 1783 le premier vol libre d'êtres humains en montgolfière ?",
+      "answers": [
+        {
+          "text": "Jacques Charles et son frère",
+          "correct": false
+        },
+        {
+          "text": "Joseph et Étienne Montgolfier",
+          "correct": false
+        },
+        {
+          "text": "Pilâtre de Rozier et le marquis d'Arlandes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont survolé Paris pendant une vingtaine de minutes, en surveillant le feu qui alimentait le ballon.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_040",
+      "question": "Pour quelle occasion la tour Eiffel a-t-elle été construite ?",
+      "answers": [
+        {
+          "text": "L'Exposition universelle de 1889",
+          "correct": true
+        },
+        {
+          "text": "Le centenaire de Napoléon",
+          "correct": false
+        },
+        {
+          "text": "Les Jeux olympiques de 1900",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle devait être démontée au bout de vingt ans.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_041",
+      "question": "Pourquoi la tour Eiffel n'a-t-elle pas été démontée en 1909 comme prévu ?",
+      "answers": [
+        {
+          "text": "Elle servait d'antenne pour la télégraphie sans fil",
+          "correct": true
+        },
+        {
+          "text": "Elle était trop chère à démolir",
+          "correct": false
+        },
+        {
+          "text": "Un vote des Parisiens l'avait sauvée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dès le début du XXe siècle, l'armée y a installé des antennes de télégraphie sans fil.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_042",
+      "question": "Qui a conçu la structure métallique intérieure de la statue de la Liberté ?",
+      "answers": [
+        {
+          "text": "Auguste Bartholdi",
+          "correct": false
+        },
+        {
+          "text": "Gustave Eiffel",
+          "correct": true
+        },
+        {
+          "text": "Viollet-le-Duc",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le sculpteur Bartholdi a dessiné la statue, offerte par la France aux États-Unis ; elle a été inaugurée en 1886.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_043",
+      "question": "Quel Français a dirigé le percement du canal de Suez, inauguré en 1869 ?",
+      "answers": [
+        {
+          "text": "Ferdinand de Lesseps",
+          "correct": true
+        },
+        {
+          "text": "Gustave Eiffel",
+          "correct": false
+        },
+        {
+          "text": "Louis Blériot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le canal n'a pas d'écluse : la mer Rouge et la Méditerranée sont à peu près au même niveau.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_044",
+      "question": "Que ne pouvait pas faire le phonautographe de 1857 ?",
+      "answers": [
+        {
+          "text": "Rejouer les sons qu'il avait enregistrés",
+          "correct": true
+        },
+        {
+          "text": "Fonctionner sans manivelle",
+          "correct": false
+        },
+        {
+          "text": "Enregistrer la voix humaine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le stylet traçait un sillon sur du papier noirci ; en 2008, des chercheurs ont réussi à faire entendre « Au clair de la lune », enregistré en 1860.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_045",
+      "question": "Quel poète et inventeur français a décrit en 1877 un procédé de reproduction des sons, quelques mois avant le phonographe d'Edison ?",
+      "answers": [
+        {
+          "text": "Édouard Branly",
+          "correct": false
+        },
+        {
+          "text": "Charles Cros",
+          "correct": true
+        },
+        {
+          "text": "Gustave Ferrié",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il n'avait pas l'argent pour construire son appareil ; Edison, lui, l'a réalisé quelques mois plus tard.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_046",
+      "question": "Quel système de télévision en couleurs, conçu par l'ingénieur Henri de France, a été adopté en France ?",
+      "answers": [
+        {
+          "text": "Le NTSC",
+          "correct": false
+        },
+        {
+          "text": "Le PAL",
+          "correct": false
+        },
+        {
+          "text": "Le SECAM",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le système, adopté en 1967, a aussi été retenu par l'URSS.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_047",
+      "question": "Dans quel pays francophone d'Europe, outre la France, les claviers sont-ils aussi AZERTY ?",
+      "answers": [
+        {
+          "text": "En Suisse",
+          "correct": false
+        },
+        {
+          "text": "En Belgique",
+          "correct": true
+        },
+        {
+          "text": "Au Luxembourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La disposition belge diffère un peu de la française ; la Suisse romande utilise plutôt le QWERTZ.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_048",
+      "question": "Quelle disposition de clavier est la plus répandue en Suisse romande ?",
+      "answers": [
+        {
+          "text": "AZERTY",
+          "correct": false
+        },
+        {
+          "text": "QWERTZ",
+          "correct": true
+        },
+        {
+          "text": "DVORAK",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Suisse partage la disposition QWERTZ avec l'Allemagne, mais avec les accents français en plus.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_049",
+      "question": "Quel ingénieur allemand, né à Paris en 1858, a donné son nom à un moteur à allumage par compression ?",
+      "answers": [
+        {
+          "text": "Rudolf Diesel",
+          "correct": true
+        },
+        {
+          "text": "Nikolaus Otto",
+          "correct": false
+        },
+        {
+          "text": "Karl Benz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans ce moteur, l'air est comprimé si fortement qu'il s'échauffe assez pour enflammer le carburant.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_050",
+      "question": "Quel ingénieur français a décrit en 1862 le principe du moteur à quatre temps ?",
+      "answers": [
+        {
+          "text": "Alphonse Beau de Rochas",
+          "correct": true
+        },
+        {
+          "text": "Gottlieb Daimler",
+          "correct": false
+        },
+        {
+          "text": "Étienne Lenoir",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le premier moteur à quatre temps construit est celui de l'Allemand Nikolaus Otto, quatorze ans plus tard.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_051",
+      "question": "Qui a effectué en 1888 le premier long trajet en automobile ?",
+      "answers": [
+        {
+          "text": "Karl Benz",
+          "correct": false
+        },
+        {
+          "text": "Henry Ford",
+          "correct": false
+        },
+        {
+          "text": "Bertha Benz",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sans prévenir son mari, elle a conduit sur plus de cent kilomètres de Mannheim à Pforzheim, et a dû faire le plein dans une pharmacie.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_052",
+      "question": "Quel véhicule a dépassé les 100 km/h pour la première fois, en 1899 près de Paris, piloté par le Belge Camille Jenatzy ?",
+      "answers": [
+        {
+          "text": "Une voiture électrique",
+          "correct": true
+        },
+        {
+          "text": "Une locomotive à vapeur",
+          "correct": false
+        },
+        {
+          "text": "Une voiture à essence",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Jamais contente, en forme de torpille, a atteint 105,9 km/h grâce à ses batteries.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_053",
+      "question": "Quel pionnier brésilien, installé à Paris, a réalisé en 1906 à Bagatelle le premier vol motorisé homologué en Europe ?",
+      "answers": [
+        {
+          "text": "Louis Blériot",
+          "correct": false
+        },
+        {
+          "text": "Alberto Santos-Dumont",
+          "correct": true
+        },
+        {
+          "text": "Henri Farman",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son premier bond de 1906 a couvert une soixantaine de mètres ; il a aussi été l'un des premiers à porter une montre-bracelet, conçue par Cartier.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_054",
+      "question": "Quel exploit Louis Blériot a-t-il accompli en 1909 ?",
+      "answers": [
+        {
+          "text": "Atteindre le pôle Nord en dirigeable",
+          "correct": false
+        },
+        {
+          "text": "Faire le tour de la France en ballon",
+          "correct": false
+        },
+        {
+          "text": "Traverser la Manche en avion",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a décollé près de Calais et atterri près de Douvres, en une trentaine de minutes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_055",
+      "question": "Quel ingénieur français a décollé en 1890 sur l'Éole, une machine à vapeur à ailes de chauve-souris ?",
+      "answers": [
+        {
+          "text": "Clément Ader",
+          "correct": true
+        },
+        {
+          "text": "Henri Giffard",
+          "correct": false
+        },
+        {
+          "text": "Gustave Eiffel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Éole n'a parcouru qu'une cinquantaine de mètres, quelques centimètres au-dessus du sol, treize ans avant le vol des frères Wright.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_056",
+      "question": "Quel Français a effectué en 1797, à Paris, le premier saut en parachute depuis un ballon ?",
+      "answers": [
+        {
+          "text": "Louis-Sébastien Lenormand",
+          "correct": false
+        },
+        {
+          "text": "Pilâtre de Rozier",
+          "correct": false
+        },
+        {
+          "text": "André-Jacques Garnerin",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a sauté d'une grande hauteur au-dessus du parc Monceau, dans une nacelle suspendue sous un parachute sans armature.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_057",
+      "question": "Quel dispositif inventé par un physicien français en 1822, fait d'anneaux de verre concentriques, équipe les phares ?",
+      "answers": [
+        {
+          "text": "La lentille de Fresnel",
+          "correct": true
+        },
+        {
+          "text": "Le prisme de Newton",
+          "correct": false
+        },
+        {
+          "text": "Le miroir de Foucault",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle concentre la lumière en un faisceau puissant avec bien moins de verre qu'une lentille classique ; le phare de Cordouan fut l'un des premiers équipés.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_058",
+      "question": "Quel physicien français a inventé en 1859 la première batterie rechargeable, au plomb ?",
+      "answers": [
+        {
+          "text": "Georges Leclanché",
+          "correct": false
+        },
+        {
+          "text": "Gaston Planté",
+          "correct": true
+        },
+        {
+          "text": "André-Marie Ampère",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce principe équipe toujours les batteries de démarrage des voitures.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_059",
+      "question": "Quel physicien français a découvert en 1839, à 19 ans, l'effet photovoltaïque ?",
+      "answers": [
+        {
+          "text": "Henri Becquerel",
+          "correct": false
+        },
+        {
+          "text": "Pierre Curie",
+          "correct": false
+        },
+        {
+          "text": "Edmond Becquerel",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est le phénomène sur lequel reposent les panneaux solaires ; son fils Henri découvrira la radioactivité.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_060",
+      "question": "Quel physicien français a inventé en 1679 le « digesteur », ancêtre de la cocotte-minute ?",
+      "answers": [
+        {
+          "text": "Denis Papin",
+          "correct": true
+        },
+        {
+          "text": "Blaise Pascal",
+          "correct": false
+        },
+        {
+          "text": "Antoine Lavoisier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa marmite à vapeur sous pression cuisait les os jusqu'à les ramollir ; il a aussi imaginé le piston à vapeur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_061",
+      "question": "Quel tailleur français a fait breveter en 1830 la première machine à coudre à avoir fonctionné ?",
+      "answers": [
+        {
+          "text": "Barthélemy Thimonnier",
+          "correct": true
+        },
+        {
+          "text": "Elias Howe",
+          "correct": false
+        },
+        {
+          "text": "Isaac Singer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Des tailleurs craignant pour leur emploi ont saccagé son atelier à Paris, en 1831.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_062",
+      "question": "Quel Français a inventé au début du XIXe siècle la conserve alimentaire ?",
+      "answers": [
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "Nicolas Appert",
+          "correct": true
+        },
+        {
+          "text": "Auguste Escoffier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il chauffait les aliments dans des bocaux hermétiquement fermés ; l'État lui a décerné en 1810 un prix de 12 000 francs.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_063",
+      "question": "Quel jardinier français a déposé en 1867 un brevet pour le béton armé, d'abord pour fabriquer des bacs à fleurs ?",
+      "answers": [
+        {
+          "text": "Auguste Perret",
+          "correct": false
+        },
+        {
+          "text": "Joseph Monier",
+          "correct": true
+        },
+        {
+          "text": "François Hennebique",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'acier tient les efforts de traction, que le béton supporte mal : l'association des deux est devenue la base de la construction moderne.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_064",
+      "question": "Quel ingénieur français a découvert en 1886, presque en même temps qu'un Américain, la production d'aluminium par électrolyse ?",
+      "answers": [
+        {
+          "text": "Henri Sainte-Claire Deville",
+          "correct": false
+        },
+        {
+          "text": "Gustave Eiffel",
+          "correct": false
+        },
+        {
+          "text": "Paul Héroult",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le procédé s'appelle Hall-Héroult ; il a fait chuter le prix de l'aluminium, jusque-là très coûteux.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_065",
+      "question": "Quel ingénieur de chez Renault a donné son nom aux courbes utilisées en dessin vectoriel et pour les polices de caractères ?",
+      "answers": [
+        {
+          "text": "Blaise Pascal",
+          "correct": false
+        },
+        {
+          "text": "Pierre Bézier",
+          "correct": true
+        },
+        {
+          "text": "Paul de Casteljau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il les a imaginées dans les années 1960 pour dessiner les carrosseries de voitures sur ordinateur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_066",
+      "question": "Quelle particularité technique la Citroën DS, présentée en 1955, mettait-elle en avant ?",
+      "answers": [
+        {
+          "text": "Une suspension hydropneumatique",
+          "correct": true
+        },
+        {
+          "text": "Un moteur placé à l'arrière",
+          "correct": false
+        },
+        {
+          "text": "Un toit entièrement en verre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle permettait de régler la hauteur de la voiture et de lisser les routes ; le public a passé commande par milliers dès le premier jour du Salon.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_067",
+      "question": "Quel défi figurait dans le cahier des charges de la Citroën 2 CV, présentée en 1948 ?",
+      "answers": [
+        {
+          "text": "Traverser un champ labouré avec un panier d'œufs sans en casser un",
+          "correct": true
+        },
+        {
+          "text": "Dépasser les 150 km/h",
+          "correct": false
+        },
+        {
+          "text": "Rouler sans aucun carburant",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'objectif était de motoriser les agriculteurs avec une voiture simple, économique et robuste.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_068",
+      "question": "Quel ingénieur français a conçu en 1973 le Micral N, souvent cité comme premier micro-ordinateur construit autour d'un microprocesseur ?",
+      "answers": [
+        {
+          "text": "Louis Pouzin",
+          "correct": false
+        },
+        {
+          "text": "Roland Moreno",
+          "correct": false
+        },
+        {
+          "text": "François Gernelle",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il fonctionnait avec un processeur Intel 8008 et a été vendu à un institut de recherche agronomique.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_069",
+      "question": "Quel Français a conçu le réseau Cyclades, qui a introduit le datagramme et inspiré Internet ?",
+      "answers": [
+        {
+          "text": "Louis Pouzin",
+          "correct": true
+        },
+        {
+          "text": "Michel Ugon",
+          "correct": false
+        },
+        {
+          "text": "Xavier Niel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pouzin est aussi à l'origine du mot « shell » pour désigner l'interpréteur de commandes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_070",
+      "question": "Dans quelle ville de France est né le langage de programmation Prolog, en 1972 ?",
+      "answers": [
+        {
+          "text": "Grenoble",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        },
+        {
+          "text": "Toulouse",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Alain Colmerauer l'a conçu avec son équipe pour traiter le langage naturel ; il est ensuite devenu un langage de l'intelligence artificielle.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_071",
+      "question": "Quel professeur de philologie latine a proposé en 1955 le mot « ordinateur » à IBM France, pour traduire « computer » ?",
+      "answers": [
+        {
+          "text": "Jean Cocteau",
+          "correct": false
+        },
+        {
+          "text": "Philippe Dreyfus",
+          "correct": false
+        },
+        {
+          "text": "Jacques Perret",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Perret a puisé le mot dans un vocabulaire religieux : il désigne à l'origine Dieu qui met de l'ordre dans le monde.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_072",
+      "question": "Quel ingénieur a forgé en 1962 le mot « informatique » à partir de « information » et « automatique » ?",
+      "answers": [
+        {
+          "text": "Philippe Dreyfus",
+          "correct": true
+        },
+        {
+          "text": "Pierre Bézier",
+          "correct": false
+        },
+        {
+          "text": "Jacques Perret",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot a été adopté en allemand, en espagnol, en russe et dans de nombreuses autres langues.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_073",
+      "question": "Quel mot, forgé au Québec, désigne en français un message électronique ?",
+      "answers": [
+        {
+          "text": "Mél",
+          "correct": false
+        },
+        {
+          "text": "Infolettre",
+          "correct": false
+        },
+        {
+          "text": "Courriel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vient de « courrier » et « électronique » ; l'Office québécois de la langue française l'a officialisé.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_074",
+      "question": "Quel mot québécois, formé à partir de « clavier » et « bavardage », remplace « chat » ?",
+      "answers": [
+        {
+          "text": "Bavartage",
+          "correct": false
+        },
+        {
+          "text": "Clavardage",
+          "correct": true
+        },
+        {
+          "text": "Tapotage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Office québécois de la langue française a recommandé le terme dans les années 1990 ; il s'emploie surtout au Canada.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_075",
+      "question": "Quel diplomate français du XVIe siècle a laissé son nom à un chiffre par substitution polyalphabétique ?",
+      "answers": [
+        {
+          "text": "Auguste Kerckhoffs",
+          "correct": false
+        },
+        {
+          "text": "Jules Verne",
+          "correct": false
+        },
+        {
+          "text": "Blaise de Vigenère",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le chiffre porte son nom à tort : un Italien l'avait décrit avant lui. Il a longtemps passé pour indéchiffrable, jusqu'à ce que Babbage et Kasiski le cassent au XIXe siècle.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_076",
+      "question": "Selon le principe de Kerckhoffs, formulé en 1883, sur quoi la sécurité d'un chiffre doit-elle reposer ?",
+      "answers": [
+        {
+          "text": "Sur la longueur du message",
+          "correct": false
+        },
+        {
+          "text": "Sur le secret de la méthode de chiffrement",
+          "correct": false
+        },
+        {
+          "text": "Sur la clé seule, pas sur le secret de l'algorithme",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Auguste Kerckhoffs, né aux Pays-Bas et installé en France, pensait au chiffrement militaire ; ce principe guide encore la cryptographie moderne.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_077",
+      "question": "Quel physicien français a reçu en 2007 le prix Nobel pour sa découverte de la magnétorésistance géante, utilisée dans les disques durs ?",
+      "answers": [
+        {
+          "text": "Georges Charpak",
+          "correct": false
+        },
+        {
+          "text": "Albert Fert",
+          "correct": true
+        },
+        {
+          "text": "Serge Haroche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sa découverte a permis de lire des données sur des disques durs beaucoup plus petits et plus denses.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_078",
+      "question": "Quel informaticien français, pionnier des réseaux de neurones convolutifs, a partagé le prix Turing avec Geoffrey Hinton et Yoshua Bengio ?",
+      "answers": [
+        {
+          "text": "Cédric Villani",
+          "correct": false
+        },
+        {
+          "text": "Gérard Berry",
+          "correct": false
+        },
+        {
+          "text": "Yann LeCun",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses réseaux servaient dès les années 1990 à lire les chèques bancaires et les codes postaux.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_079",
+      "question": "Quel inventeur québécois, né à Valcourt, est à l'origine de l'autoneige, ancêtre de la motoneige ?",
+      "answers": [
+        {
+          "text": "Alexander Graham Bell",
+          "correct": false
+        },
+        {
+          "text": "Nikola Tesla",
+          "correct": false
+        },
+        {
+          "text": "Joseph-Armand Bombardier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il avait conçu l'autoneige pour sortir les villages enneigés de leur isolement ; son entreprise est devenue célèbre pour les motoneiges Ski-Doo.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_080",
+      "question": "Pourquoi transporte-t-on l'électricité sur de longues distances à très haute tension ?",
+      "answers": [
+        {
+          "text": "Pour réduire les pertes de chaleur dans les câbles",
+          "correct": true
+        },
+        {
+          "text": "Pour que le courant arrive plus vite",
+          "correct": false
+        },
+        {
+          "text": "Pour éviter les orages",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au Québec, la ligne Manicouagan-Montréal fut en 1965 la première au monde à fonctionner à 735 000 volts.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_081",
+      "question": "Quel instrument, inventé par un facteur belge de Dinant et breveté à Paris en 1846, est devenu un emblème du jazz ?",
+      "answers": [
+        {
+          "text": "Le tuba",
+          "correct": false
+        },
+        {
+          "text": "Le saxophone",
+          "correct": true
+        },
+        {
+          "text": "La clarinette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le facteur d'instruments voulait un cuivre aussi agile qu'un bois : l'embouchure ressemble à celle d'une clarinette.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_082",
+      "question": "Quel chimiste né à Gand a mis au point en 1907 la bakélite, première matière plastique entièrement synthétique ?",
+      "answers": [
+        {
+          "text": "Leo Baekeland",
+          "correct": true
+        },
+        {
+          "text": "Wallace Carothers",
+          "correct": false
+        },
+        {
+          "text": "Ernest Solvay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Isolante et résistante à la chaleur, la bakélite a servi pour les téléphones, les prises et les postes de radio.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_083",
+      "question": "Qui a inspiré à l'ingénieur suisse Georges de Mestral l'invention du Velcro ?",
+      "answers": [
+        {
+          "text": "Les pattes d'un lézard",
+          "correct": false
+        },
+        {
+          "text": "Des fruits de bardane accrochés au pelage de son chien",
+          "correct": true
+        },
+        {
+          "text": "Les aiguilles d'un pin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Après une promenade, il a observé les crochets des fruits au microscope ; il a breveté le Velcro en 1955.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_084",
+      "question": "Quel physicien suisse a atteint la stratosphère en ballon en 1931 puis conçu un bathyscaphe ?",
+      "answers": [
+        {
+          "text": "Jacques Cousteau",
+          "correct": false
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": false
+        },
+        {
+          "text": "Auguste Piccard",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il s'élevait dans une cabine sphérique étanche, pour éviter le manque d'air en altitude.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_085",
+      "question": "Quelle source d'énergie exploite l'usine de la Rance, mise en service en Bretagne en 1966 ?",
+      "answers": [
+        {
+          "text": "Les marées",
+          "correct": true
+        },
+        {
+          "text": "Le vent",
+          "correct": false
+        },
+        {
+          "text": "Le soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'usine produit de l'électricité à la montée comme à la descente de l'eau, grâce à des turbines réversibles ; ce fut la première usine marémotrice du monde.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_086",
+      "question": "En quelle année le tunnel sous la Manche a-t-il été inauguré ?",
+      "answers": [
+        {
+          "text": "En 1984",
+          "correct": false
+        },
+        {
+          "text": "En 1994",
+          "correct": true
+        },
+        {
+          "text": "En 2004",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sur ses 50 kilomètres, environ 38 passent sous la mer ; il relie Coquelles, près de Calais, à Folkestone.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_087",
+      "question": "Qui a inventé le World Wide Web à la fin des années 1980 ?",
+      "answers": [
+        {
+          "text": "Vint Cerf",
+          "correct": false
+        },
+        {
+          "text": "Tim Berners-Lee",
+          "correct": true
+        },
+        {
+          "text": "Bill Gates",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a aussi écrit le premier navigateur ; Vint Cerf et Bob Kahn, eux, ont conçu les protocoles TCP/IP sur lesquels Internet repose.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_088",
+      "question": "Quelle est la différence entre Internet et le Web ?",
+      "answers": [
+        {
+          "text": "Ce sont deux mots pour la même chose",
+          "correct": false
+        },
+        {
+          "text": "Internet est le réseau de machines ; le Web est un service qui y circule",
+          "correct": true
+        },
+        {
+          "text": "Le Web est le réseau physique, Internet un navigateur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le courriel, la messagerie instantanée et les jeux en ligne utilisent Internet sans passer par le Web.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_089",
+      "question": "Comment les données voyagent-elles sur Internet ?",
+      "answers": [
+        {
+          "text": "Découpées en paquets qui peuvent suivre des routes différentes",
+          "correct": true
+        },
+        {
+          "text": "Par ondes radio uniquement",
+          "correct": false
+        },
+        {
+          "text": "En un seul bloc, sur une ligne réservée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À l'arrivée, les paquets sont remis dans l'ordre ; si l'un manque, il est redemandé.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_090",
+      "question": "Quel message a-t-on tenté d'envoyer lors de la première connexion sur ARPANET, en 1969 ?",
+      "answers": [
+        {
+          "text": "« Hello, Stanford »",
+          "correct": false
+        },
+        {
+          "text": "« LOGIN », mais la liaison est tombée après « LO »",
+          "correct": true
+        },
+        {
+          "text": "« Bonjour le monde »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La connexion reliait l'université de Californie à Los Angeles à l'institut de recherche de Stanford ; elle a fonctionné peu après.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_091",
+      "question": "À quoi sert le DNS, système des noms de domaine ?",
+      "answers": [
+        {
+          "text": "À bloquer les virus",
+          "correct": false
+        },
+        {
+          "text": "À chiffrer les mots de passe",
+          "correct": false
+        },
+        {
+          "text": "À traduire un nom de site en adresse numérique",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sans lui, il faudrait retenir une suite de chiffres pour chaque site ; on l'appelle parfois l'annuaire d'Internet.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_092",
+      "question": "D'où vient le suffixe « .ch » des adresses suisses ?",
+      "answers": [
+        {
+          "text": "De « Confoederatio Helvetica », le nom latin de la Suisse",
+          "correct": true
+        },
+        {
+          "text": "De « Chambre helvétique »",
+          "correct": false
+        },
+        {
+          "text": "De « Champagne », sa région du Nord",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le latin évite de choisir parmi les langues nationales, comme sur les pièces de monnaie suisses.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_093",
+      "question": "De quel roi danois le nom de la technologie Bluetooth est-il inspiré ?",
+      "answers": [
+        {
+          "text": "Christian le Grand",
+          "correct": false
+        },
+        {
+          "text": "Harald à la dent bleue",
+          "correct": true
+        },
+        {
+          "text": "Frédéric le Bleu",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le logo est composé de deux runes, correspondant aux initiales du roi, H et B.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_094",
+      "question": "Que signifiait à l'origine le sigle GSM ?",
+      "answers": [
+        {
+          "text": "Groupe spécial mobile",
+          "correct": true
+        },
+        {
+          "text": "Grand système mobile",
+          "correct": false
+        },
+        {
+          "text": "Gestion des signaux modulés",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le sigle est celui d'un comité européen créé en 1982 ; il a été réinterprété ensuite en anglais.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_095",
+      "question": "À qui Martin Cooper, de chez Motorola, a-t-il téléphoné en 1973 lors du premier appel depuis un téléphone portable ?",
+      "answers": [
+        {
+          "text": "À un concurrent des laboratoires Bell",
+          "correct": true
+        },
+        {
+          "text": "À sa mère",
+          "correct": false
+        },
+        {
+          "text": "Au maire de New York",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a appelé son rival Joel Engel depuis une rue de New York pour lui annoncer qu'il appelait depuis un vrai téléphone sans fil.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_096",
+      "question": "Quel message contenait le tout premier SMS, envoyé en 1992 ?",
+      "answers": [
+        {
+          "text": "« Merry Christmas »",
+          "correct": true
+        },
+        {
+          "text": "« Test »",
+          "correct": false
+        },
+        {
+          "text": "« Hello »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été envoyé depuis un ordinateur vers un téléphone ; à l'époque, personne ne pouvait encore répondre depuis un portable.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_097",
+      "question": "Quelle entreprise a mis au point en 1975 le premier appareil photo numérique, qui enregistrait sur cassette ?",
+      "answers": [
+        {
+          "text": "Sony",
+          "correct": false
+        },
+        {
+          "text": "Kodak",
+          "correct": true
+        },
+        {
+          "text": "Canon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il pesait environ quatre kilos, prenait des images de 0,01 mégapixel et mettait plus de vingt secondes à enregistrer une photo.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_098",
+      "question": "Quel ingénieur a présenté en 1968 la première souris d'ordinateur, dont le boîtier était en bois ?",
+      "answers": [
+        {
+          "text": "Douglas Engelbart",
+          "correct": true
+        },
+        {
+          "text": "Steve Jobs",
+          "correct": false
+        },
+        {
+          "text": "Alan Turing",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a présentée lors d'une démonstration qu'on appelle aujourd'hui « la mère de toutes les démos ».",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_099",
+      "question": "En quelle année Apple a-t-il présenté le Macintosh, premier ordinateur grand public à interface graphique et souris ?",
+      "answers": [
+        {
+          "text": "En 1977",
+          "correct": false
+        },
+        {
+          "text": "En 1991",
+          "correct": false
+        },
+        {
+          "text": "En 1984",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La publicité du Super Bowl de 1984, réalisée par Ridley Scott, est restée célèbre.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_100",
+      "question": "Qui est considérée comme l'auteure du premier programme informatique, publié en 1843 ?",
+      "answers": [
+        {
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "text": "Grace Hopper",
+          "correct": false
+        },
+        {
+          "text": "Marie Curie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a décrit la façon de calculer des nombres de Bernoulli sur la machine analytique de Babbage, qui n'a jamais été achevée.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_101",
+      "question": "Comment Alan Turing appelait-il en 1950 le test pour juger si une machine peut penser ?",
+      "answers": [
+        {
+          "text": "Le jeu de l'imitation",
+          "correct": true
+        },
+        {
+          "text": "Le problème de l'arrêt",
+          "correct": false
+        },
+        {
+          "text": "Le jeu de la preuve",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un juge dialogue par écrit avec un humain et une machine ; s'il ne peut les distinguer, la machine a réussi le test.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_102",
+      "question": "Quel ingénieur et mathématicien a fondé en 1948 la théorie de l'information ?",
+      "answers": [
+        {
+          "text": "Claude Shannon",
+          "correct": true
+        },
+        {
+          "text": "John von Neumann",
+          "correct": false
+        },
+        {
+          "text": "Gordon Moore",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est dans son article que le mot « bit » est devenu courant pour désigner une unité d'information.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_103",
+      "question": "Qui a proposé en 1970 le modèle relationnel pour les bases de données ?",
+      "answers": [
+        {
+          "text": "Linus Torvalds",
+          "correct": false
+        },
+        {
+          "text": "Edgar Codd",
+          "correct": true
+        },
+        {
+          "text": "Larry Ellison",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce modèle a donné naissance au langage SQL, que presque tous les sites web utilisent encore.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_104",
+      "question": "De quel savant du IXe siècle vient le mot « algorithme » ?",
+      "answers": [
+        {
+          "text": "Archimède",
+          "correct": false
+        },
+        {
+          "text": "Al-Khwârizmî",
+          "correct": true
+        },
+        {
+          "text": "Euclide",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom, latinisé au Moyen Âge, a donné « algorithme » ; le mot « algèbre » vient du titre de l'un de ses ouvrages.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_105",
+      "question": "Que découvre l'équipe de Grace Hopper dans un relais de l'ordinateur Harvard Mark II en 1947 ?",
+      "answers": [
+        {
+          "text": "Une mite coincée entre les contacts",
+          "correct": true
+        },
+        {
+          "text": "Un court-circuit dû à de l'eau",
+          "correct": false
+        },
+        {
+          "text": "Un fil sectionné",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'a collée dans le cahier de bord avec la mention qu'il s'agissait du premier vrai cas de bogue ; le mot était déjà utilisé avant.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_106",
+      "question": "Quel champion d'échecs a été battu en 1997 par l'ordinateur Deep Blue d'IBM ?",
+      "answers": [
+        {
+          "text": "Bobby Fischer",
+          "correct": false
+        },
+        {
+          "text": "Garry Kasparov",
+          "correct": true
+        },
+        {
+          "text": "Anatoli Karpov",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Kasparov avait battu la machine l'année précédente ; il a perdu la revanche de 1997 sur le score de 3,5 à 2,5.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_107",
+      "question": "Quelle invention de 1947, aux laboratoires Bell, a remplacé le tube à vide dans les ordinateurs ?",
+      "answers": [
+        {
+          "text": "La diode",
+          "correct": false
+        },
+        {
+          "text": "Le transistor",
+          "correct": true
+        },
+        {
+          "text": "Le circuit imprimé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses inventeurs, John Bardeen, Walter Brattain et William Shockley, ont reçu le prix Nobel de physique en 1956.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_108",
+      "question": "Quelle invention de 1958-1959 a permis de regrouper plusieurs composants électroniques sur une seule puce ?",
+      "answers": [
+        {
+          "text": "Le circuit intégré",
+          "correct": true
+        },
+        {
+          "text": "Le tube cathodique",
+          "correct": false
+        },
+        {
+          "text": "La carte perforée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jack Kilby et Robert Noyce l'ont mise au point séparément, dans deux entreprises différentes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_109",
+      "question": "Que prédit la loi de Moore ?",
+      "answers": [
+        {
+          "text": "La vitesse d'Internet double chaque année",
+          "correct": false
+        },
+        {
+          "text": "Le prix des ordinateurs est divisé par deux chaque mois",
+          "correct": false
+        },
+        {
+          "text": "Le nombre de transistors par puce double environ tous les deux ans",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gordon Moore, cofondateur d'Intel, l'a formulée en 1965 puis corrigée en 1975 ; elle guide encore la miniaturisation des puces.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_110",
+      "question": "Quelle entreprise a lancé en 1956 le premier disque dur commercial ?",
+      "answers": [
+        {
+          "text": "Seagate",
+          "correct": false
+        },
+        {
+          "text": "Western Digital",
+          "correct": false
+        },
+        {
+          "text": "IBM",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le RAMAC était une armoire plus grande qu'un réfrigérateur, qu'on louait aux entreprises.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_111",
+      "question": "Quel avantage technique un SSD a-t-il sur un disque dur classique ?",
+      "answers": [
+        {
+          "text": "Il consomme toujours plus",
+          "correct": false
+        },
+        {
+          "text": "Il n'a aucune pièce mécanique en mouvement",
+          "correct": true
+        },
+        {
+          "text": "Il se rembobine plus vite",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sans plateau tournant, il est plus rapide, plus silencieux et supporte mieux les chocs.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_112",
+      "question": "Que devient le contenu de la mémoire vive d'un ordinateur lorsqu'on l'éteint ?",
+      "answers": [
+        {
+          "text": "Il est copié sur le disque",
+          "correct": false
+        },
+        {
+          "text": "Il est effacé",
+          "correct": true
+        },
+        {
+          "text": "Il est conservé",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est pour cela qu'il faut enregistrer son travail : seul un support de stockage garde les données hors tension.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_113",
+      "question": "Combien de valeurs différentes peut coder un octet ?",
+      "answers": [
+        {
+          "text": "1 024",
+          "correct": false
+        },
+        {
+          "text": "128",
+          "correct": false
+        },
+        {
+          "text": "256",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un octet, c'est huit bits : huit fois 0 ou 1, soit deux puissance huit.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_114",
+      "question": "Quelles sont les trois couleurs primaires utilisées par un écran pour afficher toutes les teintes ?",
+      "answers": [
+        {
+          "text": "Le rouge, le jaune et le bleu",
+          "correct": false
+        },
+        {
+          "text": "Le rouge, le vert et le bleu",
+          "correct": true
+        },
+        {
+          "text": "Le cyan, le magenta et le jaune",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les imprimantes, elles, combinent cyan, magenta, jaune et noir.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_115",
+      "question": "Quelle couleur de diode électroluminescente manquait pour fabriquer de la lumière blanche, et a valu le prix Nobel de physique 2014 à ses inventeurs ?",
+      "answers": [
+        {
+          "text": "La verte",
+          "correct": false
+        },
+        {
+          "text": "La rouge",
+          "correct": false
+        },
+        {
+          "text": "La bleue",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rouge et le vert existaient bien avant ; le bleu a demandé des décennies de recherche, notamment au Japon.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_116",
+      "question": "Qui a fait fonctionner le premier laser, en 1960 ?",
+      "answers": [
+        {
+          "text": "Charles Townes",
+          "correct": false
+        },
+        {
+          "text": "Theodore Maiman",
+          "correct": true
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il utilisait un cristal de rubis éclairé par un flash ; Einstein avait décrit le principe en 1917.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_117",
+      "question": "Quel phénomène physique guide la lumière à l'intérieur d'une fibre optique ?",
+      "answers": [
+        {
+          "text": "La chaleur du câble",
+          "correct": false
+        },
+        {
+          "text": "La réflexion totale à l'intérieur du verre",
+          "correct": true
+        },
+        {
+          "text": "Le magnétisme",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le faisceau rebondit sans cesse contre les parois, ce qui lui permet de suivre les courbes du câble.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_118",
+      "question": "Par quel moyen passe l'essentiel du trafic Internet entre les continents ?",
+      "answers": [
+        {
+          "text": "Par des satellites",
+          "correct": false
+        },
+        {
+          "text": "Par des câbles sous-marins en fibre optique",
+          "correct": true
+        },
+        {
+          "text": "Par des ondes radio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces câbles reposent au fond des océans ; les satellites ne servent qu'à une petite partie du trafic.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_119",
+      "question": "Combien de satellites faut-il au minimum à un récepteur GPS pour calculer sa position en trois dimensions ?",
+      "answers": [
+        {
+          "text": "Dix",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois suffisent pour la position, le quatrième corrige l'heure de l'horloge du récepteur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_120",
+      "question": "Que se passerait-il si l'on ne corrigeait pas les effets de la relativité dans les horloges des satellites GPS ?",
+      "answers": [
+        {
+          "text": "Rien, ces effets sont trop petits",
+          "correct": false
+        },
+        {
+          "text": "Les satellites tomberaient en quelques heures",
+          "correct": false
+        },
+        {
+          "text": "Les positions dériveraient de plusieurs kilomètres par jour",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les horloges des satellites avancent d'environ 38 microsecondes par jour par rapport à celles du sol ; l'erreur s'accumulerait vite.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_121",
+      "question": "À quelle altitude se trouve environ un satellite géostationnaire ?",
+      "answers": [
+        {
+          "text": "À environ 36 000 km",
+          "correct": true
+        },
+        {
+          "text": "À environ 360 000 km",
+          "correct": false
+        },
+        {
+          "text": "À environ 3 600 km",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À cette distance, il tourne en un jour, juste comme la Terre, et reste donc au-dessus du même point de l'équateur.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_122",
+      "question": "Quel pays a lancé le premier satellite artificiel, Spoutnik 1, en 1957 ?",
+      "answers": [
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        },
+        {
+          "text": "L'Union soviétique",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il émettait un simple bip radio ; les États-Unis ont répondu quelques mois plus tard avec Explorer 1.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_123",
+      "question": "Qui a été le premier être humain dans l'espace, en 1961 ?",
+      "answers": [
+        {
+          "text": "Neil Armstrong",
+          "correct": false
+        },
+        {
+          "text": "Youri Gagarine",
+          "correct": true
+        },
+        {
+          "text": "Alan Shepard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son vol, à bord de Vostok 1, n'a duré qu'une heure et 48 minutes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_124",
+      "question": "Quelle lettre en morse Guglielmo Marconi a-t-il captée à Terre-Neuve en 1901, signal envoyé depuis la Cornouailles ?",
+      "answers": [
+        {
+          "text": "S, trois points",
+          "correct": true
+        },
+        {
+          "text": "A, un point et un trait",
+          "correct": false
+        },
+        {
+          "text": "O, trois traits",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Beaucoup de scientifiques doutaient alors que les ondes radio puissent suivre la courbure de la Terre.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_125",
+      "question": "Pourquoi la lettre E est-elle représentée par un seul point en morse ?",
+      "answers": [
+        {
+          "text": "Parce que c'est la plus facile à prononcer",
+          "correct": false
+        },
+        {
+          "text": "Parce que c'est la première lettre de l'alphabet",
+          "correct": false
+        },
+        {
+          "text": "Parce que c'est la lettre la plus fréquente en anglais",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les lettres rares reçoivent des codes plus longs : c'est déjà une idée de compression.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_126",
+      "question": "Que signifie le signal de détresse SOS ?",
+      "answers": [
+        {
+          "text": "Save Our Souls",
+          "correct": false
+        },
+        {
+          "text": "Rien de précis : c'est juste un signal facile à reconnaître",
+          "correct": true
+        },
+        {
+          "text": "Sauvez nos âmes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois points, trois traits, trois points : la suite a été choisie en 1906 pour sa clarté, pas pour des initiales.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_127",
+      "question": "De quelle expression française vient l'appel de détresse « Mayday » ?",
+      "answers": [
+        {
+          "text": "De « mai-jour »",
+          "correct": false
+        },
+        {
+          "text": "De « m'aider », comme dans « venez m'aider »",
+          "correct": true
+        },
+        {
+          "text": "De « mes dix amis »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Frederick Mockford, officier radio à l'aéroport de Croydon, l'a proposé en 1923, car la ligne la plus fréquentée reliait Londres à Paris.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_128",
+      "question": "D'où partaient les fissures de fatigue qui ont provoqué la perte de deux avions de ligne De Havilland Comet en 1954 ?",
+      "answers": [
+        {
+          "text": "Des angles des hublots",
+          "correct": true
+        },
+        {
+          "text": "Des moteurs",
+          "correct": false
+        },
+        {
+          "text": "Des ailes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Depuis, les hublots des avions ont des angles arrondis, qui répartissent les contraintes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_129",
+      "question": "De quelle couleur est une boîte noire d'avion ?",
+      "answers": [
+        {
+          "text": "Blanche",
+          "correct": false
+        },
+        {
+          "text": "Noire",
+          "correct": false
+        },
+        {
+          "text": "Orange",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On la peint en orange vif pour la retrouver plus facilement dans les débris.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_130",
+      "question": "Quel problème de navigation le chronomètre de marine de John Harrison a-t-il permis de résoudre ?",
+      "answers": [
+        {
+          "text": "Calculer la latitude en mer",
+          "correct": false
+        },
+        {
+          "text": "Calculer la longitude en mer",
+          "correct": true
+        },
+        {
+          "text": "Prévoir les tempêtes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une horloge fiable à bord donne l'écart avec l'heure du port de départ, et donc la distance parcourue vers l'est ou l'ouest.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_131",
+      "question": "Dans quel pays le papier a-t-il été inventé ?",
+      "answers": [
+        {
+          "text": "En Chine",
+          "correct": true
+        },
+        {
+          "text": "En Égypte",
+          "correct": false
+        },
+        {
+          "text": "En Grèce",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il remplace le papyrus et le parchemin ; son secret a mis plusieurs siècles à gagner l'Europe.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_132",
+      "question": "Quelle amélioration James Watt a-t-il apportée à la machine à vapeur dans les années 1760 et 1770 ?",
+      "answers": [
+        {
+          "text": "Un condenseur séparé du cylindre",
+          "correct": true
+        },
+        {
+          "text": "Une chaudière à pression nulle",
+          "correct": false
+        },
+        {
+          "text": "Un piston en bois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le cylindre ne se refroidit plus à chaque coup de piston, ce qui économise beaucoup de charbon.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_133",
+      "question": "Pourquoi le courant alternatif s'est-il imposé pour les réseaux électriques ?",
+      "answers": [
+        {
+          "text": "Il est moins dangereux que le courant continu",
+          "correct": false
+        },
+        {
+          "text": "Un transformateur permet de changer facilement sa tension",
+          "correct": true
+        },
+        {
+          "text": "Il ne produit pas de chaleur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette « guerre des courants » a opposé Edison, partisan du continu, à Tesla et Westinghouse, qui défendaient l'alternatif.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_134",
+      "question": "Quelle invention Elisha Otis a-t-il démontrée à New York en 1854 en coupant lui-même le câble ?",
+      "answers": [
+        {
+          "text": "La grue à vapeur",
+          "correct": false
+        },
+        {
+          "text": "Le frein de sécurité d'ascenseur",
+          "correct": true
+        },
+        {
+          "text": "Le parachute",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sans lui, les ascenseurs n'auraient pas permis les gratte-ciel, car personne ne s'y serait fié.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_135",
+      "question": "Quel ingénieur de Volvo a conçu en 1959 la ceinture de sécurité à trois points, puis laissé son brevet libre ?",
+      "answers": [
+        {
+          "text": "Nils Bohlin",
+          "correct": true
+        },
+        {
+          "text": "Karl Benz",
+          "correct": false
+        },
+        {
+          "text": "Henry Ford",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Volvo a ouvert le brevet à tous les constructeurs : on estime que le dispositif a sauvé plus d'un million de vies.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_136",
+      "question": "Quel défaut d'une colle a mené à l'invention du Post-it ?",
+      "answers": [
+        {
+          "text": "Elle collait très mal",
+          "correct": true
+        },
+        {
+          "text": "Elle séchait trop vite",
+          "correct": false
+        },
+        {
+          "text": "Elle sentait trop fort",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spencer Silver avait mis au point une colle faible en 1968 ; Art Fry l'a utilisée des années plus tard pour des marque-pages.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_137",
+      "question": "Quelle trouvaille a mis Percy Spencer sur la piste du four à micro-ondes, en 1945 ?",
+      "answers": [
+        {
+          "text": "Une barre chocolatée qui avait fondu dans sa poche",
+          "correct": true
+        },
+        {
+          "text": "Une radio qui chauffait",
+          "correct": false
+        },
+        {
+          "text": "Un téléphone qui sonnait seul",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il travaillait sur des radars à magnétron ; il a ensuite testé les ondes sur du maïs soufflé.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_138",
+      "question": "Pourquoi une plaque à induction ne chauffe-t-elle pas directement une casserole en verre ?",
+      "answers": [
+        {
+          "text": "Elle ne chauffe que l'air",
+          "correct": false
+        },
+        {
+          "text": "Elle crée des courants dans le métal de la casserole, qui la chauffent",
+          "correct": true
+        },
+        {
+          "text": "Le verre est trop épais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La plaque elle-même reste presque froide ; c'est le fond de la casserole qui chauffe.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_139",
+      "question": "Pourquoi un écran tactile capacitif ne réagit-il pas à un gant épais ?",
+      "answers": [
+        {
+          "text": "Il mesure la pression exercée",
+          "correct": false
+        },
+        {
+          "text": "Il sent la chaleur du doigt",
+          "correct": false
+        },
+        {
+          "text": "Il détecte la conductivité électrique du doigt",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les gants tactiles sont dotés de fils conducteurs au bout des doigts.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_140",
+      "question": "Pour quelle industrie le code QR a-t-il été inventé en 1994 par Denso Wave ?",
+      "answers": [
+        {
+          "text": "Pour imprimer les billets de loterie",
+          "correct": false
+        },
+        {
+          "text": "Pour suivre les pièces de voiture dans les usines de Toyota",
+          "correct": true
+        },
+        {
+          "text": "Pour les cartes postales",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "QR signifie « quick response » : il se lit vite, sous n'importe quel angle.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_141",
+      "question": "Quel produit a été le premier à être scanné avec un code-barres en caisse, en 1974 ?",
+      "answers": [
+        {
+          "text": "Une boîte de conserve",
+          "correct": false
+        },
+        {
+          "text": "Un paquet de chewing-gum",
+          "correct": true
+        },
+        {
+          "text": "Un litre de lait",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cela s'est passé dans un supermarché de l'Ohio ; le paquet est aujourd'hui exposé dans un musée américain.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_142",
+      "question": "Quelle propriété le format de papier A4 a-t-il ?",
+      "answers": [
+        {
+          "text": "Il est parfaitement carré",
+          "correct": false
+        },
+        {
+          "text": "Plié en deux, il donne un A5 de mêmes proportions",
+          "correct": true
+        },
+        {
+          "text": "Il mesure exactement 20 sur 30 centimètres",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rapport entre la longueur et la largeur est la racine de deux, ce qui permet de passer d'un format à l'autre sans changer la forme.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_143",
+      "question": "Quel groupe d'humoristes a inspiré le nom du langage de programmation Python ?",
+      "answers": [
+        {
+          "text": "Les Monty Python",
+          "correct": true
+        },
+        {
+          "text": "Les Marx Brothers",
+          "correct": false
+        },
+        {
+          "text": "Les Chevaliers du Fiel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son créateur, Guido van Rossum, lisait les scénarios de leur série pendant qu'il en écrivait les premières lignes.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_144",
+      "question": "Quel lien technique y a-t-il entre les langages Java et JavaScript ?",
+      "answers": [
+        {
+          "text": "Java est écrit en JavaScript",
+          "correct": false
+        },
+        {
+          "text": "Presque aucun : le nom est un choix commercial",
+          "correct": true
+        },
+        {
+          "text": "JavaScript est une version allégée de Java",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le langage a été créé en 1995 chez Netscape sous un autre nom ; « Java » était alors à la mode.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_145",
+      "question": "En combien de temps Brendan Eich a-t-il réalisé la première version de JavaScript, en 1995 ?",
+      "answers": [
+        {
+          "text": "En environ dix jours",
+          "correct": true
+        },
+        {
+          "text": "En environ deux ans",
+          "correct": false
+        },
+        {
+          "text": "En environ dix mois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cette version a posé des bases que le langage conserve encore aujourd'hui.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_146",
+      "question": "Quel langage a servi à réécrire le système Unix au début des années 1970 ?",
+      "answers": [
+        {
+          "text": "Le langage C",
+          "correct": true
+        },
+        {
+          "text": "Le Pascal",
+          "correct": false
+        },
+        {
+          "text": "Le Fortran",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Avec ce choix, Unix est devenu portable : on pouvait le faire fonctionner sur d'autres machines en recompilant le code.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_147",
+      "question": "Quelle entreprise a sorti en 1972 le jeu Pong, premier succès commercial du jeu vidéo ?",
+      "answers": [
+        {
+          "text": "Sega",
+          "correct": false
+        },
+        {
+          "text": "Nintendo",
+          "correct": false
+        },
+        {
+          "text": "Atari",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pong a d'abord été installé dans un bar de Californie, où la machine est tombée en panne parce que la caisse débordait de pièces.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_148",
+      "question": "Quelle conférence de 1956 est considérée comme l'acte de naissance de l'intelligence artificielle ?",
+      "answers": [
+        {
+          "text": "L'atelier de Dartmouth",
+          "correct": true
+        },
+        {
+          "text": "Le colloque de Cambridge",
+          "correct": false
+        },
+        {
+          "text": "Le congrès de Princeton",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est John McCarthy qui y a proposé l'expression « intelligence artificielle ».",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_149",
+      "question": "De quelle langue vient le mot « robot » ?",
+      "answers": [
+        {
+          "text": "Du tchèque",
+          "correct": true
+        },
+        {
+          "text": "De l'anglais",
+          "correct": false
+        },
+        {
+          "text": "Du japonais",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vient de « robota », le travail forcé ; il est apparu dans la pièce « R.U.R. » de Karel Čapek, en 1920.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_150",
+      "question": "Quel médecin français a inventé le stéthoscope en 1816 ?",
+      "answers": [
+        {
+          "text": "Claude Bernard",
+          "correct": false
+        },
+        {
+          "text": "Louis Pasteur",
+          "correct": false
+        },
+        {
+          "text": "René Laennec",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a roulé une feuille de papier en cylindre pour écouter le cœur d'une patiente sans coller l'oreille contre sa poitrine.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_151",
+      "question": "Quel physicien français a mis au point pendant la Première Guerre mondiale un procédé de détection sous-marine par ultrasons ?",
+      "answers": [
+        {
+          "text": "Jean Perrin",
+          "correct": false
+        },
+        {
+          "text": "Pierre Curie",
+          "correct": false
+        },
+        {
+          "text": "Paul Langevin",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce procédé est l'ancêtre du sonar utilisé sur les navires et les sous-marins.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_152",
+      "question": "Pourquoi les rayons X portent-ils cette lettre ?",
+      "answers": [
+        {
+          "text": "Ils ont été découverts en dixième position",
+          "correct": false
+        },
+        {
+          "text": "Leur nature était encore inconnue quand Röntgen les a découverts",
+          "correct": true
+        },
+        {
+          "text": "X est l'initiale de leur découvreur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Röntgen les a découverts en 1895 ; il a fait la première radiographie sur la main de sa femme.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_153",
+      "question": "Quel problème redoutait-on lors du passage à l'an 2000 pour les ordinateurs ?",
+      "answers": [
+        {
+          "text": "Les années stockées sur deux chiffres, 00 pouvant passer pour 1900",
+          "correct": true
+        },
+        {
+          "text": "Une panne des satellites de télévision",
+          "correct": false
+        },
+        {
+          "text": "Un manque de courant dans le monde entier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Des programmes anciens ont dû être corrigés ; le passage à l'an 2000 s'est finalement déroulé presque sans incident.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_154",
+      "question": "Quel inventeur d'origine écossaise a déposé en 1876 le brevet du téléphone ?",
+      "answers": [
+        {
+          "text": "Guglielmo Marconi",
+          "correct": false
+        },
+        {
+          "text": "Alexander Graham Bell",
+          "correct": true
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa première phrase au téléphone aurait été : « Monsieur Watson, venez ici, je veux vous voir. »",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_155",
+      "question": "Quelle unité mesurant l'intensité du courant électrique porte le nom d'un savant français ?",
+      "answers": [
+        {
+          "text": "Le watt",
+          "correct": false
+        },
+        {
+          "text": "L'ampère",
+          "correct": true
+        },
+        {
+          "text": "Le volt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "André-Marie Ampère a fondé l'électrodynamique dans les années 1820 ; le volt rend hommage à l'Italien Volta et le watt à l'Écossais James Watt.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_156",
+      "question": "Combien de caractères un message sur Twitter, appelé tweet, pouvait-il contenir à l'origine ?",
+      "type": "estimate",
+      "answer": 140,
+      "min": 10,
+      "max": 500,
+      "unit": "caractères",
+      "difficulty": "easy",
+      "fun_fact": "140, parce qu'un SMS en comptait 160 et qu'on gardait 20 caractères pour le nom de l'expéditeur : un format hérité des années d'avant les smartphones.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_157",
+      "question": "Combien pesait le premier téléphone portable commercial, le Motorola DynaTAC 8000X de 1983 ?",
+      "type": "estimate",
+      "answer": 790,
+      "min": 100,
+      "max": 3000,
+      "unit": "grammes",
+      "difficulty": "medium",
+      "fun_fact": "790 grammes pour 30 minutes de conversation, et dix heures de charge pour les obtenir. Il coûtait 3 995 dollars.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_158",
+      "question": "Combien de transistors comptait l'Intel 4004, premier microprocesseur, en 1971 ?",
+      "type": "estimate",
+      "answer": 2300,
+      "min": 100,
+      "max": 100000,
+      "unit": "transistors",
+      "difficulty": "hard",
+      "fun_fact": "2 300. La puce d'un téléphone actuel en compte plus de dix milliards : un facteur de plus de quatre millions en une cinquantaine d'années.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_159",
+      "question": "De combien de mémoire vive disposait l'ordinateur de bord qui a guidé Apollo 11 vers la Lune ?",
+      "type": "estimate",
+      "answer": 4,
+      "min": 1,
+      "max": 1000,
+      "unit": "kilooctets",
+      "difficulty": "hard",
+      "fun_fact": "4 Ko de mémoire vive et 72 Ko de programme câblé, tissé à la main autour de petits noyaux magnétiques. Une carte de vœux musicale calcule davantage aujourd'hui.",
+      "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_160",
+      "question": "Sur combien de bits est codée une adresse IPv4 ?",
+      "type": "estimate",
+      "answer": 32,
+      "min": 4,
+      "max": 256,
+      "unit": "bits",
+      "difficulty": "medium",
+      "fun_fact": "32 bits donnent un peu moins de 4,3 milliards d'adresses : une quantité inimaginable en 1981, officiellement épuisée depuis 2011. IPv6 en utilise 128.",
+      "category": "Technologie"
+    }
+  ]
+}
