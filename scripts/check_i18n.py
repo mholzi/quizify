@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Text check for Quizify's three UI languages (#1177).
+"""Text check for Quizify's four UI languages (#1177).
 
-Reads ``www/i18n/{de,en,es}.json``, the terminology in ``www/i18n/glossary.json``,
+Reads ``www/i18n/{de,en,es,fr}.json``, the terminology in ``www/i18n/glossary.json``,
 the host card's label map (``www/cards/quizify-host-card.js``) and the spoken
 phrases in ``game/tts_phrases.py``, and reports what the microcopy rules say is
 wrong:
@@ -39,7 +39,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-LANGS = ("de", "en", "es")
+LANGS = ("de", "en", "es", "fr")
 CATEGORIES = (
     "missing",
     "placeholder",

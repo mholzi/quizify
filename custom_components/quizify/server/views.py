@@ -507,10 +507,11 @@ _LANGUAGE_META = {
     "de": ("🇩🇪", "Deutsch"),
     "en": ("🇬🇧", "English"),
     "es": ("🇪🇸", "Español"),
+    "fr": ("🇫🇷", "Français"),
 }
 # Deterministic ordering for the language chips. Known languages first in this
 # order; any unknown language code is appended afterwards, alphabetically.
-_LANGUAGE_ORDER = ["de", "en", "es"]
+_LANGUAGE_ORDER = ["de", "en", "es", "fr"]
 # A bundle file is named for its language: "de", or a region form like "pt-br".
 _LANG_CODE_RE = re.compile(r"[a-z]{2}(?:-[a-z]{2})?")
 
@@ -518,7 +519,12 @@ _LANG_CODE_RE = re.compile(r"[a-z]{2}(?:-[a-z]{2})?")
 # "150 questions" / "150 preguntas"). The count itself is data-driven; only
 # the trailing noun is language-specific. Unknown languages fall back to the
 # English unit.
-_COUNT_UNITS = {"de": "Fragen", "en": "questions", "es": "preguntas"}
+_COUNT_UNITS = {
+    "de": "Fragen",
+    "en": "questions",
+    "es": "preguntas",
+    "fr": "questions",
+}
 
 
 def _language_chip_meta(lang: str) -> tuple[str, str]:
@@ -704,7 +710,7 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
 
 
 def _resolve_default_lang(ha_language: str | None) -> str:
-    """Normalise HA's configured language to the in-game UI set (de/en/es).
+    """Normalise HA's configured language to the in-game UI set (de/en/es/fr).
 
     Mirrors the client-side ``normalize()`` in admin.js so the server-rendered
     active chip matches the language the page will resolve to. Empty/unknown →
@@ -715,6 +721,8 @@ def _resolve_default_lang(ha_language: str | None) -> str:
         return "de"
     if code.startswith("es"):
         return "es"
+    if code.startswith("fr"):
+        return "fr"
     return "en"
 
 
@@ -870,6 +878,12 @@ async def featured_pack_view(request: web.Request) -> web.Response:
             "most-difficult": "El reto más difícil",
             "default": "Para toda la familia",
             "seasonal": season_label or "De temporada",
+        },
+        "fr": {
+            "most-played": "Populaire cette semaine",
+            "most-difficult": "Le défi le plus corsé",
+            "default": "Pour toute la famille",
+            "seasonal": season_label or "De saison",
         },
     }
     unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])

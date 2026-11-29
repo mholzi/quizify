@@ -214,7 +214,7 @@ window.QuizifyI18n = (function() {
         return t('errors.' + code) || t('errors.UNKNOWN');
     }
 
-    var SUPPORTED_LANGUAGES = ['en', 'de', 'es'];
+    var SUPPORTED_LANGUAGES = ['en', 'de', 'es', 'fr'];
 
     async function setLanguage(langCode) {
         if (SUPPORTED_LANGUAGES.indexOf(langCode) === -1) {
@@ -337,6 +337,7 @@ window.QuizifyI18n = (function() {
         var langLower = browserLang.toLowerCase();
         if (langLower.startsWith('de')) return 'de';
         if (langLower.startsWith('es')) return 'es';
+        if (langLower.startsWith('fr')) return 'fr';
         return 'en';
     }
 
@@ -354,6 +355,7 @@ window.QuizifyI18n = (function() {
                 var hl = haLang.toLowerCase();
                 if (hl.indexOf('de') === 0) return 'de';
                 if (hl.indexOf('es') === 0) return 'es';
+                if (hl.indexOf('fr') === 0) return 'fr';
                 return 'en';
             }
         } catch (_e) { /* ignore */ }

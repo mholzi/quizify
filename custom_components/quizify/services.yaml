@@ -65,7 +65,7 @@ start_game:
       name: Language
       description: >-
         Language code for the questions and the player screens, e.g. "de",
-        "en" or "es".
+        "en", "es" or "fr".
       required: false
       example: de
       selector:
