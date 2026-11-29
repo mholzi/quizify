@@ -42,7 +42,7 @@ from custom_components.quizify.game.seasons import (
 REPO = Path(__file__).resolve().parent.parent
 QUESTIONS = REPO / "custom_components" / "quizify" / "questions"
 
-CHRISTMAS = ("weihnachten-de", "christmas-en", "navidad-es")
+CHRISTMAS = ("weihnachten-de", "christmas-en", "navidad-es", "noel-fr")
 NEW_YEAR = ("silvester-de", "new-years-eve-en", "nochevieja-es")
 HOLIDAY_PACKS = CHRISTMAS + NEW_YEAR
 
@@ -73,7 +73,7 @@ def test_every_holiday_pack_declares_a_window_that_parses(slug: str) -> None:
 @pytest.mark.parametrize(
     "group", list(EXPECTED_WINDOWS), ids=["christmas", "new-year"]
 )
-def test_all_three_languages_share_one_window(group: tuple[str, ...]) -> None:
+def test_every_language_shares_one_window(group: tuple[str, ...]) -> None:
     """The badge has to appear on the same day in every language."""
     start, end = EXPECTED_WINDOWS[group]
     for slug in group:
