@@ -1,0 +1,3323 @@
+{
+  "name": "Musique",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "music",
+  "questions": [
+    {
+      "id": "mus_fr_001",
+      "question": "Quelle soprano d'origine grecque, née à New York, est surnommée « la Divina » ?",
+      "answers": [
+        {
+          "text": "Montserrat Caballé",
+          "correct": false
+        },
+        {
+          "text": "Maria Callas",
+          "correct": true
+        },
+        {
+          "text": "Renata Tebaldi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a marqué l'histoire du chant lyrique, notamment à la Scala de Milan.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_002",
+      "question": "Quel chef d'orchestre suisse a fondé l'Orchestre de la Suisse romande, à Genève, en 1918 ?",
+      "answers": [
+        {
+          "text": "Charles Munch",
+          "correct": false
+        },
+        {
+          "text": "Paul Sacher",
+          "correct": false
+        },
+        {
+          "text": "Ernest Ansermet",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a dirigé la création de plusieurs œuvres de Stravinsky.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_003",
+      "question": "Que signifie le terme italien « allegro » en tête d'une partition ?",
+      "answers": [
+        {
+          "text": "Vif, rapide",
+          "correct": true
+        },
+        {
+          "text": "Lent et solennel",
+          "correct": false
+        },
+        {
+          "text": "Doux et calme",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot signifie à l'origine « joyeux » ; le sens est devenu plus rapide.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_004",
+      "question": "Quel est le vrai nom de Johnny Hallyday ?",
+      "answers": [
+        {
+          "text": "Jean-Claude Smets",
+          "correct": false
+        },
+        {
+          "text": "Jean-Philippe Smet",
+          "correct": true
+        },
+        {
+          "text": "Jean-Marc Hallier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a pris le nom de Hallyday d'après Lee Halliday, l'Américain marié à sa cousine.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_005",
+      "question": "Quels deux constructeurs ont mis au point le disque compact au début des années 1980 ?",
+      "answers": [
+        {
+          "text": "Toshiba et Panasonic",
+          "correct": false
+        },
+        {
+          "text": "Sanyo et Sharp",
+          "correct": false
+        },
+        {
+          "text": "Philips et Sony",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier CD commercialisé, en 1982, serait un disque d'ABBA.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_006",
+      "question": "Quel pays représentait France Gall quand elle a gagné l'Eurovision 1965 avec une chanson de Gainsbourg ?",
+      "answers": [
+        {
+          "text": "Le Luxembourg",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Poupée de cire, poupée de son » a gagné à Naples. Gall l'a pourtant longtemps jugée trop enfantine.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_007",
+      "question": "Qui a chanté en 1967 « Comme d'habitude », chanson adaptée ensuite en anglais sous le titre « My Way » ?",
+      "answers": [
+        {
+          "text": "Michel Sardou",
+          "correct": false
+        },
+        {
+          "text": "Claude François",
+          "correct": true
+        },
+        {
+          "text": "Hervé Vilard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Claude François a coécrit la chanson avec Jacques Revaux, sur des paroles de Gilles Thibaut.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_008",
+      "question": "Quel auteur québécois a écrit les paroles de la comédie musicale « Notre-Dame de Paris » en 1998 ?",
+      "answers": [
+        {
+          "text": "Gilles Vigneault",
+          "correct": false
+        },
+        {
+          "text": "Michel Rivard",
+          "correct": false
+        },
+        {
+          "text": "Luc Plamondon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La musique est de Riccardo Cocciante ; le spectacle contient « Belle » et « Le Temps des cathédrales ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_009",
+      "question": "Quel réalisateur américain, exilé en France, était le père du chanteur Joe Dassin ?",
+      "answers": [
+        {
+          "text": "Jules Dassin",
+          "correct": true
+        },
+        {
+          "text": "Orson Welles",
+          "correct": false
+        },
+        {
+          "text": "Billy Wilder",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Joe Dassin a adapté en 1969 « Les Champs-Élysées », reprise d'une chanson britannique intitulée « Waterloo Road ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_010",
+      "question": "Avec quel dramaturge Lully a-t-il créé des comédies-ballets comme « Le Bourgeois gentilhomme » ?",
+      "answers": [
+        {
+          "text": "Racine",
+          "correct": false
+        },
+        {
+          "text": "Molière",
+          "correct": true
+        },
+        {
+          "text": "Corneille",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pièce, créée à Chambord en 1670, mêle théâtre, danse et chant.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_011",
+      "question": "Quelle danse élégante à trois temps était très en vogue à la cour de Louis XIV ?",
+      "answers": [
+        {
+          "text": "La gigue",
+          "correct": false
+        },
+        {
+          "text": "La bourrée",
+          "correct": false
+        },
+        {
+          "text": "Le menuet",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lully en a écrit beaucoup, dansés par le roi lui-même.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_012",
+      "question": "Dans quel quartier de New York est né le hip-hop, au début des années 1970 ?",
+      "answers": [
+        {
+          "text": "Dans le Bronx",
+          "correct": true
+        },
+        {
+          "text": "À Harlem",
+          "correct": false
+        },
+        {
+          "text": "À Brooklyn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le DJ Kool Herc y a donné des fêtes de quartier où il passait les passages instrumentaux des disques en boucle.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_013",
+      "question": "Quel écrivain est mort le même jour qu'Édith Piaf, le 11 octobre 1963 ?",
+      "answers": [
+        {
+          "text": "Albert Camus",
+          "correct": false
+        },
+        {
+          "text": "Jean Cocteau",
+          "correct": true
+        },
+        {
+          "text": "Louis Aragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cocteau, sollicité pour rendre hommage à Piaf, s'est éteint à son tour quelques heures plus tard.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_014",
+      "question": "Quel instrument à soufflet, proche de l'accordéon, domine le tango argentin ?",
+      "answers": [
+        {
+          "text": "La concertina",
+          "correct": false
+        },
+        {
+          "text": "Le piano à bretelles",
+          "correct": false
+        },
+        {
+          "text": "Le bandonéon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est d'origine allemande ; Astor Piazzolla en a fait un instrument de concert.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_015",
+      "question": "Quelle origine avaient les parents de Charles Aznavour, né Aznavourian ?",
+      "answers": [
+        {
+          "text": "Arménienne",
+          "correct": true
+        },
+        {
+          "text": "Grecque",
+          "correct": false
+        },
+        {
+          "text": "Italienne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Né à Paris en 1924, Aznavour a toujours revendiqué cet héritage et s'est beaucoup engagé pour l'Arménie.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_016",
+      "question": "De quel pays est le « plat pays » que Jacques Brel chante en 1962 ?",
+      "answers": [
+        {
+          "text": "Le Luxembourg",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": true
+        },
+        {
+          "text": "La Pologne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Brel est né à Schaerbeek, près de Bruxelles, et la chanson évoque les dunes, la mer du Nord et les cathédrales de Flandre.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_017",
+      "question": "Sur quelle île du Saint-Laurent, près de Québec, Félix Leclerc a-t-il choisi de vivre ?",
+      "answers": [
+        {
+          "text": "L'île d'Anticosti",
+          "correct": false
+        },
+        {
+          "text": "L'île aux Coudres",
+          "correct": false
+        },
+        {
+          "text": "L'île d'Orléans",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pionnier de la chanson québécoise, il y est mort en 1988.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_018",
+      "question": "Quel groupe suédois a remporté l'Eurovision 1974 avec « Waterloo » ?",
+      "answers": [
+        {
+          "text": "ABBA",
+          "correct": true
+        },
+        {
+          "text": "Roxette",
+          "correct": false
+        },
+        {
+          "text": "Europe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le concours se tenait à Brighton, au Royaume-Uni.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_019",
+      "question": "Quelle ville américaine est considérée comme le berceau du jazz ?",
+      "answers": [
+        {
+          "text": "New York",
+          "correct": false
+        },
+        {
+          "text": "La Nouvelle-Orléans",
+          "correct": true
+        },
+        {
+          "text": "Chicago",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ancienne colonie française, elle a longtemps accueilli des musiciens héritiers de rythmes africains et européens.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_020",
+      "question": "Quel petit instrument à quatre cordes est un symbole d'Hawaï ?",
+      "answers": [
+        {
+          "text": "Le banjo",
+          "correct": false
+        },
+        {
+          "text": "La mandoline",
+          "correct": false
+        },
+        {
+          "text": "Le ukulélé",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom signifie en hawaïen « puce qui saute ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_021",
+      "question": "Quelle salle parisienne du boulevard des Capucines, dirigée par Bruno Coquatrix, est devenue un haut lieu de la chanson ?",
+      "answers": [
+        {
+          "text": "L'Olympia",
+          "correct": true
+        },
+        {
+          "text": "Le Bataclan",
+          "correct": false
+        },
+        {
+          "text": "L'Alhambra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Piaf, Brel, les Beatles en 1964 et bien d'autres y ont joué.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_022",
+      "question": "Quel quartier de Paris Aznavour évoque-t-il dans « La Bohème » (1965), au temps de sa jeunesse d'artiste ?",
+      "answers": [
+        {
+          "text": "Montparnasse",
+          "correct": false
+        },
+        {
+          "text": "Montmartre",
+          "correct": true
+        },
+        {
+          "text": "Belleville",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson a des paroles de Jacques Plante et une musique d'Aznavour ; elle raconte la vie de peintre fauché d'un jeune couple.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_023",
+      "question": "Quel grand instrument à vent en bois, long de plusieurs mètres, est un symbole des bergers suisses ?",
+      "answers": [
+        {
+          "text": "La cornemuse",
+          "correct": false
+        },
+        {
+          "text": "La vielle à roue",
+          "correct": false
+        },
+        {
+          "text": "Le cor des Alpes",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est souvent posé sur le sol pour être joué, et sert aussi à appeler le bétail.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_024",
+      "question": "Quel monument parisien, inauguré en 1875 et dessiné par Charles Garnier, abrite l'Opéra de Paris ?",
+      "answers": [
+        {
+          "text": "Le palais Garnier",
+          "correct": true
+        },
+        {
+          "text": "Le palais Bourbon",
+          "correct": false
+        },
+        {
+          "text": "Le Grand Palais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Fantôme de l'Opéra, roman de Gaston Leroux (1910), s'y déroule.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_025",
+      "question": "Quel élève de Mozart a terminé son « Requiem » après sa mort en 1791 ?",
+      "answers": [
+        {
+          "text": "Joseph Haydn",
+          "correct": false
+        },
+        {
+          "text": "Franz Xaver Süssmayr",
+          "correct": true
+        },
+        {
+          "text": "Antonio Salieri",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Mozart n'avait laissé que des esquisses pour une partie de la partition.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_026",
+      "question": "Dans quelle région Maurice Ravel est-il né, d'une mère basque, en 1875 ?",
+      "answers": [
+        {
+          "text": "En Provence",
+          "correct": false
+        },
+        {
+          "text": "En Bretagne",
+          "correct": false
+        },
+        {
+          "text": "Au Pays basque",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né à Ciboure, près de Saint-Jean-de-Luz, et a grandi à Paris.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_027",
+      "question": "Quel instrument indien à cordes pincées, joué par Ravi Shankar, a séduit les Beatles ?",
+      "answers": [
+        {
+          "text": "Le sitar",
+          "correct": true
+        },
+        {
+          "text": "Le luth",
+          "correct": false
+        },
+        {
+          "text": "Le koto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "George Harrison l'a utilisé pour la première fois dans « Norwegian Wood ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_028",
+      "question": "Quel album de Jean-Michel Jarre, sorti en 1976, l'a révélé au monde entier ?",
+      "answers": [
+        {
+          "text": "Équinoxe",
+          "correct": false
+        },
+        {
+          "text": "Oxygène",
+          "correct": true
+        },
+        {
+          "text": "Magnetic Fields",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a réalisé avec des synthétiseurs analogiques, dans un petit studio installé dans sa cuisine.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_029",
+      "question": "Dans quelle ville du Languedoc Georges Brassens est-il né en 1921 ?",
+      "answers": [
+        {
+          "text": "Béziers",
+          "correct": false
+        },
+        {
+          "text": "Perpignan",
+          "correct": false
+        },
+        {
+          "text": "Sète",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y repose, dans le cimetière du Py, et son musée, l'Espace Georges Brassens, se trouve dans la ville.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_030",
+      "question": "De quelle ville proche de Paris viennent Nicolas Godin et Jean-Benoît Dunckel, du duo Air ?",
+      "answers": [
+        {
+          "text": "De Versailles",
+          "correct": true
+        },
+        {
+          "text": "De Saint-Denis",
+          "correct": false
+        },
+        {
+          "text": "De Montreuil",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur album « Moon Safari » (1998) leur a valu une renommée internationale.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_031",
+      "question": "Dans quelle ville bavaroise Wagner a-t-il fait construire un théâtre pour ses opéras, inauguré en 1876 ?",
+      "answers": [
+        {
+          "text": "À Munich",
+          "correct": false
+        },
+        {
+          "text": "À Bayreuth",
+          "correct": true
+        },
+        {
+          "text": "À Nuremberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il y a donné la création intégrale du « Ring », une tétralogie de plus de quinze heures.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_032",
+      "question": "Quel compositeur français a écrit la musique de la comédie musicale « Les Misérables », créée en 1980 ?",
+      "answers": [
+        {
+          "text": "Michel Legrand",
+          "correct": false
+        },
+        {
+          "text": "Michel Berger",
+          "correct": false
+        },
+        {
+          "text": "Claude-Michel Schönberg",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les paroles françaises sont d'Alain Boublil ; le spectacle a connu un immense succès à Londres à partir de 1985.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_033",
+      "question": "Dans quelle ville canadienne est né le pianiste de jazz Oscar Peterson, en 1925 ?",
+      "answers": [
+        {
+          "text": "À Montréal",
+          "correct": true
+        },
+        {
+          "text": "À Toronto",
+          "correct": false
+        },
+        {
+          "text": "À Québec",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a appris le piano enfant dans le quartier de Little Burgundy, à Montréal.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_034",
+      "question": "Quel imprésario russe dirigeait les Ballets russes à Paris et a commandé « L'Oiseau de feu » à Stravinsky ?",
+      "answers": [
+        {
+          "text": "Vaslav Nijinski",
+          "correct": false
+        },
+        {
+          "text": "Serge de Diaghilev",
+          "correct": true
+        },
+        {
+          "text": "Michel Fokine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Diaghilev a aussi travaillé avec Debussy, Ravel, Satie, Picasso et Matisse.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_035",
+      "question": "Quel ingénieur français a inventé la musique concrète en 1948, à partir de bruits enregistrés ?",
+      "answers": [
+        {
+          "text": "Pierre Boulez",
+          "correct": false
+        },
+        {
+          "text": "Edgard Varèse",
+          "correct": false
+        },
+        {
+          "text": "Pierre Schaeffer",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il travaillait pour la radio et a fondé ensuite le Groupe de recherches musicales.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_036",
+      "question": "Dans quelle ville a eu lieu la création du « Messie » de Haendel en 1742 ?",
+      "answers": [
+        {
+          "text": "À Dublin",
+          "correct": true
+        },
+        {
+          "text": "À Londres",
+          "correct": false
+        },
+        {
+          "text": "À Hambourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Haendel y avait été invité pour un concert de bienfaisance.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_037",
+      "question": "Quel instrument à cordes se joue assis, avec une pique qui repose au sol ?",
+      "answers": [
+        {
+          "text": "La contrebasse",
+          "correct": false
+        },
+        {
+          "text": "Le violoncelle",
+          "correct": true
+        },
+        {
+          "text": "L'alto",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom italien signifie « petit violone ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_038",
+      "question": "Quel style sénégalais, mêlant percussions sabar et influences cubaines, Youssou N'Dour a-t-il porté sur la scène mondiale ?",
+      "answers": [
+        {
+          "text": "Le makossa",
+          "correct": false
+        },
+        {
+          "text": "Le coupé-décalé",
+          "correct": false
+        },
+        {
+          "text": "Le mbalax",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "N'Dour chante surtout en wolof ; son titre « 7 Seconds », en duo avec Neneh Cherry, a été un tube en 1994.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_039",
+      "question": "Quel rôle Louis XIV dansait-il dans le « Ballet royal de la nuit » en 1653, d'où son surnom ?",
+      "answers": [
+        {
+          "text": "Le Soleil levant",
+          "correct": true
+        },
+        {
+          "text": "Apollon seul",
+          "correct": false
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeune roi avait quatorze ans. Il a continué à danser dans des ballets de cour jusqu'en 1670.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_040",
+      "question": "Quel poète-chansonnier de Natashquan, sur la Côte-Nord, a écrit « Mon pays », chanson de 1964 ?",
+      "answers": [
+        {
+          "text": "Félix Leclerc",
+          "correct": false
+        },
+        {
+          "text": "Gilles Vigneault",
+          "correct": true
+        },
+        {
+          "text": "Robert Charlebois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y chante que son pays n'est pas un pays mais l'hiver : un des textes fondateurs de la chanson québécoise.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_041",
+      "question": "Quel poète allemand a écrit l'« Ode à la joie » mise en musique dans le final de la 9e symphonie de Beethoven ?",
+      "answers": [
+        {
+          "text": "Johann Wolfgang von Goethe",
+          "correct": false
+        },
+        {
+          "text": "Heinrich Heine",
+          "correct": false
+        },
+        {
+          "text": "Friedrich Schiller",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Beethoven, déjà sourd, ne pouvait pas entendre les applaudissements à la création en 1824.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_042",
+      "question": "Quel poète a donné son titre à « Clair de lune » de Debussy, pièce pour piano publiée en 1905 ?",
+      "answers": [
+        {
+          "text": "Paul Verlaine",
+          "correct": true
+        },
+        {
+          "text": "Charles Baudelaire",
+          "correct": false
+        },
+        {
+          "text": "Arthur Rimbaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le poème de Verlaine fait partie des « Fêtes galantes » ; Debussy l'a mis en musique plusieurs fois.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_043",
+      "question": "Dans quelle ville Mozart est-il né, en 1756 ?",
+      "answers": [
+        {
+          "text": "À Vienne",
+          "correct": false
+        },
+        {
+          "text": "À Salzbourg",
+          "correct": true
+        },
+        {
+          "text": "À Prague",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Enfant prodige, il a voyagé à travers l'Europe dès l'âge de six ans.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_044",
+      "question": "Quelle actrice, jouant Shakespeare à Paris en 1827, a inspiré à Berlioz sa « Symphonie fantastique » ?",
+      "answers": [
+        {
+          "text": "Marie Dorval",
+          "correct": false
+        },
+        {
+          "text": "Rachel Félix",
+          "correct": false
+        },
+        {
+          "text": "Harriet Smithson",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Berlioz l'a épousée plus tard ; le couple s'est séparé quelques années après.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_045",
+      "question": "À quel âge Georges Bizet est-il mort, trois mois après la création de « Carmen » ?",
+      "answers": [
+        {
+          "text": "À 36 ans",
+          "correct": true
+        },
+        {
+          "text": "À 28 ans",
+          "correct": false
+        },
+        {
+          "text": "À 45 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est mort le 3 juin 1875 sans savoir que son opéra, d'abord mal reçu, deviendrait l'un des plus joués au monde.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_046",
+      "question": "Quel ministre de la Culture a lancé la Fête de la musique en 1982 ?",
+      "answers": [
+        {
+          "text": "André Malraux",
+          "correct": false
+        },
+        {
+          "text": "Jack Lang",
+          "correct": true
+        },
+        {
+          "text": "Jacques Chirac",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fête s'est ensuite étendue à une centaine de pays, de Rome à Pékin.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_047",
+      "question": "Combien de demi-tons compte une octave ?",
+      "answers": [
+        {
+          "text": "Huit",
+          "correct": false
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        },
+        {
+          "text": "Douze",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sur un piano, cela correspond à sept touches blanches et cinq touches noires.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_048",
+      "question": "Quel album des Beatles de 1969 montre le groupe traversant un passage piéton devant un studio londonien ?",
+      "answers": [
+        {
+          "text": "Abbey Road",
+          "correct": true
+        },
+        {
+          "text": "Revolver",
+          "correct": false
+        },
+        {
+          "text": "Let It Be",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le studio, qui appartenait à EMI, a été rebaptisé d'après le nom de sa rue.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_049",
+      "question": "Quel chanteur parisien à bandana a enregistré « Mistral gagnant » en 1985 ?",
+      "answers": [
+        {
+          "text": "Alain Souchon",
+          "correct": false
+        },
+        {
+          "text": "Renaud",
+          "correct": true
+        },
+        {
+          "text": "Yves Duteil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le titre évoque des bonbons d'enfance, dans un dialogue entre un père et sa petite fille.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_050",
+      "question": "Quelle chanteuse a remporté l'Eurovision 1977 pour la France avec « L'oiseau et l'enfant » ?",
+      "answers": [
+        {
+          "text": "Nicole Croisille",
+          "correct": false
+        },
+        {
+          "text": "Mireille Mathieu",
+          "correct": false
+        },
+        {
+          "text": "Marie Myriam",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le concours avait lieu à Londres et cette chanson douce et enfantine a séduit les jurys.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_051",
+      "question": "Quel luthier de Crémone, mort en 1737, a fabriqué des violons célèbres dans le monde entier ?",
+      "answers": [
+        {
+          "text": "Antonio Stradivari",
+          "correct": true
+        },
+        {
+          "text": "Andrea Guarneri",
+          "correct": false
+        },
+        {
+          "text": "Giovanni Battista Guadagnini",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On estime qu'il a construit plus d'un millier d'instruments ; une partie d'entre eux est encore jouée aujourd'hui.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_052",
+      "question": "Quelle île des Caraïbes est le berceau du reggae ?",
+      "answers": [
+        {
+          "text": "Cuba",
+          "correct": false
+        },
+        {
+          "text": "La Jamaïque",
+          "correct": true
+        },
+        {
+          "text": "Haïti",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bob Marley et les Wailers l'ont fait connaître dans le monde dans les années 1970.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_053",
+      "question": "Quel album de Queen sorti en 1975 contient « Bohemian Rhapsody » ?",
+      "answers": [
+        {
+          "text": "Sheer Heart Attack",
+          "correct": false
+        },
+        {
+          "text": "A Day at the Races",
+          "correct": false
+        },
+        {
+          "text": "A Night at the Opera",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le titre vient d'un film des frères Marx ; l'album suivant, « A Day at the Races », a repris l'idée.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_054",
+      "question": "De quel film de James Cameron vient la chanson « My Heart Will Go On », interprétée par Céline Dion ?",
+      "answers": [
+        {
+          "text": "Titanic",
+          "correct": true
+        },
+        {
+          "text": "Avatar",
+          "correct": false
+        },
+        {
+          "text": "Terminator",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson est sortie en 1997. James Horner a composé la musique du film.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_055",
+      "question": "Quel groupe québécois a sorti en 1974 « La Complainte du phoque en Alaska » ?",
+      "answers": [
+        {
+          "text": "Harmonium",
+          "correct": false
+        },
+        {
+          "text": "Beau Dommage",
+          "correct": true
+        },
+        {
+          "text": "Les Colocs",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Michel Rivard a écrit le titre ; l'album est devenu un classique de la chanson québécoise.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_056",
+      "question": "Dans quel théâtre parisien le « Sacre du printemps » de Stravinsky a-t-il été créé en 1913 ?",
+      "answers": [
+        {
+          "text": "À l'Opéra Garnier",
+          "correct": false
+        },
+        {
+          "text": "À l'Opéra-Comique",
+          "correct": false
+        },
+        {
+          "text": "Au Théâtre des Champs-Élysées",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le public a bruyamment protesté pendant la première, mais l'œuvre s'est imposée.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_057",
+      "question": "Quelle gamme majeure ne comporte ni dièse ni bémol ?",
+      "answers": [
+        {
+          "text": "Do majeur",
+          "correct": true
+        },
+        {
+          "text": "Sol majeur",
+          "correct": false
+        },
+        {
+          "text": "Fa majeur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle correspond aux touches blanches du piano.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_058",
+      "question": "Quelle voix de femme se situe entre la soprano et la contralto ?",
+      "answers": [
+        {
+          "text": "La basse",
+          "correct": false
+        },
+        {
+          "text": "La mezzo-soprano",
+          "correct": true
+        },
+        {
+          "text": "Le ténor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Carmen est l'un des rôles de mezzo-soprano les plus célèbres.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_059",
+      "question": "Quelle chanteuse a enregistré avec Jean-Jacques Goldman le duo « Là-bas » en 1987 ?",
+      "answers": [
+        {
+          "text": "Maurane",
+          "correct": false
+        },
+        {
+          "text": "Carole Fredericks",
+          "correct": false
+        },
+        {
+          "text": "Sirima",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chanson figure sur l'album « Entre gris clair et gris foncé ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_060",
+      "question": "Quelle figure en verre décompose la lumière sur la pochette de « The Dark Side of the Moon » de Pink Floyd ?",
+      "answers": [
+        {
+          "text": "Un prisme",
+          "correct": true
+        },
+        {
+          "text": "Un miroir",
+          "correct": false
+        },
+        {
+          "text": "Une loupe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le dessin est de Storm Thorgerson ; l'album est sorti en 1973.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_061",
+      "question": "Dans quelle ville italienne se trouve le théâtre de la Scala ?",
+      "answers": [
+        {
+          "text": "À Rome",
+          "correct": false
+        },
+        {
+          "text": "À Milan",
+          "correct": true
+        },
+        {
+          "text": "À Venise",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été inauguré en 1778 et accueille chaque saison une première très attendue, le 7 décembre.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_062",
+      "question": "Quel genre musical Gainsbourg a-t-il choisi pour son album « Aux armes et cætera » (1979), enregistré à Kingston ?",
+      "answers": [
+        {
+          "text": "Le jazz",
+          "correct": false
+        },
+        {
+          "text": "Le tango",
+          "correct": false
+        },
+        {
+          "text": "Le reggae",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a travaillé avec les musiciens jamaïcains Sly and Robbie ; sa version reggae de « La Marseillaise » a déchaîné la polémique.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_063",
+      "question": "Dans quel pays Salvatore Adamo, chanteur de « Tombe la neige » (1963), est-il né en 1943 ?",
+      "answers": [
+        {
+          "text": "En Italie, en Sicile",
+          "correct": true
+        },
+        {
+          "text": "En Belgique, à Bruxelles",
+          "correct": false
+        },
+        {
+          "text": "En France, à Lille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa famille a émigré en Belgique quand il avait quatre ans. Il a chanté dans plusieurs langues.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_064",
+      "question": "Quel opéra rock de Michel Berger et Luc Plamondon commence par « Le monde est stone » ?",
+      "answers": [
+        {
+          "text": "Les Dix Commandements",
+          "correct": false
+        },
+        {
+          "text": "Starmania",
+          "correct": true
+        },
+        {
+          "text": "Cabaret",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'album est sorti en 1978 ; Diane Dufresne, Daniel Balavoine et Fabienne Thibeault y ont chanté.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_065",
+      "question": "Quel animateur a fondé en 1985 les Francofolies de La Rochelle ?",
+      "answers": [
+        {
+          "text": "Jack Lang",
+          "correct": false
+        },
+        {
+          "text": "Bernard Lavilliers",
+          "correct": false
+        },
+        {
+          "text": "Jean-Louis Foulquier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le festival est consacré à la chanson d'expression française.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_066",
+      "question": "Comment appelle-t-on le geste de DJ qui consiste à faire aller et venir un disque vinyle sous l'aiguille ?",
+      "answers": [
+        {
+          "text": "Le scratch",
+          "correct": true
+        },
+        {
+          "text": "Le sample",
+          "correct": false
+        },
+        {
+          "text": "Le beatbox",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le geste est attribué à Grand Wizzard Theodore, qui l'aurait inventé par hasard.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_067",
+      "question": "Quel compositeur breton a signé la musique du « Fabuleux Destin d'Amélie Poulain » (2001) ?",
+      "answers": [
+        {
+          "text": "Michel Legrand",
+          "correct": false
+        },
+        {
+          "text": "Yann Tiersen",
+          "correct": true
+        },
+        {
+          "text": "Jean-Michel Jarre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né à Brest. Il joue de nombreux instruments, dont le piano-jouet, l'accordéon et le violon.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_068",
+      "question": "Quel opéra de Puccini contient l'air « Nessun dorma » ?",
+      "answers": [
+        {
+          "text": "Tosca",
+          "correct": false
+        },
+        {
+          "text": "La Bohème",
+          "correct": false
+        },
+        {
+          "text": "Turandot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Puccini est mort avant de terminer l'œuvre, qui a été achevée par Franco Alfano.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_069",
+      "question": "Combien de pays ont été déclarés vainqueurs ex æquo à l'Eurovision 1969, à Madrid ?",
+      "answers": [
+        {
+          "text": "Quatre",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Espagne, le Royaume-Uni, les Pays-Bas et la France, avec Frida Boccara, ont partagé la victoire ; le règlement a été changé depuis.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_070",
+      "question": "Quel album de 2001 de Daft Punk contient « One More Time » ?",
+      "answers": [
+        {
+          "text": "Homework",
+          "correct": false
+        },
+        {
+          "text": "Discovery",
+          "correct": true
+        },
+        {
+          "text": "Random Access Memories",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce deuxième album du duo parisien mêle disco, funk et sons de synthétiseur.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_071",
+      "question": "Quel terme italien indique de jouer en augmentant progressivement l'intensité ?",
+      "answers": [
+        {
+          "text": "Diminuendo",
+          "correct": false
+        },
+        {
+          "text": "Pianissimo",
+          "correct": false
+        },
+        {
+          "text": "Crescendo",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rossini en a fait une marque de fabrique, au point d'être surnommé « signor Crescendo ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_072",
+      "question": "Quel surnom Charles Trenet portait-il dès les années 1930 ?",
+      "answers": [
+        {
+          "text": "Le Fou chantant",
+          "correct": true
+        },
+        {
+          "text": "Le Roi du swing",
+          "correct": false
+        },
+        {
+          "text": "Le Troubadour de Narbonne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né à Narbonne, il a écrit près d'un millier de chansons, dont « Douce France » et « Y'a d'la joie ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_073",
+      "question": "Quel pays Céline Dion représentait-elle en 1988, lors de sa victoire à l'Eurovision avec « Ne partez pas sans moi » ?",
+      "answers": [
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "La France",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le concours se déroulait à Dublin ; cette victoire a lancé sa carrière en Europe.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_074",
+      "question": "Dans quelle île d'Afrique de l'Est Freddie Mercury est-il né, en 1946 ?",
+      "answers": [
+        {
+          "text": "Madagascar",
+          "correct": false
+        },
+        {
+          "text": "Maurice",
+          "correct": false
+        },
+        {
+          "text": "Zanzibar",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa famille, d'origine parsie, a quitté l'île pour l'Angleterre en 1964.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_075",
+      "question": "Quelle comptine française a la même mélodie que « Twinkle, Twinkle, Little Star » ?",
+      "answers": [
+        {
+          "text": "Ah ! vous dirai-je, maman",
+          "correct": true
+        },
+        {
+          "text": "Au clair de la lune",
+          "correct": false
+        },
+        {
+          "text": "Frère Jacques",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mozart en a écrit douze variations pour piano.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_076",
+      "question": "Quelle professeure française a formé Aaron Copland, Philip Glass, Astor Piazzolla et Quincy Jones ?",
+      "answers": [
+        {
+          "text": "Lili Boulanger",
+          "correct": false
+        },
+        {
+          "text": "Nadia Boulanger",
+          "correct": true
+        },
+        {
+          "text": "Germaine Tailleferre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa sœur Lili fut la première femme à remporter le prix de Rome de composition, en 1913.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_077",
+      "question": "Combien de mouvements Schubert a-t-il achevés pour sa « Symphonie inachevée » ?",
+      "answers": [
+        {
+          "text": "Un seul",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        },
+        {
+          "text": "Deux",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il en a laissé un troisième, à peine esquissé, et n'a jamais donné d'explication.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_078",
+      "question": "Quel album-concept de 1971 de Gainsbourg raconte la rencontre d'un homme au volant d'une Rolls-Royce avec une adolescente ?",
+      "answers": [
+        {
+          "text": "Histoire de Melody Nelson",
+          "correct": true
+        },
+        {
+          "text": "L'Homme à tête de chou",
+          "correct": false
+        },
+        {
+          "text": "Love on the Beat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'album dure à peine plus d'une demi-heure et a mis du temps à être reconnu comme un chef-d'œuvre.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_079",
+      "question": "Dans quelle ville britannique les Beatles se sont-ils formés ?",
+      "answers": [
+        {
+          "text": "À Manchester",
+          "correct": false
+        },
+        {
+          "text": "À Liverpool",
+          "correct": true
+        },
+        {
+          "text": "À Londres",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils se sont d'abord fait connaître au Cavern Club, puis à Hambourg.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_080",
+      "question": "Quel poète du XVe siècle Brassens a-t-il mis en musique avec « La Ballade des dames du temps jadis » ?",
+      "answers": [
+        {
+          "text": "Pierre de Ronsard",
+          "correct": false
+        },
+        {
+          "text": "Joachim du Bellay",
+          "correct": false
+        },
+        {
+          "text": "François Villon",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Brassens aimait mettre en musique des poètes : Villon, Hugo, Aragon, Paul Fort ou encore Verlaine.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_081",
+      "question": "Dans quelle ville Dalida est-elle née en 1933 ?",
+      "answers": [
+        {
+          "text": "Au Caire",
+          "correct": true
+        },
+        {
+          "text": "À Alexandrie",
+          "correct": false
+        },
+        {
+          "text": "À Beyrouth",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fille d'immigrés italiens, elle a été élue Miss Égypte en 1954 avant de s'installer à Paris.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_082",
+      "question": "Comment appelle-t-on un chant à plusieurs voix qui reprennent la même mélodie en décalé, comme « Frère Jacques » ?",
+      "answers": [
+        {
+          "text": "Une fugue",
+          "correct": false
+        },
+        {
+          "text": "Un canon",
+          "correct": true
+        },
+        {
+          "text": "Un choral",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le « Canon » de Pachelbel, pièce baroque célèbre, repose sur le même principe.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_083",
+      "question": "Dans quelle ville Rouget de Lisle a-t-il composé en avril 1792 le chant devenu « La Marseillaise » ?",
+      "answers": [
+        {
+          "text": "À Marseille",
+          "correct": false
+        },
+        {
+          "text": "À Paris",
+          "correct": false
+        },
+        {
+          "text": "À Strasbourg",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chant se nommait d'abord « Chant de guerre pour l'armée du Rhin ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_084",
+      "question": "Quel plus gros instrument à cordes de l'orchestre se joue debout ou sur un haut tabouret ?",
+      "answers": [
+        {
+          "text": "La contrebasse",
+          "correct": true
+        },
+        {
+          "text": "Le violoncelle",
+          "correct": false
+        },
+        {
+          "text": "La harpe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle joue les notes les plus graves de la famille des cordes.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_085",
+      "question": "De quel pays viennent les chanteurs de Magic System, auteurs du « Premier Gaou » en 2002 ?",
+      "answers": [
+        {
+          "text": "Du Cameroun",
+          "correct": false
+        },
+        {
+          "text": "De Côte d'Ivoire",
+          "correct": true
+        },
+        {
+          "text": "Du Bénin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le groupe s'est formé à Abidjan. Le titre est devenu un tube bien au-delà de l'Afrique.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_086",
+      "question": "Combien de dièses compte la gamme de sol majeur ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Aucun",
+          "correct": false
+        },
+        {
+          "text": "Un",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le fa dièse. Chaque quinte ajoutée ajoute un dièse : ré majeur en compte deux.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_087",
+      "question": "Quel instrument électronique se joue sans qu'on le touche, en approchant les mains de deux antennes ?",
+      "answers": [
+        {
+          "text": "Le thérémine",
+          "correct": true
+        },
+        {
+          "text": "Le synthétiseur",
+          "correct": false
+        },
+        {
+          "text": "L'orgue Hammond",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Inventé vers 1920 par le Russe Lev Termen, il est célèbre pour sa sonorité plaintive, utilisée dans les films de science-fiction.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_088",
+      "question": "Quel groupe antillais, fondé en 1979, a popularisé le zouk dans le monde ?",
+      "answers": [
+        {
+          "text": "Magic System",
+          "correct": false
+        },
+        {
+          "text": "Kassav'",
+          "correct": true
+        },
+        {
+          "text": "Les Négresses vertes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En créole, « zouk » désigne une fête. Le groupe réunit des musiciens de la Guadeloupe et de la Martinique.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_089",
+      "question": "Quelle clef utilise-t-on pour noter les sons graves, à la main gauche du piano ?",
+      "answers": [
+        {
+          "text": "La clef d'ut",
+          "correct": false
+        },
+        {
+          "text": "La clef de sol",
+          "correct": false
+        },
+        {
+          "text": "La clef de fa",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se place sur la quatrième ligne de la portée.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_090",
+      "question": "De quel compositeur baroque français est tirée la fanfare qui ouvre chaque émission de l'Eurovision ?",
+      "answers": [
+        {
+          "text": "Marc-Antoine Charpentier",
+          "correct": true
+        },
+        {
+          "text": "Jean-Baptiste Lully",
+          "correct": false
+        },
+        {
+          "text": "François Couperin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il s'agit du prélude de son Te Deum, composé vers 1690.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_091",
+      "question": "De quel pays d'Afrique de l'Ouest vient la chanteuse Angélique Kidjo ?",
+      "answers": [
+        {
+          "text": "Du Togo",
+          "correct": false
+        },
+        {
+          "text": "Du Bénin",
+          "correct": true
+        },
+        {
+          "text": "Du Burkina Faso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle chante en fon, en yoruba, en français et en anglais, et s'est installée en France puis aux États-Unis.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_092",
+      "question": "Dans quelle ville espagnole se déroule l'action de « Carmen » ?",
+      "answers": [
+        {
+          "text": "À Madrid",
+          "correct": false
+        },
+        {
+          "text": "À Barcelone",
+          "correct": false
+        },
+        {
+          "text": "À Séville",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carmen y travaille dans une fabrique de cigares avant de séduire le brigadier Don José.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_093",
+      "question": "Quelle opérette d'Offenbach, créée en 1858, contient le fameux galop connu sous le nom de can-can ?",
+      "answers": [
+        {
+          "text": "Orphée aux enfers",
+          "correct": true
+        },
+        {
+          "text": "La Belle Hélène",
+          "correct": false
+        },
+        {
+          "text": "La Vie parisienne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le can-can y est dansé par les dieux de l'Olympe.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_094",
+      "question": "Quel dessinateur japonais a réalisé le film d'animation « Interstella 5555 » sur la musique de l'album « Discovery » ?",
+      "answers": [
+        {
+          "text": "Hayao Miyazaki",
+          "correct": false
+        },
+        {
+          "text": "Leiji Matsumoto",
+          "correct": true
+        },
+        {
+          "text": "Osamu Tezuka",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film, sans dialogue, est sorti en 2003.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_095",
+      "question": "Quel moine italien du XIe siècle a donné aux notes de la gamme leurs noms, à partir d'un hymne latin ?",
+      "answers": [
+        {
+          "text": "Palestrina",
+          "correct": false
+        },
+        {
+          "text": "Hildegarde de Bingen",
+          "correct": false
+        },
+        {
+          "text": "Guido d'Arezzo",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chaque vers de l'hymne à saint Jean-Baptiste commençait sur une note plus haute, d'où ut, ré, mi, fa, sol, la.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_096",
+      "question": "Quel opéra bouffe de Rossini, créé à Rome en 1816, met en scène le barbier Figaro ?",
+      "answers": [
+        {
+          "text": "Le Barbier de Séville",
+          "correct": true
+        },
+        {
+          "text": "La Pie voleuse",
+          "correct": false
+        },
+        {
+          "text": "Le Turc en Italie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le public l'a d'abord sifflé, car il craignait que cet opéra remplace celui de Paisiello sur le même sujet.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_097",
+      "question": "Quelle ville universitaire allemande Barbara a-t-elle chantée en 1964 comme un geste de réconciliation franco-allemande ?",
+      "answers": [
+        {
+          "text": "Heidelberg",
+          "correct": false
+        },
+        {
+          "text": "Göttingen",
+          "correct": true
+        },
+        {
+          "text": "Tübingen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Invitée à se produire à Göttingen, elle y a écrit la chanson ; elle l'a aussi enregistrée en allemand.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_098",
+      "question": "Quel film d'animation de 1940 a fait connaître au grand public « L'Apprenti sorcier » de Paul Dukas ?",
+      "answers": [
+        {
+          "text": "Pinocchio",
+          "correct": false
+        },
+        {
+          "text": "Bambi",
+          "correct": false
+        },
+        {
+          "text": "Fantasia",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dukas avait écrit la pièce en 1897, d'après un poème de Goethe.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_099",
+      "question": "Quel style musical, partagé par les deux Congos, a été inscrit en 2021 au patrimoine immatériel de l'UNESCO ?",
+      "answers": [
+        {
+          "text": "La rumba congolaise",
+          "correct": true
+        },
+        {
+          "text": "Le zouk",
+          "correct": false
+        },
+        {
+          "text": "La biguine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est née dans les années 1940 de rythmes afro-cubains et a dominé la musique d'Afrique centrale.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_100",
+      "question": "Quel chanteur français a écrit « Aïcha » pour Khaled en 1996 ?",
+      "answers": [
+        {
+          "text": "Renaud",
+          "correct": false
+        },
+        {
+          "text": "Jean-Jacques Goldman",
+          "correct": true
+        },
+        {
+          "text": "Francis Cabrel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Khaled avait déjà conquis la France avec « Didi » en 1992, et reste l'un des plus grands noms du raï.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_101",
+      "question": "Pour quelle pièce d'Alphonse Daudet Bizet a-t-il écrit une musique de scène célèbre en 1872 ?",
+      "answers": [
+        {
+          "text": "Les Lettres de mon moulin",
+          "correct": false
+        },
+        {
+          "text": "Tartarin de Tarascon",
+          "correct": false
+        },
+        {
+          "text": "L'Arlésienne",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le personnage dont tout le monde parle n'apparaît jamais sur scène. Les suites qu'en a tirées Bizet sont jouées dans le monde entier.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_102",
+      "question": "Quel compositeur vénitien, surnommé « le Prêtre roux », a écrit « Les Quatre Saisons » ?",
+      "answers": [
+        {
+          "text": "Antonio Vivaldi",
+          "correct": true
+        },
+        {
+          "text": "Tomaso Albinoni",
+          "correct": false
+        },
+        {
+          "text": "Arcangelo Corelli",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque concerto est accompagné d'un sonnet qui décrit une scène de la saison.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_103",
+      "question": "Avec quel objet Lully s'est-il blessé au pied en dirigeant un Te Deum en 1687 ?",
+      "answers": [
+        {
+          "text": "Une baguette de verre",
+          "correct": false
+        },
+        {
+          "text": "Une grande canne servant à battre la mesure",
+          "correct": true
+        },
+        {
+          "text": "Un archet de violon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La plaie s'est infectée et il est mort quelques semaines plus tard de la gangrène.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_104",
+      "question": "Comment la critique a-t-elle appelé, en 1920, le groupe de compositeurs réunissant Poulenc, Milhaud, Honegger, Auric, Tailleferre et Durey ?",
+      "answers": [
+        {
+          "text": "Le groupe des Cinq",
+          "correct": false
+        },
+        {
+          "text": "Le groupe des Sept",
+          "correct": false
+        },
+        {
+          "text": "Le groupe des Six",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le critique Henri Collet l'a baptisé ainsi par analogie avec un groupe russe du XIXe siècle.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_105",
+      "question": "Quel artiste japonais a inspiré l'illustration de la couverture de la partition de « La Mer » de Debussy ?",
+      "answers": [
+        {
+          "text": "Hokusai",
+          "correct": true
+        },
+        {
+          "text": "Hiroshige",
+          "correct": false
+        },
+        {
+          "text": "Utamaro",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Grande Vague de Kanagawa figurait sur l'édition originale de cette œuvre créée en 1905.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_106",
+      "question": "Quelle danseuse russe a passé commande à Ravel d'un ballet, devenu le « Boléro », en 1928 ?",
+      "answers": [
+        {
+          "text": "Anna Pavlova",
+          "correct": false
+        },
+        {
+          "text": "Ida Rubinstein",
+          "correct": true
+        },
+        {
+          "text": "Isadora Duncan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ravel voulait seulement orchestrer des pièces d'Albéniz ; il a renoncé et écrit une œuvre entièrement nouvelle.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_107",
+      "question": "Quel lecteur portable de Sony, lancé en 1979, a rendu la musique mobile ?",
+      "answers": [
+        {
+          "text": "Le Discman",
+          "correct": false
+        },
+        {
+          "text": "Le Minitel",
+          "correct": false
+        },
+        {
+          "text": "Le Walkman",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier modèle lisait des cassettes et ne pouvait pas enregistrer.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_108",
+      "question": "En quelle année Jacques Brel a-t-il enregistré « Ne me quitte pas » ?",
+      "answers": [
+        {
+          "text": "1959",
+          "correct": true
+        },
+        {
+          "text": "1954",
+          "correct": false
+        },
+        {
+          "text": "1966",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brel l'a écrite après une rupture ; la chanson a ensuite été reprise par Nina Simone, Sting et bien d'autres.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_109",
+      "question": "Quel compositeur français a écrit en 1995 les chansons de l'album « D'eux » pour Céline Dion ?",
+      "answers": [
+        {
+          "text": "Michel Berger",
+          "correct": false
+        },
+        {
+          "text": "Jean-Jacques Goldman",
+          "correct": true
+        },
+        {
+          "text": "Jean-Loup Dabadie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'album contient « Pour que tu m'aimes encore » et « Je sais pas ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_110",
+      "question": "Quel terme désigne l'art de jouer des notes bien liées entre elles, sans coupure ?",
+      "answers": [
+        {
+          "text": "Staccato",
+          "correct": false
+        },
+        {
+          "text": "Pizzicato",
+          "correct": false
+        },
+        {
+          "text": "Legato",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est l'inverse du staccato, où les notes sont détachées.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_111",
+      "question": "De quelle région d'Espagne vient le flamenco ?",
+      "answers": [
+        {
+          "text": "De l'Andalousie",
+          "correct": true
+        },
+        {
+          "text": "De la Catalogne",
+          "correct": false
+        },
+        {
+          "text": "De la Galice",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le chant, la guitare et la danse y sont liés depuis le XIXe siècle.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_112",
+      "question": "En quelle année Bob Dylan a-t-il reçu le prix Nobel de littérature ?",
+      "answers": [
+        {
+          "text": "En 1998",
+          "correct": false
+        },
+        {
+          "text": "En 2016",
+          "correct": true
+        },
+        {
+          "text": "En 2008",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été récompensé pour avoir créé de nouvelles expressions poétiques dans la grande tradition de la chanson américaine.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_113",
+      "question": "Quel trompettiste a enregistré « Kind of Blue » en 1959, album de jazz majeur ?",
+      "answers": [
+        {
+          "text": "Louis Armstrong",
+          "correct": false
+        },
+        {
+          "text": "Dizzy Gillespie",
+          "correct": false
+        },
+        {
+          "text": "Miles Davis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'enregistrement a eu lieu en deux séances, avec presque aucune répétition.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_114",
+      "question": "Quel instrument donne le « la » aux musiciens avant le concert, dans un orchestre ?",
+      "answers": [
+        {
+          "text": "Le hautbois",
+          "correct": true
+        },
+        {
+          "text": "Le violon",
+          "correct": false
+        },
+        {
+          "text": "La trompette",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le hautbois a un son net et stable, qui sert de repère aux autres instruments.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_115",
+      "question": "Quel auteur-compositeur de Lot-et-Garonne a chanté « Petite Marie » en 1977 ?",
+      "answers": [
+        {
+          "text": "Michel Delpech",
+          "correct": false
+        },
+        {
+          "text": "Francis Cabrel",
+          "correct": true
+        },
+        {
+          "text": "Michel Sardou",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cabrel vit à Astaffort, où il a fondé Voix du Sud pour aider de jeunes auteurs.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_116",
+      "question": "Quel instrument donne son surnom à la Symphonie n° 3 de Saint-Saëns, écrite en 1886 ?",
+      "answers": [
+        {
+          "text": "Le piano",
+          "correct": false
+        },
+        {
+          "text": "La harpe",
+          "correct": false
+        },
+        {
+          "text": "L'orgue",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La symphonie utilise aussi un piano à quatre mains, instrument rare dans un orchestre.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_117",
+      "question": "Quelle chanson de Vigneault les Québécois chantent-ils souvent au moment de souffler les bougies d'anniversaire ?",
+      "answers": [
+        {
+          "text": "Gens du pays",
+          "correct": true
+        },
+        {
+          "text": "Le Plat Pays",
+          "correct": false
+        },
+        {
+          "text": "Le Temps des cerises",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les paroles « C'est à ton tour de te laisser parler d'amour » sont adaptées au nom de la personne fêtée.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_118",
+      "question": "Quel tube de 1968 de Robert Charlebois évoque l'exploit d'un aviateur américain de 1927 ?",
+      "answers": [
+        {
+          "text": "Ordinaire",
+          "correct": false
+        },
+        {
+          "text": "Lindberg",
+          "correct": true
+        },
+        {
+          "text": "Québécois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chanson mêlait rock et argot québécois ; Charlebois a fait vibrer l'Olympia l'année suivante.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_119",
+      "question": "Quel saxophoniste camerounais a enregistré « Soul Makossa » en 1972 ?",
+      "answers": [
+        {
+          "text": "Fela Kuti",
+          "correct": false
+        },
+        {
+          "text": "Hugh Masekela",
+          "correct": false
+        },
+        {
+          "text": "Manu Dibango",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le titre est devenu un des premiers grands succès de la musique africaine dans le monde ; Michael Jackson en a repris un motif.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_120",
+      "question": "Quel style dansant, né à la fin des années 1990 dans la diaspora ivoirienne de Paris, a conquis l'Afrique de l'Ouest ?",
+      "answers": [
+        {
+          "text": "Le coupé-décalé",
+          "correct": true
+        },
+        {
+          "text": "Le mbalax",
+          "correct": false
+        },
+        {
+          "text": "Le makossa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le nom évoque le fait de « couper » et de « décaler », c'est-à-dire de duper les autres en partant sans payer.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_121",
+      "question": "Avec quelle actrice Gainsbourg a-t-il enregistré une première version de « Je t'aime… moi non plus » dès 1967 ?",
+      "answers": [
+        {
+          "text": "Catherine Deneuve",
+          "correct": false
+        },
+        {
+          "text": "Brigitte Bardot",
+          "correct": true
+        },
+        {
+          "text": "Françoise Hardy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette version est restée dans un tiroir jusqu'en 1986 ; c'est celle enregistrée avec Jane Birkin en 1969 qui a fait scandale.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_122",
+      "question": "À quelle date a lieu chaque année la Fête de la musique ?",
+      "answers": [
+        {
+          "text": "Le 14 juillet",
+          "correct": false
+        },
+        {
+          "text": "Le 1er mai",
+          "correct": false
+        },
+        {
+          "text": "Le 21 juin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est le jour du solstice d'été, le plus long de l'année.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_123",
+      "question": "Quelle chanson de Deep Purple raconte l'incendie d'un casino à Montreux en 1971 ?",
+      "answers": [
+        {
+          "text": "Smoke on the Water",
+          "correct": true
+        },
+        {
+          "text": "Highway Star",
+          "correct": false
+        },
+        {
+          "text": "Child in Time",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'incendie s'est déclaré pendant un concert de Frank Zappa.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_124",
+      "question": "Quel est le prénom de naissance de Serge Gainsbourg, né Ginsburg ?",
+      "answers": [
+        {
+          "text": "Joseph",
+          "correct": false
+        },
+        {
+          "text": "Lucien",
+          "correct": true
+        },
+        {
+          "text": "Marcel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fils de musiciens juifs russes réfugiés à Paris, il a pris Serge comme prénom d'artiste.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_125",
+      "question": "Dans quel pays est né le fado ?",
+      "answers": [
+        {
+          "text": "En Espagne",
+          "correct": false
+        },
+        {
+          "text": "Au Brésil",
+          "correct": false
+        },
+        {
+          "text": "Au Portugal",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le fado, de « fatum » (le destin), est chanté dans les cafés de Lisbonne.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_126",
+      "question": "De quel pays est originaire Salif Keita, surnommé « la Voix d'or de l'Afrique » ?",
+      "answers": [
+        {
+          "text": "Du Mali",
+          "correct": true
+        },
+        {
+          "text": "Du Sénégal",
+          "correct": false
+        },
+        {
+          "text": "De Guinée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Descendant d'une famille noble mandingue, il a choisi la musique malgré l'opposition de sa famille.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_127",
+      "question": "De quelle ville est originaire le groupe de rap IAM, auteur de « Je danse le mia » ?",
+      "answers": [
+        {
+          "text": "De Paris",
+          "correct": false
+        },
+        {
+          "text": "De Marseille",
+          "correct": true
+        },
+        {
+          "text": "De Lyon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur album « L'École du micro d'argent » (1997) est un classique du rap français.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_128",
+      "question": "Quel rappeur né à Dakar a sorti en 1991 l'album « Qui sème le vent récolte le tempo » ?",
+      "answers": [
+        {
+          "text": "Joey Starr",
+          "correct": false
+        },
+        {
+          "text": "Oxmo Puccino",
+          "correct": false
+        },
+        {
+          "text": "MC Solaar",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a grandi à Villeneuve-Saint-Georges, dans la banlieue parisienne, et son style très littéraire a marqué le rap français.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_129",
+      "question": "En quelle année s'est tenu le festival de Woodstock ?",
+      "answers": [
+        {
+          "text": "En 1969",
+          "correct": true
+        },
+        {
+          "text": "En 1967",
+          "correct": false
+        },
+        {
+          "text": "En 1972",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'est tenu pendant trois jours à Bethel, dans l'État de New York, et non à Woodstock.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_130",
+      "question": "Quel studio de Memphis a enregistré les premiers disques d'Elvis Presley en 1954 ?",
+      "answers": [
+        {
+          "text": "Motown",
+          "correct": false
+        },
+        {
+          "text": "Sun Studio",
+          "correct": true
+        },
+        {
+          "text": "Stax",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son fondateur, Sam Phillips, cherchait un chanteur blanc qui chante comme les noirs.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_131",
+      "question": "Quel compositeur né à Liège, organiste de l'église Sainte-Clotilde à Paris, a écrit une célèbre symphonie en ré mineur ?",
+      "answers": [
+        {
+          "text": "Gabriel Fauré",
+          "correct": false
+        },
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": false
+        },
+        {
+          "text": "César Franck",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Naturalisé français, il a formé des élèves comme Vincent d'Indy et Ernest Chausson.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_132",
+      "question": "Quel opéra de Verdi s'inspire de « La Dame aux camélias » d'Alexandre Dumas fils ?",
+      "answers": [
+        {
+          "text": "La Traviata",
+          "correct": true
+        },
+        {
+          "text": "Rigoletto",
+          "correct": false
+        },
+        {
+          "text": "Aïda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Créé à Venise en 1853, il fut d'abord un échec avant de devenir un des opéras les plus joués.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_133",
+      "question": "Combien de fois Satie indique-t-il de répéter le motif de « Vexations », pièce pour piano ?",
+      "answers": [
+        {
+          "text": "120 fois",
+          "correct": false
+        },
+        {
+          "text": "840 fois",
+          "correct": true
+        },
+        {
+          "text": "1 000 fois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La partition ne tient que sur une page. Une exécution complète, de plus de dix-huit heures, a été donnée à New York en 1963 avec John Cage.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_134",
+      "question": "Dans quel pays est né le guitariste de jazz manouche Django Reinhardt, en 1910 ?",
+      "answers": [
+        {
+          "text": "En France",
+          "correct": false
+        },
+        {
+          "text": "En Roumanie",
+          "correct": false
+        },
+        {
+          "text": "En Belgique",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est né à Liberchies, dans une famille de voyageurs, et s'est fait connaître à Paris.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_135",
+      "question": "Combien de pédales compte un piano à queue de concert ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pédale de droite prolonge le son ; celle de gauche l'adoucit.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_136",
+      "question": "Dans quel archipel du Pacifique Jacques Brel s'est-il installé à la fin de sa vie ?",
+      "answers": [
+        {
+          "text": "Les Tuamotu",
+          "correct": false
+        },
+        {
+          "text": "Les Marquises",
+          "correct": true
+        },
+        {
+          "text": "Les îles Gambier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il vivait à Hiva Oa, pilotait son propre avion et repose à Atuona, non loin de la tombe de Paul Gauguin.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_137",
+      "question": "Au bord de quel lac se tient chaque été le Montreux Jazz Festival ?",
+      "answers": [
+        {
+          "text": "Le lac de Constance",
+          "correct": false
+        },
+        {
+          "text": "Le lac de Neuchâtel",
+          "correct": false
+        },
+        {
+          "text": "Le lac Léman",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été fondé en 1967 et reste l'un des grands festivals d'Europe.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_138",
+      "question": "Que signifie le nom de scène de Stromae, né Paul Van Haver ?",
+      "answers": [
+        {
+          "text": "« Maestro » en inversant les syllabes",
+          "correct": true
+        },
+        {
+          "text": "« Fils de la mer » en lingala",
+          "correct": false
+        },
+        {
+          "text": "« Petit tonnerre » en flamand",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le verlan, qui inverse les syllabes, est un jeu de langage très répandu dans la chanson francophone.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_139",
+      "question": "Dans quelle ville algérienne le raï est-il né ?",
+      "answers": [
+        {
+          "text": "À Alger",
+          "correct": false
+        },
+        {
+          "text": "À Oran",
+          "correct": true
+        },
+        {
+          "text": "À Constantine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le raï, qui signifie « opinion », a d'abord été le chant des cabarets avant de séduire la jeunesse.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_140",
+      "question": "Quelle adolescente belge de treize ans a remporté l'Eurovision 1986 ?",
+      "answers": [
+        {
+          "text": "Maurane",
+          "correct": false
+        },
+        {
+          "text": "Lio",
+          "correct": false
+        },
+        {
+          "text": "Sandra Kim",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle avait déclaré avoir quinze ans ; elle en avait treize et reste la plus jeune lauréate de l'histoire du concours.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_141",
+      "question": "Quel poète a écrit les paroles des « Feuilles mortes », sur une musique de Joseph Kosma ?",
+      "answers": [
+        {
+          "text": "Jacques Prévert",
+          "correct": true
+        },
+        {
+          "text": "Louis Aragon",
+          "correct": false
+        },
+        {
+          "text": "Paul Éluard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Yves Montand l'a chantée, puis elle est devenue « Autumn Leaves », un des standards de jazz les plus joués.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_142",
+      "question": "Qui a découvert Édith Piaf chantant dans la rue et l'a lancée en 1935 dans son cabaret des Champs-Élysées ?",
+      "answers": [
+        {
+          "text": "Maurice Chevalier",
+          "correct": false
+        },
+        {
+          "text": "Louis Leplée",
+          "correct": true
+        },
+        {
+          "text": "Marcel Cerdan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leplée l'a surnommée « la Môme Piaf », Piaf signifiant moineau en argot parisien. Il fut assassiné quelques mois plus tard.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_143",
+      "question": "Dans quel lieu Olivier Messiaen a-t-il composé et créé, en 1941, son « Quatuor pour la fin du temps » ?",
+      "answers": [
+        {
+          "text": "Dans un monastère breton",
+          "correct": false
+        },
+        {
+          "text": "À bord d'un paquebot",
+          "correct": false
+        },
+        {
+          "text": "Dans un camp de prisonniers de guerre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il disposait d'un violon, d'une clarinette, d'un violoncelle et d'un piano, instruments de ses compagnons de captivité.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_144",
+      "question": "Comment s'appelle la grande salle de concert parisienne dessinée par Jean Nouvel, inaugurée en 2015 à la Villette ?",
+      "answers": [
+        {
+          "text": "La Philharmonie de Paris",
+          "correct": true
+        },
+        {
+          "text": "La salle Pleyel",
+          "correct": false
+        },
+        {
+          "text": "L'Olympia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle abrite notamment l'Orchestre de Paris.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_145",
+      "question": "Quelle partie du corps de Chopin repose dans une église de Varsovie, alors qu'il est enterré à Paris ?",
+      "answers": [
+        {
+          "text": "Sa main",
+          "correct": false
+        },
+        {
+          "text": "Son cœur",
+          "correct": true
+        },
+        {
+          "text": "Son piano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chopin est mort en 1849 ; sa sœur a rapporté son cœur en Pologne.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_146",
+      "question": "Que signifie chanter « a cappella » ?",
+      "answers": [
+        {
+          "text": "Sans paroles",
+          "correct": false
+        },
+        {
+          "text": "Très doucement",
+          "correct": false
+        },
+        {
+          "text": "Sans accompagnement instrumental",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'expression vient d'une locution italienne, « comme à la chapelle ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_147",
+      "question": "Avec quoi sont fabriqués les crins d'un archet de violon ?",
+      "answers": [
+        {
+          "text": "Avec des crins de cheval",
+          "correct": true
+        },
+        {
+          "text": "Avec des fils de nylon",
+          "correct": false
+        },
+        {
+          "text": "Avec des cordes de boyau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On les frotte de colophane, une résine, pour que l'archet accroche les cordes.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_148",
+      "question": "Quel compositeur français a écrit la musique des « Choristes », film de 2004 ?",
+      "answers": [
+        {
+          "text": "Yann Tiersen",
+          "correct": false
+        },
+        {
+          "text": "Bruno Coulais",
+          "correct": true
+        },
+        {
+          "text": "Alexandre Desplat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film se déroule dans un internat de garçons, en 1949.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_149",
+      "question": "Quelle voix masculine est la plus grave dans un chœur ?",
+      "answers": [
+        {
+          "text": "Le baryton",
+          "correct": false
+        },
+        {
+          "text": "Le ténor",
+          "correct": false
+        },
+        {
+          "text": "La basse",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les chœurs d'églises orthodoxes russes sont réputés pour leurs basses très profondes.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_150",
+      "question": "Quel compositeur baroque français, théoricien de l'harmonie, a écrit en 1735 l'opéra-ballet « Les Indes galantes » ?",
+      "answers": [
+        {
+          "text": "Jean-Philippe Rameau",
+          "correct": true
+        },
+        {
+          "text": "Marc-Antoine Charpentier",
+          "correct": false
+        },
+        {
+          "text": "André Campra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son « Traité de l'harmonie » (1722) a posé les bases de la théorie musicale moderne.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_151",
+      "question": "De quel pays africain venait le père de Stromae, de nationalité belge par sa mère ?",
+      "answers": [
+        {
+          "text": "Du Congo",
+          "correct": false
+        },
+        {
+          "text": "Du Rwanda",
+          "correct": true
+        },
+        {
+          "text": "Du Sénégal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Stromae est né à Bruxelles en 1985 ; son père, architecte rwandais, est mort en 1994 pendant le génocide.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_152",
+      "question": "Combien de lignes compte une portée musicale ?",
+      "answers": [
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Cinq",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les notes se placent sur les lignes ou entre elles.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_153",
+      "question": "Quel Italien, facteur de clavecins à Florence vers 1700, est considéré comme l'inventeur du piano ?",
+      "answers": [
+        {
+          "text": "Bartolomeo Cristofori",
+          "correct": true
+        },
+        {
+          "text": "Antonio Stradivari",
+          "correct": false
+        },
+        {
+          "text": "Andrea Amati",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a baptisé son instrument « gravicembalo col piano e forte », nom qui a donné « pianoforte ».",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_154",
+      "question": "Quel violoniste a cofondé avec Django Reinhardt le Quintette du Hot Club de France en 1934 ?",
+      "answers": [
+        {
+          "text": "Yehudi Menuhin",
+          "correct": false
+        },
+        {
+          "text": "Stéphane Grappelli",
+          "correct": true
+        },
+        {
+          "text": "Jean-Luc Ponty",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sans batterie ni cuivres, le quintette n'était fait que de cordes.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_155",
+      "question": "Quelle chanteuse suisse a remporté la toute première édition de l'Eurovision, en 1956 ?",
+      "answers": [
+        {
+          "text": "Nana Mouskouri",
+          "correct": false
+        },
+        {
+          "text": "Corry Brokken",
+          "correct": false
+        },
+        {
+          "text": "Lys Assia",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sept pays participaient à ce premier concours, organisé à Lugano ; Lys Assia a chanté deux chansons.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_156",
+      "question": "Combien de touches compte un piano moderne ?",
+      "type": "estimate",
+      "answer": 88,
+      "min": 20,
+      "max": 200,
+      "unit": "touches",
+      "difficulty": "easy",
+      "fun_fact": "52 blanches et 36 noires. Le clavier s'arrête là car, au-delà, l'oreille ne distingue plus vraiment de hauteur.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_157",
+      "question": "Combien de cordes compte une harpe de concert ?",
+      "type": "estimate",
+      "answer": 47,
+      "min": 5,
+      "max": 100,
+      "unit": "cordes",
+      "difficulty": "hard",
+      "fun_fact": "Chaque corde do est rouge et chaque corde fa noire, pour que la harpiste s'y retrouve. Sept pédales modifient la hauteur des notes.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_158",
+      "question": "Combien de symphonies numérotées Joseph Haydn a-t-il écrites ?",
+      "type": "estimate",
+      "answer": 104,
+      "min": 1,
+      "max": 300,
+      "unit": "symphonies",
+      "difficulty": "medium",
+      "fun_fact": "Ces 104 symphonies lui valent le surnom de « père de la symphonie » ; il a aussi écrit plus de soixante quatuors.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_159",
+      "question": "Combien de secondes dure la pièce de John Cage dans laquelle le pianiste ne joue pas une seule note ?",
+      "type": "estimate",
+      "answer": 273,
+      "min": 1,
+      "max": 1000,
+      "unit": "secondes",
+      "difficulty": "medium",
+      "fun_fact": "Quatre minutes trente-trois de silence : le public y entend la salle, la pluie, ses propres toux. La pièce a été créée en 1952 à Woodstock, dans l'État de New York.",
+      "category": "Musique"
+    },
+    {
+      "id": "mus_fr_160",
+      "question": "Combien de minutes dure environ la Neuvième Symphonie de Beethoven ?",
+      "type": "estimate",
+      "answer": 70,
+      "min": 10,
+      "max": 180,
+      "unit": "minutes",
+      "difficulty": "medium",
+      "fun_fact": "Environ 70 minutes, un record pour une symphonie à l'époque. Selon la légende, le CD aurait été conçu assez long pour la contenir.",
+      "category": "Musique"
+    }
+  ]
+}
