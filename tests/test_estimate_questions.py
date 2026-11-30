@@ -155,7 +155,7 @@ class TestMultipleChoiceUnaffected:
 class TestEstimatePackLoads:
     def test_builtin_estimate_packs_load(self) -> None:
         bank = QuestionBank()
-        for slug in ("schaetzfragen-de", "estimation-en", "estimacion-es"):
+        for slug in ("schaetzfragen-de", "estimation-en", "estimacion-es", "estimation-fr"):
             qs = bank.load_category(slug)
             assert 30 <= len(qs) <= 60
             assert all(q.is_estimate for q in qs)
@@ -169,7 +169,7 @@ class TestEstimatePackLoads:
         shorter. The window above cannot see that (39 of 40 is still inside
         30-60), so compare against the file instead."""
         bank = QuestionBank()
-        for slug in ("schaetzfragen-de", "estimation-en", "estimacion-es"):
+        for slug in ("schaetzfragen-de", "estimation-en", "estimacion-es", "estimation-fr"):
             path = QUESTIONS_DIR / f"{slug}.json"
             on_disk = len(json.loads(path.read_text(encoding="utf-8"))["questions"])
             loaded = len(bank.load_category(slug))
