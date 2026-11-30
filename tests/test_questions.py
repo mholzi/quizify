@@ -84,6 +84,7 @@ class TestLoadCategory:
             "estimation-fr",                           # estimate (fr)
             "bilderraetsel-de", "picture-round-en",    # picture round (#537)
             "imagenes-es",                             # picture round (es)
+            "images-fr",                               # picture round (fr)
         }
         # One-day occasion packs (#1110) hold only what is genuinely about the
         # occasion: a 30-question floor, no filler to reach the themed 95.
