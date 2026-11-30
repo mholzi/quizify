@@ -76,7 +76,8 @@ THEMES: list[tuple[str, tuple[str, ...]]] = [
     ("Halloween", ("halloween-de", "halloween-en", "halloween-es")),
     ("Sankt Martin", ("sankt-martin-de", "", "")),
     ("Silvester / New Year's Eve",
-     ("silvester-de", "new-years-eve-en", "nochevieja-es")),
+     ("silvester-de", "new-years-eve-en", "nochevieja-es",
+      "nouvel-an-fr")),
     # English only (#1109): an empty slot counts as zero and is not "missing".
     ("Thanksgiving", ("", "thanksgiving-en", "")),
 ]

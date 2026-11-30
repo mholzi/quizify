@@ -1,0 +1,3328 @@
+{
+  "name": "Nouvel An",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "12-27",
+    "end": "01-06",
+    "label": "🎆 Nouvel An"
+  },
+  "questions": [
+    {
+      "id": "nouvel_an_fr_001",
+      "question": "Quel nom donne-t-on en France au grand repas du 31 décembre au soir ?",
+      "answers": [
+        {
+          "text": "Le réveillon de la Saint-Sylvestre",
+          "correct": true
+        },
+        {
+          "text": "Le festin de la Chandeleur",
+          "correct": false
+        },
+        {
+          "text": "Le gueuleton de l'Épiphanie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot vient de « réveiller » : on veille tard pour attendre minuit.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_002",
+      "question": "D'où vient le nom « Saint-Sylvestre » donné au 31 décembre ?",
+      "answers": [
+        {
+          "text": "D'un roi franc couronné ce jour-là",
+          "correct": false
+        },
+        {
+          "text": "Du pape Sylvestre Ier, mort un 31 décembre",
+          "correct": true
+        },
+        {
+          "text": "D'un moine qui aurait inventé le calendrier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sylvestre Ier est mort le 31 décembre 335, et l'Église en a fait la fête du dernier jour de l'année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_003",
+      "question": "Sous quelle plante s'embrasse-t-on à minuit en France ?",
+      "answers": [
+        {
+          "text": "Le laurier",
+          "correct": false
+        },
+        {
+          "text": "Le houx",
+          "correct": false
+        },
+        {
+          "text": "Le gui",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le gui reste vert tout l'hiver : il passe pour un symbole de vie et de chance.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_004",
+      "question": "Quelle formule, héritée des druides selon la tradition, saluait la nouvelle année ?",
+      "answers": [
+        {
+          "text": "« Au gui l'an neuf ! »",
+          "correct": true
+        },
+        {
+          "text": "« Au houx l'an vif ! »",
+          "correct": false
+        },
+        {
+          "text": "« À la fève l'an clair ! »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La tradition veut que les druides gaulois aient coupé le gui à la serpe d'or pour fêter la nouvelle année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_005",
+      "question": "Quel vin pétillant sert-on le plus souvent en France pour porter un toast à minuit ?",
+      "answers": [
+        {
+          "text": "Le cidre doux",
+          "correct": false
+        },
+        {
+          "text": "Le champagne",
+          "correct": true
+        },
+        {
+          "text": "Le vin jaune",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier toast de l'année se porte généralement debout, coupes ou flûtes levées.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_006",
+      "question": "Quel mollusque est un grand classique du réveillon français ?",
+      "answers": [
+        {
+          "text": "La moule",
+          "correct": false
+        },
+        {
+          "text": "Le bigorneau",
+          "correct": false
+        },
+        {
+          "text": "L'huître",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une bonne part des huîtres françaises se vend entre Noël et le Nouvel An.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_007",
+      "question": "Quelle volaille châtrée figure souvent au menu des repas de fête ?",
+      "answers": [
+        {
+          "text": "Le chapon",
+          "correct": true
+        },
+        {
+          "text": "Le canard colvert",
+          "correct": false
+        },
+        {
+          "text": "La pintade sauvage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chapon est un coq castré et engraissé pour que sa chair soit plus tendre.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_008",
+      "question": "Quelle spécialité du Sud-Ouest, préparée avec le foie d'un canard ou d'une oie, ouvre souvent le repas de fête ?",
+      "answers": [
+        {
+          "text": "Les rillettes",
+          "correct": false
+        },
+        {
+          "text": "Le foie gras",
+          "correct": true
+        },
+        {
+          "text": "La terrine de campagne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il se déguste souvent sur du pain grillé, avec une confiture de figues ou un vin liquoreux.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_009",
+      "question": "Quel mot désigne les petits accessoires de fête (chapeaux, serpentins, confettis) du réveillon ?",
+      "answers": [
+        {
+          "text": "Les falbalas",
+          "correct": false
+        },
+        {
+          "text": "Les oripeaux",
+          "correct": false
+        },
+        {
+          "text": "Les cotillons",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot a d'abord désigné un jupon, puis une danse, puis les accessoires des bals.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_010",
+      "question": "Comment appelle-t-on les cadeaux ou les sommes d'argent offerts au jour de l'An ?",
+      "answers": [
+        {
+          "text": "Les étrennes",
+          "correct": true
+        },
+        {
+          "text": "Les prémices",
+          "correct": false
+        },
+        {
+          "text": "Les arrhes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot vient du latin strena, un présent de bon augure offert à Rome au début de l'année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_011",
+      "question": "Comment appelle-t-on le 1er janvier en français ?",
+      "answers": [
+        {
+          "text": "La Saint-Sylvestre",
+          "correct": false
+        },
+        {
+          "text": "Le jour de l'An",
+          "correct": true
+        },
+        {
+          "text": "L'Épiphanie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est un jour férié en France, comme dans presque tous les pays du monde.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_012",
+      "question": "Jusqu'à quelle date est-il d'usage de présenter ses vœux en France ?",
+      "answers": [
+        {
+          "text": "Jusqu'au soir du 1er janvier",
+          "correct": false
+        },
+        {
+          "text": "Jusqu'à la mi-mars",
+          "correct": false
+        },
+        {
+          "text": "Jusqu'à la fin du mois de janvier",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pour les entreprises et les mairies, les cérémonies de vœux s'étirent souvent sur tout le mois.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_013",
+      "question": "Que fait traditionnellement le président de la République le soir du 31 décembre ?",
+      "answers": [
+        {
+          "text": "Il adresse ses vœux aux Français à la télévision",
+          "correct": true
+        },
+        {
+          "text": "Il lance le compte à rebours place de la Concorde",
+          "correct": false
+        },
+        {
+          "text": "Il sabre une bouteille dans la cour de l'Élysée",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette allocution télévisée s'est installée comme un rendez-vous sous la Ve République.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_014",
+      "question": "Quel roi de France a décidé en 1564 que l'année commencerait le 1er janvier ?",
+      "answers": [
+        {
+          "text": "Henri IV",
+          "correct": false
+        },
+        {
+          "text": "Charles IX",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est l'édit de Roussillon, appliqué à partir de 1567.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_015",
+      "question": "Avant cette réforme, à quelle fête l'année commençait-elle dans une grande partie du royaume ?",
+      "answers": [
+        {
+          "text": "À la Toussaint",
+          "correct": false
+        },
+        {
+          "text": "À la Saint-Jean",
+          "correct": false
+        },
+        {
+          "text": "À Pâques",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pâques étant une fête mobile, la longueur des années variait, ce qui compliquait les registres.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_016",
+      "question": "Quel jour suit le 9 décembre en France, lors du passage au calendrier grégorien ?",
+      "answers": [
+        {
+          "text": "Le 20 décembre",
+          "correct": true
+        },
+        {
+          "text": "Le 10 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er janvier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dix jours ont disparu d'un coup pour rattraper le retard accumulé par le calendrier julien.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_017",
+      "question": "Quelle date marquait le début de l'année dans le calendrier républicain ?",
+      "answers": [
+        {
+          "text": "Le 21 mars",
+          "correct": false
+        },
+        {
+          "text": "Le 22 septembre",
+          "correct": true
+        },
+        {
+          "text": "Le 1er mai",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le 1er vendémiaire de l'an I correspond au 22 septembre 1792, jour de l'équinoxe d'automne.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_018",
+      "question": "Qui a rétabli en France le calendrier grégorien à partir du 1er janvier 1806 ?",
+      "answers": [
+        {
+          "text": "Louis XVIII",
+          "correct": false
+        },
+        {
+          "text": "Robespierre",
+          "correct": false
+        },
+        {
+          "text": "Napoléon Ier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le calendrier républicain a été en usage pendant un peu plus de douze ans.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_019",
+      "question": "De quel dieu romain le mois de janvier tire-t-il son nom ?",
+      "answers": [
+        {
+          "text": "Janus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Janus a deux visages : l'un regarde vers le passé, l'autre vers l'avenir.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_020",
+      "question": "Quel dirigeant romain a introduit, en 45 av. J.-C., le calendrier dont l'année commence le 1er janvier ?",
+      "answers": [
+        {
+          "text": "Auguste",
+          "correct": false
+        },
+        {
+          "text": "Jules César",
+          "correct": true
+        },
+        {
+          "text": "Néron",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce calendrier, dit julien, a servi pendant plus de seize siècles en Europe.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_021",
+      "question": "Quel pape a donné son nom au calendrier utilisé aujourd'hui presque partout ?",
+      "answers": [
+        {
+          "text": "Sylvestre Ier",
+          "correct": false
+        },
+        {
+          "text": "Urbain II",
+          "correct": false
+        },
+        {
+          "text": "Grégoire XIII",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa réforme corrigeait la dérive d'un calendrier julien légèrement trop long.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_022",
+      "question": "Pourquoi 1900 n'était-il pas une année bissextile ?",
+      "answers": [
+        {
+          "text": "Une année de siècle doit être divisible par 400",
+          "correct": true
+        },
+        {
+          "text": "Un décret avait supprimé le 29 février cette année-là",
+          "correct": false
+        },
+        {
+          "text": "Une année bissextile ne revient que tous les huit ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'an 2000, divisible par 400, était en revanche bissextile.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_023",
+      "question": "D'où vient le mot « bissextile » ?",
+      "answers": [
+        {
+          "text": "Du nom d'un astronome grec, Bissextos",
+          "correct": false
+        },
+        {
+          "text": "Du latin bis sextus, « deux fois le sixième »",
+          "correct": true
+        },
+        {
+          "text": "D'un mot arabe signifiant « jour ajouté »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans le calendrier romain, le sixième jour avant les calendes de mars était compté deux fois.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_024",
+      "question": "À quoi sert une seconde intercalaire parfois ajoutée en fin d'année ?",
+      "answers": [
+        {
+          "text": "À rattraper le passage à l'heure d'hiver",
+          "correct": false
+        },
+        {
+          "text": "À compenser les années bissextiles",
+          "correct": false
+        },
+        {
+          "text": "À recaler l'heure atomique sur la rotation de la Terre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La rotation de la Terre ralentit très légèrement : 27 secondes ont été ajoutées depuis 1972.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_025",
+      "question": "Quel service téléphonique donne l'heure exacte aux Français depuis 1933 ?",
+      "answers": [
+        {
+          "text": "L'horloge parlante",
+          "correct": true
+        },
+        {
+          "text": "Le Bureau des longitudes",
+          "correct": false
+        },
+        {
+          "text": "Le carillon de l'Élysée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a été lancée à l'Observatoire de Paris le 14 février 1933.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_026",
+      "question": "Quel petit objet cache-t-on dans la galette des rois ?",
+      "answers": [
+        {
+          "text": "Un anneau d'argent",
+          "correct": false
+        },
+        {
+          "text": "Une fève",
+          "correct": true
+        },
+        {
+          "text": "Une noisette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À l'origine, il s'agissait d'une vraie fève, remplacée plus tard par des figurines en porcelaine.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_027",
+      "question": "À quelle fête mange-t-on la galette des rois ?",
+      "answers": [
+        {
+          "text": "À la Chandeleur",
+          "correct": false
+        },
+        {
+          "text": "À la Pentecôte",
+          "correct": false
+        },
+        {
+          "text": "À l'Épiphanie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Épiphanie célèbre la visite des Mages à l'enfant Jésus.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_028",
+      "question": "Que devient la personne qui trouve la fève dans sa part ?",
+      "answers": [
+        {
+          "text": "Le roi ou la reine, qui porte la couronne",
+          "correct": true
+        },
+        {
+          "text": "Celle qui fait un vœu à voix haute",
+          "correct": false
+        },
+        {
+          "text": "Celle qui lave la vaisselle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La couronne en papier doré est vendue avec la galette chez le boulanger.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_029",
+      "question": "Qui se glisse traditionnellement sous la table pour dire à qui revient chaque part de galette ?",
+      "answers": [
+        {
+          "text": "Le plus âgé des invités",
+          "correct": false
+        },
+        {
+          "text": "Le plus jeune convive",
+          "correct": true
+        },
+        {
+          "text": "Le maître de maison",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Comme il ne voit pas la galette, il ne peut favoriser personne.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_030",
+      "question": "Quelle garniture fourre la galette des rois du nord de la France ?",
+      "answers": [
+        {
+          "text": "La confiture de fraises",
+          "correct": false
+        },
+        {
+          "text": "Le caramel au beurre salé",
+          "correct": false
+        },
+        {
+          "text": "La frangipane",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette crème d'amande est parfois mélangée à de la crème pâtissière.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_031",
+      "question": "Quel gâteau en couronne, parfumé à la fleur d'oranger et orné de fruits confits, remplace souvent la galette dans le Sud ?",
+      "answers": [
+        {
+          "text": "La brioche des rois",
+          "correct": true
+        },
+        {
+          "text": "Le kouglof",
+          "correct": false
+        },
+        {
+          "text": "Le far breton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'appelle aussi gâteau des rois, et la fève s'y cache de la même façon.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_032",
+      "question": "Comment appelle-t-on l'action de partager la galette des rois ?",
+      "answers": [
+        {
+          "text": "Battre la couronne",
+          "correct": false
+        },
+        {
+          "text": "Tirer les rois",
+          "correct": true
+        },
+        {
+          "text": "Rompre le pain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expression est très ancienne et se retrouve aussi en Belgique et en Suisse romande.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_033",
+      "question": "Comment appelle-t-on les collectionneurs de fèves de galette ?",
+      "answers": [
+        {
+          "text": "Des philatélistes",
+          "correct": false
+        },
+        {
+          "text": "Des numismates",
+          "correct": false
+        },
+        {
+          "text": "Des fabophiles",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les fèves en porcelaine, apparues au XIXe siècle, se collectionnent par séries.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_034",
+      "question": "Combien de rois mages la tradition retient-elle ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Sept",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Évangile ne donne pas leur nombre : on en compte trois à cause des trois présents.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_035",
+      "question": "Lequel de ces noms n'est pas celui d'un roi mage ?",
+      "answers": [
+        {
+          "text": "Gaspard",
+          "correct": false
+        },
+        {
+          "text": "Casimir",
+          "correct": true
+        },
+        {
+          "text": "Melchior",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Casimir est le dinosaure orange de l'émission « L'Île aux enfants ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_036",
+      "question": "Quels présents les Mages apportent-ils à l'enfant Jésus ?",
+      "answers": [
+        {
+          "text": "De l'or, de l'argent et de la soie",
+          "correct": false
+        },
+        {
+          "text": "De la myrrhe, du blé et du vin",
+          "correct": false
+        },
+        {
+          "text": "De l'or, de l'encens et de la myrrhe",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'or désigne un roi, l'encens un dieu et la myrrhe un homme mortel.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_037",
+      "question": "Quel jour l'Épiphanie est-elle fêtée en France selon l'usage actuel ?",
+      "answers": [
+        {
+          "text": "Le dimanche entre le 2 et le 8 janvier",
+          "correct": true
+        },
+        {
+          "text": "Le 6 janvier sans exception",
+          "correct": false
+        },
+        {
+          "text": "Le 2 février",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Église a déplacé la fête au dimanche, et la galette se mange souvent pendant tout le mois.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_038",
+      "question": "Sur quelle avenue parisienne la foule se retrouve-t-elle chaque 31 décembre à minuit ?",
+      "answers": [
+        {
+          "text": "L'avenue Foch",
+          "correct": false
+        },
+        {
+          "text": "Les Champs-Élysées",
+          "correct": true
+        },
+        {
+          "text": "Le boulevard Haussmann",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La mairie de Paris y organise un spectacle gratuit depuis plusieurs années.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_039",
+      "question": "Pour passer à l'an 2000, quel monument parisien s'est paré d'un scintillement ?",
+      "answers": [
+        {
+          "text": "L'Arc de triomphe",
+          "correct": false
+        },
+        {
+          "text": "Notre-Dame",
+          "correct": false
+        },
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle scintille encore pendant cinq minutes à chaque heure pleine, après la tombée de la nuit.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_040",
+      "question": "Quel bug informatique a inquiété le monde au passage de 1999 à 2000 ?",
+      "answers": [
+        {
+          "text": "Le bug de l'an 2000",
+          "correct": true
+        },
+        {
+          "text": "Le virus ILOVEYOU",
+          "correct": false
+        },
+        {
+          "text": "Le ver Code Red",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beaucoup de programmes écrivaient l'année avec seulement deux chiffres.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_041",
+      "question": "Quelle monnaie a remplacé le franc en pièces et en billets le 1er janvier 2002 ?",
+      "answers": [
+        {
+          "text": "L'écu",
+          "correct": false
+        },
+        {
+          "text": "L'euro",
+          "correct": true
+        },
+        {
+          "text": "Le florin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le franc a cessé d'avoir cours légal à la mi-février 2002.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_042",
+      "question": "Combien de francs valait environ un euro lors du passage à la monnaie unique ?",
+      "answers": [
+        {
+          "text": "Environ 3 francs",
+          "correct": false
+        },
+        {
+          "text": "Environ 10 francs",
+          "correct": false
+        },
+        {
+          "text": "Environ 6,56 francs",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le taux de conversion officiel était de 6,55957 francs pour un euro.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_043",
+      "question": "Quel pays a adopté l'euro le 1er janvier 2023 ?",
+      "answers": [
+        {
+          "text": "La Croatie",
+          "correct": true
+        },
+        {
+          "text": "La Bulgarie",
+          "correct": false
+        },
+        {
+          "text": "La Roumanie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est devenue le vingtième membre de la zone euro.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_044",
+      "question": "Devant quelle horloge les Madrilènes se rassemblent-ils pour attendre minuit ?",
+      "answers": [
+        {
+          "text": "Celle de la Plaza Mayor",
+          "correct": false
+        },
+        {
+          "text": "Celle de la Puerta del Sol",
+          "correct": true
+        },
+        {
+          "text": "Celle de la gare d'Atocha",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les chaînes de télévision espagnoles retransmettent les douze coups depuis cette place.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_045",
+      "question": "Selon une version populaire, d'où vient la coutume espagnole de manger des raisins à minuit ?",
+      "answers": [
+        {
+          "text": "D'une promesse faite à Isabelle la Catholique",
+          "correct": false
+        },
+        {
+          "text": "D'un vœu de marins basques",
+          "correct": false
+        },
+        {
+          "text": "Des viticulteurs d'Alicante avaient une récolte record à écouler",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On situe souvent cette histoire en 1909, mais d'autres sources font remonter l'usage à la fin du XIXe siècle.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_046",
+      "question": "Que font de nombreux Danois à minuit pour porter bonheur ?",
+      "answers": [
+        {
+          "text": "Ils sautent d'une chaise pour bondir dans l'année",
+          "correct": true
+        },
+        {
+          "text": "Ils sonnent les cloches de l'église",
+          "correct": false
+        },
+        {
+          "text": "Ils mangent un pot de miel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sauter du siège à minuit est censé chasser les mauvais esprits.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_047",
+      "question": "Que casse-t-on devant la porte de ses amis au Danemark ?",
+      "answers": [
+        {
+          "text": "Des œufs",
+          "correct": false
+        },
+        {
+          "text": "Des assiettes",
+          "correct": true
+        },
+        {
+          "text": "Des miroirs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plus on en trouve devant sa porte, plus on a d'amis.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_048",
+      "question": "Comment appelle-t-on le réveillon écossais ?",
+      "answers": [
+        {
+          "text": "Samhain",
+          "correct": false
+        },
+        {
+          "text": "Burns Night",
+          "correct": false
+        },
+        {
+          "text": "Hogmanay",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Édimbourg organise l'une des plus grandes fêtes de rue d'Europe.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_049",
+      "question": "Qu'apporte, selon la tradition, le « first-footer » écossais, premier visiteur de l'année ?",
+      "answers": [
+        {
+          "text": "Du charbon, du pain et du whisky",
+          "correct": true
+        },
+        {
+          "text": "Du sel, du fromage et du vin",
+          "correct": false
+        },
+        {
+          "text": "Du houx et du gui",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier visiteur doit être un homme brun, croit-on, pour porter chance.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_050",
+      "question": "Que font tourner au-dessus de leur tête les participants à la fête de Stonehaven, en Écosse ?",
+      "answers": [
+        {
+          "text": "Des lanternes en papier",
+          "correct": false
+        },
+        {
+          "text": "Des boules de feu",
+          "correct": true
+        },
+        {
+          "text": "Des sacs de sable",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce sont des paniers de grillage remplis de matériaux enflammés, au bout de longues chaînes.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_051",
+      "question": "Comment appelle-t-on le bain glacé du 1er janvier dans le Firth of Forth, en Écosse ?",
+      "answers": [
+        {
+          "text": "Le Polar Plunge",
+          "correct": false
+        },
+        {
+          "text": "Le Kilt Dive",
+          "correct": false
+        },
+        {
+          "text": "Le Loony Dook",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il s'agit d'un bain collectif en maillot de bain ou en costume.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_052",
+      "question": "Quelle pâtisserie frite les Néerlandais mangent-ils à la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "Les oliebollen",
+          "correct": true
+        },
+        {
+          "text": "Les stroopwafels",
+          "correct": false
+        },
+        {
+          "text": "Les poffertjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces beignets aux raisins saupoudrés de sucre glace sont aussi très populaires en Flandre.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_053",
+      "question": "Que font des milliers de Néerlandais le 1er janvier à Scheveningen ?",
+      "answers": [
+        {
+          "text": "Ils courent un marathon",
+          "correct": false
+        },
+        {
+          "text": "Ils se baignent dans la mer du Nord",
+          "correct": true
+        },
+        {
+          "text": "Ils lancent des cerfs-volants",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le « Nieuwjaarsduik » est devenu une tradition dans de nombreuses stations balnéaires.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_054",
+      "question": "Quelle légumineuse mange-t-on en Italie au réveillon pour attirer la prospérité ?",
+      "answers": [
+        {
+          "text": "Les petits pois",
+          "correct": false
+        },
+        {
+          "text": "Les haricots blancs",
+          "correct": false
+        },
+        {
+          "text": "Les lentilles",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leurs petits disques évoquent des pièces de monnaie ; on les sert avec le cotechino.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_055",
+      "question": "Quelle couleur de sous-vêtements porte-t-on traditionnellement en Italie pour la chance ?",
+      "answers": [
+        {
+          "text": "Le rouge",
+          "correct": true
+        },
+        {
+          "text": "Le blanc",
+          "correct": false
+        },
+        {
+          "text": "Le noir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette couleur symbolise aussi l'amour dans la tradition.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_056",
+      "question": "Quelle couleur de sous-vêtements porte bonheur au Pérou pour attirer la prospérité ?",
+      "answers": [
+        {
+          "text": "Le bleu",
+          "correct": false
+        },
+        {
+          "text": "Le jaune",
+          "correct": true
+        },
+        {
+          "text": "Le vert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ceux qui espèrent plutôt l'amour choisissent le rouge.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_057",
+      "question": "Que cache-t-on dans le gâteau grec nommé vasilopita ?",
+      "answers": [
+        {
+          "text": "Une amande dorée",
+          "correct": false
+        },
+        {
+          "text": "Un noyau de datte",
+          "correct": false
+        },
+        {
+          "text": "Une pièce de monnaie",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Celui qui la trouve aura de la chance toute l'année ; le gâteau est dédié à saint Basile, fêté le 1er janvier.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_058",
+      "question": "Quel fruit plein de graines les Grecs jettent-ils contre le seuil de la maison pour attirer l'abondance ?",
+      "answers": [
+        {
+          "text": "La grenade",
+          "correct": true
+        },
+        {
+          "text": "La figue",
+          "correct": false
+        },
+        {
+          "text": "La pomme",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Plus les grains s'éparpillent, plus l'année sera riche, dit-on.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_059",
+      "question": "Quelle couleur de vêtements beaucoup de Brésiliens portent-ils à la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "Le rouge",
+          "correct": false
+        },
+        {
+          "text": "Le blanc",
+          "correct": true
+        },
+        {
+          "text": "Le noir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le blanc symbolise la paix pour la nouvelle année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_060",
+      "question": "À qui beaucoup de Brésiliens offrent-ils des fleurs jetées à la mer à la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "À saint Antoine",
+          "correct": false
+        },
+        {
+          "text": "À Neptune",
+          "correct": false
+        },
+        {
+          "text": "À Iemanjá, déesse de la mer",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Certains sautent aussi sept vagues, un vœu pour chacune.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_061",
+      "question": "Que brûlent des Équatoriens et des Colombiens à minuit ?",
+      "answers": [
+        {
+          "text": "Des mannequins qui représentent l'année écoulée",
+          "correct": true
+        },
+        {
+          "text": "Des branches de laurier",
+          "correct": false
+        },
+        {
+          "text": "Des cartes de vœux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On les appelle « años viejos » : ils sont faits de chiffons et de paille.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_062",
+      "question": "Que font des Mexicains avec une valise vide à minuit ?",
+      "answers": [
+        {
+          "text": "Ils la remplissent de raisins",
+          "correct": false
+        },
+        {
+          "text": "Ils font le tour du pâté de maisons",
+          "correct": true
+        },
+        {
+          "text": "Ils la déposent à l'église",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rite est censé promettre une année riche en voyages.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_063",
+      "question": "Que lance-t-on par la fenêtre à Cuba à minuit ?",
+      "answers": [
+        {
+          "text": "Des confettis",
+          "correct": false
+        },
+        {
+          "text": "Des assiettes",
+          "correct": false
+        },
+        {
+          "text": "Un seau d'eau",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le geste est censé chasser le mal de l'année écoulée.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_064",
+      "question": "Que jettent par la fenêtre des employés à Buenos Aires à la fin de l'année ?",
+      "answers": [
+        {
+          "text": "Du papier déchiré, souvent de vieux dossiers",
+          "correct": true
+        },
+        {
+          "text": "Des ballons gonflés",
+          "correct": false
+        },
+        {
+          "text": "Des roses",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La coutume fait pleuvoir des confettis improvisés sur les rues du centre-ville.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_065",
+      "question": "Quelle comédie romantique de 1975 est rediffusée presque chaque 31 décembre à la télévision russe ?",
+      "answers": [
+        {
+          "text": "« Soleil trompeur »",
+          "correct": false
+        },
+        {
+          "text": "« L'Ironie du sort »",
+          "correct": true
+        },
+        {
+          "text": "« Le Cuirassé Potemkine »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un Moscovite, un peu ivre, se retrouve par erreur à Léningrad.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_066",
+      "question": "Qui apporte les cadeaux aux enfants russes pour le Nouvel An ?",
+      "answers": [
+        {
+          "text": "Le Père Noël",
+          "correct": false
+        },
+        {
+          "text": "Saint Nicolas",
+          "correct": false
+        },
+        {
+          "text": "Grand-père Gel, avec sa petite-fille",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il se nomme Ded Moroz, sa petite-fille Snegourotchka.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_067",
+      "question": "Quelle salade, créée à Moscou par un chef d'origine française ou belge, est un classique de la table russe ?",
+      "answers": [
+        {
+          "text": "La salade Olivier",
+          "correct": true
+        },
+        {
+          "text": "La salade niçoise",
+          "correct": false
+        },
+        {
+          "text": "La salade César",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle mêle pommes de terre, œufs, petits pois et mayonnaise.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_068",
+      "question": "Quelle soupe à la courge les Haïtiens préparent-ils le 1er janvier ?",
+      "answers": [
+        {
+          "text": "Le bouillon de poulet",
+          "correct": false
+        },
+        {
+          "text": "La soupe joumou",
+          "correct": true
+        },
+        {
+          "text": "Le gombo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'UNESCO l'a inscrite en 2021 au patrimoine culturel immatériel.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_069",
+      "question": "Quel événement historique Haïti commémore-t-il chaque 1er janvier ?",
+      "answers": [
+        {
+          "text": "L'abolition de l'esclavage",
+          "correct": false
+        },
+        {
+          "text": "L'adoption de sa première constitution",
+          "correct": false
+        },
+        {
+          "text": "Son indépendance, proclamée en 1804",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haïti est devenue la première république noire indépendante.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_070",
+      "question": "Quel jour célèbre-t-on Yennayer, le Nouvel An berbère, férié en Algérie depuis 2018 ?",
+      "answers": [
+        {
+          "text": "Le 12 janvier",
+          "correct": true
+        },
+        {
+          "text": "Le 21 mars",
+          "correct": false
+        },
+        {
+          "text": "Le 1er septembre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il suit un calendrier agricole hérité de l'Antiquité.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_071",
+      "question": "Que font encore de nombreux enfants belges au Nouvel An ?",
+      "answers": [
+        {
+          "text": "Ils chantent devant la mairie",
+          "correct": false
+        },
+        {
+          "text": "Ils écrivent une lettre de vœux à leur parrain et marraine",
+          "correct": true
+        },
+        {
+          "text": "Ils brûlent leurs devoirs de l'année",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces lettres décorées sont souvent lues à voix haute en échange d'une petite somme.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_072",
+      "question": "Que font les « Chläuse » d'Appenzell, en Suisse, à la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "Ils jouent du cor des Alpes sur un lac gelé",
+          "correct": false
+        },
+        {
+          "text": "Ils descendent en luge aux flambeaux",
+          "correct": false
+        },
+        {
+          "text": "Ils défilent en costume, avec de grosses cloches, et yodlent",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On distingue les « beaux » Chläuse, aux coiffes ornées, des « sauvages », vêtus de branches et de feuilles.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_073",
+      "question": "Quand a lieu l'« ancienne Saint-Sylvestre » d'Urnäsch, en Suisse ?",
+      "answers": [
+        {
+          "text": "Le 13 janvier",
+          "correct": true
+        },
+        {
+          "text": "Le 6 janvier",
+          "correct": false
+        },
+        {
+          "text": "Le 21 décembre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle correspond au 31 décembre du calendrier julien.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_074",
+      "question": "Quelle coutume ancienne les enfants québécois connaissaient-ils le jour de l'An ?",
+      "answers": [
+        {
+          "text": "Le baiser du Bonhomme Carnaval",
+          "correct": false
+        },
+        {
+          "text": "La bénédiction paternelle",
+          "correct": true
+        },
+        {
+          "text": "La tournée des sucres",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le père bénissait ses enfants à genoux, geste qui s'est raréfié au cours du XXe siècle.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_075",
+      "question": "Comment appelle-t-on au Québec la tournée de chants et de dons faite pour aider les plus démunis à la veille du jour de l'An ?",
+      "answers": [
+        {
+          "text": "La corvée",
+          "correct": false
+        },
+        {
+          "text": "La chandeleur",
+          "correct": false
+        },
+        {
+          "text": "La guignolée",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les participants chantaient de porte en porte pour recueillir des vivres.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_076",
+      "question": "Dans la formule québécoise « Bonne année, bonne santé et ... à la fin de vos jours », que souhaite-t-on ?",
+      "answers": [
+        {
+          "text": "Le paradis",
+          "correct": true
+        },
+        {
+          "text": "La fortune",
+          "correct": false
+        },
+        {
+          "text": "La sagesse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette formule se disait en famille à l'occasion de la visite du jour de l'An.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_077",
+      "question": "Quel pâté de viande est un classique des Fêtes au Québec ?",
+      "answers": [
+        {
+          "text": "Le pâté chinois",
+          "correct": false
+        },
+        {
+          "text": "La tourtière",
+          "correct": true
+        },
+        {
+          "text": "Le cipaille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au Lac-Saint-Jean, la tourtière est mijotée avec des cubes de viande et de pommes de terre.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_078",
+      "question": "Quel animal ouvre le cycle de douze du zodiaque chinois ?",
+      "answers": [
+        {
+          "text": "Le dragon",
+          "correct": false
+        },
+        {
+          "text": "Le bœuf",
+          "correct": false
+        },
+        {
+          "text": "Le rat",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon la légende, il serait monté sur le dos du buffle pour franchir la ligne d'arrivée en premier.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_079",
+      "question": "Quel animal du zodiaque chinois règne sur l'année qui commence en février 2026 ?",
+      "answers": [
+        {
+          "text": "Le cheval",
+          "correct": true
+        },
+        {
+          "text": "Le serpent",
+          "correct": false
+        },
+        {
+          "text": "La chèvre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce sera un cheval de feu, une combinaison qui ne revient que tous les soixante ans.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_080",
+      "question": "Entre quelles dates le Nouvel An chinois peut-il tomber ?",
+      "answers": [
+        {
+          "text": "Entre le 1er et le 31 janvier",
+          "correct": false
+        },
+        {
+          "text": "Entre le 21 janvier et le 20 février",
+          "correct": true
+        },
+        {
+          "text": "Entre le 1er et le 21 mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il suit le calendrier lunaire, donc sa date change chaque année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_081",
+      "question": "Que contiennent les enveloppes rouges offertes au Nouvel An chinois ?",
+      "answers": [
+        {
+          "text": "Des bonbons",
+          "correct": false
+        },
+        {
+          "text": "Des vœux manuscrits",
+          "correct": false
+        },
+        {
+          "text": "De l'argent",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le rouge est la couleur de la chance, le blanc celle du deuil.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_082",
+      "question": "Quelle fête clôt les célébrations du Nouvel An chinois après quinze jours ?",
+      "answers": [
+        {
+          "text": "La fête des Lanternes",
+          "correct": true
+        },
+        {
+          "text": "La fête de la mi-automne",
+          "correct": false
+        },
+        {
+          "text": "La fête des bateaux-dragons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les familles allument des lanternes et mangent des boulettes de riz glutineux.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_083",
+      "question": "Que mangent beaucoup de Japonais le soir du 31 décembre ?",
+      "answers": [
+        {
+          "text": "Des sushis géants",
+          "correct": false
+        },
+        {
+          "text": "Des nouilles de sarrasin, très longues",
+          "correct": true
+        },
+        {
+          "text": "Du riz au curry",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur longueur symbolise la longévité, et couper les nouilles symbolise rompre avec le passé.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_084",
+      "question": "Que font des millions de Japonais début janvier lors du « hatsumōde » ?",
+      "answers": [
+        {
+          "text": "Ils pique-niquent sous les cerisiers",
+          "correct": false
+        },
+        {
+          "text": "Ils envoient des lanternes sur la rivière",
+          "correct": false
+        },
+        {
+          "text": "Ils rendent visite à un sanctuaire ou à un temple",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils y achètent des porte-bonheur et tirent un oracle sur papier.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_085",
+      "question": "Que sont les « otoshidama » japonais ?",
+      "answers": [
+        {
+          "text": "Des petits cadeaux d'argent pour les enfants dans des enveloppes",
+          "correct": true
+        },
+        {
+          "text": "Des lanternes de papier",
+          "correct": false
+        },
+        {
+          "text": "Des gâteaux de riz",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ils ressemblent aux enveloppes rouges chinoises, mais les enveloppes japonaises sont souvent décorées.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_086",
+      "question": "Quelle soupe les Coréens mangent-ils au Nouvel An pour « prendre une année de plus » ?",
+      "answers": [
+        {
+          "text": "Le kimchi jjigae",
+          "correct": false
+        },
+        {
+          "text": "Le tteokguk",
+          "correct": true
+        },
+        {
+          "text": "Le bibimbap",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Manger un bol de cette soupe est censé ajouter une année à son âge.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_087",
+      "question": "Comment s'appelle le Nouvel An vietnamien ?",
+      "answers": [
+        {
+          "text": "Songkran",
+          "correct": false
+        },
+        {
+          "text": "Nowruz",
+          "correct": false
+        },
+        {
+          "text": "Tết",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est célébré avec des branches de pêcher en fleurs au Nord et des abricotiers au Sud.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_088",
+      "question": "Quel instrument en corne de bélier retentit à Roch Hachana, le Nouvel An juif ?",
+      "answers": [
+        {
+          "text": "Le chofar",
+          "correct": true
+        },
+        {
+          "text": "Le cor des Alpes",
+          "correct": false
+        },
+        {
+          "text": "Le didgeridoo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son son appelle au repentir avant le jour du Grand Pardon.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_089",
+      "question": "À quel moment de l'année tombe Norouz, le Nouvel An persan ?",
+      "answers": [
+        {
+          "text": "Au solstice d'hiver",
+          "correct": false
+        },
+        {
+          "text": "À l'équinoxe de printemps",
+          "correct": true
+        },
+        {
+          "text": "À l'équinoxe d'automne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les familles dressent une table de sept éléments commençant par la lettre « sin ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_090",
+      "question": "Dans quel mois tombe Enkutatash, le Nouvel An éthiopien ?",
+      "answers": [
+        {
+          "text": "En janvier",
+          "correct": false
+        },
+        {
+          "text": "En avril",
+          "correct": false
+        },
+        {
+          "text": "En septembre",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il tombe le 11 septembre du calendrier grégorien, à la fin de la saison des pluies.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_091",
+      "question": "Comment les Thaïlandais fêtent-ils Songkran, leur Nouvel An ?",
+      "answers": [
+        {
+          "text": "Avec une bataille d'eau géante",
+          "correct": true
+        },
+        {
+          "text": "Avec des feux d'artifice",
+          "correct": false
+        },
+        {
+          "text": "Avec des lanternes volantes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fête a lieu à la mi-avril, au plus chaud de l'année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_092",
+      "question": "Quelle est la date du « Vieux Nouvel An », fêté dans certaines régions de Russie et de Serbie ?",
+      "answers": [
+        {
+          "text": "Le 6 janvier",
+          "correct": false
+        },
+        {
+          "text": "Le 14 janvier",
+          "correct": true
+        },
+        {
+          "text": "Le 7 janvier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il correspond au 1er janvier du calendrier julien.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_093",
+      "question": "Quel État du Pacifique voit le premier le soleil du 1er janvier, grâce à son fuseau horaire de UTC+14 ?",
+      "answers": [
+        {
+          "text": "Tonga",
+          "correct": false
+        },
+        {
+          "text": "La Nouvelle-Zélande",
+          "correct": false
+        },
+        {
+          "text": "Kiribati",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'île Kiritimati, ou île de Noël, passe l'an neuf avant tout le monde.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_094",
+      "question": "Quel jour le Samoa a-t-il fait disparaître de son calendrier fin 2011 ?",
+      "answers": [
+        {
+          "text": "Le 30 décembre",
+          "correct": true
+        },
+        {
+          "text": "Le 25 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er janvier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'archipel a changé de côté de la ligne de changement de date pour commercer avec l'Australie.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_095",
+      "question": "Quelle heure est-il à Sydney quand minuit sonne à Paris le 31 décembre ?",
+      "answers": [
+        {
+          "text": "8 heures du soir, le 31 décembre",
+          "correct": false
+        },
+        {
+          "text": "10 heures du matin, le 1er janvier",
+          "correct": true
+        },
+        {
+          "text": "Minuit aussi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sydney est à UTC+11 en été, Paris à UTC+1 en hiver.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_096",
+      "question": "Combien de grains de raisin les Espagnols avalent-ils au rythme des cloches de minuit ?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 1,
+      "max": 60,
+      "unit": "raisin(s)",
+      "difficulty": "easy",
+      "fun_fact": "Un grain par coup de cloche : c'est pourquoi on les vend en boîte, pelés et épépinés.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_097",
+      "question": "Combien de fois les cloches des temples japonais sonnent-elles dans la nuit du Nouvel An ?",
+      "type": "estimate",
+      "answer": 108,
+      "min": 0,
+      "max": 500,
+      "unit": "coup(s)",
+      "difficulty": "medium",
+      "fun_fact": "Les 108 coups symbolisent les désirs terrestres que l'on laisse derrière soi avec l'ancienne année.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_098",
+      "question": "Combien d'heures s'écoulent entre le premier et le dernier passage à la nouvelle année sur Terre ?",
+      "type": "estimate",
+      "answer": 26,
+      "min": 0,
+      "max": 60,
+      "unit": "heure(s)",
+      "difficulty": "hard",
+      "fun_fact": "26 heures, entre UTC+14 aux îles de la Ligne (Kiribati) et UTC-12 sur les îles Baker et Howland.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_099",
+      "question": "En quelle année le pape Grégoire XIII a-t-il introduit le calendrier utilisé presque partout aujourd'hui ?",
+      "type": "estimate",
+      "answer": 1582,
+      "min": 1200,
+      "max": 1900,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "La France l'a adopté dès décembre de cette année-là ; l'Angleterre a attendu 1752.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_100",
+      "question": "En quelle année a été enregistré le sketch britannique « Dinner for One », diffusé chaque 31 décembre à la télévision allemande ?",
+      "type": "estimate",
+      "answer": 1963,
+      "min": 1900,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "La chaîne allemande NDR l'a enregistré en 1963 ; en Grande-Bretagne même, il est presque inconnu.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_101",
+      "question": "Quel pays a rejoint la zone euro le 1er janvier 2026 ?",
+      "answers": [
+        {
+          "text": "La Roumanie",
+          "correct": false
+        },
+        {
+          "text": "La Bulgarie",
+          "correct": true
+        },
+        {
+          "text": "La Pologne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est devenue le 21e membre de la zone euro.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_102",
+      "question": "Quelle équipe a remporté le Super Bowl LX en février 2026 ?",
+      "answers": [
+        {
+          "text": "Les Kansas City Chiefs",
+          "correct": false
+        },
+        {
+          "text": "Les Philadelphia Eagles",
+          "correct": false
+        },
+        {
+          "text": "Les Seattle Seahawks",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'était la finale du championnat de football américain de la saison 2025-2026.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_103",
+      "question": "Quel chanteur est monté sur scène lors du spectacle de mi-temps du Super Bowl LX en février 2026 ?",
+      "answers": [
+        {
+          "text": "Bad Bunny",
+          "correct": true
+        },
+        {
+          "text": "Rihanna",
+          "correct": false
+        },
+        {
+          "text": "Bruno Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chanteur portoricain a chanté en grande partie en espagnol.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_104",
+      "question": "Quelles villes italiennes ont organisé les Jeux olympiques d'hiver de février 2026 ?",
+      "answers": [
+        {
+          "text": "Turin et Sestrières",
+          "correct": false
+        },
+        {
+          "text": "Milan et Cortina d'Ampezzo",
+          "correct": true
+        },
+        {
+          "text": "Rome et Bormio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les épreuves sont réparties entre plusieurs sites du nord de l'Italie.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_105",
+      "question": "Quel pays est arrivé en tête du tableau des médailles des Jeux olympiques d'hiver de février 2026 ?",
+      "answers": [
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "La Norvège",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Norvège est le pays le plus médaillé de l'histoire des Jeux d'hiver.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_106",
+      "question": "Quel film a remporté l'Oscar du meilleur film en mars 2026 ?",
+      "answers": [
+        {
+          "text": "« One Battle After Another »",
+          "correct": true
+        },
+        {
+          "text": "« Sinners »",
+          "correct": false
+        },
+        {
+          "text": "« Marty Supreme »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film est signé Paul Thomas Anderson.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_107",
+      "question": "Quelle actrice a remporté l'Oscar de la meilleure actrice en mars 2026 ?",
+      "answers": [
+        {
+          "text": "Emma Stone",
+          "correct": false
+        },
+        {
+          "text": "Jessie Buckley",
+          "correct": true
+        },
+        {
+          "text": "Cynthia Erivo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'actrice est irlandaise.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_108",
+      "question": "Quel film a remporté l'Oscar du meilleur film d'animation en mars 2026 ?",
+      "answers": [
+        {
+          "text": "« Zootopie 2 »",
+          "correct": false
+        },
+        {
+          "text": "« Elio »",
+          "correct": false
+        },
+        {
+          "text": "« KPop Demon Hunters »",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film sur un groupe de pop qui chasse des démons a été un succès mondial sur Netflix.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_109",
+      "question": "Quel film norvégien a remporté l'Oscar du meilleur film international en mars 2026 ?",
+      "answers": [
+        {
+          "text": "« Sentimental Value »",
+          "correct": true
+        },
+        {
+          "text": "« Folktale »",
+          "correct": false
+        },
+        {
+          "text": "« Écho »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film est réalisé par le Norvégien Joachim Trier.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_110",
+      "question": "Quel record la mission Artemis II a-t-elle battu en avril 2026 ?",
+      "answers": [
+        {
+          "text": "La plus longue mission spatiale habitée",
+          "correct": false
+        },
+        {
+          "text": "La plus grande distance de la Terre atteinte par des humains",
+          "correct": true
+        },
+        {
+          "text": "La plus grande vitesse jamais atteinte par un vaisseau habité",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'équipage a battu le record d'éloignement détenu depuis Apollo 13.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_111",
+      "question": "Dans quel océan la capsule d'Artemis II a-t-elle amerri en avril 2026, après son tour de la Lune ?",
+      "answers": [
+        {
+          "text": "L'Atlantique",
+          "correct": false
+        },
+        {
+          "text": "L'océan Indien",
+          "correct": false
+        },
+        {
+          "text": "Le Pacifique",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les récupérations en mer suivent une procédure rodée depuis les missions Apollo.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_112",
+      "question": "Quel pays a remporté le Concours Eurovision de la chanson en mai 2026 ?",
+      "answers": [
+        {
+          "text": "La Bulgarie",
+          "correct": true
+        },
+        {
+          "text": "L'Autriche",
+          "correct": false
+        },
+        {
+          "text": "La Finlande",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la première victoire de ce pays dans le concours.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_113",
+      "question": "Dans quelle ville s'est déroulé l'Eurovision en mai 2026 ?",
+      "answers": [
+        {
+          "text": "Salzbourg",
+          "correct": false
+        },
+        {
+          "text": "Vienne",
+          "correct": true
+        },
+        {
+          "text": "Berne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La capitale autrichienne accueillait le concours après la victoire de l'Autriche en 2025.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_114",
+      "question": "Comment le Paris Saint-Germain a-t-il conservé la Ligue des champions fin mai 2026, à Budapest ?",
+      "answers": [
+        {
+          "text": "Par 3 à 0 contre le Bayern",
+          "correct": false
+        },
+        {
+          "text": "Par 1 à 0 contre le Real Madrid",
+          "correct": false
+        },
+        {
+          "text": "Aux tirs au but contre Arsenal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la deuxième Ligue des champions consécutive pour le club parisien.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_115",
+      "question": "Quel club a décroché en mai 2026 son premier titre de champion d'Angleterre depuis 2004 ?",
+      "answers": [
+        {
+          "text": "Arsenal",
+          "correct": true
+        },
+        {
+          "text": "Liverpool",
+          "correct": false
+        },
+        {
+          "text": "Manchester City",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le club londonien attendait ce titre depuis les « Invincibles ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_116",
+      "question": "Quels trois pays ont organisé la Coupe du monde de football qui a débuté en juin 2026 ?",
+      "answers": [
+        {
+          "text": "Les États-Unis, le Brésil et l'Argentine",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis, le Canada et le Mexique",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne, le Portugal et le Maroc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'était la première édition à 48 équipes et à trois pays hôtes.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_117",
+      "question": "Quelle sélection a remporté la Coupe du monde de football en juillet 2026 ?",
+      "answers": [
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Espagne ajoute ce titre à son premier, obtenu en 2010.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_118",
+      "question": "Qui a marqué en prolongation le seul but de la finale de la Coupe du monde en juillet 2026 ?",
+      "answers": [
+        {
+          "text": "Ferran Torres",
+          "correct": true
+        },
+        {
+          "text": "Lamine Yamal",
+          "correct": false
+        },
+        {
+          "text": "Dani Olmo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le but a été marqué en prolongation, après une finale très fermée.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_119",
+      "question": "Qui a reçu le Ballon d'or de la Coupe du monde de football en juillet 2026 ?",
+      "answers": [
+        {
+          "text": "Lamine Yamal",
+          "correct": false
+        },
+        {
+          "text": "Rodri",
+          "correct": true
+        },
+        {
+          "text": "Jude Bellingham",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce trophée récompense le meilleur joueur de la compétition.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_120",
+      "question": "Quel attaquant des Bleus a terminé meilleur buteur de la Coupe du monde 2026 ?",
+      "answers": [
+        {
+          "text": "Antoine Griezmann",
+          "correct": false
+        },
+        {
+          "text": "Ousmane Dembélé",
+          "correct": false
+        },
+        {
+          "text": "Kylian Mbappé",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a marqué dix buts pendant le tournoi.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_121",
+      "question": "Qui a battu Alexander Zverev en finale de Wimbledon en juillet 2026 ?",
+      "answers": [
+        {
+          "text": "Jannik Sinner",
+          "correct": true
+        },
+        {
+          "text": "Carlos Alcaraz",
+          "correct": false
+        },
+        {
+          "text": "Novak Djokovic",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le tournoi se joue sur gazon, à Londres.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_122",
+      "question": "Qui a remporté le Tour de France 2026, terminé à Paris ?",
+      "answers": [
+        {
+          "text": "Jonas Vingegaard",
+          "correct": false
+        },
+        {
+          "text": "Tadej Pogačar",
+          "correct": true
+        },
+        {
+          "text": "Remco Evenepoel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'arrivée finale se joue traditionnellement sur les Champs-Élysées.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_123",
+      "question": "Pour quelle découverte Karl Deisseroth, Peter Hegemann et Georg Nagel ont-ils reçu le prix Nobel de médecine en octobre 2026 ?",
+      "answers": [
+        {
+          "text": "Les vaccins à ARN messager",
+          "correct": false
+        },
+        {
+          "text": "L'édition du génome par CRISPR",
+          "correct": false
+        },
+        {
+          "text": "L'optogénétique, qui commande des neurones avec de la lumière",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La technique repose sur des protéines sensibles à la lumière, extraites d'algues.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_124",
+      "question": "Pour des travaux sur quel détecteur situé au pôle Sud Francis Halzen a-t-il reçu le prix Nobel de physique en octobre 2026 ?",
+      "answers": [
+        {
+          "text": "L'observatoire de neutrinos IceCube",
+          "correct": true
+        },
+        {
+          "text": "Le télescope BICEP",
+          "correct": false
+        },
+        {
+          "text": "Le détecteur Super-Kamiokande",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "IceCube utilise un kilomètre cube de glace antarctique pour détecter des neutrinos.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_125",
+      "question": "Quel joueur allemand a remporté Roland-Garros en juin 2026, son premier titre du Grand Chelem ?",
+      "answers": [
+        {
+          "text": "Jan-Lennard Struff",
+          "correct": false
+        },
+        {
+          "text": "Alexander Zverev",
+          "correct": true
+        },
+        {
+          "text": "Daniel Altmaier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il avait déjà joué plusieurs finales de Grand Chelem.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_126",
+      "question": "Quelle ville américaine accueillera les Jeux olympiques d'été de 2028 ?",
+      "answers": [
+        {
+          "text": "Houston",
+          "correct": false
+        },
+        {
+          "text": "Chicago",
+          "correct": false
+        },
+        {
+          "text": "Los Angeles",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce sera la troisième fois que la ville organise les Jeux d'été, après 1932 et 1984.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_127",
+      "question": "Dans quelle région du monde se dérouleront les Jeux olympiques d'hiver de 2030 ?",
+      "answers": [
+        {
+          "text": "Les Alpes françaises",
+          "correct": true
+        },
+        {
+          "text": "Les Rocheuses canadiennes",
+          "correct": false
+        },
+        {
+          "text": "Les Alpes autrichiennes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces Jeux sont répartis entre les régions Provence-Alpes-Côte d'Azur et Auvergne-Rhône-Alpes.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_128",
+      "question": "Quels pays accueilleront la Coupe du monde masculine de football en 2030 ?",
+      "answers": [
+        {
+          "text": "Le Brésil et l'Argentine",
+          "correct": false
+        },
+        {
+          "text": "Le Maroc, l'Espagne et le Portugal",
+          "correct": true
+        },
+        {
+          "text": "L'Arabie saoudite seule",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois matchs d'ouverture se joueront aussi en Amérique du Sud, pour le centenaire du tournoi.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_129",
+      "question": "Quelle cathédrale parisienne a rouvert ses portes en décembre 2024, cinq ans après son incendie ?",
+      "answers": [
+        {
+          "text": "Saint-Denis",
+          "correct": false
+        },
+        {
+          "text": "Sainte-Clotilde",
+          "correct": false
+        },
+        {
+          "text": "Notre-Dame de Paris",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'incendie d'avril 2019 avait détruit la flèche et une grande partie de la charpente.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_130",
+      "question": "Quel film a remporté l'Ours d'or de la Berlinale en février 2026 ?",
+      "answers": [
+        {
+          "text": "« Gelbe Briefe » (« Lettres jaunes »)",
+          "correct": true
+        },
+        {
+          "text": "« Das Lehrerzimmer »",
+          "correct": false
+        },
+        {
+          "text": "« Sterben »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est signé İlker Çatak, réalisateur de « La Salle des profs ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_131",
+      "question": "Quel petit insecte rouge à points noirs passe pour porter bonheur ?",
+      "answers": [
+        {
+          "text": "La libellule",
+          "correct": false
+        },
+        {
+          "text": "La coccinelle",
+          "correct": true
+        },
+        {
+          "text": "La luciole",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle doit son nom à la « bête à bon Dieu », que l'on ne tue pas.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_132",
+      "question": "Quel artisan, croisé le 1er janvier, passe pour porter chance ?",
+      "answers": [
+        {
+          "text": "Le boulanger",
+          "correct": false
+        },
+        {
+          "text": "Le facteur",
+          "correct": false
+        },
+        {
+          "text": "Le ramoneur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On lui serre la main ou on touche son bouton de col pour attirer la bonne fortune.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_133",
+      "question": "Quelle plante à quatre feuilles passe pour porter bonheur ?",
+      "answers": [
+        {
+          "text": "Le trèfle",
+          "correct": true
+        },
+        {
+          "text": "La fougère",
+          "correct": false
+        },
+        {
+          "text": "Le lierre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est très rare : on estime qu'il ne s'en trouve qu'un pour environ dix mille trèfles à trois feuilles.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_134",
+      "question": "Comment appelle-t-on la dernière salve d'un feu d'artifice, la plus fournie ?",
+      "answers": [
+        {
+          "text": "La clôture royale",
+          "correct": false
+        },
+        {
+          "text": "Le bouquet final",
+          "correct": true
+        },
+        {
+          "text": "La gerbe finale",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est tiré pour laisser au public une dernière impression de grandeur.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_135",
+      "question": "Quelle boisson chaude, épicée à la cannelle et à la girofle, réchauffe les fêtes d'hiver ?",
+      "answers": [
+        {
+          "text": "Le thé glacé",
+          "correct": false
+        },
+        {
+          "text": "Le cidre brut",
+          "correct": false
+        },
+        {
+          "text": "Le vin chaud",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le sert dans les marchés de Noël, en Alsace comme en Savoie.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_136",
+      "question": "Quelle région d'Épernay et de Reims est la seule à pouvoir donner son nom au vin pétillant des grandes fêtes ?",
+      "answers": [
+        {
+          "text": "La Champagne",
+          "correct": true
+        },
+        {
+          "text": "La Bourgogne",
+          "correct": false
+        },
+        {
+          "text": "L'Alsace",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son vignoble est classé au patrimoine mondial de l'UNESCO depuis 2015.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_137",
+      "question": "Dans quel pays a-t-on inventé le feu d'artifice ?",
+      "answers": [
+        {
+          "text": "En Italie",
+          "correct": false
+        },
+        {
+          "text": "En Chine",
+          "correct": true
+        },
+        {
+          "text": "En Perse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La poudre noire y a été mise au point autour du IXe siècle.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_138",
+      "question": "Quelle grande horloge sonne le Nouvel An à la télévision britannique ?",
+      "answers": [
+        {
+          "text": "Le carillon de Westminster Abbey",
+          "correct": false
+        },
+        {
+          "text": "Le Bourdon de Notre-Dame",
+          "correct": false
+        },
+        {
+          "text": "Big Ben",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En réalité, « Big Ben » désigne la cloche, pas la tour qui l'abrite.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_139",
+      "question": "Quel pont de Sydney sert de toile de fond au grand feu d'artifice de la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "Le Harbour Bridge",
+          "correct": true
+        },
+        {
+          "text": "Le Golden Gate",
+          "correct": false
+        },
+        {
+          "text": "Le Tower Bridge",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Australie passe l'an neuf bien avant l'Europe.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_140",
+      "question": "Quelle tour de Dubaï sert de support à un spectacle pyrotechnique le 31 décembre ?",
+      "answers": [
+        {
+          "text": "La Tour CN",
+          "correct": false
+        },
+        {
+          "text": "Le Burj Khalifa",
+          "correct": true
+        },
+        {
+          "text": "Les tours Petronas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Avec 828 mètres, c'est la plus haute tour du monde.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_141",
+      "question": "Devant quelle porte monumentale Berlin fête-t-il la Saint-Sylvestre ?",
+      "answers": [
+        {
+          "text": "La porte d'Ishtar",
+          "correct": false
+        },
+        {
+          "text": "La porte de Hal",
+          "correct": false
+        },
+        {
+          "text": "La porte de Brandebourg",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fête attire des centaines de milliers de personnes.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_142",
+      "question": "Comment appelle-t-on le défi de ne pas boire d'alcool pendant tout le mois de janvier ?",
+      "answers": [
+        {
+          "text": "Dry January",
+          "correct": true
+        },
+        {
+          "text": "Veganuary",
+          "correct": false
+        },
+        {
+          "text": "Mois sans tabac",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est arrivé en France sous le nom de « Défi de janvier ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_143",
+      "question": "Quelle couleur porte chance au Nouvel An chinois ?",
+      "answers": [
+        {
+          "text": "Le blanc",
+          "correct": false
+        },
+        {
+          "text": "Le rouge",
+          "correct": true
+        },
+        {
+          "text": "Le noir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le blanc est la couleur du deuil, donc à éviter.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_144",
+      "question": "Combien de coups sonne une horloge à minuit ?",
+      "answers": [
+        {
+          "text": "Vingt-quatre",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Douze",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beaucoup de pays comptent ces coups, ou les secondes avant minuit, à voix haute.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_145",
+      "question": "Quelle pression règne dans une bouteille de champagne ?",
+      "answers": [
+        {
+          "text": "Environ 6 bars",
+          "correct": true
+        },
+        {
+          "text": "Environ 1 bar",
+          "correct": false
+        },
+        {
+          "text": "Environ 20 bars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est environ trois fois la pression d'un pneu de voiture.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_146",
+      "question": "Quelle ville possède l'avenue de Champagne, bordée de maisons de renom ?",
+      "answers": [
+        {
+          "text": "Troyes",
+          "correct": false
+        },
+        {
+          "text": "Épernay",
+          "correct": true
+        },
+        {
+          "text": "Charleville-Mézières",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les caves, creusées sous l'avenue, représentent des kilomètres de galeries.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_147",
+      "question": "D'où vient l'usage de « sabrer » le champagne ?",
+      "answers": [
+        {
+          "text": "Des mousquetaires de Louis XIII",
+          "correct": false
+        },
+        {
+          "text": "Des chevaliers de Malte",
+          "correct": false
+        },
+        {
+          "text": "Des hussards de Napoléon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les officiers ouvraient les bouteilles d'un coup de sabre, parfois à cheval.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_148",
+      "question": "Comment appelle-t-on un vin effervescent produit hors de Champagne selon la même méthode traditionnelle ?",
+      "answers": [
+        {
+          "text": "Un crémant",
+          "correct": true
+        },
+        {
+          "text": "Un mousseux de table",
+          "correct": false
+        },
+        {
+          "text": "Une clairette",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Alsace, la Loire et la Bourgogne en produisent.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_149",
+      "question": "Quel élément chimique donne la couleur rouge aux feux d'artifice ?",
+      "answers": [
+        {
+          "text": "Le baryum",
+          "correct": false
+        },
+        {
+          "text": "Le strontium",
+          "correct": true
+        },
+        {
+          "text": "Le cuivre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le baryum donne du vert, le sodium du jaune.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_150",
+      "question": "Que signifie à peu près le titre du chant « Auld Lang Syne », entonné à minuit dans le monde anglophone ?",
+      "answers": [
+        {
+          "text": "« Vive l'année nouvelle »",
+          "correct": false
+        },
+        {
+          "text": "« Adieu, mon ami »",
+          "correct": false
+        },
+        {
+          "text": "« Les jours d'autrefois »",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le poème est du poète écossais Robert Burns, à la fin du XVIIIe siècle.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_151",
+      "question": "Quel morceau clôt traditionnellement le concert du Nouvel An des Philharmoniques de Vienne ?",
+      "answers": [
+        {
+          "text": "La Marche de Radetzky",
+          "correct": true
+        },
+        {
+          "text": "L'Ode à la joie",
+          "correct": false
+        },
+        {
+          "text": "La Marche turque",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le public y bat la mesure en frappant dans les mains.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_152",
+      "question": "Comment dit-on « Bonne année » en breton ?",
+      "answers": [
+        {
+          "text": "Nedeleg laouen",
+          "correct": false
+        },
+        {
+          "text": "Bloavezh mat",
+          "correct": true
+        },
+        {
+          "text": "Yec'hed mat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nedeleg laouen veut dire « Joyeux Noël » et yec'hed mat « Santé ! ».",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_153",
+      "question": "Dans quel pays se dispute le rallye-raid Dakar depuis 2020, avec un départ début janvier ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "Le Maroc",
+          "correct": false
+        },
+        {
+          "text": "L'Arabie saoudite",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La course a quitté l'Afrique en 2009, puis l'Amérique du Sud en 2020.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_154",
+      "question": "À qui attribue-t-on l'invention de la table de remuage, vers 1816 ?",
+      "answers": [
+        {
+          "text": "À la veuve Clicquot",
+          "correct": true
+        },
+        {
+          "text": "À Dom Pérignon",
+          "correct": false
+        },
+        {
+          "text": "À Napoléon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le remuage permet de chasser le dépôt de levures de la bouteille.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_155",
+      "question": "Combien de bouteilles de 75 cl contient une Mathusalem de champagne ?",
+      "answers": [
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Huit",
+          "correct": true
+        },
+        {
+          "text": "Douze",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle contient six litres, soit huit bouteilles standard.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_156",
+      "question": "Quelle appellation du Languedoc revendique le plus ancien vin pétillant du monde, vers 1531 ?",
+      "answers": [
+        {
+          "text": "La Clairette de Die",
+          "correct": false
+        },
+        {
+          "text": "Le Crémant d'Alsace",
+          "correct": false
+        },
+        {
+          "text": "La Blanquette de Limoux",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les moines de l'abbaye de Saint-Hilaire l'auraient inventé.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_157",
+      "question": "Quel élément chimique donne la couleur bleue aux feux d'artifice, la plus difficile à réussir ?",
+      "answers": [
+        {
+          "text": "Le cuivre",
+          "correct": true
+        },
+        {
+          "text": "Le strontium",
+          "correct": false
+        },
+        {
+          "text": "Le sodium",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le bleu pur est très sensible à la chaleur de combustion.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_158",
+      "question": "Quelle famille d'artificiers d'origine italienne, installée à Paris en 1739, a tiré les feux des rois de France ?",
+      "answers": [
+        {
+          "text": "Les Lumière",
+          "correct": false
+        },
+        {
+          "text": "Les Ruggieri",
+          "correct": true
+        },
+        {
+          "text": "Les Gaumont",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leurs descendants ont tiré des feux d'artifice pour de nombreuses fêtes officielles.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_159",
+      "question": "En quelle année les Philharmoniques de Vienne ont-ils donné leur tout premier concert du Nouvel An ?",
+      "answers": [
+        {
+          "text": "En 1959",
+          "correct": false
+        },
+        {
+          "text": "En 1900",
+          "correct": false
+        },
+        {
+          "text": "En 1939",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le premier concert a eu lieu le 31 décembre 1939 ; il a ensuite été déplacé au 1er janvier.",
+      "category": "Nouvel An"
+    },
+    {
+      "id": "nouvel_an_fr_160",
+      "question": "Qui tire l'essentiel de ses ressources de la vente de feux d'artifice de la Saint-Sylvestre en Islande ?",
+      "answers": [
+        {
+          "text": "Les équipes de sauvetage bénévoles",
+          "correct": true
+        },
+        {
+          "text": "Les églises",
+          "correct": false
+        },
+        {
+          "text": "Les écoles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les ventes financent l'achat de matériel de secours dans tout le pays.",
+      "category": "Nouvel An"
+    }
+  ]
+}

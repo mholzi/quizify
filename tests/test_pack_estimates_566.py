@@ -115,7 +115,12 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="new-year",
-        packs=("silvester-de", "new-years-eve-en", "nochevieja-es"),
+        packs=(
+            "silvester-de",
+            "new-years-eve-en",
+            "nochevieja-es",
+            "nouvel-an-fr",
+        ),
     ),
     # October's seasonal packs (#948), same shape as the holiday packs above.
     EstimateSet(
