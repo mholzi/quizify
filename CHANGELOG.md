@@ -5,6 +5,26 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.29.0-RC2] — 2026-12-01
+
+**Quizify Speaks French, Fully Stocked**
+
+Since 1.28.0 the library grew to 11,091 questions in 78 packs, and French is now a complete fourth game language.
+
+### 🇫🇷 French for everyone
+
+The interface, narration and host setup all work in French, next to German, English and Spanish. Individuals are addressed as "tu", groups as "vous".
+
+### 📚 Nineteen French packs
+
+Every pack is written in French rather than translated, with francophone angles from Belgium to Québec and Africa. New ones include Sport, Pop Culture, Video Games, Art & Literature, Estimation and a Picture Round, plus seasonal packs for New Year's Eve, the World Cup and Halloween.
+
+### 🛡️ Safer pack suggestions
+
+Text in anonymous pack submissions now appears as plain text in GitHub issues, so embedded links and images no longer render.
+
+Also: unused code removed and linting tooling updated.
+
 ## [1.29.0-RC1] — 2026-11-30
 
 **Quizify Speaks French**
