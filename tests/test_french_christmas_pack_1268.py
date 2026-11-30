@@ -78,7 +78,7 @@ def test_picker_pins_the_french_pack_in_season() -> None:
         if meta.get("language") == "fr"
     }
     assert pick_active_season(library, date(2026, 12, 10)) == SLUG
-    assert pick_active_season(library, date(2026, 6, 10)) is None
+    assert pick_active_season(library, date(2026, 9, 15)) is None
 
 
 def test_season_reaches_the_pack_metadata() -> None:
