@@ -1,0 +1,3323 @@
+{
+  "name": "Culture pop",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "popculture",
+  "questions": [
+    {
+      "id": "pop_fr_001",
+      "question": "Quelle chanson de Claude François est devenue « My Way » dans la version de Frank Sinatra ?",
+      "answers": [
+        {
+          "text": "Comme d'habitude",
+          "correct": true
+        },
+        {
+          "text": "Cette année-là",
+          "correct": false
+        },
+        {
+          "text": "Le Téléphone pleure",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les paroles anglaises sont de Paul Anka, qui a entendu la chanson en France avant de la faire adapter.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_002",
+      "question": "Qui était le chanteur du groupe Téléphone, formé à Paris en 1976 ?",
+      "answers": [
+        {
+          "text": "Bernard Lavilliers",
+          "correct": false
+        },
+        {
+          "text": "Jean-Louis Aubert",
+          "correct": true
+        },
+        {
+          "text": "Renaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe s'est séparé en 1986, après dix ans de concerts et quatre albums.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_003",
+      "question": "Quel groupe français a chanté « L'Aventurier » en 1982 ?",
+      "answers": [
+        {
+          "text": "Téléphone",
+          "correct": false
+        },
+        {
+          "text": "Trust",
+          "correct": false
+        },
+        {
+          "text": "Indochine",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chanteur Nicola Sirkis a fondé le groupe à Paris en 1981.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_004",
+      "question": "Quel parfum, lancé en 1921, est le plus célèbre de Coco Chanel ?",
+      "answers": [
+        {
+          "text": "N° 5",
+          "correct": true
+        },
+        {
+          "text": "N° 19",
+          "correct": false
+        },
+        {
+          "text": "Coco Mademoiselle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est resté un best-seller pendant plus d'un siècle.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_005",
+      "question": "Quelle chanteuse surnommée « la Môme » a enregistré « La Vie en rose » ?",
+      "answers": [
+        {
+          "text": "Barbara",
+          "correct": false
+        },
+        {
+          "text": "Édith Piaf",
+          "correct": true
+        },
+        {
+          "text": "Dalida",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a enregistré cette chanson à la fin des années 1940, et elle est devenue son titre le plus connu dans le monde.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_006",
+      "question": "Quelle chaîne diffusait « Les Guignols de l'info », la satire en marionnettes lancée en 1988 ?",
+      "answers": [
+        {
+          "text": "TF1",
+          "correct": false
+        },
+        {
+          "text": "France 2",
+          "correct": false
+        },
+        {
+          "text": "Canal+",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Inspirée du « Spitting Image » britannique, l'émission s'est arrêtée en 2018 après trente ans d'antenne.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_007",
+      "question": "Dans quelle ville se tient chaque été le festival des Vieilles Charrues ?",
+      "answers": [
+        {
+          "text": "Carhaix",
+          "correct": true
+        },
+        {
+          "text": "Lorient",
+          "correct": false
+        },
+        {
+          "text": "Quimper",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce festival breton se déroule à Carhaix-Plouguer, dans le Finistère, depuis 1992.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_008",
+      "question": "Quel dessinateur suisse a créé Titeuf, le garçon à la mèche blonde ?",
+      "answers": [
+        {
+          "text": "Derib",
+          "correct": false
+        },
+        {
+          "text": "Zep",
+          "correct": true
+        },
+        {
+          "text": "Cosey",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Philippe Chappuis, dit Zep, est originaire de Genève ; Titeuf est apparu en 1992.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_009",
+      "question": "Dans quel manga le héros Luffy rêve-t-il de devenir roi des pirates ?",
+      "answers": [
+        {
+          "text": "Naruto",
+          "correct": false
+        },
+        {
+          "text": "Bleach",
+          "correct": false
+        },
+        {
+          "text": "One Piece",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le manga a été lancé au Japon en 1997 par Eiichirō Oda.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_010",
+      "question": "Au Québec, comment appelle-t-on couramment une voiture ?",
+      "answers": [
+        {
+          "text": "Un char",
+          "correct": true
+        },
+        {
+          "text": "Une bagnole",
+          "correct": false
+        },
+        {
+          "text": "Un tacot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Char » est l'usage courant au Québec ; « voiture » sonne plus formel.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_011",
+      "question": "Qui a présenté la version française de « Qui veut gagner des millions ? » lors de son lancement en 2000 ?",
+      "answers": [
+        {
+          "text": "Arthur",
+          "correct": false
+        },
+        {
+          "text": "Jean-Pierre Foucault",
+          "correct": true
+        },
+        {
+          "text": "Julien Courbet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'émission a démarré sur TF1 en septembre 2000, et la phrase « C'est votre dernier mot ? » est entrée dans le langage courant.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_012",
+      "question": "Quel héros de jeu vidéo français, créé par Michel Ancel en 1995, n'a ni bras ni jambes ?",
+      "answers": [
+        {
+          "text": "Sonic",
+          "correct": false
+        },
+        {
+          "text": "Crash Bandicoot",
+          "correct": false
+        },
+        {
+          "text": "Rayman",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses mains, ses pieds et sa tête flottent sans être reliés au corps.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_013",
+      "question": "Quelle chanteuse a fait un tube avec « Je veux » en 2010 ?",
+      "answers": [
+        {
+          "text": "Zaz",
+          "correct": true
+        },
+        {
+          "text": "Coeur de pirate",
+          "correct": false
+        },
+        {
+          "text": "Mélissa M",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zaz est le nom de scène d'Isabelle Geffroy, qui chantait d'abord dans la rue, à Montmartre.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_014",
+      "question": "Quel duo français a sorti l'album « Moon Safari » en 1998 ?",
+      "answers": [
+        {
+          "text": "Cassius",
+          "correct": false
+        },
+        {
+          "text": "Air",
+          "correct": true
+        },
+        {
+          "text": "Justice",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cet album planant, venu de Versailles, a fait connaître le « French Touch » bien au-delà de la France.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_015",
+      "question": "Quel dessinateur belge a créé Gaston Lagaffe ?",
+      "answers": [
+        {
+          "text": "Peyo",
+          "correct": false
+        },
+        {
+          "text": "Jijé",
+          "correct": false
+        },
+        {
+          "text": "André Franquin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gaston est apparu en 1957 dans le journal « Spirou ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_016",
+      "question": "Quel acteur d'action belge est surnommé « le Muscle de Bruxelles » ?",
+      "answers": [
+        {
+          "text": "Jean-Claude Van Damme",
+          "correct": true
+        },
+        {
+          "text": "Dolph Lundgren",
+          "correct": false
+        },
+        {
+          "text": "Arnold Schwarzenegger",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'est fait connaître en 1988 dans « Bloodsport ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_017",
+      "question": "Quel animateur a présenté « Questions pour un champion » de 1988 à 2016 ?",
+      "answers": [
+        {
+          "text": "Nagui",
+          "correct": false
+        },
+        {
+          "text": "Julien Lepers",
+          "correct": true
+        },
+        {
+          "text": "Jean-Pierre Foucault",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été remplacé en 2016 par Samuel Étienne.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_018",
+      "question": "Quelle héroïne des albums de Gilbert Delahaye et Marcel Marlier est née en 1954 ?",
+      "answers": [
+        {
+          "text": "Caroline",
+          "correct": false
+        },
+        {
+          "text": "Mafalda",
+          "correct": false
+        },
+        {
+          "text": "Martine",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est apparue en 1954 dans « Martine à la ferme » et compte une soixantaine d'albums.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_019",
+      "question": "Quel musée parisien expose des figures de cire de célébrités depuis 1882 ?",
+      "answers": [
+        {
+          "text": "Le musée Grévin",
+          "correct": true
+        },
+        {
+          "text": "Le musée Rodin",
+          "correct": false
+        },
+        {
+          "text": "Le Palais de Tokyo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est situé sur les Grands Boulevards, à Paris.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_020",
+      "question": "Quel couturier français a habillé Madonna d'un corset conique pour sa tournée de 1990 ?",
+      "answers": [
+        {
+          "text": "Yves Saint Laurent",
+          "correct": false
+        },
+        {
+          "text": "Jean Paul Gaultier",
+          "correct": true
+        },
+        {
+          "text": "Karl Lagerfeld",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est aussi célèbre pour la marinière, devenue sa signature.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_021",
+      "question": "Dans quelle ville se déroule la série quotidienne « Plus belle la vie », diffusée de 2004 à 2022 ?",
+      "answers": [
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Toulouse",
+          "correct": false
+        },
+        {
+          "text": "Marseille",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se passe dans un quartier imaginaire, le Mistral, et a été tournée dans des studios de la Belle de Mai.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_022",
+      "question": "Quel duo est l'auteur de « Marcia Baïla », hit de 1984 ?",
+      "answers": [
+        {
+          "text": "Les Rita Mitsouko",
+          "correct": true
+        },
+        {
+          "text": "Les Négresses Vertes",
+          "correct": false
+        },
+        {
+          "text": "Niagara",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Catherine Ringer et Fred Chichin ont formé ce duo, dont la chanson rend hommage à une danseuse prénommée Marcia.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_023",
+      "question": "Quel auteur a écrit et illustré « Le Petit Prince », publié en 1943 ?",
+      "answers": [
+        {
+          "text": "Jules Verne",
+          "correct": false
+        },
+        {
+          "text": "Antoine de Saint-Exupéry",
+          "correct": true
+        },
+        {
+          "text": "Marcel Pagnol",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Publié d'abord à New York, il a été traduit dans des centaines de langues et de dialectes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_024",
+      "question": "Quel petit animal accompagne Spirou ?",
+      "answers": [
+        {
+          "text": "Un chat nommé Mistigri",
+          "correct": false
+        },
+        {
+          "text": "Un renard nommé Roux",
+          "correct": false
+        },
+        {
+          "text": "Un écureuil nommé Spip",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spirou est un groom d'hôtel créé en 1938, et Spip l'accompagne depuis ses débuts.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_025",
+      "question": "Dans quelle région de la Gaule se trouve le village d'Astérix ?",
+      "answers": [
+        {
+          "text": "L'Armorique",
+          "correct": true
+        },
+        {
+          "text": "L'Aquitaine",
+          "correct": false
+        },
+        {
+          "text": "La Narbonnaise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Armorique correspond à peu près à la Bretagne actuelle.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_026",
+      "question": "Quelle sitcom québécoise des années 1990 met en scène Popa, Moman et leurs enfants ?",
+      "answers": [
+        {
+          "text": "Les Filles de Caleb",
+          "correct": false
+        },
+        {
+          "text": "La Petite Vie",
+          "correct": true
+        },
+        {
+          "text": "Rue des Pignons",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Créée par Claude Meunier, elle a été diffusée sur Radio-Canada de 1993 à 1998.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_027",
+      "question": "Quel chanteur d'origine arménienne a interprété « La Bohème » en 1965 ?",
+      "answers": [
+        {
+          "text": "Georges Brassens",
+          "correct": false
+        },
+        {
+          "text": "Yves Montand",
+          "correct": false
+        },
+        {
+          "text": "Charles Aznavour",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Né Shahnourh Varinag Aznavourian, il a écrit ou chanté plus d'un millier de chansons.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_028",
+      "question": "Quel mot de la musique des années 1960 en France, venu du « yeah, yeah » des Beatles, désigne un style de pop ?",
+      "answers": [
+        {
+          "text": "Yéyé",
+          "correct": true
+        },
+        {
+          "text": "Twist",
+          "correct": false
+        },
+        {
+          "text": "Scoubidou",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il désigne une vague de chanteurs très jeunes, comme Sylvie Vartan, France Gall ou Françoise Hardy.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_029",
+      "question": "Sur les rives de quel lac se tient chaque été le Montreux Jazz Festival ?",
+      "answers": [
+        {
+          "text": "Le lac de Neuchâtel",
+          "correct": false
+        },
+        {
+          "text": "Le lac Léman",
+          "correct": true
+        },
+        {
+          "text": "Le lac de Constance",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Créé en 1967 par Claude Nobs, le festival a inspiré à Deep Purple « Smoke on the Water ». En 1971, le casino de Montreux avait brûlé.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_030",
+      "question": "Sur quelle radio est diffusé « Le Jeu des 1000 euros » ?",
+      "answers": [
+        {
+          "text": "Europe 1",
+          "correct": false
+        },
+        {
+          "text": "RTL",
+          "correct": false
+        },
+        {
+          "text": "France Inter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lancé en 1958 sous le nom de « Jeu des 1000 francs », c'est l'un des plus anciens jeux de la radio française.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_031",
+      "question": "Au Québec, que veut dire « magasiner » ?",
+      "answers": [
+        {
+          "text": "Faire des courses",
+          "correct": true
+        },
+        {
+          "text": "Cuisiner",
+          "correct": false
+        },
+        {
+          "text": "Voyager",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On dit aussi « magasinage » pour le nom, à la place de « shopping ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_032",
+      "question": "Quels personnages déjantés sont nés dans la série « Rayman : Raving Rabbids » ?",
+      "answers": [
+        {
+          "text": "Les Minions",
+          "correct": false
+        },
+        {
+          "text": "Les Lapins crétins",
+          "correct": true
+        },
+        {
+          "text": "Les Lemmings",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils sont devenus la mascotte la plus connue d'Ubisoft, avec des séries télévisées, des films et des jouets.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_033",
+      "question": "« Meuf » est le verlan de quel mot ?",
+      "answers": [
+        {
+          "text": "Mère",
+          "correct": false
+        },
+        {
+          "text": "Fille",
+          "correct": false
+        },
+        {
+          "text": "Femme",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le verlan, ou « l'envers », consiste à inverser les syllabes d'un mot : « l'envers » donne « verlan ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_034",
+      "question": "Quel cow-boy « tire plus vite que son ombre » ?",
+      "answers": [
+        {
+          "text": "Lucky Luke",
+          "correct": true
+        },
+        {
+          "text": "Buffalo Bill",
+          "correct": false
+        },
+        {
+          "text": "Blueberry",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il affronte les frères Dalton dans de nombreux albums.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_035",
+      "question": "Comment s'appelle en français l'école de sorcellerie de Harry Potter ?",
+      "answers": [
+        {
+          "text": "Beauxbâtons",
+          "correct": false
+        },
+        {
+          "text": "Poudlard",
+          "correct": true
+        },
+        {
+          "text": "Durmstrang",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom a été imaginé par le traducteur français, Jean-François Ménard.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_036",
+      "question": "Quel auteur japonais a créé « Dragon Ball » ?",
+      "answers": [
+        {
+          "text": "Eiichirō Oda",
+          "correct": false
+        },
+        {
+          "text": "Osamu Tezuka",
+          "correct": false
+        },
+        {
+          "text": "Akira Toriyama",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi dessiné les personnages de « Dragon Quest ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_037",
+      "question": "Comment s'appelle le sorcier qui poursuit les Schtroumpfs dans les albums de Peyo ?",
+      "answers": [
+        {
+          "text": "Gargamel",
+          "correct": true
+        },
+        {
+          "text": "Saroumane",
+          "correct": false
+        },
+        {
+          "text": "Merlin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son chat s'appelle Azraël.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_038",
+      "question": "En quelle année Euro Disney, aujourd'hui Disneyland Paris, a-t-il ouvert ses portes à Marne-la-Vallée ?",
+      "answers": [
+        {
+          "text": "1989",
+          "correct": false
+        },
+        {
+          "text": "1992",
+          "correct": true
+        },
+        {
+          "text": "1995",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le parc a ouvert le 12 avril 1992.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_039",
+      "question": "Quel grand salon français, créé en 1999, est consacré à la culture japonaise ?",
+      "answers": [
+        {
+          "text": "Comic Con Paris",
+          "correct": false
+        },
+        {
+          "text": "Paris Games Week",
+          "correct": false
+        },
+        {
+          "text": "Japan Expo",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il se tient chaque été près de Paris.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_040",
+      "question": "Sur quelle radio l'émission « Salut les copains » a-t-elle été lancée en 1959, pour lancer le mouvement yéyé ?",
+      "answers": [
+        {
+          "text": "Europe 1",
+          "correct": true
+        },
+        {
+          "text": "RTL",
+          "correct": false
+        },
+        {
+          "text": "France Inter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Daniel Filipacchi en a fait un magazine en 1962, devenu une référence de la jeunesse des années 1960.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_041",
+      "question": "Quel chanteur québécois est l'auteur de « Le Tour de l'île », en 1975 ?",
+      "answers": [
+        {
+          "text": "Gilles Vigneault",
+          "correct": false
+        },
+        {
+          "text": "Félix Leclerc",
+          "correct": true
+        },
+        {
+          "text": "Robert Charlebois",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est considéré comme l'un des pères de la chanson québécoise moderne.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_042",
+      "question": "Quel chanteur était surnommé « l'idole des jeunes » ?",
+      "answers": [
+        {
+          "text": "Eddy Mitchell",
+          "correct": false
+        },
+        {
+          "text": "Claude François",
+          "correct": false
+        },
+        {
+          "text": "Johnny Hallyday",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À sa mort, en décembre 2017, un hommage populaire a réuni une foule immense sur les Champs-Élysées.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_043",
+      "question": "Quelle chanteuse américaine est surnommée « la reine de la pop » ?",
+      "answers": [
+        {
+          "text": "Madonna",
+          "correct": true
+        },
+        {
+          "text": "Whitney Houston",
+          "correct": false
+        },
+        {
+          "text": "Tina Turner",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a sorti son premier album en 1983.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_044",
+      "question": "Quel vizir veut devenir calife à la place du calife ?",
+      "answers": [
+        {
+          "text": "Panoramix",
+          "correct": false
+        },
+        {
+          "text": "Iznogoud",
+          "correct": true
+        },
+        {
+          "text": "Ali Baba",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Créé par Goscinny et Tabary, il a été publié à partir de 1962 dans le journal « Record ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_045",
+      "question": "Quel groupe britannique a chanté « Bohemian Rhapsody » en 1975 ?",
+      "answers": [
+        {
+          "text": "Pink Floyd",
+          "correct": false
+        },
+        {
+          "text": "The Rolling Stones",
+          "correct": false
+        },
+        {
+          "text": "Queen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le titre dure près de six minutes, bien plus que les chansons habituelles de l'époque.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_046",
+      "question": "Quelle salle parisienne du boulevard des Capucines a accueilli Édith Piaf, Johnny Hallyday et les Beatles ?",
+      "answers": [
+        {
+          "text": "L'Olympia",
+          "correct": true
+        },
+        {
+          "text": "Le Zénith",
+          "correct": false
+        },
+        {
+          "text": "L'Alhambra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est dirigée à partir de 1954 par Bruno Coquatrix, qui en a fait la salle mythique du music-hall.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_047",
+      "question": "Dans quelle ville se tient chaque juillet un grand festival de théâtre fondé par Jean Vilar en 1947 ?",
+      "answers": [
+        {
+          "text": "Aix-en-Provence",
+          "correct": false
+        },
+        {
+          "text": "Avignon",
+          "correct": true
+        },
+        {
+          "text": "Orange",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se tient dans la cour d'honneur du palais des Papes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_048",
+      "question": "Quel poète-chanteur québécois a écrit « Gens du pays », chantée aux anniversaires au Québec ?",
+      "answers": [
+        {
+          "text": "Félix Leclerc",
+          "correct": false
+        },
+        {
+          "text": "Robert Charlebois",
+          "correct": false
+        },
+        {
+          "text": "Gilles Vigneault",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On chante souvent « Mon cher ami, c'est à ton tour de te laisser parler d'amour » à la place de « Joyeux anniversaire ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_049",
+      "question": "Quel auteur belge a écrit et dessiné « Les Aventures de Tintin » ?",
+      "answers": [
+        {
+          "text": "Hergé",
+          "correct": true
+        },
+        {
+          "text": "Peyo",
+          "correct": false
+        },
+        {
+          "text": "Franquin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son pseudonyme vient de ses initiales inversées, G.R., prononcées à la française : « Hergé ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_050",
+      "question": "Qui a écrit les scénarios d'Astérix ?",
+      "answers": [
+        {
+          "text": "Albert Uderzo",
+          "correct": false
+        },
+        {
+          "text": "René Goscinny",
+          "correct": true
+        },
+        {
+          "text": "Morris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi écrit « Lucky Luke » et « Le Petit Nicolas », avant de mourir en 1977.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_051",
+      "question": "Quel groupe antillais a popularisé le zouk dans les années 1980 ?",
+      "answers": [
+        {
+          "text": "Zouk Machine",
+          "correct": false
+        },
+        {
+          "text": "Malavoi",
+          "correct": false
+        },
+        {
+          "text": "Kassav'",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur tube « Zouk-la sé sèl médikaman nou ni », en 1984, est devenu l'hymne du genre.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_052",
+      "question": "Quel youtubeur français, de son vrai nom Lucas Hauchard, est l'un des plus suivis du pays ?",
+      "answers": [
+        {
+          "text": "Squeezie",
+          "correct": true
+        },
+        {
+          "text": "Cyprien",
+          "correct": false
+        },
+        {
+          "text": "Norman",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il fait des vidéos de jeux vidéo, de défis et de divertissement depuis le début des années 2010.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_053",
+      "question": "Quel Pokémon électrique jaune est la mascotte de la franchise ?",
+      "answers": [
+        {
+          "text": "Salamèche",
+          "correct": false
+        },
+        {
+          "text": "Pikachu",
+          "correct": true
+        },
+        {
+          "text": "Bulbizarre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom vient des mots japonais « pika » (étincelle) et « chu » (couinement).",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_054",
+      "question": "De quel pays est originaire le style musical « coupé-décalé » ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": false
+        },
+        {
+          "text": "La Côte d'Ivoire",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né au début des années 2000 dans la diaspora ivoirienne, à Paris et à Abidjan.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_055",
+      "question": "Quel chanteur belge est l'auteur de « Ne me quitte pas » ?",
+      "answers": [
+        {
+          "text": "Jacques Brel",
+          "correct": true
+        },
+        {
+          "text": "Léo Ferré",
+          "correct": false
+        },
+        {
+          "text": "Gilbert Bécaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Né à Schaerbeek, près de Bruxelles, il a arrêté la scène en 1966, à 37 ans, pour se consacrer au cinéma et à la navigation.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_056",
+      "question": "Dans quel jeu de cartes français doit-on parcourir 1 000 bornes en évitant crevaisons et pannes d'essence ?",
+      "answers": [
+        {
+          "text": "La Bataille",
+          "correct": false
+        },
+        {
+          "text": "Le Mille Bornes",
+          "correct": true
+        },
+        {
+          "text": "Le Dobble",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été inventé en 1954 par Edmond Dujardin.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_057",
+      "question": "Quel chanteur sénégalais a enregistré « 7 Seconds » avec Neneh Cherry en 1994 ?",
+      "answers": [
+        {
+          "text": "Salif Keita",
+          "correct": false
+        },
+        {
+          "text": "Ismaël Lô",
+          "correct": false
+        },
+        {
+          "text": "Youssou N'Dour",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est le principal représentant du mbalax, style né à Dakar.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_058",
+      "question": "Dans quel album Tintin et ses amis marchent-ils sur la Lune ?",
+      "answers": [
+        {
+          "text": "On a marché sur la Lune",
+          "correct": true
+        },
+        {
+          "text": "Objectif Lune",
+          "correct": false
+        },
+        {
+          "text": "Vol 714 pour Sydney",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Paru en 1954, il précède de quinze ans la mission Apollo 11.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_059",
+      "question": "Quel chanteur est l'auteur de « Mistral gagnant », qui évoque des bonbons d'enfance ?",
+      "answers": [
+        {
+          "text": "Alain Souchon",
+          "correct": false
+        },
+        {
+          "text": "Renaud",
+          "correct": true
+        },
+        {
+          "text": "Maxime Le Forestier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a écrite en 1985 pour sa fille Lolita, alors toute petite.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_060",
+      "question": "Quels petits personnages jaunes, imaginés par le Français Pierre Coffin, parlent un langage inventé ?",
+      "answers": [
+        {
+          "text": "Les Schtroumpfs",
+          "correct": false
+        },
+        {
+          "text": "Les Lapins crétins",
+          "correct": false
+        },
+        {
+          "text": "Les Minions",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pierre Coffin prête lui-même sa voix aux Minions.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_061",
+      "question": "Quel hebdomadaire satirique, paru pour la première fois en 1915, a pour emblème un canard ?",
+      "answers": [
+        {
+          "text": "Le Canard enchaîné",
+          "correct": true
+        },
+        {
+          "text": "Charlie Hebdo",
+          "correct": false
+        },
+        {
+          "text": "Le Figaro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il paraît le mercredi et vit sans publicité.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_062",
+      "question": "Quelle statue d'un petit garçon qui fait pipi est l'un des symboles de Bruxelles ?",
+      "answers": [
+        {
+          "text": "L'Atomium",
+          "correct": false
+        },
+        {
+          "text": "Le Manneken-Pis",
+          "correct": true
+        },
+        {
+          "text": "Le Mont des Arts",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa garde-robe compte plusieurs centaines de costumes offerts par des visiteurs du monde entier.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_063",
+      "question": "Quelle chanteuse a enregistré « Paroles, paroles » avec Alain Delon ?",
+      "answers": [
+        {
+          "text": "Mireille Mathieu",
+          "correct": false
+        },
+        {
+          "text": "Sheila",
+          "correct": false
+        },
+        {
+          "text": "Dalida",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Alain Delon n'y chante pas : il parle. Dalida, elle, était née au Caire, de parents italiens.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_064",
+      "question": "Quel personnage masqué créé en 1911 par Pierre Souvestre et Marcel Allain terrorise Paris ?",
+      "answers": [
+        {
+          "text": "Fantômas",
+          "correct": true
+        },
+        {
+          "text": "Arsène Lupin",
+          "correct": false
+        },
+        {
+          "text": "Rouletabille",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les surréalistes l'ont adopté, et il a connu plusieurs adaptations au cinéma.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_065",
+      "question": "Quel est le nom du cheval de Lucky Luke ?",
+      "answers": [
+        {
+          "text": "Rantanplan",
+          "correct": false
+        },
+        {
+          "text": "Jolly Jumper",
+          "correct": true
+        },
+        {
+          "text": "Pégase",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il commente souvent l'action avec ironie.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_066",
+      "question": "Quelle musique dansante de Kinshasa et Brazzaville a été inscrite par l'Unesco au patrimoine immatériel en 2021 ?",
+      "answers": [
+        {
+          "text": "Le coupé-décalé",
+          "correct": false
+        },
+        {
+          "text": "Le mbalax",
+          "correct": false
+        },
+        {
+          "text": "La rumba congolaise",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a conquis toute l'Afrique francophone bien avant l'arrivée du hip-hop.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_067",
+      "question": "Quel animal jaune à longue queue a été imaginé par Franquin ?",
+      "answers": [
+        {
+          "text": "Le Marsupilami",
+          "correct": true
+        },
+        {
+          "text": "Le Schtroumpf",
+          "correct": false
+        },
+        {
+          "text": "Le Spip",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son cri célèbre est « Houba ! ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_068",
+      "question": "Quel manga suit les aventures du jeune Sangoku, à la recherche de boules de cristal ?",
+      "answers": [
+        {
+          "text": "Naruto",
+          "correct": false
+        },
+        {
+          "text": "Dragon Ball",
+          "correct": true
+        },
+        {
+          "text": "One Piece",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'anime est arrivé en France en 1988, et le manga a été publié par Glénat à partir de 1993.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_069",
+      "question": "Comment s'appelle le druide du village d'Astérix ?",
+      "answers": [
+        {
+          "text": "Abraracourcix",
+          "correct": false
+        },
+        {
+          "text": "Assurancetourix",
+          "correct": false
+        },
+        {
+          "text": "Panoramix",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il prépare la potion magique qui donne une force surhumaine aux Gaulois.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_070",
+      "question": "Quel duo français de musique électronique se produit avec des casques de robots ?",
+      "answers": [
+        {
+          "text": "Daft Punk",
+          "correct": true
+        },
+        {
+          "text": "Air",
+          "correct": false
+        },
+        {
+          "text": "Justice",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les deux membres ont annoncé leur séparation en 2021 par une vidéo intitulée « Epilogue ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_071",
+      "question": "Quel capitaine, ami de Tintin, est célèbre pour ses jurons comme « Mille milliards de mille sabords ! » ?",
+      "answers": [
+        {
+          "text": "Tournesol",
+          "correct": false
+        },
+        {
+          "text": "Haddock",
+          "correct": true
+        },
+        {
+          "text": "Nestor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hergé le fait apparaître pour la première fois dans « Le Crabe aux pinces d'or » en 1941.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_072",
+      "question": "Quel acteur a joué le commissaire Maigret à la télévision française de 1991 à 2005 ?",
+      "answers": [
+        {
+          "text": "Jean Richard",
+          "correct": false
+        },
+        {
+          "text": "Michel Serrault",
+          "correct": false
+        },
+        {
+          "text": "Bruno Cremer",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a interprété le rôle dans plus de cinquante épisodes de la série.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_073",
+      "question": "Quel DJ français a produit « When Love Takes Over » avec Kelly Rowland en 2009 ?",
+      "answers": [
+        {
+          "text": "David Guetta",
+          "correct": true
+        },
+        {
+          "text": "Bob Sinclar",
+          "correct": false
+        },
+        {
+          "text": "Martin Solveig",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né à Paris, il a débuté comme DJ dans des clubs parisiens avant de conquérir les classements américains.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_074",
+      "question": "Quel dessinateur belge a créé « Le Chat », un grand matou en costume ?",
+      "answers": [
+        {
+          "text": "Zep",
+          "correct": false
+        },
+        {
+          "text": "Philippe Geluck",
+          "correct": true
+        },
+        {
+          "text": "Peyo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Chat est né dans les pages du quotidien belge « Le Soir ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_075",
+      "question": "Quel groupe de rap marseillais a sorti « Je danse le mia » en 1993 ?",
+      "answers": [
+        {
+          "text": "Suprême NTM",
+          "correct": false
+        },
+        {
+          "text": "Assassin",
+          "correct": false
+        },
+        {
+          "text": "IAM",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce titre est l'un des plus connus du rap français des années 1990.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_076",
+      "question": "Quelle marque de cosmétiques utilise le slogan « Parce que vous le valez bien » ?",
+      "answers": [
+        {
+          "text": "L'Oréal",
+          "correct": true
+        },
+        {
+          "text": "Nivea",
+          "correct": false
+        },
+        {
+          "text": "Yves Rocher",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le slogan est arrivé en France au début des années 1970, sous la forme « Parce que je le vaux bien ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_077",
+      "question": "Quel journaliste a animé l'émission littéraire « Apostrophes » de 1975 à 1990 ?",
+      "answers": [
+        {
+          "text": "Patrick Poivre d'Arvor",
+          "correct": false
+        },
+        {
+          "text": "Bernard Pivot",
+          "correct": true
+        },
+        {
+          "text": "Frédéric Taddeï",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un passage dans l'émission pouvait lancer un livre : elle était suivie par des millions de téléspectateurs chaque vendredi.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_078",
+      "question": "Quelle somme symbolique reçoit le lauréat du prix Goncourt ?",
+      "answers": [
+        {
+          "text": "Mille euros",
+          "correct": false
+        },
+        {
+          "text": "Un euro",
+          "correct": false
+        },
+        {
+          "text": "Dix euros",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le prix, remis chaque année en novembre, fait pourtant exploser les ventes du livre primé.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_079",
+      "question": "Que désigne une « tuque » au Québec ?",
+      "answers": [
+        {
+          "text": "Un bonnet",
+          "correct": true
+        },
+        {
+          "text": "Une écharpe",
+          "correct": false
+        },
+        {
+          "text": "Un manteau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est portée en hiver, et le mot est resté courant dans le français québécois.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_080",
+      "question": "Comment s'appellent en anglais les détectives Dupond et Dupont ?",
+      "answers": [
+        {
+          "text": "Smith et Smythe",
+          "correct": false
+        },
+        {
+          "text": "Thomson et Thompson",
+          "correct": true
+        },
+        {
+          "text": "Laurel et Hardy",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans les albums, les deux détectives ne se distinguent que par la forme de leur moustache.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_081",
+      "question": "Quelle chanteuse a connu le succès avec « Désenchantée » en 1991 ?",
+      "answers": [
+        {
+          "text": "Vanessa Paradis",
+          "correct": false
+        },
+        {
+          "text": "Axelle Red",
+          "correct": false
+        },
+        {
+          "text": "Mylène Farmer",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est née au Québec, à Pierrefonds, avant de grandir en France.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_082",
+      "question": "Quelle chanson du film « La Reine des neiges » (2013) est devenue un tube mondial ?",
+      "answers": [
+        {
+          "text": "Libérée, délivrée",
+          "correct": true
+        },
+        {
+          "text": "Hakuna Matata",
+          "correct": false
+        },
+        {
+          "text": "Un monde parfait",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson a reçu l'Oscar de la meilleure chanson originale en 2014.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_083",
+      "question": "Quelle chanteuse du Cap-Vert, surnommée la « diva aux pieds nus », a connu la gloire à Paris dans les années 1990 ?",
+      "answers": [
+        {
+          "text": "Miriam Makeba",
+          "correct": false
+        },
+        {
+          "text": "Cesária Évora",
+          "correct": true
+        },
+        {
+          "text": "Angélique Kidjo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle chantait souvent la « morna », musique mélancolique de son archipel.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_084",
+      "question": "Comment s'appelle la souris emblématique de Disney, créée en 1928 ?",
+      "answers": [
+        {
+          "text": "Basil",
+          "correct": false
+        },
+        {
+          "text": "Jerry",
+          "correct": false
+        },
+        {
+          "text": "Mickey",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est apparue pour la première fois dans le court métrage « Steamboat Willie ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_085",
+      "question": "Quel humoriste a fondé les Restos du Cœur en 1985 ?",
+      "answers": [
+        {
+          "text": "Coluche",
+          "correct": true
+        },
+        {
+          "text": "Pierre Desproges",
+          "correct": false
+        },
+        {
+          "text": "Thierry Le Luron",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est mort en 1986 dans un accident de moto. Les Restos du Cœur distribuent des repas depuis 1985.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_086",
+      "question": "Dans quelle ville se tient chaque hiver le Festival international de la bande dessinée ?",
+      "answers": [
+        {
+          "text": "Bruxelles",
+          "correct": false
+        },
+        {
+          "text": "Angoulême",
+          "correct": true
+        },
+        {
+          "text": "Strasbourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a lieu chaque année depuis 1974.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_087",
+      "question": "Quel plombier moustachu est la mascotte de Nintendo ?",
+      "answers": [
+        {
+          "text": "Wario",
+          "correct": false
+        },
+        {
+          "text": "Sonic",
+          "correct": false
+        },
+        {
+          "text": "Mario",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Shigeru Miyamoto l'a créé en 1981 dans « Donkey Kong », sous le nom de Jumpman.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_088",
+      "question": "Quel pays Céline Dion a-t-elle représenté en gagnant l'Eurovision 1988 ?",
+      "answers": [
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a gagné avec « Ne partez pas sans moi », pour un seul point d'avance sur le Royaume-Uni.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_089",
+      "question": "Quel chanteur américain est surnommé « le King » ?",
+      "answers": [
+        {
+          "text": "Johnny Cash",
+          "correct": false
+        },
+        {
+          "text": "Elvis Presley",
+          "correct": true
+        },
+        {
+          "text": "Chuck Berry",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est né en 1935 à Tupelo, dans le Mississippi.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_090",
+      "question": "Quel dessinateur belge a créé « Blake et Mortimer » en 1946 ?",
+      "answers": [
+        {
+          "text": "Hergé",
+          "correct": false
+        },
+        {
+          "text": "Bob de Moor",
+          "correct": false
+        },
+        {
+          "text": "Edgar P. Jacobs",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur première aventure, « Le Secret de l'Espadon », est parue dans le journal « Tintin ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_091",
+      "question": "Comment appelle-t-on les non-sorciers dans la version française de « Harry Potter » ?",
+      "answers": [
+        {
+          "text": "Les Moldus",
+          "correct": true
+        },
+        {
+          "text": "Les Fadés",
+          "correct": false
+        },
+        {
+          "text": "Les Muglus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot anglais « muggle » a été traduit par « moldu ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_092",
+      "question": "Comment s'appelle l'éponge jaune qui vit dans un ananas au fond de l'océan ?",
+      "answers": [
+        {
+          "text": "Patrick l'étoile",
+          "correct": false
+        },
+        {
+          "text": "Bob l'éponge",
+          "correct": true
+        },
+        {
+          "text": "Carlo le poulpe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La série est née en 1999 ; son créateur, Stephen Hillenburg, était biologiste marin.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_093",
+      "question": "Quelle émission décalée, lancée en 1993 sur Canal+, a été créée par Jérôme Deschamps et Macha Makeïeff ?",
+      "answers": [
+        {
+          "text": "Les Nuls",
+          "correct": false
+        },
+        {
+          "text": "Les Robins des bois",
+          "correct": false
+        },
+        {
+          "text": "Les Deschiens",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle met en scène des personnages ternes et maladroits, joués notamment par François Morel et Yolande Moreau.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_094",
+      "question": "Quel groupe de Liverpool a donné une série de concerts à l'Olympia de Paris en janvier 1964 ?",
+      "answers": [
+        {
+          "text": "The Beatles",
+          "correct": true
+        },
+        {
+          "text": "The Rolling Stones",
+          "correct": false
+        },
+        {
+          "text": "The Who",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est à Paris, pendant cette série, qu'ils ont appris que « I Want to Hold Your Hand » était numéro un aux États-Unis.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_095",
+      "question": "Dans quel département se trouve le fort de « Fort Boyard » ?",
+      "answers": [
+        {
+          "text": "La Vendée",
+          "correct": false
+        },
+        {
+          "text": "La Charente-Maritime",
+          "correct": true
+        },
+        {
+          "text": "Le Finistère",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été construit au XIXe siècle dans un pertuis, entre l'île d'Aix et l'île d'Oléron.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_096",
+      "question": "Quel petit animal virtuel japonais, sorti en 1996, a fait fureur dans les cours de récré françaises ?",
+      "answers": [
+        {
+          "text": "Le Furby",
+          "correct": false
+        },
+        {
+          "text": "Le Game Boy",
+          "correct": false
+        },
+        {
+          "text": "Le Tamagotchi",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il fallait le nourrir, jouer avec lui et nettoyer ses crottes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_097",
+      "question": "Quelle chaîne a lancé « Loft Story », la première télé-réalité française, en 2001 ?",
+      "answers": [
+        {
+          "text": "M6",
+          "correct": true
+        },
+        {
+          "text": "TF1",
+          "correct": false
+        },
+        {
+          "text": "Canal+",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Loana en est sortie gagnante, en juillet 2001.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_098",
+      "question": "Quel chanteur algérien a enregistré « Aïcha » en 1996, une chanson écrite par Jean-Jacques Goldman ?",
+      "answers": [
+        {
+          "text": "Cheb Mami",
+          "correct": false
+        },
+        {
+          "text": "Khaled",
+          "correct": true
+        },
+        {
+          "text": "Faudel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Surnommé « le roi du raï », il a rendu ce style musical populaire en France.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_099",
+      "question": "Quel jour le Québec célèbre-t-il sa fête nationale ?",
+      "answers": [
+        {
+          "text": "Le 1er juillet",
+          "correct": false
+        },
+        {
+          "text": "Le 14 juillet",
+          "correct": false
+        },
+        {
+          "text": "Le 24 juin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle correspond à la Saint-Jean-Baptiste, et on y fait souvent des feux de joie.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_100",
+      "question": "Quelle fonction Coluche a-t-il voulu briguer en annonçant sa candidature fin 1980 ?",
+      "answers": [
+        {
+          "text": "Président de la République",
+          "correct": true
+        },
+        {
+          "text": "Maire de Paris",
+          "correct": false
+        },
+        {
+          "text": "Député de Seine-Saint-Denis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a annoncé sa candidature en 1980 et s'est retiré en mars 1981.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_101",
+      "question": "Quel parc d'attractions, ouvert en 1989 dans l'Oise, est consacré à un village de Gaulois ?",
+      "answers": [
+        {
+          "text": "Le Futuroscope",
+          "correct": false
+        },
+        {
+          "text": "Le Parc Astérix",
+          "correct": true
+        },
+        {
+          "text": "Le Puy du Fou",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il se trouve à Plailly, au nord de Paris.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_102",
+      "question": "Quel écrivain belge a créé le commissaire Maigret ?",
+      "answers": [
+        {
+          "text": "Hergé",
+          "correct": false
+        },
+        {
+          "text": "Paul Auster",
+          "correct": false
+        },
+        {
+          "text": "Georges Simenon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né à Liège en 1903, il a consacré 75 romans et 28 nouvelles à Maigret.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_103",
+      "question": "Dans quelle ville se tiennent les Eurockéennes, grand festival de rock de début d'été ?",
+      "answers": [
+        {
+          "text": "Belfort",
+          "correct": true
+        },
+        {
+          "text": "Besançon",
+          "correct": false
+        },
+        {
+          "text": "Mulhouse",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le festival se déroule sur une presqu'île du lac de Malsaucy, près de Belfort.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_104",
+      "question": "Comment s'appelle le petit chien d'Obélix ?",
+      "answers": [
+        {
+          "text": "Milou",
+          "correct": false
+        },
+        {
+          "text": "Idéfix",
+          "correct": true
+        },
+        {
+          "text": "Dogmatix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Idéfix s'appelle Dogmatix en anglais, et il pleure quand on abat un arbre.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_105",
+      "question": "Quel chanteur belge a connu un succès mondial avec « Alors on danse » en 2009 ?",
+      "answers": [
+        {
+          "text": "Angèle",
+          "correct": false
+        },
+        {
+          "text": "Salvatore Adamo",
+          "correct": false
+        },
+        {
+          "text": "Stromae",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce titre est devenu numéro un dans de nombreux pays européens, bien avant « Papaoutai ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_106",
+      "question": "Quel humoriste a joué le procureur dans « Tribunal des flagrants délires » sur France Inter ?",
+      "answers": [
+        {
+          "text": "Pierre Desproges",
+          "correct": true
+        },
+        {
+          "text": "Coluche",
+          "correct": false
+        },
+        {
+          "text": "Guy Bedos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est mort en 1988, à 48 ans. Ses « Chroniques de la haine ordinaire » restent célèbres.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_107",
+      "question": "Le nom de scène de Stromae est tiré d'un mot dont on a inversé les syllabes : lequel ?",
+      "answers": [
+        {
+          "text": "Amateur",
+          "correct": false
+        },
+        {
+          "text": "Maestro",
+          "correct": true
+        },
+        {
+          "text": "Marathon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est du verlan : « maestro » devient « stromae ». Il s'appelle en réalité Paul Van Haver.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_108",
+      "question": "Quel dessinateur suisse a créé Yakari, le petit Sioux ?",
+      "answers": [
+        {
+          "text": "Zep",
+          "correct": false
+        },
+        {
+          "text": "Cosey",
+          "correct": false
+        },
+        {
+          "text": "Derib",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Yakari parle avec les animaux, grâce à un don offert par Grand Aigle.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_109",
+      "question": "Dans quel pays est né l'humoriste Gad Elmaleh ?",
+      "answers": [
+        {
+          "text": "Le Maroc",
+          "correct": true
+        },
+        {
+          "text": "La Tunisie",
+          "correct": false
+        },
+        {
+          "text": "L'Algérie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né à Casablanca, il joue aussi en anglais depuis plusieurs années aux États-Unis.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_110",
+      "question": "Quel album de Michael Jackson sorti en 1982 est l'un des plus vendus de l'histoire ?",
+      "answers": [
+        {
+          "text": "Bad",
+          "correct": false
+        },
+        {
+          "text": "Thriller",
+          "correct": true
+        },
+        {
+          "text": "Dangerous",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son clip a duré près de quatorze minutes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_111",
+      "question": "Quelle chanteuse yéyé a enregistré « La plus belle pour aller danser » en 1964 ?",
+      "answers": [
+        {
+          "text": "Françoise Hardy",
+          "correct": false
+        },
+        {
+          "text": "Sheila",
+          "correct": false
+        },
+        {
+          "text": "Sylvie Vartan",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Née en Bulgarie, elle a épousé Johnny Hallyday en 1965.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_112",
+      "question": "Dans quelle ville suisse a lieu la Fête des Vignerons, une fois par génération ?",
+      "answers": [
+        {
+          "text": "Vevey",
+          "correct": true
+        },
+        {
+          "text": "Lausanne",
+          "correct": false
+        },
+        {
+          "text": "Montreux",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est inscrite à l'Unesco au patrimoine immatériel depuis 2016.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_113",
+      "question": "Dans quel magazine sont parues les premières aventures d'Astérix en 1959 ?",
+      "answers": [
+        {
+          "text": "Spirou",
+          "correct": false
+        },
+        {
+          "text": "Pilote",
+          "correct": true
+        },
+        {
+          "text": "Tintin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le premier numéro de « Pilote » est sorti le 29 octobre 1959.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_114",
+      "question": "Quel cabaret de Montmartre, ouvert en 1889, est surmonté d'un moulin dont les ailes sont éclairées en rouge ?",
+      "answers": [
+        {
+          "text": "Le Lido",
+          "correct": false
+        },
+        {
+          "text": "Les Folies Bergère",
+          "correct": false
+        },
+        {
+          "text": "Le Moulin Rouge",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est connu pour le french cancan et pour les affiches de Toulouse-Lautrec.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_115",
+      "question": "Comment s'appelle le petit chien blanc qui accompagne Tintin ?",
+      "answers": [
+        {
+          "text": "Milou",
+          "correct": true
+        },
+        {
+          "text": "Idéfix",
+          "correct": false
+        },
+        {
+          "text": "Rantanplan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En anglais, Milou s'appelle Snowy.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_116",
+      "question": "Quel auteur-compositeur a chanté « Le Poinçonneur des Lilas » en 1958 ?",
+      "answers": [
+        {
+          "text": "Boris Vian",
+          "correct": false
+        },
+        {
+          "text": "Serge Gainsbourg",
+          "correct": true
+        },
+        {
+          "text": "Georges Brassens",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né Lucien Ginsburg, à Paris, dans une famille juive russe.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_117",
+      "question": "Dans quelle ville vaudoise se tient chaque été le Paléo Festival ?",
+      "answers": [
+        {
+          "text": "Morges",
+          "correct": false
+        },
+        {
+          "text": "Vevey",
+          "correct": false
+        },
+        {
+          "text": "Nyon",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce grand festival de musique existe depuis 1976 et se tient au bord du lac Léman.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_118",
+      "question": "Quel dessinateur belge a créé les Schtroumpfs ?",
+      "answers": [
+        {
+          "text": "Peyo",
+          "correct": true
+        },
+        {
+          "text": "Hergé",
+          "correct": false
+        },
+        {
+          "text": "Morris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les petits personnages bleus sont nés en 1958 dans la série « Johan et Pirlouit ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_119",
+      "question": "Dans quelle ville du Nord a été créé le jeu en ligne « Dofus » ?",
+      "answers": [
+        {
+          "text": "Lille",
+          "correct": false
+        },
+        {
+          "text": "Roubaix",
+          "correct": true
+        },
+        {
+          "text": "Valenciennes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a été lancé en 2004 par le studio Ankama, qui a aussi lancé la série « Wakfu ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_120",
+      "question": "Quel humoriste né à Mouscron, en Belgique, était un maître du jeu de mots et du non-sens (« Parler pour ne rien dire ») ?",
+      "answers": [
+        {
+          "text": "Pierre Desproges",
+          "correct": false
+        },
+        {
+          "text": "Fernand Raynaud",
+          "correct": false
+        },
+        {
+          "text": "Raymond Devos",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est né en 1922, et ses sketchs sur les mots sont devenus des classiques.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_121",
+      "question": "Qui a écrit les paroles de la comédie musicale « Notre-Dame de Paris » en 1998 ?",
+      "answers": [
+        {
+          "text": "Luc Plamondon",
+          "correct": true
+        },
+        {
+          "text": "Michel Fugain",
+          "correct": false
+        },
+        {
+          "text": "Gilbert Bécaud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La musique est de Riccardo Cocciante, et « Belle » est l'un des titres les plus chantés.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_122",
+      "question": "Quel acteur et comique au visage chevalin a incarné Don Camillo dans les films des années 1950 ?",
+      "answers": [
+        {
+          "text": "Bourvil",
+          "correct": false
+        },
+        {
+          "text": "Fernandel",
+          "correct": true
+        },
+        {
+          "text": "Louis de Funès",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Né Fernand Contandin à Marseille, il a joué dans plus de 100 films.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_123",
+      "question": "Quel super-héros de Marvel a été mordu par une araignée radioactive ?",
+      "answers": [
+        {
+          "text": "Batman",
+          "correct": false
+        },
+        {
+          "text": "Hulk",
+          "correct": false
+        },
+        {
+          "text": "Spider-Man",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été créé en 1962 par Stan Lee et Steve Ditko ; son alter ego s'appelle Peter Parker.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_124",
+      "question": "Quel trio compose Les Inconnus ?",
+      "answers": [
+        {
+          "text": "Didier Bourdon, Bernard Campan et Pascal Légitimus",
+          "correct": true
+        },
+        {
+          "text": "Gérard Jugnot, Thierry Lhermitte et Christian Clavier",
+          "correct": false
+        },
+        {
+          "text": "Éric et Ramzy avec Kad Merad",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont aussi tourné « Les Trois Frères » (1995), grand succès au cinéma.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_125",
+      "question": "Dans quelle commune belge se tient le festival de musique électronique Tomorrowland ?",
+      "answers": [
+        {
+          "text": "Spa",
+          "correct": false
+        },
+        {
+          "text": "Boom",
+          "correct": true
+        },
+        {
+          "text": "Ostende",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le festival a lieu chaque été, près d'Anvers.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_126",
+      "question": "Quelle émission jeunesse de TF1 a fait découvrir « Dragon Ball » et « Les Chevaliers du Zodiaque » aux petits Français ?",
+      "answers": [
+        {
+          "text": "Récré A2",
+          "correct": false
+        },
+        {
+          "text": "Les Minikeums",
+          "correct": false
+        },
+        {
+          "text": "Le Club Dorothée",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lancé en 1987, il a fait découvrir pendant dix ans des dessins animés japonais à des millions d'enfants.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_127",
+      "question": "Quelle adolescente a chanté « Joe le taxi » en 1987 ?",
+      "answers": [
+        {
+          "text": "Vanessa Paradis",
+          "correct": true
+        },
+        {
+          "text": "Mylène Farmer",
+          "correct": false
+        },
+        {
+          "text": "Lio",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle avait quatorze ans, et le titre a été numéro un en France.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_128",
+      "question": "De quelle ville est originaire le groupe Noir Désir ?",
+      "answers": [
+        {
+          "text": "Toulouse",
+          "correct": false
+        },
+        {
+          "text": "Bordeaux",
+          "correct": true
+        },
+        {
+          "text": "Nantes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe s'est formé à Bordeaux en 1980 et a connu un grand succès avec « Le Vent nous portera ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_129",
+      "question": "Quelle chanteuse a remporté l'Eurovision 1977 pour la France avec « L'Oiseau et l'Enfant » ?",
+      "answers": [
+        {
+          "text": "Séverine",
+          "correct": false
+        },
+        {
+          "text": "Joëlle Ursull",
+          "correct": false
+        },
+        {
+          "text": "Marie Myriam",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le concours se tenait à Londres : c'était la cinquième victoire de la France.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_130",
+      "question": "Quel animateur a créé et présenté « Taratata », émission où des artistes jouent en direct ?",
+      "answers": [
+        {
+          "text": "Nagui",
+          "correct": true
+        },
+        {
+          "text": "Michel Drucker",
+          "correct": false
+        },
+        {
+          "text": "Arthur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a démarré en 1993, et reste connue pour ses duos improbables sur scène.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_131",
+      "question": "Quel chanteur belge d'origine italienne a écrit « Tombe la neige » ?",
+      "answers": [
+        {
+          "text": "Jacques Brel",
+          "correct": false
+        },
+        {
+          "text": "Salvatore Adamo",
+          "correct": true
+        },
+        {
+          "text": "Dave",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Né en Sicile, il a grandi en Belgique, dans la région de Mons.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_132",
+      "question": "Combien d'Oscars « Titanic » a-t-il remportés en 1998 ?",
+      "type": "estimate",
+      "answer": 11,
+      "min": 1,
+      "max": 30,
+      "unit": "Oscars",
+      "difficulty": "easy",
+      "fun_fact": "Onze, un record partagé avec « Ben-Hur » et « Le Seigneur des anneaux : Le Retour du roi ». Pour « Titanic », aucun ne récompensait un acteur.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_133",
+      "question": "Combien d'épisodes compte au total la série « Friends » ?",
+      "type": "estimate",
+      "answer": 236,
+      "min": 10,
+      "max": 1000,
+      "unit": "épisodes",
+      "difficulty": "medium",
+      "fun_fact": "236 épisodes en dix saisons. Pour la dernière, chacun des six acteurs principaux touchait un million de dollars par épisode.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_134",
+      "question": "Combien de minutes dure « La Guerre des étoiles », le premier film de la saga, sorti en 1977 ?",
+      "type": "estimate",
+      "answer": 121,
+      "min": 30,
+      "max": 300,
+      "unit": "minutes",
+      "difficulty": "medium",
+      "fun_fact": "121 minutes. Le studio doutait du film jusqu'à ce que Marcia Lucas et deux collègues le remontent ; ce montage a reçu un Oscar.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_135",
+      "question": "Quel âge avait Macaulay Culkin à la sortie de « Maman, j'ai raté l'avion ! » aux États-Unis ?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 40,
+      "unit": "ans",
+      "difficulty": "medium",
+      "fun_fact": "Dix ans. Le film a rapporté près d'un demi-milliard de dollars dans le monde.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_136",
+      "question": "Combien de minutes dure « Autant en emporte le vent » ?",
+      "type": "estimate",
+      "answer": 238,
+      "min": 30,
+      "max": 500,
+      "unit": "minutes",
+      "difficulty": "hard",
+      "fun_fact": "238 minutes, ouverture et entracte compris. Corrigé de l'inflation, il reste le film le plus rentable de l'histoire.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_137",
+      "question": "Quel style de musique de danse, popularisé par Nemours Jean-Baptiste dans les années 1950, est originaire d'Haïti ?",
+      "answers": [
+        {
+          "text": "Le zouk",
+          "correct": false
+        },
+        {
+          "text": "Le compas",
+          "correct": true
+        },
+        {
+          "text": "La rumba",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il reste le genre le plus populaire d'Haïti.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_138",
+      "question": "Dans quel jeu vidéo construit-on des mondes avec des blocs en forme de cubes ?",
+      "answers": [
+        {
+          "text": "Tetris",
+          "correct": false
+        },
+        {
+          "text": "Les Sims",
+          "correct": false
+        },
+        {
+          "text": "Minecraft",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Suédois Markus Persson, dit Notch, a commencé à le développer en 2009.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_139",
+      "question": "Quelle émission estivale oppose des villes dans des jeux, avec des vachettes ?",
+      "answers": [
+        {
+          "text": "Intervilles",
+          "correct": true
+        },
+        {
+          "text": "Fort Boyard",
+          "correct": false
+        },
+        {
+          "text": "La Carte aux trésors",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lancée en 1962, elle a été animée par Guy Lux et Simone Garnier.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_140",
+      "question": "Quel chanteur a eu un grand succès avec « Les Lacs du Connemara » en 1981 ?",
+      "answers": [
+        {
+          "text": "Michel Delpech",
+          "correct": false
+        },
+        {
+          "text": "Michel Sardou",
+          "correct": true
+        },
+        {
+          "text": "Michel Polnareff",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Connemara est une région de l'ouest de l'Irlande, célèbre pour ses lacs et ses landes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_141",
+      "question": "Qui a remporté l'Eurovision 1965 pour le Luxembourg avec « Poupée de cire, poupée de son » ?",
+      "answers": [
+        {
+          "text": "Sylvie Vartan",
+          "correct": false
+        },
+        {
+          "text": "Sheila",
+          "correct": false
+        },
+        {
+          "text": "France Gall",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson a été écrite par Serge Gainsbourg, alors que la chanteuse n'avait que dix-sept ans.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_142",
+      "question": "« Chelou » est le verlan de quel mot ?",
+      "answers": [
+        {
+          "text": "Louche",
+          "correct": true
+        },
+        {
+          "text": "Chaud",
+          "correct": false
+        },
+        {
+          "text": "Cher",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'adjectif « louche » est devenu « chelou » en inversant les syllabes.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_143",
+      "question": "Quel groupe de rap de Saint-Denis est l'auteur de l'album « Paris sous les bombes » en 1995 ?",
+      "answers": [
+        {
+          "text": "IAM",
+          "correct": false
+        },
+        {
+          "text": "Suprême NTM",
+          "correct": true
+        },
+        {
+          "text": "Assassin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Joeystarr et Kool Shen formaient ce duo, aujourd'hui considéré comme un pilier du rap français.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_144",
+      "question": "Quelle émission québécoise, lancée en 2004, reprend le format du talk-show français de Thierry Ardisson ?",
+      "answers": [
+        {
+          "text": "Salut, Bonjour !",
+          "correct": false
+        },
+        {
+          "text": "Les Francs-Tireurs",
+          "correct": false
+        },
+        {
+          "text": "Tout le monde en parle",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est devenue un rendez-vous incontournable du dimanche soir sur Radio-Canada.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_145",
+      "question": "Quel chanteur, né à New York, a connu le succès avec « Les Champs-Élysées » en 1969 ?",
+      "answers": [
+        {
+          "text": "Joe Dassin",
+          "correct": true
+        },
+        {
+          "text": "Sacha Distel",
+          "correct": false
+        },
+        {
+          "text": "Dave",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson est l'adaptation française d'un titre britannique, « Waterloo Road ».",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_146",
+      "question": "« Ouf » est le verlan de quel mot ?",
+      "answers": [
+        {
+          "text": "Foutu",
+          "correct": false
+        },
+        {
+          "text": "Fou",
+          "correct": true
+        },
+        {
+          "text": "Fourbe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'emploie dans « c'est ouf ! » pour dire que c'est incroyable.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_147",
+      "question": "En Belgique, comment dit-on 70 ?",
+      "answers": [
+        {
+          "text": "Soixante-dix",
+          "correct": false
+        },
+        {
+          "text": "Sexante",
+          "correct": false
+        },
+        {
+          "text": "Septante",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En Belgique et en Suisse romande, « nonante » désigne 90.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_148",
+      "question": "Quel rappeur, né à Dakar, a chanté « Bouge de là » en 1991 ?",
+      "answers": [
+        {
+          "text": "MC Solaar",
+          "correct": true
+        },
+        {
+          "text": "Booba",
+          "correct": false
+        },
+        {
+          "text": "Oxmo Puccino",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a grandi en banlieue parisienne et s'est fait connaître par ses textes riches en jeux de mots.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_149",
+      "question": "Quelle chanteuse québécoise a triomphé dans le monde entier avec « My Heart Will Go On » ?",
+      "answers": [
+        {
+          "text": "Diane Dufresne",
+          "correct": false
+        },
+        {
+          "text": "Céline Dion",
+          "correct": true
+        },
+        {
+          "text": "Ginette Reno",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Née à Charlemagne, au Québec, elle est la benjamine d'une famille de quatorze enfants.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_150",
+      "question": "Quel robot géant japonais, arrivé en France en 1978 dans « Récré A2 », a marqué toute une génération ?",
+      "answers": [
+        {
+          "text": "Mazinger",
+          "correct": false
+        },
+        {
+          "text": "Capitaine Flam",
+          "correct": false
+        },
+        {
+          "text": "Goldorak",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est diffusé pour la première fois le 3 juillet 1978 sur Antenne 2, et a déclenché les premières polémiques sur la violence à la télévision.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_151",
+      "question": "Quelle chanteuse belge a été révélée en 2018 avec « La Loi de Murphy » ?",
+      "answers": [
+        {
+          "text": "Angèle",
+          "correct": true
+        },
+        {
+          "text": "Selah Sue",
+          "correct": false
+        },
+        {
+          "text": "Lous and the Yakuza",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est la sœur du rappeur Roméo Elvis.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_152",
+      "question": "Avec quelle chanteuse Serge Gainsbourg a-t-il enregistré « Je t'aime… moi non plus » en 1969 ?",
+      "answers": [
+        {
+          "text": "Françoise Hardy",
+          "correct": false
+        },
+        {
+          "text": "Jane Birkin",
+          "correct": true
+        },
+        {
+          "text": "France Gall",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une première version avait été enregistrée avec Brigitte Bardot en 1967, mais elle n'est sortie qu'en 1986.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_153",
+      "question": "Quels auteurs ont créé « Le Petit Nicolas » ?",
+      "answers": [
+        {
+          "text": "Hergé et Edgar P. Jacobs",
+          "correct": false
+        },
+        {
+          "text": "Albert Uderzo et Morris",
+          "correct": false
+        },
+        {
+          "text": "René Goscinny et Jean-Jacques Sempé",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les histoires paraissent dans le journal « Sud-Ouest Dimanche » en 1959, avant les albums.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_154",
+      "question": "Quelle fête, avec des concerts gratuits dans les rues, a lieu chaque année le 21 juin ?",
+      "answers": [
+        {
+          "text": "La Fête de la musique",
+          "correct": true
+        },
+        {
+          "text": "La Fête du cinéma",
+          "correct": false
+        },
+        {
+          "text": "La Nuit des musées",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été lancée en 1982 par le ministre de la Culture Jack Lang et existe aujourd'hui dans de nombreux pays.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_155",
+      "question": "Quel cirque québécois, fondé en 1984 à Baie-Saint-Paul, est célèbre dans le monde entier ?",
+      "answers": [
+        {
+          "text": "Le Cirque Plume",
+          "correct": false
+        },
+        {
+          "text": "Le Cirque du Soleil",
+          "correct": true
+        },
+        {
+          "text": "Le Cirque Medrano",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été fondé par des artistes de rue, dont Guy Laliberté et Gilles Ste-Croix.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_156",
+      "question": "Quel chanteur est mort en 1978 dans sa salle de bains, alors qu'il changeait une ampoule ?",
+      "answers": [
+        {
+          "text": "Mike Brant",
+          "correct": false
+        },
+        {
+          "text": "Joe Dassin",
+          "correct": false
+        },
+        {
+          "text": "Claude François",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Cloclo » avait 39 ans. Son tube posthume « Alexandrie Alexandra » est sorti peu après.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_157",
+      "question": "Quelle chanteuse d'origine malienne est l'auteure de « Djadja » en 2018 ?",
+      "answers": [
+        {
+          "text": "Aya Nakamura",
+          "correct": true
+        },
+        {
+          "text": "Yseult",
+          "correct": false
+        },
+        {
+          "text": "Camélia Jordana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Née à Bamako, elle a grandi à Aulnay-sous-Bois, en Seine-Saint-Denis.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_158",
+      "question": "Quelle entreprise française de jeux vidéo, fondée en 1986 par les frères Guillemot, a créé « Assassin's Creed » ?",
+      "answers": [
+        {
+          "text": "Infogrames",
+          "correct": false
+        },
+        {
+          "text": "Ubisoft",
+          "correct": true
+        },
+        {
+          "text": "Atari",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le groupe est né à Carentoir, en Bretagne, avant d'installer son siège en région parisienne.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_159",
+      "question": "Quel opéra rock de Michel Berger et Luc Plamondon (1978) contient « Le Blues du businessman » ?",
+      "answers": [
+        {
+          "text": "Notre-Dame de Paris",
+          "correct": false
+        },
+        {
+          "text": "Le Roi Soleil",
+          "correct": false
+        },
+        {
+          "text": "Starmania",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'action se passe à Monopolis, une ville futuriste où un milliardaire, Zéro Janvier, se présente à la présidence.",
+      "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_160",
+      "question": "Quel dessinateur belge a créé Lucky Luke en 1946 ?",
+      "answers": [
+        {
+          "text": "Morris",
+          "correct": true
+        },
+        {
+          "text": "Franquin",
+          "correct": false
+        },
+        {
+          "text": "Peyo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est né à Courtrai, en Belgique, et son vrai nom est Maurice de Bevere.",
+      "category": "Culture pop"
+    }
+  ]
+}
