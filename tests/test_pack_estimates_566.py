@@ -100,7 +100,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="video-games",
-        packs=("videospiele-de", "video-games-en", "videojuegos-es"),
+        packs=("videospiele-de", "video-games-en", "videojuegos-es", "jeux-video-fr"),
     ),
     EstimateSet(
         theme="kids-family",
