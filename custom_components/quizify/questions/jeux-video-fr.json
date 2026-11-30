@@ -1,0 +1,1928 @@
+{
+  "name": "Jeux vidéo",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "jeuxvideo_fr_001",
+      "question": "Quel est le grand méchant récurrent de The Legend of Zelda ?",
+      "answers": [
+        {"text": "Ganon", "correct": true},
+        {"text": "Bowser", "correct": false},
+        {"text": "Vaati", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est aussi appelé Ganondorf sous sa forme humaine.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_002",
+      "question": "Quel nom emblématique Infogrames a-t-il fini par adopter pour sa maison mère en 2009 ?",
+      "answers": [
+        {"text": "Sega", "correct": false},
+        {"text": "Atari", "correct": true},
+        {"text": "Namco", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Infogrames avait racheté la marque Atari en 2000.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_003",
+      "question": "Quel héros spartiate venge sa famille contre les dieux dans God of War ?",
+      "answers": [
+        {"text": "Achille", "correct": false},
+        {"text": "Persée", "correct": false},
+        {"text": "Kratos", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La série est née en 2005 sur PlayStation 2.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_004",
+      "question": "Quel studio français est derrière la série de jeux d'aventure Gobliiins ?",
+      "answers": [
+        {"text": "Coktel Vision", "correct": true},
+        {"text": "Infogrames", "correct": false},
+        {"text": "Lankhor", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois gobelins aux talents différents doivent résoudre des énigmes.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_005",
+      "question": "Quel est le nom français de la dresseuse Misty, spécialiste des Pokémon d'eau ?",
+      "answers": [
+        {"text": "Flora", "correct": false},
+        {"text": "Ondine", "correct": true},
+        {"text": "Aurore", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ondine est la championne d'arène d'Azuria dans les premiers jeux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_006",
+      "question": "Quel écrivain de Game of Thrones a participé à l'univers d'Elden Ring ?",
+      "answers": [
+        {"text": "J. R. R. Tolkien", "correct": false},
+        {"text": "Patrick Rothfuss", "correct": false},
+        {"text": "George R. R. Martin", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elden Ring est sorti en 2022.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_007",
+      "question": "Quel jeu Ubisoft de 2011 a relancé Rayman avec un style dessiné à la main ?",
+      "answers": [
+        {"text": "Rayman Origins", "correct": true},
+        {"text": "Rayman Legends", "correct": false},
+        {"text": "Rayman 3", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il utilisait le moteur UbiArt Framework.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_008",
+      "question": "Quel jeu de Nintendo propose des courses avec des carapaces et des peaux de banane ?",
+      "answers": [
+        {"text": "F-Zero", "correct": false},
+        {"text": "Mario Kart", "correct": true},
+        {"text": "Diddy Kong Racing", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier épisode est sorti en 1992 sur Super Nintendo.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_009",
+      "question": "Quel est le nom du héros en tunique verte de la série The Legend of Zelda ?",
+      "answers": [
+        {"text": "Ganon", "correct": false},
+        {"text": "Navi", "correct": false},
+        {"text": "Link", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Link est un jeune elfe, alors que Zelda est la princesse du royaume d'Hyrule.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_010",
+      "question": "Quelle entreprise japonaise a créé Pac-Man ?",
+      "answers": [
+        {"text": "Namco", "correct": true},
+        {"text": "Taito", "correct": false},
+        {"text": "Sega", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pac-Man est sorti en 1980.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_011",
+      "question": "Quelle société est derrière la série de jeux Grand Theft Auto ?",
+      "answers": [
+        {"text": "Electronic Arts", "correct": false},
+        {"text": "Rockstar Games", "correct": true},
+        {"text": "Capcom", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rockstar Games est aussi à l'origine de Red Dead Redemption.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_012",
+      "question": "Quelles sont les deux factions historiques de World of Warcraft ?",
+      "answers": [
+        {"text": "La Lumière et l'Ombre", "correct": false},
+        {"text": "Les Elfes et les Orcs", "correct": false},
+        {"text": "L'Alliance et la Horde", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elles s'affrontent depuis les premiers jeux Warcraft.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_013",
+      "question": "Dans quelle ville a eu lieu la finale du championnat du monde de League of Legends en 2019 ?",
+      "answers": [
+        {"text": "Paris", "correct": true},
+        {"text": "Berlin", "correct": false},
+        {"text": "Madrid", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'équipe chinoise FunPlus Phoenix l'a emporté.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_014",
+      "question": "En quelle année Pokémon Rouge et Bleu sont-ils sortis en Europe ?",
+      "answers": [
+        {"text": "1996", "correct": false},
+        {"text": "1999", "correct": true},
+        {"text": "1998", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Au Japon, les jeux étaient déjà sortis en 1996.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_015",
+      "question": "Dans quel jeu Mario visite-t-il la ville de New Donk City ?",
+      "answers": [
+        {"text": "Super Mario Galaxy", "correct": false},
+        {"text": "Super Mario Sunshine", "correct": false},
+        {"text": "Super Mario Odyssey", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu est sorti sur Switch en 2017.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_016",
+      "question": "Quel jeu d'aventure de 1996, connu en France sous le titre Les Chevaliers de Baphomet, se déroule à Paris ?",
+      "answers": [
+        {"text": "Broken Sword", "correct": true},
+        {"text": "Monkey Island", "correct": false},
+        {"text": "Gabriel Knight", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a été créé par le studio britannique Revolution Software.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_017",
+      "question": "Quel est le nom français du Pokémon de feu Charmander ?",
+      "answers": [
+        {"text": "Carapuce", "correct": false},
+        {"text": "Salamèche", "correct": true},
+        {"text": "Bulbizarre", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les trois Pokémon de départ de la première génération sont Bulbizarre, Salamèche et Carapuce.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_018",
+      "question": "Quel jeu de 2016 envoie les joueurs capturer des créatures dans les rues avec leur téléphone ?",
+      "answers": [
+        {"text": "Ingress", "correct": false},
+        {"text": "Temple Run", "correct": false},
+        {"text": "Pokémon GO", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été développé par le studio Niantic.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_019",
+      "question": "Quelle société japonaise a lancé la PlayStation en 1994 ?",
+      "answers": [
+        {"text": "Sony", "correct": true},
+        {"text": "Sega", "correct": false},
+        {"text": "Panasonic", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La première PlayStation est sortie au Japon en décembre 1994.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_020",
+      "question": "Quelle héroïne chasse les souvenirs dans le jeu Remember Me de Dontnod ?",
+      "answers": [
+        {"text": "Jade", "correct": false},
+        {"text": "Nilin", "correct": true},
+        {"text": "Max", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu se déroule dans le Paris de 2084.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_021",
+      "question": "Quel acteur de The Walking Dead incarne Sam dans Death Stranding ?",
+      "answers": [
+        {"text": "Andrew Lincoln", "correct": false},
+        {"text": "Jeffrey Dean Morgan", "correct": false},
+        {"text": "Norman Reedus", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu de Hideo Kojima est sorti en 2019.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_022",
+      "question": "Quel Pokémon jaune et électrique est la mascotte de la franchise ?",
+      "answers": [
+        {"text": "Pikachu", "correct": true},
+        {"text": "Pichu", "correct": false},
+        {"text": "Raichu", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pikachu est le Pokémon numéro 25 du Pokédex.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_023",
+      "question": "Quel animal Donkey Kong est-il ?",
+      "answers": [
+        {"text": "Un ours", "correct": false},
+        {"text": "Un gorille", "correct": true},
+        {"text": "Un babouin", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Donkey Kong est apparu en 1981 en arcade. Le jeu a été créé par Shigeru Miyamoto.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_024",
+      "question": "De quelle couleur est la casquette de Mario ?",
+      "answers": [
+        {"text": "Verte", "correct": false},
+        {"text": "Jaune", "correct": false},
+        {"text": "Rouge", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa casquette porte un M, et elle évite aux graphistes des premiers jeux d'animer ses cheveux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_025",
+      "question": "Dans quel jeu de simulation de vie crée-t-on des personnages et construit-on leur maison ?",
+      "answers": [
+        {"text": "Les Sims", "correct": true},
+        {"text": "Animal Crossing", "correct": false},
+        {"text": "Roblox", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier épisode est sorti en 2000, créé par Will Wright.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_026",
+      "question": "Quelle entreprise a racheté Mojang, le studio de Minecraft, en 2014 ?",
+      "answers": [
+        {"text": "Sony", "correct": false},
+        {"text": "Microsoft", "correct": true},
+        {"text": "Nintendo", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rachat s'est fait pour environ 2,5 milliards de dollars.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_027",
+      "question": "Quel streamer français a fondé l'équipe d'esport Karmine Corp ?",
+      "answers": [
+        {"text": "Squeezie", "correct": false},
+        {"text": "Michou", "correct": false},
+        {"text": "Kameto", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La structure a été fondée en 2020 sous le nom de Kameto Corp.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_028",
+      "question": "Quel studio japonais a créé Dark Souls et Elden Ring ?",
+      "answers": [
+        {"text": "FromSoftware", "correct": true},
+        {"text": "Capcom", "correct": false},
+        {"text": "Square Enix", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hidetaka Miyazaki est le visage de ces jeux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_029",
+      "question": "Dans quelle ville américaine se déroule Watch Dogs, sorti en 2014 ?",
+      "answers": [
+        {"text": "Seattle", "correct": false},
+        {"text": "Chicago", "correct": true},
+        {"text": "Boston", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a été développé par Ubisoft Montréal.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_030",
+      "question": "Quel jeu de Nintendo met en scène des créatures à capturer avec des Poké Balls ?",
+      "answers": [
+        {"text": "Digimon", "correct": false},
+        {"text": "Yo-kai Watch", "correct": false},
+        {"text": "Pokémon", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La série est née au Japon en 1996.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_031",
+      "question": "Quel jeu de 2018 oblige à démasquer l'imposteur à bord d'un vaisseau spatial ?",
+      "answers": [
+        {"text": "Among Us", "correct": true},
+        {"text": "Fall Guys", "correct": false},
+        {"text": "Fortnite", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a connu un succès mondial en 2020, pendant les confinements.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_032",
+      "question": "Quel jeu de bataille royale d'Epic Games se déroule sur une île et est célèbre pour ses danses ?",
+      "answers": [
+        {"text": "Apex Legends", "correct": false},
+        {"text": "Fortnite", "correct": true},
+        {"text": "PUBG", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les joueurs construisent des structures pour se protéger.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_033",
+      "question": "Quel plan de 1985 a équipé les écoles françaises d'ordinateurs Thomson ?",
+      "answers": [
+        {"text": "Plan Calcul", "correct": false},
+        {"text": "Mission Numérique", "correct": false},
+        {"text": "Informatique pour tous", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces machines s'appelaient notamment Thomson MO5 et TO7.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_034",
+      "question": "Quel compositeur danois a signé la musique d'Assassin's Creed II ?",
+      "answers": [
+        {"text": "Jesper Kyd", "correct": true},
+        {"text": "Hans Zimmer", "correct": false},
+        {"text": "Austin Wintory", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait déjà composé celle du premier épisode.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_035",
+      "question": "De quel pays vient Mojang, le studio de Minecraft ?",
+      "answers": [
+        {"text": "Du Danemark", "correct": false},
+        {"text": "De Suède", "correct": true},
+        {"text": "De Norvège", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le studio est installé à Stockholm.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_036",
+      "question": "Dans quel jeu d'Arkane un tueur est-il piégé dans une boucle temporelle sur l'île de Blackreef ?",
+      "answers": [
+        {"text": "Prey", "correct": false},
+        {"text": "Dishonored 2", "correct": false},
+        {"text": "Deathloop", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deathloop est sorti en 2021.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_037",
+      "question": "Quel studio bordelais a créé le jeu d'horreur Nightmare Creatures en 1997 ?",
+      "answers": [
+        {"text": "Kalisto", "correct": true},
+        {"text": "Darkworks", "correct": false},
+        {"text": "Eden Games", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu se déroule au XIXe siècle, dans un Londres envahi de monstres.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_038",
+      "question": "Quel créateur français a conçu Rayman chez Ubisoft ?",
+      "answers": [
+        {"text": "Éric Chahi", "correct": false},
+        {"text": "Michel Ancel", "correct": true},
+        {"text": "Frédérick Raynal", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Michel Ancel est aussi à l'origine de Beyond Good & Evil.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_039",
+      "question": "Quel créateur japonais a imaginé Metal Gear ?",
+      "answers": [
+        {"text": "Shigeru Miyamoto", "correct": false},
+        {"text": "Yu Suzuki", "correct": false},
+        {"text": "Hideo Kojima", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier Metal Gear est sorti en 1987.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_040",
+      "question": "Quel jeu mobile de 2012 consiste à aligner des bonbons de la même couleur ?",
+      "answers": [
+        {"text": "Candy Crush Saga", "correct": true},
+        {"text": "Clash of Clans", "correct": false},
+        {"text": "Angry Birds", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été développé par le studio King.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_041",
+      "question": "Quelle entreprise devait fabriquer un lecteur de CD pour la Super Nintendo avant de lancer sa propre console ?",
+      "answers": [
+        {"text": "Philips", "correct": false},
+        {"text": "Sony", "correct": true},
+        {"text": "Sega", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cette collaboration ratée a mené à la PlayStation.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_042",
+      "question": "Quel jeu de Quantic Dream sorti en 2018 raconte l'histoire d'androïdes dans une ville américaine ?",
+      "answers": [
+        {"text": "Beyond: Two Souls", "correct": false},
+        {"text": "Fahrenheit", "correct": false},
+        {"text": "Detroit: Become Human", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les trois héros s'appellent Connor, Kara et Markus.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_043",
+      "question": "Dans quel jeu de 1986 le fameux Konami Code est-il apparu pour la première fois ?",
+      "answers": [
+        {"text": "Gradius", "correct": true},
+        {"text": "Contra", "correct": false},
+        {"text": "Castlevania", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il se compose de haut, haut, bas, bas, gauche, droite, gauche, droite, B, A.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_044",
+      "question": "Quel studio bordelais a créé Dead Cells, sorti en 2018 ?",
+      "answers": [
+        {"text": "Asobo Studio", "correct": false},
+        {"text": "Motion Twin", "correct": true},
+        {"text": "Kalisto", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dead Cells mêle plateforme et roguelike.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_045",
+      "question": "Quel jeu d'arcade de 1980 voit un personnage jaune manger des gommes dans un labyrinthe ?",
+      "answers": [
+        {"text": "Dig Dug", "correct": false},
+        {"text": "Q*bert", "correct": false},
+        {"text": "Pac-Man", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les fantômes de ce jeu s'appellent Blinky, Pinky, Inky et Clyde.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_046",
+      "question": "Quel studio lyonnais a développé Test Drive Unlimited en 2006, un jeu de course en monde ouvert ?",
+      "answers": [
+        {"text": "Eden Games", "correct": true},
+        {"text": "Arkane", "correct": false},
+        {"text": "Kalisto", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu se déroule sur l'île d'Oahu, à Hawaï, reproduite à grande échelle.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_047",
+      "question": "Dans quelle ville française est installé le studio Sandfall Interactive, créateur de Clair Obscur: Expedition 33 ?",
+      "answers": [
+        {"text": "À Bordeaux", "correct": false},
+        {"text": "À Montpellier", "correct": true},
+        {"text": "À Lyon", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu est sorti en avril 2025 et a remporté le titre de jeu de l'année aux Game Awards 2025.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_048",
+      "question": "De quel pays vient le studio Kiro'o Games, créateur du jeu Aurion ?",
+      "answers": [
+        {"text": "Du Sénégal", "correct": false},
+        {"text": "De Côte d'Ivoire", "correct": false},
+        {"text": "Du Cameroun", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le studio est installé à Yaoundé.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_049",
+      "question": "En quelle année le premier Assassin's Creed est-il sorti ?",
+      "answers": [
+        {"text": "2007", "correct": true},
+        {"text": "2004", "correct": false},
+        {"text": "2010", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été développé par Ubisoft Montréal.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_050",
+      "question": "Quel futur cofondateur d'Apple a travaillé chez Atari sur le jeu Breakout ?",
+      "answers": [
+        {"text": "Bill Gates", "correct": false},
+        {"text": "Steve Jobs", "correct": true},
+        {"text": "Paul Allen", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Steve Wozniak a conçu la partie technique du jeu.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_051",
+      "question": "En quelle année la première version de Tetris a-t-elle été créée ?",
+      "type": "estimate",
+      "answer": 1984,
+      "min": 1970,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Alexey Pajitnov l'a conçue sur un ordinateur de recherche soviétique à Moscou, en s'inspirant d'un puzzle de pentaminos.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_052",
+      "question": "Quel Assassin's Creed de 2018 a été développé par Ubisoft Québec ?",
+      "answers": [
+        {"text": "Origins", "correct": false},
+        {"text": "Syndicate", "correct": false},
+        {"text": "Odyssey", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il se déroule dans la Grèce antique.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_053",
+      "question": "Comment s'appelle le frère de Mario ?",
+      "answers": [
+        {"text": "Luigi", "correct": true},
+        {"text": "Wario", "correct": false},
+        {"text": "Toad", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Luigi est apparu en 1983 dans Mario Bros. et porte une casquette verte.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_054",
+      "question": "Quelle console a accueilli le premier Just Dance en 2009, créé par Ubisoft ?",
+      "answers": [
+        {"text": "La Xbox 360", "correct": false},
+        {"text": "La Wii", "correct": true},
+        {"text": "La DS", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu s'est joué en agitant la télécommande de la console.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_055",
+      "question": "Dans quel jeu empile-t-on des pièces géométriques qui tombent pour former des lignes ?",
+      "answers": [
+        {"text": "Puyo Puyo", "correct": false},
+        {"text": "Columns", "correct": false},
+        {"text": "Tetris", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les pièces de ce jeu s'appellent des tétrominos : quatre carrés collés les uns aux autres.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_056",
+      "question": "De quel pays vient le studio CD Projekt, créateur de The Witcher ?",
+      "answers": [
+        {"text": "De Pologne", "correct": true},
+        {"text": "De Tchéquie", "correct": false},
+        {"text": "D'Allemagne", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Witcher est inspiré d'une saga littéraire d'Andrzej Sapkowski.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_057",
+      "question": "Quel Américain a créé le jeu Prince of Persia en 1989 ?",
+      "answers": [
+        {"text": "Michel Ancel", "correct": false},
+        {"text": "Jordan Mechner", "correct": true},
+        {"text": "Frédérick Raynal", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pour animer le prince, il a filmé son frère en train de courir et sauter.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_058",
+      "question": "Dans quelle région de France Ubisoft a-t-il été fondé en 1986 ?",
+      "answers": [
+        {"text": "En Normandie", "correct": false},
+        {"text": "En Occitanie", "correct": false},
+        {"text": "En Bretagne", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les cinq frères Guillemot l'ont fondée le 28 mars 1986. Leur famille tenait une entreprise de services aux agriculteurs.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_059",
+      "question": "Quel est le métier de Jade, l'héroïne de Beyond Good & Evil ?",
+      "answers": [
+        {"text": "Photojournaliste", "correct": true},
+        {"text": "Mécanicienne", "correct": false},
+        {"text": "Archéologue", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu est sorti en 2003, créé par Michel Ancel.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_060",
+      "question": "Comment s'appelle l'exécution finale dans Mortal Kombat ?",
+      "answers": [
+        {"text": "Brutality", "correct": false},
+        {"text": "Fatality", "correct": true},
+        {"text": "Finish Him", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La série est née en 1992.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_061",
+      "question": "De quel pays est le studio Remedy, créateur de Max Payne et d'Alan Wake ?",
+      "answers": [
+        {"text": "De Suède", "correct": false},
+        {"text": "Du Danemark", "correct": false},
+        {"text": "De Finlande", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le studio a aussi créé Control.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_062",
+      "question": "Quel Zelda était un titre de lancement de la Switch en 2017 ?",
+      "answers": [
+        {"text": "Breath of the Wild", "correct": true},
+        {"text": "Ocarina of Time", "correct": false},
+        {"text": "Twilight Princess", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu se déroule dans un monde ouvert.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_063",
+      "question": "Quel studio a développé le jeu The Last of Us ?",
+      "answers": [
+        {"text": "Insomniac", "correct": false},
+        {"text": "Naughty Dog", "correct": true},
+        {"text": "Santa Monica Studio", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Naughty Dog a aussi créé Crash Bandicoot et Uncharted.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_064",
+      "question": "Quelle ville fictive du jeu BioShock est située sous la mer ?",
+      "answers": [
+        {"text": "Columbia", "correct": false},
+        {"text": "Arcadia", "correct": false},
+        {"text": "Rapture", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu est sorti en 2007.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_065",
+      "question": "Quelle intelligence artificielle sarcastique accompagne le joueur dans Portal ?",
+      "answers": [
+        {"text": "GLaDOS", "correct": true},
+        {"text": "HAL 9000", "correct": false},
+        {"text": "SHODAN", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle promet un gâteau qui n'existe pas.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_066",
+      "question": "Quel dinosaure vert accompagne Mario et le porte sur son dos ?",
+      "answers": [
+        {"text": "Bowser", "correct": false},
+        {"text": "Yoshi", "correct": true},
+        {"text": "Birdo", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Yoshi est apparu pour la première fois dans Super Mario World en 1990.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_067",
+      "question": "Dans quelle ville fictive débute l'épidémie de Resident Evil 2 ?",
+      "answers": [
+        {"text": "Silent Hill", "correct": false},
+        {"text": "Midgar", "correct": false},
+        {"text": "Raccoon City", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu est sorti sur PlayStation en 1998.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_068",
+      "question": "Quelle console, sortie en 1972, est considérée comme la première console de salon commercialisée ?",
+      "answers": [
+        {"text": "La Magnavox Odyssey", "correct": true},
+        {"text": "L'Atari 2600", "correct": false},
+        {"text": "La Fairchild Channel F", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a été conçue par Ralph Baer.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_069",
+      "question": "Dans quelle ville se déroule Assassin's Creed Unity, pendant la Révolution française ?",
+      "answers": [
+        {"text": "Lyon", "correct": false},
+        {"text": "Paris", "correct": true},
+        {"text": "Versailles", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le jeu est sorti en 2014 et reconstitue Paris à la fin du XVIIIe siècle.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_070",
+      "question": "Quel concepteur américain a créé SimCity et Les Sims ?",
+      "answers": [
+        {"text": "Sid Meier", "correct": false},
+        {"text": "Peter Molyneux", "correct": false},
+        {"text": "Will Wright", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Sims est l'un des jeux PC les plus vendus de l'histoire.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_071",
+      "question": "Dans quelle ville du Nord de la France a été fondé le studio de Dofus ?",
+      "answers": [
+        {"text": "À Roubaix", "correct": true},
+        {"text": "À Lille", "correct": false},
+        {"text": "À Dunkerque", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ankama est un studio indépendant français.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_072",
+      "question": "Quel Québécois a dirigé la création du premier Assassin's Creed ?",
+      "answers": [
+        {"text": "Jade Raymond", "correct": false},
+        {"text": "Patrice Désilets", "correct": true},
+        {"text": "Alex Hutchinson", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jade Raymond en était la productrice.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_073",
+      "question": "En quelle année Super Mario Bros. est-il sorti au Japon ?",
+      "type": "estimate",
+      "answer": 1985,
+      "min": 1975,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Il est sorti sur Famicom en septembre 1985, avant d'arriver en Europe quelques années plus tard.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_074",
+      "question": "Quel créateur français a conçu Alone in the Dark en 1992, souvent présenté comme un ancêtre du survival horror ?",
+      "answers": [
+        {"text": "Michel Ancel", "correct": false},
+        {"text": "David Cage", "correct": false},
+        {"text": "Frédérick Raynal", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a été édité par Infogrames, une entreprise fondée à Lyon.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_075",
+      "question": "Qui est le père de Mario, de Zelda et de Donkey Kong ?",
+      "answers": [
+        {"text": "Shigeru Miyamoto", "correct": true},
+        {"text": "Satoru Iwata", "correct": false},
+        {"text": "Hideo Kojima", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Miyamoto travaille chez Nintendo depuis 1977.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_076",
+      "question": "Comment s'appelle en français le Pokémon rose qui endort ses adversaires en chantant ?",
+      "answers": [
+        {"text": "Ronflex", "correct": false},
+        {"text": "Rondoudou", "correct": true},
+        {"text": "Mélofée", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il porte le nom de Jigglypuff en anglais.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_077",
+      "question": "Quel héros blond à la grande épée est le personnage principal de Final Fantasy VII ?",
+      "answers": [
+        {"text": "Squall Leonhart", "correct": false},
+        {"text": "Tidus", "correct": false},
+        {"text": "Cloud Strife", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu est sorti sur PlayStation en 1997.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_078",
+      "question": "Quel éditeur français est derrière la série Assassin's Creed ?",
+      "answers": [
+        {"text": "Ubisoft", "correct": true},
+        {"text": "Infogrames", "correct": false},
+        {"text": "Titus", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier Assassin's Creed est sorti en 2007. Ubisoft est une entreprise française fondée en Bretagne en 1986.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_079",
+      "question": "Quel jeu pour enfants permet de créer et de jouer à des jeux d'autres joueurs avec des Robux ?",
+      "answers": [
+        {"text": "Minecraft", "correct": false},
+        {"text": "Roblox", "correct": true},
+        {"text": "Fortnite", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Roblox est très populaire chez les plus jeunes.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_080",
+      "question": "Dans Angry Birds, contre quels animaux les oiseaux se battent-ils ?",
+      "answers": [
+        {"text": "Des renards", "correct": false},
+        {"text": "Des serpents", "correct": false},
+        {"text": "Des cochons", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les cochons verts ont volé les œufs des oiseaux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_081",
+      "question": "Quel héros sans bras ni jambes a été imaginé par Michel Ancel en 1995 ?",
+      "answers": [
+        {"text": "Rayman", "correct": true},
+        {"text": "Sonic", "correct": false},
+        {"text": "Crash Bandicoot", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rayman est le héros phare d'Ubisoft. Son premier jeu est sorti en 1995, notamment sur Atari Jaguar et PlayStation.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_082",
+      "question": "Comment s'appelle la monnaie du monde de Dofus ?",
+      "answers": [
+        {"text": "Les écus", "correct": false},
+        {"text": "Les kamas", "correct": true},
+        {"text": "Les rubis", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a été créé par le studio Ankama de Roubaix.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_083",
+      "question": "Quelle est la couleur du hérisson mascotte de Sega ?",
+      "answers": [
+        {"text": "Rouge", "correct": false},
+        {"text": "Vert", "correct": false},
+        {"text": "Bleu", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sonic est né en 1991 sur Mega Drive pour rivaliser avec Mario.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_084",
+      "question": "Quel est le fondateur de Quantic Dream ?",
+      "answers": [
+        {"text": "David Cage", "correct": true},
+        {"text": "Michel Ancel", "correct": false},
+        {"text": "Yves Guillemot", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "David Cage est le nom d'artiste de David de Gruttola.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_085",
+      "question": "Dans quelle ville a ouvert en 1997 le premier grand studio canadien d'Ubisoft ?",
+      "answers": [
+        {"text": "À Québec", "correct": false},
+        {"text": "À Montréal", "correct": true},
+        {"text": "À Toronto", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ubisoft Montréal a notamment créé Prince of Persia: Les Sables du temps.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_086",
+      "question": "Quel jeu de tir culte de 1993 oppose un soldat à des démons venus de Mars ?",
+      "answers": [
+        {"text": "Quake", "correct": false},
+        {"text": "Wolfenstein", "correct": false},
+        {"text": "Doom", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été créé par id Software et a popularisé le jeu de tir à la première personne.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_087",
+      "question": "Quel jeu d'arcade de 1978 voit des extraterrestres descendre vers le joueur en rangées ?",
+      "answers": [
+        {"text": "Space Invaders", "correct": true},
+        {"text": "Asteroids", "correct": false},
+        {"text": "Galaga", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été créé par la société japonaise Taito.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_088",
+      "question": "Quel studio, créateur de League of Legends, a lancé Valorant ?",
+      "answers": [
+        {"text": "Valve", "correct": false},
+        {"text": "Riot Games", "correct": true},
+        {"text": "Blizzard", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Valorant est un jeu de tir tactique sorti en 2020.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_089",
+      "question": "Quel est le pays d'origine de Chun-Li, héroïne de Street Fighter ?",
+      "answers": [
+        {"text": "Le Japon", "correct": false},
+        {"text": "La Corée", "correct": false},
+        {"text": "La Chine", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est apparue en 1991.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_090",
+      "question": "Quel Japonais a conçu seul Space Invaders ?",
+      "answers": [
+        {"text": "Tomohiro Nishikado", "correct": true},
+        {"text": "Toru Iwatani", "correct": false},
+        {"text": "Yu Suzuki", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a aussi construit lui-même le matériel de la borne d'arcade.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_091",
+      "question": "De quel pays vient le studio Team Cherry, créateur de Hollow Knight ?",
+      "answers": [
+        {"text": "Du Canada", "correct": false},
+        {"text": "D'Australie", "correct": true},
+        {"text": "De Suède", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hollow Knight est sorti en 2017.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_092",
+      "question": "Quel est le nom français du héros Ash dans l'anime Pokémon ?",
+      "answers": [
+        {"text": "Pierre", "correct": false},
+        {"text": "Régis", "correct": false},
+        {"text": "Sacha", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le héros s'appelle Ash Ketchum en version originale, mais Sacha en France.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_093",
+      "question": "Comment s'appelle la princesse que Mario doit souvent sauver ?",
+      "answers": [
+        {"text": "Peach", "correct": true},
+        {"text": "Daisy", "correct": false},
+        {"text": "Zelda", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle règne sur le royaume Champignon et est enlevée dès le premier Super Mario Bros.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_094",
+      "question": "En quelle année Rayman est-il sorti pour la première fois ?",
+      "answers": [
+        {"text": "1991", "correct": false},
+        {"text": "1995", "correct": true},
+        {"text": "1999", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est sorti notamment sur Atari Jaguar et PlayStation.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_095",
+      "question": "Comment s'appelle l'héroïne du premier épisode de Life is Strange, qui peut remonter le temps ?",
+      "answers": [
+        {"text": "Chloé Price", "correct": false},
+        {"text": "Alyx Vance", "correct": false},
+        {"text": "Max Caulfield", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Max est une lycéenne passionnée de photographie.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_096",
+      "question": "Dans quel pays StarCraft est-il devenu presque un sport national ?",
+      "answers": [
+        {"text": "En Corée du Sud", "correct": true},
+        {"text": "Au Japon", "correct": false},
+        {"text": "En Chine", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des chaînes de télévision y diffusent des matchs.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_097",
+      "question": "En quelle année la Game Boy est-elle sortie au Japon ?",
+      "type": "estimate",
+      "answer": 1989,
+      "min": 1975,
+      "max": 2005,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Elle est sortie en avril 1989 et a été livrée avec Tetris dans de nombreux pays.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_098",
+      "question": "Quel jeu de construction en blocs a été créé par le Suédois Markus Persson ?",
+      "answers": [
+        {"text": "Roblox", "correct": false},
+        {"text": "Minecraft", "correct": true},
+        {"text": "Terraria", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le jeu est ensuite passé entre les mains de Mojang, puis de Microsoft.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_099",
+      "question": "Quelle ville américaine a inspiré Vice City, décor de GTA ?",
+      "answers": [
+        {"text": "New York", "correct": false},
+        {"text": "Los Angeles", "correct": false},
+        {"text": "Miami", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu se déroule dans les années 1980.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_100",
+      "question": "Quel streamer français est à l'origine de l'événement caritatif ZEvent ?",
+      "answers": [
+        {"text": "ZeratoR", "correct": true},
+        {"text": "Gotaga", "correct": false},
+        {"text": "Squeezie", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le ZEvent est un marathon de streaming organisé au profit d'associations.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_101",
+      "question": "Quel studio montréalais d'Eidos a créé Deus Ex: Human Revolution en 2011 ?",
+      "answers": [
+        {"text": "Ubisoft Montréal", "correct": false},
+        {"text": "Eidos-Montréal", "correct": true},
+        {"text": "Behaviour Interactive", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le studio a été fondé en 2007.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_102",
+      "question": "Quel studio bordelais a développé Microsoft Flight Simulator, sorti en 2020 ?",
+      "answers": [
+        {"text": "Motion Twin", "correct": false},
+        {"text": "Shiro Games", "correct": false},
+        {"text": "Asobo Studio", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu reproduit la Terre entière à partir de données cartographiques.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_103",
+      "question": "Quel jeu Dreamcast de 1999 se déroule à Yokosuka en 1986 ?",
+      "answers": [
+        {"text": "Shenmue", "correct": true},
+        {"text": "Crazy Taxi", "correct": false},
+        {"text": "Jet Set Radio", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son créateur est Yu Suzuki.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_104",
+      "question": "Comment s'appelle l'héroïne de la série d'aventures Tomb Raider ?",
+      "answers": [
+        {"text": "Jill Valentine", "correct": false},
+        {"text": "Lara Croft", "correct": true},
+        {"text": "Samus Aran", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est apparue pour la première fois en 1996.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_105",
+      "question": "Quel raton laveur propose des prêts immobiliers dans Animal Crossing ?",
+      "answers": [
+        {"text": "Isabelle", "correct": false},
+        {"text": "Rosalie", "correct": false},
+        {"text": "Tom Nook", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le propriétaire du magasin du village.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_106",
+      "question": "Quel entrepreneur américain a cofondé Atari en 1972 ?",
+      "answers": [
+        {"text": "Nolan Bushnell", "correct": true},
+        {"text": "Steve Jobs", "correct": false},
+        {"text": "Trip Hawkins", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Atari a lancé la borne d'arcade Pong la même année.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_107",
+      "question": "Quel studio parisien a créé Life is Strange ?",
+      "answers": [
+        {"text": "Quantic Dream", "correct": false},
+        {"text": "Dontnod", "correct": true},
+        {"text": "Arkane", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom du studio est un jeu de mots avec « don't nod », ne pas hocher la tête.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_108",
+      "question": "Comment s'appelle la mascotte souriante de la série Fallout ?",
+      "answers": [
+        {"text": "Pip-Boy", "correct": false},
+        {"text": "Mister Handy", "correct": false},
+        {"text": "Vault Boy", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il apparaît dans les écrans de statistiques du joueur.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_109",
+      "question": "Quel héros chasseur de trésors est le personnage principal d'Uncharted ?",
+      "answers": [
+        {"text": "Nathan Drake", "correct": true},
+        {"text": "Lara Croft", "correct": false},
+        {"text": "Indiana Jones", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La série a été créée par Naughty Dog.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_110",
+      "question": "Quel ordinateur 16 bits de 1985, très présent en France, était apprécié des musiciens grâce à ses ports MIDI ?",
+      "answers": [
+        {"text": "L'Amiga", "correct": false},
+        {"text": "L'Atari ST", "correct": true},
+        {"text": "Le Macintosh", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Atari ST a vu naître de nombreux jeux français.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_111",
+      "question": "De quel jeu de plateau asiatique le nom Atari est-il tiré ?",
+      "answers": [
+        {"text": "Le shogi", "correct": false},
+        {"text": "Le mah-jong", "correct": false},
+        {"text": "Le go", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En go, « atari » signifie qu'une pierre est menacée de capture.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_112",
+      "question": "Quel jeu était le grand titre de lancement de la première Xbox en 2001 ?",
+      "answers": [
+        {"text": "Halo: Combat Evolved", "correct": true},
+        {"text": "Forza Motorsport", "correct": false},
+        {"text": "Fable", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a fait connaître la console dans le monde entier.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_113",
+      "question": "Quel métier exerce Mario dans la série qui porte son nom ?",
+      "answers": [
+        {"text": "Charpentier", "correct": false},
+        {"text": "Plombier", "correct": true},
+        {"text": "Électricien", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le tout premier Donkey Kong, il était représenté en charpentier.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_114",
+      "question": "Quel studio lyonnais a créé le jeu d'infiltration Dishonored ?",
+      "answers": [
+        {"text": "Dontnod", "correct": false},
+        {"text": "Eden Games", "correct": false},
+        {"text": "Arkane Studios", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dishonored est sorti en 2012 et se déroule dans la ville de Dunwall.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_115",
+      "question": "Où a-t-on enterré en 1983 des cartouches invendues du jeu E.T. l'extra-terrestre d'Atari ?",
+      "answers": [
+        {"text": "À Alamogordo, au Nouveau-Mexique", "correct": true},
+        {"text": "À Las Vegas, dans le Nevada", "correct": false},
+        {"text": "À Phoenix, en Arizona", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Des cartouches ont été retrouvées en 2014 lors de fouilles.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_116",
+      "question": "Quel est le nom français des Rabbids, ces créatures déjantées d'Ubisoft ?",
+      "answers": [
+        {"text": "Les Lapins Fous", "correct": false},
+        {"text": "Les Lapins Crétins", "correct": true},
+        {"text": "Les Lapins Cinglés", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils sont apparus dans Rayman contre les Lapins Crétins en 2006.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_117",
+      "question": "Quel studio français a lancé Crazy Cars en 1987 ?",
+      "answers": [
+        {"text": "Kalisto", "correct": false},
+        {"text": "Cryo", "correct": false},
+        {"text": "Titus", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Titus a aussi été l'actionnaire majoritaire de l'éditeur américain Interplay.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_118",
+      "question": "Quel studio français a développé le jeu Dune en 1992, mêlant aventure et stratégie ?",
+      "answers": [
+        {"text": "Cryo Interactive", "correct": true},
+        {"text": "Delphine Software", "correct": false},
+        {"text": "Titus", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu s'inspire du roman de Frank Herbert.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_119",
+      "question": "Quel studio du Nord a créé Dofus et Wakfu ?",
+      "answers": [
+        {"text": "Kalisto", "correct": false},
+        {"text": "Ankama", "correct": true},
+        {"text": "Cryo", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ankama a aussi produit des séries animées et des bandes dessinées.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_120",
+      "question": "Quelle plateforme dédiée au streaming de jeux appartient à Amazon ?",
+      "answers": [
+        {"text": "YouTube Gaming", "correct": false},
+        {"text": "Mixer", "correct": false},
+        {"text": "Twitch", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Amazon l'a rachetée en 2014.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_121",
+      "question": "Quel nom de famille portent les frères fondateurs d'Ubisoft ?",
+      "answers": [
+        {"text": "Guillemot", "correct": true},
+        {"text": "Ancel", "correct": false},
+        {"text": "Raynal", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Yves Guillemot en est le dirigeant historique.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_122",
+      "question": "Dans quel pays est basé le studio Larian, créateur de Baldur's Gate 3 ?",
+      "answers": [
+        {"text": "En Suisse", "correct": false},
+        {"text": "En Belgique", "correct": true},
+        {"text": "Au Canada", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le studio est installé à Gand.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_123",
+      "question": "Quelle série d'espionnage d'Ubisoft met en scène Sam Fisher ?",
+      "answers": [
+        {"text": "Rainbow Six", "correct": false},
+        {"text": "Ghost Recon", "correct": false},
+        {"text": "Splinter Cell", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier jeu est sorti en 2002.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_124",
+      "question": "Comment s'appelle en Europe la console 16 bits de Sega vendue sous le nom de Genesis aux États-Unis ?",
+      "answers": [
+        {"text": "La Mega Drive", "correct": true},
+        {"text": "La Master System", "correct": false},
+        {"text": "La Saturn", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est sortie en 1988 au Japon et en 1990 en Europe.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_125",
+      "question": "Quel studio parisien a créé le jeu d'aventure Heavy Rain en 2010 ?",
+      "answers": [
+        {"text": "Dontnod", "correct": false},
+        {"text": "Quantic Dream", "correct": true},
+        {"text": "Arkane", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Heavy Rain est une enquête sur le Tueur à l'origami.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_126",
+      "question": "Quel studio britannique a créé Tomb Raider en 1996 ?",
+      "answers": [
+        {"text": "Rare", "correct": false},
+        {"text": "Codemasters", "correct": false},
+        {"text": "Core Design", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lara Croft est devenue une icône du jeu vidéo.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_127",
+      "question": "Quelle console de Nintendo, lancée en 2017, se joue aussi bien sur téléviseur qu'en mode portable ?",
+      "answers": [
+        {"text": "La Switch", "correct": true},
+        {"text": "La 3DS", "correct": false},
+        {"text": "La Wii U", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se compose d'une tablette et de manettes détachables.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_128",
+      "question": "Quel Français est le principal auteur du jeu d'aventure Another World, sorti en 1991 ?",
+      "answers": [
+        {"text": "Frédérick Raynal", "correct": false},
+        {"text": "Éric Chahi", "correct": true},
+        {"text": "Yves Guillemot", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a été publié par Delphine Software et il est sorti sous le titre Out of this World aux États-Unis.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_129",
+      "question": "Quelle console de Nintendo, sortie en 2006, se jouait avec une télécommande qui détecte les mouvements ?",
+      "answers": [
+        {"text": "La Wii U", "correct": false},
+        {"text": "La GameCube", "correct": false},
+        {"text": "La Wii", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wii Sports était livré avec la console dans de nombreux pays.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_130",
+      "question": "Quel site français fondé en 1997 est célèbre pour son forum Blabla 18-25 ?",
+      "answers": [
+        {"text": "jeuxvideo.com", "correct": true},
+        {"text": "Gamekult", "correct": false},
+        {"text": "Gameblog", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son forum Blabla 18-25 est resté célèbre auprès de toute une génération de joueurs.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_131",
+      "question": "Quel est le nom du royaume où se déroule The Legend of Zelda ?",
+      "answers": [
+        {"text": "Termina", "correct": false},
+        {"text": "Hyrule", "correct": true},
+        {"text": "Lorule", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hyrule est le décor de la plupart des épisodes de la série.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_132",
+      "question": "Quelle entreprise américaine fabrique la console Xbox ?",
+      "answers": [
+        {"text": "Apple", "correct": false},
+        {"text": "Intel", "correct": false},
+        {"text": "Microsoft", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La première Xbox est sortie en 2001.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_133",
+      "question": "Quel objet fait grandir Mario dans la série qui porte son nom ?",
+      "answers": [
+        {"text": "Un champignon", "correct": true},
+        {"text": "Une fleur", "correct": false},
+        {"text": "Une étoile", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fleur de feu et l'étoile lui donnent d'autres pouvoirs.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_134",
+      "question": "Quel jeu spatial de 1984, créé par David Braben et Ian Bell, offrait un univers ouvert en 3D filaire ?",
+      "answers": [
+        {"text": "Wing Commander", "correct": false},
+        {"text": "Elite", "correct": true},
+        {"text": "Starglider", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a été publié sur BBC Micro.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_135",
+      "question": "Combien de Pokémon comptait la première génération ?",
+      "type": "estimate",
+      "answer": 151,
+      "min": 50,
+      "max": 400,
+      "unit": "Pokémon",
+      "difficulty": "easy",
+      "fun_fact": "Le 151e est Mew, un Pokémon secret ajouté tard dans le développement des jeux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_136",
+      "question": "En quelle année la version arcade de Pong est-elle sortie ?",
+      "type": "estimate",
+      "answer": 1972,
+      "min": 1960,
+      "max": 1995,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Le premier prototype, installé dans un bar californien, est tombé en panne parce que la tirelire était pleine.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_137",
+      "question": "Quelle console portable de Sony est sortie en 2004 ?",
+      "answers": [
+        {"text": "La PS Vita", "correct": false},
+        {"text": "La Game Gear", "correct": false},
+        {"text": "La PSP", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La PSP signifie PlayStation Portable.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_138",
+      "question": "Quel monstre vert explose à l'approche du joueur dans Minecraft ?",
+      "answers": [
+        {"text": "Le creeper", "correct": true},
+        {"text": "Le zombie", "correct": false},
+        {"text": "L'enderman", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le creeper est né d'une erreur de programmation quand Markus Persson voulait créer un cochon.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_139",
+      "question": "Quel jeu consiste à faire traverser une route à une grenouille ?",
+      "answers": [
+        {"text": "Pitfall", "correct": false},
+        {"text": "Frogger", "correct": true},
+        {"text": "Qbert", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce jeu d'arcade est sorti en 1981.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_140",
+      "question": "Quel jeu d'aventure de 1993 des frères Miller a longtemps été un des plus gros succès sur PC ?",
+      "answers": [
+        {"text": "The 7th Guest", "correct": false},
+        {"text": "Riven", "correct": false},
+        {"text": "Myst", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le jeu a été développé par Cyan.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_141",
+      "question": "Dans quelle ville a été fondé l'éditeur Infogrames en 1983 ?",
+      "answers": [
+        {"text": "À Lyon", "correct": true},
+        {"text": "À Lille", "correct": false},
+        {"text": "À Bordeaux", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Infogrames a été fondé par Bruno Bonnell et Christophe Gomez.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_142",
+      "question": "Quel ordinateur 8 bits lancé en 1984 par une marque britannique a connu un énorme succès en France ?",
+      "answers": [
+        {"text": "Le Commodore 64", "correct": false},
+        {"text": "L'Amstrad CPC", "correct": true},
+        {"text": "Le Thomson MO5", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Amstrad CPC 464 était vendu avec son moniteur et son lecteur de cassettes intégré.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_143",
+      "question": "Quelle console portable de Nintendo est sortie en 1989 avec un écran monochrome verdâtre ?",
+      "answers": [
+        {"text": "La Game Gear", "correct": false},
+        {"text": "La Lynx", "correct": false},
+        {"text": "La Game Boy", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été conçue par Gunpei Yokoi et livrée avec Tetris dans de nombreux pays.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_144",
+      "question": "Que fabriquait Nintendo à sa création en 1889 ?",
+      "answers": [
+        {"text": "Des cartes à jouer", "correct": true},
+        {"text": "Des jouets en bois", "correct": false},
+        {"text": "Des appareils photo", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La firme est basée à Kyoto.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_145",
+      "question": "Quel studio allemand a développé le premier Far Cry, édité par Ubisoft ?",
+      "answers": [
+        {"text": "Remedy", "correct": false},
+        {"text": "Crytek", "correct": true},
+        {"text": "Rockstar North", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Crytek est aussi à l'origine du jeu Crysis.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_146",
+      "question": "Quel studio français a développé Alone in the Dark: The New Nightmare en 2001 ?",
+      "answers": [
+        {"text": "Kalisto", "correct": false},
+        {"text": "Cryo Interactive", "correct": false},
+        {"text": "Darkworks", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le studio parisien a aussi créé Cold Fear.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_147",
+      "question": "Quelle couleur est Kirby, le héros rond de Nintendo ?",
+      "answers": [
+        {"text": "Rose", "correct": true},
+        {"text": "Jaune", "correct": false},
+        {"text": "Bleu", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Kirby est apparu en 1992 sur Game Boy.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_148",
+      "question": "Quel concepteur est à l'origine de la série Civilization ?",
+      "answers": [
+        {"text": "Will Wright", "correct": false},
+        {"text": "Sid Meier", "correct": true},
+        {"text": "Peter Molyneux", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le premier épisode est sorti en 1991.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_149",
+      "question": "Quel studio québécois a créé Dead by Daylight ?",
+      "answers": [
+        {"text": "Eidos-Montréal", "correct": false},
+        {"text": "Ubisoft Québec", "correct": false},
+        {"text": "Behaviour Interactive", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu oppose quatre survivants à un tueur.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_150",
+      "question": "Quel ingénieur de Nintendo a conçu la Game Boy ?",
+      "answers": [
+        {"text": "Gunpei Yokoi", "correct": true},
+        {"text": "Shigeru Miyamoto", "correct": false},
+        {"text": "Masahiro Sakurai", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gunpei Yokoi a aussi inventé la série des Game & Watch.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_151",
+      "question": "Quel Zelda de 1998 sur Nintendo 64 est très souvent classé parmi les meilleurs jeux de tous les temps ?",
+      "answers": [
+        {"text": "Majora's Mask", "correct": false},
+        {"text": "Ocarina of Time", "correct": true},
+        {"text": "A Link to the Past", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a fait passer la série à la 3D.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_152",
+      "question": "Quelle licence a inspiré le jeu GoldenEye 007 sur Nintendo 64 ?",
+      "answers": [
+        {"text": "Mission impossible", "correct": false},
+        {"text": "Indiana Jones", "correct": false},
+        {"text": "James Bond", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a été développé par Rare en 1997.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_153",
+      "question": "Quel studio japonais a créé Street Fighter II en 1991 ?",
+      "answers": [
+        {"text": "Capcom", "correct": true},
+        {"text": "Namco", "correct": false},
+        {"text": "SNK", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu a popularisé les combats en arcade.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_154",
+      "question": "Quelle plateforme de Valve vend des jeux PC depuis 2003 ?",
+      "answers": [
+        {"text": "Origin", "correct": false},
+        {"text": "Steam", "correct": true},
+        {"text": "Battle.net", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Steam compte aujourd'hui des dizaines de milliers de jeux.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_155",
+      "question": "Combien de parties compose la Triforce dans The Legend of Zelda ?",
+      "answers": [
+        {"text": "Deux", "correct": false},
+        {"text": "Quatre", "correct": false},
+        {"text": "Trois", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle représente le courage, la sagesse et la force.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_156",
+      "question": "Qui a développé presque seul Stardew Valley, sorti en 2016 ?",
+      "answers": [
+        {"text": "Eric Barone", "correct": true},
+        {"text": "Toby Fox", "correct": false},
+        {"text": "Markus Persson", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est connu sous le pseudonyme ConcernedApe.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_157",
+      "question": "Quel renard à deux queues est le meilleur ami de Sonic ?",
+      "answers": [
+        {"text": "Knuckles", "correct": false},
+        {"text": "Tails", "correct": true},
+        {"text": "Shadow", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tails vole en faisant tourner ses deux queues comme une hélice.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_158",
+      "question": "Quel studio français a créé Flashback en 1992 ?",
+      "answers": [
+        {"text": "Cryo Interactive", "correct": false},
+        {"text": "Coktel Vision", "correct": false},
+        {"text": "Delphine Software", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Flashback est un jeu d'action-plateforme à l'animation fluide.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_159",
+      "question": "Quel studio français a développé A Plague Tale: Innocence en 2019 ?",
+      "answers": [
+        {"text": "Asobo Studio", "correct": true},
+        {"text": "Dontnod", "correct": false},
+        {"text": "Spiders", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le jeu se déroule en France pendant la guerre de Cent Ans.",
+      "category": "Jeux vidéo"
+    },
+    {
+      "id": "jeuxvideo_fr_160",
+      "question": "Quel héros porte une armure verte et un casque intégral dans la série Halo ?",
+      "answers": [
+        {"text": "Samus Aran", "correct": false},
+        {"text": "Master Chief", "correct": true},
+        {"text": "Marcus Fenix", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Master Chief est un super-soldat de l'humanité du XXVIe siècle.",
+      "category": "Jeux vidéo"
+    }
+  ]
+}
