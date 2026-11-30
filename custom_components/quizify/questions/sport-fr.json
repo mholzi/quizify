@@ -1,0 +1,1928 @@
+{
+  "name": "Sport",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "sport",
+  "questions": [
+    {
+      "id": "sport_fr_001",
+      "question": "En quelle année a eu lieu la première édition du Tour de France ?",
+      "answers": [
+        {"text": "1903", "correct": true},
+        {"text": "1919", "correct": false},
+        {"text": "1927", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le journal L'Auto lance le Tour en 1903 pour gagner des lecteurs. Maurice Garin remporte cette première édition, disputée en six étapes pour environ 2 400 km.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_002",
+      "question": "Pourquoi le maillot du leader du Tour de France est-il jaune ?",
+      "answers": [
+        {"text": "Parce que le jaune était la couleur du premier sponsor de la course", "correct": false},
+        {"text": "Parce que le journal L'Auto, organisateur de la course, était imprimé sur du papier jaune", "correct": true},
+        {"text": "Parce que le jaune se voit mieux que les autres couleurs dans les cols", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le maillot jaune apparaît en 1919. Eugène Christophe est le premier à le porter, et il se plaint d'abord qu'on le prenne pour un canari.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_003",
+      "question": "Quel maillot porte le meilleur grimpeur du Tour de France ?",
+      "answers": [
+        {"text": "Le maillot vert à pois blancs", "correct": false},
+        {"text": "Le maillot jaune à pois bleus", "correct": false},
+        {"text": "Le maillot blanc à pois rouges", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le maillot à pois existe depuis 1975. Il doit ses motifs à un chocolatier qui sponsorisait alors le classement de la montagne.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_004",
+      "question": "Quel maillot récompense le meilleur sprinteur au classement par points du Tour de France ?",
+      "answers": [
+        {"text": "Le maillot vert", "correct": true},
+        {"text": "Le maillot rouge", "correct": false},
+        {"text": "Le maillot bleu", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le maillot vert est créé en 1953, pour le cinquantième anniversaire de la course.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_005",
+      "question": "Où se termine traditionnellement la dernière étape du Tour de France ?",
+      "answers": [
+        {"text": "Au Stade de France, à Saint-Denis", "correct": false},
+        {"text": "Sur les Champs-Élysées, à Paris", "correct": true},
+        {"text": "Au pied du Sacré-Cœur, à Montmartre", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'arrivée se joue sur les Champs-Élysées depuis 1975. Exception en 2024 : à cause des Jeux olympiques, le Tour s'est terminé à Nice.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_006",
+      "question": "Quel surnom portait le Belge Eddy Merckx, vainqueur de cinq Tours de France ?",
+      "answers": [
+        {"text": "L'Ogre", "correct": false},
+        {"text": "Le Tornado", "correct": false},
+        {"text": "Le Cannibale", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Merckx ne laissait rien aux autres : il gagnait étapes, classements et classiques. Il a aussi remporté cinq Tours d'Italie.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_007",
+      "question": "Combien de virages en épingle compte la montée de l'Alpe d'Huez ?",
+      "answers": [
+        {"text": "21", "correct": true},
+        {"text": "14", "correct": false},
+        {"text": "30", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque virage porte un panneau avec son numéro et le nom d'un vainqueur d'étape de l'Alpe d'Huez.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_008",
+      "question": "Quelle montagne provençale, au sommet pelé et caillouteux, est surnommée le « Géant de Provence » ?",
+      "answers": [
+        {"text": "La montagne Sainte-Victoire", "correct": false},
+        {"text": "Le mont Ventoux", "correct": true},
+        {"text": "Le Luberon", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Britannique Tom Simpson y est mort d'épuisement en 1967, à quelques kilomètres du sommet.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_009",
+      "question": "En quelle année le Tour de France franchit-il le col du Tourmalet pour la première fois ?",
+      "answers": [
+        {"text": "1903", "correct": false},
+        {"text": "1925", "correct": false},
+        {"text": "1910", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En 1910, Octave Lapize passe en tête et lance aux organisateurs : « Vous êtes des assassins ! », tant les routes étaient mauvaises.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_010",
+      "question": "Comment appelle-t-on le dernier du classement général du Tour de France ?",
+      "answers": [
+        {"text": "La lanterne rouge", "correct": true},
+        {"text": "Le fanion noir", "correct": false},
+        {"text": "Le wagon de queue", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom vient du feu rouge placé à l'arrière des derniers wagons d'un train. Le public réserve souvent un accueil chaleureux au dernier coureur.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_011",
+      "question": "Quelle course cycliste, aux nombreux secteurs pavés, est surnommée « l'Enfer du Nord » ?",
+      "answers": [
+        {"text": "Milan-San Remo", "correct": false},
+        {"text": "Paris-Roubaix", "correct": true},
+        {"text": "Paris-Nice", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle se termine sur la piste du vélodrome de Roubaix, où les douches des vainqueurs portent leur nom.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_012",
+      "question": "Quelle classique belge, la plus ancienne des cinq « Monuments » du cyclisme, est surnommée « la Doyenne » ?",
+      "answers": [
+        {"text": "Gand-Wevelgem", "correct": false},
+        {"text": "La Flèche wallonne", "correct": false},
+        {"text": "Liège-Bastogne-Liège", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a été disputée pour la première fois en 1892, dans les Ardennes belges.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_013",
+      "question": "En quelle année le Tour de France Femmes a-t-il été relancé sous sa forme actuelle ?",
+      "answers": [
+        {"text": "2022", "correct": true},
+        {"text": "2014", "correct": false},
+        {"text": "2019", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Annemiek van Vleuten remporte cette première édition. Des Tours féminins avaient déjà existé dans les années 1980, sous d'autres noms.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_014",
+      "question": "De combien de secondes Laurent Fignon a-t-il perdu le Tour de France 1989 face à l'Américain Greg LeMond ?",
+      "answers": [
+        {"text": "2 secondes", "correct": false},
+        {"text": "8 secondes", "correct": true},
+        {"text": "31 secondes", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tout s'est joué lors du contre-la-montre final sur les Champs-Élysées : c'est l'écart le plus faible de l'histoire du Tour.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_015",
+      "question": "Quel coureur français, surnommé « l'éternel second », n'a jamais porté le maillot jaune ?",
+      "answers": [
+        {"text": "Jacques Anquetil", "correct": false},
+        {"text": "Bernard Thévenet", "correct": false},
+        {"text": "Raymond Poulidor", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Poulidor a terminé trois fois deuxième et cinq fois troisième du Tour, sans jamais porter le maillot jaune. Il restait pourtant le chouchou du public.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_016",
+      "question": "Quel Espagnol a remporté cinq Tours de France consécutifs entre 1991 et 1995 ?",
+      "answers": [
+        {"text": "Miguel Indurain", "correct": true},
+        {"text": "Pedro Delgado", "correct": false},
+        {"text": "Alberto Contador", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Surnommé « Miguelón », Indurain est le premier coureur à réaliser cette série de cinq victoires d'affilée.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_017",
+      "question": "Combien de victoires sur le Tour de France ont été retirées à l'Américain Lance Armstrong ?",
+      "answers": [
+        {"text": "5", "correct": false},
+        {"text": "7", "correct": true},
+        {"text": "3", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses sept titres de 1999 à 2005 ont été annulés en 2012. Aucun autre vainqueur n'a été désigné pour ces années.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_018",
+      "question": "Quel Français a été sacré champion du monde de cyclisme sur route en 2020, puis en 2021 ?",
+      "answers": [
+        {"text": "Romain Bardet", "correct": false},
+        {"text": "Warren Barguil", "correct": false},
+        {"text": "Julian Alaphilippe", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'emporte à Imola en 2020, puis à Louvain, en Belgique, en 2021.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_019",
+      "question": "À quel animal le Français Bernard Hinault doit-il son surnom ?",
+      "answers": [
+        {"text": "Au blaireau", "correct": true},
+        {"text": "Au loup", "correct": false},
+        {"text": "À l'ours", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hinault a gagné cinq Tours de France, en 1978, 1979, 1981, 1982 et 1985.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_020",
+      "question": "Qui fut le premier coureur à remporter cinq fois le Tour de France ?",
+      "answers": [
+        {"text": "Eddy Merckx", "correct": false},
+        {"text": "Jacques Anquetil", "correct": true},
+        {"text": "Bernard Hinault", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Anquetil gagne en 1957, puis de 1961 à 1964. Merckx, Hinault et Indurain ont ensuite égalé ce total.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_021",
+      "question": "En quoi consiste une étape de « contre-la-montre » ?",
+      "answers": [
+        {"text": "Tous les coureurs partent ensemble en roulant à l'envers", "correct": false},
+        {"text": "Les coureurs doivent monter un col en moins d'une heure", "correct": false},
+        {"text": "Les coureurs partent à intervalles réguliers et luttent contre le chronomètre", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Au contre-la-montre, on ne peut pas s'abriter derrière le peloton : seule la force du coureur compte.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_022",
+      "question": "Quel Belge surnommé « Tornado Tom » a remporté quatre fois Paris-Roubaix ?",
+      "answers": [
+        {"text": "Tom Boonen", "correct": true},
+        {"text": "Johan Museeuw", "correct": false},
+        {"text": "Philippe Gilbert", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Boonen s'impose à Roubaix en 2005, 2008, 2009 et 2012, ce qui le place au niveau du record de victoires.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_023",
+      "question": "Quel cycliste belge a remporté à la fois la course en ligne et le contre-la-montre aux Jeux de Paris 2024 ?",
+      "answers": [
+        {"text": "Wout van Aert", "correct": false},
+        {"text": "Remco Evenepoel", "correct": true},
+        {"text": "Tadej Pogačar", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la première fois qu'un coureur réalise ce doublé aux mêmes Jeux olympiques.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_024",
+      "question": "Combien de semaines dure environ le Tour de France ?",
+      "answers": [
+        {"text": "Six", "correct": false},
+        {"text": "Une", "correct": false},
+        {"text": "Trois", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il compte 21 étapes en 23 jours environ, avec deux jours de repos.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_025",
+      "question": "Sur quelle surface se joue Roland-Garros ?",
+      "answers": [
+        {"text": "La terre battue", "correct": true},
+        {"text": "Le gazon", "correct": false},
+        {"text": "Le béton synthétique", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La terre battue est de la brique pilée. Elle ralentit la balle et favorise les échanges longs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_026",
+      "question": "Qui a donné son nom au stade de Roland-Garros ?",
+      "answers": [
+        {"text": "Un champion de tennis des années 1920", "correct": false},
+        {"text": "Un aviateur de la Première Guerre mondiale", "correct": true},
+        {"text": "Un président de la République", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Roland Garros fut le premier à traverser la Méditerranée en avion, en 1913. Le stade ouvre en 1928, dix ans après sa mort.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_027",
+      "question": "Quels sont les « Quatre Mousquetaires » du tennis français des années 1920 ?",
+      "answers": [
+        {"text": "Noah, Leconte, Forget et Pioline", "correct": false},
+        {"text": "Gasquet, Monfils, Tsonga et Simon", "correct": false},
+        {"text": "Borotra, Brugnon, Cochet et Lacoste", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce quatuor a remporté la Coupe Davis six fois de suite, de 1927 à 1932. Le stade de Roland-Garros a été bâti pour défendre le trophée.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_028",
+      "question": "Combien de fois Rafael Nadal a-t-il remporté Roland-Garros ?",
+      "answers": [
+        {"text": "14", "correct": true},
+        {"text": "12", "correct": false},
+        {"text": "16", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il remporte son premier titre dès sa première participation, en 2005, à 19 ans, puis le quatorzième en 2022.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_029",
+      "question": "En quelle année Yannick Noah a-t-il remporté Roland-Garros ?",
+      "answers": [
+        {"text": "1979", "correct": false},
+        {"text": "1983", "correct": true},
+        {"text": "1988", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il bat le Suédois Mats Wilander en finale. C'était la première victoire d'un Français depuis Marcel Bernard en 1946.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_030",
+      "question": "Quelle joueuse française des années 1920, vainqueur de six Wimbledon, était surnommée « la Divine » ?",
+      "answers": [
+        {"text": "Simonne Mathieu", "correct": false},
+        {"text": "Marguerite Broquedis", "correct": false},
+        {"text": "Suzanne Lenglen", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un court de Roland-Garros porte aujourd'hui son nom, et la coupe du simple dames aussi.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_031",
+      "question": "Combien de titres du Grand Chelem en simple Roger Federer a-t-il remportés ?",
+      "answers": [
+        {"text": "20", "correct": true},
+        {"text": "17", "correct": false},
+        {"text": "23", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a gagné son premier à Wimbledon en 2003 et son dernier à l'Open d'Australie en 2018.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_032",
+      "question": "Quel Suisse a battu Novak Djokovic en finale de Roland-Garros en 2015 ?",
+      "answers": [
+        {"text": "Roger Federer", "correct": false},
+        {"text": "Stan Wawrinka", "correct": true},
+        {"text": "Marc Rosset", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wawrinka a aussi gagné l'Open d'Australie 2014 et l'US Open 2016.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_033",
+      "question": "À quel âge Martina Hingis est-elle devenue numéro un mondiale en 1997 ?",
+      "answers": [
+        {"text": "19 ans", "correct": false},
+        {"text": "21 ans", "correct": false},
+        {"text": "16 ans", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est toujours la plus jeune numéro un de l'histoire du classement féminin.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_034",
+      "question": "Quelle équipe a battu la France en finale de la Coupe Davis 2014, à Lille ?",
+      "answers": [
+        {"text": "La Suisse", "correct": true},
+        {"text": "La République tchèque", "correct": false},
+        {"text": "La Serbie", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Roger Federer et Stan Wawrinka offrent à la Suisse son premier titre en Coupe Davis, devant 27 000 spectateurs environ.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_035",
+      "question": "Quel pays la France a-t-elle battu en finale de la Coupe Davis 2017, à Lille ?",
+      "answers": [
+        {"text": "La Croatie", "correct": false},
+        {"text": "La Belgique", "correct": true},
+        {"text": "L'Espagne", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'était le dixième Saladier d'argent de la France, trois ans après la défaite contre la Suisse dans le même stade.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_036",
+      "question": "Quelle Française a remporté l'Open d'Australie et Wimbledon en 2006 ?",
+      "answers": [
+        {"text": "Mary Pierce", "correct": false},
+        {"text": "Alizé Cornet", "correct": false},
+        {"text": "Amélie Mauresmo", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle était numéro un mondiale depuis 2004. Mary Pierce, elle, avait gagné Roland-Garros en 2000.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_037",
+      "question": "Quelle Française a remporté Wimbledon en 2013 en battant l'Allemande Sabine Lisicki en finale ?",
+      "answers": [
+        {"text": "Marion Bartoli", "correct": true},
+        {"text": "Amélie Mauresmo", "correct": false},
+        {"text": "Alizé Cornet", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a pris sa retraite quelques semaines après son sacre, à 28 ans.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_038",
+      "question": "De quel cri du jeu de paume, ancêtre du tennis, viendrait le mot « tennis » ?",
+      "answers": [
+        {"text": "« Tendre ! », lancé par le receveur", "correct": false},
+        {"text": "« Tenez ! », lancé par le serveur", "correct": true},
+        {"text": "« Tenir ! », lancé par l'arbitre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au jeu de paume, on frappait la balle à main nue. Les premières raquettes apparaissent au XVIe siècle.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_039",
+      "question": "En quelle année le court Philippe-Chatrier a-t-il reçu son toit rétractable ?",
+      "answers": [
+        {"text": "2016", "correct": false},
+        {"text": "2024", "correct": false},
+        {"text": "2020", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il comprend onze ailes. Le tournoi 2020 a été décalé à l'automne à cause de la pandémie, ce qui a permis son premier usage.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_040",
+      "question": "Dans quelle ville suisse Roger Federer est-il né ?",
+      "answers": [
+        {"text": "Bâle", "correct": true},
+        {"text": "Zurich", "correct": false},
+        {"text": "Genève", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été ramasseur de balles au tournoi de Bâle, qu'il a ensuite gagné dix fois.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_041",
+      "question": "Combien de fois la Belge Justine Henin a-t-elle remporté Roland-Garros ?",
+      "answers": [
+        {"text": "2", "correct": false},
+        {"text": "4", "correct": true},
+        {"text": "6", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle gagne en 2003, 2005, 2006 et 2007, puis prend sa retraite en 2008 en étant numéro une mondiale.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_042",
+      "question": "Combien de sets un joueur doit-il gagner pour remporter un match du Grand Chelem messieurs ?",
+      "answers": [
+        {"text": "2", "correct": false},
+        {"text": "4", "correct": false},
+        {"text": "3", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les messieurs jouent au meilleur des cinq sets, les dames au meilleur des trois.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_043",
+      "question": "Quel animal figure sur le logo de la marque créée par René Lacoste, l'un des Quatre Mousquetaires ?",
+      "answers": [
+        {"text": "Le crocodile", "correct": true},
+        {"text": "Le lion", "correct": false},
+        {"text": "Le cheval", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La presse américaine l'avait surnommé « le Crocodile » dans les années 1920, après un pari autour d'une valise en croco.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_044",
+      "question": "Quel score la France a-t-elle infligé au Brésil en finale de la Coupe du monde 1998 ?",
+      "answers": [
+        {"text": "2-0", "correct": false},
+        {"text": "3-0", "correct": true},
+        {"text": "3-1", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zinédine Zidane marque deux fois, Emmanuel Petit ajoute un but dans les arrêts de jeu, au Stade de France le 12 juillet 1998.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_045",
+      "question": "Avec quelle partie du corps Zinédine Zidane a-t-il marqué ses deux buts de la finale 1998 ?",
+      "answers": [
+        {"text": "Le pied droit", "correct": false},
+        {"text": "Le pied gauche", "correct": false},
+        {"text": "La tête", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les deux buts viennent de corners, tirés par Emmanuel Petit puis Youri Djorkaeff.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_046",
+      "question": "Qui était le sélectionneur de l'équipe de France championne du monde en 1998 ?",
+      "answers": [
+        {"text": "Aimé Jacquet", "correct": true},
+        {"text": "Roger Lemerre", "correct": false},
+        {"text": "Michel Hidalgo", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Très critiqué par la presse avant le tournoi, Jacquet quitte son poste juste après le sacre. Roger Lemerre lui succède et gagne l'Euro 2000.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_047",
+      "question": "Combien de buts Just Fontaine a-t-il marqués à la Coupe du monde 1958 ?",
+      "answers": [
+        {"text": "9", "correct": false},
+        {"text": "13", "correct": true},
+        {"text": "11", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il les marque en seulement six matchs : aucun joueur n'a fait mieux sur une seule édition.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_048",
+      "question": "Combien de buts Michel Platini a-t-il inscrits à l'Euro 1984, record pour une seule édition ?",
+      "answers": [
+        {"text": "6", "correct": false},
+        {"text": "12", "correct": false},
+        {"text": "9", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il marque en cinq matchs, dont deux triplés, contre la Belgique et la Yougoslavie.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_049",
+      "question": "Qui a marqué le but en or décisif contre l'Italie en finale de l'Euro 2000 ?",
+      "answers": [
+        {"text": "David Trezeguet", "correct": true},
+        {"text": "Sylvain Wiltord", "correct": false},
+        {"text": "Thierry Henry", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wiltord avait égalisé dans les arrêts de jeu, à Rotterdam. Trezeguet a ensuite fait gagner la France en prolongation.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_050",
+      "question": "Contre quelle équipe la France a-t-elle remporté la finale de la Coupe du monde 2018 ?",
+      "answers": [
+        {"text": "La Belgique", "correct": false},
+        {"text": "La Croatie", "correct": true},
+        {"text": "L'Argentine", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La France gagne 4-2 à Moscou. Kylian Mbappé devient le deuxième adolescent à marquer en finale, après Pelé.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_051",
+      "question": "Combien de buts Kylian Mbappé a-t-il marqués en finale de la Coupe du monde 2022, perdue aux tirs au but ?",
+      "answers": [
+        {"text": "2", "correct": false},
+        {"text": "1", "correct": false},
+        {"text": "3", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'était le premier triplé en finale depuis celui de l'Anglais Geoff Hurst en 1966.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_052",
+      "question": "Quel club français a été le premier à remporter la Ligue des champions, en 1993 ?",
+      "answers": [
+        {"text": "L'Olympique de Marseille", "correct": true},
+        {"text": "Le Paris Saint-Germain", "correct": false},
+        {"text": "L'AS Monaco", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marseille bat l'AC Milan 1-0 à Munich. Le PSG, lui, ne gagne la compétition qu'en 2025.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_053",
+      "question": "Qui a inscrit de la tête l'unique but de la finale de la Ligue des champions 1993 ?",
+      "answers": [
+        {"text": "Abedi Pelé", "correct": false},
+        {"text": "Basile Boli", "correct": true},
+        {"text": "Alen Bokšić", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il reprend de la tête un corner tiré par Abedi Pelé, juste avant la mi-temps.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_054",
+      "question": "Quel score le Paris Saint-Germain a-t-il infligé à l'Inter Milan en finale de la Ligue des champions 2025 ?",
+      "answers": [
+        {"text": "3-0", "correct": false},
+        {"text": "4-1", "correct": false},
+        {"text": "5-0", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le plus large écart en finale de la compétition. Désiré Doué marque deux buts, à 19 ans.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_055",
+      "question": "Combien de titres de champion de France consécutifs l'Olympique lyonnais a-t-il remportés de 2002 à 2008 ?",
+      "answers": [
+        {"text": "7", "correct": true},
+        {"text": "5", "correct": false},
+        {"text": "9", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le record de titres consécutifs en première division française.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_056",
+      "question": "Quel club de quatrième division a atteint la finale de la Coupe de France en 2000 ?",
+      "answers": [
+        {"text": "Chasselay", "correct": false},
+        {"text": "Calais RUFC", "correct": true},
+        {"text": "Épinal", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Calais s'incline 2-1 face à Nantes, sur un penalty resté très contesté.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_057",
+      "question": "Comment surnomme-t-on l'équipe nationale de football de Belgique ?",
+      "answers": [
+        {"text": "Les Lions rouges", "correct": false},
+        {"text": "Les Aigles noirs", "correct": false},
+        {"text": "Les Diables rouges", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le surnom vient de la couleur du maillot et du blason de la fédération belge.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_058",
+      "question": "À quelle place la Belgique a-t-elle terminé la Coupe du monde 2018, son meilleur résultat ?",
+      "answers": [
+        {"text": "Troisième", "correct": true},
+        {"text": "Deuxième", "correct": false},
+        {"text": "Quatrième", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Diables rouges battent le Brésil en quart de finale, puis l'Angleterre 2-0 lors du match pour la troisième place.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_059",
+      "question": "Quelle équipe championne du monde la Suisse a-t-elle éliminée aux tirs au but en huitième de finale de l'Euro disputé en 2021 ?",
+      "answers": [
+        {"text": "L'Espagne", "correct": false},
+        {"text": "La France", "correct": true},
+        {"text": "L'Allemagne", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Après un 3-3 renversant, la Suisse s'impose 5-4 aux tirs au but. Kylian Mbappé rate le dernier tir.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_060",
+      "question": "Quel attaquant camerounais célébrait ses buts en dansant près du drapeau de corner à la Coupe du monde 1990 ?",
+      "answers": [
+        {"text": "Samuel Eto'o", "correct": false},
+        {"text": "Thomas N'Kono", "correct": false},
+        {"text": "Roger Milla", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Cameroun est la première sélection africaine à atteindre les quarts de finale, battue 3-2 par l'Angleterre en prolongation.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_061",
+      "question": "Quel âge avait Roger Milla en 1994, lorsqu'il est devenu le plus vieux buteur de l'histoire de la Coupe du monde ?",
+      "answers": [
+        {"text": "42 ans", "correct": true},
+        {"text": "38 ans", "correct": false},
+        {"text": "40 ans", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il marque contre la Russie, pour l'honneur : le Cameroun s'incline 6-1 ce jour-là.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_062",
+      "question": "Quelle équipe africaine a battu la France 1-0 lors du match d'ouverture de la Coupe du monde 2002 ?",
+      "answers": [
+        {"text": "Le Cameroun", "correct": false},
+        {"text": "Le Sénégal", "correct": true},
+        {"text": "Le Nigeria", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Papa Bouba Diop marque l'unique but. Le Sénégal ira jusqu'en quart de finale.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_063",
+      "question": "Quelle équipe est devenue en 2022 la première nation africaine à atteindre les demi-finales d'une Coupe du monde ?",
+      "answers": [
+        {"text": "Le Sénégal", "correct": false},
+        {"text": "Le Ghana", "correct": false},
+        {"text": "Le Maroc", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Maroc élimine l'Espagne aux tirs au but, puis le Portugal, avant de s'incliner contre la France.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_064",
+      "question": "Quel pays a remporté la Coupe d'Afrique des nations disputée début 2024 ?",
+      "answers": [
+        {"text": "La Côte d'Ivoire", "correct": true},
+        {"text": "Le Nigeria", "correct": false},
+        {"text": "Le Sénégal", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pays hôte, la Côte d'Ivoire bat le Nigeria 2-1 en finale à Abidjan, après avoir frôlé l'élimination au premier tour.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_065",
+      "question": "Avec quel club anglais Didier Drogba a-t-il remporté la Ligue des champions en 2012 ?",
+      "answers": [
+        {"text": "Arsenal", "correct": false},
+        {"text": "Chelsea", "correct": true},
+        {"text": "Manchester United", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il égalise de la tête en toute fin de match, puis marque le tir au but décisif contre le Bayern Munich.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_066",
+      "question": "Quel Libérien est devenu en 1995 le premier Africain à remporter le Ballon d'or ?",
+      "answers": [
+        {"text": "Samuel Eto'o", "correct": false},
+        {"text": "Abedi Pelé", "correct": false},
+        {"text": "George Weah", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il jouait à l'AC Milan. Il est devenu président du Liberia en 2018.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_067",
+      "question": "Quel magazine français décerne chaque année le Ballon d'or ?",
+      "answers": [
+        {"text": "France Football", "correct": true},
+        {"text": "L'Équipe", "correct": false},
+        {"text": "So Foot", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le journaliste Gabriel Hanot l'a créé en 1956. Le premier lauréat est l'Anglais Stanley Matthews.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_068",
+      "question": "Quel attaquant français du Real Madrid a reçu le Ballon d'or en 2022 ?",
+      "answers": [
+        {"text": "Kylian Mbappé", "correct": false},
+        {"text": "Karim Benzema", "correct": true},
+        {"text": "Antoine Griezmann", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait terminé meilleur buteur de la Ligue des champions 2021-2022, avec 15 buts.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_069",
+      "question": "Dans quelle commune se trouve le Stade de France ?",
+      "answers": [
+        {"text": "Boulogne-Billancourt", "correct": false},
+        {"text": "Nanterre", "correct": false},
+        {"text": "Saint-Denis", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Construit pour la Coupe du monde 1998, il peut accueillir environ 80 000 spectateurs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_070",
+      "question": "Pour quel club anglais Éric Cantona est-il devenu une légende, avec le numéro 7 ?",
+      "answers": [
+        {"text": "Manchester United", "correct": true},
+        {"text": "Arsenal", "correct": false},
+        {"text": "Liverpool", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y a joué de 1992 à 1997 et y a gagné quatre titres de champion d'Angleterre.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_071",
+      "question": "Quelle sélection a éliminé la France en quart de finale de la Coupe du monde féminine 2019, organisée en France ?",
+      "answers": [
+        {"text": "L'Allemagne", "correct": false},
+        {"text": "Les États-Unis", "correct": true},
+        {"text": "Les Pays-Bas", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Megan Rapinoe marque deux fois au Parc des Princes. Les Américaines gagnent ensuite le titre.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_072",
+      "question": "Quel derby oppose l'Olympique lyonnais à l'AS Saint-Étienne ?",
+      "answers": [
+        {"text": "Le derby des Alpes", "correct": false},
+        {"text": "Le derby de la Loire", "correct": false},
+        {"text": "Le derby rhônalpin", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux villes sont distantes d'environ 60 kilomètres.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_073",
+      "question": "Quelle expression est restée associée à la finale de Coupe d'Europe perdue par Saint-Étienne en 1976 ?",
+      "answers": [
+        {"text": "Les poteaux carrés", "correct": true},
+        {"text": "Le but fantôme", "correct": false},
+        {"text": "La main de Glasgow", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Verts s'inclinent 1-0 contre le Bayern Munich, après avoir touché deux fois les montants à Glasgow.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_074",
+      "question": "Quel club français a perdu la toute première finale de la Coupe d'Europe des clubs champions, en 1956 ?",
+      "answers": [
+        {"text": "L'OGC Nice", "correct": false},
+        {"text": "Le Stade de Reims", "correct": true},
+        {"text": "Le Stade rennais", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Real Madrid s'impose 4-3 au Parc des Princes et gagne les cinq premières éditions.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_075",
+      "question": "Quel animal donne son surnom à l'équipe d'Algérie de football ?",
+      "answers": [
+        {"text": "Le lion", "correct": false},
+        {"text": "Le dromadaire", "correct": false},
+        {"text": "Le fennec", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le fennec est un petit renard du désert aux grandes oreilles.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_076",
+      "question": "Quel pays a remporté sa première Coupe d'Afrique des nations en 2022, aux tirs au but face à l'Égypte ?",
+      "answers": [
+        {"text": "Le Sénégal", "correct": true},
+        {"text": "Le Cameroun", "correct": false},
+        {"text": "L'Algérie", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sadio Mané marque le tir au but décisif. La finale se jouait à Yaoundé, au Cameroun.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_077",
+      "question": "Comment appelle-t-on, en football, le fait de marquer trois buts dans le même match ?",
+      "answers": [
+        {"text": "Un doublé", "correct": false},
+        {"text": "Un triplé", "correct": true},
+        {"text": "Un quadruplé", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En anglais, on parle de « hat-trick », un terme venu du cricket.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_078",
+      "question": "Dans quel stade parisien joue le Paris Saint-Germain ?",
+      "answers": [
+        {"text": "Le Stade de France", "correct": false},
+        {"text": "Le stade Charléty", "correct": false},
+        {"text": "Le Parc des Princes", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le stade actuel date de 1972 et se trouve à la porte de Saint-Cloud.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_079",
+      "question": "Comment surnomme-t-on l'équipe nationale de football de Suisse ?",
+      "answers": [
+        {"text": "La Nati", "correct": true},
+        {"text": "Les Helvètes", "correct": false},
+        {"text": "Les Alpins", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Nati » est l'abréviation de « Nationalmannschaft », l'équipe nationale en allemand.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_080",
+      "question": "Quel pays a organisé en 2010 la première Coupe du monde sur le sol africain ?",
+      "answers": [
+        {"text": "Le Maroc", "correct": false},
+        {"text": "L'Afrique du Sud", "correct": true},
+        {"text": "L'Égypte", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Espagne a gagné cette édition, célèbre pour ses vuvuzelas.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_081",
+      "question": "Quelle nation a rejoint le Tournoi en 2000, qui est alors devenu le Tournoi des Six Nations ?",
+      "answers": [
+        {"text": "L'Argentine", "correct": false},
+        {"text": "La Géorgie", "correct": false},
+        {"text": "L'Italie", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pour son premier match, l'Italie bat l'Écosse 34-20 à Rome.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_082",
+      "question": "Que signifie réussir le « Grand Chelem » dans le Tournoi des Six Nations ?",
+      "answers": [
+        {"text": "Gagner ses cinq matchs", "correct": true},
+        {"text": "Marquer plus de cent points", "correct": false},
+        {"text": "Ne concéder aucun essai", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'expression vient du bridge, comme au tennis.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_083",
+      "question": "Quel objet est symboliquement remis à l'équipe qui termine dernière du Tournoi des Six Nations ?",
+      "answers": [
+        {"text": "Le bonnet d'âne", "correct": false},
+        {"text": "La cuillère de bois", "correct": true},
+        {"text": "Le sifflet rouillé", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La tradition de la « cuillère de bois » est ancienne et se retrouve aussi dans d'autres sports en Grande-Bretagne.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_084",
+      "question": "Quel trophée est mis en jeu chaque année lors du match France-Italie du Tournoi ?",
+      "answers": [
+        {"text": "La Calcutta Cup", "correct": false},
+        {"text": "Le trophée de l'Auld Alliance", "correct": false},
+        {"text": "Le trophée Giuseppe-Garibaldi", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il rend hommage à Garibaldi, héros de l'unité italienne, qui s'est aussi battu pour la France en 1870.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_085",
+      "question": "Quelle équipe exécute le haka avant ses matchs ?",
+      "answers": [
+        {"text": "La Nouvelle-Zélande", "correct": true},
+        {"text": "Les Samoa", "correct": false},
+        {"text": "Les Fidji", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En finale de la Coupe du monde 2011, les Bleus avaient répondu en avançant en V, ce qui leur avait valu une amende.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_086",
+      "question": "Quelle équipe a remporté la Coupe du monde de rugby 2023, organisée en France ?",
+      "answers": [
+        {"text": "La Nouvelle-Zélande", "correct": false},
+        {"text": "L'Afrique du Sud", "correct": true},
+        {"text": "L'Angleterre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Springboks battent les All Blacks 12-11 en finale au Stade de France et décrochent un quatrième titre mondial.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_087",
+      "question": "Quelle équipe les Bleus ont-ils battue 43-31 en demi-finale de la Coupe du monde 1999, à Twickenham ?",
+      "answers": [
+        {"text": "L'Australie", "correct": false},
+        {"text": "L'Afrique du Sud", "correct": false},
+        {"text": "La Nouvelle-Zélande", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce match est resté légendaire. Quelques jours plus tard, la France perd la finale contre l'Australie à Cardiff.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_088",
+      "question": "À quel poste évolue Antoine Dupont, élu meilleur joueur du monde en 2021 et en 2023 ?",
+      "answers": [
+        {"text": "Demi de mêlée", "correct": true},
+        {"text": "Talonneur", "correct": false},
+        {"text": "Arrière", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il joue au Stade toulousain et est le capitaine de l'équipe de France.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_089",
+      "question": "Quelle médaille Antoine Dupont a-t-il remportée en rugby à sept aux Jeux de Paris 2024 ?",
+      "answers": [
+        {"text": "L'argent", "correct": false},
+        {"text": "L'or", "correct": true},
+        {"text": "Le bronze", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La France bat les Fidji 28-7 en finale, au Stade de France. Dupont est élu meilleur joueur du tournoi.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_090",
+      "question": "Comment s'appelle le trophée du champion de France de rugby ?",
+      "answers": [
+        {"text": "La Coupe de l'Entente", "correct": false},
+        {"text": "Le trophée Jean-Prat", "correct": false},
+        {"text": "Le Bouclier de Brennus", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il porte le nom de Charles Brennus, qui l'a fait fabriquer en 1892 pour le premier championnat.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_091",
+      "question": "Combien de points rapporte un essai au rugby à XV ?",
+      "answers": [
+        {"text": "5", "correct": true},
+        {"text": "3", "correct": false},
+        {"text": "7", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La transformation rapporte 2 points, une pénalité 3.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_092",
+      "question": "Quel fondateur des Jeux olympiques modernes a arbitré la première finale du championnat de France de rugby, en 1892 ?",
+      "answers": [
+        {"text": "Charles Brennus", "correct": false},
+        {"text": "Pierre de Coubertin", "correct": true},
+        {"text": "Henri Desgrange", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Racing Club de France bat le Stade français 4-3 à Bagatelle.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_093",
+      "question": "Comment appelle-t-on la phase de jeu où huit joueurs de chaque équipe s'affrontent épaule contre épaule ?",
+      "answers": [
+        {"text": "La touche", "correct": false},
+        {"text": "Le maul", "correct": false},
+        {"text": "La mêlée", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle permet de reprendre le jeu après certaines fautes, comme un en-avant.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_094",
+      "question": "Combien de médailles d'or Jean-Claude Killy a-t-il remportées aux Jeux olympiques de Grenoble en 1968 ?",
+      "answers": [
+        {"text": "Trois", "correct": true},
+        {"text": "Deux", "correct": false},
+        {"text": "Quatre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il gagne la descente, le slalom géant et le slalom, un triplé réalisé devant le public français.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_095",
+      "question": "Quelle station suisse accueille la célèbre descente du Lauberhorn ?",
+      "answers": [
+        {"text": "Zermatt", "correct": false},
+        {"text": "Wengen", "correct": true},
+        {"text": "Verbier", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la plus longue descente de la Coupe du monde de ski, avec un temps de course d'environ deux minutes et demie.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_096",
+      "question": "Dans quelle ville française ont eu lieu les premiers Jeux olympiques d'hiver, en 1924 ?",
+      "answers": [
+        {"text": "Grenoble", "correct": false},
+        {"text": "Albertville", "correct": false},
+        {"text": "Chamonix", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les épreuves se sont déroulées au pied du mont Blanc, sans que l'on parle encore de « Jeux d'hiver » à l'époque.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_097",
+      "question": "Quelle skieuse suisse a remporté le super-G aux Jeux de Pékin en 2022 ?",
+      "answers": [
+        {"text": "Lara Gut-Behrami", "correct": true},
+        {"text": "Wendy Holdener", "correct": false},
+        {"text": "Corinne Suter", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle y a aussi gagné le bronze en slalom géant. Corinne Suter a remporté la descente.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_098",
+      "question": "Combien de Gros Globes de cristal le biathlète Martin Fourcade a-t-il gagnés, tous consécutifs ?",
+      "answers": [
+        {"text": "4", "correct": false},
+        {"text": "7", "correct": true},
+        {"text": "10", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est un record chez les hommes. Il a aussi remporté cinq titres olympiques.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_099",
+      "question": "Quel sport combine ski de fond et tir à la carabine ?",
+      "answers": [
+        {"text": "Le pentathlon moderne", "correct": false},
+        {"text": "Le combiné nordique", "correct": false},
+        {"text": "Le biathlon", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque tir manqué entraîne une pénalité, par exemple un tour de pénalité à parcourir à ski.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_100",
+      "question": "Comment appelle-t-on au Québec le palet utilisé au hockey sur glace ?",
+      "answers": [
+        {"text": "La rondelle", "correct": true},
+        {"text": "Le disque", "correct": false},
+        {"text": "Le galet", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En France, on parle de palet.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_101",
+      "question": "Comment s'appelle le trophée remis au vainqueur des séries de la Ligue nationale de hockey ?",
+      "answers": [
+        {"text": "La coupe Grey", "correct": false},
+        {"text": "La coupe Stanley", "correct": true},
+        {"text": "La coupe Davis", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été offerte en 1892 par lord Stanley, gouverneur général du Canada.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_102",
+      "question": "Quel surnom portait le joueur québécois Maurice Richard, légende des Canadiens de Montréal ?",
+      "answers": [
+        {"text": "Le Démon blond", "correct": false},
+        {"text": "Le Gros Bill", "correct": false},
+        {"text": "Le Rocket", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le premier joueur à marquer 50 buts en 50 matchs, en 1944-1945.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_103",
+      "question": "Dans quelle ville américaine les Nordiques de Québec ont-ils déménagé en 1995 ?",
+      "answers": [
+        {"text": "Denver", "correct": true},
+        {"text": "Phoenix", "correct": false},
+        {"text": "Dallas", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Devenus l'Avalanche du Colorado, ils remportent la coupe Stanley dès 1996.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_104",
+      "question": "Quel sport est considéré comme le sport d'été national du Canada ?",
+      "answers": [
+        {"text": "Le baseball", "correct": false},
+        {"text": "La crosse", "correct": true},
+        {"text": "Le football canadien", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Une loi de 1994 désigne le hockey sur glace pour l'hiver et la crosse pour l'été.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_105",
+      "question": "Sur quel circuit belge le pilote québécois Gilles Villeneuve est-il mort en 1982 ?",
+      "answers": [
+        {"text": "Spa-Francorchamps", "correct": false},
+        {"text": "Nivelles", "correct": false},
+        {"text": "Zolder", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il s'est tué lors des essais du Grand Prix de Belgique. Le circuit de Montréal porte son nom.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_106",
+      "question": "Dans quelle ville se dispute le Grand Prix de Formule 1 du Canada ?",
+      "answers": [
+        {"text": "Montréal", "correct": true},
+        {"text": "Québec", "correct": false},
+        {"text": "Toronto", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le circuit se trouve sur l'île Notre-Dame, au milieu du Saint-Laurent.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_107",
+      "question": "Quel Québécois a été sacré champion du monde de Formule 1 en 1997 ?",
+      "answers": [
+        {"text": "Gilles Villeneuve", "correct": false},
+        {"text": "Jacques Villeneuve", "correct": true},
+        {"text": "Patrick Tambay", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le fils de Gilles Villeneuve. Il avait déjà remporté les 500 Miles d'Indianapolis en 1995.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_108",
+      "question": "Quel skieur de bosses québécois a remporté en 2010 la première médaille d'or olympique du Canada sur son sol ?",
+      "answers": [
+        {"text": "Mikaël Kingsbury", "correct": false},
+        {"text": "Jean-Luc Brassard", "correct": false},
+        {"text": "Alexandre Bilodeau", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Canada n'avait gagné aucun titre à domicile lors des Jeux de Montréal 1976 et de Calgary 1988.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_109",
+      "question": "Quelle attaquante québécoise a marqué deux buts lors de chacune des finales olympiques de hockey féminin de 2010 et de 2014 ?",
+      "answers": [
+        {"text": "Marie-Philip Poulin", "correct": true},
+        {"text": "Hayley Wickenheiser", "correct": false},
+        {"text": "Caroline Ouellette", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En 2014, elle égalise à quelques secondes de la fin du temps réglementaire, puis marque en prolongation.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_110",
+      "question": "En quelle année Montréal a-t-elle accueilli les Jeux olympiques d'été ?",
+      "answers": [
+        {"text": "1968", "correct": false},
+        {"text": "1976", "correct": true},
+        {"text": "1984", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La gymnaste roumaine Nadia Comăneci y obtient la première note de 10 de l'histoire des Jeux.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_111",
+      "question": "Qu'obtient le vainqueur de la fête fédérale de lutte suisse en récompense ?",
+      "answers": [
+        {"text": "Une cloche en or", "correct": false},
+        {"text": "Une montre suisse", "correct": false},
+        {"text": "Un jeune taureau", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le « roi de la lutte » est couronné après un combat sur la sciure, et repart avec l'animal.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_112",
+      "question": "En quelle année a eu lieu la première ascension du mont Blanc ?",
+      "answers": [
+        {"text": "1786", "correct": true},
+        {"text": "1865", "correct": false},
+        {"text": "1741", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jacques Balmat et le docteur Michel Paccard atteignent le sommet depuis Chamonix.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_113",
+      "question": "Quel sport urbain est né en banlieue parisienne à la fin des années 1980, avec David Belle ?",
+      "answers": [
+        {"text": "Le skateboard", "correct": false},
+        {"text": "Le parkour", "correct": true},
+        {"text": "Le breakdance", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot vient de « parcours », comme le parcours du combattant que pratiquait son père.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_114",
+      "question": "Dans quelle discipline de ski doit-on passer entre des portes en zigzag ?",
+      "answers": [
+        {"text": "Le saut", "correct": false},
+        {"text": "Le biathlon", "correct": false},
+        {"text": "Le slalom", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot « slalom » vient du norvégien « slalåm », une piste en pente.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_115",
+      "question": "Dans quelle ville ont eu lieu les premiers Jeux olympiques modernes, en 1896 ?",
+      "answers": [
+        {"text": "Athènes", "correct": true},
+        {"text": "Paris", "correct": false},
+        {"text": "Olympie", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pierre de Coubertin avait fondé le Comité international olympique en 1894, à la Sorbonne.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_116",
+      "question": "Combien de fois Paris a-t-elle accueilli les Jeux olympiques d'été, ceux de 2024 compris ?",
+      "answers": [
+        {"text": "Deux", "correct": false},
+        {"text": "Trois", "correct": true},
+        {"text": "Quatre", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle les a organisés en 1900, 1924 et 2024.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_117",
+      "question": "Où s'est déroulée la cérémonie d'ouverture des Jeux de Paris 2024 ?",
+      "answers": [
+        {"text": "Au Stade de France", "correct": false},
+        {"text": "Au Parc des Princes", "correct": false},
+        {"text": "Sur la Seine", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'était la première fois qu'une cérémonie d'ouverture d'été se tenait hors d'un stade.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_118",
+      "question": "Combien de médailles d'or le nageur Léon Marchand a-t-il remportées à Paris 2024 ?",
+      "answers": [
+        {"text": "4", "correct": true},
+        {"text": "2", "correct": false},
+        {"text": "6", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il gagne le 200 m papillon, le 200 m brasse, le 200 m 4 nages et le 400 m 4 nages.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_119",
+      "question": "Dans quel sport le Français Teddy Riner est-il multiple champion olympique ?",
+      "answers": [
+        {"text": "La lutte", "correct": false},
+        {"text": "Le judo", "correct": true},
+        {"text": "L'escrime", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a aussi été champion du monde de nombreuses fois chez les plus de 100 kilos.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_120",
+      "question": "Quelle athlète française a réalisé le doublé 200 m-400 m aux Jeux d'Atlanta en 1996 ?",
+      "answers": [
+        {"text": "Christine Arron", "correct": false},
+        {"text": "Muriel Hurtis", "correct": false},
+        {"text": "Marie-José Pérec", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle avait déjà gagné le 400 m à Barcelone en 1992.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_121",
+      "question": "Quelle nageuse française a remporté le 400 m nage libre aux Jeux d'Athènes en 2004 ?",
+      "answers": [
+        {"text": "Laure Manaudou", "correct": true},
+        {"text": "Camille Muffat", "correct": false},
+        {"text": "Coralie Balmy", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle avait seulement 17 ans.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_122",
+      "question": "Quelle Française a créé la surprise en remportant le 400 m aux Jeux de Mexico en 1968 ?",
+      "answers": [
+        {"text": "Marie-José Pérec", "correct": false},
+        {"text": "Colette Besson", "correct": true},
+        {"text": "Nicole Duclos", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a battu de justesse la Britannique Lillian Board.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_123",
+      "question": "Dans quelle ville suisse se trouve le siège du Comité international olympique ?",
+      "answers": [
+        {"text": "Genève", "correct": false},
+        {"text": "Berne", "correct": false},
+        {"text": "Lausanne", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ville s'appelle aussi la « capitale olympique ».",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_124",
+      "question": "Quelle est la devise olympique en français ?",
+      "answers": [
+        {"text": "Plus vite, plus haut, plus fort", "correct": true},
+        {"text": "Courir, sauter, lancer", "correct": false},
+        {"text": "Toujours plus loin", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été proposée par le père Henri Didon, un dominicain ami de Coubertin. Le mot « ensemble » a été ajouté en 2021.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_125",
+      "question": "Quel philologue français a proposé l'épreuve du marathon pour les Jeux de 1896 ?",
+      "answers": [
+        {"text": "Pierre de Coubertin", "correct": false},
+        {"text": "Michel Bréal", "correct": true},
+        {"text": "Henri Didon", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait offert une coupe en argent au vainqueur. Le Grec Spyridon Louis la remporte.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_126",
+      "question": "Quelle forme a la mascotte des Jeux de Paris 2024 ?",
+      "answers": [
+        {"text": "Un coq", "correct": false},
+        {"text": "Une baguette", "correct": false},
+        {"text": "Un bonnet phrygien", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce bonnet est un symbole de la liberté sous la Révolution française.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_127",
+      "question": "Sur quelle île de Polynésie française se sont déroulées les épreuves de surf des Jeux de Paris 2024 ?",
+      "answers": [
+        {"text": "Tahiti", "correct": true},
+        {"text": "Bora-Bora", "correct": false},
+        {"text": "Moorea", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Teahupo'o est à environ 15 000 kilomètres de Paris, l'un des sites les plus éloignés de la ville hôte de l'histoire des Jeux.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_128",
+      "question": "Quelle athlète marocaine est devenue en 1984 la première championne olympique de son pays ?",
+      "answers": [
+        {"text": "Hasna Benhassi", "correct": false},
+        {"text": "Nawal El Moutawakel", "correct": true},
+        {"text": "Hassiba Boulmerka", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a gagné le 400 m haies à Los Angeles. C'était la première médaille d'or d'une Africaine musulmane.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_129",
+      "question": "Quel surnom porte l'équipe de France masculine de handball, plusieurs fois championne olympique ?",
+      "answers": [
+        {"text": "Les Titans", "correct": false},
+        {"text": "Les Invincibles", "correct": false},
+        {"text": "Les Experts", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Bleus ont été champions olympiques en 2008, 2012 et 2020.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_130",
+      "question": "Combien de joueurs, gardien compris, une équipe de handball aligne-t-elle sur le terrain ?",
+      "answers": [
+        {"text": "7", "correct": true},
+        {"text": "6", "correct": false},
+        {"text": "9", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Six joueurs de champ et un gardien de but.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_131",
+      "question": "Quel meneur de jeu français a été élu meilleur joueur des Finales NBA 2007 ?",
+      "answers": [
+        {"text": "Boris Diaw", "correct": false},
+        {"text": "Tony Parker", "correct": true},
+        {"text": "Nicolas Batum", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Avec les Spurs de San Antonio, il est le premier Européen à recevoir ce trophée.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_132",
+      "question": "Environ combien mesure Victor Wembanyama, l'un des plus grands joueurs de la NBA ?",
+      "answers": [
+        {"text": "2,05 m", "correct": false},
+        {"text": "2,40 m", "correct": false},
+        {"text": "2,24 m", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Premier choix de la draft 2023, il a été désigné meilleur débutant de la saison suivante.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_133",
+      "question": "Quelle équipe la France a-t-elle battue en finale de l'EuroBasket 2013, pour son premier titre européen ?",
+      "answers": [
+        {"text": "La Lituanie", "correct": true},
+        {"text": "L'Espagne", "correct": false},
+        {"text": "La Serbie", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tony Parker est élu meilleur joueur du tournoi, à Ljubljana.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_134",
+      "question": "Combien de joueurs d'une équipe de basket-ball sont sur le terrain en même temps ?",
+      "answers": [
+        {"text": "6", "correct": false},
+        {"text": "5", "correct": true},
+        {"text": "7", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un match se joue en quatre quarts-temps de dix minutes en compétition internationale.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_135",
+      "question": "Quelle équipe les Bleus ont-ils battue en finale du tournoi olympique de volley-ball masculin à Paris 2024 ?",
+      "answers": [
+        {"text": "L'Italie", "correct": false},
+        {"text": "Le Brésil", "correct": false},
+        {"text": "La Pologne", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La France défend ainsi son titre de Tokyo, trois sets à zéro.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_136",
+      "question": "Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ?",
+      "answers": [
+        {"text": "6", "correct": true},
+        {"text": "5", "correct": false},
+        {"text": "7", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les joueurs tournent à chaque fois que leur équipe récupère le service.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_137",
+      "question": "Combien de titres de champion du monde des rallyes Sébastien Loeb a-t-il remportés, tous consécutifs ?",
+      "answers": [
+        {"text": "7", "correct": false},
+        {"text": "9", "correct": true},
+        {"text": "11", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Alsacien a gagné au volant d'une Citroën. Sébastien Ogier a ensuite porté le total de titres français à huit.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_138",
+      "question": "Combien de fois Alain Prost a-t-il été sacré champion du monde de Formule 1 ?",
+      "answers": [
+        {"text": "3", "correct": false},
+        {"text": "5", "correct": false},
+        {"text": "4", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a gagné en 1985, 1986, 1989 et 1993, ce qui lui a valu le surnom de « Professeur ».",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_139",
+      "question": "Quel virage mythique du circuit de Spa-Francorchamps, en Belgique, prend le nom d'un ruisseau aux eaux rougeâtres ?",
+      "answers": [
+        {"text": "Eau Rouge", "correct": true},
+        {"text": "La Source", "correct": false},
+        {"text": "Blanchimont", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est suivi du Raidillon, une montée raide qui fait la réputation du circuit.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_140",
+      "question": "Depuis 1923, quelle course d'endurance automobile se dispute chaque année en juin dans la Sarthe ?",
+      "answers": [
+        {"text": "Les 12 Heures de Sebring", "correct": false},
+        {"text": "Les 24 Heures du Mans", "correct": true},
+        {"text": "Les 24 Heures de Spa", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les pilotes se relaient au volant pendant un jour et une nuit.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_141",
+      "question": "Qui a créé le Paris-Dakar en 1978 ?",
+      "answers": [
+        {"text": "Jean Todt", "correct": false},
+        {"text": "Alain Prost", "correct": false},
+        {"text": "Thierry Sabine", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait eu l'idée après s'être perdu dans le désert libyen. Il est mort en 1986 dans un accident d'hélicoptère, avec le chanteur Daniel Balavoine.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_142",
+      "question": "De quelle ville part le Vendée Globe, la course autour du monde en solitaire, sans escale et sans assistance ?",
+      "answers": [
+        {"text": "Les Sables-d'Olonne", "correct": true},
+        {"text": "Saint-Malo", "correct": false},
+        {"text": "Brest", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La course a lieu tous les quatre ans, depuis 1989.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_143",
+      "question": "Vers quelle île la Route du Rhum mène-t-elle les skippers, au départ de Saint-Malo ?",
+      "answers": [
+        {"text": "La Martinique", "correct": false},
+        {"text": "La Guadeloupe", "correct": true},
+        {"text": "La Réunion", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Canadien Mike Birch gagne la première édition en 1978, avec seulement 98 secondes d'avance.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_144",
+      "question": "Quel skipper a remporté le Vendée Globe 2024-2025 ?",
+      "answers": [
+        {"text": "Thomas Ruyant", "correct": false},
+        {"text": "Yannick Bestaven", "correct": false},
+        {"text": "Charlie Dalin", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il termine en moins de 65 jours : c'est le meilleur temps de l'histoire de l'épreuve.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_145",
+      "question": "Quelle chanteuse fut la compagne du boxeur Marcel Cerdan, champion du monde des poids moyens en 1948 ?",
+      "answers": [
+        {"text": "Édith Piaf", "correct": true},
+        {"text": "Joséphine Baker", "correct": false},
+        {"text": "Barbara", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cerdan est mort en 1949 dans un accident d'avion aux Açores, en rejoignant Édith Piaf.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_146",
+      "question": "Dans quelle ville est née la pétanque, en 1910 ?",
+      "answers": [
+        {"text": "Marseille", "correct": false},
+        {"text": "La Ciotat", "correct": true},
+        {"text": "Sète", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jules Lenoir, atteint de rhumatismes, ne pouvait plus courir : d'où les « pieds tanqués », pieds joints.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_147",
+      "question": "Comment appelle-t-on la petite boule visée à la pétanque ?",
+      "answers": [
+        {"text": "La bille", "correct": false},
+        {"text": "Le palet", "correct": false},
+        {"text": "Le cochonnet", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le lance d'abord à une distance comprise entre six et dix mètres.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_148",
+      "question": "Comment appelle-t-on, à la pétanque, le fait de perdre 13 à 0 ?",
+      "answers": [
+        {"text": "Fanny", "correct": true},
+        {"text": "Gaston", "correct": false},
+        {"text": "Marcel", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le perdant devait traditionnellement embrasser les fesses d'une Fanny, en bois ou en dessin.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_149",
+      "question": "Jusqu'à combien de points joue-t-on une partie de pétanque ?",
+      "answers": [
+        {"text": "11", "correct": false},
+        {"text": "13", "correct": true},
+        {"text": "15", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un point est marqué pour chaque boule plus proche du cochonnet que la meilleure boule adverse.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_150",
+      "question": "Comment s'appelle la boxe française, qui autorise les coups de pied ?",
+      "answers": [
+        {"text": "Le kenpo", "correct": false},
+        {"text": "Le sambo", "correct": false},
+        {"text": "La savate", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle se pratique avec des chaussons. Une autre discipline française, la canne de combat, en est proche.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_151",
+      "question": "Quelles sont les trois armes de l'escrime moderne ?",
+      "answers": [
+        {"text": "Le fleuret, l'épée et le sabre", "correct": true},
+        {"text": "L'épée, la dague et le sabre", "correct": false},
+        {"text": "Le fleuret, la rapière et la lance", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le français est la langue officielle de l'escrime : on dit « en garde » et « touché » partout dans le monde.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_152",
+      "question": "Sur quel hippodrome parisien se court chaque automne le Prix de l'Arc de Triomphe ?",
+      "answers": [
+        {"text": "Auteuil", "correct": false},
+        {"text": "Longchamp", "correct": true},
+        {"text": "Vincennes", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La course a lieu le premier dimanche d'octobre.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_153",
+      "question": "De quel mot du vieux français vient le mot « sport » ?",
+      "answers": [
+        {"text": "« Esport », qui signifiait effort", "correct": false},
+        {"text": "« Dépense », qui signifiait dépense physique", "correct": false},
+        {"text": "« Desport », qui signifiait divertissement", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le mot est passé en anglais, avant de revenir en France au XIXe siècle.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_154",
+      "question": "Quel sport traditionnel de la Camargue consiste à décrocher des attributs fixés sur les cornes d'un taureau ?",
+      "answers": [
+        {"text": "La course camarguaise", "correct": true},
+        {"text": "La corrida", "correct": false},
+        {"text": "La course landaise", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les « raseteurs » ne tuent pas l'animal : le taureau est le véritable héros de la course.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_fr_155",
+      "question": "Quel mot utilise-t-on le plus souvent au Québec pour parler du football européen ?",
+      "answers": [
+        {"text": "Le foot", "correct": false},
+        {"text": "Le soccer", "correct": true},
+        {"text": "Le ballon rond", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au Québec, le mot « football » désigne plutôt le football nord-américain.",
+      "category": "Sport"
+    },
+    {
+          "id": "sport_fr_156",
+          "question": "Quelle est la longueur officielle d'un marathon, en mètres ?",
+          "type": "estimate",
+          "answer": 42195,
+          "min": 10000,
+          "max": 100000,
+          "unit": "mètres",
+          "difficulty": "easy",
+          "fun_fact": "La distance de 42,195 km a été fixée lors des Jeux de Londres en 1908, puis adoptée définitivement en 1921.",
+          "category": "Sport"
+    },
+    {
+          "id": "sport_fr_157",
+          "question": "À quelle hauteur du sol se trouve l'anneau d'un panier de basket-ball, en centimètres ?",
+          "type": "estimate",
+          "answer": 305,
+          "min": 100,
+          "max": 600,
+          "unit": "centimètres",
+          "difficulty": "easy",
+          "fun_fact": "Le panier est à 3,05 m (dix pieds) depuis l'invention du basket-ball en 1891.",
+          "category": "Sport"
+    },
+    {
+          "id": "sport_fr_158",
+          "question": "Combien pèse le poids du lancer de poids masculin, en grammes ?",
+          "type": "estimate",
+          "answer": 7260,
+          "min": 1000,
+          "max": 20000,
+          "unit": "grammes",
+          "difficulty": "medium",
+          "fun_fact": "Le poids masculin pèse 7,26 kg, soit seize livres anglaises. Celui des femmes pèse 4 kg.",
+          "category": "Sport"
+    },
+    {
+          "id": "sport_fr_159",
+          "question": "Combien de doubles points de couture une balle de baseball compte-t-elle ?",
+          "type": "estimate",
+          "answer": 108,
+          "min": 10,
+          "max": 500,
+          "unit": "doubles points",
+          "difficulty": "hard",
+          "fun_fact": "Une balle de baseball est fermée par 108 doubles points, cousus à la main avec un fil rouge.",
+          "category": "Sport"
+    },
+    {
+          "id": "sport_fr_160",
+          "question": "Quelle est la hauteur du filet de tennis en son centre, en centimètres ?",
+          "type": "estimate",
+          "answer": 91,
+          "min": 50,
+          "max": 200,
+          "unit": "centimètres",
+          "difficulty": "medium",
+          "fun_fact": "Le filet mesure 1,07 m aux poteaux, mais 91,4 cm au centre, où une sangle le retient.",
+          "category": "Sport"
+    }
+  ]
+}
