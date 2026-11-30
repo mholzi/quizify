@@ -96,7 +96,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="art-literature",
-        packs=("kunst-literatur-de", "art-literature-en", "arte-literatura-es"),
+        packs=("kunst-literatur-de", "art-literature-en", "arte-literatura-es", "arts-litterature-fr"),
     ),
     EstimateSet(
         theme="video-games",
