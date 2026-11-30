@@ -167,6 +167,40 @@ for (const c of requestCases.malformations) {
   }
 }
 
+// ── #1308: raw HTML from the anonymous path must come out inert ─────────────
+// esc() handles Markdown links/mentions (#305); GitHub also renders a subset of
+// raw HTML in issue bodies, so `<a>`/`<img>` must be entity-encoded too.
+function extractFn(name) {
+  const m = workerSrc.match(new RegExp(`function ${name}\\([^)]*\\)\\s*\\{[\\s\\S]*?\\n\\}`));
+  if (!m) fail(`could not extract ${name} from quizify-api.js`);
+  return m[0];
+}
+// eslint-disable-next-line no-new-func
+const builders = new Function(
+  `${extractFn('escTitle')}\n${extractFn('esc')}\n${extractFn('buildIssue')}\n` +
+    `${extractFn('buildRequestIssue')}\nreturn { buildIssue, buildRequestIssue };`,
+)();
+const evil = '<img src=x onerror=alert(1)><a href="https://evil.example">x</a>';
+const evilPack = JSON.parse(JSON.stringify(fixture));
+evilPack.name = `Pack ${evil}`;
+evilPack.questions[0].question = `Q ${evil}`;
+evilPack.questions[0].answers[0].text = `A ${evil}`;
+const evilReq = { theme: `T ${evil}`, language: 'de', notes: `N ${evil}` };
+for (const [label, issue] of [
+  ['buildIssue', builders.buildIssue(evilPack)],
+  ['buildRequestIssue', builders.buildRequestIssue(evilReq)],
+]) {
+  if (/<\s*(img|a)\b/i.test(issue.body)) {
+    fail(`${label} left raw HTML in the issue body (#1308): ${issue.body}`);
+  }
+  if (!issue.body.includes('&lt;img')) {
+    fail(`${label} did not entity-encode the HTML (#1308)`);
+  }
+  if (issue.title.includes('&lt;')) {
+    fail(`${label} entity-encoded the plain-text title (#1308): ${issue.title}`);
+  }
+}
+
 console.log(
   `contract-check OK: validatePack accepts the fixture and rejects all ${malformations.length} ` +
     `catalogued malformations; validateRequest accepts all ${requestCases.valid.length} valid ` +
