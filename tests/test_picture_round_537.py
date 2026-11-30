@@ -21,7 +21,10 @@ QUESTIONS = COMPONENT / "questions"
 IMAGES = COMPONENT / "www" / "img" / "packs" / "picture-round"
 PREFIX = "/quizify/static/img/packs/picture-round/"
 
-PACKS = ("bilderraetsel-de.json", "picture-round-en.json", "imagenes-es.json")
+PACKS = (
+    "bilderraetsel-de.json", "picture-round-en.json", "imagenes-es.json",
+    "images-fr.json",
+)
 
 
 def _pack(name: str) -> dict:

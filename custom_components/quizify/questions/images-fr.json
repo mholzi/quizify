@@ -1,0 +1,888 @@
+{
+  "name": "Jeu d'images",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "pic-fr-001",
+      "question": "Qui a peint ces joueurs de cartes ?",
+      "answers": [
+        {
+          "text": "Paul Cézanne",
+          "correct": true
+        },
+        {
+          "text": "Édouard Manet",
+          "correct": false
+        },
+        {
+          "text": "Henri de Toulouse-Lautrec",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cézanne a repris le sujet cinq fois ; l'une des versions compte parmi les tableaux les plus chers jamais vendus.",
+      "image_url": "/quizify/static/img/packs/picture-round/card-players.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-002",
+      "question": "De quel pays vient cette paire de sabres ?",
+      "answers": [
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Chine",
+          "correct": false
+        },
+        {
+          "text": "La Corée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un daishō est l'association d'un sabre long et d'un sabre court : seuls les samouraïs avaient le droit de porter les deux.",
+      "image_url": "/quizify/static/img/packs/picture-round/daisho-swords.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-003",
+      "question": "D'où a été prise cette photographie ?",
+      "answers": [
+        {
+          "text": "Depuis l'orbite de la Lune",
+          "correct": true
+        },
+        {
+          "text": "Depuis la surface de Mars",
+          "correct": false
+        },
+        {
+          "text": "Depuis la Station spatiale internationale",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le cliché d'Apollo 8, « Lever de Terre », compte parmi les photographies les plus marquantes du mouvement écologiste.",
+      "image_url": "/quizify/static/img/packs/picture-round/earthrise.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-004",
+      "question": "De quelle civilisation vient cet objet ?",
+      "answers": [
+        {
+          "text": "L'Égypte ancienne",
+          "correct": true
+        },
+        {
+          "text": "La Rome antique",
+          "correct": false
+        },
+        {
+          "text": "L'époque maya",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les yeux peints sur le côté permettaient au défunt de regarder à l'extérieur du cercueil.",
+      "image_url": "/quizify/static/img/packs/picture-round/egyptian-coffin.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-005",
+      "question": "Sur quelle île ce tableau a-t-il été peint ?",
+      "answers": [
+        {
+          "text": "Tahiti",
+          "correct": true
+        },
+        {
+          "text": "Cuba",
+          "correct": false
+        },
+        {
+          "text": "La Sicile",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gauguin a transposé l'Annonciation chrétienne en Polynésie : le titre et les images mêlent les deux mondes.",
+      "image_url": "/quizify/static/img/packs/picture-round/gauguin-ia-orana-maria.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-006",
+      "question": "Quelle célèbre estampe est-ce ?",
+      "answers": [
+        {
+          "text": "La Grande Vague de Kanagawa",
+          "correct": true
+        },
+        {
+          "text": "Le mont Fuji dans la tempête",
+          "correct": false
+        },
+        {
+          "text": "Les Vagues d'Ise",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est une estampe et non une peinture : plusieurs milliers d'exemplaires étaient tirés du vivant d'Hokusai.",
+      "image_url": "/quizify/static/img/packs/picture-round/great-wave.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-007",
+      "question": "Quel est ce récipient ?",
+      "answers": [
+        {
+          "text": "Une amphore grecque",
+          "correct": true
+        },
+        {
+          "text": "Une urne romaine",
+          "correct": false
+        },
+        {
+          "text": "Un vase canope égyptien",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les amphores transportaient le vin et l'huile ; décorées comme celle-ci, elles servaient aussi de prix lors des concours.",
+      "image_url": "/quizify/static/img/packs/picture-round/greek-amphora.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-008",
+      "question": "De quel siècle date ce tableau ?",
+      "answers": [
+        {
+          "text": "Du XVIe siècle",
+          "correct": true
+        },
+        {
+          "text": "Du XVIIIe siècle",
+          "correct": false
+        },
+        {
+          "text": "Du XIXe siècle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« La Moisson » de Bruegel, peinte en 1565, appartient à une série de six tableaux sur les saisons.",
+      "image_url": "/quizify/static/img/packs/picture-round/harvesters.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-009",
+      "question": "De quoi s'agit-il ?",
+      "answers": [
+        {
+          "text": "D'une armure de plates européenne",
+          "correct": true
+        },
+        {
+          "text": "D'une armure de samouraï japonaise",
+          "correct": false
+        },
+        {
+          "text": "De l'équipement d'un légionnaire romain",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une armure de plates complète pesait environ 25 kilos, répartis sur tout le corps plutôt que sur les épaules.",
+      "image_url": "/quizify/static/img/packs/picture-round/knight-armor.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-010",
+      "question": "Ce portrait a fait scandale au Salon de Paris en 1884. Qui l'a peint ?",
+      "answers": [
+        {
+          "text": "John Singer Sargent",
+          "correct": true
+        },
+        {
+          "text": "James McNeill Whistler",
+          "correct": false
+        },
+        {
+          "text": "Gustav Klimt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le scandale tenait à une seule bretelle tombée : Sargent l'a ensuite repeinte sur l'épaule.",
+      "image_url": "/quizify/static/img/packs/picture-round/madame-x.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-011",
+      "question": "Où se trouve cette empreinte de pas ?",
+      "answers": [
+        {
+          "text": "Sur la Lune",
+          "correct": true
+        },
+        {
+          "text": "Dans le désert de Gobi",
+          "correct": false
+        },
+        {
+          "text": "Sur Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sans vent ni eau pour l'effacer, elle restera sans doute là pendant des millions d'années.",
+      "image_url": "/quizify/static/img/packs/picture-round/moon-footprint.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-012",
+      "question": "Quelle est la nature de cette page ?",
+      "answers": [
+        {
+          "text": "Une miniature persane",
+          "correct": true
+        },
+        {
+          "text": "Un vitrail médiéval",
+          "correct": false
+        },
+        {
+          "text": "Un rouleau chinois suspendu",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La page vient du « Langage des oiseaux », un poème persan sur l'assemblée des oiseaux.",
+      "image_url": "/quizify/static/img/packs/picture-round/persian-birds-folio.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-013",
+      "question": "Qui a peint ce portrait ?",
+      "answers": [
+        {
+          "text": "Rembrandt",
+          "correct": true
+        },
+        {
+          "text": "Pierre Paul Rubens",
+          "correct": false
+        },
+        {
+          "text": "Antoine van Dyck",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rembrandt a plusieurs fois peint sa femme Saskia sous les traits de Flore, déesse des fleurs.",
+      "image_url": "/quizify/static/img/packs/picture-round/rembrandt-flora.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-014",
+      "question": "Qui est représenté ici ?",
+      "answers": [
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Paul Gauguin",
+          "correct": false
+        },
+        {
+          "text": "Edgar Degas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Van Gogh a réalisé plus de 35 autoportraits, surtout faute d'argent pour payer un modèle.",
+      "image_url": "/quizify/static/img/packs/picture-round/self-portrait-straw-hat.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-015",
+      "question": "Quelle scène ce tableau représente-t-il ?",
+      "answers": [
+        {
+          "text": "Washington traversant le Delaware",
+          "correct": true
+        },
+        {
+          "text": "Napoléon franchissant la Berezina",
+          "correct": false
+        },
+        {
+          "text": "César franchissant le Rubicon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été peint à Düsseldorf en 1851 : le fleuve à l'arrière-plan est en réalité le Rhin.",
+      "image_url": "/quizify/static/img/packs/picture-round/washington-crossing.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-016",
+      "question": "Qui a peint ce tableau ?",
+      "answers": [
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet",
+          "correct": false
+        },
+        {
+          "text": "Paul Cézanne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Van Gogh a peint les cyprès à l'été 1889, alors qu'il vivait à l'asile de Saint-Rémy-de-Provence.",
+      "image_url": "/quizify/static/img/packs/picture-round/wheat-field-cypresses.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-017",
+      "question": "Quel peintre a réalisé cette scène ?",
+      "answers": [
+        {
+          "text": "Johannes Vermeer",
+          "correct": true
+        },
+        {
+          "text": "Rembrandt",
+          "correct": false
+        },
+        {
+          "text": "Frans Hals",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On ne connaît qu'environ 35 œuvres de Vermeer ; celle-ci fut la première à entrer dans une collection américaine.",
+      "image_url": "/quizify/static/img/packs/picture-round/young-woman-water-pitcher.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-018",
+      "question": "Quelle mission spatiale a pris cette photographie d'un astronaute sur la Lune ?",
+      "answers": [
+        {
+          "text": "Apollo 11",
+          "correct": true
+        },
+        {
+          "text": "Apollo 13",
+          "correct": false
+        },
+        {
+          "text": "Apollo 17",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Neil Armstrong a photographié Buzz Aldrin en juillet 1969. Armstrong lui-même se reflète dans la visière.",
+      "image_url": "/quizify/static/img/packs/picture-round/aldrin-visor.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-019",
+      "question": "À quoi servait cet instrument en laiton ?",
+      "answers": [
+        {
+          "text": "À se repérer et à lire l'heure grâce aux étoiles et au soleil",
+          "correct": true
+        },
+        {
+          "text": "À mesurer des distances sur terre",
+          "correct": false
+        },
+        {
+          "text": "À prévoir la météo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Au Moyen Âge, les astronomes du monde islamique ont perfectionné l'astrolabe et y ont ajouté des échelles pour les heures de prière et la direction de La Mecque.",
+      "image_url": "/quizify/static/img/packs/picture-round/astrolabe.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-020",
+      "question": "Comment s'appelle ce cliché de la Terre entière pris en 1972 ?",
+      "answers": [
+        {
+          "text": "La Bille bleue",
+          "correct": true
+        },
+        {
+          "text": "Le Lever de Terre",
+          "correct": false
+        },
+        {
+          "text": "Le Point bleu pâle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'équipage d'Apollo 17 l'a pris en route vers la Lune, le Soleil dans le dos : tout le disque est donc éclairé.",
+      "image_url": "/quizify/static/img/packs/picture-round/blue-marble.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-021",
+      "question": "Que montre la surface de ce globe du XVIIe siècle ?",
+      "answers": [
+        {
+          "text": "Les étoiles et les constellations",
+          "correct": true
+        },
+        {
+          "text": "Les courants océaniques",
+          "correct": false
+        },
+        {
+          "text": "Les continents et les océans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le cartographe néerlandais Willem Blaeu fabriquait ses globes par paires : un globe terrestre et un globe céleste.",
+      "image_url": "/quizify/static/img/packs/picture-round/celestial-globe.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-022",
+      "question": "Quel monument romain apparaît sur cette photographie des années 1850 ?",
+      "answers": [
+        {
+          "text": "Le Colisée",
+          "correct": true
+        },
+        {
+          "text": "Le Panthéon",
+          "correct": false
+        },
+        {
+          "text": "Le Circus Maximus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Construit vers 70 à 80 après J.-C., le Colisée pouvait accueillir environ 50 000 spectateurs.",
+      "image_url": "/quizify/static/img/packs/picture-round/colosseum-photo.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-023",
+      "question": "Quel est cet instrument construit à Florence en 1720 ?",
+      "answers": [
+        {
+          "text": "Un piano",
+          "correct": true
+        },
+        {
+          "text": "Un clavecin",
+          "correct": false
+        },
+        {
+          "text": "Un clavicorde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bartolomeo Cristofori a inventé le piano vers 1700. C'est le plus ancien exemplaire conservé.",
+      "image_url": "/quizify/static/img/packs/picture-round/cristofori-piano.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-024",
+      "question": "Quel robot a pris ce selfie sur Mars ?",
+      "answers": [
+        {
+          "text": "Curiosity",
+          "correct": true
+        },
+        {
+          "text": "Perseverance",
+          "correct": false
+        },
+        {
+          "text": "Opportunity",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un selfie de rover est un assemblage de dizaines de photos ; le bras robotisé qui tient la caméra en est retiré.",
+      "image_url": "/quizify/static/img/packs/picture-round/curiosity-selfie.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-025",
+      "question": "Qui a créé cette sculpture d'une jeune danseuse ?",
+      "answers": [
+        {
+          "text": "Edgar Degas",
+          "correct": true
+        },
+        {
+          "text": "Auguste Rodin",
+          "correct": false
+        },
+        {
+          "text": "Camille Claudel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Degas a présenté l'original en cire en 1881, habillé de vrais tissus. Les bronzes ont été coulés après sa mort.",
+      "image_url": "/quizify/static/img/packs/picture-round/degas-little-dancer.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-026",
+      "question": "Quel monument parisien voit-on sur cette photographie des années 1890 ?",
+      "answers": [
+        {
+          "text": "La tour Eiffel",
+          "correct": true
+        },
+        {
+          "text": "L'Arc de triomphe",
+          "correct": false
+        },
+        {
+          "text": "Notre-Dame",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été construite pour l'Exposition universelle de 1889 et devait au départ être démontée après vingt ans.",
+      "image_url": "/quizify/static/img/packs/picture-round/eiffel-tower.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-027",
+      "question": "Quelle ville espagnole El Greco a-t-il peinte sous ce ciel d'orage ?",
+      "answers": [
+        {
+          "text": "Tolède",
+          "correct": true
+        },
+        {
+          "text": "Séville",
+          "correct": false
+        },
+        {
+          "text": "Grenade",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El Greco a vécu des décennies à Tolède. C'est l'un des deux seuls paysages qu'on lui connaisse.",
+      "image_url": "/quizify/static/img/packs/picture-round/el-greco-toledo.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-028",
+      "question": "Quel peintre a construit cette scène de parc avec des milliers de petits points de couleur ?",
+      "answers": [
+        {
+          "text": "Georges Seurat",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet",
+          "correct": false
+        },
+        {
+          "text": "Camille Pissarro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seurat a travaillé à ce tableau de 1884 à 1886, sur l'île de la Grande Jatte, près de Paris. Sa technique s'appelle le pointillisme.",
+      "image_url": "/quizify/static/img/packs/picture-round/grande-jatte.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-029",
+      "question": "Quel monument antique voit-on sur cette photographie des années 1850 ?",
+      "answers": [
+        {
+          "text": "La grande pyramide de Gizeh",
+          "correct": true
+        },
+        {
+          "text": "La pyramide à degrés de Djéser",
+          "correct": false
+        },
+        {
+          "text": "La pyramide du Soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pendant environ 3 800 ans, elle a été la plus haute construction humaine du monde.",
+      "image_url": "/quizify/static/img/packs/picture-round/great-pyramid-giza.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-030",
+      "question": "Quelle civilisation antique a sculpté cette statue de jeune homme debout en marbre ?",
+      "answers": [
+        {
+          "text": "Les Grecs",
+          "correct": true
+        },
+        {
+          "text": "Les Étrusques",
+          "correct": false
+        },
+        {
+          "text": "Les Romains",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les kouroi grecs reprennent la pose rigide des figures égyptiennes. Celui-ci date d'environ 590 avant J.-C.",
+      "image_url": "/quizify/static/img/packs/picture-round/greek-kouros.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-031",
+      "question": "Quel visage ce sphinx en granit porte-t-il ?",
+      "answers": [
+        {
+          "text": "Hatchepsout",
+          "correct": true
+        },
+        {
+          "text": "Ramsès II",
+          "correct": false
+        },
+        {
+          "text": "Toutânkhamon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hatchepsout a régné sur l'Égypte comme pharaon il y a environ 3 500 ans ; elle est montrée ici avec la barbe royale cérémonielle.",
+      "image_url": "/quizify/static/img/packs/picture-round/hatshepsut-sphinx.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-032",
+      "question": "Quel animal représente cette célèbre figurine égyptienne vieille de 4 000 ans ?",
+      "answers": [
+        {
+          "text": "Un hippopotame",
+          "correct": true
+        },
+        {
+          "text": "Un crocodile",
+          "correct": false
+        },
+        {
+          "text": "Un rhinocéros",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Surnommé William, il est la mascotte officieuse du musée qui le possède. Des plantes de marais sont peintes sur son corps.",
+      "image_url": "/quizify/static/img/packs/picture-round/hippo-william.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-033",
+      "question": "Quel peintre a réalisé une célèbre copie à l'huile de cette estampe japonaise ?",
+      "answers": [
+        {
+          "text": "Vincent van Gogh",
+          "correct": true
+        },
+        {
+          "text": "Paul Gauguin",
+          "correct": false
+        },
+        {
+          "text": "Claude Monet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Gogh a peint sa version à Paris en 1887 et l'a entourée d'une bordure décorative imitant la calligraphie japonaise.",
+      "image_url": "/quizify/static/img/packs/picture-round/hiroshige-shin-ohashi.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-034",
+      "question": "Qui a peint ce coin de rue parisien sous la pluie, avec ses parapluies ?",
+      "answers": [
+        {
+          "text": "Gustave Caillebotte",
+          "correct": true
+        },
+        {
+          "text": "Claude Monet",
+          "correct": false
+        },
+        {
+          "text": "Pierre-Auguste Renoir",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette toile de 1877 montre les nouveaux boulevards haussmanniens et mesure plus de 2,70 mètres de large.",
+      "image_url": "/quizify/static/img/packs/picture-round/paris-street-rainy-day.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-035",
+      "question": "Comment s'appelle cette célèbre sculpture en bronze d'un homme assis et songeur ?",
+      "answers": [
+        {
+          "text": "Le Penseur",
+          "correct": true
+        },
+        {
+          "text": "Le Baiser",
+          "correct": false
+        },
+        {
+          "text": "Le Discobole",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rodin l'a d'abord conçu vers 1880 comme la figure de Dante au sommet de sa monumentale Porte de l'Enfer.",
+      "image_url": "/quizify/static/img/packs/picture-round/rodin-thinker.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-036",
+      "question": "Quelle planète la sonde Cassini a-t-elle photographiée ici ?",
+      "answers": [
+        {
+          "text": "Saturne",
+          "correct": true
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Neptune",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cassini a orbité autour de Saturne pendant 13 ans, de 2004 à 2017.",
+      "image_url": "/quizify/static/img/packs/picture-round/saturn-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-037",
+      "question": "Quelle fusée est transportée vers son pas de tir sur cette photographie ?",
+      "answers": [
+        {
+          "text": "Saturn V",
+          "correct": true
+        },
+        {
+          "text": "Ariane 5",
+          "correct": false
+        },
+        {
+          "text": "La navette spatiale",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Saturn V mesurait environ 110 mètres de haut et a envoyé des astronautes vers la Lune avec Apollo 8 et Apollo 10 à 17.",
+      "image_url": "/quizify/static/img/packs/picture-round/saturn-v-rollout.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-038",
+      "question": "Quel engin décolle de Cap Canaveral sur cette photographie ?",
+      "answers": [
+        {
+          "text": "La navette spatiale",
+          "correct": true
+        },
+        {
+          "text": "Une fusée Saturn V",
+          "correct": false
+        },
+        {
+          "text": "Une fusée Soyouz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est Atlantis, le 27 juin 1995, en route pour le premier amarrage d'une navette à la station russe Mir.",
+      "image_url": "/quizify/static/img/packs/picture-round/shuttle-atlantis-launch.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-039",
+      "question": "Quel célèbre mausolée voit-on sur cette photographie du XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Le Taj Mahal",
+          "correct": true
+        },
+        {
+          "text": "Le tombeau d'Humayun",
+          "correct": false
+        },
+        {
+          "text": "Le temple du Lotus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Shah Jahan l'a fait construire à partir de 1631 comme tombeau pour son épouse Mumtaz Mahal.",
+      "image_url": "/quizify/static/img/packs/picture-round/taj-mahal.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pic-fr-040",
+      "question": "Dans quel musée ce temple égyptien antique se dresse-t-il aujourd'hui ?",
+      "answers": [
+        {
+          "text": "Le Metropolitan Museum de New York",
+          "correct": true
+        },
+        {
+          "text": "Le British Museum de Londres",
+          "correct": false
+        },
+        {
+          "text": "Le Louvre à Paris",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Égypte l'a offert aux États-Unis en 1965 pour les remercier de leur aide dans le sauvetage des monuments menacés par le haut barrage d'Assouan.",
+      "image_url": "/quizify/static/img/packs/picture-round/temple-of-dendur.webp",
+      "reveal_style": "progressive"
+    }
+  ]
+}
