@@ -5,6 +5,22 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.29.0-RC1] — 2026-11-30
+
+**Quizify Speaks French**
+
+Since 1.28.0 the library grew to 9,950 questions in 69 packs, and Quizify now welcomes French-speaking players.
+
+### 🇫🇷 French as a game language
+
+The interface, the quiz narration and the host setup now work in French, so hosts can offer it as a fourth language next to German, English and Spanish. Players read buttons, hints and results in French, addressed as "tu" for one person and "vous" for the group.
+
+### 📚 Ten French question packs
+
+Each pack holds 160 questions written in French rather than translated. The packs cover Geography, History, Animals & Nature, Technology, Christmas, Music, Food, Science, Film & TV, and Kids & Family. Many questions look to France, Belgium, Switzerland, Québec and francophone Africa, and every pack includes five slider estimates.
+
+Also: a few behind-the-scenes cleanups and tooling updates.
+
 ## [1.28.0] — 2026-11-20
 
 **Games That Carry On By Themselves**
