@@ -1,0 +1,1928 @@
+{
+  "name": "Art et littérature",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "artlit_fr_001",
+      "question": "Qui a peint la Joconde ?",
+      "answers": [
+        {"text": "Léonard de Vinci", "correct": true},
+        {"text": "Raphaël", "correct": false},
+        {"text": "Michel-Ange", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est exposée au Louvre, à Paris, derrière une vitre blindée, et attire des millions de visiteurs par an.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_002",
+      "question": "Quel écrivain a signé « Les Misérables » en 1862 ?",
+      "answers": [
+        {"text": "Émile Zola", "correct": false},
+        {"text": "Victor Hugo", "correct": true},
+        {"text": "Alexandre Dumas", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hugo a écrit une grande partie du roman pendant son exil à Guernesey.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_003",
+      "question": "Quel écrivain a créé d'Artagnan, Athos, Porthos et Aramis ?",
+      "answers": [
+        {"text": "Jules Verne", "correct": false},
+        {"text": "Honoré de Balzac", "correct": false},
+        {"text": "Alexandre Dumas", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le roman a d'abord paru en feuilleton dans le journal Le Siècle, en 1844.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_004",
+      "question": "Quel dramaturge a écrit « Le Malade imaginaire » ?",
+      "answers": [
+        {"text": "Molière", "correct": true},
+        {"text": "Racine", "correct": false},
+        {"text": "Corneille", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Molière a été pris d'un malaise sur scène lors d'une représentation de cette pièce, en 1673, et il est mort quelques heures plus tard.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_005",
+      "question": "Quel peintre est célèbre pour sa série des « Nymphéas » ?",
+      "answers": [
+        {"text": "Edgar Degas", "correct": false},
+        {"text": "Claude Monet", "correct": true},
+        {"text": "Paul Cézanne", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il les a peints dans le bassin de son jardin de Giverny, en Normandie.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_006",
+      "question": "Qui est l'auteur du « Petit Prince » ?",
+      "answers": [
+        {"text": "Jules Verne", "correct": false},
+        {"text": "Marcel Pagnol", "correct": false},
+        {"text": "Antoine de Saint-Exupéry", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le livre a paru pour la première fois en 1943 à New York, avant d'être publié en France.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_007",
+      "question": "Quel Belge est le père de Tintin ?",
+      "answers": [
+        {"text": "Hergé", "correct": true},
+        {"text": "René Goscinny", "correct": false},
+        {"text": "André Franquin", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hergé est le pseudonyme de Georges Remi : ses initiales inversées, R. G., se prononcent « Hergé ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_008",
+      "question": "Quel capitaine ronchon et amateur de whisky accompagne Tintin ?",
+      "answers": [
+        {"text": "Le capitaine Nemo", "correct": false},
+        {"text": "Le capitaine Haddock", "correct": true},
+        {"text": "Le capitaine Crochet", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il apparaît pour la première fois dans « Le Crabe aux pinces d'or », en 1941.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_009",
+      "question": "Quel auteur a écrit « Vingt mille lieues sous les mers » ?",
+      "answers": [
+        {"text": "H. G. Wells", "correct": false},
+        {"text": "Alexandre Dumas", "correct": false},
+        {"text": "Jules Verne", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le capitaine Nemo y commande le sous-marin Nautilus.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_010",
+      "question": "Quel peintre espagnol installé à Paris a réalisé « Guernica » ?",
+      "answers": [
+        {"text": "Pablo Picasso", "correct": true},
+        {"text": "Salvador Dalí", "correct": false},
+        {"text": "Joan Miró", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il l'a peint à Paris en 1937 pour le pavillon espagnol de l'Exposition universelle.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_011",
+      "question": "Quel écrivain a publié « L'Étranger » en 1942 ?",
+      "answers": [
+        {"text": "Jean-Paul Sartre", "correct": false},
+        {"text": "Albert Camus", "correct": true},
+        {"text": "André Gide", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le roman s'ouvre sur la célèbre phrase « Aujourd'hui, maman est morte ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_012",
+      "question": "Quel duo a créé Astérix en 1959 ?",
+      "answers": [
+        {"text": "Hergé et Jacobs", "correct": false},
+        {"text": "Peyo et Franquin", "correct": false},
+        {"text": "Goscinny et Uderzo", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le héros gaulois est apparu dans le journal Pilote, avant de conquérir le monde entier.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_013",
+      "question": "Dans quelle fable de La Fontaine un animal perd-il son fromage à cause d'un compliment ?",
+      "answers": [
+        {"text": "Le Corbeau et le Renard", "correct": true},
+        {"text": "Le Lièvre et la Tortue", "correct": false},
+        {"text": "La Grenouille et le Bœuf", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La morale : « Tout flatteur vit aux dépens de celui qui l'écoute ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_014",
+      "question": "Quel écrivain belge a créé le commissaire Maigret ?",
+      "answers": [
+        {"text": "Hergé", "correct": false},
+        {"text": "Georges Simenon", "correct": true},
+        {"text": "Maurice Leblanc", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Simenon est né à Liège et a écrit plus de soixante-dix romans mettant en scène Maigret.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_015",
+      "question": "Quel gentleman cambrioleur a été inventé par Maurice Leblanc ?",
+      "answers": [
+        {"text": "Fantômas", "correct": false},
+        {"text": "Rocambole", "correct": false},
+        {"text": "Arsène Lupin", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leblanc l'a créé en 1905 à la demande d'un magazine.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_016",
+      "question": "Quel auteur du siècle des Lumières a écrit « Candide » ?",
+      "answers": [
+        {"text": "Voltaire", "correct": true},
+        {"text": "Diderot", "correct": false},
+        {"text": "Rousseau", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le conte, paru en 1759, se moque de l'optimisme du philosophe Leibniz.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_017",
+      "question": "Quel poète a écrit la pièce « Cyrano de Bergerac » en 1897 ?",
+      "answers": [
+        {"text": "Alfred de Musset", "correct": false},
+        {"text": "Edmond Rostand", "correct": true},
+        {"text": "Théophile Gautier", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La première, au théâtre de la Porte-Saint-Martin, a valu au public une ovation de plus de vingt minutes.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_018",
+      "question": "Quel sculpteur est l'auteur du « Penseur » ?",
+      "answers": [
+        {"text": "Antoine Bourdelle", "correct": false},
+        {"text": "Aristide Maillol", "correct": false},
+        {"text": "Auguste Rodin", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À l'origine, la figure devait surmonter « La Porte de l'Enfer ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_019",
+      "question": "Quel peintre s'est coupé un morceau d'oreille à Arles en 1888 ?",
+      "answers": [
+        {"text": "Vincent van Gogh", "correct": true},
+        {"text": "Paul Gauguin", "correct": false},
+        {"text": "Henri de Toulouse-Lautrec", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a vécu ses derniers mois en France, à Saint-Rémy puis à Auvers-sur-Oise.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_020",
+      "question": "Quel peintre est célèbre pour ses danseuses de l'Opéra de Paris ?",
+      "answers": [
+        {"text": "Pierre-Auguste Renoir", "correct": false},
+        {"text": "Edgar Degas", "correct": true},
+        {"text": "Édouard Manet", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a aussi réalisé « La Petite Danseuse de quatorze ans », une sculpture en cire habillée d'un vrai tutu.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_021",
+      "question": "Quel auteur a écrit « Le Rouge et le Noir » en 1830 ?",
+      "answers": [
+        {"text": "Gustave Flaubert", "correct": false},
+        {"text": "Honoré de Balzac", "correct": false},
+        {"text": "Stendhal", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Stendhal est le pseudonyme de Henri Beyle, qui en a utilisé plus de cent.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_022",
+      "question": "Quel roman de Flaubert raconte l'ennui d'une femme de médecin normand ?",
+      "answers": [
+        {"text": "Madame Bovary", "correct": true},
+        {"text": "Salammbô", "correct": false},
+        {"text": "L'Éducation sentimentale", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Flaubert a été poursuivi en justice pour immoralité à sa parution, en 1857, puis acquitté.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_023",
+      "question": "Quel peintre a réalisé « La Liberté guidant le peuple » ?",
+      "answers": [
+        {"text": "Théodore Géricault", "correct": false},
+        {"text": "Eugène Delacroix", "correct": true},
+        {"text": "Jacques-Louis David", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tableau s'inspire de la révolution de Juillet 1830 et est exposé au Louvre.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_024",
+      "question": "Quel écrivain a rédigé « À la recherche du temps perdu » ?",
+      "answers": [
+        {"text": "André Gide", "correct": false},
+        {"text": "Louis Aragon", "correct": false},
+        {"text": "Marcel Proust", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le premier tome, le goût d'une madeleine trempée dans le thé fait ressurgir l'enfance du narrateur.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_025",
+      "question": "Quel gâteau fait revenir les souvenirs du narrateur de Proust ?",
+      "answers": [
+        {"text": "La madeleine", "correct": true},
+        {"text": "L'éclair", "correct": false},
+        {"text": "Le macaron", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette petite coquille de pâtisserie vient de Commercy, en Lorraine.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_026",
+      "question": "Combien de fauteuils compte l'Académie française ?",
+      "answers": [
+        {"text": "30", "correct": false},
+        {"text": "40", "correct": true},
+        {"text": "60", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les membres sont surnommés les « Immortels » et siègent quai de Conti, à Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_027",
+      "question": "Comment appelle-t-on les membres de l'Académie française ?",
+      "answers": [
+        {"text": "Les Sages", "correct": false},
+        {"text": "Les Anciens", "correct": false},
+        {"text": "Les Immortels", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La devise de l'institution est « À l'immortalité ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_028",
+      "question": "Quel personnage bossu de Victor Hugo sonne les cloches de Notre-Dame ?",
+      "answers": [
+        {"text": "Quasimodo", "correct": true},
+        {"text": "Jean Valjean", "correct": false},
+        {"text": "Gavroche", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le roman de 1831 a contribué à sauver la cathédrale, alors en mauvais état.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_029",
+      "question": "Quel musée est le plus visité du monde ?",
+      "answers": [
+        {"text": "Le British Museum", "correct": false},
+        {"text": "Le Louvre", "correct": true},
+        {"text": "Le Metropolitan Museum", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il accueille environ huit à neuf millions de visiteurs certaines années.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_030",
+      "question": "Quel poète a publié « Les Fleurs du mal » en 1857 ?",
+      "answers": [
+        {"text": "Arthur Rimbaud", "correct": false},
+        {"text": "Paul Verlaine", "correct": false},
+        {"text": "Charles Baudelaire", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le recueil a été condamné pour outrage à la morale publique, et six poèmes ont dû être retirés.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_031",
+      "question": "Quelle pièce de Molière met en scène un hypocrite qui se fait passer pour un homme pieux ?",
+      "answers": [
+        {"text": "Tartuffe", "correct": true},
+        {"text": "L'Avare", "correct": false},
+        {"text": "Le Misanthrope", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pièce a d'abord été interdite par le roi, sous la pression des milieux dévots.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_032",
+      "question": "Quel héros de Jules Verne parie de faire le tour du monde en quatre-vingts jours ?",
+      "answers": [
+        {"text": "Axel Lidenbrock", "correct": false},
+        {"text": "Phileas Fogg", "correct": true},
+        {"text": "Michel Strogoff", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est accompagné de son valet français, Passepartout.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_033",
+      "question": "De quelle nationalité est le peintre René Magritte ?",
+      "answers": [
+        {"text": "Français", "correct": false},
+        {"text": "Suisse", "correct": false},
+        {"text": "Belge", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le surréalisme belge s'est développé à Bruxelles dans les années 1920, à côté du mouvement parisien.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_034",
+      "question": "Quel dessinateur belge a créé les petits personnages bleus de la forêt, apparus en 1958 ?",
+      "answers": [
+        {"text": "Peyo", "correct": true},
+        {"text": "Morris", "correct": false},
+        {"text": "Franquin", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Schtroumpfs sont d'abord apparus comme personnages secondaires dans la série « Johan et Pirlouit ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_035",
+      "question": "Quel conte de Perrault met en scène une jeune fille qui perd sa pantoufle de verre ?",
+      "answers": [
+        {"text": "La Belle au bois dormant", "correct": false},
+        {"text": "Cendrillon", "correct": true},
+        {"text": "Le Petit Poucet", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Perrault a publié ses contes en 1697, à la cour de Louis XIV.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_036",
+      "question": "Quel château des Yvelines abrite la célèbre galerie des Glaces ?",
+      "answers": [
+        {"text": "Fontainebleau", "correct": false},
+        {"text": "Chambord", "correct": false},
+        {"text": "Versailles", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est dans cette galerie qu'a été signé le traité de Versailles, en 1919.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_037",
+      "question": "Quelle autrice britannique a écrit « Harry Potter » ?",
+      "answers": [
+        {"text": "J. K. Rowling", "correct": true},
+        {"text": "Agatha Christie", "correct": false},
+        {"text": "Roald Dahl", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La traduction française de Jean-François Ménard l'a rendue immensément populaire en France.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_038",
+      "question": "Quel dramaturge anglais est l'auteur de « Roméo et Juliette » ?",
+      "answers": [
+        {"text": "Christopher Marlowe", "correct": false},
+        {"text": "William Shakespeare", "correct": true},
+        {"text": "Oscar Wilde", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une partie de l'histoire se déroule à Vérone, en Italie.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_039",
+      "question": "Quel artiste a peint le plafond de la chapelle Sixtine ?",
+      "answers": [
+        {"text": "Raphaël", "correct": false},
+        {"text": "Le Caravage", "correct": false},
+        {"text": "Michel-Ange", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il y a travaillé pendant environ quatre ans, au début du XVIe siècle.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_040",
+      "question": "Quel peintre surréaliste est célèbre pour ses montres molles ?",
+      "answers": [
+        {"text": "Salvador Dalí", "correct": true},
+        {"text": "Max Ernst", "correct": false},
+        {"text": "Joan Miró", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tableau s'appelle « La Persistance de la mémoire » et date de 1931.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_041",
+      "question": "Quel peintre norvégien a réalisé « Le Cri » ?",
+      "answers": [
+        {"text": "Gustav Klimt", "correct": false},
+        {"text": "Edvard Munch", "correct": true},
+        {"text": "Egon Schiele", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il existe plusieurs versions du tableau, en peinture et en pastel.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_042",
+      "question": "Quel artiste pop a sérigraphié des boîtes de soupe en conserve et le visage de Marilyn Monroe ?",
+      "answers": [
+        {"text": "Roy Lichtenstein", "correct": false},
+        {"text": "Jean-Michel Basquiat", "correct": false},
+        {"text": "Andy Warhol", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a voulu rapprocher l'art des objets de consommation courante.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_043",
+      "question": "Quel écrivain britannique a écrit « Le Seigneur des anneaux » ?",
+      "answers": [
+        {"text": "J. R. R. Tolkien", "correct": true},
+        {"text": "C. S. Lewis", "correct": false},
+        {"text": "Roald Dahl", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il était professeur de langues anciennes à l'université d'Oxford.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_044",
+      "question": "Quel détective belge à la moustache soignée est le héros d'Agatha Christie ?",
+      "answers": [
+        {"text": "Jules Maigret", "correct": false},
+        {"text": "Hercule Poirot", "correct": true},
+        {"text": "Rouletabille", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est apparu pour la première fois dans « La Mystérieuse Affaire de Styles ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_045",
+      "question": "Quel employé de bureau maladroit est le héros d'André Franquin dans le journal Spirou ?",
+      "answers": [
+        {"text": "Boule", "correct": false},
+        {"text": "Spirou", "correct": false},
+        {"text": "Gaston Lagaffe", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gaston a vu le jour en 1957 et est resté célèbre pour ses inventions catastrophiques.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_046",
+      "question": "Quel cow-boy tire plus vite que son ombre ?",
+      "answers": [
+        {"text": "Lucky Luke", "correct": true},
+        {"text": "Blueberry", "correct": false},
+        {"text": "Buck Danny", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été créé par le Belge Morris en 1946.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_047",
+      "question": "Quel quartier parisien, sur une butte, a accueilli Picasso, Utrillo et de nombreux peintres ?",
+      "answers": [
+        {"text": "Belleville", "correct": false},
+        {"text": "Montmartre", "correct": true},
+        {"text": "La Villette", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Bateau-Lavoir, où Picasso a peint « Les Demoiselles d'Avignon », s'y trouvait.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_048",
+      "question": "Quel fabuliste du XVIIe siècle a écrit « Le Lièvre et la Tortue » ?",
+      "answers": [
+        {"text": "Charles Perrault", "correct": false},
+        {"text": "Jean Racine", "correct": false},
+        {"text": "Jean de La Fontaine", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a publié ses Fables entre 1668 et 1694.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_049",
+      "question": "Quel roman de Zola raconte une grève de mineurs dans le nord de la France ?",
+      "answers": [
+        {"text": "Germinal", "correct": true},
+        {"text": "L'Assommoir", "correct": false},
+        {"text": "Nana", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zola a visité des mines près de Valenciennes pour préparer ce roman, publié en 1885.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_050",
+      "question": "Quelle affaire a poussé Zola à publier « J'accuse…! » dans L'Aurore en 1898 ?",
+      "answers": [
+        {"text": "L'affaire Stavisky", "correct": false},
+        {"text": "L'affaire Dreyfus", "correct": true},
+        {"text": "Le scandale de Panama", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa lettre ouverte au président de la République lui a valu une condamnation et un exil à Londres.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_051",
+      "question": "Quel âge Pablo Picasso avait-il à sa mort en 1973 ?",
+      "type": "estimate",
+      "answer": 91,
+      "min": 30,
+      "max": 120,
+      "unit": "ans",
+      "difficulty": "medium",
+      "fun_fact": "Picasso a travaillé presque jusqu'au bout : il laisse des dizaines de milliers d'œuvres, peintures, céramiques et gravures, après plus de soixante-quinze ans de carrière.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_052",
+      "question": "Quel romancier a composé « La Comédie humaine », fresque de la société française du XIXe siècle ?",
+      "answers": [
+        {"text": "Guy de Maupassant", "correct": false},
+        {"text": "Gustave Flaubert", "correct": false},
+        {"text": "Honoré de Balzac", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle réunit plus de quatre-vingt-dix romans et nouvelles qui partagent les mêmes personnages.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_053",
+      "question": "Quel écrivain normand a écrit « Bel-Ami » et « Le Horla » ?",
+      "answers": [
+        {"text": "Guy de Maupassant", "correct": true},
+        {"text": "Gustave Flaubert", "correct": false},
+        {"text": "Alphonse Daudet", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Maupassant a été l'élève de Flaubert.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_054",
+      "question": "Quel peintre a réalisé une série de plus de trente tableaux de la cathédrale de Rouen ?",
+      "answers": [
+        {"text": "Camille Pissarro", "correct": false},
+        {"text": "Claude Monet", "correct": true},
+        {"text": "Alfred Sisley", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a peint la façade à toutes les heures du jour pour étudier les changements de la lumière.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_055",
+      "question": "Quel tableau de Monet a donné son nom à l'impressionnisme ?",
+      "answers": [
+        {"text": "Les Coquelicots", "correct": false},
+        {"text": "La Gare Saint-Lazare", "correct": false},
+        {"text": "Impression, soleil levant", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il représente le port du Havre et a été montré en 1874, dans l'atelier du photographe Nadar.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_056",
+      "question": "Quel peintre a réalisé « Le Bal du moulin de la Galette » en 1876 ?",
+      "answers": [
+        {"text": "Pierre-Auguste Renoir", "correct": true},
+        {"text": "Édouard Manet", "correct": false},
+        {"text": "Gustave Caillebotte", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le tableau est aujourd'hui exposé au musée d'Orsay.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_057",
+      "question": "Quel peintre d'Aix-en-Provence a peint des dizaines de fois la montagne Sainte-Victoire ?",
+      "answers": [
+        {"text": "Paul Gauguin", "correct": false},
+        {"text": "Paul Cézanne", "correct": true},
+        {"text": "Georges Seurat", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Picasso l'a appelé « le père de nous tous ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_058",
+      "question": "Quel peintre pointilliste a réalisé « Un dimanche après-midi à l'île de la Grande Jatte » ?",
+      "answers": [
+        {"text": "Paul Signac", "correct": false},
+        {"text": "Camille Pissarro", "correct": false},
+        {"text": "Georges Seurat", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a mis près de deux ans à composer cette immense toile faite de petits points de couleur pure.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_059",
+      "question": "Quel peintre a réalisé « Le Déjeuner sur l'herbe », refusé au Salon de 1863 ?",
+      "answers": [
+        {"text": "Édouard Manet", "correct": true},
+        {"text": "Gustave Courbet", "correct": false},
+        {"text": "Claude Monet", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Napoléon III a organisé un Salon des refusés pour montrer les œuvres écartées par le jury.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_060",
+      "question": "Quel peintre a immortalisé le Moulin Rouge et ses artistes dans des affiches ?",
+      "answers": [
+        {"text": "Edgar Degas", "correct": false},
+        {"text": "Henri de Toulouse-Lautrec", "correct": true},
+        {"text": "Pierre Bonnard", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né à Albi, où un musée porte aujourd'hui son nom.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_061",
+      "question": "Quelle sculptrice, élève et compagne de Rodin, a créé « La Valse » ?",
+      "answers": [
+        {"text": "Niki de Saint Phalle", "correct": false},
+        {"text": "Louise Bourgeois", "correct": false},
+        {"text": "Camille Claudel", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un musée qui lui est consacré a ouvert en 2017 à Nogent-sur-Seine, où elle a grandi.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_062",
+      "question": "Quel mouvement André Breton a-t-il lancé avec son manifeste de 1924 ?",
+      "answers": [
+        {"text": "Le surréalisme", "correct": true},
+        {"text": "Le dadaïsme", "correct": false},
+        {"text": "Le cubisme", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Breton y définit le surréalisme comme un « automatisme psychique pur ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_063",
+      "question": "Quel tableau de Magritte porte la légende « Ceci n'est pas une pipe » ?",
+      "answers": [
+        {"text": "Le Fils de l'homme", "correct": false},
+        {"text": "La Trahison des images", "correct": true},
+        {"text": "L'Empire des lumières", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Magritte voulait rappeler qu'une image n'est pas l'objet qu'elle représente.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_064",
+      "question": "Dans quelle ville se trouve le musée Magritte, ouvert en 2009 ?",
+      "answers": [
+        {"text": "Anvers", "correct": false},
+        {"text": "Gand", "correct": false},
+        {"text": "Bruxelles", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est installé sur la place Royale et réunit la plus grande collection de ses œuvres au monde.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_065",
+      "question": "Quel chef de file du fauvisme est célèbre pour « La Danse » et « La Desserte rouge » ?",
+      "answers": [
+        {"text": "Henri Matisse", "correct": true},
+        {"text": "André Derain", "correct": false},
+        {"text": "Raoul Dufy", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est né au Cateau-Cambrésis, dans le nord de la France.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_066",
+      "question": "Quel peintre a fondé le cubisme avec Picasso ?",
+      "answers": [
+        {"text": "Fernand Léger", "correct": false},
+        {"text": "Georges Braque", "correct": true},
+        {"text": "Robert Delaunay", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Braque a comparé leur collaboration à celle de deux alpinistes encordés.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_067",
+      "question": "Quel artiste français a exposé un urinoir signé « R. Mutt » en 1917 ?",
+      "answers": [
+        {"text": "Francis Picabia", "correct": false},
+        {"text": "Man Ray", "correct": false},
+        {"text": "Marcel Duchamp", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a appelé cette œuvre « Fontaine » et inventé le « ready-made ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_068",
+      "question": "Quel artiste niçois a déposé un brevet pour son bleu outremer, devenu sa signature ?",
+      "answers": [
+        {"text": "Yves Klein", "correct": true},
+        {"text": "Arman", "correct": false},
+        {"text": "César", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a baptisé IKB, pour International Klein Blue.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_069",
+      "question": "Quelle artiste a créé les « Nanas », de grandes figures féminines colorées ?",
+      "answers": [
+        {"text": "Louise Bourgeois", "correct": false},
+        {"text": "Niki de Saint Phalle", "correct": true},
+        {"text": "Sonia Delaunay", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Avec Jean Tinguely, elle a aussi réalisé la fontaine Stravinsky, près du Centre Pompidou.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_070",
+      "question": "Quel monument parisien a été emballé de tissu argenté en 2021, selon un projet de Christo ?",
+      "answers": [
+        {"text": "Le Pont-Neuf", "correct": false},
+        {"text": "L'obélisque de la Concorde", "correct": false},
+        {"text": "L'Arc de triomphe", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Christo, mort en 2020, avait imaginé ce projet dès 1962, à Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_071",
+      "question": "Quel sculpteur a conçu la statue de la Liberté, offerte aux États-Unis par la France ?",
+      "answers": [
+        {"text": "Auguste Bartholdi", "correct": true},
+        {"text": "Auguste Rodin", "correct": false},
+        {"text": "Antoine Bourdelle", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gustave Eiffel a conçu sa structure métallique interne.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_072",
+      "question": "Quel peintre, né à Rodez, est célèbre pour ses « outrenoirs » ?",
+      "answers": [
+        {"text": "Yves Klein", "correct": false},
+        {"text": "Pierre Soulages", "correct": true},
+        {"text": "Nicolas de Staël", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi conçu les vitraux de l'abbatiale de Conques, en Aveyron.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_073",
+      "question": "Combien de sonnets contient le recueil de Shakespeare publié en 1609 ?",
+      "type": "estimate",
+      "answer": 154,
+      "min": 20,
+      "max": 400,
+      "unit": "sonnets",
+      "difficulty": "medium",
+      "fun_fact": "La plupart s'adressent à un jeune homme, les derniers à une mystérieuse « Dame brune ». Leur identité reste inconnue.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_074",
+      "question": "Quelle statue grecque d'Aphrodite, découverte en 1820 sur une île des Cyclades, est l'une des stars du Louvre ?",
+      "answers": [
+        {"text": "La Victoire de Samothrace", "correct": false},
+        {"text": "L'Apollon du Belvédère", "correct": false},
+        {"text": "La Vénus de Milo", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est au Louvre depuis 1821, après avoir été offerte au roi Louis XVIII.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_075",
+      "question": "Quel architecte américain a dessiné la pyramide de verre du Louvre, inaugurée en 1989 ?",
+      "answers": [
+        {"text": "Ieoh Ming Pei", "correct": true},
+        {"text": "Frank Gehry", "correct": false},
+        {"text": "Norman Foster", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le projet a été très critiqué à l'époque avant de devenir un symbole du musée.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_076",
+      "question": "Quelle ancienne gare construite pour l'Exposition universelle de 1900 abrite aujourd'hui un musée ?",
+      "answers": [
+        {"text": "Le Centre Pompidou", "correct": false},
+        {"text": "Le musée d'Orsay", "correct": true},
+        {"text": "Le musée de l'Orangerie", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a ouvert en 1986 et rassemble surtout des œuvres de 1848 à 1914.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_077",
+      "question": "Quel musée du jardin des Tuileries abrite les grands Nymphéas de Monet ?",
+      "answers": [
+        {"text": "Le Jeu de Paume", "correct": false},
+        {"text": "Le musée Rodin", "correct": false},
+        {"text": "Le musée de l'Orangerie", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux salles ovales ont été aménagées selon les souhaits du peintre.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_078",
+      "question": "Dans quelle ville du Pas-de-Calais une antenne du Louvre a-t-elle ouvert en 2012 ?",
+      "answers": [
+        {"text": "Lens", "correct": true},
+        {"text": "Arras", "correct": false},
+        {"text": "Calais", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a été construite sur un ancien carreau de mine.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_079",
+      "question": "Quelle ville lorraine abrite une antenne du Centre Pompidou depuis 2010 ?",
+      "answers": [
+        {"text": "Nancy", "correct": false},
+        {"text": "Metz", "correct": true},
+        {"text": "Strasbourg", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son toit rappelle un chapeau chinois tressé.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_080",
+      "question": "Quel architecte a dessiné la Fondation Louis Vuitton, ouverte en 2014 au bois de Boulogne ?",
+      "answers": [
+        {"text": "Jean Nouvel", "correct": false},
+        {"text": "Zaha Hadid", "correct": false},
+        {"text": "Frank Gehry", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le bâtiment rappelle un grand voilier de verre.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_081",
+      "question": "Quelle écrivaine, de son vrai nom Aurore Dupin, a pris un pseudonyme masculin ?",
+      "answers": [
+        {"text": "George Sand", "correct": true},
+        {"text": "Colette", "correct": false},
+        {"text": "Marguerite Yourcenar", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a vécu à Nohant, dans le Berry, où elle a écrit « La Mare au diable ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_082",
+      "question": "Quel compositeur fut l'amant de George Sand ?",
+      "answers": [
+        {"text": "Franz Liszt", "correct": false},
+        {"text": "Frédéric Chopin", "correct": true},
+        {"text": "Hector Berlioz", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils ont passé un hiver à Majorque en 1838-1839.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_083",
+      "question": "Quelle romancière a créé le personnage de Claudine ?",
+      "answers": [
+        {"text": "Simone de Beauvoir", "correct": false},
+        {"text": "Françoise Sagan", "correct": false},
+        {"text": "Colette", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a eu des funérailles nationales en 1954, une première pour une femme de lettres.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_084",
+      "question": "Quel prix littéraire est décerné chaque novembre à Paris et ne rapporte que dix euros au lauréat ?",
+      "answers": [
+        {"text": "Le prix Goncourt", "correct": true},
+        {"text": "Le prix Femina", "correct": false},
+        {"text": "Le prix Médicis", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dix membres de l'Académie Goncourt se réunissent chez Drouant pour le désigner.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_085",
+      "question": "Qui a fondé l'Académie française en 1635 ?",
+      "answers": [
+        {"text": "Louis XIV", "correct": false},
+        {"text": "Richelieu", "correct": true},
+        {"text": "Colbert", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le cardinal voulait fixer la langue française par un dictionnaire.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_086",
+      "question": "Quelle comédie de Molière met en scène un riche bourgeois qui veut devenir noble ?",
+      "answers": [
+        {"text": "Les Précieuses ridicules", "correct": false},
+        {"text": "Les Femmes savantes", "correct": false},
+        {"text": "Le Bourgeois gentilhomme", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a été créée pour Louis XIV au château de Chambord en 1670.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_087",
+      "question": "Quel dramaturge classique est l'auteur de « Phèdre » ?",
+      "answers": [
+        {"text": "Jean Racine", "correct": true},
+        {"text": "Pierre Corneille", "correct": false},
+        {"text": "Molière", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pièce, créée en 1677, s'inspire d'Euripide.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_088",
+      "question": "Quel dramaturge a écrit « Le Cid » en 1637 ?",
+      "answers": [
+        {"text": "Jean Racine", "correct": false},
+        {"text": "Pierre Corneille", "correct": true},
+        {"text": "Molière", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pièce a déclenché une querelle littéraire fameuse.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_089",
+      "question": "Quel poète de la Pléiade a écrit « Mignonne, allons voir si la rose » ?",
+      "answers": [
+        {"text": "Joachim du Bellay", "correct": false},
+        {"text": "Clément Marot", "correct": false},
+        {"text": "Pierre de Ronsard", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le poème s'adresse à Cassandre, une jeune femme que Ronsard a aimée.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_090",
+      "question": "Quel auteur de la Renaissance a écrit « Les Essais » ?",
+      "answers": [
+        {"text": "Michel de Montaigne", "correct": true},
+        {"text": "François Rabelais", "correct": false},
+        {"text": "Jean Calvin", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il y a inscrit sa devise : « Que sais-je ? ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_091",
+      "question": "Quel dramaturge a écrit « Le Mariage de Figaro » ?",
+      "answers": [
+        {"text": "Marivaux", "correct": false},
+        {"text": "Beaumarchais", "correct": true},
+        {"text": "Diderot", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette pièce de 1784 critiquait les privilèges de la noblesse.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_092",
+      "question": "Quelle œuvre de Madame de La Fayette est considérée comme le premier roman d'analyse psychologique français ?",
+      "answers": [
+        {"text": "Manon Lescaut", "correct": false},
+        {"text": "Les Liaisons dangereuses", "correct": false},
+        {"text": "La Princesse de Clèves", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a paru en 1678 sans nom d'auteur.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_093",
+      "question": "Quel écrivain a dirigé l'Encyclopédie avec d'Alembert ?",
+      "answers": [
+        {"text": "Denis Diderot", "correct": true},
+        {"text": "Voltaire", "correct": false},
+        {"text": "Montesquieu", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La publication a duré plus de vingt ans, de 1751 à 1772.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_094",
+      "question": "Quel poète a écrit « Les sanglots longs des violons de l'automne » ?",
+      "answers": [
+        {"text": "Charles Baudelaire", "correct": false},
+        {"text": "Paul Verlaine", "correct": true},
+        {"text": "Arthur Rimbaud", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces vers ont servi de signal codé à la Résistance, diffusés par la BBC avant le Débarquement de 1944.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_095",
+      "question": "Quel poète a écrit « Le Bateau ivre » à l'âge de seize ans ?",
+      "answers": [
+        {"text": "Paul Verlaine", "correct": false},
+        {"text": "Stéphane Mallarmé", "correct": false},
+        {"text": "Arthur Rimbaud", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a cessé d'écrire à vingt ans pour voyager.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_096",
+      "question": "Quel poète a écrit « Le Pont Mirabeau » dans le recueil « Alcools » ?",
+      "answers": [
+        {"text": "Guillaume Apollinaire", "correct": true},
+        {"text": "Paul Éluard", "correct": false},
+        {"text": "Blaise Cendrars", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le poème évoque l'amour qui s'écoule comme la Seine sous le pont, à Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_097",
+      "question": "En quelle année la Joconde a-t-elle été volée au musée du Louvre ?",
+      "type": "estimate",
+      "answer": 1911,
+      "min": 1800,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Le voleur, un vitrier italien, a gardé le tableau deux ans dans son logement parisien. C'est ce vol qui a rendu la Joconde mondialement célèbre.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_098",
+      "question": "Quel poète a écrit « Les Feuilles mortes » et « Paroles » ?",
+      "answers": [
+        {"text": "Paul Éluard", "correct": false},
+        {"text": "Jacques Prévert", "correct": true},
+        {"text": "Robert Desnos", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Joseph Kosma a mis son poème en musique, et Yves Montand l'a chanté.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_099",
+      "question": "Quel roman de Sartre, paru en 1938, met en scène Roquentin ?",
+      "answers": [
+        {"text": "Les Mouches", "correct": false},
+        {"text": "Les Mots", "correct": false},
+        {"text": "La Nausée", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sartre a refusé le prix Nobel de littérature en 1964.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_100",
+      "question": "Quelle philosophe a écrit « Le Deuxième Sexe » en 1949 ?",
+      "answers": [
+        {"text": "Simone de Beauvoir", "correct": true},
+        {"text": "Hannah Arendt", "correct": false},
+        {"text": "Simone Weil", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a reçu le prix Goncourt en 1954 pour « Les Mandarins ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_101",
+      "question": "Quel écrivain a refusé le prix Nobel de littérature en 1964 ?",
+      "answers": [
+        {"text": "Albert Camus", "correct": false},
+        {"text": "Jean-Paul Sartre", "correct": true},
+        {"text": "André Malraux", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a justifié ce refus par sa méfiance envers les distinctions officielles.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_102",
+      "question": "Quelle romancière a reçu le prix Goncourt en 1984 pour « L'Amant » ?",
+      "answers": [
+        {"text": "Françoise Sagan", "correct": false},
+        {"text": "Annie Ernaux", "correct": false},
+        {"text": "Marguerite Duras", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le livre s'inspire de son adolescence en Indochine.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_103",
+      "question": "Quelle jeune autrice a publié « Bonjour tristesse » à dix-huit ans ?",
+      "answers": [
+        {"text": "Françoise Sagan", "correct": true},
+        {"text": "Marguerite Duras", "correct": false},
+        {"text": "Simone de Beauvoir", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a pris le pseudonyme de Sagan en hommage à un personnage de Proust.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_104",
+      "question": "Quelle romancière a reçu le prix Nobel de littérature en 2022 ?",
+      "answers": [
+        {"text": "Leïla Slimani", "correct": false},
+        {"text": "Annie Ernaux", "correct": true},
+        {"text": "Marie NDiaye", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est l'autrice des « Années » et de « La Place ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_105",
+      "question": "Quel écrivain a reçu le prix Nobel de littérature en 2014 ?",
+      "answers": [
+        {"text": "Jean-Marie Gustave Le Clézio", "correct": false},
+        {"text": "Michel Houellebecq", "correct": false},
+        {"text": "Patrick Modiano", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il écrit des romans sur la mémoire et l'Occupation, souvent situés dans Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_106",
+      "question": "Quel romancier a reçu le Goncourt 2010 pour « La Carte et le Territoire » ?",
+      "answers": [
+        {"text": "Michel Houellebecq", "correct": true},
+        {"text": "Jean Echenoz", "correct": false},
+        {"text": "Pierre Lemaitre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans le roman, l'auteur apparaît comme personnage.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_107",
+      "question": "Quel roman de Leïla Slimani a reçu le Goncourt en 2016 ?",
+      "answers": [
+        {"text": "Dans le jardin de l'ogre", "correct": false},
+        {"text": "Chanson douce", "correct": true},
+        {"text": "Le Pays des autres", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman s'ouvre sur la mort de deux enfants dans un appartement parisien.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_108",
+      "question": "Quel écrivain sénégalais a reçu le Goncourt 2021 pour « La Plus Secrète Mémoire des hommes » ?",
+      "answers": [
+        {"text": "Alain Mabanckou", "correct": false},
+        {"text": "Boubacar Boris Diop", "correct": false},
+        {"text": "Mohamed Mbougar Sarr", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le premier auteur d'Afrique subsaharienne à recevoir ce prix.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_109",
+      "question": "Quel écrivain a reçu le Goncourt 2024 pour « Houris » ?",
+      "answers": [
+        {"text": "Kamel Daoud", "correct": true},
+        {"text": "Yasmina Khadra", "correct": false},
+        {"text": "Boualem Sansal", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman évoque la guerre civile algérienne des années 1990.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_110",
+      "question": "Quel écrivain a reçu le Goncourt 2025 pour « La Maison vide » ?",
+      "answers": [
+        {"text": "Nathacha Appanah", "correct": false},
+        {"text": "Laurent Mauvignier", "correct": true},
+        {"text": "Caroline Lamarche", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman retrace l'histoire de sa famille sur quatre générations.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_111",
+      "question": "Quelle romancière québécoise a écrit « Bonheur d'occasion » en 1945 ?",
+      "answers": [
+        {"text": "Anne Hébert", "correct": false},
+        {"text": "Marie-Claire Blais", "correct": false},
+        {"text": "Gabrielle Roy", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman se passe dans le quartier ouvrier de Saint-Henri, à Montréal.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_112",
+      "question": "Quel roman de Louis Hémon se déroule dans la région du Lac-Saint-Jean, au Québec ?",
+      "answers": [
+        {"text": "Maria Chapdelaine", "correct": true},
+        {"text": "Kamouraska", "correct": false},
+        {"text": "Les Belles-Sœurs", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'auteur, français, est mort accidentellement avant sa publication en volume.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_113",
+      "question": "Quel dramaturge québécois a écrit « Les Belles-Sœurs », créée en 1968 ?",
+      "answers": [
+        {"text": "Robert Lepage", "correct": false},
+        {"text": "Michel Tremblay", "correct": true},
+        {"text": "Gilles Vigneault", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pièce est écrite en joual, le parler populaire de Montréal.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_114",
+      "question": "Quel poète fut le premier président du Sénégal indépendant ?",
+      "answers": [
+        {"text": "Aimé Césaire", "correct": false},
+        {"text": "Léon-Gontran Damas", "correct": false},
+        {"text": "Léopold Sédar Senghor", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 1983, il est le premier Africain élu à l'Académie française.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_115",
+      "question": "Quel poète martiniquais a écrit « Cahier d'un retour au pays natal » ?",
+      "answers": [
+        {"text": "Aimé Césaire", "correct": true},
+        {"text": "Édouard Glissant", "correct": false},
+        {"text": "Frantz Fanon", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est l'un des fondateurs de la négritude, avec Senghor et Damas.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_116",
+      "question": "Quelle première femme a été élue à l'Académie française, en 1980 ?",
+      "answers": [
+        {"text": "Colette", "correct": false},
+        {"text": "Marguerite Yourcenar", "correct": true},
+        {"text": "Simone Veil", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est l'autrice des « Mémoires d'Hadrien ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_117",
+      "question": "Quel peintre néerlandais a réalisé « La Jeune Fille à la perle » ?",
+      "answers": [
+        {"text": "Rembrandt", "correct": false},
+        {"text": "Frans Hals", "correct": false},
+        {"text": "Johannes Vermeer", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tableau est conservé au Mauritshuis, à La Haye, et a inspiré un roman puis un film.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_118",
+      "question": "Quel dessinateur a créé le Marsupilami dans les pages du journal Spirou ?",
+      "answers": [
+        {"text": "André Franquin", "correct": true},
+        {"text": "Peyo", "correct": false},
+        {"text": "Morris", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'animal à la longue queue est apparu en 1952, dans « Spirou et les héritiers ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_119",
+      "question": "Quelle ville charentaise accueille chaque année en janvier un grand festival de la bande dessinée ?",
+      "answers": [
+        {"text": "Poitiers", "correct": false},
+        {"text": "Angoulême", "correct": true},
+        {"text": "Cognac", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le festival a été fondé en 1974 et attribue chaque année le Fauve d'or.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_120",
+      "question": "Dans quelle ville belge est né Georges Simenon ?",
+      "answers": [
+        {"text": "Charleroi", "correct": false},
+        {"text": "Namur", "correct": false},
+        {"text": "Liège", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a quitté Liège à dix-neuf ans pour s'installer à Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_121",
+      "question": "Dans quelle ville d'Algérie se déroule « La Peste » de Camus ?",
+      "answers": [
+        {"text": "Oran", "correct": true},
+        {"text": "Alger", "correct": false},
+        {"text": "Constantine", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman, paru en 1947, a connu un regain de lecture lors de l'épidémie de Covid-19.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_122",
+      "question": "Dans quelle ville Jules Verne est-il né ?",
+      "answers": [
+        {"text": "Amiens", "correct": false},
+        {"text": "Nantes", "correct": true},
+        {"text": "Le Havre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a vécu une grande partie de sa vie à Amiens, où une maison porte son nom.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_123",
+      "question": "Quel peintre naïf, ancien employé des douanes, était surnommé « le Douanier » ?",
+      "answers": [
+        {"text": "Camille Bombois", "correct": false},
+        {"text": "Louis Vivin", "correct": false},
+        {"text": "Henri Rousseau", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a peint des jungles imaginaires sans jamais quitter la France.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_124",
+      "question": "Quel est le surnom de la Comédie-Française ?",
+      "answers": [
+        {"text": "La Maison de Molière", "correct": true},
+        {"text": "La Maison de Racine", "correct": false},
+        {"text": "La Maison de Corneille", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Louis XIV a fondé la troupe en 1680, quelques années après la mort de Molière.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_125",
+      "question": "Comment s'appelle l'astéroïde d'où vient le Petit Prince ?",
+      "answers": [
+        {"text": "A 12", "correct": false},
+        {"text": "B 612", "correct": true},
+        {"text": "C 42", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Saint-Exupéry y place trois volcans et une rose.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_126",
+      "question": "Quel écrivain, aussi trompettiste de jazz, a publié « L'Écume des jours » ?",
+      "answers": [
+        {"text": "Raymond Queneau", "correct": false},
+        {"text": "Jean Cocteau", "correct": false},
+        {"text": "Boris Vian", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman date de 1947 et mêle fantaisie et tragédie.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_127",
+      "question": "Quel écrivain irlandais a écrit « En attendant Godot » directement en français ?",
+      "answers": [
+        {"text": "Samuel Beckett", "correct": true},
+        {"text": "James Joyce", "correct": false},
+        {"text": "Eugène Ionesco", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a reçu le prix Nobel de littérature en 1969.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_128",
+      "question": "Sur quelle île polynésienne Paul Gauguin est-il mort en 1903 ?",
+      "answers": [
+        {"text": "Tahiti", "correct": false},
+        {"text": "Hiva Oa", "correct": true},
+        {"text": "Bora-Bora", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il y est enterré, à Atuona, aux îles Marquises.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_129",
+      "question": "Quel critique a employé le mot « impressionnistes » par ironie en 1874 ?",
+      "answers": [
+        {"text": "Émile Zola", "correct": false},
+        {"text": "Charles Baudelaire", "correct": false},
+        {"text": "Louis Leroy", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il s'est moqué du titre « Impression, soleil levant » dans le journal Le Charivari.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_130",
+      "question": "Quel critique d'art a baptisé les « fauves » après le Salon d'automne de 1905 ?",
+      "answers": [
+        {"text": "Louis Vauxcelles", "correct": true},
+        {"text": "Louis Leroy", "correct": false},
+        {"text": "Guillaume Apollinaire", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a comparé une sculpture classique, entourée de toiles très colorées, à « Donatello chez les fauves ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_131",
+      "question": "Quelle femme peintre a participé à la première exposition impressionniste de 1874 ?",
+      "answers": [
+        {"text": "Mary Cassatt", "correct": false},
+        {"text": "Berthe Morisot", "correct": true},
+        {"text": "Suzanne Valadon", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle était la belle-sœur d'Édouard Manet, qu'elle a souvent fréquenté.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_132",
+      "question": "Quels architectes ont conçu le Centre Pompidou, inauguré en 1977 ?",
+      "answers": [
+        {"text": "Jean Nouvel et Dominique Perrault", "correct": false},
+        {"text": "Norman Foster et Frank Gehry", "correct": false},
+        {"text": "Renzo Piano et Richard Rogers", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur projet a été choisi par concours, parmi plusieurs centaines de propositions.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_133",
+      "question": "Quel peintre a réalisé le plafond de l'Opéra Garnier en 1964 ?",
+      "answers": [
+        {"text": "Marc Chagall", "correct": true},
+        {"text": "Henri Matisse", "correct": false},
+        {"text": "Raoul Dufy", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "André Malraux, alors ministre de la Culture, lui a passé commande.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_134",
+      "question": "Quel architecte a conçu le musée du quai Branly, ouvert en 2006 ?",
+      "answers": [
+        {"text": "Christian de Portzamparc", "correct": false},
+        {"text": "Jean Nouvel", "correct": true},
+        {"text": "Dominique Perrault", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le musée est consacré aux arts d'Afrique, d'Asie, d'Océanie et des Amériques.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_135",
+      "question": "En quelle année la première partie de « Don Quichotte » de Cervantès a-t-elle paru ?",
+      "type": "estimate",
+      "answer": 1605,
+      "min": 1500,
+      "max": 1800,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "La seconde partie n'est sortie qu'en 1615, notamment parce qu'un inconnu avait publié une fausse suite en 1614. Cervantès s'en moque dans son livre.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_136",
+      "question": "En quelle année le roman « 1984 » de George Orwell a-t-il été publié ?",
+      "type": "estimate",
+      "answer": 1949,
+      "min": 1900,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "easy",
+      "fun_fact": "Orwell a écrit le livre très malade, sur l'île écossaise isolée de Jura. Il est mort quelques mois après sa parution.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_137",
+      "question": "Quel artiste a installé en 1986 des colonnes rayées dans la cour du Palais-Royal, à Paris ?",
+      "answers": [
+        {"text": "Christo", "correct": false},
+        {"text": "Jean Dubuffet", "correct": false},
+        {"text": "Daniel Buren", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elles ont d'abord été très contestées avant de devenir un lieu de promenade apprécié.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_138",
+      "question": "Dans quel village du Val-d'Oise Van Gogh est-il mort en 1890 ?",
+      "answers": [
+        {"text": "Auvers-sur-Oise", "correct": true},
+        {"text": "Arles", "correct": false},
+        {"text": "Saint-Rémy-de-Provence", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il y repose, enterré près de son frère Théo.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_139",
+      "question": "Quel tableau de Manet, montré au Salon de 1865, représente une courtisane allongée et a fait scandale ?",
+      "answers": [
+        {"text": "Nana", "correct": false},
+        {"text": "Olympia", "correct": true},
+        {"text": "Le Balcon", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le tableau est aujourd'hui exposé au musée d'Orsay.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_140",
+      "question": "Quel peintre réaliste a peint « Un enterrement à Ornans » ?",
+      "answers": [
+        {"text": "Jean-François Millet", "correct": false},
+        {"text": "Honoré Daumier", "correct": false},
+        {"text": "Gustave Courbet", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le tableau, de plus de six mètres de large, a choqué le public parisien en 1850.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_141",
+      "question": "Quel peintre a réalisé « Les Glaneuses » et « L'Angélus » ?",
+      "answers": [
+        {"text": "Jean-François Millet", "correct": true},
+        {"text": "Gustave Courbet", "correct": false},
+        {"text": "Camille Corot", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il appartenait à l'école de Barbizon, près de la forêt de Fontainebleau.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_142",
+      "question": "Quel tableau de Géricault évoque un naufrage au large de la Mauritanie en 1816 ?",
+      "answers": [
+        {"text": "La Liberté guidant le peuple", "correct": false},
+        {"text": "Le Radeau de la Méduse", "correct": true},
+        {"text": "Le Sacre de Napoléon", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le naufrage de la frégate a été un scandale politique sous la Restauration.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_143",
+      "question": "Quel peintre du XVIIIe siècle a réalisé « Les Hasards heureux de l'escarpolette » ?",
+      "answers": [
+        {"text": "Antoine Watteau", "correct": false},
+        {"text": "François Boucher", "correct": false},
+        {"text": "Jean-Honoré Fragonard", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le tableau est typique du style rococo.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_144",
+      "question": "Quel peintre lorrain du XVIIe siècle est célèbre pour ses scènes à la bougie, dont « Le Tricheur à l'as de carreau » ?",
+      "answers": [
+        {"text": "Georges de La Tour", "correct": true},
+        {"text": "Nicolas Poussin", "correct": false},
+        {"text": "Claude Lorrain", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son œuvre a été presque oubliée avant d'être redécouverte au XXe siècle.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_145",
+      "question": "Quel roman de Georges Perec ne contient jamais la lettre « e » ?",
+      "answers": [
+        {"text": "La Vie mode d'emploi", "correct": false},
+        {"text": "La Disparition", "correct": true},
+        {"text": "Les Choses", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Perec appartenait à l'Oulipo, avec Raymond Queneau.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_146",
+      "question": "Quel écrivain a obtenu deux fois le prix Goncourt, dont une fois sous le pseudonyme d'Émile Ajar ?",
+      "answers": [
+        {"text": "Michel Tournier", "correct": false},
+        {"text": "Patrick Modiano", "correct": false},
+        {"text": "Romain Gary", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le règlement du prix n'autorise pourtant qu'un seul Goncourt par auteur.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_147",
+      "question": "Quel auteur belge a reçu le prix Nobel de littérature en 1911 ?",
+      "answers": [
+        {"text": "Maurice Maeterlinck", "correct": true},
+        {"text": "Émile Verhaeren", "correct": false},
+        {"text": "Georges Rodenbach", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est l'auteur de « L'Oiseau bleu ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_148",
+      "question": "Quel poète français est le premier lauréat du prix Nobel de littérature, en 1901 ?",
+      "answers": [
+        {"text": "Frédéric Mistral", "correct": false},
+        {"text": "Sully Prudhomme", "correct": true},
+        {"text": "Anatole France", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a consacré une partie de la somme reçue à la création d'un prix de poésie.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_149",
+      "question": "Quel écrivain d'origine chinoise, devenu français, a reçu le prix Nobel de littérature en 2000 ?",
+      "answers": [
+        {"text": "Mo Yan", "correct": false},
+        {"text": "Yu Hua", "correct": false},
+        {"text": "Gao Xingjian", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est l'auteur de « La Montagne de l'âme ».",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_150",
+      "question": "Quelle autrice québécoise a reçu le prix Femina 1982 pour « Les Fous de Bassan » ?",
+      "answers": [
+        {"text": "Anne Hébert", "correct": true},
+        {"text": "Gabrielle Roy", "correct": false},
+        {"text": "Antonine Maillet", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roman est situé sur la côte de la Gaspésie.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_151",
+      "question": "Quel écrivain ivoirien a écrit « Les Soleils des indépendances » ?",
+      "answers": [
+        {"text": "Bernard Dadié", "correct": false},
+        {"text": "Ahmadou Kourouma", "correct": true},
+        {"text": "Amadou Hampâté Bâ", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roman, paru en 1968, bouscule la syntaxe française avec la langue malinké.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_152",
+      "question": "Quel écrivain algérien est l'auteur de « Nedjma », paru en 1956 ?",
+      "answers": [
+        {"text": "Mohammed Dib", "correct": false},
+        {"text": "Mouloud Feraoun", "correct": false},
+        {"text": "Kateb Yacine", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roman est considéré comme un texte fondateur de la littérature maghrébine.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_153",
+      "question": "Quel écrivain franco-marocain a reçu le Goncourt 1987 pour « La Nuit sacrée » ?",
+      "answers": [
+        {"text": "Tahar Ben Jelloun", "correct": true},
+        {"text": "Driss Chraïbi", "correct": false},
+        {"text": "Abdellah Taïa", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est le premier Maghrébin à avoir obtenu ce prix.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_154",
+      "question": "Quel écrivain est l'auteur des « Liaisons dangereuses » ?",
+      "answers": [
+        {"text": "Marivaux", "correct": false},
+        {"text": "Choderlos de Laclos", "correct": true},
+        {"text": "L'abbé Prévost", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roman épistolaire a paru en 1782.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_155",
+      "question": "Quel écrivain a publié « Le Grand Meaulnes » en 1913 ?",
+      "answers": [
+        {"text": "Roger Martin du Gard", "correct": false},
+        {"text": "Raymond Radiguet", "correct": false},
+        {"text": "Alain-Fournier", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est mort au combat en 1914, à l'âge de vingt-sept ans.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_156",
+      "question": "Quel écrivain a publié « Voyage au bout de la nuit » en 1932 ?",
+      "answers": [
+        {"text": "Louis-Ferdinand Céline", "correct": true},
+        {"text": "Jean Giono", "correct": false},
+        {"text": "Georges Bernanos", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roman a été salué pour son style oral, mais son auteur a ensuite sombré dans l'antisémitisme.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_157",
+      "question": "À quel dramaturge l'Académie française a-t-elle dédié la devise « Rien ne manque à sa gloire, il manquait à la nôtre » ?",
+      "answers": [
+        {"text": "Racine", "correct": false},
+        {"text": "Molière", "correct": true},
+        {"text": "Voltaire", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il n'a jamais été académicien : le texte est inscrit sous son buste, dans la salle de l'Institut.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_158",
+      "question": "Quel dramaturge d'origine roumaine est l'auteur de « La Cantatrice chauve » ?",
+      "answers": [
+        {"text": "Samuel Beckett", "correct": false},
+        {"text": "Jean Genet", "correct": false},
+        {"text": "Eugène Ionesco", "correct": true}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La pièce, créée en 1950, se joue depuis 1957 au théâtre de la Huchette, à Paris.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_159",
+      "question": "Quel architecte né à La Chaux-de-Fonds, en Suisse, a pris le nom de Le Corbusier ?",
+      "answers": [
+        {"text": "Charles-Édouard Jeanneret", "correct": true},
+        {"text": "Auguste Perret", "correct": false},
+        {"text": "Mies van der Rohe", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a conçu la Cité radieuse de Marseille.",
+      "category": "Art et littérature"
+    },
+    {
+      "id": "artlit_fr_160",
+      "question": "Dans quelle ville belge se trouve le musée Hergé ?",
+      "answers": [
+        {"text": "Namur", "correct": false},
+        {"text": "Louvain-la-Neuve", "correct": true},
+        {"text": "Liège", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a ouvert en 2009 et réunit des planches originales du dessinateur.",
+      "category": "Art et littérature"
+    }
+  ]
+}
