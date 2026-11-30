@@ -230,11 +230,6 @@ class PlayerRegistry:
                 return existing_player
         return None
 
-    def get_player_by_session_id(self, session_id: str) -> PlayerSession | None:
-        """Get player by session ID."""
-        name = self._sessions.get(session_id)
-        return self.players.get(name) if name else None
-
     def get_player_by_connection(
         self, connection_id: str | None
     ) -> PlayerSession | None:
@@ -312,22 +307,6 @@ class PlayerRegistry:
             return 0
         total = sum(p.score for p in scored_players)
         return round(total / len(scored_players))
-
-    def clear_all_sessions(self) -> None:
-        """Wipe session_id \u2192 name map (for clean game reset)."""
-        count = len(self._sessions)
-        self._sessions.clear()
-        if count:
-            _LOGGER.info("Cleared %d player sessions", count)
-
-    def set_admin(self, name: str) -> bool:
-        """Set a player as admin."""
-        player = self.players.get(name)
-        if player:
-            player.is_admin = True
-            _LOGGER.info("Admin set: %s", name)
-            return True
-        return False
 
     def get_admin(self) -> PlayerSession | None:
         """Return the current admin player, if any.

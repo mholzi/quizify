@@ -64,7 +64,7 @@ class TestCalibratorNoSignal:
     def test_zero_participant_rounds_carry_no_signal(self) -> None:
         cal = GroupCalibrator(start=Difficulty.MEDIUM, min_rounds=1)
         cal.record_round(correct=0, total=0)
-        assert cal.observed_rounds == 0
+        assert cal._observed == 0
         assert cal.average_rate() is None
         assert cal.next_target() == Difficulty.MEDIUM
 

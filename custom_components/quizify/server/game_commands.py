@@ -53,10 +53,10 @@ async def handle_start_game(
 ) -> None:
     """Handle admin start_game command.
 
-    NB: there is no MIN_PLAYERS check here. The admin-as-player flow in
+    NB: there is no minimum-player check here. The admin-as-player flow in
     admin.js sends `start_game` BEFORE the admin's player tab has joined
     (the admin tab redirects to /quizify/player after firing start_game,
-    and the player join lands a moment later). A MIN_PLAYERS>=1 check
+    and the player join lands a moment later). A minimum-player check
     would block that flow entirely — my beta.4 fix did exactly that
     and broke admin-as-player. The original review-era concern about
     \"phantom rounds with zero players\" is self-correcting because the

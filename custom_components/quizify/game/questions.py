@@ -1067,7 +1067,10 @@ class QuestionBank:
     def get_question_count(
         self, category: str, difficulty: str | None = None
     ) -> int:
-        """Return the question count for a category, optionally by difficulty."""
+        """Return the question count for a category, optionally by difficulty.
+
+        Kept as a test seam: pack-integrity tests assert loaded counts through it.
+        """
         questions = self._categories.get(category, [])
         if difficulty is not None:
             return sum(1 for q in questions if q.difficulty == difficulty)
@@ -1205,16 +1208,6 @@ class QuestionBank:
         a question this very game had already asked (#1019).
         """
         self._shown_this_game = []
-
-    def flush_shown_history(self) -> None:
-        """Save history at end of game and reset the shown-this-game list.
-
-        Synchronous variant — only safe off the event loop (standalone
-        server / tests). On the HA event loop use
-        :meth:`flush_shown_history_async`.
-        """
-        self._shown_this_game = []
-        self.save_history()
 
     async def flush_shown_history_async(self, runtime: Runtime) -> None:
         """Async flush: reset shown-this-game and persist via the executor.

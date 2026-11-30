@@ -777,7 +777,7 @@ The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes fo
 - Small `⟲` icon in the admin header, hidden on setup, visible everywhere else. Click → confirm modal → wipes current game + players → back to setup. Useful for the stale-lobby scenario.
 
 ### v1.1.9 — Solo Play + i18n Sweep 🎮
-- **Solo play.** `MIN_PLAYERS` 2 → 1. Comparative end-of-game awards still gate on `MIN_PLAYERS_FOR_AWARDS = 2`.
+- **Solo play.** A single player can now run a full game (the two-player minimum is gone). Comparative end-of-game awards still gate on `MIN_PLAYERS_FOR_AWARDS = 2`.
 - **i18n sweep.** Every hardcoded German leak in the English UI (and a handful of hardcoded English strings that never reached German users) properly routed through `t()`. 24 new keys, full EN/DE parity, cache-bust on translation JSON.
 
 ### v1.0.0 — Initial Release 🎉
