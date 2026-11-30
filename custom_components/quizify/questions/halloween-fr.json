@@ -1,0 +1,2089 @@
+{
+  "name": "Halloween",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "10-01",
+    "end": "10-31",
+    "label": "🎃 Temps d'Halloween"
+  },
+  "questions": [
+    {
+      "id": "halloween_fr_001",
+      "question": "De quelle fête celte, qui ouvrait la saison sombre de l'année, Halloween descend-elle ?",
+      "answers": [
+        {
+          "text": "Samhain",
+          "correct": true
+        },
+        {
+          "text": "Beltane",
+          "correct": false
+        },
+        {
+          "text": "Lughnasadh",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Samhain marquait la fin des récoltes et le début de la moitié sombre de l'année, quand le monde des morts passait pour proche. Les Bretons en gardent un écho dans leurs veillées de la Toussaint.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_002",
+      "question": "À quelle date l'Église catholique fête-t-elle la Toussaint ?",
+      "answers": [
+        {
+          "text": "Le 31 octobre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er novembre",
+          "correct": true
+        },
+        {
+          "text": "Le 11 novembre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Toussaint est un jour férié en France depuis le Concordat de 1801, et les familles fleurissent les tombes ce jour-là.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_003",
+      "question": "Quel jour de novembre l'Église consacre-t-elle à la commémoration des fidèles défunts ?",
+      "answers": [
+        {
+          "text": "Le 5 novembre",
+          "correct": false
+        },
+        {
+          "text": "Le 8 novembre",
+          "correct": false
+        },
+        {
+          "text": "Le 2 novembre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En France, beaucoup de gens confondent les deux jours et vont au cimetière dès le 1er novembre, jour férié.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_004",
+      "question": "Quelle fleur dépose-t-on traditionnellement sur les tombes en France à la Toussaint ?",
+      "answers": [
+        {
+          "text": "Le chrysanthème",
+          "correct": true
+        },
+        {
+          "text": "La rose rouge",
+          "correct": false
+        },
+        {
+          "text": "Le muguet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le chrysanthème fleurit en automne, et son lien avec les morts est si fort en France qu'on l'offre rarement en bouquet de fête.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_005",
+      "question": "Quelle abbaye bourguignonne a institué, en l'an 998, la fête des trépassés du 2 novembre ?",
+      "answers": [
+        {
+          "text": "Cîteaux",
+          "correct": false
+        },
+        {
+          "text": "Cluny",
+          "correct": true
+        },
+        {
+          "text": "Vézelay",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sous l'abbé Odilon, les moines de Cluny ont fixé le lendemain de la Toussaint pour prier pour tous les défunts. L'usage s'est ensuite répandu dans toute la chrétienté.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_006",
+      "question": "Que signifie à l'origine le nom « Halloween », contraction de l'anglais « All Hallows' Eve » ?",
+      "answers": [
+        {
+          "text": "La nuit des sorcières",
+          "correct": false
+        },
+        {
+          "text": "La fête des citrouilles",
+          "correct": false
+        },
+        {
+          "text": "La veille de la Toussaint",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Hallow » est un vieux mot anglais pour « saint ». Halloween est donc, au sens propre, la soirée du 31 octobre qui précède la fête de tous les saints.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_007",
+      "question": "Comment s'appellent les congés scolaires de la fin octobre en France ?",
+      "answers": [
+        {
+          "text": "Les vacances de la Toussaint",
+          "correct": true
+        },
+        {
+          "text": "Les vacances de la Saint-Martin",
+          "correct": false
+        },
+        {
+          "text": "Les vacances d'Halloween",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elles portent le nom de la fête religieuse, même si la plupart des familles y croisent désormais des enfants déguisés.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_008",
+      "question": "Avant la citrouille, quel légume les Irlandais creusaient-ils pour en faire une lanterne ?",
+      "answers": [
+        {
+          "text": "Le poireau",
+          "correct": false
+        },
+        {
+          "text": "Le navet",
+          "correct": true
+        },
+        {
+          "text": "Le céleri",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les émigrés irlandais ont adopté la citrouille aux États-Unis, plus grosse et bien plus facile à creuser que le navet.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_009",
+      "question": "Qui était Jack, dont la lanterne a donné son nom à la citrouille éclairée ?",
+      "answers": [
+        {
+          "text": "Un forgeron mort en mer",
+          "correct": false
+        },
+        {
+          "text": "Un berger perdu dans la lande",
+          "correct": false
+        },
+        {
+          "text": "Un avare qui avait berné le diable",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la légende irlandaise, le diable ne voulut pas de lui en enfer. Jack erra donc avec un charbon ardent dans un navet creusé : la « lanterne de Jack ».",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_010",
+      "question": "Comment s'appelle, dans la tradition bretonne, le serviteur de la mort qui parcourt le pays avec sa charrette ?",
+      "answers": [
+        {
+          "text": "L'Ankou",
+          "correct": true
+        },
+        {
+          "text": "Le Korrigan",
+          "correct": false
+        },
+        {
+          "text": "Le Lutin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la légende, le grincement de l'essieu de sa charrette annonce un décès dans la paroisse. Dans les chapelles bretonnes, il est sculpté en squelette armé d'une faux.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_011",
+      "question": "Qu'annoncent les lavandières de la nuit à celui qui les surprend près d'une rivière bretonne ?",
+      "answers": [
+        {
+          "text": "Un grand mariage",
+          "correct": false
+        },
+        {
+          "text": "Sa mort prochaine",
+          "correct": true
+        },
+        {
+          "text": "Une année de pluie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elles lavent un linceul à la lueur de la lune et demandent à l'imprudent de les aider à tordre le drap.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_012",
+      "question": "Dans quelle forêt de Bretagne la légende place-t-elle la tombe de Merlin et la fontaine de Barenton ?",
+      "answers": [
+        {
+          "text": "Huelgoat",
+          "correct": false
+        },
+        {
+          "text": "Fougères",
+          "correct": false
+        },
+        {
+          "text": "Brocéliande",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La forêt de Paimpont, en Ille-et-Vilaine, est identifiée à Brocéliande depuis le Moyen Âge, et ses fées attirent encore des milliers de visiteurs.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_013",
+      "question": "Quelle ville légendaire, engloutie par la mer à cause de la princesse Dahut, appartient au folklore breton ?",
+      "answers": [
+        {
+          "text": "Ys",
+          "correct": true
+        },
+        {
+          "text": "Lyonnesse",
+          "correct": false
+        },
+        {
+          "text": "Avalon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Bretons disent que Paris doit son nom à Ys : « Par-Ys », car la ville serait plus grande qu'Ys. Les cloches de la cité engloutie sonneraient sous les flots.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_014",
+      "question": "Dans le Finistère, avec quels légumes les enfants fabriquaient-ils leurs lanternes avant l'arrivée de la citrouille ?",
+      "answers": [
+        {
+          "text": "Des courgettes",
+          "correct": false
+        },
+        {
+          "text": "Des betteraves",
+          "correct": true
+        },
+        {
+          "text": "Des aubergines",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les enfants creusaient des betteraves ou des navets, y plaçaient une bougie et les laissaient au bord des chemins pour effrayer les passants à la nuit de la Toussaint.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_015",
+      "question": "Quel opérateur français a lancé en 1997 un téléphone orange baptisé « Olaween » ?",
+      "answers": [
+        {
+          "text": "SFR",
+          "correct": false
+        },
+        {
+          "text": "Bouygues Télécom",
+          "correct": false
+        },
+        {
+          "text": "France Télécom",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le logo de sa marque OLA ressemblait à une tête de citrouille. C'est l'un des symboles de l'arrivée en masse d'Halloween en France à la fin des années 1990.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_016",
+      "question": "Dans quelle ville française a-t-on signalé en 1992 la première tournée d'enfants déguisés de porte en porte ?",
+      "answers": [
+        {
+          "text": "Nantes",
+          "correct": true
+        },
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Bordeaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon les sources, elle a eu lieu dans le quartier de Doulon, un 31 octobre. Les commerçants ont ensuite fait d'Halloween une fête de masse à partir de 1997.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_017",
+      "question": "Que crient les enfants français en sonnant aux portes à Halloween ?",
+      "answers": [
+        {
+          "text": "« Des bonbons ou la bourse ! »",
+          "correct": false
+        },
+        {
+          "text": "« Des bonbons ou un sort ! »",
+          "correct": true
+        },
+        {
+          "text": "« Des cadeaux ou la mort ! »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la traduction de l'anglais « trick or treat ». Le « sort » est le mauvais tour que l'on jette à ceux qui refusent de donner des friandises.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_018",
+      "question": "Que disent traditionnellement les enfants québécois en sonnant aux portes le 31 octobre ?",
+      "answers": [
+        {
+          "text": "« Joyeuses Pâques ! »",
+          "correct": false
+        },
+        {
+          "text": "« Bonne année ! »",
+          "correct": false
+        },
+        {
+          "text": "« Bonbons, s'il vous plaît ! »",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Au Québec, on dit « l'Halloween » au féminin comme au masculin, et les enfants font la tournée des maisons de leur quartier, déguisés.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_019",
+      "question": "À quelle date tombe Halloween ?",
+      "answers": [
+        {
+          "text": "Le 31 octobre",
+          "correct": true
+        },
+        {
+          "text": "Le 1er novembre",
+          "correct": false
+        },
+        {
+          "text": "Le 30 octobre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la veille de la Toussaint, donc le dernier soir d'octobre, que les enfants du monde entier sortent déguisés.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_020",
+      "question": "Quelle migration a popularisé Halloween aux États-Unis au XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Celle des Français",
+          "correct": false
+        },
+        {
+          "text": "Celle des Irlandais",
+          "correct": true
+        },
+        {
+          "text": "Celle des Polonais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La grande famine irlandaise de 1845 à 1849 a poussé un million d'Irlandais vers l'Amérique. Ils y ont emporté leurs veillées et leurs lanternes.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_021",
+      "question": "Quel pays célèbre le Día de los Muertos, fête classée par l'UNESCO ?",
+      "answers": [
+        {
+          "text": "L'Espagne",
+          "correct": false
+        },
+        {
+          "text": "Le Pérou",
+          "correct": false
+        },
+        {
+          "text": "Le Mexique",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le 1er et le 2 novembre, les familles mexicaines dressent des autels fleuris d'œillets d'Inde et partagent des pains des morts avec leurs défunts.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_022",
+      "question": "En Haïti, quels esprits du vodou honore-t-on les 1er et 2 novembre lors de la Fèt Gede ?",
+      "answers": [
+        {
+          "text": "Les Gede",
+          "correct": true
+        },
+        {
+          "text": "Les Loa de l'eau",
+          "correct": false
+        },
+        {
+          "text": "Les Marassa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Fèt Gede coïncide avec la Toussaint et le jour des défunts. Les fidèles se rendent au cimetière en noir, violet et blanc, les couleurs de Papa Gede.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_023",
+      "question": "Comment s'appelle, à Madagascar, la cérémonie où l'on sort les défunts de leur tombeau pour les envelopper de linceuls neufs ?",
+      "answers": [
+        {
+          "text": "Le fandroana",
+          "correct": false
+        },
+        {
+          "text": "Le famadihana",
+          "correct": true
+        },
+        {
+          "text": "Le salamanga",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le « retournement des morts » est une fête joyeuse, avec musique et banquet. Elle a lieu surtout sur les Hautes Terres, pendant la saison sèche.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_024",
+      "question": "De quel pays francophone vient le mot « zombi » ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        },
+        {
+          "text": "Haïti",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot vient du créole haïtien et désigne, dans la tradition vodou, un mort ramené à une vie sans volonté. Le cinéma l'a ensuite popularisé.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_025",
+      "question": "Quel personnage lorrain accompagne saint Nicolas et punit les enfants désobéissants ?",
+      "answers": [
+        {
+          "text": "Le père Fouettard",
+          "correct": true
+        },
+        {
+          "text": "Le croque-mitaine",
+          "correct": false
+        },
+        {
+          "text": "Le bonhomme Sept-Heures",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il fait peur aux enfants autour du 6 décembre en Lorraine, en Belgique et dans l'est de la France, en contrepoint du saint généreux.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_026",
+      "question": "Comment appelle-t-on le monstre imaginaire censé emporter les enfants désobéissants ?",
+      "answers": [
+        {
+          "text": "Le père Noël noir",
+          "correct": false
+        },
+        {
+          "text": "Le croque-mitaine",
+          "correct": true
+        },
+        {
+          "text": "Le sorcier du lac",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom viendrait de l'idée qu'il « croque » les enfants qui ne dorment pas. Les parents s'en servent depuis des générations pour les envoyer au lit.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_027",
+      "question": "Quel écrivain français a signé « Le Fantôme de l'Opéra », paru en 1910 ?",
+      "answers": [
+        {
+          "text": "Maurice Leblanc",
+          "correct": false
+        },
+        {
+          "text": "Alexandre Dumas",
+          "correct": false
+        },
+        {
+          "text": "Gaston Leroux",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gaston Leroux, journaliste et avocat, est aussi le père du jeune reporter Rouletabille, héros du « Mystère de la chambre jaune » (1907).",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_028",
+      "question": "Quelle réalité du sous-sol de l'Opéra de Paris a inspiré le lac du « Fantôme de l'Opéra » ?",
+      "answers": [
+        {
+          "text": "Une vaste nappe d'eau stockée sous le bâtiment",
+          "correct": true
+        },
+        {
+          "text": "Un ancien lit de la Seine",
+          "correct": false
+        },
+        {
+          "text": "Une carrière de gypse inondée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les architectes ont dû pomper l'eau des fondations du Palais Garnier. Il reste une citerne souterraine qui sert de réserve contre l'incendie, et qui a fasciné Leroux.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_029",
+      "question": "Quel écrivain a signé « Le Horla », récit d'un être invisible qui hante son narrateur ?",
+      "answers": [
+        {
+          "text": "Émile Zola",
+          "correct": false
+        },
+        {
+          "text": "Guy de Maupassant",
+          "correct": true
+        },
+        {
+          "text": "Gustave Flaubert",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Maupassant a publié deux versions du récit, en 1886 et en 1887. Il est mort en 1893 après un séjour en clinique, ce qui nourrit la lecture autobiographique du Horla.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_030",
+      "question": "Que boit chaque nuit l'être invisible dans la chambre du narrateur du « Horla » ?",
+      "answers": [
+        {
+          "text": "Le vin et le cidre",
+          "correct": false
+        },
+        {
+          "text": "Le café et le thé",
+          "correct": false
+        },
+        {
+          "text": "L'eau et le lait",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le narrateur enferme la carafe, la retrouve vide et conclut qu'une présence boit son eau et son lait : c'est le début de sa terreur.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_031",
+      "question": "Quel cinéaste a réalisé « Les Diaboliques » en 1955 ?",
+      "answers": [
+        {
+          "text": "Henri-Georges Clouzot",
+          "correct": true
+        },
+        {
+          "text": "Claude Chabrol",
+          "correct": false
+        },
+        {
+          "text": "Jacques Tourneur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film se termine par un appel : « Ne soyez pas diaboliques, ne détruisez pas l'intérêt que pourraient prendre vos amis à ce film. »",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_032",
+      "question": "Quel duo d'écrivains a signé le roman dont est tiré « Les Diaboliques », « Celle qui n'était plus » ?",
+      "answers": [
+        {
+          "text": "Goscinny-Uderzo",
+          "correct": false
+        },
+        {
+          "text": "Boileau-Narcejac",
+          "correct": true
+        },
+        {
+          "text": "Erckmann-Chatrian",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le même duo a écrit « D'entre les morts », dont Alfred Hitchcock a tiré « Sueurs froides ». Hitchcock avait tenté d'acheter les droits de « Celle qui n'était plus ».",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_033",
+      "question": "Quel pionnier du cinéma a tourné en 1896 « Le Manoir du diable », souvent cité comme premier film d'horreur ?",
+      "answers": [
+        {
+          "text": "Louis Lumière",
+          "correct": false
+        },
+        {
+          "text": "Abel Gance",
+          "correct": false
+        },
+        {
+          "text": "Georges Méliès",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film dure à peine trois minutes et met en scène une chauve-souris géante qui se change en Méphistophélès, avec les trucages de théâtre dont Méliès avait le secret.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_034",
+      "question": "Quelle cinéaste française a reçu la Palme d'or 2021 pour « Titane », film d'horreur corporelle ?",
+      "answers": [
+        {
+          "text": "Julia Ducournau",
+          "correct": true
+        },
+        {
+          "text": "Coralie Fargeat",
+          "correct": false
+        },
+        {
+          "text": "Céline Sciamma",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle était la deuxième femme seulement à recevoir la Palme d'or, après Jane Campion en 1993. Son premier long métrage, « Grave », date de 2016.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_035",
+      "question": "Quel film de Christophe Gans (2001) revient sur l'histoire de la Bête du Gévaudan ?",
+      "answers": [
+        {
+          "text": "La Meute des ombres",
+          "correct": false
+        },
+        {
+          "text": "Le Pacte des loups",
+          "correct": true
+        },
+        {
+          "text": "Les Loups de Lozère",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film mélange arts martiaux, intrigue de cour et fantastique, et il a attiré plus de cinq millions de spectateurs en France.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_036",
+      "question": "Quel département actuel correspond à peu près à l'ancien Gévaudan, terrain de chasse de la Bête de 1764 à 1767 ?",
+      "answers": [
+        {
+          "text": "L'Ardèche",
+          "correct": false
+        },
+        {
+          "text": "Le Tarn",
+          "correct": false
+        },
+        {
+          "text": "La Lozère",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On attribue à la bête une centaine de victimes, dans la Lozère actuelle et à ses abords.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_037",
+      "question": "Quel chasseur a abattu en 1767 la bête qui a mis fin à l'épidémie d'attaques du Gévaudan ?",
+      "answers": [
+        {
+          "text": "Jean Chastel",
+          "correct": true
+        },
+        {
+          "text": "Jean-Baptiste Duhamel",
+          "correct": false
+        },
+        {
+          "text": "François Antoine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Selon la tradition, Jean Chastel a tiré sur la bête avec des balles bénies. L'animal était probablement un très grand loup, mais le doute persiste.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_038",
+      "question": "Quelle fée mi-femme mi-serpent, ancêtre de la maison de Lusignan, se transforme chaque samedi ?",
+      "answers": [
+        {
+          "text": "Viviane",
+          "correct": false
+        },
+        {
+          "text": "Mélusine",
+          "correct": true
+        },
+        {
+          "text": "Morgane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la légende poitevine, son mari avait promis de ne jamais la regarder le samedi. Quand il a rompu sa promesse, elle s'est enfuie sous forme de dragon ailé.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_039",
+      "question": "Selon la légende française de l'auto-stoppeuse fantôme, que fait la « dame blanche » au bord de la route ?",
+      "answers": [
+        {
+          "text": "Elle arrête les chevaux",
+          "correct": false
+        },
+        {
+          "text": "Elle chante pour les voyageurs",
+          "correct": false
+        },
+        {
+          "text": "Elle monte en voiture puis disparaît",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La légende de la dame blanche existe en France depuis le Moyen Âge, et les histoires de routes de nuit en ont fait un classique des veillées.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_040",
+      "question": "Quel compagnon de Jeanne d'Arc, exécuté à Nantes en 1440, aurait inspiré le personnage de Barbe bleue ?",
+      "answers": [
+        {
+          "text": "Gilles de Rais",
+          "correct": true
+        },
+        {
+          "text": "La Hire",
+          "correct": false
+        },
+        {
+          "text": "Xaintrailles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Maréchal de France devenu sinistre, Gilles de Rais a été condamné pour le meurtre de nombreux enfants. Perrault a publié « La Barbe bleue » en 1697.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_041",
+      "question": "En quoi la marraine transforme-t-elle une citrouille dans le conte de Cendrillon de Perrault ?",
+      "answers": [
+        {
+          "text": "En palais",
+          "correct": false
+        },
+        {
+          "text": "En carrosse",
+          "correct": true
+        },
+        {
+          "text": "En cheval",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans la version de Perrault (1697), les souris deviennent des chevaux et les lézards des laquais. Un rat devient cocher.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_042",
+      "question": "Quel poète a fait connaître Edgar Poe au public francophone par ses traductions ?",
+      "answers": [
+        {
+          "text": "Paul Verlaine",
+          "correct": false
+        },
+        {
+          "text": "Arthur Rimbaud",
+          "correct": false
+        },
+        {
+          "text": "Charles Baudelaire",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Baudelaire a traduit Poe pendant plus de quinze ans à partir des années 1850. Mallarmé a ensuite traduit ses poèmes.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_043",
+      "question": "Quel écrivain a signé « La Vénus d'Ille » et « Lokis », deux récits fantastiques du XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Prosper Mérimée",
+          "correct": true
+        },
+        {
+          "text": "Alfred de Musset",
+          "correct": false
+        },
+        {
+          "text": "Alphonse Daudet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Mérimée, inspecteur des monuments historiques, a aussi écrit « Carmen ». Dans « La Vénus d'Ille », une statue de bronze semble avoir tué un jeune marié.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_044",
+      "question": "Quel criminel masqué, « génie du crime », a été créé en 1911 par Pierre Souvestre et Marcel Allain ?",
+      "answers": [
+        {
+          "text": "Arsène Lupin",
+          "correct": false
+        },
+        {
+          "text": "Fantômas",
+          "correct": true
+        },
+        {
+          "text": "Rocambole",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fantômas est l'un des premiers « méchants » héros de la littérature populaire. Les surréalistes l'adoraient, et le cinéma l'a repris dès 1913.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_045",
+      "question": "Dans le feuilleton « Les Vampires » de Louis Feuillade (1915), que sont les vampires ?",
+      "answers": [
+        {
+          "text": "Des chauves-souris géantes",
+          "correct": false
+        },
+        {
+          "text": "Des morts-vivants du cimetière",
+          "correct": false
+        },
+        {
+          "text": "Une bande de criminels parisiens",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Aucun vampire n'y apparaît : c'est le nom d'un gang. L'héroïne Irma Vep, jouée par Musidora, porte un nom qui est l'anagramme du mot « vampire ».",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_046",
+      "question": "Quel compositeur français a écrit « Danse macabre » en 1874, où le violon représente la Mort accordant son instrument ?",
+      "answers": [
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        },
+        {
+          "text": "Maurice Ravel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un xylophone imite le cliquetis des os, et le violon accorde une corde plus bas pour grincer. Minuit sonne douze coups, puis le coq chante et les squelettes s'enfuient.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_047",
+      "question": "Quel compositeur a écrit une « Marche au supplice » et un « Songe d'une nuit du sabbat » dans sa Symphonie fantastique de 1830 ?",
+      "answers": [
+        {
+          "text": "Georges Bizet",
+          "correct": false
+        },
+        {
+          "text": "Hector Berlioz",
+          "correct": true
+        },
+        {
+          "text": "César Franck",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Berlioz y raconte les rêves d'un artiste amoureux et drogué à l'opium. Le dernier mouvement fait danser les sorcières sur le thème du Dies irae.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_048",
+      "question": "Quelle série française de Canal+ (2012) voit des morts revenir dans une petite ville de montagne ?",
+      "answers": [
+        {
+          "text": "Les Retrouvés",
+          "correct": false
+        },
+        {
+          "text": "Les Défunts",
+          "correct": false
+        },
+        {
+          "text": "Les Revenants",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est tirée d'un film de Robin Campillo (2004) et a remporté un Emmy international en 2013. Mogwai en a signé la musique.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_049",
+      "question": "Quelle série d'horreur française de Netflix (2019) porte le nom d'une sorcière qui poursuit une romancière ?",
+      "answers": [
+        {
+          "text": "Marianne",
+          "correct": true
+        },
+        {
+          "text": "Hélène",
+          "correct": false
+        },
+        {
+          "text": "Catherine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Réalisée par Samuel Bodin, elle suit une romancière d'horreur dont les cauchemars prennent vie, et elle a marqué les amateurs d'horreur à sa sortie.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_050",
+      "question": "Quel sous-titre accompagne « Halloween » de John Carpenter sur l'affiche française de 1979 ?",
+      "answers": [
+        {
+          "text": "Le Retour de Michael",
+          "correct": false
+        },
+        {
+          "text": "La Nuit des masques",
+          "correct": true
+        },
+        {
+          "text": "Le Masque de la peur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est sorti en France en mars 1979 sous le titre « Halloween, la nuit des masques », et il a reçu le prix de la critique à Avoriaz.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_051",
+      "question": "Quel est le titre français du film « A Nightmare on Elm Street » (1984) ?",
+      "answers": [
+        {
+          "text": "Le Cauchemar d'Elm Street",
+          "correct": false
+        },
+        {
+          "text": "La Nuit du rêve",
+          "correct": false
+        },
+        {
+          "text": "Les Griffes de la nuit",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film est resté sous ce titre en France malgré le nom de la rue d'origine. Freddy Krueger y porte un gant à lames d'acier.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_052",
+      "question": "Quel est le titre français du film de Tim Burton « The Nightmare Before Christmas » ?",
+      "answers": [
+        {
+          "text": "L'Étrange Noël de monsieur Jack",
+          "correct": true
+        },
+        {
+          "text": "Le Cauchemar de Noël",
+          "correct": false
+        },
+        {
+          "text": "Jack et la nuit étrange",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film suit Jack Skellington, roi de la ville d'Halloween, qui découvre Noël. Il est sorti en 1993 en animation image par image.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_053",
+      "question": "Quel groupe d'humoristes a écrit « La Cité de la peur » (1994), parodie de film d'horreur ?",
+      "answers": [
+        {
+          "text": "Les Inconnus",
+          "correct": false
+        },
+        {
+          "text": "Les Nuls",
+          "correct": true
+        },
+        {
+          "text": "Les Charlots",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film se déroule au festival de Cannes, où un tueur frappe les gens du cinéma, et il a pris une place à part parmi les comédies françaises cultes.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_054",
+      "question": "Quel théâtre de Pigalle s'est spécialisé de 1897 à 1962 dans les pièces d'horreur et de crimes sanglants ?",
+      "answers": [
+        {
+          "text": "Le Moulin-Rouge",
+          "correct": false
+        },
+        {
+          "text": "Les Folies-Bergère",
+          "correct": false
+        },
+        {
+          "text": "Le Grand-Guignol",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le public s'y évanouissait, dit-on, et le théâtre employait un médecin dans la salle. Son nom est resté synonyme d'horreur théâtrale.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_055",
+      "question": "Quel auteur pour la jeunesse a écrit « La Sorcière de la rue Mouffetard » ?",
+      "answers": [
+        {
+          "text": "Pierre Gripari",
+          "correct": true
+        },
+        {
+          "text": "Michel Ocelot",
+          "correct": false
+        },
+        {
+          "text": "René Goscinny",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le conte fait partie des « Contes de la rue Broca » (1967), recueil devenu un classique des lectures d'école.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_056",
+      "question": "Comment s'appelle le chat noir du sorcier dans « Les Schtroumpfs » ?",
+      "answers": [
+        {
+          "text": "Belzébuth",
+          "correct": false
+        },
+        {
+          "text": "Azraël",
+          "correct": true
+        },
+        {
+          "text": "Moustache",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gargamel et Azraël ont été créés par le dessinateur belge Peyo. Le chat est le complice du sorcier qui rêve de transformer les Schtroumpfs en or.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_057",
+      "question": "Quel sorcier belge, créé par Peyo, voudrait transformer les Schtroumpfs en or ?",
+      "answers": [
+        {
+          "text": "Merlin",
+          "correct": false
+        },
+        {
+          "text": "Salomon",
+          "correct": false
+        },
+        {
+          "text": "Gargamel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gargamel est un alchimiste raté qui vit dans une masure près du village. Il pourchasse les petits êtres bleus d'album en album.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_058",
+      "question": "Dans l'album « Les Schtroumpfs noirs », que prononce encore un Schtroumpf piqué par la mouche Bzz ?",
+      "answers": [
+        {
+          "text": "Seulement « gnap »",
+          "correct": true
+        },
+        {
+          "text": "Seulement « schtroumpf »",
+          "correct": false
+        },
+        {
+          "text": "Seulement « bzz »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Schtroumpfs piqués deviennent agressifs, noirs, et propagent le mal en mordant les autres. L'album date de 1963 chez Dupuis.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_059",
+      "question": "Quel écrivain belge a signé « Malpertuis », roman fantastique de 1943 ?",
+      "answers": [
+        {
+          "text": "Georges Simenon",
+          "correct": false
+        },
+        {
+          "text": "Jean Ray",
+          "correct": true
+        },
+        {
+          "text": "Hergé",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jean Ray, né à Gand, a aussi publié sous le nom de John Flanders. « Malpertuis » a été adapté au cinéma en 1971 avec Orson Welles.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_060",
+      "question": "Quel artiste suisse a conçu le monstre du film « Alien » ?",
+      "answers": [
+        {
+          "text": "Ernst Beyeler",
+          "correct": false
+        },
+        {
+          "text": "Le Corbusier",
+          "correct": false
+        },
+        {
+          "text": "H. R. Giger",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Giger a reçu l'Oscar des meilleurs effets visuels pour « Alien » en 1980, et son musée se trouve dans un château de la Gruyère.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_061",
+      "question": "Dans quelle petite ville suisse célèbre pour son fromage se trouve le musée H. R. Giger ?",
+      "answers": [
+        {
+          "text": "Gruyères",
+          "correct": true
+        },
+        {
+          "text": "Emmental",
+          "correct": false
+        },
+        {
+          "text": "Fribourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Giger a acheté le château Saint-Germain de Gruyères en 1997 pour y installer son musée, tout près du château des comtes de Gruyère.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_062",
+      "question": "Au bord de quel lac Mary Shelley a-t-elle imaginé « Frankenstein » à l'été 1816 ?",
+      "answers": [
+        {
+          "text": "Le lac d'Annecy",
+          "correct": false
+        },
+        {
+          "text": "Le lac Léman",
+          "correct": true
+        },
+        {
+          "text": "Le lac de Constance",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les orages de « l'année sans été » les ont gardés à la villa Diodati, près de Genève. Lord Byron proposait à chacun d'écrire une histoire de fantômes.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_063",
+      "question": "Dans la légende québécoise de la Chasse-galerie, quel moyen de transport voyage dans les airs ?",
+      "answers": [
+        {
+          "text": "Un traîneau",
+          "correct": false
+        },
+        {
+          "text": "Une charrette",
+          "correct": false
+        },
+        {
+          "text": "Un canot d'écorce",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des bûcherons font un pacte avec le diable pour rejoindre leur village la nuit du Nouvel An. Honoré Beaugrand en a tiré un conte célèbre en 1891.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_064",
+      "question": "Quelle figure du folklore québécois, pendue en 1763, a vu son corps exposé dans une cage de fer ?",
+      "answers": [
+        {
+          "text": "La Corriveau",
+          "correct": true
+        },
+        {
+          "text": "La Dame blanche",
+          "correct": false
+        },
+        {
+          "text": "Rose Latulipe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Marie-Josephte Corriveau a été condamnée pour le meurtre de son mari. Sa cage a été retrouvée dans un cimetière en 1851 puis vendue à un impresario américain.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_065",
+      "question": "Dans la tradition québécoise, que devient celui qui n'a pas fait ses Pâques pendant sept ans ?",
+      "answers": [
+        {
+          "text": "Un feu follet",
+          "correct": false
+        },
+        {
+          "text": "Un loup-garou",
+          "correct": true
+        },
+        {
+          "text": "Un fantôme",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il peut être délivré s'il verse du sang. Les histoires de loup-garou se racontaient dans les veillées d'hiver des campagnes québécoises.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_066",
+      "question": "Que signifie « garou » dans « loup-garou » ?",
+      "answers": [
+        {
+          "text": "Lune",
+          "correct": false
+        },
+        {
+          "text": "Mordeur",
+          "correct": false
+        },
+        {
+          "text": "Homme",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot vient du francique « wer », l'homme. Le loup-garou est donc, littéralement, un homme-loup.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_067",
+      "question": "Dans quelle ville belge saint Georges terrasse-t-il chaque année un dragon lors du Doudou ?",
+      "answers": [
+        {
+          "text": "Mons",
+          "correct": true
+        },
+        {
+          "text": "Tournai",
+          "correct": false
+        },
+        {
+          "text": "Namur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le combat dit « Lumeçon » se joue sur la Grand-Place de Mons lors de la Ducasse, fête classée par l'UNESCO.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_068",
+      "question": "Que sont les catacombes de Paris avant d'être un ossuaire ?",
+      "answers": [
+        {
+          "text": "D'anciens égouts romains",
+          "correct": false
+        },
+        {
+          "text": "D'anciennes carrières de pierre",
+          "correct": true
+        },
+        {
+          "text": "Des caves de monastère",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les galeries ont fourni la pierre calcaire pour construire la capitale. Les ossements y ont été déposés à partir de 1786.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_069",
+      "question": "Près de quelle place parisienne se trouve l'entrée des catacombes ?",
+      "answers": [
+        {
+          "text": "Pigalle",
+          "correct": false
+        },
+        {
+          "text": "République",
+          "correct": false
+        },
+        {
+          "text": "Denfert-Rochereau",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'entrée se trouve dans un ancien pavillon d'octroi, à côté du Lion de Belfort, dans le 14e arrondissement.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_070",
+      "question": "Quelle phrase est gravée à l'entrée de l'ossuaire des catacombes de Paris ?",
+      "answers": [
+        {
+          "text": "« Arrête ! C'est ici l'empire de la Mort »",
+          "correct": true
+        },
+        {
+          "text": "« Ici repose la paix »",
+          "correct": false
+        },
+        {
+          "text": "« Memento mori, passant »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'inscription, placée au-dessus de la porte de l'ossuaire, date de l'aménagement de la fin du XVIIIe siècle et au début du XIXe.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_071",
+      "question": "Dans quel cimetière parisien repose Jim Morrison ?",
+      "answers": [
+        {
+          "text": "Montmartre",
+          "correct": false
+        },
+        {
+          "text": "Le Père-Lachaise",
+          "correct": true
+        },
+        {
+          "text": "Montparnasse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Père-Lachaise, ouvert en 1804, est l'un des cimetières les plus visités au monde. On y trouve aussi Oscar Wilde, Édith Piaf et Molière.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_072",
+      "question": "Dans quel cimetière parisien a été peinte, en 1424, la première grande Danse macabre ?",
+      "answers": [
+        {
+          "text": "Saint-Vincent",
+          "correct": false
+        },
+        {
+          "text": "Picpus",
+          "correct": false
+        },
+        {
+          "text": "Les Saints-Innocents",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La fresque, sous les arcades du charnier, montrait la Mort entraînant toutes les classes sociales. Elle a été détruite au XVIIe siècle.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_073",
+      "question": "Quelle différence y a-t-il entre une gargouille et une chimère à Notre-Dame ?",
+      "answers": [
+        {
+          "text": "La gargouille rejette l'eau de pluie",
+          "correct": true
+        },
+        {
+          "text": "La chimère est plus ancienne",
+          "correct": false
+        },
+        {
+          "text": "La gargouille est en bois",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les gargouilles sont de vraies gouttières. Les célèbres chimères de Notre-Dame ont été ajoutées par Viollet-le-Duc au XIXe siècle et ne servent qu'à décorer.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_074",
+      "question": "Quelle institution parisienne a exposé au public les corps non identifiés jusqu'en 1907 ?",
+      "answers": [
+        {
+          "text": "L'Hôtel-Dieu",
+          "correct": false
+        },
+        {
+          "text": "La Morgue",
+          "correct": true
+        },
+        {
+          "text": "Les Invalides",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Située près de Notre-Dame, la Morgue attirait des foules de curieux, et les journaux de l'époque y puisaient des récits de faits divers.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_075",
+      "question": "Quel alchimiste parisien du XIVe siècle, réputé immortel, apparaît dans « Harry Potter à l'école des sorciers » ?",
+      "answers": [
+        {
+          "text": "Paracelse",
+          "correct": false
+        },
+        {
+          "text": "Nostradamus",
+          "correct": false
+        },
+        {
+          "text": "Nicolas Flamel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nicolas Flamel a réellement existé : il était écrivain public à Paris. La légende lui attribue la pierre philosophale et l'élixir de longue vie.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_076",
+      "question": "Quel domaine de Versailles a vu la célèbre « aventure » de deux Anglaises qui crurent voir le fantôme de Marie-Antoinette ?",
+      "answers": [
+        {
+          "text": "Le Petit Trianon",
+          "correct": true
+        },
+        {
+          "text": "L'Orangerie",
+          "correct": false
+        },
+        {
+          "text": "Le Hameau de la Reine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En août 1901, Charlotte Moberly et Eleanor Jourdain ont raconté leur promenade dans « An Adventure ». La plupart des historiens n'y voient qu'un malentendu.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_077",
+      "question": "Quel fantôme hante, selon la légende, le château de Brissac en Anjou ?",
+      "answers": [
+        {
+          "text": "La Dame blanche",
+          "correct": false
+        },
+        {
+          "text": "La Dame verte",
+          "correct": true
+        },
+        {
+          "text": "La Dame grise",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La Dame verte serait Charlotte de Brézé, tuée par son mari au XVe siècle. Le château de Brissac est le plus haut de France, avec sept étages.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_078",
+      "question": "Quel curé a été brûlé en 1634 après l'affaire des possédées de Loudun ?",
+      "answers": [
+        {
+          "text": "Jean Calvin",
+          "correct": false
+        },
+        {
+          "text": "Michel Servet",
+          "correct": false
+        },
+        {
+          "text": "Urbain Grandier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Des ursulines de Loudun l'accusaient de les avoir ensorcelées. Son procès est resté l'une des grandes affaires de possession en France.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_079",
+      "question": "Dans quelle ville Jeanne d'Arc a-t-elle été condamnée comme hérétique puis brûlée en 1431 ?",
+      "answers": [
+        {
+          "text": "Rouen",
+          "correct": true
+        },
+        {
+          "text": "Orléans",
+          "correct": false
+        },
+        {
+          "text": "Domrémy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été jugée par un tribunal d'Église favorable aux Anglais. Elle a été réhabilitée en 1456 et canonisée en 1920.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_080",
+      "question": "Quel saint a vaincu, selon la légende, la Gargouille, dragon de Rouen ?",
+      "answers": [
+        {
+          "text": "Saint Georges",
+          "correct": false
+        },
+        {
+          "text": "Saint Romain",
+          "correct": true
+        },
+        {
+          "text": "Saint Michel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Romain de Rouen aurait maîtrisé le monstre avec l'aide d'un condamné à mort. D'où le privilège de la Fierte, qui libérait un prisonnier chaque année.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_081",
+      "question": "Quelle sainte a dompté, selon la légende, la Tarasque de Tarascon ?",
+      "answers": [
+        {
+          "text": "Sainte Geneviève",
+          "correct": false
+        },
+        {
+          "text": "Sainte Anne",
+          "correct": false
+        },
+        {
+          "text": "Sainte Marthe",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Tarasque, monstre mi-lion mi-dragon, défile encore à Tarascon lors d'une fête de juin classée par l'UNESCO.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_082",
+      "question": "Quel cabaret de Montmartre fondé en 1881 par Rodolphe Salis a accueilli Erik Satie ?",
+      "answers": [
+        {
+          "text": "Le Chat noir",
+          "correct": true
+        },
+        {
+          "text": "Le Lapin agile",
+          "correct": false
+        },
+        {
+          "text": "La Bohème",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son enseigne montrait un chat noir sur un croissant de lune. Son théâtre d'ombres a fait date dans l'histoire du spectacle.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_083",
+      "question": "Quel historien a publié « La Sorcière » en 1862 ?",
+      "answers": [
+        {
+          "text": "Ernest Renan",
+          "correct": false
+        },
+        {
+          "text": "Jules Michelet",
+          "correct": true
+        },
+        {
+          "text": "Jules Verne",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Michelet y présente la sorcière comme une femme du peuple et une révoltée contre l'ordre établi. Le livre a eu un énorme retentissement.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_084",
+      "question": "Quel est le seul mammifère capable de voler vraiment ?",
+      "answers": [
+        {
+          "text": "L'écureuil volant",
+          "correct": false
+        },
+        {
+          "text": "Le lémur",
+          "correct": false
+        },
+        {
+          "text": "La chauve-souris",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les chauves-souris sont les seuls mammifères capables de voler vraiment, grâce à une membrane tendue entre leurs doigts. Les écureuils volants, eux, planent seulement.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_085",
+      "question": "Sur quel continent vivent les seules chauves-souris qui se nourrissent de sang ?",
+      "answers": [
+        {
+          "text": "En Amérique",
+          "correct": true
+        },
+        {
+          "text": "En Afrique",
+          "correct": false
+        },
+        {
+          "text": "En Asie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les trois espèces de chauves-souris hématophages vivent en Amérique latine. Elles lèchent le sang plus qu'elles ne le boivent.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_086",
+      "question": "Combien de pattes une araignée a-t-elle ?",
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Huit",
+          "correct": true
+        },
+        {
+          "text": "Dix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les araignées ne sont pas des insectes, qui en ont six. Elles ont aussi deux parties du corps au lieu de trois.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_087",
+      "question": "Quelle araignée méditerranéenne, proche de la veuve noire, vit en Corse ?",
+      "answers": [
+        {
+          "text": "La tarentule noire",
+          "correct": false
+        },
+        {
+          "text": "La mygale du maquis",
+          "correct": false
+        },
+        {
+          "text": "La malmignatte",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sa morsure, rare, peut être très douloureuse. Le centre antipoison de Marseille a recensé ses cas surtout en Corse l'été.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_088",
+      "question": "Dans quel État américain a eu lieu le procès des sorcières de Salem en 1692 ?",
+      "answers": [
+        {
+          "text": "Le Massachusetts",
+          "correct": true
+        },
+        {
+          "text": "La Virginie",
+          "correct": false
+        },
+        {
+          "text": "La Pennsylvanie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vingt personnes ont été exécutées, dont dix-neuf pendues. La plupart des accusées étaient des femmes.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_089",
+      "question": "Dans quel pays se trouve la Transylvanie, patrie du comte Dracula ?",
+      "answers": [
+        {
+          "text": "En Hongrie",
+          "correct": false
+        },
+        {
+          "text": "En Roumanie",
+          "correct": true
+        },
+        {
+          "text": "En Bulgarie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bram Stoker n'y est jamais allé. Il s'est inspiré de livres et de légendes sur le prince Vlad III, dit l'Empaleur.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_090",
+      "question": "Quelle molécule donne sa couleur orange à la citrouille ?",
+      "answers": [
+        {
+          "text": "La chlorophylle",
+          "correct": false
+        },
+        {
+          "text": "La mélanine",
+          "correct": false
+        },
+        {
+          "text": "Le bêta-carotène",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est la même molécule que celle de la carotte. Notre corps la transforme en vitamine A.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_091",
+      "question": "Botaniquement, la citrouille est...",
+      "answers": [
+        {
+          "text": "Un fruit",
+          "correct": true
+        },
+        {
+          "text": "Un tubercule",
+          "correct": false
+        },
+        {
+          "text": "Une racine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle appartient à la famille des cucurbitacées, comme le melon et le concombre. On la cuisine pourtant comme un légume.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_092",
+      "question": "Avec quelles bandelettes enveloppait-on les momies dans l'Égypte ancienne ?",
+      "answers": [
+        {
+          "text": "De la soie",
+          "correct": false
+        },
+        {
+          "text": "Du lin",
+          "correct": true
+        },
+        {
+          "text": "Du coton",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les embaumeurs enroulaient parfois des centaines de mètres de bandes de lin autour du défunt.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_093",
+      "question": "Quel Français a déchiffré les hiéroglyphes en 1822 grâce à la pierre de Rosette ?",
+      "answers": [
+        {
+          "text": "Auguste Mariette",
+          "correct": false
+        },
+        {
+          "text": "Vivant Denon",
+          "correct": false
+        },
+        {
+          "text": "Jean-François Champollion",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il lisait plusieurs langues anciennes. Il a annoncé sa découverte dans sa « Lettre à M. Dacier ».",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_094",
+      "question": "Combien de dents a un adulte, dents de sagesse comprises ?",
+      "answers": [
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "28",
+          "correct": false
+        },
+        {
+          "text": "36",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beaucoup de personnes n'ont pas de dents de sagesse, ou ne les voient jamais sortir.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_095",
+      "question": "Quel tableau d'Edvard Munch a inspiré le masque de Ghostface dans « Scream » ?",
+      "answers": [
+        {
+          "text": "Le Baiser",
+          "correct": false
+        },
+        {
+          "text": "Le Cri",
+          "correct": true
+        },
+        {
+          "text": "La Madone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le masque a été trouvé par hasard par l'équipe de Wes Craven, qui a ensuite négocié les droits avec le fabricant. Le film date de 1996.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_096",
+      "question": "Comment s'appelle, dans le roman de Mary Shelley, le savant qui donne la vie à la créature ?",
+      "answers": [
+        {
+          "text": "Henry Jekyll",
+          "correct": false
+        },
+        {
+          "text": "Abraham Van Helsing",
+          "correct": false
+        },
+        {
+          "text": "Victor Frankenstein",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beaucoup de gens appellent la créature « Frankenstein », mais c'est le nom de son créateur. Le monstre, lui, n'a pas de nom.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_097",
+      "question": "Combien d'os compte le squelette d'un adulte ?",
+      "type": "estimate",
+      "answer": 206,
+      "min": 0,
+      "max": 500,
+      "unit": "os",
+      "difficulty": "easy",
+      "fun_fact": "À la naissance, on en compte environ 300, mais beaucoup se soudent pendant la croissance.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_098",
+      "question": "En quelle année le roman « Dracula » de Bram Stoker est-il paru ?",
+      "type": "estimate",
+      "answer": 1897,
+      "min": 1700,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Le roman est raconté sous forme de lettres, de journaux intimes et de coupures de presse.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_099",
+      "question": "En quelle année le film muet « Nosferatu » est-il sorti ?",
+      "type": "estimate",
+      "answer": 1922,
+      "min": 1850,
+      "max": 2020,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Il est sorti à Berlin. L'ombre du comte Orlok sur l'escalier reste l'une des images les plus copiées du cinéma. Murnau n'avait pas acheté les droits de « Dracula ».",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_100",
+      "question": "En quelle année Martin Luther a-t-il placardé ses 95 thèses, un 31 octobre, veille de la Toussaint ?",
+      "type": "estimate",
+      "answer": 1517,
+      "min": 1300,
+      "max": 1800,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Les protestants fêtent la Réforme le 31 octobre. En France, la Réforme a touché l'Alsace, Genève et les Cévennes, et les guerres de Religion ont suivi.",
+      "category": "Halloween"
+    },
+    {
+      "id": "halloween_fr_101",
+      "question": "En quelle année le film « Halloween » de John Carpenter est-il sorti ?",
+      "type": "estimate",
+      "answer": 1978,
+      "min": 1900,
+      "max": 2020,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Tourné en un peu plus de trois semaines au printemps en Californie, il a obligé l'équipe à peindre des feuilles en papier pour simuler l'automne.",
+      "category": "Halloween"
+    }
+  ]
+}

@@ -7,9 +7,9 @@ until now the picker had nothing to pin for it.
 As in ``test_holiday_packs_663.py`` the content is covered by the pack-as-pack
 tests (duplicates, estimates, versions); what is guarded here is the wiring:
 
-* the window exists and parses in all three languages;
+* the window exists and parses in every language (the French pack joined in #1306);
 * every language carries the identical window, so the badge appears on the same
-  day for a German, an English and a Spanish host;
+  day for a German, an English, a Spanish and a French host;
 * the window does not overlap any other seasonal pack, so the picker never has
   to arbitrate;
 * ``pick_active_season`` returns the Halloween pack on the days in question and
@@ -34,7 +34,7 @@ from custom_components.quizify.game.seasons import (
 REPO = Path(__file__).resolve().parent.parent
 QUESTIONS = REPO / "custom_components" / "quizify" / "questions"
 
-HALLOWEEN = ("halloween-de", "halloween-en", "halloween-es")
+HALLOWEEN = ("halloween-de", "halloween-en", "halloween-es", "halloween-fr")
 WINDOW = ((10, 1), (10, 31))
 
 
@@ -54,7 +54,7 @@ def test_every_halloween_pack_declares_a_window_that_parses(slug: str) -> None:
 
 
 @pytest.mark.parametrize("slug", HALLOWEEN)
-def test_all_three_languages_share_the_october_window(slug: str) -> None:
+def test_every_language_shares_the_october_window(slug: str) -> None:
     season = _season(slug)
     assert season is not None
     assert (season.start, season.end) == WINDOW, slug
