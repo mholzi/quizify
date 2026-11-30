@@ -47,7 +47,7 @@ THEMES: list[tuple[str, tuple[str, ...]]] = [
      ("tiere-natur", "animals-nature", "naturaleza-es", "animaux-nature-fr")),
     ("Popkultur / Pop Culture",
      ("popkultur", "pop-culture", "cultura-pop-es", "culture-pop-fr")),
-    ("Sport", ("sport-de", "sport-en", "deportes-es")),
+    ("Sport", ("sport-de", "sport-en", "deportes-es", "sport-fr")),
     ("Musik / Music", ("musik-de", "music-en", "musica-es", "musique-fr")),
     ("Wissenschaft / Science",
      ("wissenschaft-de", "science-en", "ciencia-es", "sciences-fr")),
