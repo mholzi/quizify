@@ -162,7 +162,7 @@ function validateRequest(req) {
  *  the trusted-looking auto-filed issue (#305), and collapse newlines.
  *  Order matters: escape backslash-family controls first, THEN the link/image
  *  set, so we don't double-escape the backslashes we inserted. */
-function esc(s) {
+function escTitle(s) {
   return String(s == null ? '' : s)
     .replace(/[\r\n]+/g, ' ')
     .replace(/[`|\\]/g, '\\$&')
@@ -172,9 +172,21 @@ function esc(s) {
     .slice(0, 500);
 }
 
+/** Body variant of the above (#1308): GitHub renders a subset of raw HTML in
+ *  issue bodies, so `<a href>`, `<img>` or `<details>` from the anonymous path
+ *  would still plant a link or tracking image. Encode `&`, `<`, `>` as entities
+ *  (`&` first so we don't double-encode our own output). Titles are plain text
+ *  on GitHub and keep `escTitle`, or they would show a literal `&lt;`. */
+function esc(s) {
+  return escTitle(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function buildIssue(pack) {
   const qs = pack.questions || [];
-  const title = `pack: ${esc(pack.name)} (${esc(pack.language || 'de')}) — ${qs.length} questions`;
+  const title = `pack: ${escTitle(pack.name)} (${escTitle(pack.language || 'de')}) — ${qs.length} questions`;
   const lines = [
     '## Community pack submission', '',
     'A host submitted a community question pack from the in-app composer.', '',
@@ -222,7 +234,7 @@ function buildRequestIssue(req) {
     '---', '*Auto-filed by the Quizify in-app pack request (#579).*',
   ];
   return {
-    title: `pack request: ${theme} (${lang})`.slice(0, 250),
+    title: `pack request: ${escTitle(req.theme)} (${escTitle(req.language || 'de')})`.slice(0, 250),
     body: lines.join('\n'),
     labels: ['pack-request'],
   };
