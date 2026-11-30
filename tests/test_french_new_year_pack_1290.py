@@ -86,7 +86,7 @@ def test_picker_pins_the_french_pack_in_season_and_christmas_before() -> None:
     assert pick_active_season(library, date(2026, 12, 30)) == SLUG
     assert pick_active_season(library, date(2027, 1, 3)) == SLUG
     assert pick_active_season(library, date(2026, 12, 10)) == "noel-fr"
-    assert pick_active_season(library, date(2026, 6, 10)) is None
+    assert pick_active_season(library, date(2026, 9, 15)) is None
 
 
 def test_season_reaches_the_pack_metadata() -> None:

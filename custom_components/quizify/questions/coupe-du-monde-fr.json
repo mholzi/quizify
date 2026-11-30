@@ -1,0 +1,3328 @@
+{
+  "name": "Coupe du Monde",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "worldcup",
+  "season": {
+    "start": "06-01",
+    "end": "07-31",
+    "label": "⚽ Saison Coupe du Monde"
+  },
+  "questions": [
+    {
+      "id": "coupe_du_monde_fr_001",
+      "question": "Quel stade parisien a vu la France devenir championne du monde en 1998 ?",
+      "answers": [
+        {
+          "text": "Le Stade de France",
+          "correct": true
+        },
+        {
+          "text": "Le Parc des Princes",
+          "correct": false
+        },
+        {
+          "text": "Le Stade Vélodrome",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Construit pour l'occasion à Saint-Denis, il a accueilli la finale le 12 juillet 1998, devant environ 80 000 spectateurs.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_002",
+      "question": "Quel score la France a-t-elle infligé au Brésil en finale en 1998 ?",
+      "answers": [
+        {
+          "text": "2-1",
+          "correct": false
+        },
+        {
+          "text": "3-0",
+          "correct": true
+        },
+        {
+          "text": "4-2",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zidane (deux fois de la tête) et Petit ont marqué : le Brésil de Ronaldo n'a jamais trouvé la solution.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_003",
+      "question": "Comment Zinédine Zidane a-t-il marqué ses deux buts en finale de 1998 ?",
+      "answers": [
+        {
+          "text": "Sur deux coups francs",
+          "correct": false
+        },
+        {
+          "text": "Sur deux penaltys",
+          "correct": false
+        },
+        {
+          "text": "De la tête, sur deux corners",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Deux corners, deux coups de tête, avant la mi-temps : un doublé que personne n'avait prévu pour un joueur plutôt réputé pour ses pieds.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_004",
+      "question": "Qui entraînait l'équipe de France championne du monde en 1998 ?",
+      "answers": [
+        {
+          "text": "Aimé Jacquet",
+          "correct": true
+        },
+        {
+          "text": "Michel Hidalgo",
+          "correct": false
+        },
+        {
+          "text": "Roger Lemerre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Critiqué par la presse pendant des années, Jacquet a quitté le banc juste après le titre, laissant la place à Roger Lemerre.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_005",
+      "question": "Qui a soulevé la Coupe du monde en tant que capitaine des Bleus en 1998 ?",
+      "answers": [
+        {
+          "text": "Laurent Blanc",
+          "correct": false
+        },
+        {
+          "text": "Didier Deschamps",
+          "correct": true
+        },
+        {
+          "text": "Marcel Desailly",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vingt ans plus tard, il remportait de nouveau le trophée, cette fois comme sélectionneur.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_006",
+      "question": "Quel animal incarne Footix, la mascotte de la Coupe du monde 1998 ?",
+      "answers": [
+        {
+          "text": "Un lion",
+          "correct": false
+        },
+        {
+          "text": "Un taureau",
+          "correct": false
+        },
+        {
+          "text": "Un coq",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le coq gaulois, symbole du football français, a été décliné en peluches par millions durant l'été 1998.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_007",
+      "question": "Quel défenseur, auteur d'un doublé contre la Croatie en demi-finale 1998, n'avait jamais marqué avec les Bleus avant ?",
+      "answers": [
+        {
+          "text": "Lilian Thuram",
+          "correct": true
+        },
+        {
+          "text": "Bixente Lizarazu",
+          "correct": false
+        },
+        {
+          "text": "Frank Leboeuf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces deux buts, à Saint-Denis, sont les seuls de sa carrière internationale en 142 sélections.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_008",
+      "question": "Quel joueur, suspendu après un carton rouge contre la Croatie, a manqué la finale de 1998 ?",
+      "answers": [
+        {
+          "text": "Youri Djorkaeff",
+          "correct": false
+        },
+        {
+          "text": "Laurent Blanc",
+          "correct": true
+        },
+        {
+          "text": "Christian Karembeu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Blanc avait embrassé le crâne de Barthez avant chaque match ; sa suspension a laissé la place à Frank Leboeuf.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_009",
+      "question": "Quel Bleu a marqué le premier \"but en or\" de l'histoire de la Coupe du monde, en huitièmes de finale 1998 ?",
+      "answers": [
+        {
+          "text": "Zinédine Zidane",
+          "correct": false
+        },
+        {
+          "text": "Emmanuel Petit",
+          "correct": false
+        },
+        {
+          "text": "Laurent Blanc",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Face au Paraguay, il a marqué à la 114e minute : le match s'arrêtait net dès le premier but de la prolongation.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_010",
+      "question": "Contre quelle équipe la France a-t-elle remporté une séance de tirs au but en quarts de finale en 1998 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "Le Paraguay",
+          "correct": false
+        },
+        {
+          "text": "Le Danemark",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "0-0 après 120 minutes, puis 4-3 aux tirs au but à Saint-Denis : Di Biagio a envoyé le dernier tir sur la barre.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_011",
+      "question": "Qui a marqué le troisième but de la France en finale 1998, dans le temps additionnel ?",
+      "answers": [
+        {
+          "text": "Youri Djorkaeff",
+          "correct": false
+        },
+        {
+          "text": "Emmanuel Petit",
+          "correct": true
+        },
+        {
+          "text": "Christophe Dugarry",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Servi par Patrick Vieira, Petit a scellé la victoire à la 93e minute, sous les cris du Stade de France.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_012",
+      "question": "Quel défenseur français a été expulsé en finale 1998 alors que son équipe menait déjà 2-0 ?",
+      "answers": [
+        {
+          "text": "Frank Leboeuf",
+          "correct": false
+        },
+        {
+          "text": "Bixente Lizarazu",
+          "correct": false
+        },
+        {
+          "text": "Marcel Desailly",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Réduits à dix pendant vingt-cinq minutes, les Bleus ont tenu bon avant le but de Petit.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_013",
+      "question": "Quelle célèbre avenue parisienne a été envahie par des centaines de milliers de supporters après le sacre de 1998 ?",
+      "answers": [
+        {
+          "text": "Les Champs-Élysées",
+          "correct": true
+        },
+        {
+          "text": "Le boulevard Saint-Germain",
+          "correct": false
+        },
+        {
+          "text": "L'avenue de l'Opéra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Plus d'un million de personnes auraient fêté le titre dans la nuit, et l'Arc de Triomphe a été illuminé aux couleurs des joueurs.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_014",
+      "question": "Quel surnom a-t-on donné à l'équipe de France de 1998, symbole d'une France métissée ?",
+      "answers": [
+        {
+          "text": "Les Invincibles",
+          "correct": false
+        },
+        {
+          "text": "Black-blanc-beur",
+          "correct": true
+        },
+        {
+          "text": "Les Mousquetaires",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expression a fait le tour du pays en 1998, avant d'être ensuite largement débattue.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_015",
+      "question": "En finale 2006, quel geste a valu un carton rouge à Zinédine Zidane ?",
+      "answers": [
+        {
+          "text": "Un tacle par derrière",
+          "correct": false
+        },
+        {
+          "text": "Un jet de ballon sur l'arbitre",
+          "correct": false
+        },
+        {
+          "text": "Un coup de tête à Materazzi",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il l'a donné à la 110e minute, à quelques minutes de la fin de sa carrière, devant des millions de téléspectateurs.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_016",
+      "question": "Comment Zidane a-t-il ouvert le score en finale 2006 ?",
+      "answers": [
+        {
+          "text": "Un penalty piqué qui rebondit sur la barre",
+          "correct": true
+        },
+        {
+          "text": "Un coup franc direct",
+          "correct": false
+        },
+        {
+          "text": "Un coup de tête sur corner",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le ballon a heurté la barre, rebondi derrière la ligne, et Buffon n'a rien pu faire.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_017",
+      "question": "Quel joueur a égalisé pour l'Italie en finale 2006, avant de provoquer Zidane ?",
+      "answers": [
+        {
+          "text": "Andrea Pirlo",
+          "correct": false
+        },
+        {
+          "text": "Marco Materazzi",
+          "correct": true
+        },
+        {
+          "text": "Luca Toni",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Materazzi avait aussi commis la faute qui a valu le penalty à la France à la 7e minute.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_018",
+      "question": "Quel Français a manqué son tir au but en finale 2006 en frappant la barre ?",
+      "answers": [
+        {
+          "text": "Thierry Henry",
+          "correct": false
+        },
+        {
+          "text": "Sylvain Wiltord",
+          "correct": false
+        },
+        {
+          "text": "David Trezeguet",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Italie a gagné 5-3 aux tirs au but, après 1-1 à l'issue de la prolongation.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_019",
+      "question": "Quel trophée individuel Zidane a-t-il remporté en 2006 malgré son expulsion ?",
+      "answers": [
+        {
+          "text": "Le Ballon d'or du tournoi",
+          "correct": true
+        },
+        {
+          "text": "Le Soulier d'or",
+          "correct": false
+        },
+        {
+          "text": "Le Gant d'or",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il fut élu meilleur joueur de la Coupe du monde 2006 alors qu'il avait repris sa carrière internationale un an plus tôt.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_020",
+      "question": "Quel Français a marqué l'unique but en quarts de finale 2006 contre le Brésil, sur un coup franc de Zidane ?",
+      "answers": [
+        {
+          "text": "Franck Ribéry",
+          "correct": false
+        },
+        {
+          "text": "Thierry Henry",
+          "correct": true
+        },
+        {
+          "text": "Patrick Vieira",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zidane a dominé ce match, considéré comme l'un de ses plus grands, face au Brésil de Ronaldo et Ronaldinho.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_021",
+      "question": "Qui entraînait la France lors de la Coupe du monde 2006 ?",
+      "answers": [
+        {
+          "text": "Roger Lemerre",
+          "correct": false
+        },
+        {
+          "text": "Jacques Santini",
+          "correct": false
+        },
+        {
+          "text": "Raymond Domenech",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Après une qualification laborieuse, les Bleus ont réussi un parcours inattendu jusqu'à la finale à Berlin.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_022",
+      "question": "Dans quelle ville la France a-t-elle perdu en finale 2006 ?",
+      "answers": [
+        {
+          "text": "Berlin",
+          "correct": true
+        },
+        {
+          "text": "Munich",
+          "correct": false
+        },
+        {
+          "text": "Hambourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le stade olympique de Berlin, construit pour les Jeux de 1936, a accueilli la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_023",
+      "question": "Quel score la France a-t-elle remporté contre la Croatie en finale 2018 ?",
+      "answers": [
+        {
+          "text": "2-0",
+          "correct": false
+        },
+        {
+          "text": "4-2",
+          "correct": true
+        },
+        {
+          "text": "3-1",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un but contre son camp de Mandžukić, Griezmann sur penalty, Pogba et Mbappé ont fait la différence à Moscou.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_024",
+      "question": "Dans quelle ville a eu lieu la finale 2018 ?",
+      "answers": [
+        {
+          "text": "Saint-Pétersbourg",
+          "correct": false
+        },
+        {
+          "text": "Kazan",
+          "correct": false
+        },
+        {
+          "text": "Moscou",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le stade Loujniki accueillait la finale le 15 juillet 2018, sous une pluie battante pendant la remise du trophée.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_025",
+      "question": "À quel âge Kylian Mbappé a-t-il marqué en finale 2018, devenant le deuxième adolescent à le faire après Pelé ?",
+      "answers": [
+        {
+          "text": "19 ans",
+          "correct": true
+        },
+        {
+          "text": "18 ans",
+          "correct": false
+        },
+        {
+          "text": "20 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a aussi été élu meilleur jeune du tournoi et a reversé ses primes à une association.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_026",
+      "question": "Quel Français a marqué de la tête l'unique but de la demi-finale contre la Belgique en 2018 ?",
+      "answers": [
+        {
+          "text": "Raphaël Varane",
+          "correct": false
+        },
+        {
+          "text": "Samuel Umtiti",
+          "correct": true
+        },
+        {
+          "text": "Olivier Giroud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sur corner de Griezmann, à Saint-Pétersbourg : la France jouait sa troisième finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_027",
+      "question": "Quel Français a marqué la volée du 4-3 contre l'Argentine en huitièmes de finale 2018 ?",
+      "answers": [
+        {
+          "text": "Paul Pogba",
+          "correct": false
+        },
+        {
+          "text": "Blaise Matuidi",
+          "correct": false
+        },
+        {
+          "text": "Benjamin Pavard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son tir enroulé a été élu but du tournoi, et Mbappé a ensuite inscrit un doublé à Kazan.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_028",
+      "question": "Combien d'étoiles la France arbore-t-elle sur son maillot depuis 2018 ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": true
+        },
+        {
+          "text": "Une",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une étoile pour 1998, la seconde pour le titre de 2018.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_029",
+      "question": "Pour la première fois dans une finale de Coupe du monde, quelle technologie a été utilisée en 2018 ?",
+      "answers": [
+        {
+          "text": "La technologie sur la ligne de but",
+          "correct": false
+        },
+        {
+          "text": "L'arbitrage vidéo (VAR)",
+          "correct": true
+        },
+        {
+          "text": "Le ballon connecté",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La VAR a validé le penalty de Griezmann après une main de Perišić.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_030",
+      "question": "Qui a reçu le Ballon d'or de la Coupe du monde 2018 malgré la défaite de son équipe en finale ?",
+      "answers": [
+        {
+          "text": "Antoine Griezmann",
+          "correct": false
+        },
+        {
+          "text": "Eden Hazard",
+          "correct": false
+        },
+        {
+          "text": "Luka Modrić",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le milieu croate a joué trois prolongations avant la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_031",
+      "question": "Qui est devenu en 2018 le troisième homme à gagner la Coupe du monde comme joueur et comme sélectionneur ?",
+      "answers": [
+        {
+          "text": "Didier Deschamps",
+          "correct": true
+        },
+        {
+          "text": "Aimé Jacquet",
+          "correct": false
+        },
+        {
+          "text": "Zinédine Zidane",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Avant lui, seuls Mário Zagallo et Franz Beckenbauer avaient réalisé ce doublé.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_032",
+      "question": "Contre quelle équipe la France a-t-elle perdu en finale 2022 ?",
+      "answers": [
+        {
+          "text": "Le Maroc",
+          "correct": false
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        },
+        {
+          "text": "La Croatie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "3-3 après 120 minutes, puis 4-2 aux tirs au but à Lusail.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_033",
+      "question": "Combien de buts Kylian Mbappé a-t-il marqués en finale 2022 ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est le deuxième joueur à signer un triplé en finale, après Geoff Hurst en 1966.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_034",
+      "question": "Quel trophée Kylian Mbappé a-t-il remporté en 2022 avec huit buts ?",
+      "answers": [
+        {
+          "text": "Le Soulier d'or",
+          "correct": true
+        },
+        {
+          "text": "Le Ballon d'or",
+          "correct": false
+        },
+        {
+          "text": "Le Gant d'or",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a devancé Lionel Messi, qui en comptait sept.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_035",
+      "question": "Quel gardien a repoussé le face-à-face de Kolo Muani à la 123e minute de la finale 2022 ?",
+      "answers": [
+        {
+          "text": "Hugo Lloris",
+          "correct": false
+        },
+        {
+          "text": "Emiliano Martínez",
+          "correct": true
+        },
+        {
+          "text": "Yassine Bounou",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un arrêt du pied qui a sauvé l'Argentine à quelques secondes des tirs au but.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_036",
+      "question": "Qui a marqué le premier but de la France contre le Maroc en demi-finale 2022 ?",
+      "answers": [
+        {
+          "text": "Randal Kolo Muani",
+          "correct": false
+        },
+        {
+          "text": "Aurélien Tchouaméni",
+          "correct": false
+        },
+        {
+          "text": "Théo Hernandez",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marqué dès la 5e minute, il a ouvert la voie au 2-0 final.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_037",
+      "question": "Quel joueur Olivier Giroud a-t-il dépassé au classement des buteurs de l'équipe de France lors du Mondial 2022 ?",
+      "answers": [
+        {
+          "text": "Thierry Henry",
+          "correct": true
+        },
+        {
+          "text": "Michel Platini",
+          "correct": false
+        },
+        {
+          "text": "Zinédine Zidane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a marqué son 52e but contre la Pologne en huitièmes de finale, un de plus que Henry.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_038",
+      "question": "Quelle équipe la France a-t-elle battue 2-1 en quarts de finale 2022, avec un penalty de Harry Kane envoyé au-dessus ?",
+      "answers": [
+        {
+          "text": "Le Portugal",
+          "correct": false
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": true
+        },
+        {
+          "text": "Les Pays-Bas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tchouaméni et Giroud ont marqué ; Kane avait pourtant égalisé sur penalty avant d'en rater un second.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_039",
+      "question": "Avant la France en 2022, quel champion en titre avait atteint la finale suivante pour la dernière fois ?",
+      "answers": [
+        {
+          "text": "L'Allemagne, en 1994",
+          "correct": false
+        },
+        {
+          "text": "L'Italie, en 2010",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil, en 1998",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Bleus ont été les premiers depuis les Brésiliens, champions en 1994 et finalistes en 1998.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_040",
+      "question": "Quel joueur français a raté son tir au but lors de la finale 2022 en butant sur le gardien argentin ?",
+      "answers": [
+        {
+          "text": "Kingsley Coman",
+          "correct": true
+        },
+        {
+          "text": "Randal Kolo Muani",
+          "correct": false
+        },
+        {
+          "text": "Kylian Mbappé",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Coman et Tchouaméni ont manqué leur cible : la France a perdu 4-2.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_041",
+      "question": "Combien de buts Just Fontaine a-t-il marqués à la Coupe du monde 1958, un record inégalé ?",
+      "answers": [
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": true
+        },
+        {
+          "text": "15",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En seulement six matchs, avec la France, en Suède.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_042",
+      "question": "Dans quelle ville marocaine Just Fontaine est-il né ?",
+      "answers": [
+        {
+          "text": "Casablanca",
+          "correct": false
+        },
+        {
+          "text": "Rabat",
+          "correct": false
+        },
+        {
+          "text": "Marrakech",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a grandi au Maroc avant de signer à Nice en 1953, puis à Reims.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_043",
+      "question": "Quel joueur français a reçu le Ballon d'or en 1958, après la Coupe du monde ?",
+      "answers": [
+        {
+          "text": "Raymond Kopa",
+          "correct": true
+        },
+        {
+          "text": "Just Fontaine",
+          "correct": false
+        },
+        {
+          "text": "Michel Platini",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Joueur du Real Madrid, il fut le premier Français à le remporter.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_044",
+      "question": "Contre quelle équipe la France a-t-elle gagné 6-3 le match pour la troisième place en 1958 ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne de l'Ouest",
+          "correct": true
+        },
+        {
+          "text": "La Suède",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fontaine a marqué quatre buts dans ce match, à Göteborg.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_045",
+      "question": "Qui a battu la France en demi-finale 1958 avec un triplé ?",
+      "answers": [
+        {
+          "text": "Garrincha",
+          "correct": false
+        },
+        {
+          "text": "Vavá",
+          "correct": false
+        },
+        {
+          "text": "Pelé",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pelé n'avait que 17 ans : le Brésil l'a emporté 5-2.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_046",
+      "question": "Quel entraîneur dirigeait la France lors du Mondial 1958 ?",
+      "answers": [
+        {
+          "text": "Albert Batteux",
+          "correct": true
+        },
+        {
+          "text": "Michel Hidalgo",
+          "correct": false
+        },
+        {
+          "text": "Aimé Jacquet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il était aussi l'entraîneur du Stade de Reims de Raymond Kopa.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_047",
+      "question": "Quelle équipe a éliminé la France en demi-finale 1982 aux tirs au but ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne de l'Ouest",
+          "correct": true
+        },
+        {
+          "text": "Le Brésil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Après 3-3, la RFA a gagné 5-4 aux tirs au but à Séville.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_048",
+      "question": "Quel joueur allemand a brutalement percuté le Français Patrick Battiston sans être sanctionné en 1982 ?",
+      "answers": [
+        {
+          "text": "Paul Breitner",
+          "correct": false
+        },
+        {
+          "text": "Karl-Heinz Rummenigge",
+          "correct": false
+        },
+        {
+          "text": "Harald Schumacher",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Battiston a perdu des dents et frôlé la mort : l'arbitre n'a même pas sifflé de faute.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_049",
+      "question": "Quel nom donne-t-on au milieu de terrain de la France des années 1980 avec Platini, Giresse, Tigana et Genghini ?",
+      "answers": [
+        {
+          "text": "Le carré magique",
+          "correct": true
+        },
+        {
+          "text": "La triplette d'or",
+          "correct": false
+        },
+        {
+          "text": "Le quatuor rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette ligne de milieu a marqué le football français.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_050",
+      "question": "Quel Français a été trois fois Ballon d'or consécutivement, de 1983 à 1985 ?",
+      "answers": [
+        {
+          "text": "Raymond Kopa",
+          "correct": false
+        },
+        {
+          "text": "Michel Platini",
+          "correct": true
+        },
+        {
+          "text": "Jean-Pierre Papin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a aussi mené la France à l'Euro 1984, avec neuf buts.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_051",
+      "question": "Comment la France a-t-elle éliminé le Brésil en quarts de finale 1986 ?",
+      "answers": [
+        {
+          "text": "Sur un but en or",
+          "correct": false
+        },
+        {
+          "text": "Par un score de 2-0",
+          "correct": false
+        },
+        {
+          "text": "Aux tirs au but",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "1-1 après 120 minutes, puis 4-3 : Platini a raté son tir, mais Bellone et Fernandez ont convaincu.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_052",
+      "question": "Quel champion en titre la France a-t-elle battu 2-0 en huitièmes de finale 1986, avec des buts de Platini et Stopyra ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce match à Mexico a marqué le début d'un grand parcours français.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_053",
+      "question": "Quel pays a battu la France 2-0 en demi-finale 1986 ?",
+      "answers": [
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne de l'Ouest",
+          "correct": true
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La RFA a ensuite perdu la finale contre Maradona, 3-2.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_054",
+      "question": "En 1982, qui est descendu des tribunes pour réclamer l'annulation d'un but français contre le Koweït ?",
+      "answers": [
+        {
+          "text": "L'entraîneur du Koweït",
+          "correct": false
+        },
+        {
+          "text": "Un joueur remplaçant",
+          "correct": false
+        },
+        {
+          "text": "Un prince koweïtien",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Koweïtiens s'étaient arrêtés, croyant entendre un coup de sifflet ; l'arbitre a annulé le but de Giresse, mais la France a gagné 4-1.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_055",
+      "question": "De quelle nationalité était Jules Rimet, l'homme qui a donné son nom à la première Coupe du monde ?",
+      "answers": [
+        {
+          "text": "Française",
+          "correct": true
+        },
+        {
+          "text": "Belge",
+          "correct": false
+        },
+        {
+          "text": "Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a présidé la FIFA de 1921 à 1954 et lancé l'idée de la compétition.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_056",
+      "question": "Dans quelle ville la FIFA a-t-elle été fondée en 1904 ?",
+      "answers": [
+        {
+          "text": "À Zurich",
+          "correct": false
+        },
+        {
+          "text": "À Paris",
+          "correct": true
+        },
+        {
+          "text": "À Bruxelles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sept associations en étaient membres : la France, la Belgique, le Danemark, les Pays-Bas, l'Espagne, la Suède et la Suisse.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_057",
+      "question": "Quel sculpteur français a créé le trophée Jules Rimet en 1930 ?",
+      "answers": [
+        {
+          "text": "Auguste Rodin",
+          "correct": false
+        },
+        {
+          "text": "Aristide Maillol",
+          "correct": false
+        },
+        {
+          "text": "Abel Lafleur",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le trophée a été rebaptisé \"Jules Rimet\" en 1946, pour les 25 ans de présidence de ce dernier à la FIFA.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_058",
+      "question": "Que représente la statuette du trophée Jules Rimet ?",
+      "answers": [
+        {
+          "text": "Une déesse de la victoire",
+          "correct": true
+        },
+        {
+          "text": "Un footballeur",
+          "correct": false
+        },
+        {
+          "text": "Un globe terrestre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le trophée mesurait 35 cm et était en argent doré.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_059",
+      "question": "Quel pays a conservé définitivement le trophée Jules Rimet en 1970 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Après un troisième titre, le Brésil a gardé le trophée, volé en 1983 et jamais retrouvé.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_060",
+      "question": "Quel chien a retrouvé le trophée Jules Rimet volé à Londres en 1966 ?",
+      "answers": [
+        {
+          "text": "Rex",
+          "correct": false
+        },
+        {
+          "text": "Milou",
+          "correct": false
+        },
+        {
+          "text": "Pickles",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a découvert enveloppé dans un journal, dans un jardin du sud de Londres.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_061",
+      "question": "En quelle année la France a-t-elle organisé la Coupe du monde pour la première fois ?",
+      "answers": [
+        {
+          "text": "1938",
+          "correct": true
+        },
+        {
+          "text": "1954",
+          "correct": false
+        },
+        {
+          "text": "1930",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Stade olympique de Colombes a accueilli la finale entre l'Italie et la Hongrie.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_062",
+      "question": "Quel stade parisien accueillait la finale de la Coupe du monde 1938 ?",
+      "answers": [
+        {
+          "text": "Le Parc des Princes",
+          "correct": false
+        },
+        {
+          "text": "Le stade de Colombes",
+          "correct": true
+        },
+        {
+          "text": "Le stade Roland-Garros",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Italie a battu la Hongrie 4-2 et conservé son titre.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_063",
+      "question": "Qui a marqué le premier but de l'histoire de la Coupe du monde, en 1930 ?",
+      "answers": [
+        {
+          "text": "Just Fontaine",
+          "correct": false
+        },
+        {
+          "text": "Raymond Kopa",
+          "correct": false
+        },
+        {
+          "text": "Lucien Laurent",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a marqué à la 19e minute, lors de la victoire 4-1 de la France contre le Mexique.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_064",
+      "question": "Contre quel pays la France a-t-elle disputé son premier match de Coupe du monde en 1930 ?",
+      "answers": [
+        {
+          "text": "Le Mexique",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Français avaient traversé l'Atlantique en bateau, un voyage de plus de deux semaines.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_065",
+      "question": "Quelle nationalité avait l'arbitre de la finale 1930, John Langenus ?",
+      "answers": [
+        {
+          "text": "Français",
+          "correct": false
+        },
+        {
+          "text": "Belge",
+          "correct": true
+        },
+        {
+          "text": "Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il avait exigé des garanties de sécurité avant d'accepter d'arbitrer la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_066",
+      "question": "Quel dirigeant français a donné son nom au trophée de l'Euro, après avoir imaginé la compétition ?",
+      "answers": [
+        {
+          "text": "Jules Rimet",
+          "correct": false
+        },
+        {
+          "text": "Gabriel Hanot",
+          "correct": false
+        },
+        {
+          "text": "Henri Delaunay",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Secrétaire général de la FFF, il est mort en 1955 avant le premier Euro, en 1960.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_067",
+      "question": "Quelle place la Belgique a-t-elle occupée à la Coupe du monde 2018 ?",
+      "answers": [
+        {
+          "text": "Troisième",
+          "correct": true
+        },
+        {
+          "text": "Deuxième",
+          "correct": false
+        },
+        {
+          "text": "Quatrième",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sa meilleure performance de l'histoire : une victoire 2-0 contre l'Angleterre pour la troisième place.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_068",
+      "question": "Contre quelle équipe la Belgique a-t-elle renversé un score de 0-2 pour gagner 3-2 en huitièmes de finale 2018 ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": false
+        },
+        {
+          "text": "Le Japon",
+          "correct": true
+        },
+        {
+          "text": "La Colombie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chadli a marqué le dernier but à la 94e minute, après une contre-attaque fulgurante.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_069",
+      "question": "Quel sélectionneur espagnol dirigeait la Belgique lors du Mondial 2018 ?",
+      "answers": [
+        {
+          "text": "Marc Wilmots",
+          "correct": false
+        },
+        {
+          "text": "Vicente del Bosque",
+          "correct": false
+        },
+        {
+          "text": "Roberto Martínez",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a succédé à Marc Wilmots en 2016.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_070",
+      "question": "Quelle équipe la Belgique a-t-elle battue en quarts de finale 2018, en gagnant 2-1 ?",
+      "answers": [
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Bruyne a marqué le second but, et Fernandinho a marqué contre son camp.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_071",
+      "question": "Quel joueur belge a reçu le Gant d'or du Mondial 2018 ?",
+      "answers": [
+        {
+          "text": "Kevin De Bruyne",
+          "correct": false
+        },
+        {
+          "text": "Thibaut Courtois",
+          "correct": true
+        },
+        {
+          "text": "Eden Hazard",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a été élu meilleur gardien du tournoi.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_072",
+      "question": "Quel joueur argentin a marqué deux fois contre la Belgique en demi-finale 1986 ?",
+      "answers": [
+        {
+          "text": "Jorge Valdano",
+          "correct": false
+        },
+        {
+          "text": "Jorge Burruchaga",
+          "correct": false
+        },
+        {
+          "text": "Diego Maradona",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'Argentine a gagné 2-0 : c'est la meilleure performance belge avant 2018.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_073",
+      "question": "Quelle place la Belgique a-t-elle occupée au Mondial 1986, sa meilleure performance avant 2018 ?",
+      "answers": [
+        {
+          "text": "Quatrième",
+          "correct": true
+        },
+        {
+          "text": "Troisième",
+          "correct": false
+        },
+        {
+          "text": "Deuxième",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Diables Rouges ont perdu la petite finale contre la France.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_074",
+      "question": "Quel pays a organisé la Coupe du monde 1954 ?",
+      "answers": [
+        {
+          "text": "L'Autriche",
+          "correct": false
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La finale a eu lieu à Berne : l'Allemagne de l'Ouest a battu la Hongrie 3-2, le \"Miracle de Berne\".",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_075",
+      "question": "Quelle équipe la Suisse a-t-elle battue 1-0 lors du match d'ouverture du Mondial 2010 ?",
+      "answers": [
+        {
+          "text": "Le Chili",
+          "correct": false
+        },
+        {
+          "text": "Le Honduras",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gelson Fernandes a marqué ; l'Espagne a pourtant gagné le titre.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_076",
+      "question": "Quelle particularité a marqué le Mondial 2006 de la Suisse, éliminée par l'Ukraine aux tirs au but ?",
+      "answers": [
+        {
+          "text": "Aucun but encaissé",
+          "correct": true
+        },
+        {
+          "text": "Aucun but marqué",
+          "correct": false
+        },
+        {
+          "text": "Aucun carton",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a été éliminée sans avoir encaissé un seul but pendant tout le tournoi.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_077",
+      "question": "Quel joueur suisse a marqué un triplé contre le Honduras en 2014 ?",
+      "answers": [
+        {
+          "text": "Granit Xhaka",
+          "correct": false
+        },
+        {
+          "text": "Xherdan Shaqiri",
+          "correct": true
+        },
+        {
+          "text": "Admir Mehmedi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce triplé a scellé la victoire 3-0 et la qualification pour les huitièmes de finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_078",
+      "question": "Quelle ville suisse abrite le siège de la FIFA ?",
+      "answers": [
+        {
+          "text": "Genève",
+          "correct": false
+        },
+        {
+          "text": "Lausanne",
+          "correct": false
+        },
+        {
+          "text": "Zurich",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La FIFA a quitté Paris pour Zurich en 1932.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_079",
+      "question": "Quelle équipe a battu la Suisse 6-1 en huitièmes de finale 2022, avec un triplé de Gonçalo Ramos ?",
+      "answers": [
+        {
+          "text": "Le Portugal",
+          "correct": true
+        },
+        {
+          "text": "La Serbie",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ramos était titulaire à la place de Cristiano Ronaldo, laissé sur le banc.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_080",
+      "question": "Quel pays a été la première équipe africaine en demi-finale d'une Coupe du monde, en 2022 ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "Le Maroc",
+          "correct": true
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Lions de l'Atlas ont battu l'Espagne et le Portugal avant de tomber contre la France.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_081",
+      "question": "Quel gardien marocain a repoussé deux tirs au but contre l'Espagne en huitièmes de finale 2022 ?",
+      "answers": [
+        {
+          "text": "Munir El Kajoui",
+          "correct": false
+        },
+        {
+          "text": "Nayef Aguerd",
+          "correct": false
+        },
+        {
+          "text": "Yassine Bounou",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Maroc n'avait encaissé qu'un seul but, contre son camp, avant la demi-finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_082",
+      "question": "Quel joueur marocain a marqué de la tête l'unique but contre le Portugal en quarts de finale 2022 ?",
+      "answers": [
+        {
+          "text": "Youssef En-Nesyri",
+          "correct": true
+        },
+        {
+          "text": "Hakim Ziyech",
+          "correct": false
+        },
+        {
+          "text": "Achraf Hakimi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a sauté très haut pour marquer.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_083",
+      "question": "Quel sélectionneur dirigeait le Maroc en 2022 ?",
+      "answers": [
+        {
+          "text": "Hervé Renard",
+          "correct": false
+        },
+        {
+          "text": "Walid Regragui",
+          "correct": true
+        },
+        {
+          "text": "Vahid Halilhodžić",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a pris la tête de l'équipe en août 2022, trois mois avant le tournoi.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_084",
+      "question": "Quel pays a battu le Maroc en demi-finale 2022 ?",
+      "answers": [
+        {
+          "text": "La Croatie",
+          "correct": false
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Maroc a perdu 2-0, puis 2-1 contre la Croatie pour la troisième place.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_085",
+      "question": "Quel pays africain a battu la France en match d'ouverture de la Coupe du monde 2002 ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": true
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": false
+        },
+        {
+          "text": "Le Nigeria",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Papa Bouba Diop a marqué le seul but à Séoul.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_086",
+      "question": "Quelle nationalité avait l'entraîneur du Sénégal en 2002, Bruno Metsu ?",
+      "answers": [
+        {
+          "text": "Belge",
+          "correct": false
+        },
+        {
+          "text": "Française",
+          "correct": true
+        },
+        {
+          "text": "Sénégalaise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a mené les Lions de la Teranga en quarts de finale, avant une défaite face à la Turquie.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_087",
+      "question": "Comment le Sénégal a-t-il été éliminé en quarts de finale 2002 ?",
+      "answers": [
+        {
+          "text": "Aux tirs au but",
+          "correct": false
+        },
+        {
+          "text": "Par un but contre son camp",
+          "correct": false
+        },
+        {
+          "text": "Par un but en or",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le but en or turc, marqué par İlhan Mansız, a mis fin à la belle aventure.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_088",
+      "question": "Que s'est-il passé pour la France, championne du monde en titre, lors de la Coupe du monde 2002 ?",
+      "answers": [
+        {
+          "text": "Éliminée dès le premier tour sans marquer",
+          "correct": true
+        },
+        {
+          "text": "Éliminée en quarts de finale",
+          "correct": false
+        },
+        {
+          "text": "Finaliste battue",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La France n'a marqué aucun but en trois matchs, avec un seul point.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_089",
+      "question": "Quel pays africain a battu l'Argentine, championne du monde, lors du match d'ouverture de 1990 ?",
+      "answers": [
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": true
+        },
+        {
+          "text": "Le Nigeria",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Cameroun a gagné 1-0 malgré deux joueurs expulsés.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_090",
+      "question": "Quel joueur camerounais, 38 ans, a été le héros du Mondial 1990 ?",
+      "answers": [
+        {
+          "text": "Samuel Eto'o",
+          "correct": false
+        },
+        {
+          "text": "François Omam-Biyik",
+          "correct": false
+        },
+        {
+          "text": "Roger Milla",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a marqué quatre buts et dansait autour du poteau de corner.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_091",
+      "question": "Quel record Roger Milla détient-il depuis 1994 ?",
+      "answers": [
+        {
+          "text": "Le plus vieux buteur d'un Mondial",
+          "correct": true
+        },
+        {
+          "text": "Le plus jeune buteur",
+          "correct": false
+        },
+        {
+          "text": "Le plus rapide buteur",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait 42 ans et 39 jours contre la Russie.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_092",
+      "question": "Contre quelle équipe le Cameroun a-t-il perdu en quarts de finale 1990 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": true
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "3-2 après prolongation, à Naples.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_093",
+      "question": "Quel gardien camerounais de 1990 a inspiré le prénom du fils de Gianluigi Buffon ?",
+      "answers": [
+        {
+          "text": "Joseph-Antoine Bell",
+          "correct": false
+        },
+        {
+          "text": "Jacques Songo'o",
+          "correct": false
+        },
+        {
+          "text": "Thomas N'Kono",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Buffon l'a vu jouer enfant et a voulu lui rendre hommage.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_094",
+      "question": "Quel pays africain a battu l'Allemagne de l'Ouest 2-1 en 1982 ?",
+      "answers": [
+        {
+          "text": "L'Algérie",
+          "correct": true
+        },
+        {
+          "text": "Le Maroc",
+          "correct": false
+        },
+        {
+          "text": "Le Cameroun",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Madjer et Belloumi ont marqué ; l'Algérie a pourtant été éliminée à cause du \"match de la honte\" de Gijón.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_095",
+      "question": "Quel match de 1982 a conduit à la \"honte de Gijón\", qui a éliminé l'Algérie ?",
+      "answers": [
+        {
+          "text": "France-Koweït",
+          "correct": false
+        },
+        {
+          "text": "RFA-Autriche",
+          "correct": true
+        },
+        {
+          "text": "Algérie-Chili",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Après la victoire 1-0 de la RFA, les deux équipes étaient qualifiées et les joueurs ont cessé de jouer.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_096",
+      "question": "Quel pays africain est devenu le premier à gagner un match de Coupe du monde, en 1978 ?",
+      "answers": [
+        {
+          "text": "Le Maroc",
+          "correct": false
+        },
+        {
+          "text": "L'Égypte",
+          "correct": false
+        },
+        {
+          "text": "La Tunisie",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle a battu le Mexique 3-1 en Argentine.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_097",
+      "question": "Contre quel pays Emmanuel Sanon a-t-il marqué pour Haïti en 1974, mettant fin à la série d'invincibilité de Dino Zoff ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La Pologne",
+          "correct": false
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zoff n'avait pas encaissé depuis 1 142 minutes ; l'Italie a pourtant gagné 3-1.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_098",
+      "question": "Quel score le Zaïre a-t-il subi contre la Yougoslavie en 1974 ?",
+      "answers": [
+        {
+          "text": "0-5",
+          "correct": false
+        },
+        {
+          "text": "0-9",
+          "correct": true
+        },
+        {
+          "text": "0-3",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le Zaïre a ensuite perdu 3-0 contre le Brésil.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_099",
+      "question": "Quel entraîneur français a mené l'Arabie saoudite à une victoire sur l'Argentine en 2022 ?",
+      "answers": [
+        {
+          "text": "Claude Le Roy",
+          "correct": false
+        },
+        {
+          "text": "Bruno Metsu",
+          "correct": false
+        },
+        {
+          "text": "Hervé Renard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Saoudiens ont gagné 2-1 grâce à deux buts en cinq minutes en deuxième mi-temps.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_100",
+      "question": "Quel entraîneur français dirigeait le Japon lors de la Coupe du monde 2002 ?",
+      "answers": [
+        {
+          "text": "Philippe Troussier",
+          "correct": true
+        },
+        {
+          "text": "Hervé Renard",
+          "correct": false
+        },
+        {
+          "text": "Henri Michel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Japon a atteint les huitièmes de finale à domicile.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_101",
+      "question": "Quels trois pays organisent ensemble la Coupe du monde 2026 ?",
+      "answers": [
+        {
+          "text": "Les États-Unis, le Mexique et le Brésil",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis, le Canada et le Mexique",
+          "correct": true
+        },
+        {
+          "text": "Le Canada, le Mexique et le Costa Rica",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la première Coupe du monde organisée par trois pays.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_102",
+      "question": "Combien d'équipes participent à la Coupe du monde 2026, un record ?",
+      "answers": [
+        {
+          "text": "32",
+          "correct": false
+        },
+        {
+          "text": "40",
+          "correct": false
+        },
+        {
+          "text": "48",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tournoi passe de 32 à 48 équipes, avec douze groupes de quatre et des seizièmes de finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_103",
+      "question": "Quel stade mythique de Mexico accueille le match d'ouverture de la Coupe du monde 2026 ?",
+      "answers": [
+        {
+          "text": "L'Estadio Azteca",
+          "correct": true
+        },
+        {
+          "text": "Le Maracanã",
+          "correct": false
+        },
+        {
+          "text": "Le Rose Bowl",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a déjà accueilli les finales de 1970 et 1986.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_104",
+      "question": "Quelle équipe détient le record de titres de champion du monde ?",
+      "answers": [
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil",
+          "correct": true
+        },
+        {
+          "text": "L'Italie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cinq étoiles pour la Seleção, entre 1958 et 2002.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_105",
+      "question": "Combien de titres mondiaux l'Italie compte-t-elle ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": false
+        },
+        {
+          "text": "Cinq",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "1934, 1938, 1982 et 2006.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_106",
+      "question": "Quel pays a remporté la toute première Coupe du monde, en 1930 ?",
+      "answers": [
+        {
+          "text": "L'Uruguay",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il jouait à domicile, à Montevideo.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_107",
+      "question": "Quel âge avait Pelé quand il a gagné la Coupe du monde 1958 ?",
+      "type": "estimate",
+      "answer": 17,
+      "min": 10,
+      "max": 50,
+      "unit": "ans",
+      "difficulty": "easy",
+      "fun_fact": "17 ans et 249 jours. Il a marqué deux fois en finale contre la Suède et reste le plus jeune champion du monde, dans un tournoi dominé par les 13 buts du Français Just Fontaine.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_108",
+      "question": "Combien d'équipes ont pris part à la toute première Coupe du monde, en Uruguay en 1930 ?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 1,
+      "max": 50,
+      "unit": "équipes",
+      "difficulty": "medium",
+      "fun_fact": "Treize, et aucune n'a dû se qualifier : toutes étaient invitées. Seules quatre venaient d'Europe, dont la France de Lucien Laurent, auteur du premier but de l'histoire.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_109",
+      "question": "Combien de spectateurs ont assisté au match décisif du Maracanã en 1950 ?",
+      "type": "estimate",
+      "answer": 200000,
+      "min": 10000,
+      "max": 300000,
+      "unit": "spectateurs",
+      "difficulty": "medium",
+      "fun_fact": "Environ 200 000, encore aujourd'hui la plus grande foule de l'histoire du football. Le Brésil a perdu 2-1 contre l'Uruguay : le \"Maracanazo\".",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_110",
+      "question": "Combien de buts ont été marqués lors du match le plus prolifique de l'histoire de la Coupe du monde, Autriche-Suisse en 1954 ?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 1,
+      "max": 30,
+      "unit": "buts",
+      "difficulty": "hard",
+      "fun_fact": "7-5 pour l'Autriche, par 40 degrés à Lausanne. Le gardien autrichien a souffert d'une insolation et n'a gardé aucun souvenir du match.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_111",
+      "question": "Au bout de combien de secondes le but le plus rapide de l'histoire de la Coupe du monde a-t-il été marqué ?",
+      "type": "estimate",
+      "answer": 11,
+      "min": 1,
+      "max": 300,
+      "unit": "secondes",
+      "difficulty": "hard",
+      "fun_fact": "Onze secondes, par Hakan Şükür en 2002 lors du match pour la troisième place contre la Corée du Sud. Un record encore inégalé.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_112",
+      "question": "Combien de Coupes du monde Pelé a-t-il gagnées ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a gagné en 1958, en 1962 et en 1970.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_113",
+      "question": "Contre quelle équipe Maradona a-t-il marqué de la main en 1986 avant son second but légendaire ?",
+      "answers": [
+        {
+          "text": "La Belgique",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne de l'Ouest",
+          "correct": false
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier but est devenu \"la main de Dieu\".",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_114",
+      "question": "Quel pays a accueilli la Coupe du monde 2022, la première jouée en hiver ?",
+      "answers": [
+        {
+          "text": "Le Qatar",
+          "correct": true
+        },
+        {
+          "text": "Les Émirats arabes unis",
+          "correct": false
+        },
+        {
+          "text": "L'Arabie saoudite",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tournoi a eu lieu en novembre et décembre à cause de la chaleur.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_115",
+      "question": "Quel score l'Allemagne a-t-elle infligé au Brésil en demi-finale 2014 ?",
+      "answers": [
+        {
+          "text": "5-0",
+          "correct": false
+        },
+        {
+          "text": "7-1",
+          "correct": true
+        },
+        {
+          "text": "4-1",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La plus lourde défaite de l'histoire de la Seleção en Coupe du monde.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_116",
+      "question": "Qui a marqué le but de la victoire de l'Espagne en prolongation de la finale 2010 ?",
+      "answers": [
+        {
+          "text": "Xavi",
+          "correct": false
+        },
+        {
+          "text": "David Villa",
+          "correct": false
+        },
+        {
+          "text": "Andrés Iniesta",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a marqué à la 116e minute et dédié son but à son ami Dani Jarque.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_117",
+      "question": "Qui a marqué l'unique but de la finale 2014 en prolongation ?",
+      "answers": [
+        {
+          "text": "Mario Götze",
+          "correct": true
+        },
+        {
+          "text": "Thomas Müller",
+          "correct": false
+        },
+        {
+          "text": "Miroslav Klose",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Allemagne a battu l'Argentine 1-0 à Rio.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_118",
+      "question": "Quel joueur brésilien a marqué deux buts en finale 2002 contre l'Allemagne ?",
+      "answers": [
+        {
+          "text": "Rivaldo",
+          "correct": false
+        },
+        {
+          "text": "Ronaldo",
+          "correct": true
+        },
+        {
+          "text": "Ronaldinho",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Brésil a gagné 2-0 et décroché sa cinquième étoile.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_119",
+      "question": "Quelle équipe a gagné la Coupe du monde féminine 2019, organisée en France ?",
+      "answers": [
+        {
+          "text": "Les Pays-Bas",
+          "correct": false
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": false
+        },
+        {
+          "text": "Les États-Unis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elles l'ont emporté 2-0 en finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_120",
+      "question": "Dans quelle ville française Zinédine Zidane est-il né ?",
+      "answers": [
+        {
+          "text": "À Marseille",
+          "correct": true
+        },
+        {
+          "text": "À Lyon",
+          "correct": false
+        },
+        {
+          "text": "À Bordeaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fils d'immigrés kabyles, il a grandi dans le quartier de la Castellane.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_121",
+      "question": "Quel joueur des Bleus a reçu le Ballon d'or en 1998 ?",
+      "answers": [
+        {
+          "text": "Didier Deschamps",
+          "correct": false
+        },
+        {
+          "text": "Zinédine Zidane",
+          "correct": true
+        },
+        {
+          "text": "Youri Djorkaeff",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a été sacré quelques mois après la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_122",
+      "question": "Quelle équipe a gagné le Mondial 1966, organisé chez elle ?",
+      "answers": [
+        {
+          "text": "L'Allemagne de l'Ouest",
+          "correct": false
+        },
+        {
+          "text": "Le Portugal",
+          "correct": false
+        },
+        {
+          "text": "L'Angleterre",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un triplé de Geoff Hurst a décidé de la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_123",
+      "question": "Quelle équipe a gagné la Coupe du monde 2006 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "L'Allemagne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a battu la France aux tirs au but à Berlin.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_124",
+      "question": "Quel Français était capitaine des Bleus en 2018 et en 2022 ?",
+      "answers": [
+        {
+          "text": "Antoine Griezmann",
+          "correct": false
+        },
+        {
+          "text": "Hugo Lloris",
+          "correct": true
+        },
+        {
+          "text": "Paul Pogba",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gardien de but, il a soulevé la Coupe en 2018 à Moscou.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_125",
+      "question": "Quel est le surnom de l'équipe nationale du Maroc ?",
+      "answers": [
+        {
+          "text": "Les Aigles de Carthage",
+          "correct": false
+        },
+        {
+          "text": "Les Fennecs",
+          "correct": false
+        },
+        {
+          "text": "Les Lions de l'Atlas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un nom tiré de la montagne qui traverse le pays.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_126",
+      "question": "Quel est le surnom de l'équipe nationale du Sénégal ?",
+      "answers": [
+        {
+          "text": "Les Lions de la Teranga",
+          "correct": true
+        },
+        {
+          "text": "Les Lions indomptables",
+          "correct": false
+        },
+        {
+          "text": "Les Éléphants",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "\"Teranga\" signifie hospitalité en wolof.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_127",
+      "question": "Quel est le surnom de l'équipe nationale du Cameroun ?",
+      "answers": [
+        {
+          "text": "Les Lions de l'Atlas",
+          "correct": false
+        },
+        {
+          "text": "Les Lions indomptables",
+          "correct": true
+        },
+        {
+          "text": "Les Super Eagles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils ont porté ce surnom jusqu'en quarts de finale au Mondial 1990.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_128",
+      "question": "Quel est le surnom de l'équipe nationale de Belgique ?",
+      "answers": [
+        {
+          "text": "Les Lions rouges",
+          "correct": false
+        },
+        {
+          "text": "Les Coqs",
+          "correct": false
+        },
+        {
+          "text": "Les Diables rouges",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom vient des couleurs du maillot.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_129",
+      "question": "Quel est le surnom de l'équipe nationale d'Algérie ?",
+      "answers": [
+        {
+          "text": "Les Fennecs",
+          "correct": true
+        },
+        {
+          "text": "Les Lions de l'Atlas",
+          "correct": false
+        },
+        {
+          "text": "Les Aigles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le fennec est un petit renard du désert.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_130",
+      "question": "Quel est le surnom de l'équipe nationale de Côte d'Ivoire ?",
+      "answers": [
+        {
+          "text": "Les Lions",
+          "correct": false
+        },
+        {
+          "text": "Les Éléphants",
+          "correct": true
+        },
+        {
+          "text": "Les Crocodiles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le pays tire son nom de l'ivoire.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_131",
+      "question": "Quel est le surnom de l'équipe nationale de Tunisie ?",
+      "answers": [
+        {
+          "text": "Les Fennecs",
+          "correct": false
+        },
+        {
+          "text": "Les Lions du désert",
+          "correct": false
+        },
+        {
+          "text": "Les Aigles de Carthage",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carthage est la ville antique proche de Tunis.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_132",
+      "question": "Quel est le surnom de l'équipe nationale de Suisse ?",
+      "answers": [
+        {
+          "text": "La Nati",
+          "correct": true
+        },
+        {
+          "text": "Les Helvètes",
+          "correct": false
+        },
+        {
+          "text": "Les Alpins",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "\"Nati\" est une abréviation de \"nationale\".",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_133",
+      "question": "Combien d'équipes ont participé à la Coupe du monde 1998, la première à ce format ?",
+      "answers": [
+        {
+          "text": "24",
+          "correct": false
+        },
+        {
+          "text": "32",
+          "correct": true
+        },
+        {
+          "text": "16",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tournoi est passé de 24 à 32 équipes cette année-là.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_134",
+      "question": "Quel pays a organisé la Coupe du monde 1982 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": false
+        },
+        {
+          "text": "Le Mexique",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La finale s'est jouée à Madrid.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_135",
+      "question": "Quel pays a organisé la Coupe du monde 1990 ?",
+      "answers": [
+        {
+          "text": "L'Italie",
+          "correct": true
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "L'Espagne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ciao, la mascotte, était un bonhomme aux couleurs italiennes.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_136",
+      "question": "Quel pays a accueilli le premier Mondial sur le continent africain, en 2010 ?",
+      "answers": [
+        {
+          "text": "Le Maroc",
+          "correct": false
+        },
+        {
+          "text": "L'Afrique du Sud",
+          "correct": true
+        },
+        {
+          "text": "L'Égypte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les vuvuzelas ont fait l'actualité du tournoi.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_137",
+      "question": "Quel pays a organisé la Coupe du monde 2018 ?",
+      "answers": [
+        {
+          "text": "La Pologne",
+          "correct": false
+        },
+        {
+          "text": "L'Ukraine",
+          "correct": false
+        },
+        {
+          "text": "La Russie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La finale a eu lieu à Moscou.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_138",
+      "question": "Quelle équipe a gagné la Coupe du monde 2018 ?",
+      "answers": [
+        {
+          "text": "La France",
+          "correct": true
+        },
+        {
+          "text": "La Croatie",
+          "correct": false
+        },
+        {
+          "text": "La Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle remportait sa deuxième étoile, vingt ans après la première.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_139",
+      "question": "Quel animal figure sur le blason de la Fédération française de football ?",
+      "answers": [
+        {
+          "text": "Un lion",
+          "correct": false
+        },
+        {
+          "text": "Un coq",
+          "correct": true
+        },
+        {
+          "text": "Un aigle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le coq gaulois est le symbole du football français depuis le début du XXe siècle.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_140",
+      "question": "Quelle équipe a gagné la Coupe du monde 2022 ?",
+      "answers": [
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "La Croatie",
+          "correct": false
+        },
+        {
+          "text": "L'Argentine",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lionel Messi a enfin soulevé le trophée, aux tirs au but, à Lusail.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_141",
+      "question": "Quelle équipe a remporté la Coupe du monde 2026 ?",
+      "answers": [
+        {
+          "text": "L'Espagne",
+          "correct": true
+        },
+        {
+          "text": "L'Argentine",
+          "correct": false
+        },
+        {
+          "text": "Le Portugal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a battu l'Argentine 1-0 après prolongation, grâce à Ferran Torres.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_142",
+      "question": "Dans quel stade du New Jersey s'est jouée la finale 2026 ?",
+      "answers": [
+        {
+          "text": "Le Rose Bowl",
+          "correct": false
+        },
+        {
+          "text": "Le MetLife Stadium",
+          "correct": true
+        },
+        {
+          "text": "Le SoFi Stadium",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est situé à East Rutherford, près de New York.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_143",
+      "question": "Quelle grande ville francophone du Canada n'accueille aucun match de la Coupe du monde 2026 ?",
+      "answers": [
+        {
+          "text": "Toronto",
+          "correct": false
+        },
+        {
+          "text": "Vancouver",
+          "correct": false
+        },
+        {
+          "text": "Montréal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les deux seules villes canadiennes sont Toronto et Vancouver.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_144",
+      "question": "Quels trois pays organiseront la Coupe du monde 2030 ?",
+      "answers": [
+        {
+          "text": "L'Espagne, le Portugal et le Maroc",
+          "correct": true
+        },
+        {
+          "text": "L'Espagne, le Portugal et la France",
+          "correct": false
+        },
+        {
+          "text": "Le Maroc, l'Algérie et la Tunisie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Trois matchs du centenaire seront joués en Amérique du Sud.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_145",
+      "question": "Que s'est-il passé à Knysna pendant la Coupe du monde 2010 ?",
+      "answers": [
+        {
+          "text": "Les Bleus ont été battus par l'Afrique du Sud",
+          "correct": false
+        },
+        {
+          "text": "Les Bleus ont refusé de s'entraîner",
+          "correct": true
+        },
+        {
+          "text": "Le sélectionneur a démissionné",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'équipe a été éliminée dès le premier tour, sans victoire, après un épisode très médiatisé.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_146",
+      "question": "Quelle action de Thierry Henry a offert la qualification à la France contre l'Irlande, en novembre 2009 ?",
+      "answers": [
+        {
+          "text": "Un but de la tête",
+          "correct": false
+        },
+        {
+          "text": "Un penalty marqué",
+          "correct": false
+        },
+        {
+          "text": "Une main avant la passe décisive",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gallas a marqué juste après, et les Irlandais ont crié au scandale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_147",
+      "question": "Quel pays a privé la France de Mondial 1994 grâce à un but à la dernière minute à Paris ?",
+      "answers": [
+        {
+          "text": "La Bulgarie",
+          "correct": true
+        },
+        {
+          "text": "Israël",
+          "correct": false
+        },
+        {
+          "text": "La Suède",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Emil Kostadinov a marqué à la 90e minute, au Parc des Princes.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_148",
+      "question": "Quel match des Bleus a vu la première décision de la technologie sur la ligne de but en Coupe du monde, en 2014 ?",
+      "answers": [
+        {
+          "text": "France-Suisse",
+          "correct": false
+        },
+        {
+          "text": "France-Honduras",
+          "correct": true
+        },
+        {
+          "text": "France-Équateur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le but a d'abord été attribué à Benzema, puis à Valladares contre son camp.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_149",
+      "question": "Qui a marqué le premier but du Canada en Coupe du monde, en 2022, contre la Croatie ?",
+      "answers": [
+        {
+          "text": "Jonathan David",
+          "correct": false
+        },
+        {
+          "text": "Cyle Larin",
+          "correct": false
+        },
+        {
+          "text": "Alphonso Davies",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a marqué de la tête dès la deuxième minute, mais le Canada a perdu 4-1.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_150",
+      "question": "Dans quelle ville française s'est jouée la finale de la Coupe du monde féminine 2019 ?",
+      "answers": [
+        {
+          "text": "À Lyon",
+          "correct": true
+        },
+        {
+          "text": "À Paris",
+          "correct": false
+        },
+        {
+          "text": "À Marseille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le stade de Décines, domicile de l'OL, a accueilli la finale.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_151",
+      "question": "Contre quelle équipe la France a-t-elle gagné 4-0 le match d'ouverture de la Coupe du monde féminine 2019 ?",
+      "answers": [
+        {
+          "text": "La Norvège",
+          "correct": false
+        },
+        {
+          "text": "La Corée du Sud",
+          "correct": true
+        },
+        {
+          "text": "Le Nigeria",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le match s'est déroulé au Parc des Princes.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_152",
+      "question": "Quelle star ivoirienne a mené les Éléphants à leur première Coupe du monde, en 2006 ?",
+      "answers": [
+        {
+          "text": "Yaya Touré",
+          "correct": false
+        },
+        {
+          "text": "Salomon Kalou",
+          "correct": false
+        },
+        {
+          "text": "Didier Drogba",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Côte d'Ivoire était dans le \"groupe de la mort\" avec l'Argentine et les Pays-Bas.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_153",
+      "question": "Quelle équipe a battu la France 2-1 lors du dernier match de groupe de 2010 ?",
+      "answers": [
+        {
+          "text": "L'Afrique du Sud",
+          "correct": true
+        },
+        {
+          "text": "Le Mexique",
+          "correct": false
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Bleus ont terminé derniers de leur groupe.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_154",
+      "question": "Combien de buts la France a-t-elle marqués contre la Suisse en 2014 ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": false
+        },
+        {
+          "text": "Cinq",
+          "correct": true
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Bleus ont gagné 5-2 en phase de groupes.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_155",
+      "question": "Quel pays sera le premier à avoir accueilli des matchs de trois Coupes du monde masculines, avec 2026 ?",
+      "answers": [
+        {
+          "text": "Les États-Unis",
+          "correct": false
+        },
+        {
+          "text": "Le Brésil",
+          "correct": false
+        },
+        {
+          "text": "Le Mexique",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'a déjà fait en 1970 et en 1986.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_156",
+      "question": "Quel sélectionneur français dirigeait le Maroc lors du Mondial 1998 ?",
+      "answers": [
+        {
+          "text": "Henri Michel",
+          "correct": true
+        },
+        {
+          "text": "Claude Le Roy",
+          "correct": false
+        },
+        {
+          "text": "Philippe Troussier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait aussi dirigé le Cameroun lors du Mondial 1994.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_157",
+      "question": "Quel ancien sélectionneur des Bleus, champion d'Europe 2000, dirigeait la Tunisie lors du Mondial 2006 ?",
+      "answers": [
+        {
+          "text": "Aimé Jacquet",
+          "correct": false
+        },
+        {
+          "text": "Roger Lemerre",
+          "correct": true
+        },
+        {
+          "text": "Gérard Houllier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait succédé à Aimé Jacquet à la tête des Bleus.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_158",
+      "question": "Qui a choisi les joueurs de la Roumanie pour le Mondial 1930 ?",
+      "answers": [
+        {
+          "text": "Le président de la fédération",
+          "correct": false
+        },
+        {
+          "text": "Le sélectionneur national",
+          "correct": false
+        },
+        {
+          "text": "Le roi Carol II",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le roi a convaincu les employeurs de libérer les joueurs.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_159",
+      "question": "En quarts de finale 1938 à Colombes, de quelle couleur l'Italie était-elle habillée contre la France ?",
+      "answers": [
+        {
+          "text": "En noir",
+          "correct": true
+        },
+        {
+          "text": "En blanc",
+          "correct": false
+        },
+        {
+          "text": "En rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Italiens ont gagné 3-1 et conservé leur titre.",
+      "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_160",
+      "question": "Dans quelle ville s'est jouée la demi-finale France-RFA de 1982 ?",
+      "answers": [
+        {
+          "text": "Madrid",
+          "correct": false
+        },
+        {
+          "text": "Séville",
+          "correct": true
+        },
+        {
+          "text": "Barcelone",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Après le 3-3, les Allemands ont gagné aux tirs au but.",
+      "category": "Coupe du Monde"
+    }
+  ]
+}
