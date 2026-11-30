@@ -46,7 +46,7 @@ _NEEDS_NODE = pytest.mark.skipif(
 
 # The shipped estimate-only packs, one per language. Named here so this file
 # fails loudly if one is ever renamed rather than quietly testing nothing.
-_ESTIMATE_ONLY = {"schaetzfragen-de", "estimation-en", "estimacion-es"}
+_ESTIMATE_ONLY = {"schaetzfragen-de", "estimation-en", "estimacion-es", "estimation-fr"}
 
 # Two English packs plus the estimate-only one: enough that "Mixed" is not
 # degenerate and that adding a pack to the selection is a real change.

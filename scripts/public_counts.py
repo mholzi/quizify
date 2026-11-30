@@ -71,7 +71,7 @@ THEMES: list[tuple[str, tuple[str, ...]]] = [
     ("Bilderrätsel / Picture Round",
      ("bilderraetsel-de", "picture-round-en", "imagenes-es")),
     ("Schätzfragen / Estimation",
-     ("schaetzfragen-de", "estimation-en", "estimacion-es")),
+     ("schaetzfragen-de", "estimation-en", "estimacion-es", "estimation-fr")),
     ("Weihnachten / Christmas",
      ("weihnachten-de", "christmas-en", "navidad-es", "noel-fr")),
     ("Halloween", ("halloween-de", "halloween-en", "halloween-es")),

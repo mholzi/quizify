@@ -81,6 +81,7 @@ class TestLoadCategory:
         estimate_packs = {
             "schaetzfragen-de", "estimation-en",       # estimate (#275)
             "estimacion-es",                           # estimate (es)
+            "estimation-fr",                           # estimate (fr)
             "bilderraetsel-de", "picture-round-en",    # picture round (#537)
             "imagenes-es",                             # picture round (es)
         }
