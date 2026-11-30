@@ -304,10 +304,6 @@ class LightningRound:
         """
         return self._entrant_names.get(entrant, entrant)
 
-    def display_name_for_player(self, name: str) -> str:
-        """The name this player scores under: their team's, or their own."""
-        return self.display_name(self.entrant_for(name))
-
     def score_for(self, name: str) -> int:
         """This player's standing — their team's, in team mode."""
         return self.scores.get(self.entrant_for(name), 0)

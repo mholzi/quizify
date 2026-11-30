@@ -3408,7 +3408,7 @@
     }
 
     // Minimum players required before "ready" — keep in sync with
-    // const.MIN_PLAYERS on the server (currently 1: solo play allowed).
+    // the server (there is no server-side minimum: solo play allowed).
     // Used to flip the marquee text between "Waiting…" and "About to
     // start…" and to gate the Start Game button.
     var LOBBY_MIN_PLAYERS = 1;

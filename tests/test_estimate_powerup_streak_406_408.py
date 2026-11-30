@@ -89,7 +89,7 @@ class TestEstimatePowerupGate:
         result = est_state.use_powerup("Anna", target_id="Tom")
         assert result == ERR_INVALID_ACTION
         # The once-per-game power-up survives for a later MC round.
-        assert est_state._powerup_manager.has_powerup("Anna")
+        assert est_state._powerup_manager.get_powerup("Anna") is not None
         assert est_state._powerup_manager.get_powerup("Anna") == powerup
 
     def test_freeze_still_works_on_estimate(
@@ -99,7 +99,7 @@ class TestEstimatePowerupGate:
         result = est_state.use_powerup("Anna", target_id="Tom")
         assert isinstance(result, PowerUpEffect)
         assert result.type == PowerUpType.FREEZE
-        assert not est_state._powerup_manager.has_powerup("Anna")  # consumed
+        assert est_state._powerup_manager.get_powerup("Anna") is None  # consumed
 
     def test_time_boost_still_works_on_estimate(
         self, est_state: QuizifyGameState
@@ -108,7 +108,7 @@ class TestEstimatePowerupGate:
         result = est_state.use_powerup("Anna", target_id=None)
         assert isinstance(result, PowerUpEffect)
         assert result.type == PowerUpType.TIME_BOOST
-        assert not est_state._powerup_manager.has_powerup("Anna")  # consumed
+        assert est_state._powerup_manager.get_powerup("Anna") is None  # consumed
 
     def test_estimate_round_only_grants_timer_powerups(
         self, tmp_path: Path

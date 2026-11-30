@@ -5,9 +5,8 @@ DOMAIN = "quizify"
 # Game configuration
 MAX_PLAYERS = 20
 # Solo play is allowed: a single player can run a full game (great for practice
-# / a quick round on the couch with one phone). Comparative end-of-game awards
-# still gate on MIN_PLAYERS_FOR_AWARDS — see game/highlights.py.
-MIN_PLAYERS = 1
+# / a quick round on the couch with one phone), so there is no minimum player
+# count. Comparative end-of-game awards gate on MIN_PLAYERS_FOR_AWARDS below.
 # Comparative end-of-game awards ("Comeback King", "Fastest Finger", …) only
 # make sense with at least two players to compare. Solo games skip these and
 # just show the personal stats card.

@@ -83,10 +83,6 @@ class PowerUpManager:
         self._granted_this_game.add(player_id)
         return powerup
 
-    def has_powerup(self, player_id: str) -> bool:
-        """Check if a player currently holds a power-up."""
-        return player_id in self._inventory
-
     def get_powerup(self, player_id: str) -> PowerUpType | None:
         """Get the power-up a player holds, or None."""
         return self._inventory.get(player_id)

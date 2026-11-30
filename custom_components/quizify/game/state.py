@@ -478,6 +478,7 @@ class QuizifyGameState:
         return True
 
     def get_team_of(self, player_name: str) -> dict | None:
+        """The team dict this player is in, or None. Test seam for team-flow tests."""
         team = self._team_registry.get_by_member(player_name)
         return team.to_dict() if team else None
 
@@ -1700,23 +1701,6 @@ class QuizifyGameState:
         """Delegate: see :meth:`EstimateController.evaluate_round`."""
         return self._estimate_controller.evaluate_round(question)
 
-    @staticmethod
-    def _format_estimate_value(question: Question, value: float) -> str:
-        """Delegate: see :meth:`EstimateController.format_value`."""
-        return EstimateController.format_value(question, value)
-
-    def _build_estimate_reveal(
-        self,
-        question: Question,
-        answer_val: float,
-        scores: dict[str, dict],
-        carriers: dict[str, str] | None = None,
-    ) -> dict[str, Any]:
-        """Delegate: see :meth:`EstimateController.build_reveal`."""
-        return self._estimate_controller.build_reveal(
-            question, answer_val, scores, carriers
-        )
-
     # ------------------------------------------------------------------
     # Pause / resume
     # ------------------------------------------------------------------
@@ -2459,11 +2443,6 @@ class QuizifyGameState:
     # ------------------------------------------------------------------
     # Auto-advance after the reveal (#1249)
     # ------------------------------------------------------------------
-
-    @property
-    def auto_advance_seconds(self) -> int:
-        """The pause after each reveal, in seconds; 0 means Off (#1249)."""
-        return self._auto_advance_seconds
 
     def arm_auto_advance(self) -> int:
         """Start the pause for the reveal on screen now (#1249).

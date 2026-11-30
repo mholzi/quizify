@@ -1953,11 +1953,6 @@
         return true;
     }
 
-    function isConfirmSheetOpen() {
-        var modal = document.getElementById('guest-reset-modal');
-        return !!(modal && !modal.classList.contains('hidden'));
-    }
-
     function closeGuestResetModal() {
         var modal = document.getElementById('guest-reset-modal');
         if (modal) modal.classList.add('hidden');

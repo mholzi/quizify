@@ -94,11 +94,6 @@ class GroupCalibrator:
         """The difficulty the *next* round should use, given history so far."""
         return self._target
 
-    @property
-    def observed_rounds(self) -> int:
-        """Number of rounds with signal observed so far."""
-        return self._observed
-
     def average_rate(self) -> float | None:
         """Mean correct-rate over the recent window, or None if no signal."""
         if not self._rates:

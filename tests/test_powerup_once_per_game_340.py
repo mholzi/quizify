@@ -64,7 +64,7 @@ class TestPowerUpManagerGrantedSet:
         mgr = PowerUpManager()
         mgr.assign_random_powerup("Alice")
         mgr.use_powerup("Alice", target_id=None)
-        assert not mgr.has_powerup("Alice")  # consumed
+        assert mgr.get_powerup("Alice") is None  # consumed
         assert mgr.was_granted_this_game("Alice")  # still counted
 
 
