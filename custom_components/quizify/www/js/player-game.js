@@ -1066,10 +1066,12 @@
             submitBtn.onclick = function () {
                 if (_wagerState.submitted) return;
                 var pct = parseInt(slider.value, 10);
-                _lockWagerUi(pct, true);
-                // Send via the player-core send() function.
+                // Send via the player-core send() function. It returns false
+                // when the socket is down (and toasts): nothing reached the
+                // server, so the panel stays open instead of locking (#1314).
                 var send = window.QuizifyPlayer && window.QuizifyPlayer.send;
-                if (send) send('submit_wager', { wager: pct });
+                if (send && send('submit_wager', { wager: pct }) === false) return;
+                _lockWagerUi(pct, true);
             };
         }
     }
@@ -1101,10 +1103,15 @@
         // the shared lock on every member's phone at once.
         var teamMod = window.QuizifyPlayerTeam;
         if (teamMod && teamMod.isTeamMode()) {
+            if (sendFn('submit_answer', { answer_index: selectedIndex }) === false) return;
             lastSubmittedIndex = selectedIndex;
-            sendFn('submit_answer', { answer_index: selectedIndex });
             return;
         }
+
+        // #1314: sendFn returns false when the socket is down (it already
+        // toasts). Nothing was delivered, so lock nothing and let the player
+        // tap again once the connection is back.
+        if (sendFn('submit_answer', { answer_index: selectedIndex }) === false) return;
 
         hasSubmitted = true;
         lastSubmittedIndex = selectedIndex;
@@ -1123,8 +1130,6 @@
         var confirmation = document.getElementById('submitted-confirmation');
         if (confirmation) confirmation.classList.remove('hidden');
         _applyLockIn(selectedIndex);
-
-        sendFn('submit_answer', { answer_index: selectedIndex });
     }
 
     /**
