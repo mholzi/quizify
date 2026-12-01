@@ -143,15 +143,16 @@ class TestLobbyCrownInherit389:
     async def test_legit_admin_selfjoin_redirect_keeps_crown(
         self, tmp_path: Path
     ) -> None:
-        # Belt-and-suspenders: the admin-as-player redirect that DOES send
-        # ``is_admin: true`` under the same name still keeps the crown via the
-        # #358 path — the #389 strip must not fire for it.
+        # Belt-and-suspenders: the admin-as-player redirect sends
+        # ``is_admin: true`` under the same name AND the admin token it holds
+        # (player-core.js, admin.js). It keeps the crown. Since #1312 the
+        # token is what keeps it: the claim alone no longer does.
         game = _make_game(tmp_path)
-        h, _tok = await _handler_with_token(game)
+        h, token = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
         await h._handle_join(
-            _ws(), {"name": "Host", "is_admin": True}, game
+            _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
 
         assert game.get_player("Host").is_admin is True

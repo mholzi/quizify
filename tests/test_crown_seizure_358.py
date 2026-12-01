@@ -8,8 +8,10 @@ demoted the stale admin and crowned the claimer — so any LAN client sending
 
 The crown *transfer* from a stale admin to a different name now requires a
 valid admin session token in the join, and fails SOFT (no error, no crown)
-without one. First claims (no admin yet) and same-name reclaims stay
-token-free (the documented Beatify trust trade-off).
+without one. First claims (no admin yet) stay token-free (the documented
+Beatify trust trade-off). Same-name reclaims of the stale admin's slot used to
+be token-free too; since #1312 they need the token as well, because the LOBBY
+name-rejoin hands that slot to anyone who types the host's name.
 """
 
 from __future__ import annotations
@@ -124,15 +126,65 @@ class TestCrownSeizure358:
         assert game.get_player("Host").is_admin is True
 
     @pytest.mark.asyncio
-    async def test_same_name_reclaim_needs_no_token(self, tmp_path: Path) -> None:
+    async def test_same_name_reclaim_with_token_keeps_crown(
+        self, tmp_path: Path
+    ) -> None:
         # The admin's /admin -> /player redirect re-joining under the SAME name
-        # is idempotent and stays token-free.
+        # carries the admin token (player-core.js) and keeps the crown.
+        game = _make_game(tmp_path)
+        h, token = await _handler_with_token(game)
+        _seat_stale_admin(game, "Host")
+
+        await h._handle_join(
+            _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
+        )
+        assert game.get_player("Host").is_admin is True
+
+    @pytest.mark.asyncio
+    async def test_same_name_claim_without_token_cannot_seize(
+        self, tmp_path: Path
+    ) -> None:
+        # #1312: a guest types the stale host's name AND adds
+        # ``is_admin: true``. The LOBBY name-rejoin hands them the slot; the
+        # claim must not hand them the crown without the admin token.
         game = _make_game(tmp_path)
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
         await h._handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
-        assert game.get_player("Host").is_admin is True
+
+        host = game.get_player("Host")
+        assert host.connected is True, "the slot was not reclaimed"
+        assert host.is_admin is False
+        assert game.get_admin() is None
+
+    @pytest.mark.asyncio
+    async def test_same_name_claim_with_bogus_token_cannot_seize(
+        self, tmp_path: Path
+    ) -> None:
+        # #1312: a wrong token is no proof either (and the stub is the real
+        # ConnectionManager, which refuses it).
+        game = _make_game(tmp_path)
+        h, _tok = await _handler_with_token(game)
+        _seat_stale_admin(game, "Host")
+
+        await h._handle_join(
+            _ws(), {"name": "Host", "is_admin": True, "admin_token": "bogus"}, game
+        )
+        assert game.get_player("Host").is_admin is False
+
+    @pytest.mark.asyncio
+    async def test_same_name_claim_case_variant_cannot_seize(
+        self, tmp_path: Path
+    ) -> None:
+        # #1312 + #995: the case-folded reclaim (``HOST`` -> ``Host``) is the
+        # same slot and the same gate.
+        game = _make_game(tmp_path)
+        h, _tok = await _handler_with_token(game)
+        _seat_stale_admin(game, "Host")
+
+        await h._handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
+        assert game.get_player("Host").is_admin is False
 
     @pytest.mark.asyncio
     async def test_connected_admin_still_blocks_claim(

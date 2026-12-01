@@ -42,8 +42,9 @@ def resolve_admin_claim(
     * no claim, but the slot carries an inherited crown — strip it
       unless the join proves ownership (#389);
     * a *connected* admin under another name — refuse the claim (#208);
-    * first claim (no admin at all) or a same-name reclaim — granted,
-      token-free;
+    * first claim (no admin at all) — granted, token-free;
+    * a same-name reclaim of the stale admin's own slot — the crown stays
+      only against a valid admin token, as in the no-claim case (#1312);
     * a *stale* admin under a DIFFERENT name — transfer the crown only
       against a valid admin token (#358).
 
@@ -76,10 +77,21 @@ def resolve_admin_claim(
         return
 
     stale_admin = game_state.get_admin()
-    if stale_admin is None or _is_same_slot(stale_admin, name):
-        # First claim (no admin at all) or a same-name reclaim: both stay
-        # token-free (the documented Beatify trust trade-off).
+    if stale_admin is None:
+        # First claim (no admin at all) stays token-free (the documented
+        # Beatify trust trade-off).
         player_obj.is_admin = True
+        return
+
+    if _is_same_slot(stale_admin, name):
+        # #1312: a same-name reclaim of the disconnected admin's slot is a
+        # crown hand-over in all but name. The registry gave the slot back
+        # by name alone (LOBBY name-rejoin or a reaped ghost), so nothing so
+        # far tells the host from a guest who read the host's name off the
+        # roster. Adding ``is_admin: true`` to the join must not skip the
+        # #389 vetting: keep the crown only against a valid admin token.
+        # The host's own tabs attach that token (player-core.js, admin.js).
+        _vet_inherited_crown(handler, player_obj, name, data)
         return
 
     _transfer_crown_from_stale_admin(handler, stale_admin, player_obj, name, data)
@@ -129,8 +141,8 @@ def _vet_inherited_crown(
     if _has_valid_admin_token(handler, data):
         return
     _LOGGER.warning(
-        "Inherited admin crown stripped for %s: LOBBY "
-        "name-rejoin without a valid admin token (#389)",
+        "Inherited admin crown stripped for %s: "
+        "name-rejoin without a valid admin token (#389, #1312)",
         name,
     )
     player_obj.is_admin = False
