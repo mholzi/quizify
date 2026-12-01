@@ -2818,8 +2818,8 @@
         }
 
         if (_answeredIndex !== -1) return;
+        if (_send('lightning_answer', { answer_index: shuffledIndex, index: _questionIndex }) === false) return;
         _answeredIndex = shuffledIndex;
-        _send('lightning_answer', { answer_index: shuffledIndex, index: _questionIndex });
 
         var btns = document.querySelectorAll('[data-lightning-answer]');
         for (var i = 0; i < btns.length; i++) {
@@ -2993,7 +2993,7 @@
 
     function send(type, payload) {
         var fn = window.QuizifyPlayer && window.QuizifyPlayer.send;
-        if (fn) fn(type, payload);
+        return fn ? fn(type, payload) : undefined;
     }
 
     function el(id) {
@@ -3129,11 +3129,11 @@
         var slider = el('hotseat-slider');
         if (!slider) return;
         var pct = parseInt(slider.value, 10);
+        if (send('hot_seat_bid', { bid: pct }) === false) return;
         _state.bidPlaced = true;
         slider.disabled = true;
         var btn = el('hotseat-bid-btn');
         if (btn) btn.disabled = true;
-        send('hot_seat_bid', { bid: pct });
 
         var hint = el('hotseat-hint');
         if (hint) {
@@ -3253,6 +3253,7 @@
 
     function handleSeatAnswerClick(index) {
         if (!_state.seatAnswering) return false;
+        if (send('hot_seat_answer', { answer: index }) === false) return true;
         var host = el('answer-buttons');
         if (host) {
             var buttons = host.querySelectorAll('.answer-btn');
@@ -3262,7 +3263,6 @@
             }
         }
         _state.seatAnswering = false;
-        send('hot_seat_answer', { answer: index });
         return true;
     }
 
@@ -3326,7 +3326,7 @@
         var slider = el('hotseat-bet-slider');
         var pct = slider ? parseInt(slider.value, 10) : 0;
         var side = _state.betSide;
-        send('hot_seat_bet', { side: side, bet: pct });
+        if (send('hot_seat_bet', { side: side, bet: pct }) === false) return;
         lockBetUi({ pct: pct, side: side });
     }
 
@@ -4289,9 +4289,9 @@
             submitBtn.onclick = function () {
                 if (_wagerState.submitted) return;
                 var pct = parseInt(slider.value, 10);
-                _lockWagerUi(pct, true);
                 var send = window.QuizifyPlayer && window.QuizifyPlayer.send;
-                if (send) send('submit_wager', { wager: pct });
+                if (send && send('submit_wager', { wager: pct }) === false) return;
+                _lockWagerUi(pct, true);
             };
         }
     }
@@ -4305,10 +4305,12 @@
 
         var teamMod = window.QuizifyPlayerTeam;
         if (teamMod && teamMod.isTeamMode()) {
+            if (sendFn('submit_answer', { answer_index: selectedIndex }) === false) return;
             lastSubmittedIndex = selectedIndex;
-            sendFn('submit_answer', { answer_index: selectedIndex });
             return;
         }
+
+        if (sendFn('submit_answer', { answer_index: selectedIndex }) === false) return;
 
         hasSubmitted = true;
         lastSubmittedIndex = selectedIndex;
@@ -4327,8 +4329,6 @@
         var confirmation = document.getElementById('submitted-confirmation');
         if (confirmation) confirmation.classList.remove('hidden');
         _applyLockIn(selectedIndex);
-
-        sendFn('submit_answer', { answer_index: selectedIndex });
     }
 
     function getLastSubmittedIndex() {
