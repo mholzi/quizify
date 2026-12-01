@@ -679,6 +679,32 @@ class QuizifyGameState:
         if self.phase != GamePhase.LOBBY:
             raise ValueError(ERR_GAME_ALREADY_STARTED)
 
+        # Build the pool and check it BEFORE touching any state (#1313): a
+        # failed start (empty pack) must leave game_id, settings and
+        # last_settings as they were, so rematch replays the last working game.
+        queue_difficulty = (
+            None
+            if (difficulty or DIFFICULTY_DEFAULT) == DIFFICULTY_AUTO
+            else difficulty
+        )
+        # Load questions. The bank is preloaded off the event loop at
+        # async_setup_entry (#258), so this is a guaranteed cache hit (guarded
+        # by _loaded) rather than a synchronous ~2 MB disk read on the loop.
+        self._question_bank.load_all_categories()
+        self._question_bank.reset(
+            category=category,
+            categories=categories,
+            difficulty=queue_difficulty,
+            language=language or "de",
+        )
+
+        # Verify questions are available. Raise with the dedicated
+        # ERR_NO_QUESTIONS_REMAINING code (#308) so the handler can surface the
+        # right error — an empty pack is NOT "game already started". The human
+        # message stays as the exception detail for logs.
+        if not self._question_bank._queue:
+            raise ValueError(ERR_NO_QUESTIONS_REMAINING)
+
         self.game_id = secrets.token_urlsafe(8)
         self.category = category
         self.categories = categories or []
@@ -708,7 +734,7 @@ class QuizifyGameState:
         self._auto_advance_seconds = auto_advance
         self.clear_auto_advance()
 
-        queue_difficulty = self._configure_difficulty_calibrator(difficulty)
+        self._configure_difficulty_calibrator(difficulty)
 
         # Persist for "Play again — same settings" (one-tap rematch).
         # Snapshot here so a later reset_to_lobby keeps these and
@@ -725,24 +751,6 @@ class QuizifyGameState:
             wager_enabled=wager_enabled,
             auto_advance=auto_advance,
         )
-
-        # Load questions. The bank is preloaded off the event loop at
-        # async_setup_entry (#258), so this is a guaranteed cache hit (guarded
-        # by _loaded) rather than a synchronous ~2 MB disk read on the loop.
-        self._question_bank.load_all_categories()
-        self._question_bank.reset(
-            category=category,
-            categories=categories,
-            difficulty=queue_difficulty,
-            language=self.language,
-        )
-
-        # Verify questions are available. Raise with the dedicated
-        # ERR_NO_QUESTIONS_REMAINING code (#308) so the handler can surface the
-        # right error — an empty pack is NOT "game already started". The human
-        # message stays as the exception detail for logs.
-        if not self._question_bank._queue:
-            raise ValueError(ERR_NO_QUESTIONS_REMAINING)
 
         self._reset_roster_for_new_game()
 
