@@ -1083,6 +1083,7 @@
             'Question ' + round + ' / ' + totalRounds)
             .replace('{current}', round).replace('{total}', totalRounds);
         els.questionCategory.textContent = rs.category || '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         els.questionText.textContent = rs.question_text || '';
     }
 
@@ -1251,6 +1252,7 @@
             ? window.QuizifyI18n.t('dashboard.questionCounter', { current: msg.round_num, total: msg.total_rounds })
             : 'Question ' + msg.round_num + ' / ' + msg.total_rounds;
         els.questionCategory.textContent = msg.category || '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         var title = window.QuizifyI18n
             ? window.QuizifyI18n.t('wager.hostWindowTitle') : 'Placing bets';
         var progress = window.QuizifyI18n
@@ -1312,6 +1314,7 @@
         currentPhase = 'HOT_SEAT_AUCTION';
         hotSeatFrame(msg.round_num, msg.total_rounds);
         els.questionCategory.textContent = '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         els.questionText.textContent = hotSeatT(
             'hotSeat.auctionTitle', null, 'The chair goes to the highest bid'
         );
@@ -1336,6 +1339,7 @@
     function handleHotSeatAwarded(msg) {
         hotSeatFrame();
         els.questionCategory.textContent = '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         // #804/#787: who pays for the chair, not who sits in it — read once,
         // in render-shared.js, for all three screens.
         els.questionText.textContent =
@@ -1359,6 +1363,14 @@
             // #1169: the chair's question enters at half length.
             fast: true
         });
+        // #1315: the room must see whose turn it is. Name via textContent;
+        // the modifier only lives while the chair's question runs.
+        if (msg.winner) {
+            els.questionCategory.textContent = hotSeatT(
+                'hotSeat.tvSeatLine', { name: msg.winner }, 'Hot seat \u00b7 ' + msg.winner
+            );
+            els.questionCategory.classList.add('dashboard-category--hot-seat');
+        }
     }
 
     function handleHotSeatResult(msg) {
@@ -1369,6 +1381,7 @@
         // which is the only thing everyone was watching for.
         hotSeatFrame(msg.round_num, msg.total_rounds);
         els.questionCategory.textContent = '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         // The tri-state read of ``answered`` and the #804 delta lookup are
         // the shared renderer's since #787 — all three screens have to tell
         // the room the same story, and the host page had already drifted.
@@ -1401,6 +1414,7 @@
     function handleHotSeatNoBids() {
         hotSeatFrame();
         els.questionCategory.textContent = '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         els.questionText.textContent = hotSeatT(
             'hotSeat.noBids', null, 'Nobody bid — carrying on as usual.'
         );
@@ -1423,7 +1437,8 @@
                 round_num: round,
                 total_rounds: total,
                 category: hs.question.category,
-                image_url: hs.question.image_url
+                image_url: hs.question.image_url,
+                winner: hs.winner
             });
             return;
         }
@@ -1494,6 +1509,7 @@
             ? window.QuizifyI18n.t('dashboard.questionCounter', { current: msg.round_num, total: msg.total_rounds })
             : 'Question ' + msg.round_num + ' / ' + msg.total_rounds;
         els.questionCategory.textContent = msg.category || '';
+        els.questionCategory.classList.remove('dashboard-category--hot-seat');
         els.questionText.textContent = msg.question_text;
         renderQuestionImage(msg.image_url, msg.reveal_style);
 
