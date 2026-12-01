@@ -749,6 +749,7 @@
     "copyFailed": "No se pudo copiar — selecciona la tarjeta y cópiala a mano"
   },
   "hotSeat": {
+    "tvSeatLine": "Silla caliente · {name}",
     "auctionTitle": "La silla se subasta",
     "auctionHint": "Puja parte de tus puntos. Quien más puje juega solo.",
     "sliderAria": "Puja en porcentaje",

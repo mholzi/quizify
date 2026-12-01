@@ -3710,6 +3710,11 @@ body.dashboard-body {
     align-self: flex-start;
 }
 
+.dashboard-category--hot-seat {
+    color: var(--coral-ink);
+    border-bottom-color: var(--coral-ink);
+}
+
 .dashboard-question {
     font-family: 'DM Sans', sans-serif;
     font-size: var(--tv-fs-11);

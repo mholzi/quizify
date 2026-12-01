@@ -663,6 +663,12 @@ body.dashboard-body {
     align-self: flex-start;
 }
 
+/* #1315: the Hot Seat question names the seat holder in this slot. */
+.dashboard-category--hot-seat {
+    color: var(--coral-ink);
+    border-bottom-color: var(--coral-ink);
+}
+
 .dashboard-question {
     font-family: 'DM Sans', sans-serif;
     font-size: var(--tv-fs-11);

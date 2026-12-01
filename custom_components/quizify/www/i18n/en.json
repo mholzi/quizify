@@ -749,6 +749,7 @@
     "copyFailed": "Could not copy — select the card and copy it by hand"
   },
   "hotSeat": {
+    "tvSeatLine": "Hot seat · {name}",
     "auctionTitle": "The chair goes to the highest bid",
     "auctionHint": "Bid part of your points. The highest bid plays alone.",
     "sliderAria": "Bid in percent",

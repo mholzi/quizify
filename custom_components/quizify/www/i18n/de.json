@@ -749,6 +749,7 @@
     "copyFailed": "Kopieren ging nicht — markier die Karte und kopier sie von Hand"
   },
   "hotSeat": {
+    "tvSeatLine": "Heißer Stuhl · {name}",
     "auctionTitle": "Der Stuhl wird versteigert",
     "auctionHint": "Biete einen Teil deiner Punkte. Wer am meisten bietet, spielt allein.",
     "sliderAria": "Gebot in Prozent",

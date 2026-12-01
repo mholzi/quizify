@@ -749,6 +749,7 @@
     "copyFailed": "Copie impossible — sélectionne la carte et copie-la à la main"
   },
   "hotSeat": {
+    "tvSeatLine": "Fauteuil chaud · {name}",
     "auctionTitle": "Le fauteuil va à la plus haute enchère",
     "auctionHint": "Mise une partie de tes points. La plus haute enchère joue seule.",
     "sliderAria": "Enchère en pourcentage",
