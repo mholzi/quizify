@@ -20,6 +20,7 @@ from typing import TYPE_CHECKING, Any
 
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
+from homeassistant.helpers.service import async_register_admin_service
 
 from .const import DOMAIN
 
@@ -211,7 +212,11 @@ def async_register_services(hass: HomeAssistant) -> None:
             len(categories),
         )
 
-    hass.services.async_register(DOMAIN, "reset_admin_session", reset_admin_session)
+    # Admin-only (#1311): wiping the token re-opens the #168 bootstrap, so a
+    # non-admin HA user (kid account, shared wall tablet) must get Unauthorized.
+    async_register_admin_service(
+        hass, DOMAIN, "reset_admin_session", reset_admin_session
+    )
     hass.services.async_register(
         DOMAIN, "start_game", start_game_service, schema=START_GAME_SCHEMA
     )

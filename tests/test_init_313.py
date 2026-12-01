@@ -154,6 +154,40 @@ async def test_reset_admin_session_service_clears_token(
     assert ws_handler.conn.validate_admin_token(token) is False
 
 
+async def test_reset_admin_session_refuses_non_admin_user(
+    http_hass: HomeAssistant, hass_read_only_user, hass_admin_user
+) -> None:
+    """#1311: a non-admin HA user calling reset_admin_session gets
+    Unauthorized and the admin token survives; an admin user may reset it."""
+    from homeassistant.core import Context  # noqa: PLC0415
+    from homeassistant.exceptions import Unauthorized  # noqa: PLC0415
+
+    hass = http_hass
+    await _setup(hass)
+
+    ws_handler = hass.data[DOMAIN]["ws_handler"]
+    token = ws_handler.conn.get_or_create_admin_token()
+
+    with pytest.raises(Unauthorized):
+        await hass.services.async_call(
+            DOMAIN,
+            "reset_admin_session",
+            {},
+            blocking=True,
+            context=Context(user_id=hass_read_only_user.id),
+        )
+    assert ws_handler.conn.validate_admin_token(token) is True
+
+    await hass.services.async_call(
+        DOMAIN,
+        "reset_admin_session",
+        {},
+        blocking=True,
+        context=Context(user_id=hass_admin_user.id),
+    )
+    assert ws_handler.conn.validate_admin_token(token) is False
+
+
 async def test_unload_entry_tears_down(http_hass: HomeAssistant) -> None:
     """Unloading removes hass.data[DOMAIN] and the sidebar panel, and unloads
     the platform entities (so the Quizify game entities disappear)."""
