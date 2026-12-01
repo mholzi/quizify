@@ -104,14 +104,20 @@ class TestCrownIsCaseInsensitive995:
         """The host types ``HOST``, gets the ``Host`` slot, keeps the crown.
 
         The host's admin-as-player tab always re-sends ``is_admin: true`` on
-        join (player-core.js), so this is the shape the real reconnect has.
+        join together with the admin token it holds (player-core.js), so
+        this is the shape the real reconnect has. Since #1312 the token is
+        required to keep the crown on a same-name reclaim.
         """
         game = _make_game(tmp_path)
-        h, _tok = await _handler_with_token(game)
+        h, token = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
         with caplog.at_level(logging.WARNING, logger=_WS_LOGGER):
-            await h._handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
+            await h._handle_join(
+                _ws(),
+                {"name": "HOST", "is_admin": True, "admin_token": token},
+                game,
+            )
 
         host = game.get_player("HOST")
         assert host is not None

@@ -88,10 +88,18 @@ def _joined_frame(handler: QuizifyWebSocketHandler) -> dict:
 async def test_host_reclaim_in_other_case_is_told_the_slot_name(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState
 ) -> None:
-    """The issue's scenario: the host's tab rejoins as ``HOSTIE``."""
-    _seat_dropped(game, "Hostie", admin=True)
+    """The issue's scenario: the host's tab rejoins as ``HOSTIE``.
 
-    await handler._handle_join(_ws(), {"name": "HOSTIE", "is_admin": True}, game)
+    The host's tab carries its admin token with the claim (player-core.js);
+    since #1312 a same-name reclaim keeps the crown only with it.
+    """
+    _seat_dropped(game, "Hostie", admin=True)
+    await handler._conn.try_bootstrap_admin()
+    token = handler._conn._admin_session_token  # noqa: SLF001
+
+    await handler._handle_join(
+        _ws(), {"name": "HOSTIE", "is_admin": True, "admin_token": token}, game
+    )
 
     assert [p.name for p in game.get_players()] == ["Hostie"]
     frame = _joined_frame(handler)
