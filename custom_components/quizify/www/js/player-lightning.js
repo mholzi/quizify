@@ -183,10 +183,12 @@
 
         // One answer per question; ignore re-taps.
         if (_answeredIndex !== -1) return;
-        _answeredIndex = shuffledIndex;
         // #405: stamp the tap with the live question index so the server can
         // drop it if the lightning loop has already advanced to the next Q.
-        _send('lightning_answer', { answer_index: shuffledIndex, index: _questionIndex });
+        // #1314: send() returns false when the socket is down; then nothing
+        // locks and the player can tap again.
+        if (_send('lightning_answer', { answer_index: shuffledIndex, index: _questionIndex }) === false) return;
+        _answeredIndex = shuffledIndex;
 
         // Lock buttons + mark the chosen one. No correctness shown until
         // the recap (no reveal between questions) — except the lightweight
