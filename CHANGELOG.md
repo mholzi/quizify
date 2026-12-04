@@ -5,6 +5,30 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.29.0] — 2026-12-04
+
+**Quizify Speaks French**
+
+Since 1.28.0 the library grew to 11,091 questions in 78 packs, and French is now a complete fourth game language.
+
+### 🇫🇷 French, fully stocked
+
+Interface, narration and host setup work in French, backed by nineteen native-written packs, from Sport to Halloween.
+
+### 🔥 Hot Seat on the TV
+
+The TV now names the player in the Hot Seat while the chair's question runs.
+
+### 🔒 Harder to hijack the host
+
+Guests can no longer grab the crown by typing a disconnected host's name, and only admins can reset the admin session.
+
+### 📱 Taps that don't stick
+
+If the connection drops, taps no longer lock the screen, so players can try again after reconnecting.
+
+Also: failed starts keep your rematch settings, pack suggestions show as plain text, and some unused code was removed.
+
 ## [1.29.0-RC3] — 2026-12-02
 
 **French Arrives, With Sharper Edges**
