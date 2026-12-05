@@ -72,6 +72,8 @@
     "andOthers": "{count, plural, one{+ 1 weiterer} other{+ # weitere}}",
     "marqueeWaiting": "Warte auf Spieler…",
     "marqueeReady": "Gleich geht's los…",
+    "nextGame": "Nächstes Spiel: {packs}",
+    "changePacks": "Packs ändern",
     "backToSetup": "Einstellungen",
     "missingPlayers": "Noch {count, plural, one{1 Spieler fehlt} other{# Spieler fehlen}}"
   },
@@ -136,7 +138,8 @@
     "kickModalTitle": "Spieler entfernen?",
     "kickConfirmBtn": "Entfernen",
     "newGame": "Neues Spiel",
-    "startNewGame": "Neues Spiel starten",
+    "nextGame": "Nächstes Spiel",
+    "nextGameSub": "Alle bleiben dabei",
     "newGameShort": "Neues Spiel",
     "playAgainSame": "Nochmal spielen",
     "timer": "Zeit pro Frage",
@@ -618,7 +621,8 @@
     "HOST_KICK_ADMIN": "Der Host kann nicht aus dem Spiel entfernt werden.",
     "HOST_PLAYER_NOT_FOUND": "Dieser Spieler ist nicht mehr im Spiel. Die Liste ist nicht aktuell.",
     "HOST_SCORING_LOCKED": "Die Wertung dieser Zeile lässt sich gerade nicht ändern. Die Liste aktualisiert sich gleich.",
-    "HOST_CANNOT_ADVANCE": "Von hier aus geht es gerade nicht weiter. Warte, bis die aktuelle Frage aufgelöst ist."
+    "HOST_CANNOT_ADVANCE": "Von hier aus geht es gerade nicht weiter. Warte, bis die aktuelle Frage aufgelöst ist.",
+    "NOT_FINALE": "Das Spiel ist noch nicht vorbei, ein nächstes Spiel lässt sich noch nicht einrichten. Beende erst dieses."
   },
   "notHost": {
     "title": "Dieses Gerät\nist nicht der Host.",

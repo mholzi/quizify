@@ -102,6 +102,7 @@ MSG_NEXT_ROUND = "next_round"
 MSG_ADMIN_SKIP = "admin_skip"
 MSG_END_GAME = "end_game"
 MSG_PLAY_AGAIN = "play_again"
+MSG_BACK_TO_LOBBY = "back_to_lobby"
 MSG_PAUSE_GAME = "pause_game"
 MSG_RESUME_GAME = "resume_game"
 MSG_KICK_PLAYER = "kick_player"
@@ -1179,6 +1180,12 @@ class QuizifyWebSocketHandler:
         """Delegate: see :func:`game_commands.handle_play_again` (#1124)."""
         await game_commands.handle_play_again(self, ws, game_state)
 
+    async def _handle_back_to_lobby(
+        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
+    ) -> None:
+        """Delegate: see :func:`game_commands.handle_back_to_lobby` (#1326)."""
+        await game_commands.handle_back_to_lobby(self, ws, game_state)
+
     async def _handle_reset_game(
         self, ws: web.WebSocketResponse, game_state: QuizifyGameState
     ) -> None:
@@ -2104,6 +2111,10 @@ class QuizifyWebSocketHandler:
         ),
         MSG_PLAY_AGAIN: (
             lambda self, ws, data, gs: self._handle_play_again(ws, gs),
+            True,
+        ),
+        MSG_BACK_TO_LOBBY: (
+            lambda self, ws, data, gs: self._handle_back_to_lobby(ws, gs),
             True,
         ),
         MSG_PAUSE_GAME: (

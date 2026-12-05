@@ -168,6 +168,7 @@ _BLOCKS = (
     "function _rosterHasName(players, name) {",
     "function showView(name) {",
     "function redirectToPlayer(name) {",
+    "function _renderNextGameCard(on) {",
     "function handleGameReset() {",
     "function handleGameState(msg) {",
     "function handleMessage(msg) {",

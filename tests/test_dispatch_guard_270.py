@@ -51,6 +51,8 @@ ADMIN_REQUIRED_TYPES = {
     "admin_skip",
     "end_game",
     "play_again",
+    # back_to_lobby (#1326): finale -> lobby, every seat kept. Admin-only.
+    "back_to_lobby",
     "pause_game",
     "resume_game",
     "kick_player",
