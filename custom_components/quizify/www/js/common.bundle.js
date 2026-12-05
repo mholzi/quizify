@@ -203,6 +203,20 @@
         _write(_tab(), HOST_SEAT_KEYS, token, name);
     }
 
+    function getHostSeat() {
+        try {
+            var own = _tab();
+            return (own && _read(own, HOST_SEAT_KEYS, true)) ||
+                { token: null, name: null, game: null };
+        } catch (e) {
+            return { token: null, name: null, game: null };
+        }
+    }
+
+    function clearHostSeat() {
+        _clear(_tab(), HOST_SEAT_KEYS);
+    }
+
     function saveSessionGame(gameId) {
         var keys = _hostSeat ? HOST_SEAT_KEYS : PLAYER_KEYS;
         var store = _hostSeat ? _tab() : (_durable() || _tab());
@@ -226,11 +240,7 @@
 
     function getSession() {
         try {
-            if (_hostSeat) {
-                var own = _tab();
-                return (own && _read(own, HOST_SEAT_KEYS, true)) ||
-                    { token: null, name: null, game: null };
-            }
+            if (_hostSeat) return getHostSeat();
             var durable = _durable();
             var found = durable && _read(durable, PLAYER_KEYS, true);
             var tab = _tab();
@@ -252,7 +262,7 @@
     }
 
     function clearSession() {
-        if (_hostSeat) { _clear(_tab(), HOST_SEAT_KEYS); return; }
+        if (_hostSeat) { clearHostSeat(); return; }
         [_durable(), _tab()].forEach(function (store) { _clear(store, PLAYER_KEYS); });
     }
 
@@ -429,6 +439,8 @@
         getSession: getSession,
         clearSession: clearSession,
         saveHostSeat: saveHostSeat,
+        getHostSeat: getHostSeat,
+        clearHostSeat: clearHostSeat,
         useHostSeat: useHostSeat,
         backoffDelay: backoffDelay,
         createSocket: createSocket,

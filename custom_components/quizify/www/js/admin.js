@@ -310,11 +310,15 @@
     // Both are kept in sessionStorage, which belongs to this tab and survives
     // its reload: other tabs and phones in the same browser share
     // localStorage, and the player session there may be someone else's by
-    // now. A new tab, a reset or a started game finds neither
-    // (_afterLobbyFrame). The start button writes the lobby, the back button
-    // and everything that leaves the lobby forget it.
+    // now. A new tab or a reset finds neither (_afterLobbyFrame); a started
+    // game finds no lobby. The start button writes the lobby, the back
+    // button and everything that leaves the lobby forget it.
+    //
+    // #1346: the seat is the host seat QuizifyClientCore owns (#1212), the
+    // same one the redirect at Start resumes on, with the lifetime
+    // documented there. This page keeps no copy of its own; it only decides
+    // when to *use* the seat: in the lobby, over its own socket.
     var LOBBY_RELOAD_KEY = 'quizify_admin_lobby';
-    var ADMIN_SEAT_TOKEN_KEY = 'quizify_admin_seat_token';
     var _lobbyReloadDone = false;
 
     function _storeGet(key) {
@@ -350,15 +354,16 @@
     }
 
     // Every frame, after handleMessage (routeMessage): the lobby is over once
-    // the page has left it, by a start from any surface or a reset. The seat
-    // token goes too: a started game hands the seat to /quizify/player, a
-    // reset removes it.
+    // the page has left it, by a start from any surface or a reset. A reset
+    // also ends the seat (the server dropped every session). A started game
+    // does not: /quizify/player resumes on the seat after the redirect
+    // (#1212), and this page only takes it back in a lobby (#1346).
     function _afterLobbyFrame(msg) {
         var type = msg.type || msg.event;
         if (type === 'game_reset' || currentPhase !== 'LOBBY') {
             _forgetLobbyReload();
-            _storeSet(ADMIN_SEAT_TOKEN_KEY, null);
         }
+        if (type === 'game_reset') window.QuizifyClientCore.clearHostSeat();
     }
 
     // The server's answer to admin_connect (the host confirmation) in the
@@ -370,13 +375,16 @@
         // token this tab was given proves it is ours. Any new admin socket
         // has to take it back, a blip as much as a reload. The server
         // checks the token as for any phone (handle_reconnect).
+        // #1346: the host seat QuizifyClientCore keeps for this tab, and
+        // only under the name this page joined as.
         var seatName = _adminJoinedAs || _storeGet('quizify_admin_name');
-        var seatToken = _storeGet(ADMIN_SEAT_TOKEN_KEY);
-        if (seatName && seatToken && msg.players && _rosterHasName(msg.players, seatName)) {
-            send('reconnect', { session_token: seatToken, name: seatName });
-        } else if (seatToken) {
+        var seat = window.QuizifyClientCore.getHostSeat();
+        if (seatName && seat.token && seat.name === seatName &&
+                msg.players && _rosterHasName(msg.players, seatName)) {
+            send('reconnect', { session_token: seat.token, name: seatName });
+        } else if (seat.token) {
             // Not ours any more (gone after the grace, or never seated).
-            _storeSet(ADMIN_SEAT_TOKEN_KEY, null);
+            window.QuizifyClientCore.clearHostSeat();
         }
         // The view, once per page load: a reconnect without a reload is
         // still on the view it had.
@@ -2260,27 +2268,26 @@
                 // The shared player session in localStorage is what a
                 // /quizify/player tab opened later reconnects by, and it
                 // must never be the host's.
+                // #1209 reads the same seat for the lobby reload (#1346: one
+                // store, no copy of its own here).
                 if (msg.session_token && _adminJoinedAs) {
                     window.QuizifyClientCore.saveHostSeat(msg.session_token, _adminJoinedAs);
-                    // #1209: and in this tab's own store, which no other tab
-                    // of the browser writes to, for the lobby reload.
-                    _storeSet(ADMIN_SEAT_TOKEN_KEY, msg.session_token);
                 }
                 break;
             case 'reconnected':
                 // #1209: the seat is back on this socket (_resumeLobbyAfterReload).
-                // The server rotated the token; the old one is dead, so both
-                // stores take the new one, the host seat for the redirect at
-                // Start (#1212: this tab only, like the other).
+                // The server rotated the token; the old one is dead, so the
+                // host seat takes the new one, for the next lobby reload and
+                // the redirect at Start alike (#1212: this tab only).
                 if (msg.session_token && _adminJoinedAs) {
-                    _storeSet(ADMIN_SEAT_TOKEN_KEY, msg.session_token);
                     window.QuizifyClientCore.saveHostSeat(msg.session_token, _adminJoinedAs);
                 }
                 break;
             case 'reconnect_failed':
                 // The token no longer holds the seat (a reset, or the seat
-                // has moved on with a newer token). Nothing to take back.
-                _storeSet(ADMIN_SEAT_TOKEN_KEY, null);
+                // has moved on with a newer token). The seat has ended
+                // (#1346): nothing to take back, nothing to redirect on.
+                window.QuizifyClientCore.clearHostSeat();
                 break;
             case 'game_state':
                 handleGameState(msg);

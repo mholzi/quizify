@@ -59,7 +59,12 @@ QZ.els(['setup-screen', 'lobby-screen', 'game-view', 'not-host-screen',
 window.QuizifyRenderShared = {
     rosterList: function (p) { return Array.isArray(p) ? p : Object.values(p || {}); }
 };
-window.QuizifyClientCore = { saveHostSeat: function () {} };
+window.QuizifyClientCore = {
+    // #1346: no host seat in this tab.
+    saveHostSeat: function () {},
+    getHostSeat: function () { return { token: null, name: null, game: null }; },
+    clearHostSeat: function () {}
+};
 var store = {};
 var sessionStorage = {
     getItem: function (k) {
