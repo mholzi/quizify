@@ -116,17 +116,16 @@ def _mixed_draw_serves_multiple_choice():
 def harness_config_dir() -> Path | None:
     """The config directory the HA test harness hands every ``hass`` (#823).
 
-    It lives inside the installed venv package, is shared by every run on the
-    machine, and nothing cleans it. ``None`` when the harness is not installed
-    (the base run without the HA test dependencies).
+    With pytest-homeassistant-custom-component it lives inside the installed
+    venv package, is shared by every run on the machine, and nothing cleans it;
+    with pytest-homeassistant (#1325) it is ``tests/testing_config`` in the
+    repo. Either way a write there outlives the test. ``None`` when no harness
+    is installed (the base run without the HA test dependencies).
     """
-    try:
-        from pytest_homeassistant_custom_component.common import (  # noqa: PLC0415
-            get_test_config_dir,
-        )
-    except ImportError:  # pragma: no cover - base run without the HA harness
-        return None
-    return Path(get_test_config_dir())
+    from tests.ha_harness import get_test_config_dir  # noqa: PLC0415
+
+    config_dir = get_test_config_dir()
+    return Path(config_dir) if config_dir else None
 
 
 def harness_config_entries() -> frozenset[str]:
@@ -175,8 +174,8 @@ def _quizify_config_dir_is_temporary(tmp_path, monkeypatch):
 
     ``HARuntime.data_dir`` is ``hass.config.path("quizify")``, and under the
     test harness ``hass.config`` points at
-    ``pytest_homeassistant_custom_component/testing_config/`` — a directory
-    INSIDE the installed venv package, which nothing cleans between runs. So
+    the harness' ``testing_config/`` — a directory
+    INSIDE the installed venv package (old harness) or the repo (new one), which nothing cleans between runs. So
     every test that set the integration up appended to files there: an
     analytics.json past 100 KB, a question_history.json past 28 KB, a
     question_stats.json, and a presets.json that gained one entry per run.

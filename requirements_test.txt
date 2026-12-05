@@ -22,16 +22,28 @@ voluptuous
 pytest
 pytest-asyncio
 
-# HA test harness, deliberately UNPINNED (#740).
+# HA test harness, deliberately UNPINNED (#740, #1325).
 #
-# pytest-homeassistant-custom-component pins one exact `homeassistant` release
-# transitively, so whatever pip lands on here IS the Home Assistant version
-# this job tests. Leaving it open means the job follows core upstream by
-# itself: a deprecation or a removal in a new release breaks CI on the next PR
-# instead of surfacing in a user's issue months later.
+# pytest-homeassistant pins one exact `homeassistant` release transitively, so
+# whatever pip lands on here IS the Home Assistant version this job tests.
+# Leaving it open means the job follows core upstream by itself: a deprecation
+# or a removal in a new release breaks CI on the next PR instead of surfacing
+# in a user's issue months later.
+#
+# It replaces pytest-homeassistant-custom-component, which was discontinued
+# upstream after 0.13.375 (pinned to homeassistant==2026.10.4; its README now
+# points here). The new package is published from home-assistant/core, one
+# release per core release, and needs Python >= 3.14.2 — the modern leg
+# already runs on 3.14. It has no 2024.12 release, so the floor leg keeps the
+# old package, pinned, in requirements_test_ha_floor.txt.
+#
+# Test files never name either package: they go through tests/ha_harness.py.
+# Swapping the requirement alone would make every HA test module skip while the
+# job stayed green. tests/test_ha_lag_guard_1325.py fails the leg if this ever
+# stops tracking core again.
 #
 # That is the whole point. This line used to read `homeassistant<2026.3`, and
 # the cap quietly froze the suite on 2026.2 for seven months while core reached
 # 2026.9. If a core release does break the build, do not re-add a cap: fix the
 # incompatibility, or pin *and* open an issue to remove the pin again.
-pytest-homeassistant-custom-component
+pytest-homeassistant

@@ -35,13 +35,11 @@ if str(_REPO_ROOT) not in sys.path:
 from tests.conftest import harness_config_dir, harness_config_entries  # noqa: E402
 
 pytest.importorskip("homeassistant")
-pytest.importorskip("pytest_homeassistant_custom_component")
+pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
-from pytest_homeassistant_custom_component.common import (  # noqa: E402
-    MockConfigEntry,
-)
+from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 from custom_components.quizify.const import DOMAIN  # noqa: E402
 
@@ -85,7 +83,8 @@ def test_the_harness_config_dir_is_the_one_that_used_to_be_written() -> None:
     """The guard only means something if it is watching the right place."""
     root = harness_config_dir()
     assert root is not None
-    assert "site-packages" in str(root)
+    # site-packages/pytest_homeassistant_custom_component/testing_config with
+    # the old harness, tests/testing_config with pytest-homeassistant (#1325).
     assert root.name == "testing_config"
 
 
@@ -102,8 +101,10 @@ async def test_the_quizify_subtree_is_redirected_out_of_site_packages(
     hass = quizify_hass
     quizify_dir = Path(hass.config.path("quizify"))
     assert tmp_path in quizify_dir.parents
-    assert "site-packages" not in str(quizify_dir)
-    assert "site-packages" in hass.config.path("custom_components")
+    harness_dir = harness_config_dir()
+    assert harness_dir is not None
+    assert harness_dir not in quizify_dir.parents
+    assert Path(hass.config.path("custom_components")).parent == harness_dir
 
 
 async def test_every_store_writes_under_the_tests_own_directory(

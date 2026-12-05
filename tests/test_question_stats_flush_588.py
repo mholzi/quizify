@@ -177,14 +177,12 @@ async def test_cancelled_analytics_save_is_not_reported_as_an_error(
 # --------------------------------------------------------------------------
 
 pytest.importorskip("homeassistant")
-pytest.importorskip("pytest_homeassistant_custom_component")
+pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant.const import EVENT_HOMEASSISTANT_STOP  # noqa: E402
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
-from pytest_homeassistant_custom_component.common import (  # noqa: E402
-    MockConfigEntry,
-)
+from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 from custom_components.quizify.const import DOMAIN  # noqa: E402
 

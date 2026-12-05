@@ -345,14 +345,12 @@ def test_community_readme_points_at_the_config_dir() -> None:
 # ---------------------------------------------------------------------------
 
 pytest.importorskip("homeassistant")
-pytest.importorskip("pytest_homeassistant_custom_component")
+pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.exceptions import ServiceValidationError  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
-from pytest_homeassistant_custom_component.common import (  # noqa: E402
-    MockConfigEntry,
-)
+from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 from custom_components.quizify.game.state import GamePhase  # noqa: E402
 
