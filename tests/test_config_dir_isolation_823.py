@@ -41,6 +41,7 @@ from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
 from custom_components.quizify.const import DOMAIN  # noqa: E402
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -131,14 +132,14 @@ async def test_every_store_writes_under_the_tests_own_directory(
     await store.save({"name": "Scratch", "rounds": 8})
     assert tmp_path in store._file.path.parents
 
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     packs_dir = game.question_bank.community_dir
     assert packs_dir is not None
     assert tmp_path in packs_dir.parents
     # Created eagerly at setup so hosts find the folder — under tmp_path now.
     assert packs_dir.is_dir()
 
-    analytics = hass.data[DOMAIN]["analytics"]
+    analytics = domain_view(hass)["analytics"]
     assert tmp_path in analytics._path.parents
 
     # Only what THIS test added counts: a machine can carry residue from

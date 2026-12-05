@@ -184,6 +184,7 @@ from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
 from custom_components.quizify.const import DOMAIN  # noqa: E402
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -256,7 +257,7 @@ async def test_unload_flushes_recorded_rounds(
     hass = http_hass
     entry = await _setup(hass)
 
-    stats = hass.data[DOMAIN]["ctx"].question_stats
+    stats = domain_view(hass)["ctx"].question_stats
     stats.SAVE_DEBOUNCE_SECONDS = 3600.0  # only the flush can save here
     stats.record_round("hist_en_042", [(True, 5.0), (True, 6.5)])
     assert "hist_en_042" not in _stored_questions(hass)
@@ -276,7 +277,7 @@ async def test_ha_stop_flushes_recorded_rounds(
     hass = http_hass
     await _setup(hass)
 
-    stats = hass.data[DOMAIN]["ctx"].question_stats
+    stats = domain_view(hass)["ctx"].question_stats
     stats.SAVE_DEBOUNCE_SECONDS = 3600.0
     stats.record_round("sci_en_013", [(False, 12.0)])
     assert "sci_en_013" not in _stored_questions(hass)

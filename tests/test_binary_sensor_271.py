@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import MagicMock
 
 import pytest
@@ -140,13 +141,13 @@ async def test_state_callback_writes_ha_state() -> None:
 
 
 async def test_async_setup_entry_adds_one_entity(hass: HomeAssistant) -> None:
-    """``async_setup_entry`` reads the game state from hass.data and adds one
+    """``async_setup_entry`` reads the game state from entry.runtime_data and adds one
     QuizifyGameActiveSensor."""
     game_state = _make_state(game_id=None, phase=GamePhase.LOBBY)
-    hass.data[DOMAIN] = {"game": game_state}
 
     entry = MockConfigEntry(domain=DOMAIN, unique_id=DOMAIN)
     entry.add_to_hass(hass)
+    entry.runtime_data = SimpleNamespace(game=game_state)
 
     added: list = []
 

@@ -42,6 +42,29 @@ def _resource_url(version: str | None) -> str:
     return f"{CARD_URL}?v={version}" if version else CARD_URL
 
 
+def _find_resources(hass: HomeAssistant) -> Any:
+    lovelace: Any = hass.data.get("lovelace")
+    resources: Any = getattr(lovelace, "resources", None)
+    if resources is None and isinstance(lovelace, dict):
+        # Older cores kept Lovelace's pieces in a plain dict.
+        resources = lovelace.get("resources")
+    return resources
+
+
+async def async_unregister_card_resource(hass: HomeAssistant) -> None:
+    """Remove the card resource setup registered (#1342). Never raises."""
+    try:
+        resources = _find_resources(hass)
+        if resources is None:
+            return
+        for item in list(resources.async_items() or []):
+            if str(item.get("url", "")).split("?")[0] == CARD_URL:
+                await resources.async_delete_item(item["id"])
+                _LOGGER.debug("Removed Quizify card resource")
+    except Exception:  # noqa: BLE001 — unload must not fail over a convenience
+        _LOGGER.warning("Could not remove the Quizify card resource", exc_info=True)
+
+
 async def async_register_card_resource(
     hass: HomeAssistant, version: str | None = None
 ) -> bool:
@@ -53,11 +76,7 @@ async def async_register_card_resource(
     """
     url = _resource_url(version)
     try:
-        lovelace: Any = hass.data.get("lovelace")
-        resources: Any = getattr(lovelace, "resources", None)
-        if resources is None and isinstance(lovelace, dict):
-            # Older cores kept Lovelace's pieces in a plain dict.
-            resources = lovelace.get("resources")
+        resources = _find_resources(hass)
 
         if resources is None:
             _LOGGER.info(

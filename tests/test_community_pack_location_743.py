@@ -348,10 +348,14 @@ pytest.importorskip("homeassistant")
 pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant.core import HomeAssistant  # noqa: E402
-from homeassistant.exceptions import ServiceValidationError  # noqa: E402
+from homeassistant.exceptions import (  # noqa: E402
+    ServiceNotFound,
+    ServiceValidationError,
+)
 from homeassistant.setup import async_setup_component  # noqa: E402
 
 from custom_components.quizify.game.state import GamePhase  # noqa: E402
+from tests.ctx_view import domain_view, live_ctx  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -421,7 +425,7 @@ async def test_bank_reads_the_config_dir_under_hass(
     <config>/quizify/packs, not a folder inside the integration."""
     hass = http_hass
     await _setup(hass)
-    bank = hass.data[DOMAIN]["game"].question_bank
+    bank = domain_view(hass)["game"].question_bank
     assert bank.community_dir == Path(
         hass.config.path("quizify", COMMUNITY_PACKS_DIRNAME)
     )
@@ -435,7 +439,7 @@ async def test_reload_packs_service_picks_up_a_new_pack(
     call the service, and the pack is available — no restart."""
     hass = http_hass
     await _setup(hass)
-    bank = hass.data[DOMAIN]["game"].question_bank
+    bank = domain_view(hass)["game"].question_bank
     assert "community-tonight" not in bank.get_categories()
 
     target = Path(hass.config.path("quizify", COMMUNITY_PACKS_DIRNAME))
@@ -457,7 +461,7 @@ async def test_reload_packs_refused_mid_game(http_hass: HomeAssistant) -> None:
     players are answering, so it is refused with a clear message."""
     hass = http_hass
     await _setup(hass)
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     game.start_game(num_rounds=10, lightning_enabled=False)
     game.start_next_question()
     assert game.phase == GamePhase.QUESTION_ACTIVE
@@ -465,19 +469,19 @@ async def test_reload_packs_refused_mid_game(http_hass: HomeAssistant) -> None:
     with pytest.raises(ServiceValidationError):
         await hass.services.async_call(DOMAIN, "reload_packs", {}, blocking=True)
 
-    hass.data[DOMAIN]["ws_handler"]._cancel_timer_tick()
+    domain_view(hass)["ws_handler"]._cancel_timer_tick()
 
 
 async def test_reload_packs_without_setup_raises_validation_error(
     http_hass: HomeAssistant,
 ) -> None:
-    """After the entry is unloaded the service raises ServiceValidationError,
-    not a raw KeyError."""
+    """After the entry is unloaded the service is gone (#1342), so a call
+    raises ServiceNotFound, not a raw KeyError."""
     hass = http_hass
     entry = await _setup(hass)
     assert await hass.config_entries.async_unload(entry.entry_id) is True
     await hass.async_block_till_done()
-    assert DOMAIN not in hass.data
+    assert live_ctx(hass) is None
 
-    with pytest.raises(ServiceValidationError):
+    with pytest.raises(ServiceNotFound):
         await hass.services.async_call(DOMAIN, "reload_packs", {}, blocking=True)
