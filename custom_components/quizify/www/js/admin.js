@@ -1036,6 +1036,26 @@
         return names;
     }
 
+    // #1326: the "Next game: <packs>" card in the lobby, shown after the
+    // finale's "Next game". It reads the settings the setup form holds, which
+    // is exactly what Start will send, so card and game cannot disagree.
+    // The card's own `hidden` class is the flag (no page state to forget).
+    function _renderNextGameCard(on) {
+        var card = document.getElementById('lobby-next-game');
+        if (!card) return;
+        if (on === undefined) on = !card.classList.contains('hidden');
+        card.classList.toggle('hidden', !on);
+        if (!on) return;
+        var names = _selectedCategoryNames();
+        var packs = names.length ? names.join(' · ') : _t('admin.mixedAllPacks');
+        var textEl = document.getElementById('lobby-next-game-text');
+        if (textEl) {
+            var params = { packs: packs };
+            textEl.setAttribute('data-i18n-params', JSON.stringify(params));
+            textEl.textContent = _t('lobby.nextGame', params);
+        }
+    }
+
     // ---- #890: the three modes that need a multiple-choice pool ----
     // Lightning (game/lightning.py), the Hot Seat auction (game/hot_seat.py)
     // and the final wager (game/state.py `_needs_wager_window`) all skip
@@ -2493,6 +2513,10 @@
             var _seat = sessionStorage.getItem('quizify_admin_name');
             if (_seat && _rosterHasName(msg.players, _seat)) _adminJoinedAs = _seat;
         }
+        if (msg.phase !== 'LOBBY') {
+            var nextGameCard = document.getElementById('lobby-next-game');
+            if (nextGameCard) nextGameCard.classList.add('hidden');
+        }
         if (msg.players) renderLobbyPlayers(msg.players);
         // #1182 L4: a restart mid-game threw the game away; say so in the
         // lobby until the next game starts (the server clears it then).
@@ -2525,7 +2549,15 @@
                 // lobby) instead of forcing setup. If admin loaded the
                 // page while game was running and it has since been
                 // reset, leave them on setup so they can configure.
-                if (views.lobby.classList.contains('active') ||
+                if (views.finale && views.finale.classList.contains('active')) {
+                    // #1326: "Next game" from the finale. Seats and sessions
+                    // are kept server-side; show the lobby with the card and
+                    // remember it, so a reload comes back here.
+                    _renderNextGameCard(true);
+                    showView('lobby');
+                    initJoinUrl();
+                    _rememberLobby();
+                } else if (views.lobby.classList.contains('active') ||
                     views.game.classList.contains('active')) {
                     showView('lobby');
                 }
@@ -3425,6 +3457,7 @@
         // showing a stale joined-confirmation chip.
         _adminJoinedAs = null;
         _redirecting = false;
+        _renderNextGameCard(false);
         // #1213: the reset emptied the lobby too; no "still open" line on
         // the setup screen it lands on.
         renderLobbyPlayers([]);
@@ -4861,6 +4894,7 @@
     // Start in the lobby (start_game carries them).
     on(els.setupLobbyReturnBtn, 'click', function () {
         showView('lobby');
+        _renderNextGameCard();
         initJoinUrl();
         _rememberLobby();
     });
@@ -5007,10 +5041,17 @@
         closeConfirmModal('end-game-modal');
     });
 
-    // #1183: "Start new game" is a reset like the header's, so it asks in
-    // the same sheet before every phone is sent back to the join screen.
+    // #1326: the finale's main action. Not a reset: back_to_lobby keeps every
+    // guest's seat and session and lands the room in the lobby, so there is
+    // nothing to confirm. The full reset (#1183, with its sheet) stays in the
+    // header.
     on(els.newGameBtn, 'click', function () {
-        openConfirmModal('reset-game-modal', 'reset-game-cancel-btn', els.newGameBtn);
+        _debouncedSend(els.newGameBtn, 'back_to_lobby');
+    });
+    // "Change packs": the same round trip as the lobby's Settings button.
+    on('lobby-next-game-change', 'click', function () {
+        showView('setup');
+        _forgetLobbyReload();
     });
     on(els.starHintDismiss, 'click', _dismissStarHint);
 

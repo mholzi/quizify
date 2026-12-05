@@ -72,6 +72,8 @@
     "andOthers": "+ {count} más",
     "marqueeWaiting": "Esperando jugadores…",
     "marqueeReady": "A punto de empezar…",
+    "nextGame": "Siguiente partida: {packs}",
+    "changePacks": "Cambiar packs",
     "backToSetup": "Ajustes",
     "missingPlayers": "{count, plural, one{Falta 1 jugador} other{Faltan # jugadores}} para empezar"
   },
@@ -136,7 +138,8 @@
     "kickModalTitle": "¿Quitar jugador?",
     "kickConfirmBtn": "Quitar",
     "newGame": "Nueva partida",
-    "startNewGame": "Empezar nueva partida",
+    "nextGame": "Siguiente partida",
+    "nextGameSub": "Todos siguen dentro",
     "newGameShort": "Nueva partida",
     "playAgainSame": "Jugar de nuevo",
     "timer": "Tiempo por pregunta",
@@ -618,7 +621,8 @@
     "HOST_KICK_ADMIN": "No se puede expulsar al anfitrión de la partida.",
     "HOST_PLAYER_NOT_FOUND": "Ese jugador ya no está en la partida. La lista no está actualizada.",
     "HOST_SCORING_LOCKED": "Ahora no se puede cambiar la puntuación de esa fila. La lista se actualizará enseguida.",
-    "HOST_CANNOT_ADVANCE": "Ahora no se puede avanzar desde aquí. Espera a que se resuelva la pregunta actual."
+    "HOST_CANNOT_ADVANCE": "Ahora no se puede avanzar desde aquí. Espera a que se resuelva la pregunta actual.",
+    "NOT_FINALE": "La partida aún no ha terminado, así que no hay siguiente partida que preparar. Termina o finaliza esta primero."
   },
   "notHost": {
     "title": "Este dispositivo\nno es el anfitrión.",

@@ -496,6 +496,9 @@ CLIENT_MESSAGE_TYPES: frozenset[str] = OUT_OF_BAND_CLIENT_TYPES | frozenset({
     "next_round",
     "end_game",
     "play_again",
+    # #1326: finale -> lobby with every seat and session kept (play_again
+    # replays at once, reset_game wipes the room).
+    "back_to_lobby",
     "pause_game",
     "resume_game",
     "admin_skip",

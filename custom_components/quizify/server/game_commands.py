@@ -34,6 +34,7 @@ from custom_components.quizify.const import (
     ERR_HOST_SCORING_LOCKED,
     ERR_INVALID_ACTION,
     ERR_NO_QUESTIONS_REMAINING,
+    ERR_NOT_FINALE,
     coerce_auto_advance,
 )
 from custom_components.quizify.game.state import GamePhase
@@ -588,6 +589,39 @@ async def handle_play_again(
         )
         return
     await handler._start_next_question(game_state)
+
+
+async def handle_back_to_lobby(
+    handler: QuizifyWebSocketHandler,
+    ws: web.WebSocketResponse,
+    game_state: QuizifyGameState,
+) -> None:
+    """Finale -> lobby with every guest still seated (#1326, "Next game").
+
+    The middle road between ``play_again`` (replays the old settings at once,
+    no chance to pick another pack) and ``reset_game`` (closes every socket,
+    clears the roster and wipes the session tokens, so up to 20 phones scan
+    the QR again). Only ``reset_to_lobby`` runs: seats, tokens, teams and
+    away seats (guests who left stay until the host kicks them) are kept,
+    scores are zeroed there so the lobby has nothing stale to show. The host
+    then changes packs if wanted and starts as usual.
+
+    Valid from the finale only; anywhere else a running game would be thrown
+    away, which is what ``end_game`` / ``reset_game`` are for.
+    """
+    if game_state.phase != GamePhase.FINALE:
+        await handler._conn.send_error(
+            ws, ERR_NOT_FINALE, "Next game is only available after the final"
+        )
+        return
+    # Same round-scoped task sweep as every other way out of a game (#746).
+    # Deliberately NOT handler._conn.cleanup(): that also cancels the pending
+    # player-removal tasks, which would turn away seats into permanent ones.
+    handler._cancel_round_tasks()
+    game_state.reset_to_lobby()
+    state = handler._snapshot(game_state)
+    state["type"] = "game_state"
+    await handler._conn.broadcast(state)
 
 
 async def handle_reset_game(

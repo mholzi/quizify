@@ -72,6 +72,8 @@
     "andOthers": "+ {count} autres",
     "marqueeWaiting": "En attente des joueurs…",
     "marqueeReady": "Ça va commencer…",
+    "nextGame": "Partie suivante : {packs}",
+    "changePacks": "Changer de packs",
     "backToSetup": "Réglages",
     "missingPlayers": "{count, plural, one{# joueur de plus pour commencer} other{# joueurs de plus pour commencer}}"
   },
@@ -136,7 +138,8 @@
     "kickModalTitle": "Retirer le joueur ?",
     "kickConfirmBtn": "Retirer",
     "newGame": "Nouvelle partie",
-    "startNewGame": "Nouvelle partie",
+    "nextGame": "Partie suivante",
+    "nextGameSub": "Tout le monde reste",
     "newGameShort": "Nouvelle partie",
     "playAgainSame": "Rejouer",
     "timer": "Temps par question",
@@ -618,7 +621,8 @@
     "HOST_KICK_ADMIN": "L’animateur ne peut pas être retiré de la partie.",
     "HOST_PLAYER_NOT_FOUND": "Ce joueur n’est plus dans la partie. La liste n’est pas à jour.",
     "HOST_SCORING_LOCKED": "Le décompte de cette ligne ne peut pas changer pour l’instant. La liste se met à jour dans un instant.",
-    "HOST_CANNOT_ADVANCE": "Impossible de continuer d’ici pour l’instant. Attends que la question en cours soit révélée."
+    "HOST_CANNOT_ADVANCE": "Impossible de continuer d’ici pour l’instant. Attends que la question en cours soit révélée.",
+    "NOT_FINALE": "La partie n'est pas terminée, il n'y a donc pas encore de partie suivante à préparer. Terminez d'abord celle-ci."
   },
   "notHost": {
     "title": "Cet appareil\nn’est pas l’animateur.",

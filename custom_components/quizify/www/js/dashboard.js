@@ -946,6 +946,10 @@
         switch (msg.phase) {
             case 'LOBBY':
                 showView('waiting');
+                // #1326: "Next game" reaches the lobby from the finale with a
+                // plain snapshot (no game_reset), so the finished game's
+                // displayed scores must not seed the next game's animation.
+                shownScores = {};
                 // #374: render the join QR + live roster on the TV lobby.
                 // Teams ride along on the snapshot (#365) so a TV that
                 // connects late still shows who is playing with whom.

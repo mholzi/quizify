@@ -72,6 +72,8 @@
     "andOthers": "+ {count} more",
     "marqueeWaiting": "Waiting for players…",
     "marqueeReady": "About to start…",
+    "nextGame": "Next game: {packs}",
+    "changePacks": "Change packs",
     "backToSetup": "Settings",
     "missingPlayers": "{count, plural, one{1 more player to start} other{# more players to start}}"
   },
@@ -136,7 +138,8 @@
     "kickModalTitle": "Remove player?",
     "kickConfirmBtn": "Remove",
     "newGame": "New game",
-    "startNewGame": "Start new game",
+    "nextGame": "Next game",
+    "nextGameSub": "Everyone stays in",
     "newGameShort": "New game",
     "playAgainSame": "Play again",
     "timer": "Time per question",
@@ -618,7 +621,8 @@
     "HOST_KICK_ADMIN": "The host can't be removed from the game.",
     "HOST_PLAYER_NOT_FOUND": "That player is no longer in the game. The list is out of date.",
     "HOST_SCORING_LOCKED": "That row's scoring can't be changed right now. The list updates in a moment.",
-    "HOST_CANNOT_ADVANCE": "You can't move on from here right now. Wait until the current question is revealed."
+    "HOST_CANNOT_ADVANCE": "You can't move on from here right now. Wait until the current question is revealed.",
+    "NOT_FINALE": "The game isn't over yet, so there is no next game to set up. Finish or end this one first."
   },
   "notHost": {
     "title": "This device\nisn't the host.",

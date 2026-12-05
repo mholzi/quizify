@@ -86,6 +86,9 @@ ERR_HOST_KICK_ADMIN = "HOST_KICK_ADMIN"
 ERR_HOST_PLAYER_NOT_FOUND = "HOST_PLAYER_NOT_FOUND"
 ERR_HOST_SCORING_LOCKED = "HOST_SCORING_LOCKED"
 ERR_HOST_CANNOT_ADVANCE = "HOST_CANNOT_ADVANCE"
+#: ``back_to_lobby`` (#1326) arrived while no game was over. Host-facing: only
+#: the finale offers "Next game", so this is a stale tap or a second window.
+ERR_NOT_FINALE = "NOT_FINALE"
 
 #: English fallback text for every error code above (#812).
 #:
@@ -173,6 +176,10 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
     ERR_HOST_CANNOT_ADVANCE: (
         "You can't move on from here right now. "
         "Wait until the current question is revealed."
+    ),
+    ERR_NOT_FINALE: (
+        "The game isn't over yet, so there is no next game to set up. "
+        "Finish or end this one first."
     ),
 }
 
