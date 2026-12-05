@@ -92,6 +92,21 @@ def clean_str(value: Any) -> str | None:
 
 
 @dataclass
+class VoiceStatus:
+    """Runtime state the TTS announcer and the room sounds share (#1185, #1348).
+
+    Whether the quizmaster voice is live: narration switched on AND a TTS
+    engine plus a speaker to say it on. Written by the announcer whenever it
+    is configured; read by the room sounds, because voice and sound share one
+    speaker and the voice owns it ("one speaker, one voice"). Runtime only:
+    never part of the stored options, deliberately not on
+    :class:`HouseSettings`, which is config.
+    """
+
+    voice_active: bool = False
+
+
+@dataclass
 class HouseSettings:
     """Config-entry defaults for the house consumers, plus the shared master.
 
@@ -123,13 +138,6 @@ class HouseSettings:
     # would pin the master off and make the options-flow switch inert for a host
     # who never opened the panel.
     enabled_override: bool | None = None
-
-    # --- runtime state the consumers share (#1185) ---------------------------
-    # Whether the quizmaster voice is live: narration switched on AND a TTS
-    # engine plus a speaker to say it on. Written by the announcer whenever it
-    # is configured; read by the room sounds, because voice and sound share one
-    # speaker and the voice owns it ("one speaker, one voice").
-    voice_active: bool = False
 
     # Whether the lights change their resting colour with the game phase
     # (#1185, "lights follow the game"). Its own switch in the setup since

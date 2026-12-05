@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from typing import TYPE_CHECKING
 
 from .game_events import QuizifyEventEmitter
-from .house_settings import HouseSettings
+from .house_settings import HouseSettings, VoiceStatus
 from .lights import QuizifyPartyLights
 from .lobby_music import QuizifyLobbyMusic
 from .sound_effects import QuizifySoundEffects
@@ -110,6 +110,12 @@ def build_house_consumers(
     ordering stays visible at the setup site.
     """
     settings = HouseSettings.from_options(options)
+    # Runtime state shared by the announcer and the room sounds (#1348), kept
+    # off the config object: the voice-status flag and the one volume keeper
+    # for the shared speaker (#1185), through which voice and sounds both set
+    # the host's volume and which restores it once.
+    voice_status = VoiceStatus()
+    volume = SpeakerVolume(hass, settings)
     consumers = HouseConsumers(
         settings=settings,
         # The house-lights master defaults to CONF_HOUSE_EVENTS_ENABLED (off out
@@ -121,7 +127,11 @@ def build_house_consumers(
             hass=hass, game_state=game_state, settings=settings
         ),
         tts_announcer=QuizifyTTSAnnouncer(
-            hass=hass, game_state=game_state, settings=settings
+            hass=hass,
+            game_state=game_state,
+            settings=settings,
+            voice_status=voice_status,
+            speaker_volume=volume,
         ),
         # Lobby music shares the TTS media_player entity (no separate field).
         lobby_music=QuizifyLobbyMusic(
@@ -139,12 +149,11 @@ def build_house_consumers(
         # URLs from the options flow, else the bundled CC0 default at
         # www/sfx/<cue>.mp3 (if the host installed one).
         sound_effects=QuizifySoundEffects(
-            hass=hass, game_state=game_state, settings=settings
+            hass=hass,
+            game_state=game_state,
+            settings=settings,
+            voice_status=voice_status,
+            speaker_volume=volume,
         ),
     )
-    # One volume keeper for the shared speaker (#1185): voice and sounds both
-    # set the host's volume through it, and it restores once.
-    volume = SpeakerVolume(hass, settings)
-    consumers.tts_announcer.speaker_volume = volume
-    consumers.sound_effects.speaker_volume = volume
     return consumers

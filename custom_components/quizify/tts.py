@@ -23,10 +23,12 @@ from typing import TYPE_CHECKING, Any
 from .game import tts_phrases
 from .game.state import GamePhase, QuizifyGameState, RoundSummary
 from .ha_service import fire_and_forget_service
-from .house_settings import HouseSettings, clean_str
+from .house_settings import HouseSettings, VoiceStatus, clean_str
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
+
+    from .speaker_volume import SpeakerVolume
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -77,6 +79,8 @@ class QuizifyTTSAnnouncer:
         tts_entity_id: str | None = None,
         media_player_entity_id: str | None = None,
         settings: HouseSettings | None = None,
+        voice_status: VoiceStatus | None = None,
+        speaker_volume: SpeakerVolume | None = None,
     ) -> None:
         """Build the announcer.
 
@@ -92,6 +96,9 @@ class QuizifyTTSAnnouncer:
             tts_entity=tts_entity_id, media_player=media_player_entity_id
         )
         self._game = game_state
+        # Shared with the room sounds, which keep off the speaker while the
+        # voice owns it (#1185, #1348).
+        self.voice_status = voice_status if voice_status is not None else VoiceStatus()
         # None means "never spoken yet" so the first call always passes
         # the throttle. (Initializing to 0.0 would block when
         # ``time.monotonic()`` happens to start near zero on the host —
@@ -141,7 +148,7 @@ class QuizifyTTSAnnouncer:
         self._pending_intro: str | None = None
         # Sets the host's volume before a line and restores it after (#1185);
         # wired by house.py, ``None`` on the dev server and in unit tests.
-        self.speaker_volume: Any = None
+        self.speaker_volume: SpeakerVolume | None = speaker_volume
 
     # ------------------------------------------------------------------
     # Per-game configuration (#281)
@@ -186,7 +193,7 @@ class QuizifyTTSAnnouncer:
         self._pending_intro = None
         # The room sounds read this to keep off the speaker while the voice
         # owns it (#1185).
-        self._settings.voice_active = self._enabled and self.is_configured
+        self.voice_status.voice_active = self._enabled and self.is_configured
 
     # There is deliberately no export/restore_runtime_config pair any more
     # (#789). It existed only because an options reload rebuilt this announcer
