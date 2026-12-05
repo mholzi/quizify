@@ -1,7 +1,7 @@
 {
   "name": "Géographie",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "geography",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "medium",
       "fun_fact": "Le K2 se dresse à la frontière entre le Pakistan et la Chine. Il passe pour plus difficile à gravir que l'Everest.",
       "category": "Géographie"
+    },
+    {
+      "id": "geo_fr_161",
+      "question": "Dans quel parc national se trouve cette source chaude ?",
+      "answers": [
+        {"text": "Yosemite", "correct": false},
+        {"text": "Yellowstone", "correct": true},
+        {"text": "Banff", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les anneaux colorés de la Grand Prismatic Spring sont des tapis de bactéries. Presque rien ne survit au centre, à environ 70 °C : il reste donc clair et bleu. L'eau refroidit vers le bord, et différents microbes teintent chaque bande de température en jaune, orange et rouge.",
+      "category": "Géographie",
+      "image_url": "/quizify/static/img/packs/geography/yellowstone-spring.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "geo_fr_162",
+      "question": "Dans quelle ville se trouve cette statue ?",
+      "answers": [
+        {"text": "New York", "correct": true},
+        {"text": "Boston", "correct": false},
+        {"text": "Philadelphie", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La statue de la Liberté a traversé l'Atlantique depuis la France en 1885, dans 214 caisses, et n'a été assemblée que sur l'île. Sa peau de cuivre mesure à peine deux millimètres d'épaisseur : c'est l'armature de fer à l'intérieur qui porte toute la figure.",
+      "category": "Géographie",
+      "image_url": "/quizify/static/img/packs/geography/statue-of-liberty.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "geo_fr_163",
+      "question": "Quel détroit sépare ici l'Europe de l'Afrique ?",
+      "answers": [
+        {"text": "Le Bosphore", "correct": false},
+        {"text": "L'Øresund", "correct": false},
+        {"text": "Le détroit de Gibraltar", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À son point le plus étroit, le détroit ne mesure qu'environ 14 kilomètres de large. L'eau s'y échange sur deux couches : l'eau atlantique, moins salée, entre en surface, tandis que l'eau méditerranéenne, plus salée, ressort en dessous.",
+      "category": "Géographie",
+      "image_url": "/quizify/static/img/packs/geography/strait-of-gibraltar.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "geo_fr_164",
+      "question": "Quel fleuve se dessine ici, de nuit, vu de l'espace ?",
+      "answers": [
+        {"text": "Le Gange", "correct": false},
+        {"text": "Le Nil", "correct": true},
+        {"text": "Le Danube", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Presque tous les Égyptiens vivent sur l'étroite bande le long du Nil et dans son delta, soit quelques pour cent de la superficie du pays. C'est pourquoi la bande de lumière s'arrête si brusquement là où commence le désert.",
+      "category": "Géographie",
+      "image_url": "/quizify/static/img/packs/geography/nile-delta-night.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "geo_fr_165",
+      "question": "Dans quel pays se trouve ce monument ?",
+      "answers": [
+        {"text": "L'Iran", "correct": false},
+        {"text": "L'Ouzbékistan", "correct": false},
+        {"text": "L'Inde", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Taj Mahal, à Agra, a été commencé en 1632 comme tombeau de Mumtaz Mahal, épouse de l'empereur moghol Shah Jahan. L'image est un photochrome d'environ 1890 : une photographie en noir et blanc dont les couleurs ont été posées à la main au moment de l'impression.",
+      "category": "Géographie",
+      "image_url": "/quizify/static/img/packs/geography/taj-mahal.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "geo_fr_156",

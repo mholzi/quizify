@@ -42,7 +42,8 @@ class ImageSet:
 
     Started as a pair; the Spanish packs join their theme as a third member
     rather than getting a folder of their own, which is the whole reason the
-    six of them cost question text and no licence work at all.
+    six of them cost question text and no licence work at all. The French
+    packs are the fourth member for the same reason (#1327).
     """
 
     folder: str
@@ -62,16 +63,66 @@ class ImageSet:
 PACK_SETS = (
     ImageSet(
         "nature",
-        ("tiere-natur.json", "animals-nature.json", "naturaleza-es.json"),
+        (
+            "tiere-natur.json",
+            "animals-nature.json",
+            "naturaleza-es.json",
+            "animaux-nature-fr.json",
+        ),
         # 149 -> 147: the English pack lost off-topic physics and word-origin
         # questions on purpose (#1054).
         147,
     ),
-    ImageSet("geography", ("geographie.json", "geography.json", "geografia-es.json"), 149),
-    ImageSet("history", ("geschichte-de.json", "history-en.json", "historia-es.json"), 149),
-    ImageSet("science", ("wissenschaft-de.json", "science-en.json", "ciencia-es.json"), 150),
-    ImageSet("tech", ("technik-de.json", "tech-en.json", "tecnologia-es.json"), 150),
-    ImageSet("food", ("essen-de.json", "food-en.json", "comida-es.json"), 150),
+    ImageSet(
+        "geography",
+        (
+            "geographie.json",
+            "geography.json",
+            "geografia-es.json",
+            "geographie-fr.json",
+        ),
+        149,
+    ),
+    ImageSet(
+        "history",
+        (
+            "geschichte-de.json",
+            "history-en.json",
+            "historia-es.json",
+            "histoire-fr.json",
+        ),
+        149,
+    ),
+    ImageSet(
+        "science",
+        (
+            "wissenschaft-de.json",
+            "science-en.json",
+            "ciencia-es.json",
+            "sciences-fr.json",
+        ),
+        150,
+    ),
+    ImageSet(
+        "tech",
+        (
+            "technik-de.json",
+            "tech-en.json",
+            "tecnologia-es.json",
+            "technologie-fr.json",
+        ),
+        150,
+    ),
+    ImageSet(
+        "food",
+        (
+            "essen-de.json",
+            "food-en.json",
+            "comida-es.json",
+            "cuisine-fr.json",
+        ),
+        150,
+    ),
     # Three sets carry fewer than five. A picture whose licence stops at a
     # border cannot ship (#793, #794, #739, #817), and where no
     # worldwide-public-domain replacement was found the question stayed and
@@ -83,17 +134,45 @@ PACK_SETS = (
     # whose releases carry a national tag and nothing wider (#817); three of
     # its four questions are now text questions, and the fourth shows the
     # Estadio Centenario as it stands today rather than in 1930.
-    ImageSet("sport", ("sport-de.json", "sport-en.json", "deportes-es.json"), 148, 4),
+    ImageSet(
+        "sport",
+        (
+            "sport-de.json",
+            "sport-en.json",
+            "deportes-es.json",
+            "sport-fr.json",
+        ),
+        148, 4,
+    ),
     ImageSet(
         "worldcup",
-        ("weltmeisterschaft.json", "world-cup.json", "copa-mundial-es.json"),
+        (
+            "weltmeisterschaft.json",
+            "world-cup.json",
+            "copa-mundial-es.json",
+            "coupe-du-monde-fr.json",
+        ),
         99,
         1,
     ),
-    ImageSet("music", ("musik-de.json", "music-en.json", "musica-es.json"), 150),
+    ImageSet(
+        "music",
+        (
+            "musik-de.json",
+            "music-en.json",
+            "musica-es.json",
+            "musique-fr.json",
+        ),
+        150,
+    ),
     ImageSet(
         "popculture",
-        ("popkultur.json", "pop-culture.json", "cultura-pop-es.json"),
+        (
+            "popkultur.json",
+            "pop-culture.json",
+            "cultura-pop-es.json",
+            "culture-pop-fr.json",
+        ),
         # 149 -> 144 -> 132: twelve English questions that duplicate a fact
         # already asked in a fitting pack, then twelve more off-topic ones,
         # were removed on purpose (#1054).

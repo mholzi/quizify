@@ -1,7 +1,7 @@
 {
   "name": "Musique",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "music",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "hard",
       "fun_fact": "Sept pays participaient à ce premier concours, organisé à Lugano ; Lys Assia a chanté deux chansons.",
       "category": "Musique"
+    },
+    {
+      "id": "mus_fr_161",
+      "question": "Quel compositeur est représenté sur ce tableau de 1820 ?",
+      "answers": [
+        {"text": "Johannes Brahms", "correct": false},
+        {"text": "Ludwig van Beethoven", "correct": true},
+        {"text": "Franz Schubert", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beethoven n'a posé que quelques fois pour Joseph Stieler et a travaillé à sa Missa solemnis entre les séances : le manuscrit qu'il tient à la main porte précisément ce titre.",
+      "category": "Musique",
+      "image_url": "/quizify/static/img/packs/music/beethoven-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "mus_fr_162",
+      "question": "Dans quelle ville italienne travaillait le fabricant de ce violon ?",
+      "answers": [
+        {"text": "Crémone", "correct": true},
+        {"text": "Naples", "correct": false},
+        {"text": "Florence", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Antonio Stradivari a construit environ 1 100 instruments à Crémone, dont quelque 650 subsistent. Pourquoi ils sonnent ainsi reste débattu : le vernis, la densité du bois et les étés froids de ces décennies ont tous été avancés comme explication.",
+      "category": "Musique",
+      "image_url": "/quizify/static/img/packs/music/stradivari-violin.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "mus_fr_163",
+      "question": "Quel appareil cet homme a-t-il présenté en 1877 ?",
+      "answers": [
+        {"text": "Le gramophone", "correct": false},
+        {"text": "La radio", "correct": false},
+        {"text": "Le phonographe", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le phonographe d'Edison enregistrait sur un cylindre recouvert d'une feuille d'étain. Le tout premier enregistrement de l'histoire fut sa propre récitation de « Mary Had a Little Lamb », et la relecture l'abîmait déjà à moitié.",
+      "category": "Musique",
+      "image_url": "/quizify/static/img/packs/music/edison-phonograph.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "mus_fr_164",
+      "question": "Qu'y a-t-il sur cette feuille ?",
+      "answers": [
+        {"text": "Une partition manuscrite", "correct": true},
+        {"text": "Une carte", "correct": false},
+        {"text": "Un registre d'impôts", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'écriture musicale de Beethoven était notoire : ratures, collages, plume appuyée au point de percer le papier. Les copistes refusaient parfois de travailler à partir de ses manuscrits.",
+      "category": "Musique",
+      "image_url": "/quizify/static/img/packs/music/beethoven-manuscript.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "mus_fr_165",
+      "question": "Quel instrument à clavier est représenté ici ?",
+      "answers": [
+        {"text": "Un piano", "correct": false},
+        {"text": "Un clavecin", "correct": true},
+        {"text": "Un harmonium", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un clavecin pince ses cordes au lieu de les frapper : le volume reste le même quelle que soit la force avec laquelle on appuie. C'est exactement ce qui a rendu le piano séduisant dès 1700 environ : il pouvait enfin jouer fort et doux.",
+      "category": "Musique",
+      "image_url": "/quizify/static/img/packs/music/harpsichord.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "mus_fr_156",

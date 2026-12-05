@@ -1,7 +1,7 @@
 {
   "name": "Histoire",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "history",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "hard",
       "fun_fact": "La construction a pris une vingtaine d'années, à partir de 1632, à Agra.",
       "category": "Histoire"
+    },
+    {
+      "id": "hist_fr_161",
+      "question": "Qui a réalisé en 1903 le premier vol motorisé avec cet engin ?",
+      "answers": [
+        {"text": "Otto Lilienthal", "correct": false},
+        {"text": "Les frères Wright", "correct": true},
+        {"text": "Louis Blériot", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le premier vol, le 17 décembre 1903, a duré 12 secondes et couvert 36 mètres, soit moins que l'envergure d'un Boeing 747 moderne. La quatrième tentative du même jour a atteint 260 mètres.",
+      "category": "Histoire",
+      "image_url": "/quizify/static/img/packs/history/wright-first-flight.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "hist_fr_162",
+      "question": "À quelle crise appartient cette célèbre photographie de 1936 ?",
+      "answers": [
+        {"text": "La Grande Dépression", "correct": true},
+        {"text": "La Première Guerre mondiale", "correct": false},
+        {"text": "Le choc pétrolier", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dorothea Lange a photographié Florence Owens Thompson dans un camp de cueilleurs de pois en Californie, six prises en dix minutes. Le gouvernement a ensuite envoyé de la nourriture au camp, mais la famille était déjà repartie.",
+      "category": "Histoire",
+      "image_url": "/quizify/static/img/packs/history/migrant-mother.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "hist_fr_163",
+      "question": "Quel président américain est représenté ici ?",
+      "answers": [
+        {"text": "Ulysses S. Grant", "correct": false},
+        {"text": "Andrew Jackson", "correct": false},
+        {"text": "Abraham Lincoln", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alexander Gardner a réalisé ce portrait en novembre 1863, quelques jours avant le discours de Gettysburg. Lincoln est le premier président américain que la photographie a suivi de près : plus de 130 images de lui subsistent.",
+      "category": "Histoire",
+      "image_url": "/quizify/static/img/packs/history/lincoln-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "hist_fr_164",
+      "question": "Quel navire quitte ici Southampton le 10 avril 1912 ?",
+      "answers": [
+        {"text": "Le Lusitania", "correct": false},
+        {"text": "Le Titanic", "correct": true},
+        {"text": "Le Britannic", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cinq jours plus tard, il reposait au fond de la mer. Seules trois des quatre cheminées étaient réelles : la dernière servait à la ventilation, et c'est l'effet produit par quatre cheminées qui comptait.",
+      "category": "Histoire",
+      "image_url": "/quizify/static/img/packs/history/titanic-southampton.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "hist_fr_165",
+      "question": "Quel événement de 1989 a amené cette foule devant la porte de Brandebourg ?",
+      "answers": [
+        {"text": "Le soulèvement du 17 juin 1953", "correct": false},
+        {"text": "Le blocus de Berlin", "correct": false},
+        {"text": "La chute du mur de Berlin", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mur s'est ouvert le 9 novembre 1989, mais la porte de Brandebourg elle-même seulement le 22 décembre : pendant six semaines, le monument le plus célèbre de la ville est resté en zone interdite pendant que la fête battait son plein à côté.",
+      "category": "Histoire",
+      "image_url": "/quizify/static/img/packs/history/brandenburg-gate-1989.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "hist_fr_156",

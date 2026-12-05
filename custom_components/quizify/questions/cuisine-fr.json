@@ -1,7 +1,7 @@
 {
   "name": "Cuisine",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "food",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "easy",
       "fun_fact": "Ils repèrent l'odeur du champignon sous la terre, près des racines des chênes.",
       "category": "Cuisine"
+    },
+    {
+      "id": "cui_fr_161",
+      "question": "Que verse la servante dans le bol sur ce tableau ?",
+      "answers": [
+        {"text": "Du lait", "correct": true},
+        {"text": "De l'huile", "correct": false},
+        {"text": "Du vin", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vermeer a peint La Laitière vers 1660. Le pain sur la table et le bol évoquent un pudding au pain, un plat de restes, peint avec un bleu qui coûtait alors plus cher que l'or.",
+      "category": "Cuisine",
+      "image_url": "/quizify/static/img/packs/food/milkmaid.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "cui_fr_162",
+      "question": "Que mangent les personnages de ce tableau de 1885 ?",
+      "answers": [
+        {"text": "Des navets", "correct": false},
+        {"text": "Des haricots", "correct": false},
+        {"text": "Des pommes de terre", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Van Gogh voulait que l'on voie que les mains qui creusent la terre sont les mêmes que celles qui plongent dans le plat. Son frère Théo trouvait le tableau trop sombre ; Van Gogh l'a longtemps considéré comme son meilleur.",
+      "category": "Cuisine",
+      "image_url": "/quizify/static/img/packs/food/potato-eaters.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "cui_fr_163",
+      "question": "Qu'est-ce qui est empilé sur cette nature morte hollandaise de 1615 ?",
+      "answers": [
+        {"text": "Des meules de fromage", "correct": true},
+        {"text": "Des miches de pain", "correct": false},
+        {"text": "Des pains de beurre", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les fromages empilés étaient un symbole de statut à l'âge d'or néerlandais : ils montraient à la fois le commerce, la richesse et un garde-manger bien rempli. Le plateau de la table s'incline volontairement vers le spectateur, pour que tout soit visible en même temps.",
+      "category": "Cuisine",
+      "image_url": "/quizify/static/img/packs/food/cheese-still-life.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "cui_fr_164",
+      "question": "Quel animal est posé sur la table ici ?",
+      "answers": [
+        {"text": "Un calmar", "correct": false},
+        {"text": "Un homard", "correct": true},
+        {"text": "Une carpe", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le homard était le produit de luxe de ces natures mortes de banquet : cuit, rouge, cher, périssable. C'est précisément pour cela qu'il est là : ces tableaux montrent l'abondance et rappellent qu'elle ne se conserve pas.",
+      "category": "Cuisine",
+      "image_url": "/quizify/static/img/packs/food/lobster-still-life.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "cui_fr_165",
+      "question": "Quel fruit est coupé en deux sur cette aquarelle ?",
+      "answers": [
+        {"text": "Une mangue", "correct": false},
+        {"text": "Un melon", "correct": false},
+        {"text": "Un ananas", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Du point de vue botanique, un ananas n'est pas un seul fruit mais de nombreuses petites baies soudées entre elles. La planche provient d'une collection d'environ 7 500 aquarelles commandées par le ministère américain de l'Agriculture avant l'existence de la photographie en couleur.",
+      "category": "Cuisine",
+      "image_url": "/quizify/static/img/packs/food/pineapple-watercolour.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "cui_fr_156",
