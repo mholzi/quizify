@@ -88,6 +88,9 @@ def handler(game: QuizifyGameState) -> QuizifyWebSocketHandler:
     runtime = _FakeRuntime(game._runtime.data_dir)  # type: ignore[attr-defined]
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
+    # Token store loaded and empty: a fresh install, where the first admin
+    # claim is token-free (#1339).
+    h._conn._admin_token_loaded = True
     h._conn.broadcast = AsyncMock()
     h._conn.send = AsyncMock()
     h._conn.send_error = AsyncMock()

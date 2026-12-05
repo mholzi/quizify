@@ -1,4 +1,4 @@
-"""Admin-crown decision for a player join (#208, #358, #389, #995, #1124).
+"""Admin-crown decision for a player join (#208, #358, #389, #995, #1124, #1339).
 
 Moved out of ``QuizifyWebSocketHandler._resolve_admin_claim`` (issue #1124)
 and split into one helper per case, unchanged. The handler keeps
@@ -41,12 +41,15 @@ def resolve_admin_claim(
 
     * no claim, but the slot carries an inherited crown — strip it
       unless the join proves ownership (#389);
+    * a claim carrying a valid admin token — the crown goes to this slot,
+      off any other holder, connected or not (#1339);
     * a *connected* admin under another name — refuse the claim (#208);
-    * first claim (no admin at all) — granted, token-free;
+    * first claim (no admin at all) — granted token-free only while no
+      admin token has ever been issued, i.e. on a fresh install (#1339);
     * a same-name reclaim of the stale admin's own slot — the crown stays
       only against a valid admin token, as in the no-claim case (#1312);
-    * a *stale* admin under a DIFFERENT name — transfer the crown only
-      against a valid admin token (#358).
+    * a *stale* admin under a DIFFERENT name — no transfer without a
+      valid admin token (#358; with one, the token case above applies).
 
     Admin-as-player: trust `is_admin: true` in the join message.
 
@@ -62,8 +65,9 @@ def resolve_admin_claim(
       - The user's home LAN is generally trusted.
       - Nabu Casa already requires HA auth to reach the
         integration through its tunnel.
-      - "First admin claims it" still applies; only one admin
-        slot exists per game.
+      - "First admin claims it" only applies until the first admin
+        token is issued (#1339); after that every claim needs the
+        token. Only one admin slot exists per game.
     The persisted admin token is still validated for the pure
     admin-dashboard WebSocket connect (`?role=admin&token=...`),
     which is the higher-stakes path. Player joins are simpler.
@@ -73,14 +77,21 @@ def resolve_admin_claim(
         _vet_inherited_crown(handler, player_obj, name, data)
         return
 
+    if _has_valid_admin_token(handler, data):
+        # #1339: the admin token is the host's proof, so it wins over
+        # whoever wears the crown now — a connected player-admin included.
+        # Checked before the #208 guard: otherwise a guest who got crowned
+        # (or simply holds the slot) locks the real host out, and
+        # kick_player refuses to remove an admin.
+        _crown_token_holder(game_state, player_obj, name)
+        return
+
     if _other_admin_holds_crown(game_state, name):
         return
 
     stale_admin = game_state.get_admin()
     if stale_admin is None:
-        # First claim (no admin at all) stays token-free (the documented
-        # Beatify trust trade-off).
-        player_obj.is_admin = True
+        _grant_first_claim(handler, player_obj, name)
         return
 
     if _is_same_slot(stale_admin, name):
@@ -94,13 +105,70 @@ def resolve_admin_claim(
         _vet_inherited_crown(handler, player_obj, name, data)
         return
 
-    _transfer_crown_from_stale_admin(handler, stale_admin, player_obj, name, data)
+    _deny_stale_admin_transfer(stale_admin, name)
 
 
 def _has_valid_admin_token(handler: QuizifyWebSocketHandler, data: dict) -> bool:
     """True when the join carries a valid admin session token (#358, #389)."""
     claim_token = data.get("admin_token")
     return bool(claim_token and handler._conn.validate_admin_token(claim_token))
+
+
+def _admin_token_ever_issued(handler: QuizifyWebSocketHandler) -> bool:
+    """True when an admin token exists, or may exist (#1339).
+
+    An unreadable token store (#873) leaves ``_admin_token_loaded`` false;
+    "don't know" counts as issued, the same CLOSED posture the dashboard
+    bootstrap takes (``try_bootstrap_admin``).
+    """
+    conn = handler._conn
+    return conn._admin_session_token is not None or not conn._admin_token_loaded
+
+
+def _grant_first_claim(
+    handler: QuizifyWebSocketHandler,
+    player_obj: PlayerSession,
+    name: str,
+) -> None:
+    """Nobody wears the crown: grant it token-free only on a fresh install."""
+    # #1339: the token-free first claim (the documented Beatify trust
+    # trade-off) used to apply whenever nobody held the crown. #389/#1312
+    # strip a crown a guest inherits under the host's name, which leaves
+    # the game with no admin at all; the next ``is_admin: true`` under any
+    # other name then walked through here. Same end state with no attacker
+    # frame when the host's phone sleeps past the lobby grace and their
+    # row is removed. Once a token exists the host's tabs carry it
+    # (player-core.js, admin.js read it from localStorage), so the token
+    # is the rule for every claim. Before the first token is issued (the
+    # host has never opened /quizify/admin) there is nothing to prove with,
+    # and the first claim stays token-free.
+    if _admin_token_ever_issued(handler):
+        _LOGGER.warning(
+            "Admin claim denied for %s: no admin holds the crown, but an "
+            "admin token has been issued and the join carries no valid "
+            "one (#1339)",
+            name,
+        )
+        player_obj.is_admin = False
+        return
+    player_obj.is_admin = True
+
+
+def _crown_token_holder(
+    game_state: QuizifyGameState,
+    player_obj: PlayerSession,
+    name: str,
+) -> None:
+    """Crown *player_obj* against a valid token, demoting every other admin."""
+    player_obj.is_admin = False
+    while (other := game_state.get_admin()) is not None:
+        other.is_admin = False
+        _LOGGER.info(
+            "Crown transferred from %s to %s: valid admin token (#358, #1339)",
+            other.name,
+            name,
+        )
+    player_obj.is_admin = True
 
 
 def _vet_inherited_crown(
@@ -194,39 +262,24 @@ def _is_same_slot(stale_admin: PlayerSession, name: str) -> bool:
     return stale_admin.name.lower() == name.lower()
 
 
-def _transfer_crown_from_stale_admin(
-    handler: QuizifyWebSocketHandler,
+def _deny_stale_admin_transfer(
     stale_admin: PlayerSession,
-    player_obj: PlayerSession,
     name: str,
-    data: dict,
 ) -> None:
-    """Move the crown off a stale admin, only against a valid token (#358)."""
+    """Refuse a token-less crown transfer off a stale admin (#358)."""
     # #358: transferring the crown from a stale admin to a
     # DIFFERENT name is the takeover vector. During the host's
     # reload / wifi blip the real admin is momentarily
     # disconnected (so has_other_admin() is False), and any LAN
     # client sending `is_admin: true` under a new name would
     # otherwise demote the host and seize control mid-game.
-    # Require proof: a valid admin session token in the join.
-    # Fail SOFT — no error, just no crown — so we don't
-    # reintroduce the brittle token state machine DESIGN.md
-    # warns about; the legit host still recovers via the
-    # token-based reconnect path, which preserves is_admin on
-    # their own slot.
-    if not _has_valid_admin_token(handler, data):
-        _LOGGER.warning(
-            "Crown transfer denied for %s: no valid admin "
-            "token; stale admin %s keeps the crown",
-            name,
-            stale_admin.name,
-        )
-        return
-
-    stale_admin.is_admin = False
-    player_obj.is_admin = True
-    _LOGGER.info(
-        "Crown transferred from stale admin %s to %s",
-        stale_admin.name,
+    # A join WITH a valid admin token never gets here: it is crowned
+    # up front (``_crown_token_holder``, #1339). Fail SOFT — no error,
+    # just no crown — so we don't reintroduce the brittle token state
+    # machine DESIGN.md warns about.
+    _LOGGER.warning(
+        "Crown transfer denied for %s: no valid admin "
+        "token; stale admin %s keeps the crown",
         name,
+        stale_admin.name,
     )
