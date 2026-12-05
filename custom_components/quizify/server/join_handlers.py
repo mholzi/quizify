@@ -28,7 +28,10 @@ from custom_components.quizify.game.player_registry import sanitize_player_name
 from custom_components.quizify.game.state import (
     GamePhase,
 )
-from custom_components.quizify.server.connection import RECONNECT_REMOVED
+from custom_components.quizify.server.connection import (
+    RECONNECT_EXPIRED,
+    RECONNECT_REMOVED,
+)
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
 
@@ -132,6 +135,10 @@ async def handle_join(
         name = f"{original_name} {counter}"
         counter += 1
 
+    # #1338: whether ``add_player`` is about to hand over a slot that already
+    # exists (a lobby name-rejoin or a ghost reclaim) rather than create one.
+    reclaimed_slot = game_state.get_player(name) is not None
+
     success, error_code = game_state.add_player(
         name, connection_id, reclaim_by_name=name in reaped
     )
@@ -150,6 +157,18 @@ async def handle_join(
 
         # Cancel pending removal on reconnect
         handler._conn.cancel_pending_removal(name)
+
+        # #1338: a slot taken over by name has exactly one live token holder:
+        # whoever just typed the name. Every token issued for it before is
+        # revoked first. Otherwise the earlier holder and the name-rejoiner
+        # both hold a valid token, and a ``reconnect`` with the stray one
+        # mid-game moves the seat (score, and the crown if it is the host's)
+        # to its socket, which add_player's rule "during gameplay a slot is
+        # reclaimed ONLY by token" exists to prevent. The earlier holder's
+        # phone now gets ``reconnect_failed`` and joins as "Name 2" instead
+        # of fighting over the row.
+        if reclaimed_slot:
+            handler._conn.clear_player_tokens(name, RECONNECT_EXPIRED)
 
         # Generate session token for reconnect
         session_token = handler._conn.create_session_token(name)
