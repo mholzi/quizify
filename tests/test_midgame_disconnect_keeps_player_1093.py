@@ -51,7 +51,7 @@ def room(tmp_path: Path, monkeypatch):  # noqa: ANN201
     anna_ws = _ws()
     game.add_player("Anna", handler._conn.connection_id(anna_ws))
     game.add_player("Ben", handler._conn.connection_id(_ws()))
-    token = handler._conn.create_session_token("Anna")
+    token = handler._conn.tokens.issue("Anna")
     return game, handler, anna_ws, token
 
 
@@ -81,7 +81,7 @@ async def test_a_long_midgame_disconnect_keeps_row_score_and_token(room) -> None
     assert anna.connected is False
     assert anna.score == 80
     assert any(p.name == "Anna" for p in game.get_players())
-    assert handler._conn.get_player_for_token(token) == "Anna", (
+    assert handler._conn.tokens.resolve(token) == "Anna", (
         "the session token was cleared, so the reconnect would fail"
     )
     handler._conn.cancel_pending_removal("Anna")
@@ -101,7 +101,7 @@ async def test_the_departed_player_leaves_once_the_room_is_back_in_the_lobby(
     await asyncio.sleep(GRACE * 3)
 
     assert game.get_player("Anna") is None
-    assert handler._conn.get_player_for_token(token) is None
+    assert handler._conn.tokens.resolve(token) is None
 
 
 @pytest.mark.asyncio
@@ -112,4 +112,4 @@ async def test_a_lobby_disconnect_is_still_removed_after_the_grace(room) -> None
     await _anna_drops(handler, anna_ws)
 
     assert game.get_player("Anna") is None
-    assert handler._conn.get_player_for_token(token) is None
+    assert handler._conn.tokens.resolve(token) is None

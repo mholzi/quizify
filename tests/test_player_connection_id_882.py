@@ -173,7 +173,7 @@ async def test_reconnect_maps_back_to_the_same_player(
     first_id = alice.connection_id
     assert game.get_player_by_connection(first_id) is alice
 
-    token = handler._conn.create_session_token("Alice")
+    token = handler._conn.tokens.issue("Alice")
     await handler._handle_disconnect(first_ws, was_admin=False)
     assert alice.connected is False
 
@@ -201,7 +201,7 @@ async def test_a_message_on_the_new_socket_is_attributed_to_that_player(
     """The reconnect is only real if the next tap scores for the right person."""
     first_ws = _connect(handler)
     await handler._handle_join(first_ws, {"name": "Alice"}, game)
-    token = handler._conn.create_session_token("Alice")
+    token = handler._conn.tokens.issue("Alice")
     await handler._handle_disconnect(first_ws, was_admin=False)
 
     second_ws = _connect(handler)

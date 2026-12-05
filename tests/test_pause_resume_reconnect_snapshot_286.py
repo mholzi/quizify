@@ -258,7 +258,7 @@ async def test_admin_reconnect_auto_resume_broadcasts_to_players(
     alice_ws = bind(h._conn, game, "Alice", _ws())
 
     # Issue a session token for Host so reconnect resolves it.
-    token = h._conn.create_session_token("Host")
+    token = h._conn.tokens.issue("Host")
 
     # WE pause because the admin disconnected.
     assert game.pause(reason="admin_disconnected") is True

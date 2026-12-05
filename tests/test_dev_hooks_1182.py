@@ -99,6 +99,6 @@ async def test_restart_reads_back_the_running_game_marker(tmp_path: Path) -> Non
         body = await r.json()
         assert body["was_running"] is True
         assert body["notice"]["reason"] == "restart"
-        assert handler._conn.reconnect_failure_reason("any-old-token") == "restart"
+        assert handler._conn.tokens.failure_reason("any-old-token") == "restart"
     finally:
         await client.close()

@@ -292,13 +292,13 @@ async def test_the_phone_is_told_only_when_she_was_out(
     handler._conn.broadcast = AsyncMock()
 
     first = _Socket()
-    token = handler._conn.create_session_token("Clara")
+    token = handler._conn.tokens.issue("Clara")
     await handler._handle_reconnect(first, {"session_token": token}, game)
     assert first.of_type("reconnected")[0]["welcome_back_score"] is None
 
     game.take_out_of_scoring("Anna")
     second = _Socket()
-    token = handler._conn.create_session_token("Anna")
+    token = handler._conn.tokens.issue("Anna")
     await handler._handle_reconnect(second, {"session_token": token}, game)
     assert second.of_type("reconnected")[0]["welcome_back_score"] == 1240
     assert serialize_scoring_status(game)["out"] == []

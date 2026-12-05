@@ -130,7 +130,7 @@ async def test_session_token_is_issued_under_the_slot_name(
     await handler._handle_join(_ws(), {"name": "HOSTIE"}, game)
 
     token = _joined_frame(handler)["session_token"]
-    assert handler._conn.get_player_for_token(token) == "Hostie"
+    assert handler._conn.tokens.resolve(token) == "Hostie"
 
 
 @pytest.mark.asyncio

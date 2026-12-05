@@ -98,14 +98,14 @@ async def test_finale_to_lobby_keeps_every_seat_and_session(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState
 ) -> None:
     _finished_game(game)
-    handler._conn._session_tokens["tok-anna"] = ("Anna", 9e12)
+    handler._conn.tokens._session_tokens["tok-anna"] = ("Anna", 9e12)
     handler._conn.cleanup = AsyncMock()  # type: ignore[method-assign]
 
     await handler._handle_back_to_lobby(_ws(), game)
 
     assert game.phase == GamePhase.LOBBY
     assert sorted(p.name for p in game.get_players()) == ["Anna", "Ben"]
-    assert "tok-anna" in handler._conn._session_tokens
+    assert "tok-anna" in handler._conn.tokens._session_tokens
     # Removal timers of seats that went away must survive: no cleanup().
     handler._conn.cleanup.assert_not_called()
     # Nothing stale for the lobby to show.

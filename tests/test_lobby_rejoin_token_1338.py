@@ -101,8 +101,8 @@ class TestLobbyNameRejoinToken1338:
 
         rejoin_ws, rejoin_token = await _join(handler, game, {"name": "Ben"})
 
-        assert handler._conn.get_player_for_token(owner_token) is None
-        assert handler._conn.get_player_for_token(rejoin_token) == "Ben"
+        assert handler._conn.tokens.resolve(owner_token) is None
+        assert handler._conn.tokens.resolve(rejoin_token) == "Ben"
         seat = game.get_player("Ben")
         assert seat.connection_id == handler._conn.connection_id(rejoin_ws)
 
@@ -150,8 +150,8 @@ class TestLobbyNameRejoinToken1338:
 
         # The owner comes back by name and holds the row again.
         owner_ws, owner_token = await _join(handler, game, {"name": "Ben"})
-        assert handler._conn.get_player_for_token(rejoin_token) is None
-        assert handler._conn.get_player_for_token(owner_token) == "Ben"
+        assert handler._conn.tokens.resolve(rejoin_token) is None
+        assert handler._conn.tokens.resolve(owner_token) == "Ben"
 
         _start(game)
         game.get_player("Ben").score = 900
@@ -187,7 +187,7 @@ class TestLobbyNameRejoinToken1338:
         # The host comes back with the admin token and re-claims the crown.
         host_ws, _ = await _join(handler, game, host_claim)
         assert game.get_player("Markus").is_admin is True
-        assert handler._conn.get_player_for_token(rejoin_token) is None
+        assert handler._conn.tokens.resolve(rejoin_token) is None
 
         _start(game)
 
@@ -215,8 +215,8 @@ class TestLobbyNameRejoinToken1338:
 
         _new_ws, new_token = await _join(handler, game, {"name": "Ben"})
 
-        assert handler._conn.get_player_for_token(owner_token) is None
-        assert handler._conn.get_player_for_token(new_token) == "Ben"
+        assert handler._conn.tokens.resolve(owner_token) is None
+        assert handler._conn.tokens.resolve(new_token) == "Ben"
 
     @pytest.mark.asyncio
     async def test_new_slot_leaves_other_tokens_alone(self, handler, game) -> None:
@@ -226,8 +226,8 @@ class TestLobbyNameRejoinToken1338:
 
         _ws_a, ana_token = await _join(handler, game, {"name": "Ana"})
 
-        assert handler._conn.get_player_for_token(ben_token) == "Ben"
-        assert handler._conn.get_player_for_token(ana_token) == "Ana"
+        assert handler._conn.tokens.resolve(ben_token) == "Ben"
+        assert handler._conn.tokens.resolve(ana_token) == "Ana"
 
     @pytest.mark.asyncio
     async def test_token_reconnect_keeps_working(self, handler, game) -> None:

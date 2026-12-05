@@ -1475,7 +1475,7 @@ class QuizifyWebSocketHandler:
                     break
             gs.remove_player(name)
             # Clean up session tokens for this player
-            self._conn.clear_player_tokens(name)
+            self._conn.tokens.revoke_player(name)
             # Coalesced roster broadcast (#453).
             self._mark_roster_dirty("player_left")
             _LOGGER.info("Removed disconnected player after grace period: %s", name)

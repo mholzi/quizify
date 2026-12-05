@@ -92,7 +92,7 @@ class TestReconnectFailedContract:
     ) -> None:
         """Token is valid but the player was fully removed (game ended/reset):
         the server must still emit ``reconnect_failed`` and drop the token."""
-        token = handler._conn.create_session_token("Foo")
+        token = handler._conn.tokens.issue("Foo")
         # Player exists only in the token map, never added to game_state →
         # game_state.get_player("Foo") is None, the stale-token branch.
         ws = _ws()
@@ -101,4 +101,4 @@ class TestReconnectFailedContract:
         )
         assert "reconnect_failed" in _sent_types(ws)
         # Stale token must be purged so it can't resurrect later.
-        assert handler._conn.get_player_for_token(token) is None
+        assert handler._conn.tokens.resolve(token) is None

@@ -134,12 +134,9 @@ async def test_the_session_token_resolves_to_the_stored_player(
     await handler._handle_join(_ws(), {"name": raw}, game)
 
     canonical = sanitize_player_name(raw)
-    token = next(
-        (t for t, (n, _) in handler._conn._session_tokens.items() if n == canonical),
-        None,
-    )
+    token = next(iter(handler._conn.tokens.live_tokens_for(canonical)), None)
     assert token is not None, "no token was issued under the stored name"
-    assert game.get_player(handler._conn.get_player_for_token(token)) is not None
+    assert game.get_player(handler._conn.tokens.resolve(token)) is not None
 
 
 @pytest.mark.parametrize("raw", CHANGED_BY_SANITIZE)
