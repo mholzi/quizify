@@ -1,7 +1,7 @@
 {
   "name": "Culture pop",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "popculture",
   "questions": [
     {
@@ -2754,6 +2754,62 @@
       "difficulty": "hard",
       "fun_fact": "Né en Sicile, il a grandi en Belgique, dans la région de Mons.",
       "category": "Culture pop"
+    },
+    {
+      "id": "pop_fr_161",
+      "question": "De quel film de 1902 provient cette image ?",
+      "answers": [
+        {"text": "Nosferatu", "correct": false},
+        {"text": "Le Voyage dans la Lune", "correct": true},
+        {"text": "Metropolis", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Georges Méliès était prestidigitateur avant de faire du cinéma. La fusée dans l'œil de la Lune est l'une des plus anciennes images que presque tout le monde reconnaît sans avoir vu le film.",
+      "category": "Culture pop",
+      "image_url": "/quizify/static/img/packs/popculture/voyage-dans-la-lune.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pop_fr_162",
+      "question": "Quelle star du cinéma muet est représentée ici ?",
+      "answers": [
+        {"text": "Buster Keaton", "correct": false},
+        {"text": "Harold Lloyd", "correct": false},
+        {"text": "Charlie Chaplin", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaplin a inventé Charlot en un après-midi, au service des costumes : pantalon trop large, veste trop serrée, chaussures trop grandes, et une canne. Le personnage est apparu dans plus de soixante-dix films.",
+      "category": "Culture pop",
+      "image_url": "/quizify/static/img/packs/popculture/charlie-chaplin.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pop_fr_163",
+      "question": "De quel film de 1922 vient ce vampire ?",
+      "answers": [
+        {"text": "Dracula", "correct": false},
+        {"text": "Nosferatu", "correct": true},
+        {"text": "Le Golem", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le studio a filmé « Dracula » de Bram Stoker sans acheter les droits, en changeant les noms. La veuve de Stoker a porté plainte, un tribunal a ordonné la destruction des copies, et le film ne survit que parce que des copies avaient déjà quitté l'Allemagne.",
+      "category": "Culture pop",
+      "image_url": "/quizify/static/img/packs/popculture/nosferatu.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "pop_fr_164",
+      "question": "À quel mouvement cinématographique appartient cette affiche de 1920 ?",
+      "answers": [
+        {"text": "Le néoréalisme italien", "correct": false},
+        {"text": "La Nouvelle Vague française", "correct": false},
+        {"text": "L'expressionnisme allemand", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "« Le Cabinet du docteur Caligari » a été tourné dans des décors peints : les murs de travers, les maisons penchées et même les ombres au sol étaient peints plutôt qu'éclairés.",
+      "category": "Culture pop",
+      "image_url": "/quizify/static/img/packs/popculture/caligari-poster.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "pop_fr_132",

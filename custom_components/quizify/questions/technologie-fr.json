@@ -1,7 +1,7 @@
 {
   "name": "Technologie",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "tech",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "easy",
       "fun_fact": "André-Marie Ampère a fondé l'électrodynamique dans les années 1820 ; le volt rend hommage à l'Italien Volta et le watt à l'Écossais James Watt.",
       "category": "Technologie"
+    },
+    {
+      "id": "tech_fr_161",
+      "question": "Qu'est-ce qui remplit cette salle dans les années 1940 ?",
+      "answers": [
+        {"text": "Un central téléphonique", "correct": false},
+        {"text": "L'un des premiers ordinateurs", "correct": true},
+        {"text": "Un studio de radio", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'ENIAC occupait toute une salle, pesait 27 tonnes et calculait avec quelque 18 000 tubes à vide. Le programmer demandait de rebrancher des câbles, un travail accompli par six mathématiciennes, qui prenait des jours.",
+      "category": "Technologie",
+      "image_url": "/quizify/static/img/packs/tech/eniac.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_fr_162",
+      "question": "Quelle méthode de production montre cette photographie de 1913 ?",
+      "answers": [
+        {"text": "La chaîne de montage mobile", "correct": true},
+        {"text": "L'impression 3D", "correct": false},
+        {"text": "Le montage artisanal à l'unité", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chaîne mobile de Henry Ford a fait passer le temps de montage d'une voiture de plus de douze heures à environ quatre-vingt-dix minutes. C'est ce qui a rendu la Ford T assez bon marché pour les ouvriers qui la construisaient.",
+      "category": "Technologie",
+      "image_url": "/quizify/static/img/packs/tech/ford-assembly-line.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_fr_163",
+      "question": "Qu'était cet engin de 1957 ?",
+      "answers": [
+        {"text": "Une bouée météo", "correct": false},
+        {"text": "Une sonde des grands fonds", "correct": false},
+        {"text": "Le premier satellite artificiel", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spoutnik 1 était une sphère d'aluminium de 58 centimètres, dotée de quatre antennes qui n'émettaient qu'un bip. Cela suffisait : les radioamateurs du monde entier pouvaient l'entendre, et l'Occident entendait le coup d'envoi de la course à l'espace.",
+      "category": "Technologie",
+      "image_url": "/quizify/static/img/packs/tech/sputnik.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_fr_164",
+      "question": "À quoi servait ce morceau de carton en informatique ?",
+      "answers": [
+        {"text": "De dissipateur thermique", "correct": false},
+        {"text": "De support de données", "correct": true},
+        {"text": "De filtre d'imprimante", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une carte perforée contenait 80 caractères, bien moins qu'un tweet. Ses 80 colonnes survivent encore dans le terminal standard, dont les lignes ont exactement cette largeur.",
+      "category": "Technologie",
+      "image_url": "/quizify/static/img/packs/tech/punch-card.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_fr_165",
+      "question": "Quel engin est représenté ici ?",
+      "answers": [
+        {"text": "Une station spatiale", "correct": false},
+        {"text": "Un rover martien", "correct": false},
+        {"text": "Un module lunaire", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eagle pesait 15 tonnes au lancement et certaines parties de sa coque étaient plus fines qu'une canette : il n'avait jamais à traverser une atmosphère. Son ordinateur de bord fonctionnait avec environ 64 kilo-octets de mémoire.",
+      "category": "Technologie",
+      "image_url": "/quizify/static/img/packs/tech/lunar-module.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "tech_fr_156",

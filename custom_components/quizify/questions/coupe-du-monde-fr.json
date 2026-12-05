@@ -1,7 +1,7 @@
 {
   "name": "Coupe du Monde",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "worldcup",
   "season": {
     "start": "06-01",
@@ -2234,6 +2234,20 @@
       "difficulty": "easy",
       "fun_fact": "Il jouait à domicile, à Montevideo.",
       "category": "Coupe du Monde"
+    },
+    {
+      "id": "coupe_du_monde_fr_161",
+      "question": "Pour quel événement ce stade de Montevideo a-t-il été construit en 1930 ?",
+      "answers": [
+        {"text": "La première Coupe du monde de football", "correct": true},
+        {"text": "Les Jeux olympiques", "correct": false},
+        {"text": "La première Copa América", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'Estadio Centenario n'était pas terminé au début du tournoi : la pluie avait retardé la construction, et les premiers matchs ont dû se jouer dans des stades plus petits de la ville.",
+      "category": "Coupe du Monde",
+      "image_url": "/quizify/static/img/packs/worldcup/estadio-centenario.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "coupe_du_monde_fr_107",

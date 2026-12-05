@@ -5,6 +5,10 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+### 🖼️ French picture questions
+
+Ten French theme packs (Géographie, Histoire, Cuisine, Musique, Sciences, Technologie, Animaux et nature, Sport, Culture pop, Coupe du Monde) now carry the same 44 picture questions as the German, English and Spanish packs, so a French game shows pictures without picking the Picture Round pack (#1327).
+
 ## [1.30.0-RC1] — 2026-12-05
 
 **Your Lobby, Your Rules**

@@ -1,7 +1,7 @@
 {
   "name": "Animaux et nature",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "nature",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "easy",
       "fun_fact": "La chouette, la chauve-souris et le hérisson sortent à la tombée de la nuit.",
       "category": "Animaux et nature"
+    },
+    {
+      "id": "nat_fr_161",
+      "question": "Quel oiseau marin est-ce ?",
+      "answers": [
+        {"text": "Le macareux moine", "correct": true},
+        {"text": "Le petit pingouin", "correct": false},
+        {"text": "Le fulmar boréal", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un macareux peut porter plus de 60 petits poissons en travers du bec : des picots orientés vers l'arrière, sur le palais, retiennent les prises pendant qu'il continue à chasser.",
+      "category": "Animaux et nature",
+      "image_url": "/quizify/static/img/packs/nature/puffin.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "nat_fr_162",
+      "question": "Quel rapace est perché sur ce rocher ?",
+      "answers": [
+        {"text": "Le pygargue à tête blanche", "correct": true},
+        {"text": "L'aigle royal", "correct": false},
+        {"text": "Le balbuzard pêcheur", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La tête blanche n'apparaît qu'à environ cinq ans. Les jeunes pygargues sont entièrement bruns, ce qui explique qu'on les confonde si souvent avec des aigles royaux.",
+      "category": "Animaux et nature",
+      "image_url": "/quizify/static/img/packs/nature/bald-eagle.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "nat_fr_163",
+      "question": "Que montrent ces photographies de 1902 ?",
+      "answers": [
+        {"text": "Des cristaux de neige", "correct": true},
+        {"text": "Des diatomées", "correct": false},
+        {"text": "Des cristaux de sel", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wilson Bentley a photographié plus de 5 000 cristaux de neige au microscope sans jamais en trouver deux identiques. Il les recueillait sur une planche de velours noir avant qu'ils ne fondent.",
+      "category": "Animaux et nature",
+      "image_url": "/quizify/static/img/packs/nature/snowflake.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "nat_fr_164",
+      "question": "Dans quoi la station spatiale plonge-t-elle ici le regard ?",
+      "answers": [
+        {"text": "Dans l'œil d'un ouragan", "correct": true},
+        {"text": "Dans un cratère volcanique", "correct": false},
+        {"text": "Dans un tourbillon de la banquise", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans l'œil, l'air est presque immobile et souvent sans nuages. Les dégâts se produisent dans le mur qui l'entoure, là où l'air monte le plus vite.",
+      "category": "Animaux et nature",
+      "image_url": "/quizify/static/img/packs/nature/hurricane-iss.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "nat_fr_165",
+      "question": "Qu'est-ce qui brille en vert au-dessus de la courbure de la Terre ?",
+      "answers": [
+        {"text": "Une aurore polaire", "correct": true},
+        {"text": "Les éclairs d'un orage", "correct": false},
+        {"text": "Des cendres volcaniques", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le vert vient d'atomes d'oxygène situés à 100 à 150 km d'altitude, frappés par des particules du vent solaire. Plus haut encore, le même processus produit une lueur rouge.",
+      "category": "Animaux et nature",
+      "image_url": "/quizify/static/img/packs/nature/aurora-iss.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "nat_fr_156",

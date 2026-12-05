@@ -1,7 +1,7 @@
 {
   "name": "Sciences",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "science",
   "questions": [
     {
@@ -3258,6 +3258,76 @@
       "difficulty": "hard",
       "fun_fact": "Il a obtenu environ 313 000 km/s. Foucault, avec un miroir tournant, s'est rapproché de la vraie valeur en 1862.",
       "category": "Sciences"
+    },
+    {
+      "id": "sci_fr_161",
+      "question": "Quelle technique a produit cette image d'une main en 1895 ?",
+      "answers": [
+        {"text": "Les ultrasons", "correct": false},
+        {"text": "Les rayons X", "correct": true},
+        {"text": "La résonance magnétique", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wilhelm Conrad Röntgen a photographié la main de sa femme Anna Bertha ; la tache sombre est son alliance. Elle aurait dit : « J'ai vu ma mort. » Röntgen n'a jamais breveté la méthode.",
+      "category": "Sciences",
+      "image_url": "/quizify/static/img/packs/science/first-x-ray.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sci_fr_162",
+      "question": "Quel physicien est représenté ici ?",
+      "answers": [
+        {"text": "Niels Bohr", "correct": false},
+        {"text": "Max Planck", "correct": false},
+        {"text": "Albert Einstein", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le prix Nobel 1921 d'Einstein ne récompensait pas la relativité mais l'explication de l'effet photoélectrique : le comité jugeait encore la relativité trop incertaine.",
+      "category": "Sciences",
+      "image_url": "/quizify/static/img/packs/science/einstein-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sci_fr_163",
+      "question": "Quelle scientifique est représentée ici ?",
+      "answers": [
+        {"text": "Marie Curie", "correct": true},
+        {"text": "Lise Meitner", "correct": false},
+        {"text": "Rosalind Franklin", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marie Curie reste la seule personne à avoir reçu des prix Nobel dans deux sciences différentes : la physique en 1903, la chimie en 1911. Ses cahiers sont encore assez radioactifs pour être conservés dans des boîtes en plomb.",
+      "category": "Sciences",
+      "image_url": "/quizify/static/img/packs/science/marie-curie.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sci_fr_164",
+      "question": "Quel télescope a pris cette image au cœur de la nébuleuse de l'Aigle ?",
+      "answers": [
+        {"text": "Le télescope spatial James Webb", "correct": false},
+        {"text": "Le télescope spatial Hubble", "correct": true},
+        {"text": "Le Very Large Telescope", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Piliers de la création sont des tours de gaz et de poussière où naissent de nouvelles étoiles. Le plus haut mesure environ quatre années-lumière, soit à peu près la distance du Soleil à l'étoile la plus proche.",
+      "category": "Sciences",
+      "image_url": "/quizify/static/img/packs/science/pillars-of-creation.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sci_fr_165",
+      "question": "Quel instrument a rendu possible ce dessin de 1665 ?",
+      "answers": [
+        {"text": "Le télescope", "correct": false},
+        {"text": "La chambre noire", "correct": false},
+        {"text": "Le microscope", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La « Micrographia » de Robert Hooke montrait une puce à une taille que personne n'avait jamais vue. Dans le même livre, il a appelé « cellules » les compartiments qu'il avait trouvés dans le liège, d'après les cellules d'un monastère.",
+      "category": "Sciences",
+      "image_url": "/quizify/static/img/packs/science/hooke-flea.webp",
+      "reveal_style": "progressive"
     },
     {
       "id": "sci_fr_156",

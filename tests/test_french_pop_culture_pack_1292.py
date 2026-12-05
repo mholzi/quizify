@@ -3,10 +3,11 @@
 French UI landed in #1261 and the first packs followed. Pop Culture is an
 ordinary (non-seasonal) pack, so these tests pin that it sits next to the
 German, English and Spanish packs without colliding, that it carries the same
-shape (160 questions, five estimates at the same position and with the same
+shape (160 text and estimate questions plus the picture questions of
+#1327, five estimates at the same position and with the same
 answer/min/max as the English pack, same easy/medium/hard split) and the
 content rules every pack follows (no answer in the title, estimates inside
-their range, no pictures).
+their range, pictures only where #1327 put them).
 """
 
 from __future__ import annotations
@@ -81,7 +82,7 @@ def test_french_pool_is_playable_with_the_real_pack() -> None:
 
 def test_shape_and_mix() -> None:
     qs = _pack()["questions"]
-    assert len(qs) == 160
+    assert len(qs) == 160 + 4  # 4 picture questions (#1327)
     ids = [q["id"] for q in qs]
     assert len(ids) == len(set(ids))
     assert all(i.startswith("pop_fr_") for i in ids)
@@ -92,7 +93,13 @@ def test_shape_and_mix() -> None:
     for q in qs:
         assert q["difficulty"] in {"easy", "medium", "hard"}
         assert q["fun_fact"].strip()
-        assert "image_url" not in q
+        # Picture questions arrive in #1327; the pictures themselves are
+        # guarded in test_pack_images_554.py, here only the shape.
+        if "image_url" in q:
+            assert q["image_url"].startswith(
+                "/quizify/static/img/packs/popculture/"
+            ), q["id"]
+            assert q["reveal_style"] == "progressive", q["id"]
         if q.get("type") == "estimate":
             assert q["min"] <= q["answer"] <= q["max"], q["id"]
             continue
@@ -109,7 +116,10 @@ def test_difficulty_mix_and_estimates_match_the_english_pack() -> None:
             for d in ("easy", "medium", "hard")
         }
 
-    fr = _pack()["questions"]
+    # The French pack was cut to the length of the other languages' packs,
+    # whose count already includes their pictures, so its written questions
+    # are what compares (#1327 added the pictures on top).
+    fr = [q for q in _pack()["questions"] if not q.get("image_url")]
     en = _load("pop-culture")["questions"]
     assert mix(fr) == mix(en)
     fr_est = [q for q in fr if q.get("type") == "estimate"]

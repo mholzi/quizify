@@ -1,7 +1,7 @@
 {
   "name": "Sport",
   "language": "fr",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "sport",
   "questions": [
     {
@@ -1863,6 +1863,62 @@
       "difficulty": "medium",
       "fun_fact": "Au Québec, le mot « football » désigne plutôt le football nord-américain.",
       "category": "Sport"
+    },
+    {
+      "id": "sport_fr_161",
+      "question": "Quel athlète est-ce, aux Jeux olympiques de Berlin en 1936 ?",
+      "answers": [
+        {"text": "Paavo Nurmi", "correct": false},
+        {"text": "Jesse Owens", "correct": true},
+        {"text": "Jim Thorpe", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jesse Owens a remporté quatre médailles d'or à Berlin. Au saut en longueur, c'est son rival allemand Luz Long qui l'a conseillé avant le dernier essai : les deux hommes ont quitté le stade bras dessus, bras dessous.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/jesse-owens-1936.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_fr_162",
+      "question": "Quel sport est pratiqué sur cette photographie de 1915 ?",
+      "answers": [
+        {"text": "Le cricket", "correct": false},
+        {"text": "Le golf", "correct": false},
+        {"text": "Le baseball", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Babe Ruth a débuté comme lanceur avant de devenir le frappeur le plus célèbre du jeu. Son transfert de Boston à New York reste considéré comme le plus lourd de conséquences de l'histoire du baseball.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/babe-ruth.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_fr_163",
+      "question": "De quelle course date cette photographie de 1903 ?",
+      "answers": [
+        {"text": "Le Tour de France", "correct": true},
+        {"text": "Le marathon de Berlin", "correct": false},
+        {"text": "Les 24 Heures du Mans", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Maurice Garin a remporté le premier Tour de France en 1903 : six étapes, 2 428 kilomètres et près de trois heures d'avance. Les coureurs n'avaient alors aucune équipe d'assistance : une panne se réparait soi-même, et un cadre cassé signifiait une marche jusqu'à la forge la plus proche.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/tour-de-france-1903.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_fr_164",
+      "question": "Quel sport cette joueuse française a-t-elle popularisé dans les années 1920 ?",
+      "answers": [
+        {"text": "Le hockey", "correct": false},
+        {"text": "Le badminton", "correct": false},
+        {"text": "Le tennis", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Suzanne Lenglen n'a perdu qu'un seul match entre 1919 et 1926. Elle jouait en jupe mi-mollet, sans corset et les avant-bras nus, ce qui choquait presque autant le public de 1920 que ses coups.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/suzanne-lenglen.webp",
+      "reveal_style": "progressive"
     },
     {
           "id": "sport_fr_156",

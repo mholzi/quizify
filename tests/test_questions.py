@@ -105,7 +105,9 @@ class TestLoadCategory:
             # additions of five do not threaten that. If every pack gains its
             # ten, they all move together anyway.
             assert count >= 95, f"{cat} has only {count} questions (floor: 95)"
-            assert count <= 160, f"{cat} has {count} questions (ceiling: 160)"
+            # 165: the French packs gained their picture questions on top of
+            # 160 written and estimate ones (#1327).
+            assert count <= 165, f"{cat} has {count} questions (ceiling: 165)"
 
 
 class TestValidateAnswer:

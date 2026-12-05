@@ -4,7 +4,7 @@ French UI landed in #1261, with Geography, History, Animals & Nature,
 Technology, Music and Christmas as the first packs. These tests pin that
 Food & Drink sits next to them without colliding with the German pack, and
 the content rules every pack follows (durable facts, no answer in the title,
-estimates inside their range, no pictures).
+estimates inside their range, pictures only where #1327 put them).
 """
 
 from __future__ import annotations
@@ -73,7 +73,7 @@ def test_french_pool_is_playable_with_the_real_pack() -> None:
 
 def test_shape_and_mix_match_the_other_food_packs() -> None:
     qs = _pack()["questions"]
-    assert 150 <= len(qs) <= 160
+    assert 150 <= len(qs) <= 160 + 5
     ids = [q["id"] for q in qs]
     assert len(ids) == len(set(ids))
     assert all(i.startswith("cui_fr_") for i in ids)
@@ -83,7 +83,13 @@ def test_shape_and_mix_match_the_other_food_packs() -> None:
     for q in qs:
         assert q["difficulty"] in {"easy", "medium", "hard"}
         assert q["fun_fact"].strip()
-        assert "image_url" not in q
+        # Picture questions arrive in #1327; the pictures themselves are
+        # guarded in test_pack_images_554.py, here only the shape.
+        if "image_url" in q:
+            assert q["image_url"].startswith(
+                "/quizify/static/img/packs/food/"
+            ), q["id"]
+            assert q["reveal_style"] == "progressive", q["id"]
         if q.get("type") == "estimate":
             assert q["min"] <= q["answer"] <= q["max"], q["id"]
             continue
