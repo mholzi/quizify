@@ -34,6 +34,10 @@ from .estimate_controller import EstimateController
 from .highlights import compute_superlatives
 from .hot_seat_controller import HotSeatController
 from .lightning_controller import LightningController
+from .out_of_scoring import (  # noqa: F401 - TV_LEADERBOARD_ROWS re-exported
+    TV_LEADERBOARD_ROWS,
+    OutOfScoringController,
+)
 from .participant import Participant
 from .phase_controller import GamePhase, PhaseController, TickResolution
 from .player import PlayerSession
@@ -50,6 +54,7 @@ from .questions import (
     Question,
     QuestionBank,
 )
+from .round_close_controller import RoundCloseController
 from .scoring import calculate_podium
 from .scoring_engine import ScoreComputation, ScoringEngine
 from .team import ANSWER_CHANGE_LOCK_SECONDS, Team, TeamRegistry
@@ -67,10 +72,6 @@ if TYPE_CHECKING:
 
 _LOGGER = logging.getLogger(__name__)
 
-#: How many rows the television's in-game leaderboard shows (``max`` in
-#: ``dashboard.js::renderLeaderboard``, #429). A guest below the fold left
-#: nothing on screen that would need explaining (#1150).
-TV_LEADERBOARD_ROWS = 5
 
 # GamePhase moved to phase_controller (issue #188) but is re-exported here so
 # the many `from .state import GamePhase` / `from .game.state import GamePhase`
@@ -296,6 +297,8 @@ class QuizifyGameState:
         self._powerups_enabled: bool = True
         self._wager_controller = WagerController(self)
         self._powerup_controller = PowerUpController(self)
+        self._out_of_scoring = OutOfScoringController(self)
+        self._round_close = RoundCloseController(self)
 
         # Estimate scoring and team settlement (#275/#365/#602), moved out of
         # this class in #1116. Neither keeps state of its own; this class
@@ -1523,74 +1526,8 @@ class QuizifyGameState:
             )
 
     def _do_evaluate_round(self) -> RoundSummary:
-        """Internal: evaluate the round, build summary, transition to ANSWER_REVEAL."""
-        question = self._current_question
-        if question is None:
-            # Hard invariant: this method is only called when a round is
-            # active. If the question is gone, the caller violated the
-            # state machine. Raise so the bug is visible instead of
-            # silently returning None and crashing downstream. (#144.)
-            raise RuntimeError(
-                "_do_evaluate_round called with no active question"
-            )
-
-        # Estimate rounds (#275) are scored by closeness across all players,
-        # not per-answer correctness, so they short-circuit the MC
-        # correctness/scoring path below. Both paths end in ``_close_round``,
-        # which owns the summary, the phase transition, the calibrator feed,
-        # the stats and the broadcast (#810).
-        if question.is_estimate:
-            return self._evaluate_estimate_round(question)
-
-        # Team mode (#365): settle each team's standing answer before the
-        # per-player pass below reads `submitted`. Exactly one member is scored
-        # per team — the one whose tap stands — so the team earns one score per
-        # round, which is what "a team behaves like a single player" means.
-        if self.team_mode:
-            self._settle_team_answers()
-
-        correct_answer = self._question_bank.get_correct_answer(question)
-
-        # Build per-player correctness from cached `last_answer_correct`
-        # set during submit_answer (#145). No second validate_answer call,
-        # and no `current_answer or -1` bug that misclassified answer
-        # index 0 as a timeout.
-        player_correct: dict[str, bool] = {}
-        for player in self._player_registry.players.values():
-            if not player.submitted:
-                # Timeout: the player never submitted this round, so they score
-                # 0 for it and their streak breaks.
-                #
-                # On the FINAL round the wager is resolved anyway, as a loss
-                # (#653). This reverses #301, where a timeout left the stake
-                # untouched so a sleeping phone cost nothing. The Hot Seat
-                # auction (#616) cannot inherit that rule — there the stake buys
-                # the right to answer alone, so sitting the question out would
-                # mean taking the round for free — and two settlement rules side
-                # by side would be worse than either. Both are strict now.
-                player.streak = 0
-                self._wager_controller.settle_timeout(player)
-                player.record_round_result("timeout")
-                # Record round_score, not a literal 0 (#472). For a genuine
-                # timeout this is 0 (reset_round zeroed it and the player never
-                # submitted), but a pre-submit STEAL can have folded points into
-                # this player's round_score before they timed out. The reveal's
-                # AnswerResult below already reports points_earned=round_score,
-                # so the round_scores history and Top-Score aggregation must
-                # match — appending 0 here under-counted that stolen amount.
-                player.round_scores.append(player.round_score)
-                player_correct[player.name] = False
-            else:
-                is_correct = player.last_answer_correct
-                player_correct[player.name] = is_correct
-                player.record_round_result("correct" if is_correct else "wrong")
-                player.round_scores.append(player.round_score)
-            # Count this round toward the player's "rounds played" tally
-            # regardless of timeout/answer — what matters for the late-joiner
-            # average is that they've experienced a scored round.
-            player.rounds_played += 1
-
-        return self._close_round(question, correct_answer, player_correct)
+        """Delegate: see :meth:`RoundCloseController.do_evaluate_round`."""
+        return self._round_close.do_evaluate_round()
 
     def _close_round(
         self,
@@ -1601,127 +1538,14 @@ class QuizifyGameState:
         estimate: dict[str, Any] | None = None,
         calibration_correctness: dict[str, bool] | None = None,
     ) -> RoundSummary:
-        """The tail every round evaluator shares (#810).
-
-        Both evaluators used to carry their own copy of this sequence, and the
-        copies had drifted: the estimate path never fed the ``GroupCalibrator``,
-        so since #566 (every pack carries estimate questions) an auto-mode room
-        contributed no signal on those rounds at all. One helper, two callers,
-        no second chance to drift.
-
-        Each caller does its own scoring and hands over:
-
-        * ``correctness`` — participant name -> did they get it right. Drives
-          the per-player ``AnswerResult`` the reveal renders and the
-          per-question stats. For estimate rounds this is the exact-hit test,
-          unchanged.
-        * ``calibration_correctness`` — the same shape, but for the
-          auto-difficulty signal, defaulting to ``correctness``. The estimate
-          path passes a *different* dict on purpose; see
-          ``estimate_within_calibration_band``.
-        * ``estimate`` — the number-line reveal block, MC rounds pass None.
-        """
-        if calibration_correctness is None:
-            calibration_correctness = correctness
-
-        # Build per-player results (connected only).
-        results: list[AnswerResult] = []
-        for player in self._player_registry.players.values():
-            if not player.connected:
-                continue
-            results.append(
-                AnswerResult(
-                    player_id=player.name,
-                    correct=correctness.get(player.name, False),
-                    points_earned=player.round_score,
-                    new_streak=player.streak,
-                    new_total=player.score,
-                    # #1335: the TV's streak chip reads these off the summary.
-                    milestone_bonus=player.round_milestone_bonus,
-                    milestone_streak=player.round_milestone_streak,
-                )
-            )
-
-        # #1150: the normal reveal is where the host's call reaches the room,
-        # before the standings below are built from the ranking.
-        self._tally_missed_round()
-        self._apply_out_of_scoring(announce=True)
-
-        leaderboard = self.get_standings()
-
-        self._round_summary = RoundSummary(
-            question=question,
-            correct_answer=correct_answer,
-            fun_fact=question.fun_fact,
-            results=results,
-            leaderboard=leaderboard,
+        """Delegate: see :meth:`RoundCloseController.close_round`."""
+        return self._round_close.close_round(
+            question,
+            correct_answer,
+            correctness,
             estimate=estimate,
+            calibration_correctness=calibration_correctness,
         )
-
-        self.phase = GamePhase.ANSWER_REVEAL
-
-        # Feed the group-level difficulty calibrator (#40). Signal = the share
-        # of *participating* players who answered correctly. Then advance the
-        # target for the next round. No-op when not in "auto" mode. Rounds with
-        # zero participants carry no signal (the calibrator ignores total<=0).
-        #
-        # #302: base the signal on players who actually SUBMITTED, not merely
-        # connected. Counting every connected-but-idle tab (late joiners, AFK
-        # phones) as wrong dragged the difficulty easier — the opposite of the
-        # intended adaptation, and inconsistent with question_stats.record_round
-        # below, which deliberately excludes timeouts.
-        if self._calibrator is not None:
-            participants = [
-                p for p in self._player_registry.players.values() if p.submitted
-            ]
-            total = len(participants)
-            correct = sum(
-                1
-                for p in participants
-                if calibration_correctness.get(p.name, False)
-            )
-            self._calibrator.record_round(correct=correct, total=total)
-            new_target = self._calibrator.next_target()
-            _LOGGER.debug(
-                "Auto-difficulty: round %d group %d/%d correct, "
-                "avg=%.2f, next target=%s",
-                self.round,
-                correct,
-                total,
-                self._calibrator.average_rate() or 0.0,
-                new_target.value,
-            )
-
-        # Record this round into the per-question stats. Only count
-        # players who actually submitted — timeouts shouldn't blame the
-        # question for the player being away. ``last_elapsed`` was
-        # captured against the round timer in submit_answer.
-        if self._question_stats is not None:
-            try:
-                submitted_results = [
-                    (correctness.get(p.name, False), p.last_elapsed)
-                    for p in self._player_registry.players.values()
-                    if p.submitted
-                ]
-                self._question_stats.record_round(question.id, submitted_results)
-            except Exception:  # noqa: BLE001
-                _LOGGER.exception("Failed to record question stats")
-
-        # Clear the late-joiner flag now that this round (the one they
-        # joined into) has been evaluated. The flag only exists to keep a
-        # mid-round arrival from forcing the full timer on the round they
-        # entered — from their *next* round on they're a full participant
-        # and must count toward all_submitted(). Without this reset the flag
-        # persisted for the rest of the game and late joiners were scored 0
-        # (timeout) every round because all_submitted() never waited for
-        # them. (#255.)
-        for player in self._player_registry.players.values():
-            player.joined_late = False
-
-        _LOGGER.info("Round %d evaluated, transitioning to ANSWER_REVEAL", self.round)
-        self._fire_broadcast("round_evaluated")
-
-        return self._round_summary
 
     def _evaluate_estimate_round(self, question: Question) -> RoundSummary:
         """Delegate: see :meth:`EstimateController.evaluate_round`."""
@@ -2487,155 +2311,56 @@ class QuizifyGameState:
     # player nor ``Team.members`` (#936) is touched and points simply stay.
 
     def _clear_out_of_scoring(self) -> None:
-        self._out_requested.clear()
-        self._out_of_ranking.clear()
-        self._scoring_notices.clear()
+        """Delegate: see :meth:`OutOfScoringController.clear_out_of_scoring`."""
+        self._out_of_scoring.clear_out_of_scoring()
 
     def _late_joiner_seed_score(self) -> int:
-        """The room's average for a newcomer, without whoever the host took out."""
-        excluded: set[str] = set()
-        for entrant in self._out_requested:
-            row = self._participant_by_entrant(entrant)
-            if row is not None:
-                excluded.update(row.members)
-        if not self.team_mode:
-            return self._player_registry.get_average_score(exclude=excluded)
-        # Team mode books points on Team.score and leaves members at 0 (#923),
-        # so averaging PlayerSession.score would seed a newcomer with ~0 against
-        # teams on hundreds of points (#1337). Average over the rows the
-        # leaderboard actually shows (teams plus solo players), same rule as
-        # solo play: only rows that have completed a round count.
-        scored = [
-            row
-            for row in self._all_participants()
-            if row.rounds_played > 0
-            and not (row.members and excluded.issuperset(row.members))
-        ]
-        if not scored:
-            return 0
-        return round(sum(row.score for row in scored) / len(scored))
+        """Delegate: see :meth:`OutOfScoringController.late_joiner_seed_score`."""
+        return self._out_of_scoring.late_joiner_seed_score()
 
     def _player_returned(self, name: str) -> None:
-        """A phone came back: the guest is in again, the count starts over."""
-        player = self._player_registry.get_player(name)
-        if player is not None:
-            player.rounds_missed = 0
-        row = self.get_ranked_participant_for(name)
-        if row is not None:
-            self._out_requested.discard(self._entrant_key(row))
+        """Delegate: see :meth:`OutOfScoringController.player_returned`."""
+        self._out_of_scoring.player_returned(name)
 
     def is_out_of_scoring(self, player_name: str) -> bool:
-        """Whether this player's row is out, as decided or as the room sees it."""
-        row = self.get_ranked_participant_for(player_name)
-        if row is None:
-            return False
-        key = self._entrant_key(row)
-        return key in self._out_requested or key in self._out_of_ranking
+        """Delegate: see :meth:`OutOfScoringController.is_out_of_scoring`."""
+        return self._out_of_scoring.is_out_of_scoring(player_name)
 
     def _people_of(self, row: Participant) -> list[PlayerSession]:
-        roster = self._player_registry.players
-        return [roster[name] for name in row.members if name in roster]
+        """Delegate: see :meth:`OutOfScoringController.people_of`."""
+        return self._out_of_scoring.people_of(row)
 
     def can_take_out_of_scoring(self, row: Participant) -> bool:
-        """The rule behind the button: nobody there, and a round went by.
-
-        A team counts as gone only when every member is, and has missed a round
-        only when all of them have. The host's own departure runs through the
-        pause (``admin_disconnected``) and is not this feature's business.
-        """
-        if self.phase in (GamePhase.LOBBY, GamePhase.FINALE):
-            return False
-        if self._entrant_key(row) in self._out_requested:
-            return False
-        people = self._people_of(row)
-        return bool(people) and all(
-            not p.connected and not p.is_admin and p.rounds_missed >= 1
-            for p in people
-        )
+        """Delegate: see :meth:`OutOfScoringController.can_take_out_of_scoring`."""
+        return self._out_of_scoring.can_take_out_of_scoring(row)
 
     def take_out_of_scoring(self, entrant: str) -> bool:
-        """Take a row out at the next normal reveal. False when not allowed."""
-        row = self._participant_by_entrant(entrant)
-        if row is None or not self.can_take_out_of_scoring(row):
-            return False
-        self._out_requested.add(entrant)
-        return True
+        """Delegate: see :meth:`OutOfScoringController.take_out_of_scoring`."""
+        return self._out_of_scoring.take_out_of_scoring(entrant)
 
     def bring_back_to_scoring(self, entrant: str) -> bool:
-        """Undo the host's call, until the podium. False when there is none."""
-        if self.phase in (GamePhase.LOBBY, GamePhase.FINALE):
-            return False
-        if entrant not in self._out_requested:
-            return False
-        self._out_requested.discard(entrant)
-        return True
+        """Delegate: see :meth:`OutOfScoringController.bring_back_to_scoring`."""
+        return self._out_of_scoring.bring_back_to_scoring(entrant)
 
     def get_scoring_view(self) -> tuple[list[Participant], list[Participant]]:
-        """The host's view: (still ranked, out), by decision rather than by reveal."""
-        ranked: list[Participant] = []
-        out: list[Participant] = []
-        for row in self._all_participants():
-            target = out if self._entrant_key(row) in self._out_requested else ranked
-            target.append(row)
-        return ranked, out
+        """Delegate: see :meth:`OutOfScoringController.get_scoring_view`."""
+        return self._out_of_scoring.get_scoring_view()
 
     def get_out_of_ranking_entrants(self) -> set[str]:
-        """The rows the room currently does not see (a copy)."""
-        return set(self._out_of_ranking)
+        """Delegate: see :meth:`OutOfScoringController.get_out_of_ranking_entrants`."""
+        return self._out_of_scoring.get_out_of_ranking_entrants()
 
     def drain_scoring_notices(self) -> list[dict[str, str]]:
-        """Hand over the sentences for the television, once."""
-        notices = self._scoring_notices
-        self._scoring_notices = []
-        return notices
+        """Delegate: see :meth:`OutOfScoringController.drain_scoring_notices`."""
+        return self._out_of_scoring.drain_scoring_notices()
 
     def _tally_missed_round(self) -> None:
-        """Count this round for everybody it went by without (#1150)."""
-        for player in self._player_registry.players.values():
-            if player.connected:
-                player.rounds_missed = 0
-            elif not player.submitted:
-                player.rounds_missed += 1
+        """Delegate: see :meth:`OutOfScoringController.tally_missed_round`."""
+        self._out_of_scoring.tally_missed_round()
 
     def _apply_out_of_scoring(self, *, announce: bool) -> None:
-        """Bring what the room sees in line with what the host decided.
-
-        ``announce`` queues the television's sentence, only for a row the room
-        was actually reading: the board shows five, and a stranger's name in a
-        banner would explain nothing. The "before" board is the one still on
-        screen, so it ranks by the score from before this round.
-        """
-        # Safety net: nobody who is here stays out, however they got here.
-        for entrant in list(self._out_requested):
-            row = self._participant_by_entrant(entrant)
-            if row is None or any(p.connected for p in self._people_of(row)):
-                self._out_requested.discard(entrant)
-
-        if self._out_requested == self._out_of_ranking:
-            return
-
-        board_before = sorted(
-            self.get_ranked_participants(),
-            key=lambda p: p.score - p.round_score,
-            reverse=True,
-        )[:TV_LEADERBOARD_ROWS]
-        leaving = self._out_requested - self._out_of_ranking
-        returning = self._out_of_ranking - self._out_requested
-        self._out_of_ranking = set(self._out_requested)
-        if not announce:
-            return
-
-        board_after = self.get_standings()[:TV_LEADERBOARD_ROWS]
-        self._scoring_notices.extend(
-            {"kind": "left", "name": p.name}
-            for p in board_before
-            if self._entrant_key(p) in leaving
-        )
-        self._scoring_notices.extend(
-            {"kind": "back", "name": p.name}
-            for p in board_after
-            if self._entrant_key(p) in returning
-        )
+        """Delegate: see :meth:`OutOfScoringController.apply_out_of_scoring`."""
+        self._out_of_scoring.apply_out_of_scoring(announce=announce)
 
     def _keeps_own_score(self, player_name: str) -> bool:
         """Whether this player's points land in a row of their own (#923).
@@ -2653,46 +2378,16 @@ class QuizifyGameState:
         return self._team_registry.get_by_member(player_name) is None
 
     def _entrant_key(self, participant: Participant) -> str:
-        """The key a participant bids, bets and settles under (#804).
-
-        A team's id, a solo player's name. Ids rather than names because
-        nothing stops two teams from carrying the same one (#728/#759) — keyed
-        by name they would collapse into a single entrant, one team's bid
-        overwriting the other's and one settlement paying both.
-        """
-        return participant.team_id or participant.name
+        """Delegate: see :meth:`OutOfScoringController.entrant_key`."""
+        return self._out_of_scoring.entrant_key(participant)
 
     def _participant_by_entrant(self, entrant: str) -> Participant | None:
-        """The team or player an entrant key names, or None (#804).
-
-        The inverse of ``_entrant_key``, and the reason a Hot Seat settlement
-        can land on the leaderboard in team mode: the deltas come back keyed by
-        entrant and are resolved here rather than being written blindly to
-        ``player.score``, which is what put #669's payouts nowhere visible.
-        """
-        team = self._team_registry.get(entrant)
-        if team is not None:
-            return team
-        player = self._player_registry.get_player(entrant)
-        if player is None:
-            return None
-        # A player who is IN a team is not an entrant of their own; their key
-        # never appears in a settlement, and honouring it here would pay a
-        # shadow score.
-        if self._team_registry.get_by_member(entrant) is not None:
-            return None
-        return player
+        """Delegate: see :meth:`OutOfScoringController.participant_by_entrant`."""
+        return self._out_of_scoring.participant_by_entrant(entrant)
 
     def entrant_key_for_player(self, player_name: str) -> str:
-        """The entrant a given player acts as — their team's id, or their name.
-
-        The public form of ``_entrant_key``, used by the WebSocket layer to
-        look a player's bid, bet or bank out of a ``HotSeatRound`` (#804).
-        """
-        participant = self.get_ranked_participant_for(player_name)
-        if participant is None:
-            return player_name
-        return self._entrant_key(participant)
+        """Delegate: see :meth:`OutOfScoringController.entrant_key_for_player`."""
+        return self._out_of_scoring.entrant_key_for_player(player_name)
 
     def get_ranked_participant_for(self, player_name: str) -> Participant | None:
         """The row on the leaderboard that a given player's points land in.
