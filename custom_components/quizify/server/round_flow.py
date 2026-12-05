@@ -4,8 +4,8 @@ Moved out of ``QuizifyWebSocketHandler`` (issue #1124, part 5): module
 functions that take the handler as their first argument. The handler keeps
 every old name as a one-line delegate, because the #746 task registry
 (``_ROUND_SCOPED_TASKS``) names the cancellers as handler methods, the
-broadcasters are wired to ``handler._continue_normal_question`` and
-``handler._close_wager_window``, and the tests call or patch them on the
+broadcasters are wired to ``handler.continue_normal_question`` and
+``handler.close_wager_window``, and the tests call or patch them on the
 handler. The functions call each other through the handler for the same
 reason. The task attributes stay on the handler.
 """
@@ -38,7 +38,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from collections.abc import Callable
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import RoundFlowPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
@@ -46,7 +46,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 async def start_auto_lightning(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Fire the auto Lightning Round mid-game (#285).
@@ -59,7 +59,7 @@ async def start_auto_lightning(
     """
     # Stop any normal-round timer first — the two loops are mutually
     # exclusive.
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
 
     started = game_state.start_lightning_round(
         # Reuse the running game's own pack/difficulty/language selection.
@@ -74,23 +74,23 @@ async def start_auto_lightning(
         _LOGGER.warning(
             "Auto lightning round could not start; continuing normal game"
         )
-        await handler._continue_normal_question(game_state)
+        await handler.continue_normal_question(game_state)
         return
 
     # Broadcast a phase-entry state so every client switches to the
     # lightning view, then the intro splash ("Bolt Burst", #201).
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
-    await handler._conn.broadcast(state)
-    await handler._lightning_out.send_lightning_splash(game_state)
+    await handler.conn.broadcast(state)
+    await handler.lightning_out.send_lightning_splash(game_state)
 
     # Auto-advance: no host tap. The loop itself dismisses the splash after
     # the grace and starts question 1.
-    handler._start_lightning_loop(game_state, auto_dismiss_splash=True)
+    handler.start_lightning_loop(game_state, auto_dismiss_splash=True)
 
 
 async def continue_normal_question(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Start the next normal question without re-checking the LR trigger.
@@ -102,11 +102,11 @@ async def continue_normal_question(
     question = game_state.start_next_question()
     if question is None:
         return
-    await handler._deliver_question(game_state, question)
+    await handler.deliver_question(game_state, question)
 
 
 def start_lightning_loop(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
     *,
     auto_dismiss_splash: bool = False,
@@ -119,33 +119,33 @@ def start_lightning_loop(
     stays here is the task: creating it, parking it on the attribute the
     #746 registry tears down, and surfacing its exceptions.
     """
-    handler._cancel_lightning_loop()
+    handler.cancel_lightning_loop()
     driver = LightningDriver(
-        handler._lightning_out,
+        handler.lightning_out,
         milestones=handler.house_beats,
         splash_grace=handler.LIGHTNING_SPLASH_GRACE,
         splash_hold=handler.AUTO_LIGHTNING_SPLASH_HOLD,
     )
-    handler._lightning_task = asyncio.ensure_future(
+    handler.tasks.lightning_task = asyncio.ensure_future(
         driver.run(game_state, auto_dismiss_splash=auto_dismiss_splash)
     )
-    handler._lightning_task.add_done_callback(handler._log_task_exception)
+    handler.tasks.lightning_task.add_done_callback(handler.log_task_exception)
 
 
-def cancel_lightning_loop(handler: QuizifyWebSocketHandler) -> None:
-    if handler._lightning_task is not None:
-        handler._lightning_task.cancel()
-        handler._lightning_task = None
+def cancel_lightning_loop(handler: RoundFlowPort) -> None:
+    if handler.tasks.lightning_task is not None:
+        handler.tasks.lightning_task.cancel()
+        handler.tasks.lightning_task = None
 
 
-def cancel_hot_seat_loop(handler: QuizifyWebSocketHandler) -> None:
-    if handler._hot_seat_task is not None:
-        handler._hot_seat_task.cancel()
-        handler._hot_seat_task = None
+def cancel_hot_seat_loop(handler: RoundFlowPort) -> None:
+    if handler.tasks.hot_seat_task is not None:
+        handler.tasks.hot_seat_task.cancel()
+        handler.tasks.hot_seat_task = None
 
 
 async def start_hot_seat(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> bool:
     """Open the auction and drive it to the reveal. False means "skipped".
@@ -154,7 +154,7 @@ async def start_hot_seat(
     question is spoken for by the main game (#544) — and the caller falls
     through to the normal round rather than ending it.
     """
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
     if not game_state.start_hot_seat_auction():
         _LOGGER.info("Hot seat auction skipped; continuing normal game")
         return False
@@ -163,17 +163,17 @@ async def start_hot_seat(
     if hs is None:
         return False
 
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
-    await handler._conn.broadcast(state)
-    await handler._hot_seat_out.send_hot_seat_auction(game_state, hs)
+    await handler.conn.broadcast(state)
+    await handler.hot_seat_out.send_hot_seat_auction(game_state, hs)
 
-    handler._start_hot_seat_loop(game_state)
+    handler.start_hot_seat_loop(game_state)
     return True
 
 
 def start_hot_seat_loop(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Arm the Hot Seat driver (#616/#788).
@@ -182,18 +182,18 @@ def start_hot_seat_loop(
     :class:`~custom_components.quizify.game.drivers.HotSeatDriver`; the task
     and the #746 attribute stay here.
     """
-    handler._cancel_hot_seat_loop()
+    handler.cancel_hot_seat_loop()
     driver = HotSeatDriver(
-        handler._hot_seat_out,
+        handler.hot_seat_out,
         milestones=handler.house_beats,
         reveal_hold=handler.HOT_SEAT_REVEAL_HOLD,
     )
-    handler._hot_seat_task = asyncio.ensure_future(driver.run(game_state))
-    handler._hot_seat_task.add_done_callback(handler._log_task_exception)
+    handler.tasks.hot_seat_task = asyncio.ensure_future(driver.run(game_state))
+    handler.tasks.hot_seat_task.add_done_callback(handler.log_task_exception)
 
 
 async def broadcast_state_projected(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
     *,
     extra: dict[str, Any] | None = None,
@@ -212,7 +212,7 @@ async def broadcast_state_projected(
     message. Used by the resume path (#286 #287) so a resumed game reaches
     every screen with correctly-ordered answer buttons.
     """
-    base = handler._snapshot(game_state)
+    base = handler.snapshot(game_state)
 
     # Per-player projected sends.
     player_ws: set[Any] = set()
@@ -220,16 +220,16 @@ async def broadcast_state_projected(
     for player in game_state.get_players():
         if not player.connected:
             continue
-        player_sock = handler._conn.socket_for(player.connection_id)
+        player_sock = handler.conn.socket_for(player.connection_id)
         if player_sock is not None:
             player_ws.add(player_sock)
-        msg = handler._round_messages.project_snapshot_for_player(
+        msg = handler.round_messages.project_snapshot_for_player(
             game_state, snapshot=base, player=player
         )
         msg["type"] = "game_state"
         if extra:
             msg.update(extra)
-        sends.append(handler._conn.send_to_player(player, msg))
+        sends.append(handler.conn.send_to_player(player, msg))
 
     # Raw snapshot for pure admin/dashboard sockets — but skip any socket
     # that is also a player (admin-as-player already got its projected
@@ -238,25 +238,25 @@ async def broadcast_state_projected(
     raw["type"] = "game_state"
     if extra:
         raw.update(extra)
-    for ws, _is_admin in handler._conn.iter_admin_and_dashboard_ws():
+    for ws, _is_admin in handler.conn.iter_admin_and_dashboard_ws():
         if ws.closed or ws in player_ws:
             continue
-        sends.append(handler._conn.send(ws, raw))
+        sends.append(handler.conn.send(ws, raw))
 
     if sends:
         await asyncio.gather(*sends)
 
 
 async def start_next_question(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Start the next question: shuffle answers, broadcast, start timer ticks."""
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
     # #1249: every advance ends the reveal's pause, whoever asked for it. A
     # host who taps Next early lands here too, so the pending auto-advance
     # cannot fire a second advance a few seconds later.
-    handler._cancel_auto_advance()
+    handler.cancel_auto_advance()
 
     # Auto Lightning Round (#285): exactly once per game, when the game is
     # about to enter the pre-picked target round, detour into the fast
@@ -264,14 +264,14 @@ async def start_next_question(
     # host's next advance lands on resume_after_lightning → ANSWER_REVEAL →
     # this same path, which by then sees _lightning_fired and proceeds).
     if game_state.should_trigger_lightning():
-        await handler._start_auto_lightning(game_state)
+        await handler.start_auto_lightning(game_state)
         return
 
     # Hot Seat auction (#616): the same detour shape, one round later or
     # earlier — never the same round, the draw excludes it. A failed start
     # (too few players, no spare question) falls through to the normal
     # question so the game can never wedge on a skipped bonus.
-    if game_state.should_trigger_hot_seat() and await handler._start_hot_seat(
+    if game_state.should_trigger_hot_seat() and await handler.start_hot_seat(
         game_state
     ):
         return
@@ -284,11 +284,11 @@ async def start_next_question(
         # finale broadcast source). No direct broadcast here. (#255.)
         return
 
-    await handler._deliver_question(game_state, question)
+    await handler.deliver_question(game_state, question)
 
 
 async def deliver_question(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
     question: Any,
 ) -> None:
@@ -301,13 +301,13 @@ async def deliver_question(
     exit the tick loop on its first iteration and hang the round.
     """
     if game_state.phase == GamePhase.WAGER_ACTIVE:
-        await handler._open_wager_window(game_state, question)
+        await handler.open_wager_window(game_state, question)
         return
-    await handler._emit_question(game_state, question)
+    await handler.emit_question(game_state, question)
 
 
 async def open_wager_window(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
     question: Any,
 ) -> None:
@@ -317,12 +317,12 @@ async def open_wager_window(
     one task that guarantees the window ends — with or without the
     players — because the task belongs to the #746 registry.
     """
-    await handler._wager_out.send_wager_window(game_state, question)
-    handler._start_wager_window(game_state)
+    await handler.wager_out.send_wager_window(game_state, question)
+    handler.start_wager_window(game_state)
 
 
 def start_wager_window(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Arm the task that closes the betting window at the deadline (#656).
@@ -333,16 +333,16 @@ def start_wager_window(
     than a condition that depends on clients behaving. The wait itself is
     :class:`~custom_components.quizify.game.drivers.WagerWindowDriver`.
     """
-    handler._cancel_wager_window()
+    handler.cancel_wager_window()
     driver = WagerWindowDriver(
-        handler._wager_out,
+        handler.wager_out,
         duration=WAGER_WINDOW_DURATION,
         milestones=handler.house_beats,
     )
-    handler._wager_window_task = asyncio.create_task(driver.run(game_state))
+    handler.tasks.wager_window_task = asyncio.create_task(driver.run(game_state))
 
 
-def cancel_wager_window(handler: QuizifyWebSocketHandler) -> None:
+def cancel_wager_window(handler: RoundFlowPort) -> None:
     """Cancel the pending betting-window deadline, if any.
 
     Never cancels the *calling* task. ``_close_wager_window`` clears the
@@ -354,14 +354,14 @@ def cancel_wager_window(handler: QuizifyWebSocketHandler) -> None:
     zero. Found on the live server, not by a unit test; there is one for
     it now.
     """
-    task = handler._wager_window_task
-    handler._wager_window_task = None
+    task = handler.tasks.wager_window_task
+    handler.tasks.wager_window_task = None
     if task is not None and not task.done() and task is not asyncio.current_task():
         task.cancel()
 
 
 async def close_wager_window(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Close the betting window: arm the timers, then send the question.
@@ -371,15 +371,15 @@ async def close_wager_window(
     player locking in, and the deadline. Whoever arrives second finds the
     phase already flipped and returns without re-emitting the question.
     """
-    handler._cancel_wager_window()
+    handler.cancel_wager_window()
     question = game_state.get_current_question()
     if question is None or not game_state.arm_round_timers():
         return
-    await handler._emit_question(game_state, question)
+    await handler.emit_question(game_state, question)
 
 
 async def emit_question(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
     question: Any,
 ) -> None:
@@ -391,7 +391,7 @@ async def emit_question(
     """
     # #1150: the new round's status first, so a host screen left over from the
     # previous game never filters this game's rows.
-    await handler._send_scoring_status(game_state)
+    await handler.send_scoring_status(game_state)
 
     # Canonical shuffle — used by admin/dashboard and as a fallback.
     indices = list(range(len(question.answers)))
@@ -426,15 +426,15 @@ async def emit_question(
     for player in players_now:
         if not player.connected:
             continue
-        player_msg = handler._round_messages.build_player_question(
+        player_msg = handler.round_messages.build_player_question(
             game_state, question=question, player=player, is_final=is_final
         )
-        question_sends.append(handler._conn.send_to_player(player, player_msg))
+        question_sends.append(handler.conn.send_to_player(player, player_msg))
     if question_sends:
         await asyncio.gather(*question_sends)
 
     # Send question with correct answer to admin
-    admin_msg = handler._round_messages.build_admin_question(
+    admin_msg = handler.round_messages.build_admin_question(
         game_state, question=question
     )
     # Also fan out to TV-dashboard connections so their question-view
@@ -443,7 +443,7 @@ async def emit_question(
     # distribution bars never attach. Admin-as-player still excluded.
     # The TV connects without a token (#604), so it gets the same payload
     # with the answer taken out — see strip_answer_for_dashboard.
-    await handler._conn.broadcast_to_admins_and_dashboards(
+    await handler.conn.broadcast_to_admins_and_dashboards(
         admin_msg, dashboard_message=strip_answer_for_dashboard(admin_msg)
     )
 
@@ -462,7 +462,7 @@ async def emit_question(
     for player in players:
         powerup = game_state.get_player_powerup(player.name)
         if powerup and player.connected:
-            powerup_sends.append(handler._conn.send_to_player(player, {
+            powerup_sends.append(handler.conn.send_to_player(player, {
                 "type": "powerup_assigned",
                 "powerup_type": powerup.value,
             }))
@@ -470,18 +470,18 @@ async def emit_question(
         await asyncio.gather(*powerup_sends)
 
     # Broadcast game state with leaderboard so player sees rankings during game
-    await handler._conn.broadcast(
-        handler._round_messages.build_game_state_with_leaderboard(
+    await handler.conn.broadcast(
+        handler.round_messages.build_game_state_with_leaderboard(
             game_state, players=players
         )
     )
 
     # Start timer tick task
-    handler._start_timer_tick(game_state)
+    handler.start_timer_tick(game_state)
 
 
 def start_timer_tick(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Arm the normal round's countdown driver (#203/#413/#788).
@@ -491,18 +491,18 @@ def start_timer_tick(
     :class:`~custom_components.quizify.game.drivers.NormalRoundDriver`. This
     loop owns only the task and the wire messages it asks for.
     """
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
     # ``TICK_INTERVAL`` is read here rather than defaulted inside the
     # driver so the module-level name stays the single knob a test (or a
     # future runtime setting) can turn.
     driver = NormalRoundDriver(
-        handler._round_out, milestones=handler.house_beats, tick_interval=TICK_INTERVAL
+        handler.round_out, milestones=handler.house_beats, tick_interval=TICK_INTERVAL
     )
-    handler._timer_tick_task = asyncio.ensure_future(driver.run(game_state))
-    handler._timer_tick_task.add_done_callback(handler._log_task_exception)
+    handler.tasks.timer_tick_task = asyncio.ensure_future(driver.run(game_state))
+    handler.tasks.timer_tick_task.add_done_callback(handler.log_task_exception)
 
 
-def cancel_timer_tick(handler: QuizifyWebSocketHandler) -> None:
+def cancel_timer_tick(handler: RoundFlowPort) -> None:
     """Cancel the timer tick task — and the betting window with it.
 
     The two are the same thing from the caller's side: the round's
@@ -511,14 +511,14 @@ def cancel_timer_tick(handler: QuizifyWebSocketHandler) -> None:
     pause, disconnect, next question, …) is what guarantees no path can
     leave a window armed over a round that has already moved on (#656).
     """
-    if handler._timer_tick_task is not None:
-        handler._timer_tick_task.cancel()
-        handler._timer_tick_task = None
-    handler._cancel_wager_window()
+    if handler.tasks.timer_tick_task is not None:
+        handler.tasks.timer_tick_task.cancel()
+        handler.tasks.timer_tick_task = None
+    handler.cancel_wager_window()
 
 
 def cancel_task_group(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     group: tuple[tuple[str, str], ...],
 ) -> None:
     """Run every canceller in one of the registries above (#746).
@@ -532,7 +532,7 @@ def cancel_task_group(
         cancel()
 
 
-def cancel_round_tasks(handler: QuizifyWebSocketHandler) -> None:
+def cancel_round_tasks(handler: RoundFlowPort) -> None:
     """Tear down EVERY round-scoped task (#746).
 
     The one place that owns "the round is over": end game, reset,
@@ -547,11 +547,11 @@ def cancel_round_tasks(handler: QuizifyWebSocketHandler) -> None:
     A deliberate subset should read as one; only a *complete* teardown
     belongs here.
     """
-    handler._cancel_task_group(handler._ROUND_SCOPED_TASKS)
+    handler.cancel_task_group(handler.ROUND_SCOPED_TASKS)
 
 
 def maybe_evaluate_after_dropout(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> bool:
     """Auto-evaluate the live round if a dropout left everyone submitted (#412).
@@ -573,12 +573,12 @@ def maybe_evaluate_after_dropout(
         return False
     if not game_state.all_submitted():
         return False
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
     game_state.evaluate_round()
     return True
 
 
-def schedule_admin_pause(handler: QuizifyWebSocketHandler, admin_name: str) -> None:
+def schedule_admin_pause(handler: RoundFlowPort, admin_name: str) -> None:
     """Schedule a pause to fire ADMIN_REDIRECT_GRACE seconds from now.
 
     If admin reconnects (via session token or fresh join) before the
@@ -586,12 +586,12 @@ def schedule_admin_pause(handler: QuizifyWebSocketHandler, admin_name: str) -> N
     cancels any prior pending task before scheduling a new one, so a
     rapid disconnect-reconnect-disconnect doesn't stack tasks.
     """
-    handler._cancel_admin_pause()
+    handler.cancel_admin_pause()
 
     async def pause_after_grace() -> None:
         try:
             await asyncio.sleep(handler.ADMIN_REDIRECT_GRACE)
-            gs = handler._get_game_state()
+            gs = handler.get_game_state()
             if gs is None:
                 return
             # Final sanity checks before pausing — admin may have
@@ -608,10 +608,10 @@ def schedule_admin_pause(handler: QuizifyWebSocketHandler, admin_name: str) -> N
                 return
             if not gs.pause(reason="admin_disconnected"):
                 return
-            handler._cancel_timer_tick()
-            state = handler._snapshot(gs)
+            handler.cancel_timer_tick()
+            state = handler.snapshot(gs)
             state["type"] = "game_state"
-            await handler._conn.broadcast(state)
+            await handler.conn.broadcast(state)
             _LOGGER.info(
                 "Paused game after admin %s failed to reconnect within %.1fs",
                 admin_name,
@@ -621,14 +621,14 @@ def schedule_admin_pause(handler: QuizifyWebSocketHandler, admin_name: str) -> N
             # Normal path: admin reconnected in time. Don't log.
             pass
 
-    handler._admin_pause_task = asyncio.ensure_future(pause_after_grace())
+    handler.tasks.admin_pause_task = asyncio.ensure_future(pause_after_grace())
     # Surface a crash in the deferred-pause loop (#362/#307) instead of
     # letting "Task exception was never retrieved" leak at GC time.
-    handler._admin_pause_task.add_done_callback(handler._log_task_exception)
+    handler.tasks.admin_pause_task.add_done_callback(handler.log_task_exception)
 
 
 def schedule_auto_advance(
-    handler: QuizifyWebSocketHandler,
+    handler: RoundFlowPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Arm the reveal's auto-advance, if the host switched it on (#1249).
@@ -645,7 +645,7 @@ def schedule_auto_advance(
     not advanced: the countdown is dropped and the reveal waits for the host,
     instead of the game playing itself to the end in an empty room.
     """
-    handler._cancel_auto_advance()
+    handler.cancel_auto_advance()
     seconds = game_state.arm_auto_advance()
     if seconds <= 0:
         return
@@ -655,38 +655,38 @@ def schedule_auto_advance(
     async def advance_after_pause() -> None:
         await asyncio.sleep(seconds)
         if (
-            handler._get_game_state() is not game_state
+            handler.get_game_state() is not game_state
             or game_state.game_id != game_id
             or not game_state.auto_advance_due(round_num)
         ):
             return
         # Leave the slot before advancing: start_next_question cancels
         # whatever task sits there, and that must not be this one.
-        handler._auto_advance_task = None
+        handler.tasks.auto_advance_task = None
         if not any(p.connected for p in game_state.get_players()):
             game_state.clear_auto_advance()
             _LOGGER.info("Auto-advance held: nobody is connected")
-            state = handler._snapshot(game_state)
+            state = handler.snapshot(game_state)
             state["type"] = "game_state"
-            await handler._conn.broadcast(state)
+            await handler.conn.broadcast(state)
             return
         _LOGGER.info("Auto-advance after round %d", round_num)
-        await handler._advance_round(game_state)
+        await handler.advance_round(game_state)
 
-    handler._auto_advance_task = asyncio.ensure_future(advance_after_pause())
-    handler._auto_advance_task.add_done_callback(handler._log_task_exception)
+    handler.tasks.auto_advance_task = asyncio.ensure_future(advance_after_pause())
+    handler.tasks.auto_advance_task.add_done_callback(handler.log_task_exception)
 
 
-def cancel_auto_advance(handler: QuizifyWebSocketHandler) -> None:
+def cancel_auto_advance(handler: RoundFlowPort) -> None:
     """Cancel a pending auto-advance (#1249). Safe when none is pending."""
-    task = handler._auto_advance_task
+    task = handler.tasks.auto_advance_task
     if task is not None and not task.done():
         task.cancel()
-    handler._auto_advance_task = None
+    handler.tasks.auto_advance_task = None
 
 
-def cancel_admin_pause(handler: QuizifyWebSocketHandler) -> None:
+def cancel_admin_pause(handler: RoundFlowPort) -> None:
     """Cancel any pending deferred admin-disconnect pause."""
-    if handler._admin_pause_task and not handler._admin_pause_task.done():
-        handler._admin_pause_task.cancel()
-    handler._admin_pause_task = None
+    if handler.tasks.admin_pause_task and not handler.tasks.admin_pause_task.done():
+        handler.tasks.admin_pause_task.cancel()
+    handler.tasks.admin_pause_task = None

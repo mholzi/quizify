@@ -27,7 +27,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
 
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import BatchPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
@@ -35,7 +35,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 def enqueue_reaction(
-    handler: QuizifyWebSocketHandler,
+    handler: BatchPort,
     player_name: str,
     emoji: str,
 ) -> None:
@@ -47,24 +47,25 @@ def enqueue_reaction(
     order they first arrived. The flush task is (re)started lazily and runs
     exactly one window before draining.
     """
-    handler._reaction_buffer[(player_name, emoji)] = None
-    handler._ensure_reaction_flush()
+    handler.tasks.reaction_buffer[(player_name, emoji)] = None
+    handler.ensure_reaction_flush()
 
 
-def ensure_reaction_flush(handler: QuizifyWebSocketHandler) -> None:
+def ensure_reaction_flush(handler: BatchPort) -> None:
     """(Re)arm the coalescing flush task if one isn't already pending.
 
     Shared by the visual-reaction buffer (#304) and the reveal
     reaction-bonus buffer (#416) so either kind of buffered event guarantees
     a flush within one window.
     """
-    if handler._reaction_flush_task is None or handler._reaction_flush_task.done():
-        handler._reaction_flush_task = handler._runtime.create_task(
-            handler._flush_reactions_after_window()
+    flush = handler.tasks.reaction_flush_task
+    if flush is None or flush.done():
+        handler.tasks.reaction_flush_task = handler.runtime.create_task(
+            handler.flush_reactions_after_window()
         )
 
 
-async def flush_reactions_after_window(handler: QuizifyWebSocketHandler) -> None:
+async def flush_reactions_after_window(handler: BatchPort) -> None:
     """Wait one coalescing window, then broadcast the buffered reactions.
 
     ONE ``reactions`` frame carrying every distinct ``(player, emoji)``
@@ -82,21 +83,21 @@ async def flush_reactions_after_window(handler: QuizifyWebSocketHandler) -> None
     a reveal with no reactions on it.
     """
     try:
-        await asyncio.sleep(handler._REACTION_FLUSH_WINDOW)
+        await asyncio.sleep(handler.REACTION_FLUSH_WINDOW)
     except asyncio.CancelledError:
         # Cancelled on cleanup — drop whatever was buffered (best-effort
         # eye-candy, nothing to persist) and re-raise so the task ends.
-        handler._reaction_buffer.clear()
-        handler._reaction_bonus_from.clear()
-        handler._reaction_bonus_to.clear()
+        handler.tasks.reaction_buffer.clear()
+        handler.reaction_bonus_from.clear()
+        handler.reaction_bonus_to.clear()
         raise
-    buffered = list(handler._reaction_buffer)
-    handler._reaction_buffer.clear()
+    buffered = list(handler.tasks.reaction_buffer)
+    handler.tasks.reaction_buffer.clear()
     # Collect every broadcast for this window, then fan them all out in a
     # single gather (#416) instead of awaiting them one at a time.
     broadcasts = []
     if buffered:
-        broadcasts.append(handler._conn.broadcast({
+        broadcasts.append(handler.conn.broadcast({
             "type": "reactions",
             "reactions": [
                 {"emoji": emoji, "player_name": player_name}
@@ -110,14 +111,14 @@ async def flush_reactions_after_window(handler: QuizifyWebSocketHandler) -> None
     # whole batch. ``from_player`` keeps the existing single-name wire field
     # (first reactor) for the client toast; ``from_players`` carries the full
     # set for completeness.
-    if handler._reaction_bonus_to:
-        from_players = list(handler._reaction_bonus_from)
-        to_players = list(handler._reaction_bonus_to)
-        handler._reaction_bonus_from.clear()
-        handler._reaction_bonus_to.clear()
-        gs = handler._get_game_state()
+    if handler.reaction_bonus_to:
+        from_players = list(handler.reaction_bonus_from)
+        to_players = list(handler.reaction_bonus_to)
+        handler.reaction_bonus_from.clear()
+        handler.reaction_bonus_to.clear()
+        gs = handler.get_game_state()
         if gs is not None and from_players:
-            broadcasts.append(handler._conn.broadcast({
+            broadcasts.append(handler.conn.broadcast({
                 "type": "reaction_bonus",
                 "from_player": from_players[0],
                 "from_players": from_players,
@@ -134,23 +135,23 @@ async def flush_reactions_after_window(handler: QuizifyWebSocketHandler) -> None
     # without this the tail would sit unbroadcast until some future event
     # happened to arrive (#354). Re-arm the flush ourselves so the buffers
     # always drain: one more window, then another pass. Loops until empty.
-    if handler._reaction_buffer or handler._reaction_bonus_to:
-        handler._reaction_flush_task = handler._runtime.create_task(
-            handler._flush_reactions_after_window()
+    if handler.tasks.reaction_buffer or handler.reaction_bonus_to:
+        handler.tasks.reaction_flush_task = handler.runtime.create_task(
+            handler.flush_reactions_after_window()
         )
 
 
-def cancel_reaction_flush(handler: QuizifyWebSocketHandler) -> None:
+def cancel_reaction_flush(handler: BatchPort) -> None:
     """Cancel any pending reaction-flush task (called on cleanup)."""
-    if handler._reaction_flush_task is not None:
-        handler._reaction_flush_task.cancel()
-        handler._reaction_flush_task = None
-    handler._reaction_buffer.clear()
-    handler._reaction_bonus_from.clear()
-    handler._reaction_bonus_to.clear()
+    if handler.tasks.reaction_flush_task is not None:
+        handler.tasks.reaction_flush_task.cancel()
+        handler.tasks.reaction_flush_task = None
+    handler.tasks.reaction_buffer.clear()
+    handler.reaction_bonus_from.clear()
+    handler.reaction_bonus_to.clear()
 
 
-def mark_roster_dirty(handler: QuizifyWebSocketHandler, event_type: str) -> None:
+def mark_roster_dirty(handler: BatchPort, event_type: str) -> None:
     """Flag the roster as changed and (re)arm the coalescing flush (#453).
 
     ``event_type`` is ``"player_joined"`` or ``"player_left"`` and only
@@ -159,23 +160,24 @@ def mark_roster_dirty(handler: QuizifyWebSocketHandler, event_type: str) -> None
     live roster serialized at flush time. Mixed joins+leaves in one window
     collapse to a single frame typed by the LAST event.
     """
-    handler._roster_dirty = True
-    handler._roster_last_type = event_type
-    handler._ensure_roster_flush()
+    handler.tasks.roster_dirty = True
+    handler.tasks.roster_last_type = event_type
+    handler.ensure_roster_flush()
 
 
-def ensure_roster_flush(handler: QuizifyWebSocketHandler) -> None:
+def ensure_roster_flush(handler: BatchPort) -> None:
     """(Re)arm the roster-coalescing flush task if none is pending."""
-    if handler._roster_flush_task is None or handler._roster_flush_task.done():
+    flush = handler.tasks.roster_flush_task
+    if flush is None or flush.done():
         # Stored on self (no GC risk), matching the timer-tick / lightning /
         # admin-pause fire-and-forget pattern in this handler.
-        handler._roster_flush_task = asyncio.ensure_future(
-            handler._flush_roster_after_window()
+        handler.tasks.roster_flush_task = asyncio.ensure_future(
+            handler.flush_roster_after_window()
         )
-        handler._roster_flush_task.add_done_callback(handler._log_task_exception)
+        handler.tasks.roster_flush_task.add_done_callback(handler.log_task_exception)
 
 
-async def flush_roster_after_window(handler: QuizifyWebSocketHandler) -> None:
+async def flush_roster_after_window(handler: BatchPort) -> None:
     """Wait one window, then broadcast ONE roster frame (#453).
 
     Mirrors ``_flush_reactions_after_window``: coalesces a burst of roster
@@ -184,19 +186,19 @@ async def flush_roster_after_window(handler: QuizifyWebSocketHandler) -> None:
     broadcast so the final roster always reaches every client.
     """
     try:
-        await asyncio.sleep(handler._REACTION_FLUSH_WINDOW)
+        await asyncio.sleep(handler.REACTION_FLUSH_WINDOW)
     except asyncio.CancelledError:
-        handler._roster_dirty = False
+        handler.tasks.roster_dirty = False
         raise
 
-    if not handler._roster_dirty:
+    if not handler.tasks.roster_dirty:
         return
 
-    event_type = handler._roster_last_type
-    handler._roster_dirty = False
-    gs = handler._get_game_state()
+    event_type = handler.tasks.roster_last_type
+    handler.tasks.roster_dirty = False
+    gs = handler.get_game_state()
     if gs is not None:
-        await handler._conn.broadcast({
+        await handler.conn.broadcast({
             "type": event_type,
             "players": serialize_player_list(gs.get_players()),
             # A player leaving also leaves their team, and the last one out
@@ -204,31 +206,32 @@ async def flush_roster_after_window(handler: QuizifyWebSocketHandler) -> None:
             # too, or the lobby keeps showing a team nobody is in.
             "teams": gs.team_registry.to_list(),
         })
-        await handler._send_head_to_head(gs)
+        await handler.send_head_to_head(gs)
         # #1150: a guest dropped or came back, so the host's buttons changed.
-        await handler._send_scoring_status(gs)
+        await handler.send_scoring_status(gs)
 
     # A roster change that landed DURING the broadcast set _roster_dirty
     # again; _ensure_roster_flush won't start a new task while this one is
     # running, so re-arm here to drain the tail (mirrors #354).
-    if handler._roster_dirty:
-        handler._roster_flush_task = asyncio.ensure_future(
-            handler._flush_roster_after_window()
+    if handler.tasks.roster_dirty:
+        handler.tasks.roster_flush_task = asyncio.ensure_future(
+            handler.flush_roster_after_window()
         )
-        handler._roster_flush_task.add_done_callback(handler._log_task_exception)
+        handler.tasks.roster_flush_task.add_done_callback(handler.log_task_exception)
 
 
-def mark_progress_dirty(handler: QuizifyWebSocketHandler) -> None:
+def mark_progress_dirty(handler: BatchPort) -> None:
     """Flag answer-progress as changed and (re)arm its coalescing flush."""
-    handler._progress_dirty = True
-    if handler._progress_flush_task is None or handler._progress_flush_task.done():
-        handler._progress_flush_task = asyncio.ensure_future(
-            handler._flush_progress_after_window()
+    handler.tasks.progress_dirty = True
+    flush = handler.tasks.progress_flush_task
+    if flush is None or flush.done():
+        handler.tasks.progress_flush_task = asyncio.ensure_future(
+            handler.flush_progress_after_window()
         )
-        handler._progress_flush_task.add_done_callback(handler._log_task_exception)
+        handler.tasks.progress_flush_task.add_done_callback(handler.log_task_exception)
 
 
-async def flush_progress_after_window(handler: QuizifyWebSocketHandler) -> None:
+async def flush_progress_after_window(handler: BatchPort) -> None:
     """Wait one window, then broadcast ONE answer-progress frame (#619).
 
     Mirrors ``_flush_roster_after_window`` down to the tail re-arm: taps
@@ -240,44 +243,44 @@ async def flush_progress_after_window(handler: QuizifyWebSocketHandler) -> None:
     when the first tap of the window arrived.
     """
     try:
-        await asyncio.sleep(handler._REACTION_FLUSH_WINDOW)
+        await asyncio.sleep(handler.REACTION_FLUSH_WINDOW)
     except asyncio.CancelledError:
-        handler._progress_dirty = False
+        handler.tasks.progress_dirty = False
         raise
 
-    if not handler._progress_dirty:
+    if not handler.tasks.progress_dirty:
         return
 
-    handler._progress_dirty = False
-    gs = handler._get_game_state()
+    handler.tasks.progress_dirty = False
+    gs = handler.get_game_state()
     if gs is not None:
         # #835: the rows the room can see, not the head count. In team
         # mode the counter has to count teams out of teams — no member is
         # ever marked submitted, so counting people left the television on
         # 0/N for the whole round.
-        await handler._conn.broadcast(
+        await handler.conn.broadcast(
             serialize_answer_progress(
                 gs.get_players(), gs.get_ranked_participants()
             )
         )
 
-    if handler._progress_dirty:
-        handler._progress_flush_task = asyncio.ensure_future(
-            handler._flush_progress_after_window()
+    if handler.tasks.progress_dirty:
+        handler.tasks.progress_flush_task = asyncio.ensure_future(
+            handler.flush_progress_after_window()
         )
-        handler._progress_flush_task.add_done_callback(handler._log_task_exception)
+        handler.tasks.progress_flush_task.add_done_callback(handler.log_task_exception)
 
 
-def cancel_progress_flush(handler: QuizifyWebSocketHandler) -> None:
+def cancel_progress_flush(handler: BatchPort) -> None:
     """Cancel any pending answer-progress flush (called on cleanup)."""
-    if handler._progress_flush_task is not None:
-        handler._progress_flush_task.cancel()
-        handler._progress_flush_task = None
-    handler._progress_dirty = False
+    if handler.tasks.progress_flush_task is not None:
+        handler.tasks.progress_flush_task.cancel()
+        handler.tasks.progress_flush_task = None
+    handler.tasks.progress_dirty = False
 
 
 async def send_head_to_head(
-    handler: QuizifyWebSocketHandler,
+    handler: BatchPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Show the TV the duel between the two present regulars (#613).
@@ -292,10 +295,10 @@ async def send_head_to_head(
     """
     if game_state.phase != GamePhase.LOBBY:
         return
-    await handler._broadcast_head_to_head(game_state, at="lobby")
+    await handler.broadcast_head_to_head(game_state, at="lobby")
 
 
-async def dispatch_end_head_to_head(handler: QuizifyWebSocketHandler) -> None:
+async def dispatch_end_head_to_head(handler: BatchPort) -> None:
     """The duel again on the end screen, once the game is recorded (#613).
 
     Rides ``analytics_recorded`` rather than the finale, and that is the
@@ -308,14 +311,14 @@ async def dispatch_end_head_to_head(handler: QuizifyWebSocketHandler) -> None:
     a score from past evenings that surprises nobody; here it is the
     result of the evening in progress.
     """
-    game_state = handler._get_game_state()
+    game_state = handler.get_game_state()
     if game_state is None or game_state.phase != GamePhase.FINALE:
         return
-    await handler._broadcast_head_to_head(game_state, at="finale")
+    await handler.broadcast_head_to_head(game_state, at="finale")
 
 
 async def broadcast_head_to_head(
-    handler: QuizifyWebSocketHandler,
+    handler: BatchPort,
     game_state: QuizifyGameState,
     *,
     at: str,
@@ -348,14 +351,14 @@ async def broadcast_head_to_head(
     # screen a moment ago are one team now. Both renderers already read a
     # frame without ``left``/``right`` as "hide", so this needs no new
     # element and no new text.
-    await handler._conn.broadcast_to_admins_and_dashboards(
+    await handler.conn.broadcast_to_admins_and_dashboards(
         {"type": "head_to_head", "at": at, **(duel or {})}
     )
 
 
-def cancel_roster_flush(handler: QuizifyWebSocketHandler) -> None:
+def cancel_roster_flush(handler: BatchPort) -> None:
     """Cancel any pending roster-flush task (called on cleanup)."""
-    if handler._roster_flush_task is not None:
-        handler._roster_flush_task.cancel()
-        handler._roster_flush_task = None
-    handler._roster_dirty = False
+    if handler.tasks.roster_flush_task is not None:
+        handler.tasks.roster_flush_task.cancel()
+        handler.tasks.roster_flush_task = None
+    handler.tasks.roster_dirty = False

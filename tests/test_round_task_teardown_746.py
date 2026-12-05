@@ -363,6 +363,18 @@ def _task_attributes_declared_in_init() -> set[str]:
                     and ast.unparse(stmt.annotation) == "asyncio.Task | None"
                 ):
                     found.add(target.attr)
+    # #1343: the round tasks live on ``RoundTasks``; the handler exposes them
+    # under their old private names (``_x_task``).
+    from custom_components.quizify.server import round_tasks  # noqa: PLC0415
+
+    round_tree = ast.parse(Path(inspect.getsourcefile(round_tasks)).read_text("utf-8"))
+    for stmt in ast.walk(round_tree):
+        if (
+            isinstance(stmt, ast.AnnAssign)
+            and isinstance(stmt.target, ast.Attribute)
+            and ast.unparse(stmt.annotation) == "asyncio.Task | None"
+        ):
+            found.add("_" + stmt.target.attr)
     return found
 
 

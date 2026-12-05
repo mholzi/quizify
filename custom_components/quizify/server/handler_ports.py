@@ -31,6 +31,25 @@ def _fwd(private: str) -> Any:
     return _Forward(private)
 
 
+class _TaskSlot:
+    """Read (and write) ``obj.tasks.<name>``: the old private task names."""
+
+    def __init__(self, name: str) -> None:
+        self._name = name
+
+    def __get__(self, obj: Any, owner: type | None = None) -> Any:
+        if obj is None:
+            return self
+        return getattr(obj.tasks, self._name)
+
+    def __set__(self, obj: Any, value: Any) -> None:
+        setattr(obj.tasks, self._name, value)
+
+
+def _slot(name: str) -> Any:
+    return _TaskSlot(name)
+
+
 class PortForwardingMixin:
     """The handler's public surface for ``server/ports.py``."""
 
@@ -68,3 +87,55 @@ class PortForwardingMixin:
     dispatch_evening_tally = _fwd("_dispatch_evening_tally")
     dispatch_end_head_to_head = _fwd("_dispatch_end_head_to_head")
     all_time_standing = _fwd("_all_time_standing")
+    REACTION_FLUSH_WINDOW = _fwd("_REACTION_FLUSH_WINDOW")
+    ROUND_SCOPED_TASKS = _fwd("_ROUND_SCOPED_TASKS")
+    wager_out = _fwd("_wager_out")
+    advance_round = _fwd("_advance_round")
+    broadcast_head_to_head = _fwd("_broadcast_head_to_head")
+    cancel_auto_advance = _fwd("_cancel_auto_advance")
+    cancel_hot_seat_loop = _fwd("_cancel_hot_seat_loop")
+    cancel_lightning_loop = _fwd("_cancel_lightning_loop")
+    cancel_task_group = _fwd("_cancel_task_group")
+    cancel_timer_tick = _fwd("_cancel_timer_tick")
+    cancel_wager_window = _fwd("_cancel_wager_window")
+    continue_normal_question = _fwd("_continue_normal_question")
+    deliver_question = _fwd("_deliver_question")
+    emit_question = _fwd("_emit_question")
+    ensure_roster_flush = _fwd("_ensure_roster_flush")
+    flush_progress_after_window = _fwd("_flush_progress_after_window")
+    flush_reactions_after_window = _fwd("_flush_reactions_after_window")
+    flush_roster_after_window = _fwd("_flush_roster_after_window")
+    open_wager_window = _fwd("_open_wager_window")
+    send_head_to_head = _fwd("_send_head_to_head")
+    send_scoring_status = _fwd("_send_scoring_status")
+    start_auto_lightning = _fwd("_start_auto_lightning")
+    start_hot_seat = _fwd("_start_hot_seat")
+    start_hot_seat_loop = _fwd("_start_hot_seat_loop")
+    start_lightning_loop = _fwd("_start_lightning_loop")
+    start_timer_tick = _fwd("_start_timer_tick")
+    start_wager_window = _fwd("_start_wager_window")
+
+    # The task/flush state lives in ``RoundTasks`` (``server/round_tasks.py``).
+    # Created lazily so a handler assembled with ``__new__`` in a test has it.
+    @property
+    def tasks(self) -> Any:
+        found = self.__dict__.get("_round_tasks")
+        if found is None:
+            from custom_components.quizify.server.round_tasks import RoundTasks
+
+            found = self.__dict__["_round_tasks"] = RoundTasks()
+        return found
+
+    _timer_tick_task = _slot("timer_tick_task")
+    _wager_window_task = _slot("wager_window_task")
+    _admin_pause_task = _slot("admin_pause_task")
+    _auto_advance_task = _slot("auto_advance_task")
+    _lightning_task = _slot("lightning_task")
+    _hot_seat_task = _slot("hot_seat_task")
+    _reaction_buffer = _slot("reaction_buffer")
+    _reaction_flush_task = _slot("reaction_flush_task")
+    _roster_dirty = _slot("roster_dirty")
+    _roster_last_type = _slot("roster_last_type")
+    _roster_flush_task = _slot("roster_flush_task")
+    _progress_dirty = _slot("progress_dirty")
+    _progress_flush_task = _slot("progress_flush_task")
