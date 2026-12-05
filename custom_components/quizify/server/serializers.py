@@ -431,7 +431,13 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
         "round": game_state.round,
         "total_rounds": game_state.total_rounds,
         "category": game_state.category,
-        "difficulty": game_state.difficulty,
+        # #1365: in the lobby, the difficulty the next start will actually run
+        # (a phone-lobby start replays last_settings), not a stale label.
+        "difficulty": (
+            game_state.lobby_difficulty
+            if game_state.phase == GamePhase.LOBBY
+            else game_state.difficulty
+        ),
         # The player client uses this to sync its UI locale with the
         # game language (player-core.js handleGameState). Without it
         # the UI stayed at the browser locale (e.g., German chrome
