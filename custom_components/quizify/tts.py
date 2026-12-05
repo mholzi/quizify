@@ -24,6 +24,7 @@ from .game import tts_phrases
 from .game.state import GamePhase, QuizifyGameState, RoundSummary
 from .ha_service import fire_and_forget_service
 from .house_settings import HouseSettings, VoiceStatus, clean_str
+from .phase_feed import PhaseFeed, PhaseSubscription
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
@@ -81,6 +82,7 @@ class QuizifyTTSAnnouncer:
         settings: HouseSettings | None = None,
         voice_status: VoiceStatus | None = None,
         speaker_volume: SpeakerVolume | None = None,
+        phases: PhaseFeed | None = None,
     ) -> None:
         """Build the announcer.
 
@@ -104,9 +106,9 @@ class QuizifyTTSAnnouncer:
         # ``time.monotonic()`` happens to start near zero on the host —
         # python's monotonic clock origin is implementation-defined.)
         self._last_spoken_at: float | None = None
-        # Track the last phase we observed so we only announce on
-        # transitions, not on every state_callback fire.
-        self._last_phase: GamePhase | None = None
+        # Phase transitions arrive as (prev, new) from the shared feed (#1347).
+        self._phases = phases if phases is not None else PhaseFeed(game_state)
+        self._phase_sub: PhaseSubscription | None = None
         # Track which streak levels we've already said per game so a replayed
         # reveal never repeats one (#1185: they ride the reveal sentence now).
         self._announced_milestones: set[tuple[str, int]] = set()
@@ -232,10 +234,12 @@ class QuizifyTTSAnnouncer:
 
     def attach(self) -> None:
         """Register with the game state. Idempotent."""
-        self._game.register_state_callback(self._on_state_changed)
+        self._phase_sub = self._phases.subscribe(self._on_phase)
 
     def detach(self) -> None:
-        self._game.unregister_state_callback(self._on_state_changed)
+        if self._phase_sub is not None:
+            self._phase_sub.close()
+            self._phase_sub = None
 
     def _lang(self) -> str:
         """Normalized language for spoken phrases, from the live game."""
@@ -631,15 +635,16 @@ class QuizifyTTSAnnouncer:
     # ------------------------------------------------------------------
 
     def _on_state_changed(self) -> None:
+        """Re-read the game's phase (a state callback fired)."""
+        self._phases.notify(self._on_phase)
+
+    def _on_phase(self, prev: GamePhase | None, phase: GamePhase) -> None:
         # Narration off → don't fire the lifecycle phrases. The phase
-        # tracking below is skipped too; configure() resets it per game.
+        # tracking is skipped too; configure() resets it per game.
         if not self._enabled:
+            if self._phase_sub is not None:
+                self._phase_sub.resync()
             return
-        phase = self._game.phase
-        if phase == self._last_phase:
-            return
-        prev = self._last_phase
-        self._last_phase = phase
 
         # LOBBY → first QUESTION_ACTIVE means "game starting".
         if (

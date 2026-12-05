@@ -245,7 +245,7 @@ class TestLifecycleLinesAreLocalized:
         hass = _FakeHass()
         t = _announcer(hass, game)
         _configure(t)
-        t._last_phase = GamePhase.ANSWER_REVEAL
+        t._phases._prev = GamePhase.ANSWER_REVEAL
         game.phase = GamePhase.QUESTION_ACTIVE
         game.round = 5
         game.total_rounds = 5
@@ -260,7 +260,7 @@ class TestLifecycleLinesAreLocalized:
         hass = _FakeHass()
         t = _announcer(hass, game)
         _configure(t)
-        t._last_phase = GamePhase.ANSWER_REVEAL
+        t._phases._prev = GamePhase.ANSWER_REVEAL
         game.phase = GamePhase.FINALE
         game.add_player("Lucía")
         game.get_player("Lucía").score = 420

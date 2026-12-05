@@ -59,6 +59,7 @@ from typing import TYPE_CHECKING, Any
 
 from .game.state import GamePhase, QuizifyGameState, RoundSummary
 from .house_settings import HouseSettings
+from .phase_feed import PhaseFeed, PhaseSubscription
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
@@ -103,6 +104,7 @@ class QuizifyEventEmitter:
         game_state: QuizifyGameState,
         enabled: bool = True,
         settings: HouseSettings | None = None,
+        phases: PhaseFeed | None = None,
     ) -> None:
         """Build the event backbone.
 
@@ -117,11 +119,12 @@ class QuizifyEventEmitter:
         self._hass = hass
         self._game = game_state
         self._settings = settings or HouseSettings(house_enabled=bool(enabled))
-        # Track the last phase we observed so phase-driven events fire only on
-        # transitions, not on every state_callback flap. Mirrors the lights /
-        # TTS observers. Survives an options reload because the reload no longer
-        # rebuilds this object (#789).
-        self._last_phase: GamePhase | None = None
+        # Phase transitions arrive as (prev, new) from the shared feed (#1347),
+        # so phase-driven events fire only on transitions, not on every
+        # state_callback flap. Survives an options reload because the reload no
+        # longer rebuilds this object (#789).
+        self._phases = phases if phases is not None else PhaseFeed(game_state)
+        self._phase_sub: PhaseSubscription | None = None
         # One-shot guard so the "time running out" event fires at most once per
         # round. Reset at every question start (see ``notify_question_shown``),
         # mirroring the TTS announcer's ``_countdown_announced`` pattern.
@@ -137,10 +140,12 @@ class QuizifyEventEmitter:
 
     def attach(self) -> None:
         """Subscribe to game-state phase transitions. Idempotent."""
-        self._game.register_state_callback(self._on_state_changed)
+        self._phase_sub = self._phases.subscribe(self._on_phase)
 
     def detach(self) -> None:
-        self._game.unregister_state_callback(self._on_state_changed)
+        if self._phase_sub is not None:
+            self._phase_sub.close()
+            self._phase_sub = None
 
     # ------------------------------------------------------------------
     # Per-game configuration (#494 Phase 4 — the "House Plays Along" panel)
@@ -177,18 +182,20 @@ class QuizifyEventEmitter:
     # ------------------------------------------------------------------
 
     def _on_state_changed(self) -> None:
+        """Re-read the game's phase (a state callback fired)."""
+        self._phases.notify(self._on_phase)
+
+    def _on_phase(self, prev: GamePhase | None, phase: GamePhase) -> None:
         """React to phase transitions: game start, finale, winner.
 
         The richer per-event milestones (question / reveal / streak / game end)
-        are pushed from the WS handler instead — this path only sees the phase.
+        are pushed from the house-beat hub instead — this path only sees the
+        phase.
         """
         if not self.is_configured:
+            if self._phase_sub is not None:
+                self._phase_sub.resync()
             return
-        phase = self._game.phase
-        if phase == self._last_phase:
-            return
-        prev = self._last_phase
-        self._last_phase = phase
 
         # LOBBY → first QUESTION_ACTIVE at round 1 means "game starting".
         # Mirrors the TTS "Quizify starting" detection so the two agree on what

@@ -42,6 +42,7 @@ from .game_events import (
 )
 from .ha_service import fire_and_forget_service, hass_callback
 from .house_settings import HouseSettings, clean_entity_ids, clean_str
+from .phase_feed import PhaseFeed, PhaseSubscription
 
 if TYPE_CHECKING:
     from collections.abc import Callable
@@ -243,6 +244,7 @@ class QuizifyPartyLights:
         finale_scene: str | None = None,
         enabled: bool = True,
         settings: HouseSettings | None = None,
+        phases: PhaseFeed | None = None,
     ) -> None:
         """Build the light choreography.
 
@@ -263,6 +265,11 @@ class QuizifyPartyLights:
             finale_scene=clean_str(finale_scene),
         )
         self._game = game_state
+        # Phase transitions arrive from the shared feed (#1347). What is kept
+        # here is the phase the room's ambient colour was last applied for:
+        # the accents settle back onto it, and None means "no baseline".
+        self._phases = phases if phases is not None else PhaseFeed(game_state)
+        self._phase_sub: PhaseSubscription | None = None
         self._last_phase: GamePhase | None = None
         # Accent choreography (#494). Unsub handles for the four bus listeners
         # and the single in-flight multi-step pulse task (cancel-safe: only one
@@ -392,7 +399,7 @@ class QuizifyPartyLights:
         return self._hass is not None and bool(self._active_entity_ids)
 
     def attach(self) -> None:
-        self._game.register_state_callback(self._on_state_changed)
+        self._phase_sub = self._phases.subscribe(self._on_phase)
 
     def refresh_from_settings(self) -> None:
         """Re-sync after the config entry's options changed (#789).
@@ -405,6 +412,8 @@ class QuizifyPartyLights:
         first light entity. Both are reproduced here, and both are idempotent.
         """
         self._last_phase = None
+        if self._phase_sub is not None:
+            self._phase_sub.resync()
         self.attach_events()
 
     def attach_events(self) -> None:
@@ -432,7 +441,9 @@ class QuizifyPartyLights:
         ]
 
     def detach(self) -> None:
-        self._game.unregister_state_callback(self._on_state_changed)
+        if self._phase_sub is not None:
+            self._phase_sub.close()
+            self._phase_sub = None
         # Tear down accent choreography: drop the bus listeners and cancel any
         # in-flight pulse so the reload path (which already calls detach()) or an
         # unload leaves nothing dangling.
@@ -455,15 +466,20 @@ class QuizifyPartyLights:
         return self._settings.master_enabled and self._settings.lights_follow
 
     def _on_state_changed(self) -> None:
+        """Re-read the game's phase (a state callback fired)."""
+        self._phases.notify(self._on_phase)
+
+    def _on_phase(self, prev: GamePhase | None, phase: GamePhase) -> None:
         if not self.is_configured:
+            if self._phase_sub is not None:
+                self._phase_sub.resync()
             return
         if not self._base_colour_on:
             # Leave the lights as they are, and re-sync on the next change
             # once the switch is back on.
             self._last_phase = None
-            return
-        phase = self._game.phase
-        if phase == self._last_phase:
+            if self._phase_sub is not None:
+                self._phase_sub.resync()
             return
         self._last_phase = phase
 
