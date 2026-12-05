@@ -3100,7 +3100,7 @@
         {"text": "As a printer filter", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "A punched card held 80 characters — a tenth of a tweet. Its 80 columns still survive in the standard terminal, whose lines are exactly that wide.",
+      "fun_fact": "A punched card held 80 characters — less than a third of a tweet. Its 80 columns still survive in the standard terminal, whose lines are exactly that wide.",
       "category": "Technology",
       "image_url": "/quizify/static/img/packs/tech/punch-card.webp",
       "reveal_style": "progressive"
