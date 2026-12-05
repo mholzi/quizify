@@ -33,8 +33,10 @@ from custom_components.quizify.game.questions import (  # noqa: E402
 )
 from custom_components.quizify.server import views  # noqa: E402
 from custom_components.quizify.server.connection import (  # noqa: E402
-    _PLAYER_TOKEN_TTL,
     ConnectionManager,
+)
+from custom_components.quizify.server.token_registry import (  # noqa: E402
+    _PLAYER_TOKEN_TTL,
 )
 
 
@@ -161,19 +163,19 @@ class TestSessionTokenSweep:
         when the next token is created — not linger forever."""
         clock = {"t": 1000.0}
         monkeypatch.setattr(
-            "custom_components.quizify.server.connection.time.monotonic",
+            "custom_components.quizify.server.token_registry.time.monotonic",
             lambda: clock["t"],
         )
-        stale = conn.create_session_token("Alice")
-        assert stale in conn._session_tokens
+        stale = conn.tokens.issue("Alice")
+        assert stale in conn.tokens._session_tokens
 
         # Advance past the TTL and create another token.
         clock["t"] += _PLAYER_TOKEN_TTL + 1
-        conn.create_session_token("Bob")
+        conn.tokens.issue("Bob")
 
         # Alice's stale token was swept even though it was never validated.
-        assert stale not in conn._session_tokens
-        assert len(conn._session_tokens) == 1
+        assert stale not in conn.tokens._session_tokens
+        assert len(conn.tokens._session_tokens) == 1
 
     def test_sweep_keeps_live_tokens(
         self, conn: ConnectionManager, monkeypatch: pytest.MonkeyPatch
@@ -181,14 +183,14 @@ class TestSessionTokenSweep:
         """Tokens within TTL survive a sweep."""
         clock = {"t": 1000.0}
         monkeypatch.setattr(
-            "custom_components.quizify.server.connection.time.monotonic",
+            "custom_components.quizify.server.token_registry.time.monotonic",
             lambda: clock["t"],
         )
-        fresh = conn.create_session_token("Alice")
+        fresh = conn.tokens.issue("Alice")
         clock["t"] += 60  # well within TTL
-        conn.create_session_token("Bob")
-        assert fresh in conn._session_tokens
-        assert len(conn._session_tokens) == 2
+        conn.tokens.issue("Bob")
+        assert fresh in conn.tokens._session_tokens
+        assert len(conn.tokens._session_tokens) == 2
 
 
 # ---------------------------------------------------------------------------

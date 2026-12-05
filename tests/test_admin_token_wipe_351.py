@@ -171,7 +171,7 @@ class TestAdminRedirectPreservesToken:
         assert game.start_next_question() is not None
         assert game.phase == GamePhase.QUESTION_ACTIVE
         h._conn.add_connection(admin_ws, is_admin=True, is_dashboard=False)
-        session_token = h._conn.create_session_token("Admin")
+        session_token = h._conn.tokens.issue("Admin")
 
         # Short grace so a missed cancel would wipe the token quickly.
         h._conn.ADMIN_SESSION_GRACE = 0.3

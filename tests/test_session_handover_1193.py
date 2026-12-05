@@ -98,7 +98,7 @@ def _seat(handler, game, name: str = "Anna") -> tuple[MagicMock, str]:
     handler._conn.add_connection(ws, is_admin=False, is_dashboard=False)
     ok, _err = game.add_player(name, handler._conn.connection_id(ws))
     assert ok
-    return ws, handler._conn.create_session_token(name)
+    return ws, handler._conn.tokens.issue(name)
 
 
 def _running(game, game_id: str = "game-a") -> None:
@@ -147,7 +147,7 @@ async def test_the_host_pages_own_socket_is_not_warned(handler, game) -> None:
     admin_ws = _ws()
     handler._conn.add_connection(admin_ws, is_admin=True, is_dashboard=False)
     game.add_player("Host", handler._conn.connection_id(admin_ws))
-    token = handler._conn.create_session_token("Host")
+    token = handler._conn.tokens.issue("Host")
     _running(game)
 
     await handler._handle_reconnect(
@@ -213,7 +213,7 @@ async def test_a_seat_from_a_game_that_is_over_asks_first(
     assert _frames(ws) == [{"type": "reconnect_stale"}]
     # Nobody was seated and the token still works for "Continue".
     assert handler._player_for_ws(game, ws) is None
-    assert handler._conn.get_player_for_token(token) == "Anna"
+    assert handler._conn.tokens.resolve(token) == "Anna"
 
     await handler._handle_reconnect(ws, {"session_token": token, "name": "Anna"}, game)
     assert "reconnected" in _types(ws)

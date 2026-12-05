@@ -29,6 +29,9 @@ from custom_components.quizify.game.state import (  # noqa: E402
 )
 from custom_components.quizify.runtime import StandaloneRuntime  # noqa: E402
 from custom_components.quizify.server import connection as connection_mod  # noqa: E402
+from custom_components.quizify.server import (
+    token_registry as token_registry_mod,  # noqa: E402
+)
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
 from custom_components.quizify.server.interrupted_game import (  # noqa: E402
     InterruptedGameMarker,
@@ -75,8 +78,8 @@ async def _reason(handler, game, token: str) -> str | None:
 
 @pytest.mark.asyncio
 async def test_a_token_retired_by_reset_says_reset(handler, game) -> None:
-    token = handler._conn.create_session_token("Ben")
-    handler._conn.clear_all_player_tokens()
+    token = handler._conn.tokens.issue("Ben")
+    handler._conn.tokens.revoke_all()
     assert await _reason(handler, game, token) == "reset"
 
 
@@ -88,14 +91,14 @@ async def test_a_token_this_process_never_issued_says_restart(handler, game) -> 
 
 @pytest.mark.asyncio
 async def test_a_kicked_or_timed_out_player_says_removed(handler, game) -> None:
-    token = handler._conn.create_session_token("Ben")
-    handler._conn.clear_player_tokens("Ben")
+    token = handler._conn.tokens.issue("Ben")
+    handler._conn.tokens.revoke_player("Ben")
     assert await _reason(handler, game, token) == "removed"
 
 
 @pytest.mark.asyncio
 async def test_a_token_whose_player_is_gone_says_removed(handler, game) -> None:
-    token = handler._conn.create_session_token("Ben")  # never added to the game
+    token = handler._conn.tokens.issue("Ben")  # never added to the game
     assert await _reason(handler, game, token) == "removed"
     # …and asking again still knows why, rather than guessing restart.
     assert await _reason(handler, game, token) == "removed"
@@ -103,19 +106,20 @@ async def test_a_token_whose_player_is_gone_says_removed(handler, game) -> None:
 
 @pytest.mark.asyncio
 async def test_an_expired_token_says_expired(handler, game, monkeypatch) -> None:
-    token = handler._conn.create_session_token("Ben")
-    name, _issued = handler._conn._session_tokens[token]
-    handler._conn._session_tokens[token] = (
+    token = handler._conn.tokens.issue("Ben")
+    name, _issued = handler._conn.tokens._session_tokens[token]
+    handler._conn.tokens._session_tokens[token] = (
         name,
-        time.monotonic() - connection_mod._PLAYER_TOKEN_TTL - 1,
+        time.monotonic() - token_registry_mod._PLAYER_TOKEN_TTL - 1,
     )
     assert await _reason(handler, game, token) == "expired"
 
 
 def test_the_retired_map_is_bounded(handler) -> None:
-    for i in range(connection_mod._RETIRED_TOKEN_CAP + 50):
-        handler._conn._retire(f"t{i}", "reset")
-    assert len(handler._conn._retired_tokens) == connection_mod._RETIRED_TOKEN_CAP
+    for i in range(token_registry_mod._RETIRED_TOKEN_CAP + 50):
+        handler._conn.tokens._retire(f"t{i}", "reset")
+    retired = handler._conn.tokens._retired_tokens
+    assert len(retired) == token_registry_mod._RETIRED_TOKEN_CAP
 
 
 def test_every_reason_is_declared() -> None:
@@ -185,7 +189,7 @@ async def test_a_reset_then_a_sleeping_phone_says_reset(handler, game) -> None:
     """The whole L3 path: the reset retires the token, the phone wakes later."""
     ok, _err = game.add_player("Ben", "cid")
     assert ok
-    token = handler._conn.create_session_token("Ben")
+    token = handler._conn.tokens.issue("Ben")
     await handler._handle_reset_game(_ws(), game)
     assert await _reason(handler, game, token) == "reset"
 

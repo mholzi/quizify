@@ -224,7 +224,7 @@ class TestReconnectHappyPath:
         # A player exists and holds a valid session token.
         old_ws = _ws_mock()
         game.add_player("Dora", handler._conn.connection_id(old_ws))
-        token = handler._conn.create_session_token("Dora")
+        token = handler._conn.tokens.issue("Dora")
         # Simulate the player having dropped.
         game.get_player("Dora").connected = False
 
@@ -249,6 +249,6 @@ class TestReconnectHappyPath:
         # New token resolves to the player. The old one stays a short-lived
         # alias of the same seat (#1222) until the new one is used.
         new_token = reconnected["session_token"]
-        assert handler._conn.get_player_for_token(new_token) == "Dora"
-        handler._conn.rotate_session_token(new_token, "Dora")
-        assert handler._conn.get_player_for_token(token) is None
+        assert handler._conn.tokens.resolve(new_token) == "Dora"
+        handler._conn.tokens.rotate(new_token, "Dora")
+        assert handler._conn.tokens.resolve(token) is None

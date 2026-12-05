@@ -26,8 +26,10 @@ sys.path.insert(0, str(_REPO_ROOT))
 from custom_components.quizify.game.state import QuizifyGameState  # noqa: E402
 from custom_components.quizify.server import connection as connection_mod  # noqa: E402
 from custom_components.quizify.server.connection import (  # noqa: E402
-    ROTATED_TOKEN_GRACE,
     ConnectionManager,
+)
+from custom_components.quizify.server.token_registry import (  # noqa: E402
+    ROTATED_TOKEN_GRACE,
 )
 from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
@@ -82,14 +84,14 @@ async def _reconnect(handler, game, token: str, name: str = "Anna") -> dict:
 def _seat(handler, game, name: str) -> str:
     game.add_player(name, handler._conn.connection_id(_ws()))
     game.get_player(name).connected = False
-    return handler._conn.create_session_token(name)
+    return handler._conn.tokens.issue(name)
 
 
 def _age_aliases(handler, seconds: float) -> None:
     """Move every rotation alias *seconds* into the past."""
     conn = handler._conn
-    for t, (cur, name, at) in list(conn._rotated_tokens.items()):
-        conn._rotated_tokens[t] = (cur, name, at - seconds)
+    for t, (cur, name, at) in list(conn.tokens._rotated_tokens.items()):
+        conn.tokens._rotated_tokens[t] = (cur, name, at - seconds)
 
 
 @pytest.mark.asyncio
@@ -106,8 +108,8 @@ async def test_lost_frame_reconnect_within_grace_succeeds(handler, game) -> None
     t2 = second["session_token"]
     assert t2 not in (t0, t1)
     # The token the phone never got is withdrawn; only the fresh one is live.
-    assert handler._conn.get_player_for_token(t1) is None
-    assert handler._conn.get_player_for_token(t2) == "Anna"
+    assert handler._conn.tokens.resolve(t1) is None
+    assert handler._conn.tokens.resolve(t2) == "Anna"
 
 
 @pytest.mark.asyncio
@@ -148,18 +150,18 @@ async def test_using_the_new_token_retires_the_old_one(handler, game) -> None:
 async def test_reset_kills_the_alias(handler, game) -> None:
     t0 = _seat(handler, game, "Anna")
     await _reconnect(handler, game, t0)
-    handler._conn.clear_all_player_tokens()
+    handler._conn.tokens.revoke_all()
     failed = await _reconnect(handler, game, t0)
     assert failed["type"] == "reconnect_failed"
     assert failed["reason"] == "reset"
-    assert handler._conn._rotated_tokens == {}
+    assert handler._conn.tokens._rotated_tokens == {}
 
 
 @pytest.mark.asyncio
 async def test_removing_the_guest_kills_the_alias(handler, game) -> None:
     t0 = _seat(handler, game, "Anna")
     await _reconnect(handler, game, t0)
-    handler._conn.clear_player_tokens("Anna")
+    handler._conn.tokens.revoke_player("Anna")
     failed = await _reconnect(handler, game, t0)
     assert failed["type"] == "reconnect_failed"
     assert failed["reason"] == "removed"
@@ -169,9 +171,9 @@ async def test_removing_the_guest_kills_the_alias(handler, game) -> None:
 async def test_revoking_the_new_token_kills_the_alias(handler, game) -> None:
     t0 = _seat(handler, game, "Anna")
     t1 = (await _reconnect(handler, game, t0))["session_token"]
-    handler._conn.revoke_token(t1)
-    assert handler._conn.get_player_for_token(t0) is None
-    assert handler._conn.reconnect_failure_reason(t0) == "removed"
+    handler._conn.tokens.revoke(t1)
+    assert handler._conn.tokens.resolve(t0) is None
+    assert handler._conn.tokens.failure_reason(t0) == "removed"
 
 
 @pytest.mark.asyncio
@@ -188,25 +190,25 @@ async def test_alias_only_ever_seats_its_own_player(handler, game) -> None:
     assert frame["player_id"] == "Anna"
     assert game.get_player("Ben").connected is False
     # Once Anna is removed, the alias does not fall through to anyone else.
-    handler._conn.clear_player_tokens("Anna")
-    assert handler._conn.get_player_for_token(t_anna) is None
+    handler._conn.tokens.revoke_player("Anna")
+    assert handler._conn.tokens.resolve(t_anna) is None
 
 
 def test_alias_dies_if_its_token_is_reissued_to_someone_else(tmp_path) -> None:
     conn = ConnectionManager(_FakeRuntime(tmp_path), lambda: None)
-    t0 = conn.create_session_token("Anna")
-    t1 = conn.rotate_session_token(t0, "Anna")
+    t0 = conn.tokens.issue("Anna")
+    t1 = conn.tokens.rotate(t0, "Anna")
     # Defensive: if the live token ever maps to another name, the alias is void.
-    conn._session_tokens[t1] = ("Ben", time.monotonic())
-    assert conn.get_player_for_token(t0) is None
+    conn.tokens._session_tokens[t1] = ("Ben", time.monotonic())
+    assert conn.tokens.resolve(t0) is None
 
 
 def test_sweep_bounds_the_alias_map(tmp_path) -> None:
     conn = ConnectionManager(_FakeRuntime(tmp_path), lambda: None)
-    t0 = conn.create_session_token("Anna")
-    conn.rotate_session_token(t0, "Anna")
-    for t, (cur, name, at) in list(conn._rotated_tokens.items()):
-        conn._rotated_tokens[t] = (cur, name, at - ROTATED_TOKEN_GRACE - 1)
-    conn.create_session_token("Ben")
-    assert conn._rotated_tokens == {}
-    assert conn.reconnect_failure_reason(t0) == connection_mod.RECONNECT_EXPIRED
+    t0 = conn.tokens.issue("Anna")
+    conn.tokens.rotate(t0, "Anna")
+    for t, (cur, name, at) in list(conn.tokens._rotated_tokens.items()):
+        conn.tokens._rotated_tokens[t] = (cur, name, at - ROTATED_TOKEN_GRACE - 1)
+    conn.tokens.issue("Ben")
+    assert conn.tokens._rotated_tokens == {}
+    assert conn.tokens.failure_reason(t0) == connection_mod.RECONNECT_EXPIRED

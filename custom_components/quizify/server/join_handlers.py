@@ -168,10 +168,10 @@ async def handle_join(
         # phone now gets ``reconnect_failed`` and joins as "Name 2" instead
         # of fighting over the row.
         if reclaimed_slot:
-            handler._conn.clear_player_tokens(name, RECONNECT_EXPIRED)
+            handler._conn.tokens.revoke_player(name, RECONNECT_EXPIRED)
 
         # Generate session token for reconnect
-        session_token = handler._conn.create_session_token(name)
+        session_token = handler._conn.tokens.issue(name)
 
         # Who wears the crown after this join is its own four-case
         # decision (#985); ``_resolve_admin_claim`` holds it.
@@ -267,7 +267,7 @@ async def handle_reconnect(
 ) -> None:
     """Handle player reconnect with session token."""
     token = data.get("session_token", "")
-    name = handler._conn.get_player_for_token(token)
+    name = handler._conn.tokens.resolve(token)
 
     if not name:
         # Token not found — the client shows the join form. #1182: with the
@@ -277,7 +277,7 @@ async def handle_reconnect(
             ws,
             {
                 "type": "reconnect_failed",
-                "reason": handler._conn.reconnect_failure_reason(token),
+                "reason": handler._conn.tokens.failure_reason(token),
             },
         )
         return
@@ -285,7 +285,7 @@ async def handle_reconnect(
     player = game_state.get_player(name)
     if not player:
         # Player was fully removed — token stale
-        handler._conn.revoke_token(token)
+        handler._conn.tokens.revoke(token)
         await handler._conn.send(
             ws, {"type": "reconnect_failed", "reason": RECONNECT_REMOVED}
         )
@@ -359,7 +359,7 @@ async def handle_reconnect(
         _LOGGER.info("Auto-resumed after admin reconnect")
 
     # Generate a fresh token and revoke old one
-    new_token = handler._conn.rotate_session_token(token, name)
+    new_token = handler._conn.tokens.rotate(token, name)
 
     # Send reconnect success with new token
     powerup = game_state.get_player_powerup(name)

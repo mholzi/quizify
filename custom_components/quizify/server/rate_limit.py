@@ -19,7 +19,7 @@ once and never returns) leaves a live bucket forever. To bound the dict by the
 number of *recently* active keys — not every key ever seen — :meth:`check` runs
 an opportunistic global sweep once the dict grows past a threshold, dropping
 every bucket whose newest timestamp is already older than the window. This
-mirrors ``connection.py``'s ``_sweep_expired_tokens`` (evict-on-write rather
+mirrors ``token_registry.py``'s ``TokenRegistry.expire`` (evict-on-write rather
 than a background task).
 """
 
@@ -66,8 +66,8 @@ class SlidingWindowLimiter:
         Opportunistic global reclaim (#454): per-key pruning only revisits a
         bucket when that same key checks again, so buckets for one-shot sources
         (a unique IP seen once) linger forever. Called from :meth:`check` once
-        the dict grows past ``_SWEEP_THRESHOLD``. Mirrors ``connection.py``'s
-        ``_sweep_expired_tokens`` — evict-on-write, no background task.
+        the dict grows past ``_SWEEP_THRESHOLD``. Mirrors ``token_registry.py``'s
+        ``TokenRegistry.expire`` — evict-on-write, no background task.
         """
         cutoff = now - self._window
         stale = [

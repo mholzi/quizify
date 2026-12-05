@@ -650,7 +650,7 @@ async def handle_reset_game(
     # tasks from the finished game.
     await handler._conn.cleanup()
     # Wipe player session tokens to prevent cross-game reuse.
-    handler._conn.clear_all_player_tokens()
+    handler._conn.tokens.revoke_all()
     # #1182: the host chose a fresh start; the restart notice has done its job.
     handler.interrupted_game.clear_notice()
 
@@ -735,7 +735,7 @@ async def handle_kick_player(
     # immediately and the WS cleanup path is idempotent.
     target_ws = handler._conn.socket_for(target.connection_id)
     game_state.remove_player(target.name)
-    handler._conn.clear_player_tokens(target.name)
+    handler._conn.tokens.revoke_player(target.name)
 
     if target_ws is not None and not target_ws.closed:
         try:

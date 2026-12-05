@@ -165,9 +165,10 @@ async def _restart(request: web.Request) -> web.Response:
     await handler._conn.close_all_connections()
     # Memory is gone: players, the round, every session token — and the
     # record of why any token was retired, which is how the next reconnect
-    # comes to read "restart".
-    handler._conn._session_tokens.clear()
-    handler._conn._retired_tokens.clear()
+    # comes to read "restart". A fresh registry, as a real start-up builds.
+    from custom_components.quizify.server.token_registry import TokenRegistry
+
+    handler._conn.tokens = TokenRegistry()
     game.clear_all_players()
     game.reset_to_lobby()
     # The marker file is what survives; read it back like a fresh start-up.
