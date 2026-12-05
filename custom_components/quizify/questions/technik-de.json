@@ -1831,7 +1831,7 @@
         {"text": "Als Filter im Drucker", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Eine Lochkarte fasste 80 Zeichen — ein Zehntel eines Tweets. Ihre 80 Spalten stecken bis heute im Standard-Terminal, dessen Zeilen genau so breit sind.",
+      "fun_fact": "Eine Lochkarte fasste 80 Zeichen — weniger als ein Drittel eines Tweets. Ihre 80 Spalten stecken bis heute im Standard-Terminal, dessen Zeilen genau so breit sind.",
       "category": "Technik",
       "image_url": "/quizify/static/img/packs/tech/punch-card.webp",
       "reveal_style": "progressive"
