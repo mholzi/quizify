@@ -93,7 +93,7 @@ class TestCrownSeizure358:
         _seat_stale_admin(game)
 
         # Attacker joins under a NEW name claiming admin, WITHOUT a token.
-        await h._handle_join(_ws(), {"name": "Attacker", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Attacker", "is_admin": True}, game)
 
         assert game.get_player("Attacker") is not None
         assert game.get_player("Attacker").is_admin is False
@@ -106,7 +106,7 @@ class TestCrownSeizure358:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game)
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(),
             {"name": "Attacker", "is_admin": True, "admin_token": "bogus"},
             game,
@@ -121,7 +121,7 @@ class TestCrownSeizure358:
         _seat_stale_admin(game)
 
         # The legit host re-joins under a new name WITH the admin token.
-        await h._handle_join(
+        await h.handle_join(
             _ws(),
             {"name": "Host-again", "is_admin": True, "admin_token": token},
             game,
@@ -138,7 +138,7 @@ class TestCrownSeizure358:
         game = _make_game(tmp_path)
         h = await _handler_fresh_install(game)
 
-        await h._handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
         assert game.get_player("Host").is_admin is True
 
     @pytest.mark.asyncio
@@ -150,7 +150,7 @@ class TestCrownSeizure358:
         game = _make_game(tmp_path)
         h, _tok = await _handler_with_token(game)
 
-        await h._handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
         assert game.get_player("Mallory").is_admin is False
         assert game.get_admin() is None
 
@@ -161,7 +161,7 @@ class TestCrownSeizure358:
         game = _make_game(tmp_path)
         h, token = await _handler_with_token(game)
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
         assert game.get_player("Host").is_admin is True
@@ -177,7 +177,7 @@ class TestCrownSeizure358:
         h._conn._admin_session_token = None
         h._conn._admin_token_loaded = False
 
-        await h._handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
         assert game.get_player("Mallory").is_admin is False
 
     @pytest.mark.asyncio
@@ -189,15 +189,15 @@ class TestCrownSeizure358:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "Host"}, game)
+        await h.handle_join(_ws(), {"name": "Host"}, game)
         assert game.get_admin() is None, "frame 1 should strip the crown"
 
-        await h._handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Mallory", "is_admin": True}, game)
         assert game.get_player("Mallory").is_admin is False
         assert game.get_admin() is None
 
         # The real host comes back with the token and gets the crown.
-        await h._handle_join(
+        await h.handle_join(
             _ws(),
             {"name": "Host 2", "is_admin": True, "admin_token": _tok},
             game,
@@ -218,10 +218,10 @@ class TestCrownSeizure358:
         game.remove_player("Host")
         assert game.get_admin() is None
 
-        await h._handle_join(_ws(), {"name": "Guest", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Guest", "is_admin": True}, game)
         assert game.get_player("Guest").is_admin is False
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
         assert game.get_player("Host").is_admin is True
@@ -237,7 +237,7 @@ class TestCrownSeizure358:
         h, token = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
         assert game.get_player("Host").is_admin is True
@@ -253,7 +253,7 @@ class TestCrownSeizure358:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
 
         host = game.get_player("Host")
         assert host.connected is True, "the slot was not reclaimed"
@@ -270,7 +270,7 @@ class TestCrownSeizure358:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": "bogus"}, game
         )
         assert game.get_player("Host").is_admin is False
@@ -285,7 +285,7 @@ class TestCrownSeizure358:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
         assert game.get_player("Host").is_admin is False
 
     @pytest.mark.asyncio
@@ -303,7 +303,7 @@ class TestCrownSeizure358:
             {"name": "Attacker", "is_admin": True},
             {"name": "Attacker2", "is_admin": True, "admin_token": "bogus"},
         ):
-            await h._handle_join(_ws(), data, game)
+            await h.handle_join(_ws(), data, game)
             assert game.get_player(data["name"]).is_admin is False
         assert game.get_player("Host").is_admin is True
 
@@ -320,7 +320,7 @@ class TestCrownSeizure358:
         game.add_player("Mallory")
         game.get_player("Mallory").is_admin = True  # connected admin
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
         assert game.get_player("Host").is_admin is True

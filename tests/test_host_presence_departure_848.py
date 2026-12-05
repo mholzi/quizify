@@ -209,13 +209,13 @@ async def test_a_broadcast_that_never_happened_is_not_remembered(handler, game) 
         raise asyncio.CancelledError
 
     handler._conn.add_connection(_DummyWS(), is_admin=True, is_dashboard=False)
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
     assert handler._host_presence_sent is True
 
     handler._conn.remove_connection(next(iter(handler._conn.connections)))
     handler._conn.broadcast = _explode  # type: ignore[method-assign]
     with pytest.raises(asyncio.CancelledError):
-        await handler._announce_host_presence()
+        await handler.announce_host_presence()
 
     assert handler._host_presence_sent is True, (
         "the send never happened, so the flag must still say what the room "
@@ -248,11 +248,11 @@ async def test_the_disconnect_path_schedules_rather_than_awaits(handler) -> None
         / "websocket.py"
     ).read_text("utf-8")
     body = source.split("async def _handle_disconnect(", 1)[1].split(
-        "\n    def _schedule_admin_pause(", 1
+        "\n    def _host_connected(", 1
     )[0]
 
-    assert "await self._announce_host_presence()" not in body
-    assert body.count("self._announce_host_presence_soon()") == 2
+    assert "await self.announce_host_presence()" not in body
+    assert body.count("self.announce_host_presence_soon()") == 2
 
 
 # ---------------------------------------------------------------------------
@@ -335,9 +335,9 @@ def _departure_frame() -> dict:
         handler._conn.broadcast = _capture  # type: ignore[method-assign]
         admin = _DummyWS()
         handler._conn.add_connection(admin, is_admin=True, is_dashboard=False)
-        await handler._announce_host_presence()
+        await handler.announce_host_presence()
         handler._conn.remove_connection(admin)
-        await handler._announce_host_presence()
+        await handler.announce_host_presence()
 
     asyncio.run(_drive())
     assert [f["type"] for f in sent] == ["host_presence", "host_presence"]

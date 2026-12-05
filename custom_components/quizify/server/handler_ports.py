@@ -8,6 +8,9 @@ only the wiring that lets ``QuizifyWebSocketHandler`` satisfy it.
 
 from __future__ import annotations
 
+import importlib
+from functools import partial, wraps
+from inspect import signature
 from typing import Any
 
 
@@ -29,6 +32,51 @@ class _Forward:
 def _fwd(private: str) -> Any:
     """Typed as ``Any`` so the Protocols in ports.py are the checked contract."""
     return _Forward(private)
+
+
+class _Bound:
+    """``obj.<name>(...)`` runs ``<module>.<func>(obj, ...)`` (#1343).
+
+    Replaces the one-line ``Delegate:`` methods on the handler. The module
+    function is looked up on every access, so a test that patches
+    ``module.func`` is still seen. Not a data descriptor: a test may put its
+    own callable on one handler instance. Read off the class, it gives the
+    same function with the first parameter named ``self``.
+    """
+
+    def __init__(self, module: str, func: str) -> None:
+        self._module = module
+        self._func = func
+
+    def _resolve(self) -> Any:
+        mod = importlib.import_module(
+            f"custom_components.quizify.server.{self._module}"
+        )
+        return getattr(mod, self._func)
+
+    def __get__(self, obj: Any, owner: type | None = None) -> Any:
+        func = self._resolve()
+        if obj is None:
+            return self._unbound(func)
+        return partial(func, obj)
+
+    @staticmethod
+    def _unbound(func: Any) -> Any:
+        """Class-level view: ``func`` with its first parameter called ``self``."""
+
+        @wraps(func)
+        def unbound(*args: Any, **kwargs: Any) -> Any:
+            return func(*args, **kwargs)
+
+        params = list(signature(func).parameters.values())
+        unbound.__signature__ = signature(func).replace(  # type: ignore[attr-defined]
+            parameters=[params[0].replace(name="self"), *params[1:]]
+        )
+        return unbound
+
+
+def _bound(module: str, func: str) -> Any:
+    return _Bound(module, func)
 
 
 class _TaskSlot:
@@ -71,57 +119,113 @@ class PortForwardingMixin:
     player_for_ws = _fwd("_player_for_ws")
     host_connected = _fwd("_host_connected")
     snapshot = _fwd("_snapshot")
-    cancel_admin_pause = _fwd("_cancel_admin_pause")
-    close_wager_window = _fwd("_close_wager_window")
-    apply_tts_config = _fwd("_apply_tts_config")
-    apply_house_config = _fwd("_apply_house_config")
-    broadcast_state_projected = _fwd("_broadcast_state_projected")
     reap_closed_connections = _fwd("_reap_closed_connections")
-    mark_progress_dirty = _fwd("_mark_progress_dirty")
-    enqueue_reaction = _fwd("_enqueue_reaction")
-    ensure_reaction_flush = _fwd("_ensure_reaction_flush")
     get_game_state = _fwd("_get_game_state")
     log_task_exception = _fwd("_log_task_exception")
-    announce_host_presence = _fwd("_announce_host_presence")
-    dispatch_all_time_standings = _fwd("_dispatch_all_time_standings")
-    dispatch_evening_tally = _fwd("_dispatch_evening_tally")
-    dispatch_end_head_to_head = _fwd("_dispatch_end_head_to_head")
-    all_time_standing = _fwd("_all_time_standing")
     REACTION_FLUSH_WINDOW = _fwd("_REACTION_FLUSH_WINDOW")
     ROUND_SCOPED_TASKS = _fwd("_ROUND_SCOPED_TASKS")
     wager_out = _fwd("_wager_out")
-    advance_round = _fwd("_advance_round")
-    broadcast_head_to_head = _fwd("_broadcast_head_to_head")
-    cancel_auto_advance = _fwd("_cancel_auto_advance")
-    cancel_hot_seat_loop = _fwd("_cancel_hot_seat_loop")
-    cancel_lightning_loop = _fwd("_cancel_lightning_loop")
-    cancel_task_group = _fwd("_cancel_task_group")
-    cancel_timer_tick = _fwd("_cancel_timer_tick")
-    cancel_wager_window = _fwd("_cancel_wager_window")
-    continue_normal_question = _fwd("_continue_normal_question")
-    deliver_question = _fwd("_deliver_question")
-    emit_question = _fwd("_emit_question")
-    ensure_roster_flush = _fwd("_ensure_roster_flush")
-    flush_progress_after_window = _fwd("_flush_progress_after_window")
-    flush_reactions_after_window = _fwd("_flush_reactions_after_window")
-    flush_roster_after_window = _fwd("_flush_roster_after_window")
-    open_wager_window = _fwd("_open_wager_window")
-    send_head_to_head = _fwd("_send_head_to_head")
-    send_scoring_status = _fwd("_send_scoring_status")
-    start_auto_lightning = _fwd("_start_auto_lightning")
-    start_hot_seat = _fwd("_start_hot_seat")
-    start_hot_seat_loop = _fwd("_start_hot_seat_loop")
-    start_lightning_loop = _fwd("_start_lightning_loop")
-    start_timer_tick = _fwd("_start_timer_tick")
-    start_wager_window = _fwd("_start_wager_window")
     # JoinService / GameCommandPort (step 4).
-    resolve_admin_claim = _fwd("_resolve_admin_claim")
-    mark_roster_dirty = _fwd("_mark_roster_dirty")
-    cancel_round_tasks = _fwd("_cancel_round_tasks")
-    after_start_game = _fwd("_after_start_game")
-    start_next_question = _fwd("_start_next_question")
-    handle_next_question = _fwd("_handle_next_question")
-    handle_reset_game = _fwd("_handle_reset_game")
+
+    # Handlers that used to be one-line ``Delegate:`` methods on the class (#1343):
+    # the public name calls the module function with the handler as first arg.
+    grant_admin = _bound("admin_auth", "grant_admin")
+    handle_admin_connect = _bound("admin_auth", "handle_admin_connect")
+    resolve_admin_claim = _bound("admin_claim", "resolve_admin_claim")
+    handle_join = _bound("join_handlers", "handle_join")
+    handle_reconnect = _bound("join_handlers", "handle_reconnect")
+    handle_create_team = _bound("join_handlers", "handle_create_team")
+    handle_join_team = _bound("join_handlers", "handle_join_team")
+    handle_leave_team = _bound("join_handlers", "handle_leave_team")
+    handle_submit_answer = _bound("answer_handlers", "handle_submit_answer")
+    handle_reaction = _bound("answer_handlers", "handle_reaction")
+    enqueue_reaction = _bound("batched_updates", "enqueue_reaction")
+    ensure_reaction_flush = _bound("batched_updates", "ensure_reaction_flush")
+    flush_reactions_after_window = _bound(
+        "batched_updates", "flush_reactions_after_window"
+    )
+    cancel_reaction_flush = _bound("batched_updates", "cancel_reaction_flush")
+    mark_roster_dirty = _bound("batched_updates", "mark_roster_dirty")
+    ensure_roster_flush = _bound("batched_updates", "ensure_roster_flush")
+    flush_roster_after_window = _bound("batched_updates", "flush_roster_after_window")
+    mark_progress_dirty = _bound("batched_updates", "mark_progress_dirty")
+    flush_progress_after_window = _bound(
+        "batched_updates", "flush_progress_after_window"
+    )
+    cancel_progress_flush = _bound("batched_updates", "cancel_progress_flush")
+    send_head_to_head = _bound("batched_updates", "send_head_to_head")
+    dispatch_end_head_to_head = _bound("batched_updates", "dispatch_end_head_to_head")
+    broadcast_head_to_head = _bound("batched_updates", "broadcast_head_to_head")
+    cancel_roster_flush = _bound("batched_updates", "cancel_roster_flush")
+    handle_submit_wager = _bound("wager_handlers", "handle_submit_wager")
+    handle_use_powerup = _bound("answer_handlers", "handle_use_powerup")
+    handle_start_game = _bound("game_commands", "handle_start_game")
+    after_start_game = _bound("game_commands", "after_start_game")
+    admin_action_start_game = _bound("game_commands", "admin_action_start_game")
+    handle_next_question = _bound("game_commands", "handle_next_question")
+    advance_round = _bound("game_commands", "advance_round")
+    admin_action_next_round = _bound("game_commands", "admin_action_next_round")
+    handle_admin_skip = _bound("game_commands", "handle_admin_skip")
+    handle_end_game = _bound("game_commands", "handle_end_game")
+    admin_action_end_game = _bound("game_commands", "admin_action_end_game")
+    handle_pause_game = _bound("game_commands", "handle_pause_game")
+    admin_action_pause = _bound("game_commands", "admin_action_pause")
+    handle_resume_game = _bound("game_commands", "handle_resume_game")
+    admin_action_resume = _bound("game_commands", "admin_action_resume")
+    handle_play_again = _bound("game_commands", "handle_play_again")
+    handle_back_to_lobby = _bound("game_commands", "handle_back_to_lobby")
+    handle_reset_game = _bound("game_commands", "handle_reset_game")
+    handle_kick_player = _bound("game_commands", "handle_kick_player")
+    handle_set_scoring = _bound("game_commands", "handle_set_scoring")
+    send_scoring_status = _bound("game_commands", "send_scoring_status")
+    start_auto_lightning = _bound("round_flow", "start_auto_lightning")
+    continue_normal_question = _bound("round_flow", "continue_normal_question")
+    handle_lightning_answer = _bound("lightning_handlers", "handle_lightning_answer")
+    start_lightning_loop = _bound("round_flow", "start_lightning_loop")
+    cancel_lightning_loop = _bound("round_flow", "cancel_lightning_loop")
+    cancel_hot_seat_loop = _bound("round_flow", "cancel_hot_seat_loop")
+    start_hot_seat = _bound("round_flow", "start_hot_seat")
+    start_hot_seat_loop = _bound("round_flow", "start_hot_seat_loop")
+    broadcast_state_projected = _bound("round_flow", "broadcast_state_projected")
+    start_next_question = _bound("round_flow", "start_next_question")
+    deliver_question = _bound("round_flow", "deliver_question")
+    open_wager_window = _bound("round_flow", "open_wager_window")
+    start_wager_window = _bound("round_flow", "start_wager_window")
+    cancel_wager_window = _bound("round_flow", "cancel_wager_window")
+    close_wager_window = _bound("round_flow", "close_wager_window")
+    emit_question = _bound("round_flow", "emit_question")
+    start_timer_tick = _bound("round_flow", "start_timer_tick")
+    cancel_timer_tick = _bound("round_flow", "cancel_timer_tick")
+    cancel_task_group = _bound("round_flow", "cancel_task_group")
+    cancel_round_tasks = _bound("round_flow", "cancel_round_tasks")
+    maybe_evaluate_after_dropout = _bound("round_flow", "maybe_evaluate_after_dropout")
+    schedule_admin_pause = _bound("round_flow", "schedule_admin_pause")
+    cancel_admin_pause = _bound("round_flow", "cancel_admin_pause")
+    schedule_auto_advance = _bound("round_flow", "schedule_auto_advance")
+    cancel_auto_advance = _bound("round_flow", "cancel_auto_advance")
+    may = _bound("host_identity", "may")
+    is_authorized_admin = _bound("admin_auth", "is_authorized_admin")
+    is_reset_authorized = _bound("admin_auth", "is_reset_authorized")
+    announce_host_presence = _bound("game_broadcasts", "announce_host_presence")
+    announce_host_presence_soon = _bound(
+        "game_broadcasts", "announce_host_presence_soon"
+    )
+    cancel_host_presence = _bound("game_broadcasts", "cancel_host_presence")
+    dispatch_analytics_followups = _bound(
+        "game_broadcasts", "dispatch_analytics_followups"
+    )
+    dispatch_evening_tally = _bound("game_broadcasts", "dispatch_evening_tally")
+    dispatch_all_time_standings = _bound(
+        "game_broadcasts", "dispatch_all_time_standings"
+    )
+    all_time_standing = _bound("game_broadcasts", "all_time_standing")
+    apply_tts_config = _bound("settings_handlers", "apply_tts_config")
+    handle_configure_tts = _bound("settings_handlers", "handle_configure_tts")
+    apply_house_config = _bound("settings_handlers", "apply_house_config")
+    handle_configure_house = _bound("settings_handlers", "handle_configure_house")
+    handle_set_language = _bound("settings_handlers", "handle_set_language")
+    handle_set_difficulty = _bound("settings_handlers", "handle_set_difficulty")
+    broadcast_finale = _bound("game_broadcasts", "broadcast_finale")
 
     # The task/flush state lives in ``RoundTasks`` (``server/round_tasks.py``).
     # Created lazily so a handler assembled with ``__new__`` in a test has it.

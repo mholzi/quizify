@@ -97,7 +97,7 @@ async def test_host_reclaim_in_other_case_is_told_the_slot_name(
     await handler._conn.try_bootstrap_admin()
     token = handler._conn._admin_session_token  # noqa: SLF001
 
-    await handler._handle_join(
+    await handler.handle_join(
         _ws(), {"name": "HOSTIE", "is_admin": True, "admin_token": token}, game
     )
 
@@ -114,7 +114,7 @@ async def test_player_reclaim_in_other_case_is_told_the_slot_name(
     """Same without the admin flag: ``hostie`` rejoining a ``HOSTIE`` slot."""
     _seat_dropped(game, "HOSTIE", admin=False)
 
-    await handler._handle_join(_ws(), {"name": "hostie"}, game)
+    await handler.handle_join(_ws(), {"name": "hostie"}, game)
 
     assert [p.name for p in game.get_players()] == ["HOSTIE"]
     assert _joined_frame(handler)["player_id"] == "HOSTIE"
@@ -127,7 +127,7 @@ async def test_session_token_is_issued_under_the_slot_name(
     """The token map compares names exactly; the typed spelling misses it."""
     _seat_dropped(game, "Hostie", admin=False)
 
-    await handler._handle_join(_ws(), {"name": "HOSTIE"}, game)
+    await handler.handle_join(_ws(), {"name": "HOSTIE"}, game)
 
     token = _joined_frame(handler)["session_token"]
     assert handler._conn.tokens.resolve(token) == "Hostie"
@@ -146,7 +146,7 @@ async def test_pending_removal_of_the_slot_is_cancelled(
     handler._conn.schedule_player_removal("Hostie", 60, _remove)
     task = handler._conn._pending_removals["Hostie"]
 
-    await handler._handle_join(_ws(), {"name": "HOSTIE"}, game)
+    await handler.handle_join(_ws(), {"name": "HOSTIE"}, game)
     await asyncio.sleep(0)
 
     assert task.cancelled()

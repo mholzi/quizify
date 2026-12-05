@@ -102,7 +102,7 @@ async def test_joker_disables_wrong_answer_in_player_order(
     ws = bind(h._conn, state, "Alice", _fake_ws())
     _give(state, "Alice", PowerUpType.JOKER)
 
-    await h._handle_use_powerup(ws, {}, state)
+    await h.handle_use_powerup(ws, {}, state)
 
     # The private send to Alice carries the button index to disable.
     private_sends = [

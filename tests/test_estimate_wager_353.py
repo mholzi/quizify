@@ -153,7 +153,7 @@ class TestWagerHandler:
 
         handler, conn = _make_handler()
         ws = ws_of(handler._conn, state, "Anna")
-        await handler._handle_submit_wager(ws, {"wager": 50}, state)
+        await handler.handle_submit_wager(ws, {"wager": 50}, state)
 
         # Rejected with an error, never ACKed.
         assert len(conn.errors) == 1
@@ -174,7 +174,7 @@ class TestWagerHandler:
 
         # Anna tries to wager, then everyone guesses.
         anna_ws = ws_of(handler._conn, state, "Anna")
-        await handler._handle_submit_wager(anna_ws, {"wager": 100}, state)
+        await handler.handle_submit_wager(anna_ws, {"wager": 100}, state)
         assert anna.wager in (None, 0)
 
         state.submit_guess("Anna", 210)   # 4 off → closest
@@ -200,7 +200,7 @@ class TestWagerHandler:
         handler, conn = _make_handler()
         anna = state.get_player("Anna")
         anna_ws = ws_of(handler._conn, state, "Anna")
-        await handler._handle_submit_wager(anna_ws, {"wager": 40}, state)
+        await handler.handle_submit_wager(anna_ws, {"wager": 40}, state)
 
         assert conn.errors == []
         accepted = [m for m in conn.sent if m.get("type") == "wager_accepted"]

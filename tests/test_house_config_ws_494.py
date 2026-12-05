@@ -124,7 +124,7 @@ def handler(game, tmp_path: Path, monkeypatch):
     h._conn.send_error = AsyncMock()
     h._conn.broadcast_to_admins_and_dashboards = AsyncMock()
     h.START_REDIRECT_GRACE = 0
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
 
     h.set_party_lights(MagicMock())
     h.set_sound_effects(MagicMock())
@@ -152,7 +152,7 @@ def test_setters_wire_and_clear(handler) -> None:
     assert handler._party_lights is None
     assert handler._sound_effects is None
     # And applying against the cleared consumers must not raise.
-    handler._apply_house_config(_FULL_HOUSE)
+    handler.apply_house_config(_FULL_HOUSE)
 
 
 # ---------------------------------------------------------------------------
@@ -161,7 +161,7 @@ def test_setters_wire_and_clear(handler) -> None:
 
 
 def test_apply_fans_out_to_all_three_consumers(handler) -> None:
-    handler._apply_house_config(_FULL_HOUSE)
+    handler.apply_house_config(_FULL_HOUSE)
 
     lights_kw = handler._party_lights.configure.call_args.kwargs
     assert lights_kw["enabled"] is True
@@ -192,7 +192,7 @@ def test_apply_fans_out_to_all_three_consumers(handler) -> None:
 def test_master_off_reaches_every_consumer(handler) -> None:
     """The panel's master switch must silence all three subsystems in one frame
     — otherwise the emitter keeps spamming quizify_* at the host's automations."""
-    handler._apply_house_config({**_FULL_HOUSE, "enabled": False})
+    handler.apply_house_config({**_FULL_HOUSE, "enabled": False})
 
     assert handler._party_lights.configure.call_args.kwargs["enabled"] is False
     assert handler._sound_effects.configure.call_args.kwargs["enabled"] is False
@@ -200,7 +200,7 @@ def test_master_off_reaches_every_consumer(handler) -> None:
 
 
 def test_individual_toggles_are_passed_through(handler) -> None:
-    handler._apply_house_config(
+    handler.apply_house_config(
         {
             **_FULL_HOUSE,
             "light_countdown": False,
@@ -219,7 +219,7 @@ def test_individual_toggles_are_passed_through(handler) -> None:
 
 
 def test_entity_overrides_are_passed_through(handler) -> None:
-    handler._apply_house_config(
+    handler.apply_house_config(
         {
             **_FULL_HOUSE,
             "light_entities": ["light.wohnzimmer", "light.kueche"],
@@ -239,7 +239,7 @@ def test_entity_overrides_are_passed_through(handler) -> None:
 def test_preset_key_is_ignored(handler) -> None:
     """Presets are frontend-only — the backend sees resolved booleans and must
     not choke on (or interpret) a stray ``preset`` key."""
-    handler._apply_house_config({**_FULL_HOUSE, "preset": "full-party"})
+    handler.apply_house_config({**_FULL_HOUSE, "preset": "full-party"})
     assert handler._party_lights.configure.call_args.kwargs["enabled"] is True
 
 
@@ -252,7 +252,7 @@ def test_empty_dict_defaults_master_off_children_on(handler) -> None:
     """Partial dict → master defaults OFF (like TTS), children default ON, so a
     half-populated payload degrades to "master decides" rather than to a
     silently half-dead panel."""
-    handler._apply_house_config({})
+    handler.apply_house_config({})
 
     lights_kw = handler._party_lights.configure.call_args.kwargs
     assert lights_kw["enabled"] is False
@@ -267,7 +267,7 @@ def test_empty_dict_defaults_master_off_children_on(handler) -> None:
 
 
 def test_partial_dict_keeps_present_keys(handler) -> None:
-    handler._apply_house_config({"enabled": True, "sfx_winner": False})
+    handler.apply_house_config({"enabled": True, "sfx_winner": False})
     assert handler._sound_effects.configure.call_args.kwargs["enabled"] is True
     assert handler._sound_effects.configure.call_args.kwargs["sfx_winner"] is False
     assert handler._sound_effects.configure.call_args.kwargs["sfx_streak"] is True
@@ -276,7 +276,7 @@ def test_partial_dict_keeps_present_keys(handler) -> None:
 def test_malformed_types_are_coerced_not_raised(handler) -> None:
     """Garbage from the wire must never raise out of the applier — a raise here
     would kill the admin's whole message frame."""
-    handler._apply_house_config(
+    handler.apply_house_config(
         {
             "enabled": "yes",  # truthy string, not a bool
             "light_question": 0,  # falsy int
@@ -304,7 +304,7 @@ def test_one_exploding_consumer_does_not_kill_the_others(handler) -> None:
     subsystem — never the other two, and never the frame."""
     handler._party_lights.configure.side_effect = RuntimeError("stale light entity")
 
-    handler._apply_house_config(_FULL_HOUSE)  # must not raise
+    handler.apply_house_config(_FULL_HOUSE)  # must not raise
 
     # The other two were still configured despite the lights blowing up.
     assert handler._sound_effects.configure.call_args.kwargs["enabled"] is True
@@ -316,7 +316,7 @@ def test_unwired_consumers_are_a_noop(handler) -> None:
     handler.set_party_lights(None)
     handler.set_sound_effects(None)
     handler.set_event_emitter(None)
-    handler._apply_house_config(_FULL_HOUSE)  # must not raise
+    handler.apply_house_config(_FULL_HOUSE)  # must not raise
 
 
 # ---------------------------------------------------------------------------
@@ -373,7 +373,7 @@ async def test_configure_house_works_in_lobby_before_any_game(handler, game) -> 
     assert game.phase == GamePhase.LOBBY
     assert game.game_id is None
 
-    await handler._handle_configure_house(_ws(), dict(_FULL_HOUSE), game)
+    await handler.handle_configure_house(_ws(), dict(_FULL_HOUSE), game)
 
     assert handler._party_lights.configure.call_args.kwargs["enabled"] is True
     # The applier never touches game_state — the lobby stays untouched.
@@ -383,7 +383,7 @@ async def test_configure_house_works_in_lobby_before_any_game(handler, game) -> 
 
 @pytest.mark.asyncio
 async def test_configure_house_tolerates_empty_payload(handler, game) -> None:
-    await handler._handle_configure_house(_ws(), {}, game)
+    await handler.handle_configure_house(_ws(), {}, game)
     assert handler._party_lights.configure.call_args.kwargs["enabled"] is False
 
 
@@ -399,7 +399,7 @@ async def test_start_game_applies_house_block(handler, game) -> None:
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",
@@ -433,7 +433,7 @@ async def test_start_game_without_house_block_leaves_config_in_force(
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {"category": "geographie", "num_rounds": 5, "language": "de"},
         game,
@@ -493,7 +493,7 @@ def test_applier_calls_match_the_real_consumer_signatures(handler) -> None:
 
     # The applier guards each configure() in a try/except, so a TypeError from a
     # bad signature would be swallowed — assert the calls actually LANDED.
-    handler._apply_house_config(_FULL_HOUSE)
+    handler.apply_house_config(_FULL_HOUSE)
 
     handler._party_lights.configure.assert_called_once()
     handler._sound_effects.configure.assert_called_once()

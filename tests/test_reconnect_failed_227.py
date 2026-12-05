@@ -81,7 +81,7 @@ class TestReconnectFailedContract:
         ``reconnect_failed`` — the trigger the client uses to fall back to
         the join screen (issue #227)."""
         ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             ws, {"session_token": "no-such-token", "name": "Foo"}, game
         )
         assert "reconnect_failed" in _sent_types(ws)
@@ -96,7 +96,7 @@ class TestReconnectFailedContract:
         # Player exists only in the token map, never added to game_state →
         # game_state.get_player("Foo") is None, the stale-token branch.
         ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             ws, {"session_token": token, "name": "Foo"}, game
         )
         assert "reconnect_failed" in _sent_types(ws)

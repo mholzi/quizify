@@ -73,7 +73,7 @@ def _frames(ws: MagicMock) -> list[dict]:
 async def _reconnect(handler, game, token: str, name: str = "Anna") -> dict:
     """Reconnect with *token*; return the reconnected/reconnect_failed frame."""
     ws = _ws()
-    await handler._handle_reconnect(ws, {"session_token": token, "name": name}, game)
+    await handler.handle_reconnect(ws, {"session_token": token, "name": name}, game)
     return next(
         f
         for f in _frames(ws)
@@ -183,7 +183,7 @@ async def test_alias_only_ever_seats_its_own_player(handler, game) -> None:
     await _reconnect(handler, game, t_anna)
     # Whatever name the client claims, the alias resolves to Anna only.
     ws = _ws()
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         ws, {"session_token": t_anna, "name": "Ben"}, game
     )
     frame = next(f for f in _frames(ws) if f.get("type") == "reconnected")

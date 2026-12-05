@@ -76,14 +76,14 @@ class TestSingleAdminInvariant:
     ) -> None:
         # First admin claims the crown.
         host_ws = _ws()
-        await handler._handle_join(
+        await handler.handle_join(
             host_ws, {"name": "HostQA", "is_admin": True}, game
         )
         assert _admins(game) == ["HostQA"]
 
         # A different player tries to claim admin too.
         admin_ws = _ws()
-        await handler._handle_join(
+        await handler.handle_join(
             admin_ws, {"name": "AdminQA", "is_admin": True}, game
         )
 
@@ -99,19 +99,19 @@ class TestSingleAdminInvariant:
         # Admin self-joins, then re-joins under the same name (the
         # /admin → /player redirect path). Must stay admin, still single.
         ws1 = _ws()
-        await handler._handle_join(ws1, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws1, {"name": "Host", "is_admin": True}, game)
         assert _admins(game) == ["Host"]
 
         ws2 = _ws()
-        await handler._handle_join(ws2, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws2, {"name": "Host", "is_admin": True}, game)
         assert _admins(game) == ["Host"]
 
     @pytest.mark.asyncio
     async def test_non_admin_join_after_admin_stays_non_admin(
         self, handler: QuizifyWebSocketHandler, game: QuizifyGameState
     ) -> None:
-        await handler._handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
-        await handler._handle_join(_ws(), {"name": "Bob"}, game)
+        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(_ws(), {"name": "Bob"}, game)
         assert _admins(game) == ["Host"]
         assert game.get_player("Bob").is_admin is False
 

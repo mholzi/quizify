@@ -293,13 +293,13 @@ async def test_the_phone_is_told_only_when_she_was_out(
 
     first = _Socket()
     token = handler._conn.tokens.issue("Clara")
-    await handler._handle_reconnect(first, {"session_token": token}, game)
+    await handler.handle_reconnect(first, {"session_token": token}, game)
     assert first.of_type("reconnected")[0]["welcome_back_score"] is None
 
     game.take_out_of_scoring("Anna")
     second = _Socket()
     token = handler._conn.tokens.issue("Anna")
-    await handler._handle_reconnect(second, {"session_token": token}, game)
+    await handler.handle_reconnect(second, {"session_token": token}, game)
     assert second.of_type("reconnected")[0]["welcome_back_score"] == 1240
     assert serialize_scoring_status(game)["out"] == []
     handler._conn.cancel_pending_removal("Anna")
@@ -373,7 +373,7 @@ async def test_status_reaches_the_host_and_the_notice_only_the_television(
     assert clara is not None
     game.bind_player_connection(clara, handler._conn.connection_id(guest))
 
-    await handler._handle_set_scoring(
+    await handler.handle_set_scoring(
         host_page, {"entrant_id": "Anna", "out": True}, game
     )
 
@@ -410,7 +410,7 @@ async def test_a_refused_tap_says_so_and_sends_the_current_status(
     host_page = _Socket()
     handler._conn.add_connection(host_page, True, False)
 
-    await handler._handle_set_scoring(
+    await handler.handle_set_scoring(
         host_page, {"entrant_id": "Anna", "out": True}, game
     )
 
@@ -419,7 +419,7 @@ async def test_a_refused_tap_says_so_and_sends_the_current_status(
     assert host_page.of_type("scoring_status")[-1]["out"] == []
 
     host_page.frames.clear()
-    await handler._handle_set_scoring(host_page, {"entrant_id": "Anna"}, game)
+    await handler.handle_set_scoring(host_page, {"entrant_id": "Anna"}, game)
     assert [f for f in host_page.frames if f.get("code") == ERR_INVALID_ACTION]
 
 
@@ -433,7 +433,7 @@ async def test_kick_stays_lobby_only(
     )
     handler._conn = MagicMock()
     handler._conn.send_error = AsyncMock()
-    await handler._handle_kick_player(MagicMock(), {"player_name": "Anna"}, game)
+    await handler.handle_kick_player(MagicMock(), {"player_name": "Anna"}, game)
     handler._conn.send_error.assert_awaited_once()
     assert game.get_player("Anna") is not None
 

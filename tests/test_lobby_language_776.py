@@ -107,7 +107,7 @@ def handler(game, tmp_path: Path):
     )
     h._conn = ConnectionManager(_FakeRuntime(tmp_path), lambda: game)
     h._conn.send_error = AsyncMock()
-    h._broadcast_state_projected = AsyncMock()
+    h.broadcast_state_projected = AsyncMock()
     return h
 
 
@@ -156,7 +156,7 @@ async def test_the_host_language_reaches_the_lobby_snapshot(handler, game) -> No
     assert game.phase == GamePhase.LOBBY
     assert serialize_state_snapshot(game)["language"] == "de"
 
-    await handler._handle_set_language(_ws(), {"language": "en"}, game)
+    await handler.handle_set_language(_ws(), {"language": "en"}, game)
 
     assert game.language == "en"
     assert serialize_state_snapshot(game)["language"] == "en"
@@ -169,10 +169,10 @@ async def test_the_change_is_broadcast_to_phones_already_in_the_lobby(
     """Storing it without re-broadcasting would only help phones that join
     AFTER the host flips the chip. The people already staring at a German
     lobby are exactly the ones who need the correction."""
-    await handler._handle_set_language(_ws(), {"language": "en"}, game)
+    await handler.handle_set_language(_ws(), {"language": "en"}, game)
 
-    handler._broadcast_state_projected.assert_awaited_once()
-    assert handler._broadcast_state_projected.await_args.args[0] is game
+    handler.broadcast_state_projected.assert_awaited_once()
+    assert handler.broadcast_state_projected.await_args.args[0] is game
 
 
 @pytest.mark.asyncio
@@ -180,20 +180,20 @@ async def test_an_unchanged_language_costs_no_broadcast(handler, game) -> None:
     """admin.js pushes on every socket open, and the socket reopens on every
     HA restart / network blip. Re-broadcasting the full projected state for a
     value that did not move would be pure noise on every phone."""
-    await handler._handle_set_language(_ws(), {"language": "de"}, game)
+    await handler.handle_set_language(_ws(), {"language": "de"}, game)
 
     assert game.language == "de"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 @pytest.mark.asyncio
 async def test_the_lobby_language_can_be_flipped_more_than_once(handler, game) -> None:
     """Hosts browse. de → en → es must all land, not just the first one."""
     for code in ("en", "es", "de"):
-        await handler._handle_set_language(_ws(), {"language": code}, game)
+        await handler.handle_set_language(_ws(), {"language": code}, game)
         assert game.language == code
 
-    assert handler._broadcast_state_projected.await_count == 3
+    assert handler.broadcast_state_projected.await_count == 3
 
 
 @pytest.mark.asyncio
@@ -207,10 +207,10 @@ async def test_it_is_refused_once_the_game_is_running(handler, game, phase) -> N
     just caused from the other side."""
     game.phase = phase
 
-    await handler._handle_set_language(_ws(), {"language": "en"}, game)
+    await handler.handle_set_language(_ws(), {"language": "en"}, game)
 
     assert game.language == "de"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 @pytest.mark.asyncio
@@ -220,10 +220,10 @@ async def test_it_is_refused_once_the_game_is_running(handler, game, phase) -> N
 async def test_a_junk_payload_leaves_the_language_alone(handler, game, payload) -> None:
     """The frame is untyped client JSON. A missing / null / non-string code
     must be ignored rather than written into the snapshot every phone reads."""
-    await handler._handle_set_language(_ws(), payload, game)
+    await handler.handle_set_language(_ws(), payload, game)
 
     assert game.language == "de"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 def test_the_message_is_admin_gated() -> None:

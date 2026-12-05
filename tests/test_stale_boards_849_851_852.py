@@ -304,7 +304,7 @@ def handler(game, tmp_path: Path):
     )
     h._conn = ConnectionManager(_FakeRuntime(tmp_path), lambda: game)
     h._conn.send_error = AsyncMock()
-    h._broadcast_state_projected = AsyncMock()
+    h.broadcast_state_projected = AsyncMock()
     return h
 
 
@@ -323,7 +323,7 @@ async def test_the_host_difficulty_reaches_the_lobby_snapshot(handler, game) -> 
     assert game.phase == GamePhase.LOBBY
     assert serialize_state_snapshot(game)["difficulty"] == "medium"
 
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
 
     assert game.difficulty == "easy"
     assert serialize_state_snapshot(game)["difficulty"] == "easy"
@@ -336,7 +336,7 @@ async def test_the_previous_games_difficulty_is_overwritten(handler, game) -> No
     the lobby can be in — only "the last one's" or "this one's"."""
     game.difficulty = "hard"
 
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
 
     assert serialize_state_snapshot(game)["difficulty"] == "easy"
 
@@ -345,20 +345,20 @@ async def test_the_previous_games_difficulty_is_overwritten(handler, game) -> No
 async def test_the_change_reaches_phones_already_in_the_lobby(handler, game) -> None:
     """A guest who joined before the host reached the difficulty chip is
     exactly the guest reading the stale badge."""
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "hard"}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "hard"}, game)
 
-    handler._broadcast_state_projected.assert_awaited_once()
-    assert handler._broadcast_state_projected.await_args.args[0] is game
+    handler.broadcast_state_projected.assert_awaited_once()
+    assert handler.broadcast_state_projected.await_args.args[0] is game
 
 
 @pytest.mark.asyncio
 async def test_an_unchanged_difficulty_costs_no_broadcast(handler, game) -> None:
     """admin.js pushes on every socket open, and the socket reopens on every HA
     restart and network blip."""
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "medium"}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "medium"}, game)
 
     assert game.difficulty == "medium"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 @pytest.mark.asyncio
@@ -370,7 +370,7 @@ async def test_every_chip_the_setup_screen_offers_is_accepted(
     placeholder, and refusing it would leave the lobby on the last game's."""
     game.difficulty = "hard" if value != "hard" else "easy"
 
-    await handler._handle_set_difficulty(_ws(), {"difficulty": value}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": value}, game)
 
     assert game.difficulty == value
 
@@ -386,10 +386,10 @@ async def test_a_junk_payload_leaves_the_difficulty_alone(
 ) -> None:
     """Untyped client JSON. A word no bundle can translate would paint a badge
     nothing in the room can read."""
-    await handler._handle_set_difficulty(_ws(), payload, game)
+    await handler.handle_set_difficulty(_ws(), payload, game)
 
     assert game.difficulty == "medium"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 @pytest.mark.asyncio
@@ -402,10 +402,10 @@ async def test_it_is_refused_once_the_game_is_running(handler, game, phase) -> N
     — the questions would not change with the label."""
     game.phase = phase
 
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "easy"}, game)
 
     assert game.difficulty == "medium"
-    handler._broadcast_state_projected.assert_not_awaited()
+    handler.broadcast_state_projected.assert_not_awaited()
 
 
 def test_the_message_is_admin_gated() -> None:

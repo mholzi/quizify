@@ -142,7 +142,7 @@ class TestJoinReclaimStaleSlot:
 
         # Alice rejoins with a fresh ws under the same name.
         fresh_ws = _ws()
-        await handler._handle_join(fresh_ws, {"name": "Alice"}, game)
+        await handler.handle_join(fresh_ws, {"name": "Alice"}, game)
 
         # No ghost: still exactly one Alice, no "Alice 2", score preserved.
         names = [p.name for p in game.get_players()]
@@ -166,7 +166,7 @@ class TestJoinReclaimStaleSlot:
         assert game.get_player("Charlie").is_active
 
         second_ws = _ws()
-        await handler._handle_join(second_ws, {"name": "Charlie"}, game)
+        await handler.handle_join(second_ws, {"name": "Charlie"}, game)
 
         names = [p.name for p in game.get_players()]
         assert "Charlie" in names
@@ -299,9 +299,9 @@ class TestRosterCoalescing:
         game.add_player("C")
 
         # Three roster changes inside one window.
-        handler._mark_roster_dirty("player_joined")
-        handler._mark_roster_dirty("player_joined")
-        handler._mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_joined")
 
         await _drain_roster(handler)
 
@@ -319,8 +319,8 @@ class TestRosterCoalescing:
         by the LAST event, but the players list is always the live roster."""
         game.add_player("A")
         game.add_player("B")
-        handler._mark_roster_dirty("player_joined")
-        handler._mark_roster_dirty("player_left")
+        handler.mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_left")
 
         await _drain_roster(handler)
 
@@ -343,7 +343,7 @@ class TestRosterCoalescing:
         game.add_player("A")
         handler._conn.broadcast = AsyncMock(side_effect=RuntimeError("boom"))
 
-        handler._mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_joined")
         task = handler._roster_flush_task
         assert task is not None
         # The done-callback must be attached (mirrors lightning/timer/pause).
@@ -369,7 +369,7 @@ class TestRosterCoalescing:
         """_handle_join no longer broadcasts the roster synchronously — the
         joining player still gets their game_state, the roster goes out once
         the window flushes."""
-        await handler._handle_join(_ws(), {"name": "Zoe"}, game)
+        await handler.handle_join(_ws(), {"name": "Zoe"}, game)
         # Nothing broadcast yet (still inside the window / task pending).
         handler._conn.broadcast.assert_not_awaited()
 

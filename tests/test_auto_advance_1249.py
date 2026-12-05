@@ -174,11 +174,11 @@ async def test_start_game_message_reads_auto_advance(tmp_path) -> None:  # noqa:
     gs = QuizifyGameState(runtime=_Runtime(tmp_path), entry_id="test")
     gs.add_player("A")
     handler = _handler(gs, tmp_path)
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         _ws(), {"num_rounds": 3, "lightning_enabled": False, "auto_advance": 30}, gs
     )
     assert gs._auto_advance_seconds == 30
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 # ---------------------------------------------------------------------------
@@ -208,7 +208,7 @@ async def test_reveal_broadcasts_the_countdown_and_advances(tmp_path, gate) -> N
     assert gs.round == 2
     assert gs.phase == GamePhase.QUESTION_ACTIVE
     assert gs.auto_advance_status() is None
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_off_never_advances(tmp_path, gate) -> None:  # noqa: ANN001
@@ -232,7 +232,7 @@ async def test_host_early_tap_cancels_the_pending_advance(tmp_path, gate) -> Non
     pending = handler._auto_advance_task
     assert pending is not None
 
-    await handler._handle_next_question(_ws(), gs)
+    await handler.handle_next_question(_ws(), gs)
     assert gs.round == 2
     await _settle()
     assert pending.cancelled()
@@ -241,7 +241,7 @@ async def test_host_early_tap_cancels_the_pending_advance(tmp_path, gate) -> Non
     await _settle()
     assert gs.round == 2, "the pause advanced a second time after the host's tap"
     assert gs.phase == GamePhase.QUESTION_ACTIVE
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_service_next_round_also_cancels_it(tmp_path, gate) -> None:  # noqa: ANN001
@@ -252,7 +252,7 @@ async def test_service_next_round_also_cancels_it(tmp_path, gate) -> None:  # no
     gate.set()
     await _settle()
     assert gs.round == 2
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_end_game_during_the_pause_does_not_advance(tmp_path, gate) -> None:  # noqa: ANN001
@@ -273,7 +273,7 @@ async def test_a_stale_pause_never_advances_a_later_reveal(tmp_path, gate) -> No
     await _reveal(handler, gs)
     stale = handler._auto_advance_task
     handler._auto_advance_task = None  # dodge the cancel, keep it alive
-    await handler._handle_next_question(_ws(), gs)
+    await handler.handle_next_question(_ws(), gs)
     assert gs.round == 2
     gs.evaluate_round()  # round 2's reveal, no pause armed for it here
     gate.set()
@@ -320,7 +320,7 @@ async def test_a_guest_cannot_advance_and_the_pause_keeps_running(  # noqa: ANN0
     gate.set()
     await _settle()
     assert gs.round == 2
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 # ---------------------------------------------------------------------------

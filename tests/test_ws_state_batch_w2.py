@@ -107,7 +107,7 @@ class TestStartResetCancels407:
         h._lightning_task = asyncio.ensure_future(asyncio.sleep(100))
         h._admin_pause_task = asyncio.ensure_future(asyncio.sleep(100))
 
-        await h._handle_start_game(
+        await h.handle_start_game(
             _fake_ws(),
             {"language": "de", "num_rounds": 3, "lightning_enabled": False},
             gs,
@@ -116,7 +116,7 @@ class TestStartResetCancels407:
         # Both must have been cancelled (the cancel helpers null them out).
         assert h._lightning_task is None
         assert h._admin_pause_task is None
-        h._cancel_timer_tick()
+        h.cancel_timer_tick()
 
     @pytest.mark.asyncio
     async def test_play_again_cancels_lightning_and_admin_pause(
@@ -132,11 +132,11 @@ class TestStartResetCancels407:
         h._lightning_task = asyncio.ensure_future(asyncio.sleep(100))
         h._admin_pause_task = asyncio.ensure_future(asyncio.sleep(100))
 
-        await h._handle_play_again(_fake_ws(), gs)
+        await h.handle_play_again(_fake_ws(), gs)
 
         assert h._lightning_task is None
         assert h._admin_pause_task is None
-        h._cancel_timer_tick()
+        h.cancel_timer_tick()
 
 
 # ---------------------------------------------------------------------------
@@ -253,11 +253,11 @@ class TestTickCoalescing413:
         h._conn.send = _send  # type: ignore[assignment]
         h._conn.broadcast_to_admins_and_dashboards = _admin_bcast  # type: ignore[assignment]
 
-        h._start_timer_tick(gs)
+        h.start_timer_tick(gs)
         # ~7 poll iterations at 0.02s; the 30s-ish timer barely moves so
         # ceil(remaining) stays constant the whole time.
         await asyncio.sleep(0.15)
-        h._cancel_timer_tick()
+        h.cancel_timer_tick()
 
         tick_frames = [m for m in player_sends if m.get("type") == "timer_tick"]
         # Before the fix: one frame per poll (~7). After: exactly one, because
@@ -342,7 +342,7 @@ class TestFinaleEfficiency415:
         # The finale broadcast moved to ``server/game_broadcasts.py`` (#1124).
         monkeypatch.setattr(game_broadcasts, "compute_superlatives", _boom)
 
-        await h._broadcast_finale(gs)
+        await h.broadcast_finale(gs)
         assert captured and captured[-1]["type"] == "finale"
 
 
@@ -368,8 +368,8 @@ class TestReactionBonusCoalescing416:
         h._conn.broadcast = lambda m: sent.append(m) or asyncio.sleep(0)  # type: ignore[assignment,return-value]
 
         bob_before = gs.get_player("Bob").score
-        await h._handle_reaction(ws_of(h._conn, gs, "Alice"), {"emoji": "🎉"}, gs)
-        await h._handle_reaction(ws_of(h._conn, gs, "Carol"), {"emoji": "👏"}, gs)
+        await h.handle_reaction(ws_of(h._conn, gs, "Alice"), {"emoji": "🎉"}, gs)
+        await h.handle_reaction(ws_of(h._conn, gs, "Carol"), {"emoji": "👏"}, gs)
 
         # Points settle synchronously: Bob tipped +1 by each of two reactors.
         assert gs.get_player("Bob").score == bob_before + 2
@@ -419,7 +419,7 @@ class TestReactionBonusInvalidatesSummaryMemo449:
         h._conn.broadcast = lambda m: sent.append(m) or asyncio.sleep(0)  # type: ignore[assignment,return-value]
 
         # Alice reacts → Bob gets +1 while the memo still holds the old board.
-        await h._handle_reaction(ws_of(h._conn, gs, "Alice"), {"emoji": "🎉"}, gs)
+        await h.handle_reaction(ws_of(h._conn, gs, "Alice"), {"emoji": "🎉"}, gs)
         assert gs.get_player("Bob").score == bob_before + 1
 
         # A join/reconnect/get_state during THIS reveal rebuilds the summary.

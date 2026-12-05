@@ -68,7 +68,7 @@ async def handler(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHan
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
     h._conn.broadcast = AsyncMock()
-    h._mark_roster_dirty = MagicMock()  # type: ignore[method-assign]
+    h.mark_roster_dirty = MagicMock()  # type: ignore[method-assign]
     await h._conn.try_bootstrap_admin()
     return h
 
@@ -76,7 +76,7 @@ async def handler(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHan
 async def _join(handler, game, data: dict) -> tuple[MagicMock, str]:
     """Join over a fresh socket; return the socket and the issued token."""
     ws = _ws()
-    await handler._handle_join(ws, data, game)
+    await handler.handle_join(ws, data, game)
     joined = _of_type(ws, "joined")
     assert len(joined) == 1, _frames(ws)
     return ws, joined[0]["session_token"]
@@ -116,7 +116,7 @@ class TestLobbyNameRejoinToken1338:
 
         # The owner's phone wakes up and tries its stored token.
         back_ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             back_ws, {"session_token": owner_token, "name": "Ben"}, game
         )
         assert len(_of_type(back_ws, "reconnect_failed")) == 1
@@ -128,7 +128,7 @@ class TestLobbyNameRejoinToken1338:
         assert not _of_type(rejoin_ws, "session_moved")
 
         # The join form then seats the owner on a new row, not on "Ben".
-        await handler._handle_join(back_ws, {"name": "Ben"}, game)
+        await handler.handle_join(back_ws, {"name": "Ben"}, game)
         joined = _of_type(back_ws, "joined")
         assert len(joined) == 1
         assert joined[0]["player_id"] == "Ben 2"
@@ -158,7 +158,7 @@ class TestLobbyNameRejoinToken1338:
 
         # Mid-game the old rejoiner replays its lobby token.
         attacker_ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             attacker_ws, {"session_token": rejoin_token, "name": "Ben"}, game
         )
         assert len(_of_type(attacker_ws, "reconnect_failed")) == 1
@@ -192,7 +192,7 @@ class TestLobbyNameRejoinToken1338:
         _start(game)
 
         attacker_ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             attacker_ws, {"session_token": rejoin_token, "name": "Markus"}, game
         )
         assert len(_of_type(attacker_ws, "reconnect_failed")) == 1
@@ -236,7 +236,7 @@ class TestLobbyNameRejoinToken1338:
         _drop(game, "Ben")
 
         back_ws = _ws()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             back_ws, {"session_token": ben_token, "name": "Ben"}, game
         )
         assert len(_of_type(back_ws, "reconnected")) == 1

@@ -24,19 +24,9 @@ from custom_components.quizify.game.state import (
 )
 from custom_components.quizify.house_beats import HouseBeats
 from custom_components.quizify.server import (
-    admin_auth,
-    admin_claim,
-    answer_handlers,
-    batched_updates,
-    game_broadcasts,
     game_commands,
-    host_identity,
     hot_seat_handlers,
-    join_handlers,
-    lightning_handlers,
-    round_flow,
     settings_handlers,
-    wager_handlers,
 )
 from custom_components.quizify.server.broadcast_dispatcher import BroadcastDispatcher
 from custom_components.quizify.server.broadcasters import (
@@ -66,7 +56,6 @@ from custom_components.quizify.server.start_settings import (
 if TYPE_CHECKING:
     from collections.abc import Callable
 
-    from ..analytics import PlayerStanding
     from ..game.player import PlayerSession
     from ..game_events import QuizifyEventEmitter
     from ..lights import QuizifyPartyLights
@@ -237,12 +226,12 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # Round-scoped: anything that drives, times, or interrupts THE CURRENT
     # ROUND. It must not survive a round ending, a game ending, or a reset.
     _ROUND_SCOPED_TASKS: tuple[tuple[str, str], ...] = (
-        ("_timer_tick_task", "_cancel_timer_tick"),
-        ("_wager_window_task", "_cancel_wager_window"),
-        ("_lightning_task", "_cancel_lightning_loop"),
-        ("_hot_seat_task", "_cancel_hot_seat_loop"),
-        ("_admin_pause_task", "_cancel_admin_pause"),
-        ("_auto_advance_task", "_cancel_auto_advance"),
+        ("_timer_tick_task", "cancel_timer_tick"),
+        ("_wager_window_task", "cancel_wager_window"),
+        ("_lightning_task", "cancel_lightning_loop"),
+        ("_hot_seat_task", "cancel_hot_seat_loop"),
+        ("_admin_pause_task", "cancel_admin_pause"),
+        ("_auto_advance_task", "cancel_auto_advance"),
     )
 
     # Deliberately NOT round-scoped: broadcast coalescers. They batch frames
@@ -256,10 +245,10 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # not of the round, and a round boundary is the last moment to drop the
     # frame that arms the guests' escape hatch.
     _CONNECTION_SCOPED_TASKS: tuple[tuple[str, str], ...] = (
-        ("_reaction_flush_task", "_cancel_reaction_flush"),
-        ("_roster_flush_task", "_cancel_roster_flush"),
-        ("_progress_flush_task", "_cancel_progress_flush"),
-        ("_host_presence_task", "_cancel_host_presence"),
+        ("_reaction_flush_task", "cancel_reaction_flush"),
+        ("_roster_flush_task", "cancel_roster_flush"),
+        ("_progress_flush_task", "cancel_progress_flush"),
+        ("_host_presence_task", "cancel_host_presence"),
     )
 
     # Set by ``retire()`` when the integration unloads (#1149). A class default
@@ -354,7 +343,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             handlers={
                 "round_evaluated": self._dispatch_round_evaluated,
                 "game_ended": self._dispatch_game_ended,
-                "analytics_recorded": self._dispatch_analytics_followups,
+                "analytics_recorded": self.dispatch_analytics_followups,
             },
             default=self._dispatch_full_state,
         )
@@ -428,7 +417,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         return HotSeatBroadcaster(
             lambda: self._conn,
             self._round_messages,
-            resume_normal_question=self._continue_normal_question,
+            resume_normal_question=self.continue_normal_question,
         )
 
     @cached_property
@@ -442,7 +431,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         return WagerBroadcaster(
             lambda: self._conn,
             self._round_messages,
-            close=self._close_wager_window,
+            close=self.close_wager_window,
         )
 
     # Coalescing window for visual reactions (#304), seconds.
@@ -470,12 +459,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     def _forget_rate_limit(self, ws: web.WebSocketResponse) -> None:
         """Drop a connection's rate-limit state (called on disconnect)."""
         self._rate_limiter.forget(id(ws))
-
-    async def _grant_admin(
-        self, role: str | None, admin_token: str | None, request: web.Request
-    ) -> bool:
-        """Delegate: see :func:`admin_auth.grant_admin` (#1124)."""
-        return await admin_auth.grant_admin(self, role, admin_token, request)
 
     @staticmethod
     def _is_loopback(remote: str) -> bool:
@@ -559,7 +542,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
                 "token"
             )
 
-            is_admin = await self._grant_admin(role, admin_token, request)
+            is_admin = await self.grant_admin(role, admin_token, request)
 
             # #1149: this handshake was still in ``prepare()`` or the admin
             # grant when ``retire()`` closed the registered sockets, so it was
@@ -581,7 +564,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # the socket is already counted by ``has_admin_connections()``, which
             # is what the flag reports.
             if is_admin:
-                await self._announce_host_presence()
+                await self.announce_host_presence()
 
             async for msg in ws:
                 if msg.type == WSMsgType.TEXT:
@@ -625,7 +608,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
                     # a bad/absent token never closes the socket; it just stays
                     # a plain player, so the host can never lock itself out.
                     if data.get("type") == "admin_auth":
-                        if not is_admin and await self._grant_admin(
+                        if not is_admin and await self.grant_admin(
                             role, data.get("token"), request
                         ):
                             is_admin = True
@@ -638,7 +621,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
                             )
                             # #359 upgrades this socket to admin after the
                             # fact, so the room only learns a host is here now.
-                            await self._announce_host_presence()
+                            await self.announce_host_presence()
                         continue
                     # Per-IP join flood guard (#361): keyed on the source IP so
                     # opening extra sockets can't multiply join attempts. The
@@ -717,12 +700,12 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # with INVALID_ACTION / "Admin only" and no warning: admin.js
             # reads exactly that pair as "this page is not the host"
             # (#586, #1053, #1201).
-            if not self._may(
+            if not self.may(
                 ws, is_admin, game_state, _OUT_OF_BAND_CAPABILITY[msg_type]
             ):
                 await self._conn.send_error(ws, ERR_INVALID_ACTION, "Admin only")
                 return
-            await self._handle_admin_connect(ws, game_state)
+            await self.handle_admin_connect(ws, game_state)
             return
 
         if msg_type == MSG_RESET_GAME:
@@ -733,14 +716,14 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # the host has no other way back to a clean lobby. Reset is safe
             # and idempotent — it can only return the game to its initial
             # state, never escalate privilege — so this cannot be abused.
-            if not self._may(
+            if not self.may(
                 ws, is_admin, game_state, _OUT_OF_BAND_CAPABILITY[msg_type]
             ):
                 await self._conn.send_error(
                     ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
                 )
                 return
-            await self._handle_reset_game(ws, game_state)
+            await self.handle_reset_game(ws, game_state)
             return
 
         # msg_type comes from untyped client JSON and may be None (no "type"
@@ -754,7 +737,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
 
         handler, capability = entry
 
-        if not self._may(ws, is_admin, game_state, capability):
+        if not self.may(ws, is_admin, game_state, capability):
             # Centralized guard — same error code/message for every refused
             # command (#586). ``HostCapability.HOST`` accepts either WS-level
             # admin (admin tab via ?role=admin) OR the player whose session
@@ -785,7 +768,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # (that IS the #208 flow) — the room's lights, speakers and scenes
         # just stay on whatever the host configured. Stripped here rather
         # than in the handler so the same rule decides, not a second lookup.
-        if msg_type == MSG_START_GAME and not self._may(
+        if msg_type == MSG_START_GAME and not self.may(
             ws, is_admin, game_state, HostCapability.ADMIN_TAB
         ):
             if data.get("tts") or data.get("house"):
@@ -875,73 +858,21 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # Admin connect
     # ------------------------------------------------------------------
 
-    async def _handle_admin_connect(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`admin_auth.handle_admin_connect` (#1124)."""
-        await admin_auth.handle_admin_connect(self, ws, game_state)
-
     # ------------------------------------------------------------------
     # Player join
     # ------------------------------------------------------------------
-
-    def _resolve_admin_claim(
-        self,
-        game_state: QuizifyGameState,
-        player_obj: PlayerSession,
-        name: str,
-        data: dict,
-    ) -> None:
-        """Delegate to :func:`admin_claim.resolve_admin_claim` (#1124)."""
-        admin_claim.resolve_admin_claim(self, game_state, player_obj, name, data)
-
-    async def _handle_join(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`join_handlers.handle_join` (#1124)."""
-        await join_handlers.handle_join(self, ws, data, game_state)
 
     # ------------------------------------------------------------------
     # Player reconnect (session-based)
     # ------------------------------------------------------------------
 
-    async def _handle_reconnect(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`join_handlers.handle_reconnect` (#1124)."""
-        await join_handlers.handle_reconnect(self, ws, data, game_state)
-
     # ------------------------------------------------------------------
     # Teams (#365)
     # ------------------------------------------------------------------
 
-    async def _handle_create_team(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`join_handlers.handle_create_team` (#1124)."""
-        await join_handlers.handle_create_team(self, ws, data, game_state)
-
-    async def _handle_join_team(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`join_handlers.handle_join_team` (#1124)."""
-        await join_handlers.handle_join_team(self, ws, data, game_state)
-
-    async def _handle_leave_team(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`join_handlers.handle_leave_team` (#1124)."""
-        await join_handlers.handle_leave_team(self, ws, data, game_state)
-
     # ------------------------------------------------------------------
     # Submit answer
     # ------------------------------------------------------------------
-
-    async def _handle_submit_answer(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`answer_handlers.handle_submit_answer` (#1124)."""
-        await answer_handlers.handle_submit_answer(self, ws, data, game_state)
 
     # ------------------------------------------------------------------
     # Power-ups
@@ -957,114 +888,14 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # feel like a meaningful "tip your hat" without breaking the scoring.
     _REACTION_BONUS_CAP_PER_ROUND = 3
 
-    async def _handle_reaction(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`answer_handlers.handle_reaction` (#1124)."""
-        await answer_handlers.handle_reaction(self, ws, data, game_state)
-
-    def _enqueue_reaction(self, player_name: str, emoji: str) -> None:
-        """Delegate: see :func:`batched_updates.enqueue_reaction` (#1124)."""
-        batched_updates.enqueue_reaction(self, player_name, emoji)
-
-    def _ensure_reaction_flush(self) -> None:
-        """Delegate: see :func:`batched_updates.ensure_reaction_flush` (#1124)."""
-        batched_updates.ensure_reaction_flush(self)
-
-    async def _flush_reactions_after_window(self) -> None:
-        """Delegate to :func:`batched_updates.flush_reactions_after_window`."""
-        await batched_updates.flush_reactions_after_window(self)
-
-    def _cancel_reaction_flush(self) -> None:
-        """Delegate: see :func:`batched_updates.cancel_reaction_flush` (#1124)."""
-        batched_updates.cancel_reaction_flush(self)
-
-    def _mark_roster_dirty(self, event_type: str) -> None:
-        """Delegate: see :func:`batched_updates.mark_roster_dirty` (#1124)."""
-        batched_updates.mark_roster_dirty(self, event_type)
-
-    def _ensure_roster_flush(self) -> None:
-        """Delegate: see :func:`batched_updates.ensure_roster_flush` (#1124)."""
-        batched_updates.ensure_roster_flush(self)
-
-    async def _flush_roster_after_window(self) -> None:
-        """Delegate: see :func:`batched_updates.flush_roster_after_window` (#1124)."""
-        await batched_updates.flush_roster_after_window(self)
-
-    def _mark_progress_dirty(self) -> None:
-        """Delegate: see :func:`batched_updates.mark_progress_dirty` (#1124)."""
-        batched_updates.mark_progress_dirty(self)
-
-    async def _flush_progress_after_window(self) -> None:
-        """Delegate: see :func:`batched_updates.flush_progress_after_window` (#1124)."""
-        await batched_updates.flush_progress_after_window(self)
-
-    def _cancel_progress_flush(self) -> None:
-        """Delegate: see :func:`batched_updates.cancel_progress_flush` (#1124)."""
-        batched_updates.cancel_progress_flush(self)
-
-    async def _send_head_to_head(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`batched_updates.send_head_to_head` (#1124)."""
-        await batched_updates.send_head_to_head(self, game_state)
-
-    async def _dispatch_end_head_to_head(self) -> None:
-        """Delegate: see :func:`batched_updates.dispatch_end_head_to_head` (#1124)."""
-        await batched_updates.dispatch_end_head_to_head(self)
-
-    async def _broadcast_head_to_head(
-        self, game_state: QuizifyGameState, *, at: str
-    ) -> None:
-        """Delegate: see :func:`batched_updates.broadcast_head_to_head` (#1124)."""
-        await batched_updates.broadcast_head_to_head(self, game_state, at=at)
-
-    def _cancel_roster_flush(self) -> None:
-        """Delegate: see :func:`batched_updates.cancel_roster_flush` (#1124)."""
-        batched_updates.cancel_roster_flush(self)
-
     # ------------------------------------------------------------------
     # Wager (gameplay idea #3 — Jeopardy-style final round)
     # ------------------------------------------------------------------
-
-    async def _handle_submit_wager(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`wager_handlers.handle_submit_wager` (#1116)."""
-        await wager_handlers.handle_submit_wager(self, ws, data, game_state)
-
-    async def _handle_use_powerup(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`answer_handlers.handle_use_powerup` (#1124)."""
-        await answer_handlers.handle_use_powerup(self, ws, data, game_state)
 
     # ------------------------------------------------------------------
     # Game commands: start/next/skip/end/pause/resume/play-again/reset/kick
     # live in game_commands.py (#1124); these are the delegates.
     # ------------------------------------------------------------------
-
-    async def _handle_start_game(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_start_game` (#1124)."""
-        await game_commands.handle_start_game(self, ws, data, game_state)
-
-    async def _after_start_game(
-        self,
-        game_state: QuizifyGameState,
-        tts_config: dict | None = None,
-        house_config: dict | None = None,
-    ) -> None:
-        """Delegate: see :func:`game_commands.after_start_game` (#1124)."""
-        await game_commands.after_start_game(self, game_state, tts_config, house_config)
-
-    async def admin_action_start_game(
-        self,
-        game_state: QuizifyGameState,
-        preset: dict[str, Any] | None = None,
-        overrides: dict[str, Any] | None = None,
-    ) -> None:
-        """Delegate: see :func:`game_commands.admin_action_start_game` (#1124)."""
-        await game_commands.admin_action_start_game(self, game_state, preset, overrides)
 
     @staticmethod
     def resolve_start_settings(
@@ -1101,90 +932,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # stale snapshot can never raise TypeError on the host's voice command.
         return {k: v for k, v in settings.items() if k in _START_GAME_FIELDS}
 
-    async def _handle_next_question(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_next_question` (#1124)."""
-        await game_commands.handle_next_question(self, ws, game_state)
-
-    async def _advance_round(self, game_state: QuizifyGameState) -> str | None:
-        """Delegate: see :func:`game_commands.advance_round` (#1124)."""
-        return await game_commands.advance_round(self, game_state)
-
-    async def admin_action_next_round(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`game_commands.admin_action_next_round` (#1124)."""
-        await game_commands.admin_action_next_round(self, game_state)
-
-    async def _handle_admin_skip(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_admin_skip` (#1124)."""
-        await game_commands.handle_admin_skip(self, ws, game_state)
-
-    async def _handle_end_game(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_end_game` (#1124)."""
-        await game_commands.handle_end_game(self, ws, game_state)
-
-    async def admin_action_end_game(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`game_commands.admin_action_end_game` (#1124)."""
-        await game_commands.admin_action_end_game(self, game_state)
-
-    async def _handle_pause_game(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_pause_game` (#1124)."""
-        await game_commands.handle_pause_game(self, ws, game_state)
-
-    async def admin_action_pause(self, game_state: QuizifyGameState) -> bool:
-        """Delegate: see :func:`game_commands.admin_action_pause` (#1124)."""
-        return await game_commands.admin_action_pause(self, game_state)
-
-    async def _handle_resume_game(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_resume_game` (#1124)."""
-        await game_commands.handle_resume_game(self, ws, game_state)
-
-    async def admin_action_resume(self, game_state: QuizifyGameState) -> bool:
-        """Delegate: see :func:`game_commands.admin_action_resume` (#1124)."""
-        return await game_commands.admin_action_resume(self, game_state)
-
-    async def _handle_play_again(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_play_again` (#1124)."""
-        await game_commands.handle_play_again(self, ws, game_state)
-
-    async def _handle_back_to_lobby(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_back_to_lobby` (#1326)."""
-        await game_commands.handle_back_to_lobby(self, ws, game_state)
-
-    async def _handle_reset_game(
-        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_reset_game` (#1124)."""
-        await game_commands.handle_reset_game(self, ws, game_state)
-
-    async def _handle_kick_player(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_kick_player` (#1124)."""
-        await game_commands.handle_kick_player(self, ws, data, game_state)
-
-    async def _handle_set_scoring(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`game_commands.handle_set_scoring` (#1150)."""
-        await game_commands.handle_set_scoring(self, ws, data, game_state)
-
-    async def _send_scoring_status(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`game_commands.send_scoring_status` (#1150)."""
-        await game_commands.send_scoring_status(self, game_state)
-
     # ------------------------------------------------------------------
     # Lightning Round (issue #42)
     # ------------------------------------------------------------------
@@ -1196,117 +943,17 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # and fan out the question/recap payloads over the existing connection
     # layer.
 
-    async def _start_auto_lightning(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.start_auto_lightning` (#1124)."""
-        await round_flow.start_auto_lightning(self, game_state)
-
-    async def _continue_normal_question(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.continue_normal_question` (#1124)."""
-        await round_flow.continue_normal_question(self, game_state)
-
-    async def _handle_lightning_answer(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate: see :func:`lightning_handlers.handle_lightning_answer` (#1124)."""
-        await lightning_handlers.handle_lightning_answer(self, ws, data, game_state)
-
-    def _start_lightning_loop(
-        self,
-        game_state: QuizifyGameState,
-        *,
-        auto_dismiss_splash: bool = False,
-    ) -> None:
-        """Delegate: see :func:`round_flow.start_lightning_loop` (#1124)."""
-        round_flow.start_lightning_loop(
-            self, game_state, auto_dismiss_splash=auto_dismiss_splash
-        )
-
-    def _cancel_lightning_loop(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_lightning_loop` (#1124)."""
-        round_flow.cancel_lightning_loop(self)
-
     # ------------------------------------------------------------------
     # Hot Seat auction (issue #616)
     # ------------------------------------------------------------------
-
-    def _cancel_hot_seat_loop(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_hot_seat_loop` (#1124)."""
-        round_flow.cancel_hot_seat_loop(self)
-
-    async def _start_hot_seat(self, game_state: QuizifyGameState) -> bool:
-        """Delegate: see :func:`round_flow.start_hot_seat` (#1124)."""
-        return await round_flow.start_hot_seat(self, game_state)
-
-    def _start_hot_seat_loop(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.start_hot_seat_loop` (#1124)."""
-        round_flow.start_hot_seat_loop(self, game_state)
-
-    async def _broadcast_state_projected(
-        self,
-        game_state: QuizifyGameState,
-        *,
-        extra: dict[str, Any] | None = None,
-    ) -> None:
-        """Delegate: see :func:`round_flow.broadcast_state_projected` (#1124)."""
-        await round_flow.broadcast_state_projected(self, game_state, extra=extra)
 
     # ------------------------------------------------------------------
     # Question flow
     # ------------------------------------------------------------------
 
-    async def _start_next_question(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.start_next_question` (#1124)."""
-        await round_flow.start_next_question(self, game_state)
-
-    async def _deliver_question(
-        self, game_state: QuizifyGameState, question: Any
-    ) -> None:
-        """Delegate: see :func:`round_flow.deliver_question` (#1124)."""
-        await round_flow.deliver_question(self, game_state, question)
-
-    async def _open_wager_window(
-        self, game_state: QuizifyGameState, question: Any
-    ) -> None:
-        """Delegate: see :func:`round_flow.open_wager_window` (#1124)."""
-        await round_flow.open_wager_window(self, game_state, question)
-
-    def _start_wager_window(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.start_wager_window` (#1124)."""
-        round_flow.start_wager_window(self, game_state)
-
-    def _cancel_wager_window(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_wager_window` (#1124)."""
-        round_flow.cancel_wager_window(self)
-
-    async def _close_wager_window(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.close_wager_window` (#1124)."""
-        await round_flow.close_wager_window(self, game_state)
-
-    async def _emit_question(
-        self, game_state: QuizifyGameState, question: Any
-    ) -> None:
-        """Delegate: see :func:`round_flow.emit_question` (#1124)."""
-        await round_flow.emit_question(self, game_state, question)
-
     # ------------------------------------------------------------------
     # Timer ticks
     # ------------------------------------------------------------------
-
-    def _start_timer_tick(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.start_timer_tick` (#1124)."""
-        round_flow.start_timer_tick(self, game_state)
-
-    def _cancel_timer_tick(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_timer_tick` (#1124)."""
-        round_flow.cancel_timer_tick(self)
-
-    def _cancel_task_group(self, group: tuple[tuple[str, str], ...]) -> None:
-        """Delegate: see :func:`round_flow.cancel_task_group` (#1124)."""
-        round_flow.cancel_task_group(self, group)
-
-    def _cancel_round_tasks(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_round_tasks` (#1124)."""
-        round_flow.cancel_round_tasks(self)
 
     @staticmethod
     def _log_task_exception(task: asyncio.Task) -> None:
@@ -1329,10 +976,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # ------------------------------------------------------------------
     # Disconnect handling
     # ------------------------------------------------------------------
-
-    def _maybe_evaluate_after_dropout(self, game_state: QuizifyGameState) -> bool:
-        """Delegate: see :func:`round_flow.maybe_evaluate_after_dropout` (#1124)."""
-        return round_flow.maybe_evaluate_after_dropout(self, game_state)
 
     async def _handle_disconnect(
         self, ws: web.WebSocketResponse, was_admin: bool | None = None
@@ -1372,7 +1015,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # #848: scheduled, not awaited. This runs in a request task aiohttp
             # has already cancelled, so awaiting the broadcast here sends
             # nothing at all — see ``_announce_host_presence_soon``.
-            self._announce_host_presence_soon()
+            self.announce_host_presence_soon()
 
         player = self._player_for_ws(game_state, ws)
         if not player:
@@ -1388,7 +1031,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # re-evaluation, the deferred pause, the roster broadcast, the removal
         # timer) used to sit behind an ``await`` in a cancelled task.
         if player.is_admin:
-            self._announce_host_presence_soon()
+            self.announce_host_presence_soon()
 
         # #412: if the last unanswered player just dropped mid-question and
         # everyone still in the room has already submitted, nothing else would
@@ -1396,7 +1039,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # Evaluate now (same path submit_answer/timer-expiry use) so the reveal
         # fires immediately. Done BEFORE the admin-pause scheduling below so a
         # completed round doesn't also arm a spurious pause.
-        if self._maybe_evaluate_after_dropout(game_state):
+        if self.maybe_evaluate_after_dropout(game_state):
             _LOGGER.info(
                 "Round auto-evaluated after last unanswered player %s dropped",
                 player.name,
@@ -1422,10 +1065,10 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             player.is_admin
             and game_state.phase == GamePhase.QUESTION_ACTIVE
         ):
-            self._schedule_admin_pause(player.name)
+            self.schedule_admin_pause(player.name)
 
         # Broadcast updated player list — coalesced (#453).
-        self._mark_roster_dirty("player_left")
+        self.mark_roster_dirty("player_left")
 
         # Schedule removal after grace period
         grace = (
@@ -1456,7 +1099,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # Clean up session tokens for this player
             self._conn.tokens.revoke_player(name)
             # Coalesced roster broadcast (#453).
-            self._mark_roster_dirty("player_left")
+            self.mark_roster_dirty("player_left")
             _LOGGER.info("Removed disconnected player after grace period: %s", name)
 
         self._conn.schedule_player_removal(player.name, grace, remove_after_timeout)
@@ -1467,47 +1110,9 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # intentional /quizify/admin → /quizify/player redirect after Start).
     # ------------------------------------------------------------------
 
-    def _schedule_admin_pause(self, admin_name: str) -> None:
-        """Delegate: see :func:`round_flow.schedule_admin_pause` (#1124)."""
-        round_flow.schedule_admin_pause(self, admin_name)
-
-    def _cancel_admin_pause(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_admin_pause` (#1124)."""
-        round_flow.cancel_admin_pause(self)
-
-    def _schedule_auto_advance(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`round_flow.schedule_auto_advance` (#1249)."""
-        round_flow.schedule_auto_advance(self, game_state)
-
-    def _cancel_auto_advance(self) -> None:
-        """Delegate: see :func:`round_flow.cancel_auto_advance` (#1249)."""
-        round_flow.cancel_auto_advance(self)
-
     # ------------------------------------------------------------------
     # Admin auth helper
     # ------------------------------------------------------------------
-
-    def _may(
-        self,
-        ws: web.WebSocketResponse,
-        is_admin: bool,
-        game_state: QuizifyGameState,
-        capability: HostCapability,
-    ) -> bool:
-        """Delegate: see :func:`host_identity.may`, the one host rule (#1346)."""
-        return host_identity.may(self, ws, is_admin, game_state, capability)
-
-    def _is_authorized_admin(
-        self, ws: web.WebSocketResponse, is_admin: bool, game_state: QuizifyGameState
-    ) -> bool:
-        """Delegate: see :func:`admin_auth.is_authorized_admin` (#1124)."""
-        return admin_auth.is_authorized_admin(self, ws, is_admin, game_state)
-
-    def _is_reset_authorized(
-        self, ws: web.WebSocketResponse, is_admin: bool, game_state: QuizifyGameState
-    ) -> bool:
-        """Delegate: see :func:`admin_auth.is_reset_authorized` (#1124)."""
-        return admin_auth.is_reset_authorized(self, ws, is_admin, game_state)
 
     def _host_connected(self, game_state: QuizifyGameState) -> bool:
         """Whether anybody is hosting this room right now (#842).
@@ -1564,34 +1169,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         )
         return state
 
-    async def _announce_host_presence(self) -> None:
-        """Delegate: see :func:`game_broadcasts.announce_host_presence` (#1124)."""
-        await game_broadcasts.announce_host_presence(self)
-
-    def _announce_host_presence_soon(self) -> None:
-        """Delegate: see :func:`game_broadcasts.announce_host_presence_soon` (#1124)."""
-        game_broadcasts.announce_host_presence_soon(self)
-
-    def _cancel_host_presence(self) -> None:
-        """Delegate: see :func:`game_broadcasts.cancel_host_presence` (#1124)."""
-        game_broadcasts.cancel_host_presence(self)
-
-    async def _dispatch_analytics_followups(self) -> None:
-        """Delegate to :func:`game_broadcasts.dispatch_analytics_followups`."""
-        await game_broadcasts.dispatch_analytics_followups(self)
-
-    async def _dispatch_evening_tally(self) -> None:
-        """Delegate: see :func:`game_broadcasts.dispatch_evening_tally` (#1124)."""
-        await game_broadcasts.dispatch_evening_tally(self)
-
-    async def _dispatch_all_time_standings(self) -> None:
-        """Delegate: see :func:`game_broadcasts.dispatch_all_time_standings` (#1124)."""
-        await game_broadcasts.dispatch_all_time_standings(self)
-
-    def _all_time_standing(self, name: str) -> PlayerStanding | None:
-        """Delegate: see :func:`game_broadcasts.all_time_standing` (#1124)."""
-        return game_broadcasts.all_time_standing(self, name)
-
     @property
     def _tts_announcer(self) -> QuizifyTTSAnnouncer | None:
         """The narrator the hub fires at (read by the settings handlers)."""
@@ -1622,16 +1199,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         """
         self.house_beats.tts_announcer = announcer
 
-    def _apply_tts_config(self, tts: dict[str, Any]) -> None:
-        """Delegate to :func:`settings_handlers.apply_tts_config` (#1124)."""
-        settings_handlers.apply_tts_config(self, tts)
-
-    async def _handle_configure_tts(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate to :func:`settings_handlers.handle_configure_tts`."""
-        await settings_handlers.handle_configure_tts(self, ws, data, game_state)
-
     # ------------------------------------------------------------------
     # "House Plays Along" runtime config (#494 Phase 4)
     # ------------------------------------------------------------------
@@ -1656,28 +1223,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         """
         self._sound_effects = effects
 
-    def _apply_house_config(self, house: dict[str, Any]) -> None:
-        """Delegate to :func:`settings_handlers.apply_house_config` (#1124)."""
-        settings_handlers.apply_house_config(self, house)
-
-    async def _handle_configure_house(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate to :func:`settings_handlers.handle_configure_house`."""
-        await settings_handlers.handle_configure_house(self, ws, data, game_state)
-
-    async def _handle_set_language(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate to :func:`settings_handlers.handle_set_language`."""
-        await settings_handlers.handle_set_language(self, ws, data, game_state)
-
-    async def _handle_set_difficulty(
-        self, ws: web.WebSocketResponse, data: dict, game_state: QuizifyGameState
-    ) -> None:
-        """Delegate to :func:`settings_handlers.handle_set_difficulty`."""
-        await settings_handlers.handle_set_difficulty(self, ws, data, game_state)
-
     def set_event_emitter(
         self, emitter: QuizifyEventEmitter | None
     ) -> None:
@@ -1692,10 +1237,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     # ------------------------------------------------------------------
     # Finale broadcast helper
     # ------------------------------------------------------------------
-
-    async def _broadcast_finale(self, game_state: QuizifyGameState) -> None:
-        """Delegate: see :func:`game_broadcasts.broadcast_finale` (#1124)."""
-        await game_broadcasts.broadcast_finale(self, game_state)
 
     # ------------------------------------------------------------------
     # Broadcast callback for game state
@@ -1720,11 +1261,11 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         if game_state:
             # #1249: arm the pause first, so the summary below already
             # carries the countdown every screen draws.
-            self._schedule_auto_advance(game_state)
+            self.schedule_auto_advance(game_state)
             await self._round_out.send_round_summary(game_state)
             # #1150: right behind the reveal that moved the ranking.
             await game_commands.send_scoring_notices(self, game_state)
-            await self._send_scoring_status(game_state)
+            await self.send_scoring_status(game_state)
             # ONE reveal milestone (#789), after the summary broadcast: the
             # combined spoken utterance (#281) and the bus event carrying the
             # correct answer + how many got it (#366) fan out inside
@@ -1735,8 +1276,8 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         """Handler for the ``game_ended`` state event."""
         game_state = self._get_game_state()
         if game_state:
-            await self._broadcast_finale(game_state)
-            await self._send_scoring_status(game_state)
+            await self.broadcast_finale(game_state)
+            await self.send_scoring_status(game_state)
             # Fire the HA bus event with the final leaderboard (#366), after
             # the finale broadcast so entity state is already settled.
             self.house_beats.game_ended(game_state)
@@ -1756,8 +1297,8 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         shutdown), so it takes the round-scoped tasks *and* the broadcast
         coalescers that a round boundary deliberately leaves alone.
         """
-        self._cancel_round_tasks()
-        self._cancel_task_group(self._CONNECTION_SCOPED_TASKS)
+        self.cancel_round_tasks()
+        self.cancel_task_group(self._CONNECTION_SCOPED_TASKS)
         await self._conn.cleanup()
         _LOGGER.debug("Cleaned up all pending game tasks")
 
@@ -1801,23 +1342,23 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
     ] = {
         # --- non-admin (player) message types ---
         MSG_JOIN: (
-            lambda self, ws, data, gs: self._handle_join(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_join(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_SUBMIT_ANSWER: (
-            lambda self, ws, data, gs: self._handle_submit_answer(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_submit_answer(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_USE_POWERUP: (
-            lambda self, ws, data, gs: self._handle_use_powerup(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_use_powerup(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_LIGHTNING_ANSWER: (
-            lambda self, ws, data, gs: self._handle_lightning_answer(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_lightning_answer(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_RECONNECT: (
-            lambda self, ws, data, gs: self._handle_reconnect(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_reconnect(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_GET_STATE: (
@@ -1825,11 +1366,11 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             HostCapability.ANYONE,
         ),
         MSG_REACTION: (
-            lambda self, ws, data, gs: self._handle_reaction(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_reaction(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_SUBMIT_WAGER: (
-            lambda self, ws, data, gs: self._handle_submit_wager(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_submit_wager(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_HOT_SEAT_BID: (
@@ -1852,55 +1393,55 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         ),
         # --- host message types (HOST; ADMIN_TAB for the #724 three) ---
         MSG_START_GAME: (
-            lambda self, ws, data, gs: self._handle_start_game(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_start_game(ws, data, gs),
             HostCapability.HOST,
         ),
         MSG_NEXT_QUESTION: (
-            lambda self, ws, data, gs: self._handle_next_question(ws, gs),
+            lambda self, ws, data, gs: self.handle_next_question(ws, gs),
             HostCapability.HOST,
         ),
         MSG_NEXT_ROUND: (
-            lambda self, ws, data, gs: self._handle_next_question(ws, gs),
+            lambda self, ws, data, gs: self.handle_next_question(ws, gs),
             HostCapability.HOST,
         ),
         MSG_ADMIN_SKIP: (
-            lambda self, ws, data, gs: self._handle_admin_skip(ws, gs),
+            lambda self, ws, data, gs: self.handle_admin_skip(ws, gs),
             HostCapability.HOST,
         ),
         MSG_END_GAME: (
-            lambda self, ws, data, gs: self._handle_end_game(ws, gs),
+            lambda self, ws, data, gs: self.handle_end_game(ws, gs),
             HostCapability.HOST,
         ),
         MSG_PLAY_AGAIN: (
-            lambda self, ws, data, gs: self._handle_play_again(ws, gs),
+            lambda self, ws, data, gs: self.handle_play_again(ws, gs),
             HostCapability.HOST,
         ),
         MSG_BACK_TO_LOBBY: (
-            lambda self, ws, data, gs: self._handle_back_to_lobby(ws, gs),
+            lambda self, ws, data, gs: self.handle_back_to_lobby(ws, gs),
             HostCapability.HOST,
         ),
         MSG_PAUSE_GAME: (
-            lambda self, ws, data, gs: self._handle_pause_game(ws, gs),
+            lambda self, ws, data, gs: self.handle_pause_game(ws, gs),
             HostCapability.HOST,
         ),
         MSG_RESUME_GAME: (
-            lambda self, ws, data, gs: self._handle_resume_game(ws, gs),
+            lambda self, ws, data, gs: self.handle_resume_game(ws, gs),
             HostCapability.HOST,
         ),
         MSG_KICK_PLAYER: (
-            lambda self, ws, data, gs: self._handle_kick_player(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_kick_player(ws, data, gs),
             HostCapability.HOST,
         ),
         MSG_SET_SCORING: (
-            lambda self, ws, data, gs: self._handle_set_scoring(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_set_scoring(ws, data, gs),
             HostCapability.HOST,
         ),
         MSG_CONFIGURE_TTS: (
-            lambda self, ws, data, gs: self._handle_configure_tts(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_configure_tts(ws, data, gs),
             HostCapability.ADMIN_TAB,
         ),
         MSG_CONFIGURE_HOUSE: (
-            lambda self, ws, data, gs: self._handle_configure_house(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_configure_house(ws, data, gs),
             HostCapability.ADMIN_TAB,
         ),
         MSG_HOUSE_PROBE: (
@@ -1910,24 +1451,24 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             HostCapability.ADMIN_TAB,
         ),
         MSG_SET_LANGUAGE: (
-            lambda self, ws, data, gs: self._handle_set_language(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_set_language(ws, data, gs),
             HostCapability.HOST,
         ),
         MSG_SET_DIFFICULTY: (
-            lambda self, ws, data, gs: self._handle_set_difficulty(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_set_difficulty(ws, data, gs),
             HostCapability.HOST,
         ),
         # --- teams (#365): player messages, refused outside the lobby ---
         MSG_CREATE_TEAM: (
-            lambda self, ws, data, gs: self._handle_create_team(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_create_team(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_JOIN_TEAM: (
-            lambda self, ws, data, gs: self._handle_join_team(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_join_team(ws, data, gs),
             HostCapability.ANYONE,
         ),
         MSG_LEAVE_TEAM: (
-            lambda self, ws, data, gs: self._handle_leave_team(ws, data, gs),
+            lambda self, ws, data, gs: self.handle_leave_team(ws, data, gs),
             HostCapability.ANYONE,
         ),
     }

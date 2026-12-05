@@ -378,8 +378,8 @@ async def test_a_flush_window_produces_exactly_one_reactions_frame(
     handler._conn.broadcast = _capture  # type: ignore[assignment]
 
     for name in ("Anna", "Ben", "Cem"):
-        handler._enqueue_reaction(name, "🎉")
-        handler._enqueue_reaction(name, "👏")
+        handler.enqueue_reaction(name, "🎉")
+        handler.enqueue_reaction(name, "👏")
     loop = asyncio.get_running_loop()
     deadline = loop.time() + 2.0
     while not frames and loop.time() < deadline:
@@ -414,7 +414,7 @@ async def test_an_empty_window_broadcasts_nothing(tmp_path: Path) -> None:
 
     handler._conn.broadcast = _capture  # type: ignore[assignment]
 
-    await handler._flush_reactions_after_window()
+    await handler.flush_reactions_after_window()
 
     assert frames == []
 

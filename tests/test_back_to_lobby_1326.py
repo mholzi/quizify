@@ -101,7 +101,7 @@ async def test_finale_to_lobby_keeps_every_seat_and_session(
     handler._conn.tokens._session_tokens["tok-anna"] = ("Anna", 9e12)
     handler._conn.cleanup = AsyncMock()  # type: ignore[method-assign]
 
-    await handler._handle_back_to_lobby(_ws(), game)
+    await handler.handle_back_to_lobby(_ws(), game)
 
     assert game.phase == GamePhase.LOBBY
     assert sorted(p.name for p in game.get_players()) == ["Anna", "Ben"]
@@ -128,7 +128,7 @@ async def test_a_guest_who_left_stays_as_an_away_seat(
     _finished_game(game)
     game.get_player("Ben").connected = False
 
-    await handler._handle_back_to_lobby(_ws(), game)
+    await handler.handle_back_to_lobby(_ws(), game)
 
     ben = game.get_player("Ben")
     assert ben is not None
@@ -146,7 +146,7 @@ async def test_teams_are_kept(
     game.start_game(num_rounds=3)
     game.end_game()
 
-    await handler._handle_back_to_lobby(_ws(), game)
+    await handler.handle_back_to_lobby(_ws(), game)
 
     assert len(game._team_registry.all_teams()) == 1
 
@@ -162,7 +162,7 @@ async def test_refused_outside_the_finale(
     game.phase = phase
     assert game.phase == phase
 
-    await handler._handle_back_to_lobby(_ws(), game)
+    await handler.handle_back_to_lobby(_ws(), game)
 
     assert handler._errors == [ERR_NOT_FINALE]  # type: ignore[attr-defined]
     assert game.phase == phase
@@ -195,13 +195,13 @@ async def test_play_again_path_is_untouched(
 ) -> None:
     _finished_game(game)
     handler.START_REDIRECT_GRACE = 0.0
-    handler._start_next_question = AsyncMock()  # type: ignore[method-assign]
+    handler.start_next_question = AsyncMock()  # type: ignore[method-assign]
 
-    await handler._handle_play_again(_ws(), game)
+    await handler.handle_play_again(_ws(), game)
 
     # Rematch still goes straight into round 1, no lobby stop.
     assert game.phase != GamePhase.FINALE
-    handler._start_next_question.assert_awaited()
+    handler.start_next_question.assert_awaited()
 
 
 # ---------------------------------------------------------------------------

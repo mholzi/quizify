@@ -59,7 +59,7 @@ def handler(game: QuizifyGameState, monkeypatch) -> QuizifyWebSocketHandler:
     # The per-question timer tick loop counts real wall-clock time; with sleep
     # stubbed it would busy-spin for the full timer. Neutralise it — these
     # tests only assert the active question's category/language, not the timer.
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
     return h
 
 
@@ -78,7 +78,7 @@ async def test_start_game_while_running_applies_new_settings(
     assert game.category is None and game.language == "en"
 
     # Admin explicitly starts a NEW Geographie/DE game WITHOUT resetting first.
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",
@@ -109,7 +109,7 @@ async def test_start_game_from_lobby_still_works(
     game.get_player("Markus").is_admin = True
     assert game.phase == GamePhase.LOBBY
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",

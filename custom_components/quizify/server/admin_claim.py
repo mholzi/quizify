@@ -1,6 +1,6 @@
 """Admin-crown decision for a player join (#208, #358, #389, #995, #1124, #1339).
 
-Moved out of ``QuizifyWebSocketHandler._resolve_admin_claim`` (issue #1124)
+Moved out of ``QuizifyWebSocketHandler.resolve_admin_claim`` (issue #1124)
 and split into one helper per case, unchanged. The handler keeps
 ``_resolve_admin_claim`` as a one-line delegate, because ``_handle_join`` and
 the tests reach it by that name.

@@ -96,10 +96,10 @@ class TestStartGraceGuard:
         game.get_player("Admin").is_admin = True
 
         start_spy = AsyncMock()
-        handler._start_next_question = start_spy  # type: ignore[assignment]
+        handler.start_next_question = start_spy  # type: ignore[assignment]
 
         task = asyncio.ensure_future(
-            handler._handle_start_game(admin_ws, dict(_START_DATA), game)
+            handler.handle_start_game(admin_ws, dict(_START_DATA), game)
         )
         # Let it reach start_game + the grace sleep.
         await asyncio.sleep(handler.START_REDIRECT_GRACE / 2)
@@ -127,10 +127,10 @@ class TestStartGraceGuard:
         game.get_player("Admin").is_admin = True
 
         start_spy = AsyncMock()
-        handler._start_next_question = start_spy  # type: ignore[assignment]
+        handler.start_next_question = start_spy  # type: ignore[assignment]
 
         first = asyncio.ensure_future(
-            handler._handle_start_game(admin_ws, dict(_START_DATA), game)
+            handler.handle_start_game(admin_ws, dict(_START_DATA), game)
         )
         # Let the first reach its grace sleep.
         await asyncio.sleep(handler.START_REDIRECT_GRACE / 2)
@@ -139,7 +139,7 @@ class TestStartGraceGuard:
 
         # Second start_game from another admin socket, while first is asleep.
         second = asyncio.ensure_future(
-            handler._handle_start_game(admin_ws, dict(_START_DATA), game)
+            handler.handle_start_game(admin_ws, dict(_START_DATA), game)
         )
         await asyncio.sleep(handler.START_REDIRECT_GRACE / 4)
         # A brand-new game_id was minted by the second start.
@@ -161,9 +161,9 @@ class TestStartGraceGuard:
         game.get_player("Admin").is_admin = True
 
         start_spy = AsyncMock()
-        handler._start_next_question = start_spy  # type: ignore[assignment]
+        handler.start_next_question = start_spy  # type: ignore[assignment]
 
-        await handler._handle_start_game(admin_ws, dict(_START_DATA), game)
+        await handler.handle_start_game(admin_ws, dict(_START_DATA), game)
 
         start_spy.assert_awaited_once()
 
@@ -182,9 +182,9 @@ class TestStartGraceGuard:
         assert game.last_settings
 
         start_spy = AsyncMock()
-        handler._start_next_question = start_spy  # type: ignore[assignment]
+        handler.start_next_question = start_spy  # type: ignore[assignment]
 
-        task = asyncio.ensure_future(handler._handle_play_again(admin_ws, game))
+        task = asyncio.ensure_future(handler.handle_play_again(admin_ws, game))
         await asyncio.sleep(handler.START_REDIRECT_GRACE / 2)
         assert game.game_id is not None
 

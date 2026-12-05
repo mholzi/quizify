@@ -166,7 +166,7 @@ async def test_reconnect_maps_back_to_the_same_player(
     down.
     """
     first_ws = _connect(handler)
-    await handler._handle_join(first_ws, {"name": "Alice"}, game)
+    await handler.handle_join(first_ws, {"name": "Alice"}, game)
 
     alice = game.get_player("Alice")
     alice.score = 42
@@ -178,7 +178,7 @@ async def test_reconnect_maps_back_to_the_same_player(
     assert alice.connected is False
 
     second_ws = _connect(handler)
-    await handler._handle_reconnect(second_ws, {"session_token": token}, game)
+    await handler.handle_reconnect(second_ws, {"session_token": token}, game)
 
     returned = game.get_player("Alice")
     assert returned is alice, "the reconnect built a new session"
@@ -200,12 +200,12 @@ async def test_a_message_on_the_new_socket_is_attributed_to_that_player(
 ) -> None:
     """The reconnect is only real if the next tap scores for the right person."""
     first_ws = _connect(handler)
-    await handler._handle_join(first_ws, {"name": "Alice"}, game)
+    await handler.handle_join(first_ws, {"name": "Alice"}, game)
     token = handler._conn.tokens.issue("Alice")
     await handler._handle_disconnect(first_ws, was_admin=False)
 
     second_ws = _connect(handler)
-    await handler._handle_reconnect(second_ws, {"session_token": token}, game)
+    await handler.handle_reconnect(second_ws, {"session_token": token}, game)
 
     game.start_game(language="de", num_rounds=3, difficulty="easy")
     game.start_next_question()
@@ -214,7 +214,7 @@ async def test_a_message_on_the_new_socket_is_attributed_to_that_player(
     correct = next(i for i, a in enumerate(question.answers) if a.correct)
     tapped = shuffle.index(correct)
 
-    await handler._handle_submit_answer(
+    await handler.handle_submit_answer(
         second_ws, {"answer_index": tapped}, game
     )
 
@@ -237,7 +237,7 @@ async def test_disconnect_marks_the_player_not_connected(
     for anyone who forgot to clear it. Nothing covers for that now.
     """
     ws = _connect(handler)
-    await handler._handle_join(ws, {"name": "Alice"}, game)
+    await handler.handle_join(ws, {"name": "Alice"}, game)
     alice = game.get_player("Alice")
     assert alice.connected is True
     assert alice.is_active is True
@@ -257,8 +257,8 @@ async def test_a_disconnect_leaves_no_other_player_marked_down(
     """One socket closing must take exactly one player with it."""
     alice_ws = _connect(handler)
     bob_ws = _connect(handler)
-    await handler._handle_join(alice_ws, {"name": "Alice"}, game)
-    await handler._handle_join(bob_ws, {"name": "Bob"}, game)
+    await handler.handle_join(alice_ws, {"name": "Alice"}, game)
+    await handler.handle_join(bob_ws, {"name": "Bob"}, game)
 
     await handler._handle_disconnect(alice_ws, was_admin=False)
 
@@ -283,7 +283,7 @@ async def test_a_reload_reclaims_the_slot_instead_of_spawning_a_ghost(
     reaps it first and reports the collision as a reclaim.
     """
     old_ws = _connect(handler)
-    await handler._handle_join(old_ws, {"name": "Alice"}, game)
+    await handler.handle_join(old_ws, {"name": "Alice"}, game)
     alice = game.get_player("Alice")
     alice.score = 17
 
@@ -291,7 +291,7 @@ async def test_a_reload_reclaims_the_slot_instead_of_spawning_a_ghost(
     assert alice.connected is True
 
     fresh_ws = _connect(handler)
-    await handler._handle_join(fresh_ws, {"name": "Alice"}, game)
+    await handler.handle_join(fresh_ws, {"name": "Alice"}, game)
 
     names = [p.name for p in game.get_players()]
     assert names == ["Alice"], f"a ghost was spawned: {names}"
@@ -307,10 +307,10 @@ async def test_a_live_duplicate_is_still_renamed(
 ) -> None:
     """The other half: two real people, one name, two open sockets."""
     first_ws = _connect(handler)
-    await handler._handle_join(first_ws, {"name": "Charlie"}, game)
+    await handler.handle_join(first_ws, {"name": "Charlie"}, game)
 
     second_ws = _connect(handler)
-    await handler._handle_join(second_ws, {"name": "Charlie"}, game)
+    await handler.handle_join(second_ws, {"name": "Charlie"}, game)
 
     names = sorted(p.name for p in game.get_players())
     assert names == ["Charlie", "Charlie 2"]
@@ -327,8 +327,8 @@ async def test_a_ghost_does_not_hold_the_room_on_the_full_timer(
     """
     alice_ws = _connect(handler)
     bob_ws = _connect(handler)
-    await handler._handle_join(alice_ws, {"name": "Alice"}, game)
-    await handler._handle_join(bob_ws, {"name": "Bob"}, game)
+    await handler.handle_join(alice_ws, {"name": "Alice"}, game)
+    await handler.handle_join(bob_ws, {"name": "Bob"}, game)
     game.start_game(language="de", num_rounds=3, difficulty="easy")
     game.start_next_question()
 
@@ -337,7 +337,7 @@ async def test_a_ghost_does_not_hold_the_room_on_the_full_timer(
     question = game.get_current_question()
     shuffle = game.ensure_player_shuffle("Alice")
     correct = next(i for i, a in enumerate(question.answers) if a.correct)
-    await handler._handle_submit_answer(
+    await handler.handle_submit_answer(
         alice_ws, {"answer_index": shuffle.index(correct)}, game
     )
 

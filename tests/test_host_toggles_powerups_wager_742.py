@@ -87,7 +87,7 @@ def handler(game: QuizifyGameState, monkeypatch) -> QuizifyWebSocketHandler:
     monkeypatch.setattr(
         "custom_components.quizify.server.websocket.asyncio.sleep", AsyncMock()
     )
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
     return h
 
 
@@ -188,7 +188,7 @@ class TestWagerToggle:
         admin = _ws()
         game.add_player("Markus", handler._conn.connection_id(admin))
         game.get_player("Markus").is_admin = True
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {
                 "category": "geographie",
@@ -221,7 +221,7 @@ class TestWagerToggle:
         admin = _ws()
         game.add_player("Markus", handler._conn.connection_id(admin))
         game.get_player("Markus").is_admin = True
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "geographie", "num_rounds": 1, "language": "de"},
             game,
@@ -249,7 +249,7 @@ class TestWireToggles:
         admin = _ws()
         game.add_player("Markus", handler._conn.connection_id(admin))
         game.get_player("Markus").is_admin = True
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "geographie", "num_rounds": 10, "language": "de"},
             game,
@@ -269,7 +269,7 @@ class TestWireToggles:
         admin = _ws()
         game.add_player("Markus", handler._conn.connection_id(admin))
         game.get_player("Markus").is_admin = True
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {
                 "category": "geographie",

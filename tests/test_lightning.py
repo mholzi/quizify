@@ -353,13 +353,13 @@ class TestLightningWsLoop:
         state.lightning.num_questions = 2
         state.lightning.seconds_per_question = 0.15
 
-        h._start_lightning_loop(state)
+        h.start_lightning_loop(state)
         # Wait for the loop to finish (grace 1.0s + 2 × ~0.15s + margin).
         for _ in range(40):
             await asyncio.sleep(0.1)
             if state.phase == GamePhase.LIGHTNING_RECAP:
                 break
-        h._cancel_lightning_loop()
+        h.cancel_lightning_loop()
 
         assert state.phase == GamePhase.LIGHTNING_RECAP
         # A lightning_recap message must have been broadcast.
@@ -384,11 +384,11 @@ class TestLightningWsLoop:
         lr.num_questions = 1
         lr.seconds_per_question = 30.0  # long — only all-answered ends it
 
-        h._start_lightning_loop(state)
+        h.start_lightning_loop(state)
         await asyncio.sleep(1.2)  # past the grace, question is live
         # Answer correctly via the handler path.
         idx = _correct_shuffled_index(lr, "A")
-        await h._handle_lightning_answer(
+        await h.handle_lightning_answer(
             ws_of(h._conn, state, "A"), {"answer_index": idx}, state
         )
         # Tell the handler "A" is the only connected player by patching
@@ -397,7 +397,7 @@ class TestLightningWsLoop:
             await asyncio.sleep(0.1)
             if state.phase == GamePhase.LIGHTNING_RECAP:
                 break
-        h._cancel_lightning_loop()
+        h.cancel_lightning_loop()
 
         assert state.phase == GamePhase.LIGHTNING_RECAP
         assert lr.scores["A"] == LIGHTNING_POINTS_PER_CORRECT
@@ -428,14 +428,14 @@ class TestLightningWsLoop:
 
         # The stale tap (still stamped with the OLD index) must be dropped and
         # must NOT be recorded against the new question.
-        await h._handle_lightning_answer(
+        await h.handle_lightning_answer(
             ws, {"answer_index": stale_pick, "index": stale_index}, state
         )
         assert "A" not in lr._answers.get(lr.index, {})
 
         # A's real answer to the new question (correctly stamped) is accepted.
         real_pick = _correct_shuffled_index(lr, "A")
-        await h._handle_lightning_answer(
+        await h.handle_lightning_answer(
             ws, {"answer_index": real_pick, "index": lr.index}, state
         )
         assert "A" in lr._answers[lr.index]
@@ -456,7 +456,7 @@ class TestLightningWsLoop:
         ws = ws_of(h._conn, state, "A")
 
         # Window open → index-less tap is accepted (legacy path preserved).
-        await h._handle_lightning_answer(
+        await h.handle_lightning_answer(
             ws, {"answer_index": _correct_shuffled_index(lr, "A")}, state
         )
         assert "A" in lr._answers[lr.index]
@@ -464,7 +464,7 @@ class TestLightningWsLoop:
         # New question, then force its window closed → index-less tap dropped.
         assert lr.advance() is True
         lr._question_start = time.monotonic() - lr.seconds_per_question - 1.0
-        await h._handle_lightning_answer(
+        await h.handle_lightning_answer(
             ws, {"answer_index": _correct_shuffled_index(lr, "A")}, state
         )
         assert "A" not in lr._answers.get(lr.index, {})
@@ -492,11 +492,11 @@ class TestLightningAutoEntry:
         assert state.should_trigger_lightning() is True
 
         # The advance detours; phase becomes LIGHTNING (splash up).
-        await h._start_next_question(state)
+        await h.start_next_question(state)
         assert state.phase == GamePhase.LIGHTNING
         assert state.lightning is not None
         assert state.in_lightning_detour is True
-        h._cancel_lightning_loop()
+        h.cancel_lightning_loop()
 
     @pytest.mark.asyncio
     async def test_recap_advance_resumes_main_game(
@@ -517,10 +517,10 @@ class TestLightningAutoEntry:
         assert state.phase == GamePhase.LIGHTNING_RECAP
 
         # next_question from the recap → resume + start the target round.
-        await h._handle_next_question(ws_of(h._conn, state, "A"), state)
+        await h.handle_next_question(ws_of(h._conn, state, "A"), state)
         assert state.phase == GamePhase.QUESTION_ACTIVE
         assert state.round == target  # the originally-scheduled round now ran
-        h._cancel_timer_tick()
+        h.cancel_timer_tick()
 
 
 # ---------- Shared-queue preservation + auto difficulty (#350) ----------
@@ -592,8 +592,8 @@ class TestLightningSharedQueue350:
 
         state.round = target - 1
         state.phase = GamePhase.ANSWER_REVEAL
-        await h._start_auto_lightning(state)
-        h._cancel_lightning_loop()
+        await h.start_auto_lightning(state)
+        h.cancel_lightning_loop()
 
         assert state.phase == GamePhase.LIGHTNING
         assert state.lightning is not None

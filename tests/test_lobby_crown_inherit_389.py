@@ -87,7 +87,7 @@ class TestLobbyCrownInherit389:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "Host"}, game)
+        await h.handle_join(_ws(), {"name": "Host"}, game)
 
         assert game.get_player("Host") is not None
         assert game.get_player("Host").connected is True
@@ -104,7 +104,7 @@ class TestLobbyCrownInherit389:
         h, token = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "admin_token": token}, game
         )
 
@@ -119,7 +119,7 @@ class TestLobbyCrownInherit389:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "admin_token": "bogus"}, game
         )
 
@@ -134,7 +134,7 @@ class TestLobbyCrownInherit389:
         game.add_player("Alice")
         game.get_player("Alice").connected = False  # disconnected, non-admin
 
-        await h._handle_join(_ws(), {"name": "Alice"}, game)
+        await h.handle_join(_ws(), {"name": "Alice"}, game)
 
         assert game.get_player("Alice").connected is True
         assert game.get_player("Alice").is_admin is False
@@ -151,7 +151,7 @@ class TestLobbyCrownInherit389:
         h, token = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(
+        await h.handle_join(
             _ws(), {"name": "Host", "is_admin": True, "admin_token": token}, game
         )
 
@@ -191,7 +191,7 @@ class TestLobbyCrownInherit389:
         # reclaim rather than refusing with ERR_NAME_TAKEN.
         host_ws.closed = True
 
-        await h._handle_join(_ws(), {"name": "Host"}, game)
+        await h.handle_join(_ws(), {"name": "Host"}, game)
 
         host = game.get_player("Host")
         assert host.connected is True, "the ghost slot was not reclaimed"

@@ -489,7 +489,7 @@ async def test_a_host_who_opens_the_admin_page_does_not_pause_the_room(
     handler = _handler(game, tmp_path)
     await _host_walks_out(game, handler)
 
-    await handler._handle_admin_connect(_ws(), game)
+    await handler.handle_admin_connect(_ws(), game)
     assert handler._admin_pause_task is None, (
         "the admin socket is the host arriving; the pause armed by their "
         "player socket closing has to be cancelled here"

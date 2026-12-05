@@ -184,7 +184,7 @@ class TestAdminRedirectPreservesToken:
 
         # The admin's new /quizify/player WS reconnects via its session token.
         new_ws = _ws()
-        await h._handle_reconnect(new_ws, {"session_token": session_token}, game)
+        await h.handle_reconnect(new_ws, {"session_token": session_token}, game)
 
         # The reconnect cancelled the pending token-wipe (#351)…
         assert not h._conn.has_pending_admin_disconnect()
@@ -192,4 +192,4 @@ class TestAdminRedirectPreservesToken:
         await asyncio.sleep(h._conn.ADMIN_SESSION_GRACE * 2)
         assert h._conn._admin_session_token == token
 
-        h._cancel_admin_pause()
+        h.cancel_admin_pause()

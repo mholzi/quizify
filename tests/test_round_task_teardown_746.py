@@ -173,7 +173,7 @@ async def test_ws_end_game_handler_cancels_the_lightning_loop(
 ) -> None:
     """The admin's WS ``end_game`` reaches the same teardown as the service."""
     task = _park(handler, "_lightning_task")
-    await handler._handle_end_game(_ws(), game)
+    await handler.handle_end_game(_ws(), game)
     await _assert_cancelled(handler, "_lightning_task", task)
 
 
@@ -211,7 +211,7 @@ async def test_lightning_question_is_not_scored_after_end_game(
     # #881: the driver ticks through the Lightning broadcaster now.
     handler._lightning_out.send_lightning_tick = _tick_then_end
 
-    handler._start_lightning_loop(game)
+    handler.start_lightning_loop(game)
     for _ in range(20):
         await asyncio.sleep(0.02)
         if ended:
@@ -242,7 +242,7 @@ async def test_reset_game_cancels_every_round_scoped_task(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState, attr: str
 ) -> None:
     task = _park(handler, attr)
-    await handler._handle_reset_game(_ws(), game)
+    await handler.handle_reset_game(_ws(), game)
     await _assert_cancelled(handler, attr, task)
 
 
@@ -266,7 +266,7 @@ async def test_start_game_cancels_every_round_scoped_task(
     game.add_player("Anna")
     handler.START_REDIRECT_GRACE = 0.0
     task = _park(handler, attr)
-    await handler._handle_start_game(_ws(), {"num_rounds": 3}, game)
+    await handler.handle_start_game(_ws(), {"num_rounds": 3}, game)
     await _assert_cancelled_even_if_replaced(handler, attr, task)
 
 
@@ -279,7 +279,7 @@ async def test_play_again_cancels_every_round_scoped_task(
     game.start_game(num_rounds=3)
     handler.START_REDIRECT_GRACE = 0.0
     task = _park(handler, attr)
-    await handler._handle_play_again(_ws(), game)
+    await handler.handle_play_again(_ws(), game)
     await _assert_cancelled_even_if_replaced(handler, attr, task)
 
 
@@ -324,14 +324,14 @@ async def test_advance_out_of_lightning_recap_keeps_the_admin_pause(
     loop_task = _park(handler, "_lightning_task")
     pending = _park(handler, "_admin_pause_task")
 
-    assert await handler._advance_round(game) is None
+    assert await handler.advance_round(game) is None
 
     await asyncio.sleep(0)
     assert loop_task.cancelled()
     assert handler._admin_pause_task is pending
     assert not pending.cancelled()
     pending.cancel()
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
 
 
 # ---------------------------------------------------------------------------

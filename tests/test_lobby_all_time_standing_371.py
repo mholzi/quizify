@@ -183,7 +183,7 @@ class TestJoinFrameCarriesStanding:
     ) -> None:
         game.set_stats_services(await _analytics_with_games(tmp_path), None)
 
-        await handler._handle_join(_ws(), {"name": "Papa"}, game)
+        await handler.handle_join(_ws(), {"name": "Papa"}, game)
 
         joined = _sent_frames(handler._conn.send, "joined")
         assert len(joined) == 1
@@ -202,7 +202,7 @@ class TestJoinFrameCarriesStanding:
     ) -> None:
         game.set_stats_services(await _analytics_with_games(tmp_path), None)
 
-        await handler._handle_join(_ws(), {"name": "Gast"}, game)
+        await handler.handle_join(_ws(), {"name": "Gast"}, game)
 
         joined = _sent_frames(handler._conn.send, "joined")
         assert joined[0]["all_time"] is None
@@ -214,7 +214,7 @@ class TestJoinFrameCarriesStanding:
         # Dev server / fresh install: no analytics sink at all.
         assert game.stats_service is None
 
-        await handler._handle_join(_ws(), {"name": "Papa"}, game)
+        await handler.handle_join(_ws(), {"name": "Papa"}, game)
 
         joined = _sent_frames(handler._conn.send, "joined")
         assert joined and joined[0]["all_time"] is None
@@ -229,10 +229,10 @@ class TestJoinFrameCarriesStanding:
     ) -> None:
         game.set_stats_services(await _analytics_with_games(tmp_path), None)
 
-        await handler._handle_join(_ws(), {"name": "Papa"}, game)
+        await handler.handle_join(_ws(), {"name": "Papa"}, game)
         token = _sent_frames(handler._conn.send, "joined")[0]["session_token"]
 
-        await handler._handle_reconnect(_ws(), {"session_token": token}, game)
+        await handler.handle_reconnect(_ws(), {"session_token": token}, game)
 
         reconnected = _sent_frames(handler._conn.send, "reconnected")
         assert reconnected, "reconnect did not send a reconnected frame"
@@ -249,7 +249,7 @@ class TestJoinFrameCarriesStanding:
         # The standing is per-player; it must not leak into the frame every
         # phone in the room receives.
         game.set_stats_services(await _analytics_with_games(tmp_path), None)
-        await handler._handle_join(_ws(), {"name": "Papa"}, game)
+        await handler.handle_join(_ws(), {"name": "Papa"}, game)
 
         for call in handler._conn.broadcast.await_args_list:
             payload = call.args[0]

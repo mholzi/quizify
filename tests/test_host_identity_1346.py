@@ -246,7 +246,7 @@ async def test_crowned_player_cannot_reach_house_services(tmp_path: Path) -> Non
     async def _start(ws, data, gs):  # noqa: ANN001, ANN202
         seen.append(data)
 
-    h._handle_start_game = _start  # type: ignore[method-assign]
+    h.handle_start_game = _start  # type: ignore[method-assign]
     await h._handle_message(
         ws, {"type": "start_game", "tts": {"x": 1}, "house": {"y": 2}}, is_admin=False
     )
