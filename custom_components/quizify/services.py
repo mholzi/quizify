@@ -28,6 +28,7 @@ if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant, ServiceCall
 
     from .game.state import QuizifyGameState
+    from .server.context import AppContext
     from .server.websocket import QuizifyWebSocketHandler
 
 # Home Assistant 2026.10 moved its schema layer from voluptuous to probatio and
@@ -71,16 +72,28 @@ def _require_runtime(
     loaded config entry (e.g. during teardown): the host sees a clear message
     in the HA UI / voice response instead of an opaque crash.
     """
-    domain_data = hass.data.get(DOMAIN)
-    if not domain_data:
+    ctx = _live_ctx(hass)
+    if ctx is None:
         raise ServiceValidationError(
             "Quizify is not set up. Add the Quizify integration first."
         )
-    handler = domain_data.get("ws_handler")
-    game = domain_data.get("game")
+    handler = getattr(ctx, "ws_handler", None)
+    game = getattr(ctx, "game", None)
     if handler is None or game is None:
         raise ServiceValidationError("Quizify is not ready yet. Try again in a moment.")
     return handler, game
+
+
+def _live_ctx(hass: HomeAssistant) -> AppContext | None:
+    """The loaded entry's AppContext, or ``None`` while Quizify is unloaded.
+
+    Read off the :class:`~.server.context.CtxHolder` on the HTTP app (#1342),
+    the one cell setup fills and unload clears.
+    """
+    from .server.context import resolve_ctx  # noqa: PLC0415
+
+    http = getattr(hass, "http", None)
+    return resolve_ctx(http.app) if http is not None else None
 
 
 async def _resolve_preset(hass: HomeAssistant, name: str) -> dict[str, Any]:
@@ -107,25 +120,44 @@ async def _resolve_preset(hass: HomeAssistant, name: str) -> dict[str, Any]:
     )
 
 
+#: Every service ``async_register_services`` adds, so unload can remove them.
+SERVICE_NAMES: tuple[str, ...] = (
+    "reset_admin_session",
+    "start_game",
+    "next_round",
+    "pause",
+    "resume",
+    "end_game",
+    "reload_packs",
+)
+
+
+def async_unregister_services(hass: HomeAssistant) -> None:
+    """Remove the ``quizify.*`` services (#1342); the unload counterpart."""
+    for name in SERVICE_NAMES:
+        hass.services.async_remove(DOMAIN, name)
+    _LOGGER.debug("Quizify services removed")
+
+
 def async_register_services(hass: HomeAssistant) -> None:
     """Register every ``quizify.*`` service on ``hass``.
 
-    Called from ``async_setup_entry``. ``hass.services.async_register`` is
-    idempotent per (domain, service) name, so a second config entry — or a
-    reload — simply re-points the same names at equivalent handlers.
+    Called from ``async_setup_entry``; ``async_unload_entry`` removes them again
+    through :func:`async_unregister_services`. ``hass.services.async_register``
+    is idempotent per (domain, service) name, so a reload simply registers the
+    same names again.
     """
     from .game.state import GamePhase  # noqa: PLC0415
 
     async def reset_admin_session(call: ServiceCall) -> None:  # noqa: ARG001
-        domain_data = hass.data.get(DOMAIN)
-        if domain_data:
-            handler = domain_data.get("ws_handler")
-            if handler:
-                await handler.conn.async_clear_admin_token()
-                _LOGGER.warning(
-                    "Quizify admin session token RESET via HA service. "
-                    "Next admin connection will bootstrap a fresh token."
-                )
+        ctx = _live_ctx(hass)
+        handler = getattr(ctx, "ws_handler", None)
+        if handler:
+            await handler.conn.async_clear_admin_token()
+            _LOGGER.warning(
+                "Quizify admin session token RESET via HA service. "
+                "Next admin connection will bootstrap a fresh token."
+            )
 
     async def start_game_service(call: ServiceCall) -> None:
         """Start a game honouring the host's settings (#744).

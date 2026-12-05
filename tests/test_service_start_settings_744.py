@@ -299,6 +299,7 @@ from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.exceptions import ServiceValidationError  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -343,7 +344,7 @@ async def _setup(hass: HomeAssistant) -> MockConfigEntry:
     assert await hass.config_entries.async_setup(entry.entry_id) is True
     await hass.async_block_till_done()
     # Drop the start-redirect grace so these don't sleep 2.5s each.
-    hass.data[DOMAIN]["ws_handler"].START_REDIRECT_GRACE = 0.0
+    domain_view(hass)["ws_handler"].START_REDIRECT_GRACE = 0.0
     return entry
 
 
@@ -368,7 +369,7 @@ async def test_the_service_accepts_the_hosts_settings(
     )
     await hass.async_block_till_done()
 
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     assert game.categories == ["geographie"]
     assert game.difficulty == "hard"
     assert game.total_rounds == 15
@@ -404,7 +405,7 @@ async def test_the_service_starts_a_saved_preset_by_name(
     )
     await hass.async_block_till_done()
 
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     assert game.categories == ["tiere-natur"]
     assert game.difficulty == "easy"
     assert game.total_rounds == 8
@@ -427,7 +428,7 @@ async def test_an_unknown_preset_names_the_ones_that_exist(
         await hass.services.async_call(
             DOMAIN, "start_game", {"preset": "with kidz"}, blocking=True
         )
-    assert hass.data[DOMAIN]["game"].phase == GamePhase.LOBBY
+    assert domain_view(hass)["game"].phase == GamePhase.LOBBY
 
 
 async def test_the_service_rejects_an_out_of_range_round_count(
@@ -442,4 +443,4 @@ async def test_the_service_rejects_an_out_of_range_round_count(
         await hass.services.async_call(
             DOMAIN, "start_game", {"num_rounds": 0}, blocking=True
         )
-    assert hass.data[DOMAIN]["game"].phase == GamePhase.LOBBY
+    assert domain_view(hass)["game"].phase == GamePhase.LOBBY

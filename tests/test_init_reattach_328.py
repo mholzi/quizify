@@ -11,7 +11,7 @@ These drive the real config-entries state machine: setup the entry, then call
 ``hass.config_entries.async_update_entry`` with new ``options`` — HA fires the
 registered update listener — and assert the observable effects:
 
-* the three optional-integration helpers in ``hass.data[DOMAIN]`` are *replaced*
+* the three optional-integration helpers in ``domain_view(hass)`` are *replaced*
   with fresh instances reflecting the new options,
 * the new party-lights helper is wired to the new entity ids,
 * ``game_state.lobby_music_url`` and the ``ctx`` community-submit fields are
@@ -37,6 +37,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -124,7 +125,7 @@ async def test_options_update_reaches_the_live_optional_integrations(
     """
     hass = http_hass
     entry = await _setup(hass)
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
 
     # Capture the originally-attached helper instances (unconfigured at setup).
     old_pl = data["party_lights"]
@@ -143,7 +144,7 @@ async def test_options_update_reaches_the_live_optional_integrations(
     )
     await hass.async_block_till_done()
 
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     # Same instances — nothing was rebuilt, so nothing can be left orphaned
     # subscribed to the bus or pointed at by a stale reference.
     assert data["party_lights"] is old_pl
@@ -157,10 +158,10 @@ async def test_options_update_reaches_the_live_optional_integrations(
     assert data["tts_announcer"].is_configured is True
 
     # The ws handler still points at the live announcer.
-    assert hass.data[DOMAIN]["ws_handler"]._tts_announcer is data["tts_announcer"]
+    assert domain_view(hass)["ws_handler"]._tts_announcer is data["tts_announcer"]
     # The AppContext is where the consumers actually live (#789); hass.data
     # only mirrors it, and the two can no longer drift.
-    house = hass.data[DOMAIN]["ctx"].house
+    house = domain_view(hass)["ctx"].house
     assert house.party_lights is data["party_lights"]
     assert house.tts_announcer is data["tts_announcer"]
 
@@ -172,7 +173,7 @@ async def test_options_update_propagates_url_and_community_fields(
     community-submit settings onto the AppContext in place (no new objects)."""
     hass = http_hass
     entry = await _setup(hass)
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     game_state = data["game"]
     ctx = data["ctx"]
 
@@ -187,8 +188,8 @@ async def test_options_update_propagates_url_and_community_fields(
     await hass.async_block_till_done()
 
     # ``ctx`` and ``game`` are mutated in place — same objects, new values.
-    assert hass.data[DOMAIN]["ctx"] is ctx
-    assert hass.data[DOMAIN]["game"] is game_state
+    assert domain_view(hass)["ctx"] is ctx
+    assert domain_view(hass)["game"] is game_state
     assert game_state.lobby_music_url == "http://example.test/lobby.mp3"
     assert ctx.community_submit_url == "https://worker.example.test/submit"
     assert ctx.community_submit_secret == "s3cr3t"
@@ -220,7 +221,7 @@ async def test_options_update_clears_fields_when_emptied(
     )
     await hass.async_block_till_done()
 
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     assert data["game"].lobby_music_url is None
     # An emptied URL option falls back to the built-in worker (#1127), with no
     # secret — it is an override, not an on/off switch.
@@ -245,7 +246,7 @@ async def test_options_reload_preserves_live_narration_config(
     hass = http_hass
     entry = await _setup(hass)
 
-    old_tts = hass.data[DOMAIN]["tts_announcer"]
+    old_tts = domain_view(hass)["tts_announcer"]
     # Simulate a start_game turning narration ON with per-game entity overrides.
     old_tts.configure(
         enabled=True,
@@ -265,7 +266,7 @@ async def test_options_reload_preserves_live_narration_config(
     )
     await hass.async_block_till_done()
 
-    new_tts = hass.data[DOMAIN]["tts_announcer"]
+    new_tts = domain_view(hass)["tts_announcer"]
     assert new_tts is old_tts
     # Master switch and per-event toggles survived the reload…
     assert new_tts._enabled is True
@@ -300,7 +301,7 @@ async def test_options_reload_resumes_lobby_music_on_attach(
     )
     await hass.async_block_till_done()
 
-    lm = hass.data[DOMAIN]["lobby_music"]
+    lm = domain_view(hass)["lobby_music"]
     assert lm.is_configured is True
     # The re-attached instance evaluated the LOBBY phase on attach and started.
     assert lm._playing is True
@@ -311,7 +312,7 @@ async def test_fresh_install_uses_the_default_worker(http_hass: HomeAssistant) -
     worker, so the feature is on out of the box — and no secret travels."""
     hass = http_hass
     await _setup(hass)
-    ctx = hass.data[DOMAIN]["ctx"]
+    ctx = domain_view(hass)["ctx"]
     assert ctx.community_submit_url == DEFAULT_COMMUNITY_SUBMIT_URL
     assert ctx.community_submit_secret is None
 
@@ -331,6 +332,6 @@ async def test_secret_never_goes_to_the_default_worker(
         },
     )
     await hass.async_block_till_done()
-    ctx = hass.data[DOMAIN]["ctx"]
+    ctx = domain_view(hass)["ctx"]
     assert ctx.community_submit_url == DEFAULT_COMMUNITY_SUBMIT_URL
     assert ctx.community_submit_secret is None

@@ -10,6 +10,7 @@ config-flow entry, sidebar panel, and the admin-reset service.
 from __future__ import annotations
 
 import logging
+from functools import partial
 from typing import TYPE_CHECKING
 
 from .const import DOMAIN
@@ -23,9 +24,8 @@ _LOGGER = logging.getLogger(__name__)
 PLATFORMS: list[str] = ["sensor", "binary_sensor"]
 
 # Marks that this HA process has already put Quizify's routes on the aiohttp
-# router. Deliberately NOT stored under hass.data[DOMAIN]: that key is popped on
-# unload, while the routes stay on the router forever (see #606 and the comment
-# in async_setup_entry).
+# router. Deliberately NOT tied to the entry: the routes stay on the router
+# forever (see #606 and the comment in async_setup_entry).
 ROUTES_REGISTERED_KEY = f"{DOMAIN}_routes_registered"
 
 
@@ -34,9 +34,9 @@ def _ws_dispatch(hass: HomeAssistant):
 
     The route object is created once and outlives every reload, so it must not
     close over a handler instance — that is precisely the bug in #606. It looks
-    the current handler up in ``hass.data`` at call time instead.
+    the current handler up on the app's ``CtxHolder`` at call time instead.
 
-    While the integration is unloaded, ``hass.data[DOMAIN]`` is gone and the
+    While the integration is unloaded, the holder's context is ``None`` and the
     route answers 503 rather than raising: the path stays registered whether or
     not Quizify is set up, so "not set up right now" is a normal state and needs
     an honest status code.
@@ -45,7 +45,9 @@ def _ws_dispatch(hass: HomeAssistant):
     async def dispatch(request):
         from aiohttp import web  # noqa: PLC0415
 
-        handler = (hass.data.get(DOMAIN) or {}).get("ws_handler")
+        from .server.context import resolve_ctx  # noqa: PLC0415
+
+        handler = getattr(resolve_ctx(hass.http.app), "ws_handler", None)
         if handler is None:
             _LOGGER.debug("WebSocket request while Quizify is not set up")
             return web.Response(status=503, text="Quizify is not set up")
@@ -114,11 +116,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         register_routes,
     )
     from .server.websocket import QuizifyWebSocketHandler  # noqa: PLC0415
-    from .services import async_register_services  # noqa: PLC0415
+    from .services import (  # noqa: PLC0415
+        async_register_services,
+        async_unregister_services,
+    )
 
     _LOGGER.debug("Setting up Quizify integration")
-
-    hass.data.setdefault(DOMAIN, {})
 
     runtime = HARuntime(hass)
 
@@ -159,7 +162,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     ws_handler = QuizifyWebSocketHandler(
         runtime=runtime,
-        # This handler's own game, not whatever hass.data holds now (#1149): a
+        # This handler's own game, not whatever the CtxHolder holds now (#1149): a
         # lookup would hand a leftover handler the next setup's game.
         game_state_provider=lambda: game_state,
     )
@@ -209,16 +212,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         community_submit_secret=submit_secret,
     )
 
-    # Stash on hass.data so existing tooling (services.yaml, lookups in
-    # tests) keeps working. The handler/AppContext relationship lives
-    # alongside it.
-    hass.data[DOMAIN] = {
-        "entry_id": entry.entry_id,
-        "game": game_state,
-        "ws_handler": ws_handler,
-        "analytics": analytics,
-        "ctx": ctx,
-    }
+    # The entry owns its context (#1342): platforms read it from here, and the
+    # services and the websocket route reach it through the CtxHolder below.
+    entry.runtime_data = ctx
 
     # Routes are registered ONCE per HA process, not once per setup (#606).
     #
@@ -283,9 +279,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # Register the host card as a Lovelace resource (#278). Convenience only —
     # the helper swallows every failure and logs the manual step instead, so a
     # YAML-mode dashboard or a changed core API can't take setup down with it.
-    from .cards import async_register_card_resource  # noqa: PLC0415
+    from .cards import (  # noqa: PLC0415
+        async_register_card_resource,
+        async_unregister_card_resource,
+    )
 
-    await async_register_card_resource(hass, getattr(ctx, "version", None))
+    if await async_register_card_resource(hass, getattr(ctx, "version", None)):
+        # Only a registration this setup made (or confirmed) is undone on unload.
+        entry.async_on_unload(partial(async_unregister_card_resource, hass))
 
     # Register sidebar panel.
     async_register_built_in_panel(
@@ -305,6 +306,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # ``services.py`` rather than as closures here (#789) — they close over
     # nothing but ``hass`` and look their entry-scoped state up per call.
     async_register_services(hass)
+    entry.async_on_unload(partial(async_unregister_services, hass))
 
     # Forward to sensor/binary_sensor platforms so HA exposes Quizify game
     # state as entities (sensor.quizify_current_round, etc.).
@@ -345,13 +347,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     _wire_house_consumers(ws_handler, house.party_lights, house.sound_effects)
 
     # The consumers live on the AppContext, which is what "the views and
-    # websocket handlers need to do their job" already means (#789). The
-    # hass.data mirror below is kept because services.yaml lookups and a dozen
-    # tests read it; it aliases the same objects, and since nothing is ever
-    # rebuilt the two can no longer drift.
+    # websocket handlers need to do their job" already means (#789).
     ctx.house = house
-    for key, consumer in house.as_pairs():
-        hass.data[DOMAIN][key] = consumer
 
     # Re-apply the options live so toggling lights/TTS/SFX in the UI takes
     # effect without an HA restart.
@@ -403,21 +400,19 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # detach cleanly before we tear down the game state they observe.
     await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
 
-    domain_data = hass.data.get(DOMAIN)
-
     # Stop the plain HTTP views serving this context before anything below
     # tears it down (#1342): the routes outlive the entry (#606), so without
     # this /quizify/admin and the flag POST kept answering against the dead
     # context. Only clear it if it is still ours.
+    ctx = getattr(entry, "runtime_data", None)
     holder = hass.http.app.get(APP_CTX_KEY)
-    if holder is not None and domain_data and holder.ctx is domain_data.get("ctx"):
+    if holder is not None and ctx is not None and holder.ctx is ctx:
         holder.ctx = None
 
-    if domain_data:
+    if ctx is not None:
         # Write out the per-question stats before anything is torn down
         # (#588). A reload or an integration update goes through here, and
         # whatever rounds are still only in memory would otherwise be lost.
-        ctx = domain_data.get("ctx")
         question_stats = getattr(ctx, "question_stats", None)
         if question_stats is not None:
             try:
@@ -425,7 +420,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
             except Exception:  # noqa: BLE001
                 _LOGGER.exception("Failed to flush question stats on unload")
 
-        ws_handler = domain_data.get("ws_handler")
+        ws_handler = ctx.ws_handler
         if ws_handler:
             await ws_handler.retire()
 
@@ -433,7 +428,7 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         # teardown path left: an options change no longer detaches anything,
         # because it no longer rebuilds anything (#789).
         #
-        # Popping ``hass.data`` below does NOT unsubscribe anything: the party
+        # Dropping the context does NOT unsubscribe anything: the party
         # lights hold five ``hass.bus.async_listen`` handles and the sound
         # effects three, and those live on the bus, not in the dict. The lights'
         # pulse task is cancelled inside ``detach()`` too. Without this, every
@@ -446,10 +441,8 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         # stop the other four from unsubscribing, or a single bad teardown
         # leaves exactly the leak this fixes.
         #
-        # Read off the AppContext (#789), which is where the consumers live; the
-        # ``hass.data`` keys are only a mirror, and an entry that never finished
-        # setup has neither.
-        house = getattr(ctx, "house", None)
+        # Read off the AppContext (#789), which is where the consumers live.
+        house = ctx.house
         if house is not None:
             for key, consumer in house.as_pairs():
                 try:
@@ -462,9 +455,6 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         _LOGGER.debug("Quizify sidebar panel removed")
     except KeyError:
         _LOGGER.debug("Quizify sidebar panel was not registered, skipping removal")
-
-    if DOMAIN in hass.data:
-        hass.data.pop(DOMAIN)
 
     _LOGGER.info("Quizify integration unloaded")
     return True

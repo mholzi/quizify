@@ -28,6 +28,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -142,7 +143,7 @@ async def test_closing_arms_nothing_on_the_retired_handler(
 ) -> None:
     """The disconnect path runs after teardown and must not start timers."""
     entry, client = room
-    old_conn = hass.data[DOMAIN]["ws_handler"].conn
+    old_conn = domain_view(hass)["ws_handler"].conn
     admin, _ = await _admin(client)
     phone = await client.ws_connect(WS_PATH)
     await phone.send_json({"type": "join", "name": "Anna"})
@@ -162,7 +163,7 @@ async def test_admin_token_reauthenticates_on_the_live_handler(
 ) -> None:
     """The host keeps their rights after the forced reconnect, strangers don't."""
     entry, client = room
-    old_handler = hass.data[DOMAIN]["ws_handler"]
+    old_handler = domain_view(hass)["ws_handler"]
     admin, frame = await _admin(client)
     token = frame["admin_session_token"]
     # The token write is fire-and-forget on some paths; the reload must read it.
@@ -171,7 +172,7 @@ async def test_admin_token_reauthenticates_on_the_live_handler(
     await _unload(hass, entry)
     await _assert_closed_by_server(admin)
     await _setup_again(hass, entry)
-    live = hass.data[DOMAIN]["ws_handler"]
+    live = domain_view(hass)["ws_handler"]
     assert live is not old_handler
 
     # Refused: no token, then a wrong one.
@@ -230,14 +231,14 @@ async def test_socket_left_open_cannot_touch_the_new_game(
     accepted, which is the room stuck on 0:00 from the issue.
     """
     entry, client = room
-    old_handler = hass.data[DOMAIN]["ws_handler"]
+    old_handler = domain_view(hass)["ws_handler"]
     admin, _ = await _admin(client)
     phone = await client.ws_connect(WS_PATH)
 
     with patch.object(ConnectionManager, "close_all_connections", autospec=True):
         await _unload(hass, entry)
     await _setup_again(hass, entry)
-    new_game = hass.data[DOMAIN]["game"]
+    new_game = domain_view(hass)["game"]
     phase_before = new_game.phase
 
     await phone.send_json({"type": "join", "name": "Ghost"})
@@ -273,7 +274,7 @@ async def test_handshake_in_flight_during_unload_is_closed_too(
 ) -> None:
     """A socket not yet registered when unload ran still must not stay behind."""
     entry, client = room
-    handler = hass.data[DOMAIN]["ws_handler"]
+    handler = domain_view(hass)["ws_handler"]
     real_grant = handler._grant_admin
 
     async def _grant_while_unloading(role, token, request):

@@ -1,6 +1,6 @@
 """Application context passed to HTTP/WebSocket handlers.
 
-Replaces the previous `hass.data[DOMAIN]` lookups so the same handlers can run
+Replaces the former per-domain dict lookup on `hass.data` so the same handlers can run
 inside Home Assistant *and* under a plain aiohttp server.
 """
 
@@ -137,7 +137,7 @@ class AppContext:
     # The five "House Plays Along" consumers plus the config-entry settings they
     # share (#789). ``None`` on the standalone dev server, which has no config
     # entry and no Home Assistant to drive. They used to be reachable only via
-    # ``hass.data[DOMAIN]``, which this class exists to replace; the unload path
+    # the old per-domain dict on ``hass.data``, which this class replaced; unload
     # detaches them from here.
     house: HouseConsumers | None = None
     # Lazily created per-context stores (presets, pack news, question flags),

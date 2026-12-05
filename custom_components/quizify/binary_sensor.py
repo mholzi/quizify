@@ -13,7 +13,6 @@ from typing import TYPE_CHECKING, Any
 from homeassistant.components.binary_sensor import BinarySensorEntity
 from homeassistant.core import callback
 
-from .const import DOMAIN
 from .game.state import GamePhase, QuizifyGameState
 
 if TYPE_CHECKING:
@@ -38,7 +37,7 @@ async def async_setup_entry(
     async_add_entities: AddEntitiesCallback,
 ) -> None:
     """Set up Quizify binary sensor entities from a config entry."""
-    game_state: QuizifyGameState = hass.data[DOMAIN]["game"]
+    game_state: QuizifyGameState = entry.runtime_data.game
     async_add_entities([QuizifyGameActiveSensor(game_state, entry.entry_id)])
 
 

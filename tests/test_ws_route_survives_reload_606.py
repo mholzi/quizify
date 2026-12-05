@@ -37,6 +37,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -147,10 +148,10 @@ async def test_the_route_reaches_the_handler_from_the_latest_setup(
     """
     hass = http_hass
     entry = await _setup(hass)
-    first_handler = hass.data[DOMAIN]["ws_handler"]
+    first_handler = domain_view(hass)["ws_handler"]
 
     await _reload(hass, entry)
-    live_handler = hass.data[DOMAIN]["ws_handler"]
+    live_handler = domain_view(hass)["ws_handler"]
     assert live_handler is not first_handler, "reload should build a fresh handler"
 
     called_on: list = []
@@ -171,7 +172,7 @@ async def test_the_route_answers_503_while_unloaded(
 ) -> None:
     """The path outlives the integration, so "not set up" needs an honest answer.
 
-    ``async_unload_entry`` pops ``hass.data[DOMAIN]`` while the route stays on
+    ``async_unload_entry`` pops the loaded context while the route stays on
     the router forever. Without this branch the dispatcher would raise on a
     socket that arrives between unload and setup.
     """

@@ -200,9 +200,13 @@ pytest.importorskip("homeassistant")
 pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant.core import HomeAssistant  # noqa: E402
-from homeassistant.exceptions import ServiceValidationError  # noqa: E402
+from homeassistant.exceptions import (  # noqa: E402
+    ServiceNotFound,
+    ServiceValidationError,
+)
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view, live_ctx  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -252,7 +256,7 @@ async def _setup(hass: HomeAssistant) -> MockConfigEntry:
     await hass.async_block_till_done()
     # Drop the start-redirect grace so the start_game service test doesn't
     # sleep 2.5s before emitting round 1.
-    hass.data[DOMAIN]["ws_handler"].START_REDIRECT_GRACE = 0.0
+    domain_view(hass)["ws_handler"].START_REDIRECT_GRACE = 0.0
     return entry
 
 
@@ -273,8 +277,8 @@ async def test_start_game_service_transitions_and_broadcasts(
     calling it again (now not in LOBBY) raises ServiceValidationError."""
     hass = http_hass
     await _setup(hass)
-    ws_handler = hass.data[DOMAIN]["ws_handler"]
-    game = hass.data[DOMAIN]["game"]
+    ws_handler = domain_view(hass)["ws_handler"]
+    game = domain_view(hass)["game"]
     assert game.phase == GamePhase.LOBBY
 
     spy = AsyncMock()
@@ -298,7 +302,7 @@ async def test_pause_then_resume_roundtrip(http_hass: HomeAssistant) -> None:
     non-paused game raises ServiceValidationError."""
     hass = http_hass
     await _setup(hass)
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     # Drive to QUESTION_ACTIVE directly (bypass the WS grace/timer path).
     game.start_game(num_rounds=10, lightning_enabled=False)
     game.start_next_question()
@@ -310,7 +314,7 @@ async def test_pause_then_resume_roundtrip(http_hass: HomeAssistant) -> None:
     await hass.services.async_call(DOMAIN, "resume", {}, blocking=True)
     await hass.async_block_till_done()
     assert game.phase == GamePhase.QUESTION_ACTIVE
-    hass.data[DOMAIN]["ws_handler"]._cancel_timer_tick()
+    domain_view(hass)["ws_handler"]._cancel_timer_tick()
 
     # Resuming when not paused → validation error.
     with pytest.raises(ServiceValidationError):
@@ -322,7 +326,7 @@ async def test_pause_off_active_phase_raises(http_hass: HomeAssistant) -> None:
     rather than silently no-opping."""
     hass = http_hass
     await _setup(hass)
-    game = hass.data[DOMAIN]["game"]
+    game = domain_view(hass)["game"]
     assert game.phase == GamePhase.LOBBY
     with pytest.raises(ServiceValidationError):
         await hass.services.async_call(DOMAIN, "pause", {}, blocking=True)
@@ -334,8 +338,8 @@ async def test_next_round_advances_and_end_game_ends(
     """quizify.next_round advances mid-game; quizify.end_game ends the game."""
     hass = http_hass
     await _setup(hass)
-    game = hass.data[DOMAIN]["game"]
-    ws_handler = hass.data[DOMAIN]["ws_handler"]
+    game = domain_view(hass)["game"]
+    ws_handler = domain_view(hass)["ws_handler"]
     game.start_game(num_rounds=10, lightning_enabled=False)
     game.start_next_question()
     game.evaluate_round()
@@ -372,17 +376,17 @@ async def test_end_game_off_phase_raises(http_hass: HomeAssistant) -> None:
         await hass.services.async_call(DOMAIN, "end_game", {}, blocking=True)
 
 
-async def test_service_without_setup_raises_validation_error(
+async def test_service_without_setup_raises_service_not_found(
     http_hass: HomeAssistant,
 ) -> None:
-    """After the entry is unloaded (hass.data[DOMAIN] gone) a game-control
-    service raises ServiceValidationError, not a raw KeyError."""
+    """After the entry is unloaded a game-control
+    service is gone (#1342) and a call raises ServiceNotFound."""
     hass = http_hass
     entry = await _setup(hass)
     assert await hass.config_entries.async_unload(entry.entry_id) is True
     await hass.async_block_till_done()
-    assert DOMAIN not in hass.data
+    assert live_ctx(hass) is None
 
     for name in _NEW_SERVICES:
-        with pytest.raises(ServiceValidationError):
+        with pytest.raises(ServiceNotFound):
             await hass.services.async_call(DOMAIN, name, {}, blocking=True)

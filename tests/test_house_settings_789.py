@@ -188,6 +188,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -261,14 +262,12 @@ async def test_the_consumers_live_on_the_app_context(
     """``context.py`` says AppContext replaced the ``hass.data[DOMAIN]`` service
     locator; the house consumers were the part that had not moved (#789)."""
     hass = http_hass
-    await _setup(hass)
-    ctx = hass.data[DOMAIN]["ctx"]
+    entry = await _setup(hass)
+    ctx = domain_view(hass)["ctx"]
 
     assert ctx.house is not None
-    # The hass.data keys are a mirror of the same objects, kept for the existing
-    # lookups — since nothing is rebuilt they can no longer drift apart.
-    for name, consumer in ctx.house.as_pairs():
-        assert hass.data[DOMAIN][name] is consumer
+    # The entry owns the same context the views and services read (#1342).
+    assert entry.runtime_data is ctx
 
 
 async def test_unload_detaches_the_consumers_off_the_context(
@@ -284,7 +283,7 @@ async def test_unload_detaches_the_consumers_off_the_context(
             CONF_HOUSE_EVENTS_ENABLED: True,
         },
     )
-    house = hass.data[DOMAIN]["ctx"].house
+    house = domain_view(hass)["ctx"].house
     assert house.party_lights._event_unsubs
     assert house.sound_effects._event_unsubs
 
@@ -316,7 +315,7 @@ async def test_a_reload_lands_new_options_without_dropping_panel_overrides(
             CONF_FINALE_SCENE: "scene.old",
         },
     )
-    house = hass.data[DOMAIN]["ctx"].house
+    house = domain_view(hass)["ctx"].house
 
     # The admin panels set their per-game overrides mid-game.
     house.tts_announcer.configure(
@@ -345,7 +344,7 @@ async def test_a_reload_lands_new_options_without_dropping_panel_overrides(
     )
     await hass.async_block_till_done()
 
-    assert hass.data[DOMAIN]["ctx"].house is house  # same live consumers
+    assert domain_view(hass)["ctx"].house is house  # same live consumers
 
     # Half one — the NEW config-entry values are live on the running objects.
     assert house.party_lights._entity_ids == ["light.new"]
@@ -377,7 +376,7 @@ async def test_a_first_time_speaker_arms_the_sfx_listeners_on_reload(
     their first speaker/light has to get the bus listeners armed."""
     hass = http_hass
     entry = await _setup(hass, **{CONF_HOUSE_EVENTS_ENABLED: True})
-    house = hass.data[DOMAIN]["ctx"].house
+    house = domain_view(hass)["ctx"].house
     assert house.sound_effects._event_unsubs == []
     assert house.party_lights._event_unsubs == []
 

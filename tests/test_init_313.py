@@ -27,6 +27,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view, live_ctx  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -102,15 +103,15 @@ async def _setup(hass: HomeAssistant) -> MockConfigEntry:
 
 
 async def test_setup_entry_wires_domain_data(http_hass: HomeAssistant) -> None:
-    """A successful setup populates hass.data[DOMAIN] with the core objects
+    """A successful setup populates domain_view(hass) with the core objects
     and registers the reset_admin_session service."""
     hass = http_hass
     entry = await _setup(hass)
 
-    data = hass.data[DOMAIN]
-    assert data["entry_id"] == entry.entry_id
+    data = domain_view(hass)
+    assert entry.runtime_data is data["ctx"]
     for key in ("game", "ws_handler", "analytics", "ctx"):
-        assert data.get(key) is not None, f"missing {key} in hass.data"
+        assert data.get(key) is not None, f"missing {key} in the loaded context"
     # Optional-integration plumbing is attached even when unconfigured.
     for key in ("party_lights", "tts_announcer", "lobby_music"):
         assert key in data
@@ -141,7 +142,7 @@ async def test_reset_admin_session_service_clears_token(
     hass = http_hass
     await _setup(hass)
 
-    ws_handler = hass.data[DOMAIN]["ws_handler"]
+    ws_handler = domain_view(hass)["ws_handler"]
     # Bootstrap a token so there is something to clear.
     token = ws_handler.conn.get_or_create_admin_token()
     assert ws_handler.conn.validate_admin_token(token) is True
@@ -164,7 +165,7 @@ async def test_reset_admin_session_refuses_non_admin_user(
     hass = http_hass
     await _setup(hass)
 
-    ws_handler = hass.data[DOMAIN]["ws_handler"]
+    ws_handler = domain_view(hass)["ws_handler"]
     token = ws_handler.conn.get_or_create_admin_token()
 
     with pytest.raises(Unauthorized):
@@ -188,16 +189,16 @@ async def test_reset_admin_session_refuses_non_admin_user(
 
 
 async def test_unload_entry_tears_down(http_hass: HomeAssistant) -> None:
-    """Unloading removes hass.data[DOMAIN] and the sidebar panel, and unloads
+    """Unloading removes domain_view(hass) and the sidebar panel, and unloads
     the platform entities (so the Quizify game entities disappear)."""
     hass = http_hass
     entry = await _setup(hass)
-    assert DOMAIN in hass.data
+    assert live_ctx(hass) is not None
 
     assert await hass.config_entries.async_unload(entry.entry_id) is True
     await hass.async_block_till_done()
 
-    assert DOMAIN not in hass.data
+    assert live_ctx(hass) is None
     # The platforms were unloaded, so the game-active entity is no longer
     # available (HA marks unloaded platform entities "unavailable").
     state = hass.states.get("binary_sensor.quizify_game_active")

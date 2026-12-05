@@ -40,6 +40,7 @@ pytest.importorskip("tests.ha_harness").require()
 from homeassistant.core import HomeAssistant  # noqa: E402
 from homeassistant.setup import async_setup_component  # noqa: E402
 
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,7 @@ def _settings(hass):
     ``AppContext.house`` — so these assertions read the shared object rather
     than a private accessor on whichever consumer happens to be handy.
     """
-    return hass.data[DOMAIN]["ctx"].house.settings
+    return domain_view(hass)["ctx"].house.settings
 
 
 @pytest.fixture(autouse=True)
@@ -113,7 +114,7 @@ async def _setup(hass: HomeAssistant, **options) -> MockConfigEntry:
 
 def _configure_house(hass, **overrides) -> None:
     """Push the panel's resolved config onto the three live house consumers."""
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     cfg = {
         "enabled": True,
         "light_question": True,
@@ -165,7 +166,7 @@ async def test_reload_preserves_house_panel_config(http_hass: HomeAssistant) -> 
             CONF_FINALE_SCENE: "scene.from_config",
         },
     )
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     old_pl = data["party_lights"]
     old_sfx = data["sound_effects"]
     old_ev = data["event_emitter"]
@@ -197,9 +198,9 @@ async def test_reload_preserves_house_panel_config(http_hass: HomeAssistant) -> 
     )
     await hass.async_block_till_done()
 
-    new_pl = hass.data[DOMAIN]["party_lights"]
-    new_sfx = hass.data[DOMAIN]["sound_effects"]
-    new_ev = hass.data[DOMAIN]["event_emitter"]
+    new_pl = domain_view(hass)["party_lights"]
+    new_sfx = domain_view(hass)["sound_effects"]
+    new_ev = domain_view(hass)["event_emitter"]
 
     # The SAME instances (#789): the reload refreshes the shared config-entry
     # settings they read rather than rebuilding them, which is what makes the
@@ -233,7 +234,7 @@ async def test_reload_preserves_house_panel_config(http_hass: HomeAssistant) -> 
     # re-pointed after every reload — miss that, and the next ``configure_house``
     # frame reconfigured the orphaned pre-reload instances while the host's
     # toggles appeared to do nothing. There is nothing to re-point any more.
-    handler = hass.data[DOMAIN]["ws_handler"]
+    handler = domain_view(hass)["ws_handler"]
     assert handler._party_lights is new_pl
     assert handler._sound_effects is new_sfx
     assert handler._event_emitter is new_ev
@@ -273,7 +274,7 @@ async def test_reload_preserves_the_events_only_preset(
     )
     await hass.async_block_till_done()
 
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     # The event backbone is live (host automations keep working) …
     assert data["event_emitter"].is_configured is True
     # … while every one of Quizify's own house effects stays off.
@@ -299,7 +300,7 @@ async def test_reload_preserves_a_panel_master_switched_off(
     config entry says house events are ON."""
     hass = http_hass
     entry = await _setup(hass, **{CONF_HOUSE_EVENTS_ENABLED: True})
-    assert hass.data[DOMAIN]["event_emitter"].is_configured is True
+    assert domain_view(hass)["event_emitter"].is_configured is True
 
     _configure_house(hass, enabled=False)  # host silences the house mid-game
 
@@ -309,7 +310,7 @@ async def test_reload_preserves_a_panel_master_switched_off(
     )
     await hass.async_block_till_done()
 
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     assert _settings(hass).master_enabled is False
     assert data["event_emitter"].is_configured is False
 
@@ -327,7 +328,7 @@ async def test_options_master_toggle_still_lands_when_panel_never_used(
     """
     hass = http_hass
     entry = await _setup(hass, **{CONF_PARTY_LIGHT_ENTITIES: ["light.x"]})
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     assert data["event_emitter"].is_configured is False
     assert _settings(hass).master_enabled is False
 
@@ -337,7 +338,7 @@ async def test_options_master_toggle_still_lands_when_panel_never_used(
     )
     await hass.async_block_till_done()
 
-    data = hass.data[DOMAIN]
+    data = domain_view(hass)
     assert data["event_emitter"].is_configured is True
     assert _settings(hass).master_enabled is True
     # …and the override genuinely stayed unset (not coerced to a hard False).
@@ -358,7 +359,7 @@ async def test_reload_rewires_entity_overrides_over_new_config_entities(
     )
     await hass.async_block_till_done()
 
-    pl = hass.data[DOMAIN]["party_lights"]
+    pl = domain_view(hass)["party_lights"]
     # The config-entry list was refreshed…
     assert pl._entity_ids == ["light.new"]
     # …but the panel's explicit pick still wins for the running game.
@@ -373,7 +374,7 @@ async def test_panel_lights_override_survives_reload_on_a_bare_install(
     including re-subscribing the accent listeners (restore runs before attach)."""
     hass = http_hass
     entry = await _setup(hass)  # no party lights, no media player
-    assert hass.data[DOMAIN]["party_lights"].is_configured is False
+    assert domain_view(hass)["party_lights"].is_configured is False
 
     _configure_house(
         hass,
@@ -381,7 +382,7 @@ async def test_panel_lights_override_survives_reload_on_a_bare_install(
         light_entities=["light.from_panel"],
         media_player="media_player.from_panel",
     )
-    assert hass.data[DOMAIN]["party_lights"].is_configured is True
+    assert domain_view(hass)["party_lights"].is_configured is True
 
     hass.config_entries.async_update_entry(
         entry,
@@ -389,8 +390,8 @@ async def test_panel_lights_override_survives_reload_on_a_bare_install(
     )
     await hass.async_block_till_done()
 
-    new_pl = hass.data[DOMAIN]["party_lights"]
-    new_sfx = hass.data[DOMAIN]["sound_effects"]
+    new_pl = domain_view(hass)["party_lights"]
+    new_sfx = domain_view(hass)["sound_effects"]
     # Still configured purely off the panel's override…
     assert new_pl.is_configured is True
     assert new_pl._active_entity_ids == ["light.from_panel"]

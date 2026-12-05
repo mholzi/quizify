@@ -36,6 +36,7 @@ from custom_components.quizify.server.context import (  # noqa: E402
     resolve_ctx,
 )
 from custom_components.quizify.server.views import get_preset_store  # noqa: E402
+from tests.ctx_view import domain_view  # noqa: E402
 from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
@@ -76,7 +77,7 @@ async def test_unload_clears_the_context_and_stores(loaded) -> None:
     hass, entry = loaded
     app = hass.http.app
     ctx = resolve_ctx(app)
-    assert ctx is not None and ctx is hass.data[DOMAIN]["ctx"]
+    assert ctx is not None and ctx is domain_view(hass)["ctx"]
     await get_preset_store(app).list()
     assert "preset" in ctx.stores
 
