@@ -340,7 +340,7 @@ def test_the_reset_rule_reads_the_same_helper() -> None:
     source = (_WEBSOCKET_PY.parent / "host_identity.py").read_text("utf-8")
     body = source.split("def may(", 1)[1].split("\ndef ", 1)[0]
 
-    assert "return not handler._host_connected(game_state)" in body
+    assert "return not handler.host_connected(game_state)" in body
 
 
 def test_the_announcer_is_not_left_unused(handler) -> None:
