@@ -58,6 +58,7 @@ from custom_components.quizify.game.state import (  # noqa: E402
 )
 from custom_components.quizify.server import protocol  # noqa: E402
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
+from custom_components.quizify.server.host_identity import HostCapability  # noqa: E402
 from custom_components.quizify.server.serializers import (  # noqa: E402
     serialize_state_snapshot,
 )
@@ -408,8 +409,9 @@ async def test_it_is_refused_once_the_game_is_running(handler, game, phase) -> N
 
 
 def test_the_message_is_admin_gated() -> None:
-    handler_fn, admin_required = QuizifyWebSocketHandler._DISPATCH[MSG_SET_DIFFICULTY]
-    assert admin_required is True
+    handler_fn, capability = QuizifyWebSocketHandler._DISPATCH[MSG_SET_DIFFICULTY]
+    # #1346: the boolean admin flag became a HostCapability.
+    assert capability is HostCapability.HOST
     assert handler_fn is not None
 
 

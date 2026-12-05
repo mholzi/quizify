@@ -11,7 +11,8 @@ table, ``_after_start_game`` and the tests reach them by those names.
 What stays on the handler: the public wiring (``set_tts_announcer``,
 ``set_party_lights``, ``set_sound_effects``, ``set_event_emitter``) and the
 consumer references those set. The ``configure_tts`` / ``configure_house``
-admin gate (``_WS_ADMIN_ONLY``) stays in ``_handle_message``.
+admin gate (``HostCapability.ADMIN_TAB`` in ``_DISPATCH``, checked by
+``host_identity.may``, #1346) stays in ``_handle_message``.
 """
 
 from __future__ import annotations

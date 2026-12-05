@@ -9,18 +9,22 @@ Moved out of ``QuizifyWebSocketHandler`` (issue #1124) unchanged:
 - :func:`is_authorized_admin`: WS-level admin or the crowned player.
 - :func:`is_reset_authorized`: the ``reset_game`` escape hatch (#207).
 
+Since #1346 the last two are thin wrappers over :func:`host_identity.may`,
+the single "is this connection the host" rule.
+
 The handler keeps ``_grant_admin``, ``_handle_admin_connect``,
 ``_is_authorized_admin`` and ``_is_reset_authorized`` as one-line delegates,
 because ``handle``, ``_handle_message`` and the tests reach them by those
-names. The gates that *call* these checks (``_WS_ADMIN_ONLY``, the
-``admin_required`` dispatch flag, the ``admin_auth`` frame, the ``reset_game``
-branch) stay in ``websocket.py``, and so do the token store and its
+names. The gates that *call* these checks (the ``HostCapability`` of each
+dispatch entry, the ``admin_auth`` frame, the ``reset_game`` branch) stay in
+``websocket.py``, and so do the token store and its
 validation in ``connection.py``. ``_host_connected`` stays on the handler too:
 the host-presence snapshot and broadcast read it as well as the reset rule.
 
 Calls back into the handler go through its method names
-(``handler._is_authorized_admin``, ``handler._host_connected``), exactly as
-``self.`` did before, so a test that patches one of them still sees it used.
+(``handler._player_for_ws``, ``handler._host_connected``, read by
+``host_identity``), exactly as ``self.`` did before, so a test that patches
+one of them still sees it used.
 """
 
 from __future__ import annotations
@@ -28,6 +32,7 @@ from __future__ import annotations
 import logging
 from typing import TYPE_CHECKING
 
+from custom_components.quizify.server import host_identity
 from custom_components.quizify.server.serializers import (
     serialize_scoring_status,
     snapshot_house_entities,
@@ -153,9 +158,14 @@ def is_authorized_admin(
     is_admin: bool,
     game_state: QuizifyGameState,
 ) -> bool:
-    """Return True if the connection is authorized to perform admin actions."""
-    player = handler._player_for_ws(game_state, ws)
-    return is_admin or bool(player and player.is_admin)
+    """Return True if the connection is authorized to perform admin actions.
+
+    WS-level admin or the crowned player. Thin wrapper since #1346: the rule
+    lives in :func:`host_identity.may` (``HostCapability.HOST``).
+    """
+    return host_identity.may(
+        handler, ws, is_admin, game_state, host_identity.HostCapability.HOST
+    )
 
 
 def is_reset_authorized(
@@ -173,7 +183,14 @@ def is_reset_authorized(
     single-admin name race, where otherwise every admin-only action is
     silently rejected. Reset only ever returns the game to its initial
     state, so granting it in the admin-less case cannot escalate control.
+
+    Thin wrapper since #1346: the rule lives in :func:`host_identity.may`
+    (``HostCapability.HOST_OR_ORPHANED``).
     """
-    if handler._is_authorized_admin(ws, is_admin, game_state):
-        return True
-    return not handler._host_connected(game_state)
+    return host_identity.may(
+        handler,
+        ws,
+        is_admin,
+        game_state,
+        host_identity.HostCapability.HOST_OR_ORPHANED,
+    )

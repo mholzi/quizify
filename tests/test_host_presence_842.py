@@ -334,10 +334,11 @@ def test_every_snapshot_the_handler_sends_goes_through_the_wrapper() -> None:
 def test_the_reset_rule_reads_the_same_helper() -> None:
     """If these two ever compute the answer separately they will drift, and the
     drift is invisible until a guest taps a button that does nothing."""
-    # The reset rule moved to ``server/admin_auth.py`` (#1124); ``self`` is
-    # now ``handler`` there.
-    source = (_WEBSOCKET_PY.parent / "admin_auth.py").read_text("utf-8")
-    body = source.split("def is_reset_authorized(", 1)[1].split("\ndef ", 1)[0]
+    # The reset rule moved to ``server/admin_auth.py`` (#1124) and from there
+    # into the single host rule ``host_identity.may`` (#1346); ``self`` is
+    # ``handler`` there.
+    source = (_WEBSOCKET_PY.parent / "host_identity.py").read_text("utf-8")
+    body = source.split("def may(", 1)[1].split("\ndef ", 1)[0]
 
     assert "return not handler._host_connected(game_state)" in body
 

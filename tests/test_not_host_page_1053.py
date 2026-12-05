@@ -356,8 +356,8 @@ def _run_page(steps: list[dict]) -> list[dict]:
 #: Everything a host page can send that the server treats as a command: the
 #: admin-gated half of the dispatch table plus the two that live outside it.
 GAME_COMMANDS = sorted(
-    {name for name, (_h, admin_only) in QuizifyWebSocketHandler._DISPATCH.items()
-     if admin_only}
+    {name for name, (_h, cap) in QuizifyWebSocketHandler._DISPATCH.items()
+     if cap.needs_host}
     | {ws_mod.MSG_RESET_GAME, ws_mod.MSG_START_GAME, "join"}
 )
 

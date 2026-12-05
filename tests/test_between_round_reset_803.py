@@ -466,10 +466,15 @@ def test_the_server_would_have_accepted_the_reset_all_along() -> None:
     the phone stops guessing at it; ``not _host_connected(...)`` is the same
     sentence, which is the point of naming it once.
     """
-    # The reset rule moved to ``server/admin_auth.py`` (#1124); ``self`` is
-    # now ``handler`` there.
-    decision = (_CC / "server" / "admin_auth.py").read_text("utf-8")
-    decision = decision.split("def is_reset_authorized(", 1)[1]
+    # The reset rule moved to ``server/admin_auth.py`` (#1124) and from there
+    # into the single host rule ``host_identity.may`` (#1346); ``self`` is
+    # ``handler`` there.
+    wrapper = (_CC / "server" / "admin_auth.py").read_text("utf-8")
+    wrapper = wrapper.split("def is_reset_authorized(", 1)[1]
+    wrapper = wrapper.split("\ndef ", 1)[0]
+    assert "HostCapability.HOST_OR_ORPHANED" in wrapper
+    decision = (_CC / "server" / "host_identity.py").read_text("utf-8")
+    decision = decision.split("def may(", 1)[1]
     decision = decision.split("\ndef ", 1)[0]
     assert "return not handler._host_connected(game_state)" in decision
 
