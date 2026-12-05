@@ -15,6 +15,7 @@ import logging
 import os
 import re
 import time
+from collections.abc import Callable
 from functools import lru_cache
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -22,7 +23,7 @@ from typing import TYPE_CHECKING
 from aiohttp import web
 
 from ..game.seasons import is_in_season, parse_season, pick_active_season
-from .context import APP_CTX_KEY
+from .context import require_ctx
 from .flag_store import FlagStore
 from .origin import check_unauthenticated_post
 from .pack_news import PackNewsStore
@@ -155,8 +156,23 @@ async def refresh_live_version(runtime: Runtime) -> None:
 
 
 def _get_ctx(request: web.Request) -> AppContext:
-    """Pull the AppContext stashed on the aiohttp application."""
-    return request.app[APP_CTX_KEY]
+    """The live AppContext, or a 503 while Quizify is not loaded (#1342)."""
+    return require_ctx(request.app)
+
+
+def _cached_store[T](ctx: AppContext, key: str, factory: Callable[[], T]) -> T:
+    """One store per (context, key), created on first use.
+
+    The stores serialise read-modify-write behind an ``asyncio.Lock``, so a
+    fresh instance per request would lock nothing. Held on the AppContext, not
+    the frozen aiohttp app, so they follow the entry's lifetime (#1342).
+    """
+    stores = getattr(ctx, "stores", None)
+    if stores is None:  # stub contexts that predate the field
+        stores = ctx.stores = {}
+    if key not in stores:
+        stores[key] = factory()
+    return stores[key]
 
 
 def _is_admin_authenticated(request: web.Request) -> bool:
@@ -955,42 +971,27 @@ async def analytics_data_view(request: web.Request) -> web.Response:
     return web.json_response(ctx.analytics.compute_metrics(period))
 
 
-_PRESET_STORE_KEY = "quizify_preset_store"
-_PACK_NEWS_STORE_KEY = "quizify_pack_news_store"
+_PRESET_STORE_KEY = "preset"
+_PACK_NEWS_STORE_KEY = "pack_news"
 
 
 def _pack_news_store(request: web.Request) -> PackNewsStore:
-    """Return the per-app pack-news store, creating it once.
-
-    Cached on the application for the same reason as the preset store: the
-    store serialises its read-modify-write behind an ``asyncio.Lock``, and a
-    fresh instance per request would lock nothing.
-    """
-    store = request.app.get(_PACK_NEWS_STORE_KEY)
-    if store is None:
-        store = PackNewsStore(_get_ctx(request).runtime)
-        request.app[_PACK_NEWS_STORE_KEY] = store
-    return store
+    """Return the pack-news store of the live context, creating it once."""
+    ctx = _get_ctx(request)
+    return _cached_store(ctx, _PACK_NEWS_STORE_KEY, lambda: PackNewsStore(ctx.runtime))
 
 
 def get_preset_store(app: web.Application) -> PresetStore:
-    """Return the per-app preset store, creating it once.
-
-    Cached on the aiohttp application rather than rebuilt per request: the
-    store owns an ``asyncio.Lock`` that serialises read-modify-write, and a
-    fresh instance per request would lock nothing. Stashing it here (instead
-    of on ``AppContext``) keeps the HA and standalone entry points untouched.
+    """Return the preset store of the live context, creating it once.
 
     Takes the application rather than a request so the ``quizify.start_game``
     service can reach the SAME instance (#744) — a preset started by voice and a
     preset saved in the admin UI have to be the same list, and a second store
-    with its own lock would not serialise against the first.
+    with its own lock would not serialise against the first. Raises a 503
+    ``HTTPServiceUnavailable`` when Quizify is not loaded.
     """
-    store = app.get(_PRESET_STORE_KEY)
-    if store is None:
-        store = PresetStore(app[APP_CTX_KEY].runtime)
-        app[_PRESET_STORE_KEY] = store
-    return store
+    ctx = require_ctx(app)
+    return _cached_store(ctx, _PRESET_STORE_KEY, lambda: PresetStore(ctx.runtime))
 
 
 def _preset_store(request: web.Request) -> PresetStore:
@@ -1184,21 +1185,18 @@ async def pack_news_dismiss_view(request: web.Request) -> web.Response:
 # stays here is the HTTP shape: the rate limit, the request parsing and the
 # admin gate on the read.
 
-_FLAG_STORE_KEY = "quizify_flag_store"
+_FLAG_STORE_KEY = "flag"
 
 
 def _flag_store(request: web.Request) -> FlagStore:
-    """Return the per-app flag log, creating it once.
+    """Return the flag log of the live context, creating it once.
 
-    Cached on the application like the preset and pack-news stores so the two
-    views share one object. The bounds on the stored fields (#357) and the
-    size cap now live in :mod:`server.flag_store`, not here.
+    Shared by the two flag views like the preset and pack-news stores. The
+    bounds on the stored fields (#357) and the size cap live in
+    :mod:`server.flag_store`, not here.
     """
-    store = request.app.get(_FLAG_STORE_KEY)
-    if store is None:
-        store = FlagStore(_get_ctx(request).runtime)
-        request.app[_FLAG_STORE_KEY] = store
-    return store
+    ctx = _get_ctx(request)
+    return _cached_store(ctx, _FLAG_STORE_KEY, lambda: FlagStore(ctx.runtime))
 
 
 # Per-IP rate limit on the unauthenticated flag POST (#357). Mirrors the

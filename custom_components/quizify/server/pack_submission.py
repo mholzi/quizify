@@ -71,7 +71,7 @@ from ..const import (
     SUBMIT_STATUS_PENDING,
 )
 from ..storage import write_json
-from .context import APP_CTX_KEY
+from .context import APP_CTX_KEY, require_ctx  # noqa: F401  (APP_CTX_KEY re-exported)
 from .origin import check_unauthenticated_post
 from .rate_limit import SlidingWindowLimiter
 
@@ -508,7 +508,7 @@ class PackSubmissionStore:
 
 
 def _get_ctx(request: web.Request) -> AppContext:
-    return request.app[APP_CTX_KEY]
+    return require_ctx(request.app)
 
 
 def _check_gates(request: web.Request, ctx: AppContext) -> web.Response | None:

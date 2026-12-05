@@ -104,6 +104,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     from .server.context import (  # noqa: PLC0415
         APP_CTX_KEY,
         AppContext,
+        CtxHolder,
         read_manifest_version,
     )
     from .server.pack_submission import resolve_submit_target  # noqa: PLC0415
@@ -219,10 +220,6 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         "ctx": ctx,
     }
 
-    # Stash the AppContext on HA's underlying aiohttp app so the plain
-    # request handlers in server.views can read it via request.app.
-    hass.http.app[APP_CTX_KEY] = ctx
-
     # Routes are registered ONCE per HA process, not once per setup (#606).
     #
     # aiohttp normally freezes its router at startup and a second add_get()
@@ -240,6 +237,10 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # request (refreshed just above), which is exactly what made the failure
     # look like a game bug rather than a routing bug.
     if not hass.data.get(ROUTES_REGISTERED_KEY):
+        # The ONLY write to the aiohttp app (#1342): one holder, next to the
+        # routes. Every later setup/unload swaps ``holder.ctx`` and never
+        # touches the (by then frozen) app again.
+        hass.http.app[APP_CTX_KEY] = CtxHolder()
         register_routes(hass.http.app.router)
         hass.http.app.router.add_get(WS_PATH, _ws_dispatch(hass))
         await hass.http.async_register_static_paths(
@@ -251,6 +252,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         _LOGGER.debug(
             "Quizify routes already registered; reusing them with the new handler"
         )
+    # Point the views at this setup's context (a plain attribute swap).
+    hass.http.app[APP_CTX_KEY].ctx = ctx
 
     # Keep the live manifest version (the asset cache-buster source) fresh OFF
     # the event loop (#343). The launcher/HTML serve path reads a pure
@@ -392,6 +395,8 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Unload a config entry."""
     from homeassistant.components.frontend import async_remove_panel  # noqa: PLC0415
 
+    from .server.context import APP_CTX_KEY  # noqa: PLC0415
+
     _LOGGER.debug("Unloading Quizify integration")
 
     # Unload sensor/binary_sensor platforms first so their callbacks
@@ -399,6 +404,15 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
 
     domain_data = hass.data.get(DOMAIN)
+
+    # Stop the plain HTTP views serving this context before anything below
+    # tears it down (#1342): the routes outlive the entry (#606), so without
+    # this /quizify/admin and the flag POST kept answering against the dead
+    # context. Only clear it if it is still ours.
+    holder = hass.http.app.get(APP_CTX_KEY)
+    if holder is not None and domain_data and holder.ctx is domain_data.get("ctx"):
+        holder.ctx = None
+
     if domain_data:
         # Write out the per-question stats before anything is torn down
         # (#588). A reload or an integration update goes through here, and

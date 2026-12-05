@@ -8,9 +8,12 @@ from __future__ import annotations
 
 import json
 import logging
+from collections.abc import Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
+
+from aiohttp import web
 
 if TYPE_CHECKING:
     from ..analytics import QuizifyAnalytics
@@ -23,8 +26,47 @@ if TYPE_CHECKING:
 
 _LOGGER = logging.getLogger(__name__)
 
-# aiohttp app key for stashing the AppContext on `web.Application`.
-APP_CTX_KEY = "quizify_app_ctx"
+
+
+class CtxHolder:
+    """The one mutable cell the aiohttp app carries for Quizify (#1342).
+
+    Home Assistant freezes its ``web.Application`` once the HTTP runner starts,
+    and aiohttp warns on (and in 4.x rejects) every later write to it. So the
+    app gets this holder exactly once, together with the routes, and a setup or
+    unload only swaps ``holder.ctx``: ``None`` while the entry is not loaded, so
+    the views answer 503 instead of serving a dead context.
+    """
+
+    __slots__ = ("ctx",)
+
+    def __init__(self, ctx: AppContext | None = None) -> None:
+        self.ctx = ctx
+
+
+# aiohttp app key under which the :class:`CtxHolder` (HA) or, on the standalone
+# dev server, the bare AppContext is stashed on `web.Application`.
+APP_CTX_KEY: web.AppKey[Any] = web.AppKey("quizify_app_ctx", object)
+
+
+def resolve_ctx(app: Mapping[Any, Any]) -> AppContext | None:
+    """The live AppContext on ``app``, or ``None`` when Quizify is not loaded.
+
+    Unwraps the HA :class:`CtxHolder`; a bare AppContext (standalone dev server,
+    test stubs) is returned as is.
+    """
+    value = app.get(APP_CTX_KEY)
+    if isinstance(value, CtxHolder):
+        return value.ctx
+    return value
+
+
+def require_ctx(app: Mapping[Any, Any]) -> AppContext:
+    """Like :func:`resolve_ctx` but raise a 503 when nothing is loaded."""
+    ctx = resolve_ctx(app)
+    if ctx is None:
+        raise web.HTTPServiceUnavailable(text="Quizify is not set up")
+    return ctx
 
 # Fallback if manifest.json can't be parsed (truly bad install). We never
 # silently serve a fake matching version — "unknown" makes the drift loud.
@@ -98,3 +140,9 @@ class AppContext:
     # ``hass.data[DOMAIN]``, which this class exists to replace; the unload path
     # detaches them from here.
     house: HouseConsumers | None = None
+    # Lazily created per-context stores (presets, pack news, question flags),
+    # keyed by name. They live and die with this context so an unload/reload
+    # starts them fresh instead of keeping them for the life of the HA process
+    # (#1342); the views and the ``start_game`` service share one instance (and
+    # so one lock) per key.
+    stores: dict[str, Any] = field(default_factory=dict)
