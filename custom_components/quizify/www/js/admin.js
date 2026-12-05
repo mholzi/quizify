@@ -1387,6 +1387,27 @@
         setTimeout(function () { input.focus(); }, 0);
     }
 
+    // #1332: server error code -> i18n key. The server's English text is never
+    // shown; a code missing from this table (a newer server, a validation added
+    // later) falls back to the generic key. Add new codes here and in the
+    // setup.preset.* bundles.
+    var _PRESET_ERROR_KEYS = {
+        invalid_json: 'setup.preset.errGeneric',
+        invalid: 'setup.preset.errGeneric',
+        invalid_number: 'setup.preset.errGeneric',
+        name_required: 'setup.preset.errNameRequired',
+        name_too_long: 'setup.preset.errNameTooLong',
+        limit_reached: 'setup.preset.errLimitReached',
+        unknown_id: 'setup.preset.errUnknown',
+        id_required: 'setup.preset.errUnknown'
+    };
+
+    function _presetErrorText(code) {
+        var key = (code && Object.prototype.hasOwnProperty.call(_PRESET_ERROR_KEYS, code))
+            ? _PRESET_ERROR_KEYS[code] : 'setup.preset.errGeneric';
+        return _t(key);
+    }
+
     function _postPreset(name, errorEl, modalId) {
         _presetFetch({
             method: 'POST',
@@ -1411,11 +1432,17 @@
         })
             .then(function (r) {
                 return r.json().then(function (body) {
-                    // The server's message is written for a person ("at most
-                    // 20 presets can be saved"), so show it rather than a
-                    // generic failure the host has to guess about.
-                    if (!r.ok) throw new Error(body.error || 'save failed');
+                    if (!r.ok) {
+                        var failure = new Error('save failed');
+                        failure.presetCode = body && body.code;
+                        throw failure;
+                    }
                     return body;
+                }, function () {
+                    // A non-JSON reply (proxy error page) is a failed save too.
+                    var failure = new Error('save failed');
+                    if (r.ok) return {};
+                    throw failure;
                 });
             })
             .then(function (body) {
@@ -1425,12 +1452,15 @@
             .then(_loadCustomPresets)
             .catch(function (err) {
                 // Stay open, show why, keep the name. Falls back to the toast
-                // when the modal is not the surface in play.
+                // when the modal is not the surface in play. #1332: always a
+                // localized sentence - never the server's English text or the
+                // browser's own "Failed to fetch".
+                var text = _presetErrorText(err && err.presetCode);
                 if (errorEl) {
-                    errorEl.textContent = err.message;
+                    errorEl.textContent = text;
                     errorEl.classList.remove('hidden');
                 } else {
-                    showErrorToast(err.message);
+                    showErrorToast(text);
                 }
             });
     }

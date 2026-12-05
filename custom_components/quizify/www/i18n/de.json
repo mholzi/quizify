@@ -340,7 +340,12 @@
       "classicMeta": "10 Fragen · Mittel · 30 s",
       "marathonMeta": "20 Fragen · Schwer · 45 s",
       "kidsMeta": "5 Fragen · Einfach · 180 s",
-      "customMeta": "Kategorie, Schwierigkeit und Fragen selbst wählen"
+      "customMeta": "Kategorie, Schwierigkeit und Fragen selbst wählen",
+      "errGeneric": "Die Vorlage konnte nicht gespeichert werden - versuch es nochmal.",
+      "errNameRequired": "Gib der Vorlage einen Namen.",
+      "errNameTooLong": "Der Name ist zu lang - höchstens 40 Zeichen.",
+      "errLimitReached": "Es lassen sich höchstens 20 Vorlagen speichern. Lösche zuerst eines.",
+      "errUnknown": "Diese Vorlage gibt es nicht mehr. Lade die Seite neu."
     },
     "eigene": {
       "q1": "Welche Themen?",

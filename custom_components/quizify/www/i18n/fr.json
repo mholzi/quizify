@@ -340,7 +340,12 @@
       "classicMeta": "10 questions · Moyen · 30 s",
       "marathonMeta": "20 questions · Difficile · 45 s",
       "kidsMeta": "5 questions · Facile · 180 s",
-      "customMeta": "Choisis toi-même les thèmes, la difficulté et les questions"
+      "customMeta": "Choisis toi-même les thèmes, la difficulté et les questions",
+      "errGeneric": "Impossible d'enregistrer le préréglage - réessaie.",
+      "errNameRequired": "Donne un nom au préréglage.",
+      "errNameTooLong": "Ce nom est trop long - 40 caractères maximum.",
+      "errLimitReached": "Tu peux enregistrer 20 préréglages au maximum. Supprime-en un d'abord.",
+      "errUnknown": "Ce préréglage n'existe plus. Recharge la page."
     },
     "eigene": {
       "q1": "Quels thèmes ?",

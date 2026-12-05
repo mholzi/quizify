@@ -340,7 +340,12 @@
       "classicMeta": "10 questions · Medium · 30 s",
       "marathonMeta": "20 questions · Hard · 45 s",
       "kidsMeta": "5 questions · Easy · 180 s",
-      "customMeta": "Choose topics, difficulty and questions yourself"
+      "customMeta": "Choose topics, difficulty and questions yourself",
+      "errGeneric": "Couldn't save the preset - try again.",
+      "errNameRequired": "Give the preset a name.",
+      "errNameTooLong": "That name is too long - use at most 40 characters.",
+      "errLimitReached": "You can save at most 20 presets. Delete one first.",
+      "errUnknown": "That preset no longer exists. Reload the page."
     },
     "eigene": {
       "q1": "Which topics?",

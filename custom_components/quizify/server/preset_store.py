@@ -47,7 +47,15 @@ SCHEMA_VERSION = 1
 
 
 class PresetValidationError(ValueError):
-    """A preset was rejected — the message is safe to return to the caller."""
+    """A preset was rejected — the message is safe to return to the caller.
+
+    ``code`` is the stable machine-readable form (#1332): the admin UI maps it
+    to a localized sentence, so the English ``str(err)`` never has to be shown.
+    """
+
+    def __init__(self, message: str, code: str = "invalid") -> None:
+        super().__init__(message)
+        self.code = code
 
 
 class PresetStore:
@@ -98,11 +106,11 @@ class PresetStore:
                         presets[index] = record
                         break
                 else:
-                    raise PresetValidationError("unknown preset id")
+                    raise PresetValidationError("unknown preset id", "unknown_id")
             else:
                 if len(presets) >= MAX_PRESETS:
                     raise PresetValidationError(
-                        f"at most {MAX_PRESETS} presets can be saved"
+                        f"at most {MAX_PRESETS} presets can be saved", "limit_reached"
                     )
                 presets.append(record)
             await self._write(presets)
@@ -122,14 +130,14 @@ class PresetStore:
 def _validate(payload: dict[str, Any]) -> dict[str, Any]:
     """Normalise an incoming preset, raising on anything unusable."""
     if not isinstance(payload, dict):
-        raise PresetValidationError("preset must be an object")
+        raise PresetValidationError("preset must be an object", "invalid")
 
     name = str(payload.get("name", "")).strip()
     if not name:
-        raise PresetValidationError("name is required")
+        raise PresetValidationError("name is required", "name_required")
     if len(name) > MAX_NAME_LENGTH:
         raise PresetValidationError(
-            f"name must be at most {MAX_NAME_LENGTH} characters"
+            f"name must be at most {MAX_NAME_LENGTH} characters", "name_too_long"
         )
 
     record: dict[str, Any] = {
@@ -145,7 +153,9 @@ def _validate(payload: dict[str, Any]) -> dict[str, Any]:
         try:
             record[field] = int(value)
         except (TypeError, ValueError):
-            raise PresetValidationError(f"{field} must be a number") from None
+            raise PresetValidationError(
+                f"{field} must be a number", "invalid_number"
+            ) from None
 
     for field in _STR_FIELDS:
         value = payload.get(field)
