@@ -11,10 +11,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "custom_components/quizify"
 
-# Only ever lower these. (state.py was 3026 before the PowerUpController split.)
+# Only ever lower these. (state.py was 3026 before the PowerUpController
+# split, 2831 before the out-of-scoring and round-close splits.)
 MAX_LINES = {
     "server/websocket.py": 1933,
-    "game/state.py": 2831,
+    "game/state.py": 2526,
     "www/js/admin.js": 5736,
 }
 
