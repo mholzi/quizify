@@ -613,7 +613,12 @@
     "SUBMIT_DISABLED": "L’envoi de packs est désactivé sur ce Home Assistant.",
     "ADMIN_REQUIRED": "Cette fenêtre n’est pas celle de l’animateur, la commande a donc été refusée. Rouvre la page de l’animateur depuis Home Assistant.",
     "ALREADY_JOINED": "Tu es déjà dans cette partie sur cet appareil. Retourne dans l’onglet depuis lequel tu as rejoint.",
-    "JOIN_RATE_LIMITED": "Trop de tentatives. Attends environ une minute, puis réessaie."
+    "JOIN_RATE_LIMITED": "Trop de tentatives. Attends environ une minute, puis réessaie.",
+    "HOST_KICK_LOBBY_ONLY": "On ne peut retirer des joueurs que dans le salon d’attente. Termine d’abord la partie en cours.",
+    "HOST_KICK_ADMIN": "L’animateur ne peut pas être retiré de la partie.",
+    "HOST_PLAYER_NOT_FOUND": "Ce joueur n’est plus dans la partie. La liste n’est pas à jour.",
+    "HOST_SCORING_LOCKED": "Le décompte de cette ligne ne peut pas changer pour l’instant. La liste se met à jour dans un instant.",
+    "HOST_CANNOT_ADVANCE": "Impossible de continuer d’ici pour l’instant. Attends que la question en cours soit révélée."
   },
   "notHost": {
     "title": "Cet appareil\nn’est pas l’animateur.",

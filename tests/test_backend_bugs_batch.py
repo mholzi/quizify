@@ -26,7 +26,7 @@ sys.path.insert(0, str(_REPO_ROOT))
 
 from custom_components.quizify.const import (  # noqa: E402
     ERR_GAME_ALREADY_STARTED,
-    ERR_INVALID_ACTION,
+    ERR_HOST_CANNOT_ADVANCE,
     ERR_NO_QUESTIONS_REMAINING,
 )
 from custom_components.quizify.game.state import (  # noqa: E402
@@ -102,7 +102,7 @@ class TestNextQuestionLobbyGate:
 
         handler._conn.send_error.assert_awaited()
         code = handler._conn.send_error.await_args.args[1]
-        assert code == ERR_INVALID_ACTION
+        assert code == ERR_HOST_CANNOT_ADVANCE
         # No round started, still a clean lobby.
         assert game.phase == GamePhase.LOBBY
         assert game.round == 0

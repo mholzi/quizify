@@ -27,6 +27,11 @@ from typing import TYPE_CHECKING, Any
 from custom_components.quizify.const import (
     DIFFICULTY_DEFAULT,
     ERR_GAME_ALREADY_STARTED,
+    ERR_HOST_CANNOT_ADVANCE,
+    ERR_HOST_KICK_ADMIN,
+    ERR_HOST_KICK_LOBBY_ONLY,
+    ERR_HOST_PLAYER_NOT_FOUND,
+    ERR_HOST_SCORING_LOCKED,
     ERR_INVALID_ACTION,
     ERR_NO_QUESTIONS_REMAINING,
     coerce_auto_advance,
@@ -325,6 +330,9 @@ async def handle_next_question(
     """Handle admin next_question command."""
     err = await handler._advance_round(game_state)
     if err is not None:
+        # Host-facing refusal (#1333): own code, not the guest-worded one.
+        if err == ERR_INVALID_ACTION:
+            err = ERR_HOST_CANNOT_ADVANCE
         await handler._conn.send_error(ws, err, "Cannot advance now")
 
 
@@ -664,7 +672,7 @@ async def handle_kick_player(
     """
     if game_state.phase != GamePhase.LOBBY:
         await handler._conn.send_error(
-            ws, ERR_INVALID_ACTION, "Players can only be kicked from the lobby"
+            ws, ERR_HOST_KICK_LOBBY_ONLY, "Players can only be kicked from the lobby"
         )
         return
 
@@ -675,11 +683,13 @@ async def handle_kick_player(
 
     target = game_state.get_player(target_name)
     if not target:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Player not found")
+        await handler._conn.send_error(
+            ws, ERR_HOST_PLAYER_NOT_FOUND, "Player not found"
+        )
         return
 
     if target.is_admin:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Cannot kick the admin")
+        await handler._conn.send_error(ws, ERR_HOST_KICK_ADMIN, "Cannot kick the admin")
         return
 
     # Tell the target first, then close. The message is what puts the
@@ -736,7 +746,7 @@ async def handle_set_scoring(
     )
     if not done:
         await handler._conn.send_error(
-            ws, ERR_INVALID_ACTION, "That row cannot change its scoring now"
+            ws, ERR_HOST_SCORING_LOCKED, "That row cannot change its scoring now"
         )
     await send_scoring_status(handler, game_state)
 

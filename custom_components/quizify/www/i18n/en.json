@@ -613,7 +613,12 @@
     "SUBMIT_DISABLED": "Sending packs is switched off on this Home Assistant.",
     "ADMIN_REQUIRED": "This window isn't the host, so the command was refused. Open the host page again from Home Assistant.",
     "ALREADY_JOINED": "You're already in this game on this device. Go back to the tab you joined from.",
-    "JOIN_RATE_LIMITED": "Too many join attempts. Wait about a minute, then try again."
+    "JOIN_RATE_LIMITED": "Too many join attempts. Wait about a minute, then try again.",
+    "HOST_KICK_LOBBY_ONLY": "Players can only be removed in the lobby. Once the game has started, end it first.",
+    "HOST_KICK_ADMIN": "The host can't be removed from the game.",
+    "HOST_PLAYER_NOT_FOUND": "That player is no longer in the game. The list is out of date.",
+    "HOST_SCORING_LOCKED": "That row's scoring can't be changed right now. The list updates in a moment.",
+    "HOST_CANNOT_ADVANCE": "You can't move on from here right now. Wait until the current question is revealed."
   },
   "notHost": {
     "title": "This device\nisn't the host.",

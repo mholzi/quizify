@@ -17,7 +17,7 @@ from unittest.mock import AsyncMock, MagicMock
 
 import pytest
 
-from custom_components.quizify.const import ERR_INVALID_ACTION
+from custom_components.quizify.const import ERR_HOST_SCORING_LOCKED, ERR_INVALID_ACTION
 from custom_components.quizify.game.state import GamePhase, QuizifyGameState
 from custom_components.quizify.server.connection import ConnectionManager
 from custom_components.quizify.server.serializers import (
@@ -414,7 +414,7 @@ async def test_a_refused_tap_says_so_and_sends_the_current_status(
         host_page, {"entrant_id": "Anna", "out": True}, game
     )
 
-    errors = [f for f in host_page.frames if f.get("code") == ERR_INVALID_ACTION]
+    errors = [f for f in host_page.frames if f.get("code") == ERR_HOST_SCORING_LOCKED]
     assert errors, host_page.frames
     assert host_page.of_type("scoring_status")[-1]["out"] == []
 
