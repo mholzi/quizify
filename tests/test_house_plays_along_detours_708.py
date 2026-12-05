@@ -335,7 +335,7 @@ class TestTheBettingWindow:
         handler.set_event_emitter(emitter)  # type: ignore[arg-type]
 
         out = _SilentWagerOut()
-        driver = WagerWindowDriver(out, duration=30.0, milestones=handler)
+        driver = WagerWindowDriver(out, duration=30.0, milestones=handler.house_beats)
         task = asyncio.ensure_future(driver.run(game))
         await asyncio.sleep(0.02)
         task.cancel()
@@ -362,7 +362,7 @@ class TestTheBettingWindow:
         )
 
         driver = WagerWindowDriver(
-            _SilentWagerOut(), duration=17.5, milestones=handler
+            _SilentWagerOut(), duration=17.5, milestones=handler.house_beats
         )
         task = asyncio.ensure_future(driver.run(game))
         await asyncio.sleep(0.02)
@@ -401,7 +401,7 @@ class TestTheBettingWindow:
         handler._start_wager_window(game)
         handler._cancel_wager_window()
 
-        assert seen["milestones"] is handler
+        assert seen["milestones"] is handler.house_beats
 
 
 # ---------------------------------------------------------------------------
@@ -474,7 +474,7 @@ class TestTheLightningRound:
 
         assert game.start_lightning_round() is True
         driver = LightningDriver(
-            handler._lightning_out, milestones=handler, splash_hold=30.0
+            handler._lightning_out, milestones=handler.house_beats, splash_hold=30.0
         )
         task = asyncio.ensure_future(
             driver.run(game, auto_dismiss_splash=True)
@@ -606,7 +606,7 @@ class TestTheHouseStaysOffUntilItIsTurnedOn:
 
         await _run_one_auction(handler, game)
         driver = WagerWindowDriver(
-            _SilentWagerOut(), duration=30.0, milestones=handler
+            _SilentWagerOut(), duration=30.0, milestones=handler.house_beats
         )
         task = asyncio.ensure_future(driver.run(game))
         await asyncio.sleep(0.02)
@@ -631,8 +631,8 @@ class TestTheHouseStaysOffUntilItIsTurnedOn:
         handler.set_tts_announcer(announcer)
 
         await _run_one_auction(handler, game)
-        handler.wager_open(game, 20.0)
-        handler.lightning_started(game, None)
+        handler.house_beats.wager_open(game, 20.0)
+        handler.house_beats.lightning_started(game, None)
 
         assert spoken == [], (
             "the quizmaster narrated a detour on an install with narration off"
@@ -659,9 +659,9 @@ class TestTheHouseStaysOffUntilItIsTurnedOn:
         announcer._speak = lambda message: spoken.append(message)  # type: ignore[method-assign]
         handler.set_tts_announcer(announcer)
 
-        handler.hot_seat_started(_FakeSeat())
-        handler.wager_open(game, 20.0)
-        handler.lightning_started(game, None)
+        handler.house_beats.hot_seat_started(_FakeSeat())
+        handler.house_beats.wager_open(game, 20.0)
+        handler.house_beats.lightning_started(game, None)
 
         assert spoken == [
             "The chair goes to Anna for 10 points.",
@@ -721,7 +721,7 @@ async def test_a_broken_narrator_does_not_strand_the_betting_window(
     handler.set_tts_announcer(_Exploding())  # type: ignore[arg-type]
 
     out = _SilentWagerOut()
-    driver = WagerWindowDriver(out, duration=0.02, milestones=handler)
+    driver = WagerWindowDriver(out, duration=0.02, milestones=handler.house_beats)
     await driver.run(game)
 
     assert out.closed == 1, "the window never closed — #708"

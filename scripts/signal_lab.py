@@ -137,15 +137,15 @@ def _fire_moment(app: web.Application, moment: str) -> None:
     handler = lab.handler
     game = lab.game
     if moment == "question":
-        handler.question_shown(_summary(game, 0).question, 3, 10, ["Europäischer Aal", "Wels"])
+        handler.house_beats.question_shown(_summary(game, 0).question, 3, 10, ["Europäischer Aal", "Wels"])
     elif moment == "countdown":
-        handler.time_running_out(9.5)
-        handler.time_running_out(4.5)
+        handler.house_beats.time_running_out(9.5)
+        handler.house_beats.time_running_out(4.5)
     elif moment.startswith("reveal"):
         streak = int(moment.split(":", 1)[1]) if ":" in moment else 0
         if streak:
-            handler._streak_milestone("Lena", streak, 25, getattr(game, "round", None))
-        handler.reveal(game, _summary(game, streak))
+            handler.house_beats.streak_milestone("Lena", streak, 25, getattr(game, "round", None))
+        handler.house_beats.reveal(game, _summary(game, streak))
     elif moment == "winner":
         from custom_components.quizify.game_events import EVENT_WINNER_DECIDED
 

@@ -142,8 +142,8 @@ async def handle_submit_answer(
         # reads ``milestone_streak`` from the stored answer_result.
         if result.milestone_bonus:
             # ONE milestone from the dispatch point (#789); the queue and the
-            # fan-out at the reveal live in _streak_milestone / reveal().
-            handler._streak_milestone(
+            # fan-out at the reveal live in HouseBeats.streak_milestone / reveal().
+            handler.house_beats.streak_milestone(
                 player.name,
                 result.milestone_streak,
                 result.milestone_bonus,
