@@ -129,7 +129,7 @@ def test_the_house_config_writes_volume_and_ceiling() -> None:
     settings = HouseSettings()
     lights = SimpleNamespace(_settings=settings, configure=lambda **kw: None)
     handler = SimpleNamespace(
-        _party_lights=lights, _sound_effects=None, _event_emitter=None
+        party_lights=lights, sound_effects=None, event_emitter=None
     )
     apply_house_config(handler, {"enabled": True, "volume": 30, "light_max_brightness": 60})
     assert (settings.volume_pct, settings.max_brightness_pct) == (30, 60)

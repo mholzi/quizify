@@ -164,7 +164,7 @@ def test_it_rides_the_same_recorded_event_as_the_standing() -> None:
     source = (_CC / "server" / "game_broadcasts.py").read_text("utf-8")
     followups = source.split("async def dispatch_analytics_followups", 1)[1][:600]
 
-    assert "handler._dispatch_evening_tally()" in followups
+    assert "handler.dispatch_evening_tally()" in followups
 
 
 def test_the_tally_goes_to_the_tv_not_to_every_phone() -> None:

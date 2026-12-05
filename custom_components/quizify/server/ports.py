@@ -17,17 +17,25 @@ from __future__ import annotations
 from typing import TYPE_CHECKING, Any, Protocol
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
+    import asyncio
+
     from aiohttp import web
 
+    from custom_components.quizify.analytics import PlayerStanding
     from custom_components.quizify.game.state import QuizifyGameState
+    from custom_components.quizify.game_events import QuizifyEventEmitter
+    from custom_components.quizify.lights import QuizifyPartyLights
     from custom_components.quizify.server.broadcasters import (
         HotSeatBroadcaster,
         LightningBroadcaster,
+        RoundBroadcaster,
     )
     from custom_components.quizify.server.connection import ConnectionManager
     from custom_components.quizify.server.round_message_builder import (
         RoundMessageBuilder,
     )
+    from custom_components.quizify.sound_effects import QuizifySoundEffects
+    from custom_components.quizify.tts import QuizifyTTSAnnouncer
 
 
 class ConnectionPort(Protocol):
@@ -83,3 +91,77 @@ class AdminAuthPort(HostRolePort, Protocol):
     def snapshot(self, game_state: QuizifyGameState) -> dict: ...
 
     def cancel_admin_pause(self) -> None: ...
+
+
+class SettingsPort(ConnectionPort, Protocol):
+    """What ``settings_handlers`` needs (TTS, house consumers, state push)."""
+
+    @property
+    def tts_announcer(self) -> QuizifyTTSAnnouncer | None: ...
+
+    @property
+    def party_lights(self) -> QuizifyPartyLights | None: ...
+
+    @property
+    def sound_effects(self) -> QuizifySoundEffects | None: ...
+
+    @property
+    def event_emitter(self) -> QuizifyEventEmitter | None: ...
+
+    def apply_tts_config(self, tts: dict[str, Any]) -> None: ...
+
+    def apply_house_config(self, house: dict[str, Any]) -> None: ...
+
+    async def broadcast_state_projected(
+        self,
+        game_state: QuizifyGameState,
+        *,
+        extra: dict[str, Any] | None = None,
+    ) -> None: ...
+
+
+class AnswerPort(PlayerLookupPort, Protocol):
+    """What ``answer_handlers`` needs (answers, reactions, power-ups)."""
+
+    house_beats: Any
+    REACTION_BONUS_CAP_PER_ROUND: int
+
+    @property
+    def round_out(self) -> RoundBroadcaster: ...
+
+    @property
+    def reaction_bonus_from(self) -> dict[str, None]: ...
+
+    @property
+    def reaction_bonus_to(self) -> dict[str, None]: ...
+
+    def reap_closed_connections(self, game_state: QuizifyGameState) -> set[str]: ...
+
+    def mark_progress_dirty(self) -> None: ...
+
+    def enqueue_reaction(self, player_name: str, emoji: str) -> None: ...
+
+    def ensure_reaction_flush(self) -> None: ...
+
+
+class BroadcastPort(ConnectionPort, Protocol):
+    """What ``game_broadcasts`` needs (host presence, analytics follow-ups)."""
+
+    host_presence_sent: bool | None
+    host_presence_task: asyncio.Task | None
+
+    def get_game_state(self) -> QuizifyGameState | None: ...
+
+    def host_connected(self, game_state: QuizifyGameState) -> bool: ...
+
+    def log_task_exception(self, task: asyncio.Task) -> None: ...
+
+    async def announce_host_presence(self) -> None: ...
+
+    async def dispatch_all_time_standings(self) -> None: ...
+
+    async def dispatch_evening_tally(self) -> None: ...
+
+    async def dispatch_end_head_to_head(self) -> None: ...
+
+    def all_time_standing(self, name: str) -> PlayerStanding | None: ...

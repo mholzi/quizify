@@ -173,7 +173,7 @@ def test_the_end_screen_duel_waits_for_the_game_to_be_recorded() -> None:
         (_CC / "server" / "game_broadcasts.py").read_text("utf-8"),
         "dispatch_analytics_followups",
     )
-    assert "_dispatch_end_head_to_head" in followups
+    assert "dispatch_end_head_to_head" in followups
 
     end = _fn_body(
         (_CC / "server" / "batched_updates.py").read_text("utf-8"),

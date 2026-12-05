@@ -104,7 +104,7 @@ async def test_the_probe_plays_a_reveal_and_fires_no_event() -> None:
     sounds = QuizifySoundEffects(
         hass, game, settings=settings, voice_status=status
     )
-    handler = SimpleNamespace(_tts_announcer=tts, _party_lights=lights, _sound_effects=sounds)
+    handler = SimpleNamespace(tts_announcer=tts, party_lights=lights, sound_effects=sounds)
 
     # Voice off: light + sting.
     await handle_house_probe(handler, None, {}, None)
