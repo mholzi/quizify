@@ -359,13 +359,17 @@
       "errNameRequired": "Ponle un nombre a la plantilla.",
       "errNameTooLong": "El nombre es demasiado largo: máximo 40 caracteres.",
       "errLimitReached": "Solo se pueden guardar hasta 20 plantillas. Borra una primero.",
-      "errUnknown": "Esa plantilla ya no existe. Recarga la página."
+      "errUnknown": "Esa plantilla ya no existe. Recarga la página.",
+      "errTimerRange": "El temporizador debe estar entre 5 y 300 segundos."
     },
     "eigene": {
       "q1": "¿Qué temas?",
       "q2": "¿Qué dificultad?",
       "q3": "¿Cuántas preguntas?",
       "q4": "¿Cuánto tiempo por pregunta?",
+      "timerCustom": "Otro",
+      "timerCustomLabel": "Segundos por pregunta (5 a 300)",
+      "timerCustomHint": "segundos (5-300)",
       "q5": "¿Qué idioma?",
       "q6": "¿Ronda relámpago?",
       "lightningHint": "Ronda rápida sorpresa a mitad de la partida",

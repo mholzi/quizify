@@ -348,6 +348,15 @@
                             <button type="button" class="chip active" data-value="30">30 s</button>
                             <button type="button" class="chip" data-value="45">45 s</button>
                             <button type="button" class="chip" data-value="180">180 s</button>
+                            <!-- #1328: any whole second from 5 to 300, the range the
+                                 server accepts. The chip reveals the number field. -->
+                            <button type="button" class="chip" data-value="custom" data-i18n="setup.eigene.timerCustom">Custom</button>
+                        </div>
+                        <div class="timer-custom-row" id="timer-custom-row" hidden>
+                            <input type="number" id="timer-custom-input" class="name-input timer-custom-input"
+                                   inputmode="numeric" min="5" max="300" step="1"
+                                   data-i18n-aria-label="setup.eigene.timerCustomLabel" aria-label="Seconds per question (5 to 300)">
+                            <span class="timer-custom-unit" data-i18n="setup.eigene.timerCustomHint">seconds (5-300)</span>
                         </div>
                     </div>
 

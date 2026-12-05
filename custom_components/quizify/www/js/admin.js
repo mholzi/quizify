@@ -71,7 +71,7 @@
         }
         return 'en';
     })();
-    let selectedTimer = 30;  // seconds per question (20 / 30 / 45 / 180, #506)
+    let selectedTimer = 30;  // seconds per question (5-300; chips 20 / 30 / 45 / 180 or Custom, #506, #1328)
     // Auto Lightning Round toggle (#285), default ON. The surprise fast round
     // fires once at a random mid-game round; the host opts out via the setup
     // toggle. Read live from the checkbox at start_game time.
@@ -1420,6 +1420,7 @@
         invalid_json: 'setup.preset.errGeneric',
         invalid: 'setup.preset.errGeneric',
         invalid_number: 'setup.preset.errGeneric',
+        timer_out_of_range: 'setup.preset.errTimerRange',
         name_required: 'setup.preset.errNameRequired',
         name_too_long: 'setup.preset.errNameTooLong',
         limit_reached: 'setup.preset.errLimitReached',
@@ -1538,8 +1539,7 @@
             _activateChip(els.difficultyChips, difficulty);
         }
         if (timer != null) {
-            selectedTimer = timer;
-            _activateChip(els.timerChips, String(timer));
+            _setTimer(timer);
         }
         // #513: the Lightning Round rides the bundle. Write the checkbox too,
         // not just the variable — _buildStartGamePayload reads the DOM first,
@@ -1590,6 +1590,31 @@
             chips.hidden = seconds <= 0;
             _activateChip(chips, String(_autoAdvanceChoice));
         }
+    }
+
+    // #1328: the timer is any whole second from 5 to 300 (what the server
+    // accepts). Out-of-range input is clamped, junk keeps the fallback.
+    var TIMER_MIN = 5;
+    var TIMER_MAX = 300;
+    function _clampTimer(raw, fallback) {
+        var n = parseInt(raw, 10);
+        if (isNaN(n)) n = fallback;
+        return Math.min(TIMER_MAX, Math.max(TIMER_MIN, n));
+    }
+
+    // One writer for the timer: a preset value with a chip lights that chip,
+    // anything else (or an explicit Custom pick) lights Custom + the field.
+    function _setTimer(v, forceCustom) {
+        selectedTimer = _clampTimer(v, selectedTimer);
+        var chip = els.timerChips
+            ? els.timerChips.querySelector('.chip[data-value="' + selectedTimer + '"]') : null;
+        var custom = !!forceCustom || !chip;
+        _activateChip(els.timerChips, custom ? 'custom' : String(selectedTimer));
+        var row = document.getElementById('timer-custom-row');
+        var input = document.getElementById('timer-custom-input');
+        if (row) row.hidden = !custom;
+        if (input && custom) input.value = String(selectedTimer);
+        updateSettingsSummary();
     }
 
     function _activateChip(container, value) {
@@ -1675,10 +1700,30 @@
         selectedRounds = parseInt(v, 10);
         updateSettingsSummary();
     });
+    // #1328: the Custom chip reveals a number field; presets and a lobby
+    // restore go through _setTimer so a value without a chip lights Custom.
     setupChips(els.timerChips, function (v) {
-        selectedTimer = parseInt(v, 10);
-        updateSettingsSummary();
+        if (v === 'custom') {
+            var customInput = document.getElementById('timer-custom-input');
+            _setTimer(_clampTimer(customInput && customInput.value, selectedTimer), true);
+            if (customInput) customInput.focus();
+        } else {
+            _setTimer(parseInt(v, 10));
+        }
     });
+    var timerCustomInput = document.getElementById('timer-custom-input');
+    if (timerCustomInput) {
+        on(timerCustomInput, 'input', function () {
+            var n = parseInt(timerCustomInput.value, 10);
+            if (n >= TIMER_MIN && n <= TIMER_MAX) {
+                selectedTimer = n;
+                updateSettingsSummary();
+            }
+        });
+        on(timerCustomInput, 'change', function () {
+            _setTimer(_clampTimer(timerCustomInput.value, selectedTimer), true);
+        });
+    }
     // Lightning Round toggle (#285) — keep selectedLightning in sync with the
     // checkbox so the start payload reflects the host's choice.
     var lightningToggle = document.getElementById('lightning-enabled-toggle');

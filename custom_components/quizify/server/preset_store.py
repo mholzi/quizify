@@ -43,6 +43,12 @@ _INT_FIELDS = ("rounds", "timer")
 #: and the admin page then leaves the room's current language alone.
 _STR_FIELDS = ("difficulty", "category", "language")
 
+#: Per-question timer bounds in seconds (#1328) — the same 5..300 the game
+#: accepts at start, so a saved preset can never hold a value the start path
+#: would silently drop.
+MIN_TIMER = 5
+MAX_TIMER = 300
+
 SCHEMA_VERSION = 1
 
 
@@ -156,6 +162,13 @@ def _validate(payload: dict[str, Any]) -> dict[str, Any]:
             raise PresetValidationError(
                 f"{field} must be a number", "invalid_number"
             ) from None
+
+    timer = record.get("timer")
+    if timer is not None and not MIN_TIMER <= timer <= MAX_TIMER:
+        raise PresetValidationError(
+            f"timer must be between {MIN_TIMER} and {MAX_TIMER} seconds",
+            "timer_out_of_range",
+        )
 
     for field in _STR_FIELDS:
         value = payload.get(field)
