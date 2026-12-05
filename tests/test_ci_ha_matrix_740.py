@@ -10,7 +10,8 @@ away from existing without gating anything, which is how #1593 rotted.
 So the shape is asserted here, in the suite that runs on every PR, rather than
 left to whoever next edits the workflow:
 
-* the current-HA leg tracks upstream (no upper bound on the harness),
+* the current-HA leg tracks upstream (no upper bound on the harness, and the
+  harness is the maintained ``pytest-homeassistant``, #1325),
 * the floor leg is pinned (a floor that drifts is not a floor),
 * both legs gate — nothing in the workflow is advisory,
 * the check named ``pytest`` still exists, because that is the name the repo
@@ -30,7 +31,12 @@ WORKFLOW = REPO_ROOT / ".github" / "workflows" / "test.yml"
 CURRENT_REQS = REPO_ROOT / "requirements_test.txt"
 FLOOR_REQS = REPO_ROOT / "requirements_test_ha_floor.txt"
 
-_HARNESS = "pytest-homeassistant-custom-component"
+# Since #1325 the two legs install different harness packages: upstream
+# discontinued the custom-component one after 0.13.375 (stuck on HA 2026.10.4)
+# and publishes ``pytest-homeassistant`` from home-assistant/core instead, which
+# has no 2024.12 release.
+_HARNESS = "pytest-homeassistant-custom-component"  # floor leg, pinned
+_MODERN_HARNESS = "pytest-homeassistant"  # modern leg, unpinned
 
 
 def _requirement_lines(path: Path) -> list[str]:
@@ -51,12 +57,29 @@ def test_the_current_leg_is_not_capped() -> None:
     """
     for line in _requirement_lines(CURRENT_REQS):
         name = re.split(r"[<>=!~\[]", line, maxsplit=1)[0].strip()
-        if name in {"homeassistant", _HARNESS}:
+        if name in {"homeassistant", _HARNESS, _MODERN_HARNESS}:
             assert line == name, (
                 f"{CURRENT_REQS.name} pins {name!r} as {line!r}. This file is the "
                 "leg that is supposed to follow Home Assistant upstream; a bound "
                 "here is how the matrix froze on 2026.2 (#740)."
             )
+
+
+def test_the_current_leg_uses_the_maintained_harness() -> None:
+    """The discontinued package froze this leg on 2026.10.4 (#1325).
+
+    ``pytest-homeassistant-custom-component`` pins ``homeassistant==2026.10.4``
+    in its last release, so an "unpinned" line naming it is green and frozen.
+    """
+    names = [
+        re.split(r"[<>=!~\[]", line, maxsplit=1)[0].strip()
+        for line in _requirement_lines(CURRENT_REQS)
+    ]
+    assert _MODERN_HARNESS in names
+    assert _HARNESS not in names, (
+        f"{CURRENT_REQS.name} installs the discontinued {_HARNESS}; "
+        f"use {_MODERN_HARNESS} (#1325)"
+    )
 
 
 def test_the_floor_leg_is_pinned_exactly() -> None:
@@ -68,6 +91,15 @@ def test_the_floor_leg_is_pinned_exactly() -> None:
     assert re.fullmatch(rf"{re.escape(_HARNESS)}==\d+\.\d+\.\d+", pins[0]), (
         f"{FLOOR_REQS.name} must pin the harness to an exact version, got {pins[0]!r}"
     )
+
+
+def test_the_floor_leg_does_not_use_the_modern_harness() -> None:
+    """``pytest-homeassistant`` has no 2024.12 release and needs Python 3.14.2."""
+    names = [
+        re.split(r"[<>=!~\[]", line, maxsplit=1)[0].strip()
+        for line in _requirement_lines(FLOOR_REQS)
+    ]
+    assert _MODERN_HARNESS not in names
 
 
 def test_both_legs_are_wired_into_the_workflow() -> None:

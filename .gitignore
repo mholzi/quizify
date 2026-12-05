@@ -97,3 +97,6 @@ REQUIREMENTS.md
 docs/*
 !docs/DESIGN.md
 custom_components/quizify/questions/*-review.md
+
+# pytest-homeassistant (#1325) resolves its config dir inside the repo.
+tests/testing_config/

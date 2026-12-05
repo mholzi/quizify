@@ -10,6 +10,9 @@
 # is a fixed point by definition. It moves when hacs.json moves, and
 # test_declared_ha_floor_607.py is the argument for moving it.
 #
+# This is the OLD harness on purpose (#1325): pytest-homeassistant, which the
+# modern leg uses, has no 2024.12 release. tests/ha_harness.py finds either.
+#
 # pytest-homeassistant-custom-component 0.13.195 pins homeassistant==2024.12.5
 # — the last 2024.12 patch — and with it the contemporaneous pytest 8.3.3 /
 # pytest-asyncio 0.24.0. Runs on Python 3.13 (HA 2024.12 supports 3.12+).

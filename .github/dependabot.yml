@@ -39,7 +39,8 @@ updates:
   #   requirements_lint.txt          ruff, mypy — both pinned, both wanted here.
   #                                  This is the entry that would have caught
   #                                  ruff 0.15.17 → 0.16.6.
-  #   requirements_test.txt          nothing pinned. The HA harness is left open
+  #   requirements_test.txt          nothing pinned. The HA harness
+  #                                  (pytest-homeassistant, #1325) is left open
   #                                  on purpose (#740) so the modern leg follows
   #                                  core upstream on its own.
   #   requirements_test_ha_floor.txt pinned, and must NOT move — see below.
@@ -59,7 +60,9 @@ updates:
       #
       # The floor moves when hacs.json moves, and only then.
       #
-      # This name is also the harness in requirements_test.txt, where it is
-      # deliberately unpinned; dependabot proposes nothing for an unpinned
-      # requirement, so ignoring it by name costs that file nothing.
+      # Since #1325 this name is used ONLY by the floor file. The modern leg
+      # installs `pytest-homeassistant` (requirements_test.txt), deliberately
+      # unpinned, so dependabot proposes nothing for it and it needs no entry
+      # here. The discontinued old package has no releases after 0.13.375
+      # anyway; the ignore keeps the floor pin from ever being "updated".
       - dependency-name: "pytest-homeassistant-custom-component"

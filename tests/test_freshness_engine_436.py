@@ -241,13 +241,10 @@ def test_default_bank_matches_options_default() -> None:
 # 5. Options flow accepts + round-trips avoid_recent_repeats
 # ---------------------------------------------------------------------------
 pytest.importorskip("homeassistant")
-pytest.importorskip("pytest_homeassistant_custom_component")
+pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant import data_entry_flow  # noqa: E402
 from homeassistant.core import HomeAssistant  # noqa: E402
-from pytest_homeassistant_custom_component.common import (  # noqa: E402
-    MockConfigEntry,
-)
 
 from custom_components.quizify.const import (  # noqa: E402
     CONF_AVOID_RECENT_REPEATS,
@@ -261,6 +258,7 @@ from custom_components.quizify.const import (  # noqa: E402
     DEFAULT_AVOID_RECENT_REPEATS,
     DOMAIN,
 )
+from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
 
