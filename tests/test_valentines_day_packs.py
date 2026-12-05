@@ -1,0 +1,135 @@
+"""Valentine's Day occasion packs in German, English, Spanish and French.
+
+Pack-as-pack rules (duplicates, estimates, versions) are covered by the shared
+tests; what is pinned here is the wiring and the shape every occasion pack
+follows: the 1 to 14 February season window, identical in all four languages
+and clear of every other seasonal pack, plus the pack shape itself.
+"""
+
+from __future__ import annotations
+
+import json
+from datetime import date
+from pathlib import Path
+
+import pytest
+
+from custom_components.quizify.game.questions import QuestionBank
+from custom_components.quizify.game.seasons import (
+    is_in_season,
+    parse_season,
+    pick_active_season,
+)
+
+REPO = Path(__file__).resolve().parent.parent
+QUESTIONS = REPO / "custom_components" / "quizify" / "questions"
+
+PACKS = {
+    "de": ("valentinstag-de", "valentinstag_de_", "Valentinstag"),
+    "en": ("valentines-day-en", "valentines_day_en_", "Valentine's Day"),
+    "es": ("san-valentin-es", "san_valentin_es_", "San Valentín"),
+    "fr": ("saint-valentin-fr", "saint_valentin_fr_", "Saint-Valentin"),
+}
+WINDOW = ((2, 1), (2, 14))
+
+
+def _load(slug: str) -> dict:
+    return json.loads((QUESTIONS / f"{slug}.json").read_text(encoding="utf-8"))
+
+
+def _bank() -> QuestionBank:
+    bank = QuestionBank(questions_dir=QUESTIONS)
+    bank.load_all_categories()
+    return bank
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_pack_declares_its_metadata(lang: str) -> None:
+    slug, _, name = PACKS[lang]
+    pack = _load(slug)
+    assert pack["language"] == lang
+    assert pack["theme"] == "trivia"
+    assert pack["name"] == name
+    versions = json.loads((QUESTIONS / "versions.json").read_text("utf-8"))
+    assert versions[slug] == pack["version"]
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_every_language_shares_the_february_window(lang: str) -> None:
+    season = parse_season(_load(PACKS[lang][0])["season"])
+    assert season is not None and season.label.strip()
+    assert (season.start, season.end) == WINDOW
+
+
+def test_picker_pins_the_pack_in_its_window_only() -> None:
+    bank = _bank()
+    for lang, (slug, _, _) in PACKS.items():
+        library = {
+            s: parse_season(meta.get("season"))
+            for s, meta in bank.get_pack_versions().items()
+            if meta.get("language") == lang
+        }
+        assert pick_active_season(library, date(2027, 2, 1)) == slug
+        assert pick_active_season(library, date(2027, 2, 14)) == slug
+        assert pick_active_season(library, date(2027, 1, 31)) is None
+        assert pick_active_season(library, date(2027, 2, 15)) is None
+
+
+def test_window_overlaps_no_other_seasonal_pack() -> None:
+    mine = parse_season(_load("valentinstag-de")["season"])
+    for path in QUESTIONS.glob("*.json"):
+        if path.stem == "versions" or path.stem in {p[0] for p in PACKS.values()}:
+            continue
+        other = parse_season(json.loads(path.read_text("utf-8")).get("season"))
+        if other is None:
+            continue
+        for day in (date(2027, 2, 1), date(2027, 2, 14)):
+            assert not is_in_season(other, day), path.stem
+    assert mine is not None
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_shape_and_mix(lang: str) -> None:
+    slug, prefix, name = PACKS[lang]
+    qs = _load(slug)["questions"]
+    assert len(qs) == 160
+    ids = [q["id"] for q in qs]
+    assert len(ids) == len(set(ids))
+    assert all(i.startswith(prefix) for i in ids)
+    assert all(q["category"] == name for q in qs)
+    assert len({q["question"] for q in qs}) == len(qs)
+    assert len([q for q in qs if q.get("type") == "estimate"]) == 5
+    for q in qs:
+        assert q["difficulty"] in {"easy", "medium", "hard"}
+        assert q["fun_fact"].strip()
+        assert "image_url" not in q
+        if q.get("type") == "estimate":
+            assert q["min"] <= q["answer"] <= q["max"], q["id"]
+            continue
+        assert len(q["answers"]) == 3
+        assert sum(a["correct"] for a in q["answers"]) == 1, q["id"]
+        assert len({a["text"] for a in q["answers"]}) == 3, q["id"]
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_texts_use_straight_apostrophes(lang: str) -> None:
+    raw = (QUESTIONS / f"{PACKS[lang][0]}.json").read_text(encoding="utf-8")
+    assert "’" not in raw
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_correct_answer_position_is_balanced(lang: str) -> None:
+    counts = [0, 0, 0]
+    for q in _load(PACKS[lang][0])["questions"]:
+        if q.get("type") == "estimate":
+            continue
+        counts[next(i for i, a in enumerate(q["answers"]) if a["correct"])] += 1
+    assert max(counts) - min(counts) <= 2, counts
+
+
+@pytest.mark.parametrize("lang", PACKS)
+def test_pool_is_playable(lang: str) -> None:
+    slug, prefix, _ = PACKS[lang]
+    pool = _bank().build_pool(category=slug, difficulty=None, language=lang)
+    assert len(pool) == 160
+    assert all(q.id.startswith(prefix) for q in pool)

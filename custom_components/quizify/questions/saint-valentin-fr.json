@@ -1,0 +1,3328 @@
+{
+  "name": "Saint-Valentin",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "02-01",
+    "end": "02-14",
+    "label": "💘 Temps de la Saint-Valentin"
+  },
+  "questions": [
+    {
+      "id": "saint_valentin_fr_001",
+      "question": "Selon la légende, que faisait Valentin en secret malgré l'interdiction de l'empereur ?",
+      "answers": [
+        {
+          "text": "Il mariait des couples de soldats",
+          "correct": true
+        },
+        {
+          "text": "Il rédigeait des poèmes pour les dames de Rome",
+          "correct": false
+        },
+        {
+          "text": "Il brassait des philtres pour les amoureux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La légende situe l'histoire sous l'empereur Claude II, vers 269, mais les historiens doutent qu'elle repose sur des faits précis.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_002",
+      "question": "Selon la légende, comment le saint prisonnier aurait-il signé son dernier mot à la fille de son geôlier ?",
+      "answers": [
+        {
+          "text": "De ton Valentin",
+          "correct": true
+        },
+        {
+          "text": "De ton serviteur",
+          "correct": false
+        },
+        {
+          "text": "De ton ami fidèle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Certaines versions de la légende ajoutent qu'il aurait rendu la vue à la jeune fille.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_003",
+      "question": "Quel pape aurait fixé en 496 la fête de saint Valentin au 14 février ?",
+      "answers": [
+        {
+          "text": "Léon le Grand",
+          "correct": false
+        },
+        {
+          "text": "Grégoire le Grand",
+          "correct": false
+        },
+        {
+          "text": "Gélase Ier",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gélase rangeait Valentin parmi ces martyrs dont les noms sont vénérés, mais dont les actes sont connus de Dieu seul.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_004",
+      "question": "Que décide l'Église catholique en 1969 au sujet de la fête de saint Valentin ?",
+      "answers": [
+        {
+          "text": "La retirer du calendrier romain général",
+          "correct": true
+        },
+        {
+          "text": "La déplacer au 14 mars",
+          "correct": false
+        },
+        {
+          "text": "La transformer en fête de l'amitié",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rome jugeait que l'on savait trop peu de choses sûres sur lui, mais son nom reste inscrit au martyrologe romain.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_005",
+      "question": "Dans quelle capitale une église carmélite expose-t-elle des reliques attribuées à saint Valentin, offertes par le pape Grégoire XVI en 1836 ?",
+      "answers": [
+        {
+          "text": "Bruxelles",
+          "correct": false
+        },
+        {
+          "text": "Londres",
+          "correct": false
+        },
+        {
+          "text": "Dublin",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'église Whitefriar Street y accueille chaque 14 février des célébrations pour les couples.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_006",
+      "question": "Saint Valentin est traditionnellement invoqué contre quelle maladie ?",
+      "answers": [
+        {
+          "text": "La goutte",
+          "correct": false
+        },
+        {
+          "text": "La rage",
+          "correct": false
+        },
+        {
+          "text": "L'épilepsie",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans plusieurs pays germaniques, l'épilepsie a même été appelée 'mal de saint Valentin'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_007",
+      "question": "Aux côtés des fiancés, quels travailleurs ont saint Valentin pour patron ?",
+      "answers": [
+        {
+          "text": "Les apiculteurs",
+          "correct": true
+        },
+        {
+          "text": "Les boulangers",
+          "correct": false
+        },
+        {
+          "text": "Les cordonniers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la tradition slovène, il est aussi l'un des saints du printemps.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_008",
+      "question": "Que signifie à l'origine le nom latin 'Valentinus', dont vient Valentin ?",
+      "answers": [
+        {
+          "text": "Tendre et aimant",
+          "correct": false
+        },
+        {
+          "text": "Vigoureux, en bonne santé",
+          "correct": true
+        },
+        {
+          "text": "Fidèle au cœur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rien à voir avec l'amour au départ : le nom vient du verbe latin valere, 'se bien porter'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_009",
+      "question": "Au Japon, qui offre traditionnellement des chocolats le 14 février ?",
+      "answers": [
+        {
+          "text": "Les enfants, à leurs parents",
+          "correct": false
+        },
+        {
+          "text": "Les femmes, aux hommes",
+          "correct": true
+        },
+        {
+          "text": "Les hommes, aux femmes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette habitude a été lancée par des confiseurs dans les années 1950, via des campagnes dans les grands magasins.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_010",
+      "question": "Au Japon, comment nomme-t-on le chocolat offert à la personne dont on est vraiment amoureux ?",
+      "answers": [
+        {
+          "text": "Honmei-choco",
+          "correct": true
+        },
+        {
+          "text": "Giri-choco",
+          "correct": false
+        },
+        {
+          "text": "Jibun-choco",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le jibun-choco est celui qu'on s'offre à soi-même, et le giri-choco celui de la politesse.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_011",
+      "question": "Au Japon, 'giri-choco' désigne le chocolat offert aux collègues. Que veut dire 'giri' ?",
+      "answers": [
+        {
+          "text": "Amour secret",
+          "correct": false
+        },
+        {
+          "text": "Bonne gourmandise",
+          "correct": false
+        },
+        {
+          "text": "Obligation sociale",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 2018, le patron de Godiva Japon a publié une annonce pour demander la fin de cette coutume.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_012",
+      "question": "Quel jour les Japonais fêtent-ils le White Day, où les hommes rendent les cadeaux de la Saint-Valentin ?",
+      "answers": [
+        {
+          "text": "Le 14 avril",
+          "correct": false
+        },
+        {
+          "text": "Le 1er mars",
+          "correct": false
+        },
+        {
+          "text": "Le 14 mars",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette fête, née à la fin des années 1970, s'est aussi répandue en Corée du Sud et à Taïwan.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_013",
+      "question": "Selon un adage japonais, quelle valeur doit avoir le cadeau de retour du White Day ?",
+      "answers": [
+        {
+          "text": "La même que celle du cadeau reçu",
+          "correct": false
+        },
+        {
+          "text": "Trois fois celle du cadeau reçu",
+          "correct": true
+        },
+        {
+          "text": "La moitié de celle du cadeau reçu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La règle porte un nom, 'sanbai gaeshi', mais elle n'est aujourd'hui qu'une indication.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_014",
+      "question": "Quelle friandise une confiserie de Fukuoka a-t-elle promue à la fin des années 1970, à l'origine du White Day ?",
+      "answers": [
+        {
+          "text": "La guimauve",
+          "correct": true
+        },
+        {
+          "text": "La barre de nougat",
+          "correct": false
+        },
+        {
+          "text": "Le mochi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle l'avait lancée sous le nom de 'Marshmallow Day', avant que le secteur confiseur ne reprenne l'idée.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_015",
+      "question": "En Corée du Sud, que mangent les célibataires le 14 avril, le 'Black Day' ?",
+      "answers": [
+        {
+          "text": "Des nouilles à la sauce noire",
+          "correct": true
+        },
+        {
+          "text": "Du riz sauté au kimchi",
+          "correct": false
+        },
+        {
+          "text": "Du poulet frit pimenté",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ceux qui n'ont rien reçu ni le 14 février ni le 14 mars se retrouvent ainsi entre célibataires.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_016",
+      "question": "En Corée du Sud, chaque 14 du mois a son thème. Que célèbre-t-on le 14 juin ?",
+      "answers": [
+        {
+          "text": "Le câlin",
+          "correct": false
+        },
+        {
+          "text": "Le vin",
+          "correct": false
+        },
+        {
+          "text": "Le baiser",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le 14 mai est le 'Rose Day', où l'on offre des roses, et le 14 décembre celui du câlin.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_017",
+      "question": "Quel jour, fin janvier, les Gallois fêtent-ils sainte Dwynwen, leur patronne des amoureux ?",
+      "answers": [
+        {
+          "text": "Le 14 février",
+          "correct": false
+        },
+        {
+          "text": "Le 1er mars",
+          "correct": false
+        },
+        {
+          "text": "Le 25 janvier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon la légende, elle aurait obtenu de Dieu trois vœux, dont le bonheur des vrais amoureux.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_018",
+      "question": "Quel objet en bois sculpté est un gage d'amour traditionnel au Pays de Galles ?",
+      "answers": [
+        {
+          "text": "Le peigne gravé",
+          "correct": false
+        },
+        {
+          "text": "La cuillère sculptée",
+          "correct": true
+        },
+        {
+          "text": "La flûte ornée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les plus anciens exemplaires datés connus remontent au XVIIe siècle.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_019",
+      "question": "En Finlande, à qui est avant tout consacré le 14 février, baptisé 'Ystävänpäivä' ?",
+      "answers": [
+        {
+          "text": "Aux voisins",
+          "correct": false
+        },
+        {
+          "text": "Aux grands-parents",
+          "correct": false
+        },
+        {
+          "text": "Aux amis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'Estonie voisine fête elle aussi ses amis ce jour-là, sous le nom de 'Sõbrapäev'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_020",
+      "question": "Selon un dicton slovène, saint Valentin apporte les clés de quoi ?",
+      "answers": [
+        {
+          "text": "Des étangs",
+          "correct": false
+        },
+        {
+          "text": "Des racines",
+          "correct": true
+        },
+        {
+          "text": "Des caves",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En Slovénie, les oiseaux se marieraient plutôt le 12 mars, à la Saint-Grégoire.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_021",
+      "question": "Quelle fleur blanche glisse-t-on dans le 'gækkebrev' danois, lettre rimée envoyée sans signature ?",
+      "answers": [
+        {
+          "text": "Une marguerite",
+          "correct": false
+        },
+        {
+          "text": "Un muguet",
+          "correct": false
+        },
+        {
+          "text": "Un perce-neige",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expéditeur signe par des points, un par lettre de son nom ; si la destinataire devine, elle gagne un œuf de Pâques.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_022",
+      "question": "Que se passe-t-il chaque 14 février dans de nombreuses villes des Philippines, souvent organisé par les municipalités ?",
+      "answers": [
+        {
+          "text": "Des courses de couples",
+          "correct": false
+        },
+        {
+          "text": "Des mariages collectifs",
+          "correct": true
+        },
+        {
+          "text": "Des défilés costumés",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces cérémonies sont souvent gratuites pour les couples inscrits.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_023",
+      "question": "Au Brésil, à quelle date les amoureux fêtent-ils le 'Dia dos Namorados' ?",
+      "answers": [
+        {
+          "text": "Le 14 février",
+          "correct": false
+        },
+        {
+          "text": "Le 24 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 12 juin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon l'histoire courante, une campagne de publicité d'un magasin de São Paulo aurait popularisé cette date dans les années 1940.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_024",
+      "question": "Quel saint, fêté le 13 juin, les Brésiliennes célibataires invoquent-elles pour trouver un mari ?",
+      "answers": [
+        {
+          "text": "Jude",
+          "correct": false
+        },
+        {
+          "text": "Antoine de Padoue",
+          "correct": true
+        },
+        {
+          "text": "Christophe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dit-on, certaines retournent sa statue la tête en bas jusqu'à ce que la prière soit exaucée.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_025",
+      "question": "À qui des milliers de lettres d'amoureux du monde entier sont-elles adressées à Vérone, avec des bénévoles qui répondent ?",
+      "answers": [
+        {
+          "text": "À Casanova",
+          "correct": false
+        },
+        {
+          "text": "À Juliette",
+          "correct": true
+        },
+        {
+          "text": "À Dante",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le célèbre balcon de la maison de Juliette aurait été ajouté seulement en 1936, lors d'une restauration.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_026",
+      "question": "Quelle fête persane, le 5 Esfand (fin février), est parfois présentée comme la 'journée de l'amour' iranienne ?",
+      "answers": [
+        {
+          "text": "Sepandarmazgan",
+          "correct": true
+        },
+        {
+          "text": "Norouz",
+          "correct": false
+        },
+        {
+          "text": "Yaldâ",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle honorait à l'origine la terre, associée à la femme, et sert aujourd'hui aussi de journée des femmes.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_027",
+      "question": "Selon la légende chinoise de Qixi, quels oiseaux forment un pont pour réunir les deux amants une fois par an ?",
+      "answers": [
+        {
+          "text": "Des pies",
+          "correct": true
+        },
+        {
+          "text": "Des hirondelles",
+          "correct": false
+        },
+        {
+          "text": "Des grues",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Qixi signifie 'septième soir' et tombe le septième jour du septième mois lunaire.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_028",
+      "question": "Quelles étoiles représentent le Bouvier et la Tisserande de la légende de Qixi ?",
+      "answers": [
+        {
+          "text": "Altaïr et Véga",
+          "correct": true
+        },
+        {
+          "text": "Polaris et Antarès",
+          "correct": false
+        },
+        {
+          "text": "Sirius et Rigel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elles sont séparées par la Voie lactée, qui figure la rivière du ciel.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_029",
+      "question": "En Catalogne, quel échange est de tradition à la Sant Jordi, le 23 avril ?",
+      "answers": [
+        {
+          "text": "Un ruban contre un baiser",
+          "correct": false
+        },
+        {
+          "text": "Une rose contre un livre",
+          "correct": true
+        },
+        {
+          "text": "Un chocolat contre une lettre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le 23 avril est aussi la Journée mondiale du livre de l'UNESCO.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_030",
+      "question": "Quel pays d'Afrique de l'Ouest a fait du 14 février sa 'Journée nationale du chocolat', pour promouvoir son cacao ?",
+      "answers": [
+        {
+          "text": "Le Ghana",
+          "correct": true
+        },
+        {
+          "text": "Le Mali",
+          "correct": false
+        },
+        {
+          "text": "Le Sénégal",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'initiative du ministère du Tourisme vise à pousser les habitants à consommer davantage du cacao qu'ils produisent.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_031",
+      "question": "Dans quelle ville d'Ombrie la basilique de saint Valentin attire-t-elle des couples le 14 février ?",
+      "answers": [
+        {
+          "text": "Orvieto",
+          "correct": false
+        },
+        {
+          "text": "Assise",
+          "correct": false
+        },
+        {
+          "text": "Terni",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Des fiancés y viennent promettre fidélité, et le saint y fut évêque selon la tradition.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_032",
+      "question": "En Roumanie, quelle fête du 24 février, où les oiseaux s'apparient dit-on, est le jour des amoureux traditionnel ?",
+      "answers": [
+        {
+          "text": "Bobotează",
+          "correct": false
+        },
+        {
+          "text": "Dragobete",
+          "correct": true
+        },
+        {
+          "text": "Mărțișor",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Selon la coutume, garçons et filles s'embrassent ce jour-là pour être aimés toute l'année.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_033",
+      "question": "Au Mexique, le 14 février s'appelle le 'Día del Amor y la ...' : quel mot manque ?",
+      "answers": [
+        {
+          "text": "Familia",
+          "correct": false
+        },
+        {
+          "text": "Amistad",
+          "correct": true
+        },
+        {
+          "text": "Pasión",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En Colombie, une fête semblable tombe en septembre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_034",
+      "question": "Dans quelle forteresse londonienne un duc français prisonnier aurait-il composé, vers 1415, l'un des plus anciens poèmes de Saint-Valentin connus ?",
+      "answers": [
+        {
+          "text": "Le château de Windsor",
+          "correct": false
+        },
+        {
+          "text": "La Tour de Londres",
+          "correct": true
+        },
+        {
+          "text": "Le château de Douvres",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pendant sa captivité, Charles d'Orléans aurait aussi écrit des poèmes en anglais.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_035",
+      "question": "Charles d'Orléans, poète et prisonnier, a été capturé en 1415 lors de quelle bataille ?",
+      "answers": [
+        {
+          "text": "Crécy",
+          "correct": false
+        },
+        {
+          "text": "Poitiers",
+          "correct": false
+        },
+        {
+          "text": "Azincourt",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il ne fut libéré qu'en 1440, contre une énorme rançon.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_036",
+      "question": "Dans un rondeau, Charles d'Orléans écrit : 'Je suis déjà d'amour tanné, ma très douce ...' Quel mot suit ?",
+      "answers": [
+        {
+          "text": "Valentinée",
+          "correct": true
+        },
+        {
+          "text": "Mignonnette",
+          "correct": false
+        },
+        {
+          "text": "Colombelle",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il y ajoute que sa dame est née trop tard, et lui trop tôt.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_037",
+      "question": "Après avoir fixé un cadenas sur le Pont des Arts à Paris, que jetaient les amoureux dans la Seine ?",
+      "answers": [
+        {
+          "text": "Une rose rouge",
+          "correct": false
+        },
+        {
+          "text": "Une pièce de monnaie",
+          "correct": false
+        },
+        {
+          "text": "La clé du cadenas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La mode a été popularisée par un roman italien de 2006 de Federico Moccia, situé sur un pont de Rome.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_038",
+      "question": "Que fait la Ville de Paris en juin 2015 sur le Pont des Arts ?",
+      "answers": [
+        {
+          "text": "Elle repeint les grilles en rouge",
+          "correct": false
+        },
+        {
+          "text": "Elle retire les cadenas d'amour",
+          "correct": true
+        },
+        {
+          "text": "Elle y organise un mariage géant",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une partie d'une grille s'était effondrée sous le poids des cadenas en juin 2014.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_039",
+      "question": "Environ combien de tonnes de métal le retrait des cadenas du Pont des Arts a-t-il rapporté en 2015 ?",
+      "answers": [
+        {
+          "text": "Environ 4 tonnes",
+          "correct": false
+        },
+        {
+          "text": "Environ 45 tonnes",
+          "correct": true
+        },
+        {
+          "text": "Environ 450 tonnes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En 2014, des Parisiens avaient lancé une campagne pour aimer 'sans cadenas', avec des selfies à la place.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_040",
+      "question": "Dans quel département français se trouve la commune de Saint-Valentin ?",
+      "answers": [
+        {
+          "text": "L'Eure-et-Loir",
+          "correct": false
+        },
+        {
+          "text": "Le Loiret",
+          "correct": false
+        },
+        {
+          "text": "L'Indre",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle se trouve dans le Berry, région de Bourges et de Châteauroux.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_041",
+      "question": "Dans quel quartier de Paris le 'Mur des je t'aime' affiche-t-il ces mots en plus de 200 langues ?",
+      "answers": [
+        {
+          "text": "Montmartre",
+          "correct": true
+        },
+        {
+          "text": "Belleville",
+          "correct": false
+        },
+        {
+          "text": "Le Marais",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été créé en 2000 par Frédéric Baron et Claire Kito.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_042",
+      "question": "Au Québec, qui désigne-t-on par 'ma blonde' ?",
+      "answers": [
+        {
+          "text": "Sa copine, quelle que soit sa chevelure",
+          "correct": true
+        },
+        {
+          "text": "Sa cousine préférée",
+          "correct": false
+        },
+        {
+          "text": "Sa voisine aux cheveux clairs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le compagnon, lui, est 'mon chum'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_043",
+      "question": "À Bruges, le Minnewater est surnommé 'lac' de quoi ?",
+      "answers": [
+        {
+          "text": "Des brumes",
+          "correct": false
+        },
+        {
+          "text": "Du silence",
+          "correct": false
+        },
+        {
+          "text": "D'amour",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une légende, aux origines incertaines, évoque la belle Minna et son amoureux Stromberg.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_044",
+      "question": "En Belgique, que désigne le mot 'praline', contrairement à la France ?",
+      "answers": [
+        {
+          "text": "Une glace au chocolat",
+          "correct": false
+        },
+        {
+          "text": "Une amande caramélisée",
+          "correct": false
+        },
+        {
+          "text": "Un chocolat fourré",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'attribue à Jean Neuhaus fils, à Bruxelles, en 1912.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_045",
+      "question": "Quel fromage normand AOP se vend en forme de cœur, comme cadeau d'amoureux ?",
+      "answers": [
+        {
+          "text": "Le neufchâtel",
+          "correct": true
+        },
+        {
+          "text": "Le pont-l'évêque",
+          "correct": false
+        },
+        {
+          "text": "Le livarot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon la légende, des Normandes en offraient aux soldats anglais pendant la guerre de Cent Ans.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_046",
+      "question": "Pour inventer le chocolat au lait vers 1875, Daniel Peter a utilisé le lait condensé de quel voisin de Vevey ?",
+      "answers": [
+        {
+          "text": "Rodolphe Lindt",
+          "correct": false
+        },
+        {
+          "text": "Philippe Suchard",
+          "correct": false
+        },
+        {
+          "text": "Henri Nestlé",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il lui fallut près de huit ans d'essais pour éliminer l'eau du lait.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_047",
+      "question": "D'où vient le nom du chocolatier bruxellois Godiva ?",
+      "answers": [
+        {
+          "text": "D'une dame anglaise légendaire, à cheval",
+          "correct": true
+        },
+        {
+          "text": "D'une reine belge du Moyen Âge",
+          "correct": false
+        },
+        {
+          "text": "D'une chanteuse d'opéra bruxelloise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La famille Draps a fondé la maison en 1926.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_048",
+      "question": "Dans un poème des années 1380, quels animaux Geoffrey Chaucer montre-t-il choisissant leur compagnon à la Saint-Valentin ?",
+      "answers": [
+        {
+          "text": "Les chevaux",
+          "correct": false
+        },
+        {
+          "text": "Les oiseaux",
+          "correct": true
+        },
+        {
+          "text": "Les abeilles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est l'un des plus anciens textes liant la fête à l'amour, même si certains chercheurs pensent que Chaucer a lancé lui-même cette idée.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_049",
+      "question": "Quelle innovation postale britannique de 1840 a fait exploser l'envoi de cartes de Saint-Valentin ?",
+      "answers": [
+        {
+          "text": "La boîte aux lettres rouge",
+          "correct": false
+        },
+        {
+          "text": "La poste aérienne",
+          "correct": false
+        },
+        {
+          "text": "Le timbre à un penny",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Penny Black fut le premier timbre-poste adhésif du monde.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_050",
+      "question": "Quel matériau importé d'Angleterre Esther Howland utilisait-elle pour décorer ses cartes de Saint-Valentin américaines vers 1847 ?",
+      "answers": [
+        {
+          "text": "De la porcelaine peinte",
+          "correct": false
+        },
+        {
+          "text": "De la dentelle de papier",
+          "correct": true
+        },
+        {
+          "text": "Du verre soufflé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Surnommée la 'mère' de la carte américaine, elle employait des assistantes à Worcester, dans le Massachusetts.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_051",
+      "question": "Que sont les 'vinegar valentines' du XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Des cartes parfumées aux herbes",
+          "correct": false
+        },
+        {
+          "text": "Des cartes réservées aux mariés",
+          "correct": false
+        },
+        {
+          "text": "Des cartes moqueuses et insultantes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On les envoyait par exemple à un prétendant importun ou à un voisin détesté.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_052",
+      "question": "Que sont les 'sailor's valentines', ramenées de la Barbade par des marins britanniques au XIXe siècle ?",
+      "answers": [
+        {
+          "text": "Des boîtes ornées de coquillages en mosaïque",
+          "correct": true
+        },
+        {
+          "text": "Des lettres glissées dans des bouteilles",
+          "correct": false
+        },
+        {
+          "text": "Des bagues tressées en corde",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elles étaient souvent octogonales, avec des motifs en forme de cœur.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_053",
+      "question": "Quelle ville du Colorado réexpédie chaque année des cartes de Saint-Valentin avec un cachet spécial ?",
+      "answers": [
+        {
+          "text": "Loveland",
+          "correct": true
+        },
+        {
+          "text": "Boulder",
+          "correct": false
+        },
+        {
+          "text": "Aspen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les cartes arrivent du monde entier pour être retamponnées, une habitude installée depuis la fin des années 1940.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_054",
+      "question": "Quelle comédienne a écrit plus de 20 000 lettres d'amour à Victor Hugo en plus de cinquante ans ?",
+      "answers": [
+        {
+          "text": "Léonie d'Aunet",
+          "correct": false
+        },
+        {
+          "text": "Adèle Foucher",
+          "correct": false
+        },
+        {
+          "text": "Juliette Drouet",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle l'a suivi dans son exil de Jersey, puis de Guernesey.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_055",
+      "question": "En 1477, une jeune Anglaise écrit à son 'bien-aimé Valentin'. Qu'est-ce qui menace son mariage ?",
+      "answers": [
+        {
+          "text": "Une dot jugée insuffisante",
+          "correct": true
+        },
+        {
+          "text": "Un voyage lointain du fiancé",
+          "correct": false
+        },
+        {
+          "text": "Une querelle entre deux familles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Margery Brews écrit à John Paston ; sa lettre est conservée avec les 'Paston Letters', et elle finit par l'épouser.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_056",
+      "question": "Que contenait 'The Young Man's Valentine Writer', vendu en Angleterre en 1797 ?",
+      "answers": [
+        {
+          "text": "Des vers tout faits pour déclarer sa flamme",
+          "correct": true
+        },
+        {
+          "text": "Des conseils pour danser le menuet",
+          "correct": false
+        },
+        {
+          "text": "Des recettes de philtres d'amour",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il aidait les amoureux sans talent poétique, avant l'arrivée des cartes imprimées.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_057",
+      "question": "Au XVIIe siècle en Angleterre, comment tirait-on parfois son 'valentin' ?",
+      "answers": [
+        {
+          "text": "En gagnant un concours de poésie",
+          "correct": false
+        },
+        {
+          "text": "En piochant des noms dans un chapeau",
+          "correct": true
+        },
+        {
+          "text": "En attrapant un bouquet lancé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une autre coutume faisait du premier passant de l'autre sexe aperçu ce matin-là son valentin.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_058",
+      "question": "Quel chocolatier a lancé en 1861 des boîtes décorées, bientôt en forme de cœur, pour les amoureux ?",
+      "answers": [
+        {
+          "text": "Cadbury",
+          "correct": true
+        },
+        {
+          "text": "Hershey",
+          "correct": false
+        },
+        {
+          "text": "Neuhaus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une fois les chocolats mangés, la boîte servait à garder lettres et souvenirs.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_059",
+      "question": "Que lit-on sur les petits bonbons américains 'conversation hearts' ?",
+      "answers": [
+        {
+          "text": "Des horoscopes du jour",
+          "correct": false
+        },
+        {
+          "text": "De courts mots d'amour",
+          "correct": true
+        },
+        {
+          "text": "Des proverbes de cuisine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leurs ancêtres, des pastilles de sucre à devises, datent des années 1860.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_060",
+      "question": "Quel nom, signifiant 'coup de poing', portait à l'origine le chocolat italien 'Bacio' ('baiser') ?",
+      "answers": [
+        {
+          "text": "Pugnale",
+          "correct": false
+        },
+        {
+          "text": "Cazzotto",
+          "correct": true
+        },
+        {
+          "text": "Schiaffetto",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chaque bonbon cache un petit mot doux, écrit en plusieurs langues.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_061",
+      "question": "Comment s'appelle la boîte à pralines inventée à Bruxelles en 1915 par la femme de Jean Neuhaus ?",
+      "answers": [
+        {
+          "text": "La bonbonnière",
+          "correct": false
+        },
+        {
+          "text": "Le ballotin",
+          "correct": true
+        },
+        {
+          "text": "Le cornet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Louise Agostini voulait éviter que les pralines s'abîment dans les sachets de papier.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_062",
+      "question": "En Corée du Sud, quel jour échange-t-on des bâtonnets de chocolat appelés 'Pepero' ?",
+      "answers": [
+        {
+          "text": "Le 11 novembre",
+          "correct": true
+        },
+        {
+          "text": "Le 25 décembre",
+          "correct": false
+        },
+        {
+          "text": "Le 1er janvier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La date 11/11 évoque quatre bâtonnets côte à côte.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_063",
+      "question": "Quel cœur sucré, orné de messages au glaçage, offre-t-on dans les fêtes foraines suisses alémaniques et allemandes ?",
+      "answers": [
+        {
+          "text": "Un cœur en massepain",
+          "correct": false
+        },
+        {
+          "text": "Un cœur en nougat",
+          "correct": false
+        },
+        {
+          "text": "Un cœur en pain d'épices",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y lit souvent des mots comme 'Ich liebe dich'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_064",
+      "question": "À quelle déesse romaine la rose était-elle consacrée, ce qui explique son lien avec l'amour ?",
+      "answers": [
+        {
+          "text": "Cérès",
+          "correct": false
+        },
+        {
+          "text": "Junon",
+          "correct": false
+        },
+        {
+          "text": "Vénus",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Romains en jonchaient banquets et fêtes, et 'sub rosa' signifie encore 'en secret'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_065",
+      "question": "Dans le langage des fleurs de l'époque victorienne, quel sentiment pouvait trahir une rose jaune ?",
+      "answers": [
+        {
+          "text": "La timidité",
+          "correct": false
+        },
+        {
+          "text": "La jalousie",
+          "correct": true
+        },
+        {
+          "text": "La fidélité éternelle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Aujourd'hui, elle se donne plutôt pour dire l'amitié.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_066",
+      "question": "Dans le langage des fleurs, que murmure le myosotis à celui qui le reçoit ?",
+      "answers": [
+        {
+          "text": "Je me méfie de toi",
+          "correct": false
+        },
+        {
+          "text": "Ne m'oublie pas",
+          "correct": true
+        },
+        {
+          "text": "Je suis jaloux",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom allemand, 'Vergissmeinnicht', dit littéralement la même chose.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_067",
+      "question": "Quel pays d'Afrique de l'Est, autour du lac Naivasha, est un grand fournisseur de roses vendues en Europe en février ?",
+      "answers": [
+        {
+          "text": "La Somalie",
+          "correct": false
+        },
+        {
+          "text": "Le Burundi",
+          "correct": false
+        },
+        {
+          "text": "Le Kenya",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les fleurs voyagent en avion et arrivent en quelques jours dans les boutiques européennes.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_068",
+      "question": "Selon la tradition, quelle petite fleur Napoléon offrait-il chaque année à Joséphine pour leur anniversaire de mariage ?",
+      "answers": [
+        {
+          "text": "Des œillets",
+          "correct": false
+        },
+        {
+          "text": "Des iris",
+          "correct": false
+        },
+        {
+          "text": "Des violettes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Après l'île d'Elbe, ses partisans l'ont surnommé 'le Caporal la Violette'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_069",
+      "question": "Les roses de la Saint-Valentin appartiennent à la même famille botanique que quel fruit ?",
+      "answers": [
+        {
+          "text": "La pomme",
+          "correct": true
+        },
+        {
+          "text": "L'orange",
+          "correct": false
+        },
+        {
+          "text": "Le raisin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fraise, la poire, la cerise et l'amande font aussi partie des rosacées.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_070",
+      "question": "Quel pigment naturellement absent des rosiers explique l'absence de rose vraiment bleue ?",
+      "answers": [
+        {
+          "text": "La delphinidine",
+          "correct": true
+        },
+        {
+          "text": "La mélanine",
+          "correct": false
+        },
+        {
+          "text": "L'hémoglobine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La rose 'Applause', lancée au Japon avec un gène de pensée, tire plutôt sur le mauve.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_071",
+      "question": "Quel pays des Andes est réputé pour ses roses à longues tiges et à très grosses têtes, exportées pour la Saint-Valentin ?",
+      "answers": [
+        {
+          "text": "Le Paraguay",
+          "correct": false
+        },
+        {
+          "text": "L'Équateur",
+          "correct": true
+        },
+        {
+          "text": "L'Uruguay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'altitude et l'ensoleillement donnent à ces roses des bourgeons plus gros et des couleurs intenses.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_072",
+      "question": "Quelle fleur effeuille-t-on en France en murmurant 'il m'aime, un peu, beaucoup, à la folie...' ?",
+      "answers": [
+        {
+          "text": "La marguerite",
+          "correct": true
+        },
+        {
+          "text": "Le coquelicot",
+          "correct": false
+        },
+        {
+          "text": "Le bleuet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le 'Faust' de Goethe, Marguerite effeuille aussi une fleur pour savoir si Faust l'aime.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_073",
+      "question": "Comment les Victoriens appelaient-ils leurs petits bouquets de fleurs aux messages codés ?",
+      "answers": [
+        {
+          "text": "Des pomanders",
+          "correct": false
+        },
+        {
+          "text": "Des cotillons",
+          "correct": false
+        },
+        {
+          "text": "Des tussie-mussies",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Offerts à l'envers, ils pouvaient, dit-on, dire le contraire.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_074",
+      "question": "Que symbolisent les deux mains, le cœur et la couronne de l'anneau irlandais de Claddagh ?",
+      "answers": [
+        {
+          "text": "Amitié, amour et loyauté",
+          "correct": true
+        },
+        {
+          "text": "Force, courage et honneur",
+          "correct": false
+        },
+        {
+          "text": "Richesse, santé et chance",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Porté sur la main droite, cœur vers l'extérieur, il dit traditionnellement que son porteur est libre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_075",
+      "question": "Selon une vieille croyance romaine, pourquoi porte-t-on l'alliance à l'annulaire gauche ?",
+      "answers": [
+        {
+          "text": "Il serait le doigt le plus fort",
+          "correct": false
+        },
+        {
+          "text": "Une veine le relierait au cœur",
+          "correct": true
+        },
+        {
+          "text": "Il serait le plus proche du soleil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette 'vena amoris' n'existe pas : l'anatomie ne connaît aucune veine spéciale dans ce doigt.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_076",
+      "question": "Quel archiduc aurait offert en 1477 à Marie de Bourgogne l'une des premières bagues de fiançailles en diamant documentées ?",
+      "answers": [
+        {
+          "text": "Charles le Téméraire",
+          "correct": false
+        },
+        {
+          "text": "Maximilien de Habsbourg",
+          "correct": true
+        },
+        {
+          "text": "Philippe le Bon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Marie était la fille de Charles le Téméraire ; l'union fit entrer les terres bourguignonnes dans le giron des Habsbourg.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_077",
+      "question": "Quel slogan de 1947, écrit par la rédactrice Frances Gerety pour De Beers, a imposé la bague de fiançailles en diamant ?",
+      "answers": [
+        {
+          "text": "Le diamant dit je t'aime",
+          "correct": false
+        },
+        {
+          "text": "Un diamant est éternel",
+          "correct": true
+        },
+        {
+          "text": "L'éclat d'un grand amour",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En 1999, la revue Advertising Age l'a élu slogan publicitaire du siècle.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_078",
+      "question": "Que gravait-on à l'intérieur des 'posy rings', bagues d'amour du Moyen Âge et de la Renaissance ?",
+      "answers": [
+        {
+          "text": "Le nom du notaire",
+          "correct": false
+        },
+        {
+          "text": "Une recette de philtre",
+          "correct": false
+        },
+        {
+          "text": "Un court vers d'amour",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot 'posy' vient de 'poésie'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_079",
+      "question": "Une théorie célèbre fait dériver la forme du cœur des graines de quelle plante antique de Cyrène ?",
+      "answers": [
+        {
+          "text": "Le silphium",
+          "correct": true
+        },
+        {
+          "text": "L'acanthe",
+          "correct": false
+        },
+        {
+          "text": "Le laurier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Très recherchée comme contraceptif, cette plante a sans doute disparu, et ses graines figuraient sur les monnaies de Cyrène.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_080",
+      "question": "Selon le poète Ovide, que provoque la flèche de plomb de Cupidon ?",
+      "answers": [
+        {
+          "text": "Le rejet de l'amour",
+          "correct": true
+        },
+        {
+          "text": "Un profond sommeil",
+          "correct": false
+        },
+        {
+          "text": "Un amour éternel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa flèche d'or fait naître l'amour : Apollon est frappé par l'or et Daphné par le plomb.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_081",
+      "question": "Qui a écrit les paroles de 'La Vie en rose', le tube de 1947 associé à Édith Piaf ?",
+      "answers": [
+        {
+          "text": "Édith Piaf elle-même",
+          "correct": true
+        },
+        {
+          "text": "Charles Trenet",
+          "correct": false
+        },
+        {
+          "text": "Jacques Prévert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La musique est signée Louiguy. La chanson est devenue un standard repris dans le monde entier.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_082",
+      "question": "Dans 'Ne me quitte pas', que promet d'offrir Jacques Brel à celle qui s'en va ?",
+      "answers": [
+        {
+          "text": "Des perles de pluie",
+          "correct": true
+        },
+        {
+          "text": "Des étoiles de givre",
+          "correct": false
+        },
+        {
+          "text": "Des diamants de rosée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brel a écrit la chanson en 1959. Nina Simone en a donné plus tard une version célèbre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_083",
+      "question": "Avec quelle actrice Serge Gainsbourg a-t-il d'abord enregistré 'Je t'aime... moi non plus' en 1967, avant la version avec Jane Birkin ?",
+      "answers": [
+        {
+          "text": "Jeanne Moreau",
+          "correct": false
+        },
+        {
+          "text": "Catherine Deneuve",
+          "correct": false
+        },
+        {
+          "text": "Brigitte Bardot",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bardot a demandé que l'enregistrement ne sorte pas. La version avec Jane Birkin, parue en 1969, a fait scandale dans plusieurs pays.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_084",
+      "question": "Quelle chanson d'amour d'Aznavour, écrite pour une série télé britannique en 1974, Elvis Costello a-t-il reprise pour le film 'Coup de foudre à Notting Hill' ?",
+      "answers": [
+        {
+          "text": "'She'",
+          "correct": true
+        },
+        {
+          "text": "'La Bohème'",
+          "correct": false
+        },
+        {
+          "text": "'Hier encore'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans sa version d'origine, 'She' a atteint la première place des ventes au Royaume-Uni en 1974.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_085",
+      "question": "Joe Dassin, qui chante 'Et si tu n'existais pas', est né dans quel pays ?",
+      "answers": [
+        {
+          "text": "En Italie",
+          "correct": false
+        },
+        {
+          "text": "Aux États-Unis",
+          "correct": true
+        },
+        {
+          "text": "En Belgique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le fils du cinéaste américain Jules Dassin, chassé d'Hollywood à l'époque du maccarthysme, et a grandi en Europe.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_086",
+      "question": "En 1988, Céline Dion a remporté l'Eurovision avec 'Ne partez pas sans moi'. Quel pays représentait-elle ?",
+      "answers": [
+        {
+          "text": "Le Canada",
+          "correct": false
+        },
+        {
+          "text": "La France",
+          "correct": false
+        },
+        {
+          "text": "La Suisse",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a gagné d'un seul point. La chanson a lancé sa carrière hors du Québec.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_087",
+      "question": "Le nom de scène 'Stromae' est un jeu de langage. De quel mot est-il le verlan ?",
+      "answers": [
+        {
+          "text": "Maestro",
+          "correct": true
+        },
+        {
+          "text": "Matelot",
+          "correct": false
+        },
+        {
+          "text": "Monsieur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chanteur belge s'appelle en réalité Paul Van Haver.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_088",
+      "question": "Dans le duo 'Tout oublier', Angèle chante avec un rappeur qui est aussi son frère. Lequel ?",
+      "answers": [
+        {
+          "text": "Damso",
+          "correct": false
+        },
+        {
+          "text": "Hamza",
+          "correct": false
+        },
+        {
+          "text": "Roméo Elvis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tous deux sont belges et sont les enfants de l'humoriste Laurence Bibot.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_089",
+      "question": "Quelle ville allemande Barbara a-t-elle célébrée en 1964 dans une chanson de réconciliation franco-allemande ?",
+      "answers": [
+        {
+          "text": "Heidelberg",
+          "correct": false
+        },
+        {
+          "text": "Cologne",
+          "correct": false
+        },
+        {
+          "text": "Göttingen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle y avait chanté et a ensuite enregistré aussi une version en allemand.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_090",
+      "question": "Serge Reggiani, l'acteur devenu chanteur de 'Sarah', est né dans quel pays ?",
+      "answers": [
+        {
+          "text": "En Italie",
+          "correct": true
+        },
+        {
+          "text": "En Espagne",
+          "correct": false
+        },
+        {
+          "text": "En Suisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est né à Reggio d'Émilie et est arrivé en France enfant, à l'âge de huit ans.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_091",
+      "question": "Pour quel sportif Édith Piaf a-t-elle écrit 'L'Hymne à l'amour' en 1949 ?",
+      "answers": [
+        {
+          "text": "Le cycliste Jacques Anquetil",
+          "correct": false
+        },
+        {
+          "text": "Le tennisman Jean Borotra",
+          "correct": false
+        },
+        {
+          "text": "Le boxeur Marcel Cerdan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cerdan est mort dans un accident d'avion quelques mois plus tard. La musique est de Marguerite Monnot.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_092",
+      "question": "Quelle romance française de 1784 a fourni la mélodie de 'Can't Help Falling in Love', chantée par Elvis Presley ?",
+      "answers": [
+        {
+          "text": "'Au clair de la lune'",
+          "correct": false
+        },
+        {
+          "text": "'Auprès de ma blonde'",
+          "correct": false
+        },
+        {
+          "text": "'Plaisir d'amour'",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La musique de 'Plaisir d'amour' est de Martini et le texte de Florian.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_093",
+      "question": "Qui a écrit 'I Will Always Love You', rendue célèbre par Whitney Houston ?",
+      "answers": [
+        {
+          "text": "Linda Ronstadt",
+          "correct": false
+        },
+        {
+          "text": "Carole King",
+          "correct": false
+        },
+        {
+          "text": "Dolly Parton",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dolly Parton l'a écrite en 1973 pour dire adieu à son mentor artistique Porter Wagoner.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_094",
+      "question": "Quelle chanson des Beatles contient des paroles en français ?",
+      "answers": [
+        {
+          "text": "'Yesterday'",
+          "correct": false
+        },
+        {
+          "text": "'Michelle'",
+          "correct": true
+        },
+        {
+          "text": "'Girl'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Paul McCartney a été aidé par la femme d'un ami, enseignante de français, pour écrire ces vers.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_095",
+      "question": "Qui a écrit 'Pour que tu m'aimes encore', chantée par Céline Dion ?",
+      "answers": [
+        {
+          "text": "Jean-Jacques Goldman",
+          "correct": true
+        },
+        {
+          "text": "Luc Plamondon",
+          "correct": false
+        },
+        {
+          "text": "Michel Berger",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson est sortie en 1995 sur l'album 'D'eux'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_096",
+      "question": "Qui a écrit les paroles des 'Feuilles mortes', immense standard du jazz ?",
+      "answers": [
+        {
+          "text": "Louis Aragon",
+          "correct": false
+        },
+        {
+          "text": "Boris Vian",
+          "correct": false
+        },
+        {
+          "text": "Jacques Prévert",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Johnny Mercer en a écrit la version anglaise, 'Autumn Leaves'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_097",
+      "question": "Que collectionne Nino dans 'Le Fabuleux Destin d'Amélie Poulain' ?",
+      "answers": [
+        {
+          "text": "Les anciennes cartes postales",
+          "correct": false
+        },
+        {
+          "text": "Les photos ratées des photomatons",
+          "correct": true
+        },
+        {
+          "text": "Les tickets de métro usagés",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Café des Deux Moulins, où travaille Amélie, existe vraiment à Montmartre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_098",
+      "question": "Quelle particularité ont tous les dialogues des 'Parapluies de Cherbourg' ?",
+      "answers": [
+        {
+          "text": "Ils sont en vers libres",
+          "correct": false
+        },
+        {
+          "text": "Ils sont muets, sous-titrés",
+          "correct": false
+        },
+        {
+          "text": "Ils sont entièrement chantés",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film de Jacques Demy a reçu la Palme d'or en 1964. La voix chantée de Catherine Deneuve est celle de Danielle Licari.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_099",
+      "question": "Quelle station balnéaire normande sert de décor au film 'Un homme et une femme' de Claude Lelouch ?",
+      "answers": [
+        {
+          "text": "Honfleur",
+          "correct": false
+        },
+        {
+          "text": "Étretat",
+          "correct": false
+        },
+        {
+          "text": "Deauville",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film a reçu la Palme d'or en 1966 et l'Oscar du meilleur film étranger.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_100",
+      "question": "Où a été reconstitué le pont des 'Amants du Pont-Neuf' de Leos Carax ?",
+      "answers": [
+        {
+          "text": "Dans un studio londonien",
+          "correct": false
+        },
+        {
+          "text": "Près de Montpellier",
+          "correct": true
+        },
+        {
+          "text": "Au bord de la Loire",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le tournage s'est étalé sur des mois et a largement dépassé le budget prévu.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_101",
+      "question": "Dans 'Casablanca', quel chant français couvre celui des soldats allemands dans le café de Rick ?",
+      "answers": [
+        {
+          "text": "La Marseillaise",
+          "correct": true
+        },
+        {
+          "text": "La Madelon",
+          "correct": false
+        },
+        {
+          "text": "Le Chant des Partisans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Beaucoup de figurants étaient des réfugiés ayant fui l'Europe.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_102",
+      "question": "Quel village de pêcheurs est devenu mondialement célèbre après 'Et Dieu... créa la femme' avec Brigitte Bardot ?",
+      "answers": [
+        {
+          "text": "Saint-Tropez",
+          "correct": true
+        },
+        {
+          "text": "Honfleur",
+          "correct": false
+        },
+        {
+          "text": "Collioure",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film a été réalisé par Roger Vadim, alors mari de Bardot.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_103",
+      "question": "Comment surnomme-t-on l'héroïne de 'Dirty Dancing', jouée par Jennifer Grey ?",
+      "answers": [
+        {
+          "text": "Baby",
+          "correct": true
+        },
+        {
+          "text": "Honey",
+          "correct": false
+        },
+        {
+          "text": "Bunny",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Patrick Swayze a coécrit et chanté 'She's Like the Wind' pour le film.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_104",
+      "question": "Dans 'Ghost', que font Demi Moore et Patrick Swayze lors de la scène la plus célèbre du film ?",
+      "answers": [
+        {
+          "text": "De la peinture",
+          "correct": false
+        },
+        {
+          "text": "De la poterie",
+          "correct": true
+        },
+        {
+          "text": "De la cuisine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La scène est accompagnée de 'Unchained Melody'. Whoopi Goldberg a reçu un Oscar pour ce film.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_105",
+      "question": "Quel soap américain est diffusé en France sous le titre 'Les Feux de l'amour' ?",
+      "answers": [
+        {
+          "text": "'Dallas'",
+          "correct": false
+        },
+        {
+          "text": "'Dynasty'",
+          "correct": false
+        },
+        {
+          "text": "'The Young and the Restless'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le feuilleton américain est né en 1973.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_106",
+      "question": "Dans quel pays est né le concept de l'émission 'Mariés au premier regard' ?",
+      "answers": [
+        {
+          "text": "Aux Pays-Bas",
+          "correct": false
+        },
+        {
+          "text": "Au Danemark",
+          "correct": true
+        },
+        {
+          "text": "Au Royaume-Uni",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'émission originale danoise date de 2013 et le format a ensuite été adapté dans de nombreux pays.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_107",
+      "question": "De quel pays vient le format d'origine de 'L'amour est dans le pré' ?",
+      "answers": [
+        {
+          "text": "Du Royaume-Uni",
+          "correct": true
+        },
+        {
+          "text": "D'Allemagne",
+          "correct": false
+        },
+        {
+          "text": "Des États-Unis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'émission est diffusée en France depuis 2005 et fait se rencontrer des agriculteurs et leurs prétendants.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_108",
+      "question": "Quel âge avaient environ les deux jeunes acteurs du 'Roméo et Juliette' de Franco Zeffirelli en 1968 ?",
+      "answers": [
+        {
+          "text": "30 ans environ",
+          "correct": false
+        },
+        {
+          "text": "15 et 16 ans",
+          "correct": true
+        },
+        {
+          "text": "22 et 24 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce choix d'acteurs aussi jeunes était rare, car la pièce est souvent jouée par des adultes.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_109",
+      "question": "Quelle chanson accompagne le célèbre slow au casque dans 'La Boum' avec Sophie Marceau ?",
+      "answers": [
+        {
+          "text": "'Sailing'",
+          "correct": false
+        },
+        {
+          "text": "'Imagine'",
+          "correct": false
+        },
+        {
+          "text": "'Reality'",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le chanteur Richard Sanderson, un Britannique, est devenu célèbre en France grâce au film.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_110",
+      "question": "Quelle chanson Jeanne Moreau chante-t-elle dans 'Jules et Jim' de François Truffaut ?",
+      "answers": [
+        {
+          "text": "'La Complainte de la butte'",
+          "correct": false
+        },
+        {
+          "text": "'Les Moulins de mon coeur'",
+          "correct": false
+        },
+        {
+          "text": "'Le Tourbillon de la vie'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson a été composée par Serge Rezvani, qui signait alors Bassiak.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_111",
+      "question": "Cyrano de Bergerac, héros de la pièce de Rostand, a-t-il vraiment existé ?",
+      "answers": [
+        {
+          "text": "Oui, c'était un maréchal de Louis XIV",
+          "correct": false
+        },
+        {
+          "text": "Non, c'est une pure invention de Rostand",
+          "correct": false
+        },
+        {
+          "text": "Oui, c'était un écrivain du XVIIe siècle",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le vrai Cyrano est né à Paris, pas en Gascogne, et a écrit des récits de voyages sur la Lune.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_112",
+      "question": "Dans la pièce de Shakespeare, quel âge Juliette est-elle sur le point d'avoir ?",
+      "answers": [
+        {
+          "text": "14 ans",
+          "correct": true
+        },
+        {
+          "text": "18 ans",
+          "correct": false
+        },
+        {
+          "text": "21 ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Shakespeare n'a pas inventé l'histoire, tirée d'un poème d'Arthur Brooke paru en 1562.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_113",
+      "question": "Selon la légende médiévale, comment Tristan et Iseut tombent-ils amoureux ?",
+      "answers": [
+        {
+          "text": "En se croisant lors d'un tournoi",
+          "correct": false
+        },
+        {
+          "text": "En échangeant des lettres pendant des années",
+          "correct": false
+        },
+        {
+          "text": "En buvant par erreur un philtre d'amour",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La légende a inspiré à Richard Wagner son opéra 'Tristan et Isolde'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_114",
+      "question": "Dans quel lieu repose le couple Abélard et Héloïse, deux amoureux du Moyen Âge ?",
+      "answers": [
+        {
+          "text": "Au cimetière de Montmartre",
+          "correct": false
+        },
+        {
+          "text": "Au cimetière du Père-Lachaise",
+          "correct": true
+        },
+        {
+          "text": "À la basilique de Saint-Denis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur tombeau y a été installé en 1817 et les amoureux y laissent traditionnellement des mots.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_115",
+      "question": "Sur quelle île se déroule le roman 'Paul et Virginie' de Bernardin de Saint-Pierre ?",
+      "answers": [
+        {
+          "text": "Sur l'île Maurice, alors nommée Île de France",
+          "correct": true
+        },
+        {
+          "text": "Sur La Réunion, alors nommée Île Bourbon",
+          "correct": false
+        },
+        {
+          "text": "Sur Madagascar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans le roman, Virginie meurt dans un naufrage plutôt que de se déshabiller pour nager.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_116",
+      "question": "Quelle mésaventure Flaubert a-t-il connue en 1857 à cause de 'Madame Bovary' ?",
+      "answers": [
+        {
+          "text": "Une condamnation à l'exil à Jersey",
+          "correct": false
+        },
+        {
+          "text": "Un procès pour outrage à la morale, qu'il a gagné",
+          "correct": true
+        },
+        {
+          "text": "Une interdiction d'écrire pendant dix ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le procureur Ernest Pinard a poursuivi plus tard la même année Baudelaire pour 'Les Fleurs du mal', lui condamné.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_117",
+      "question": "En 1944, Elsa Triolet, compagne d'Aragon, est entrée dans l'histoire littéraire. Première femme à recevoir quoi ?",
+      "answers": [
+        {
+          "text": "Le prix Médicis",
+          "correct": false
+        },
+        {
+          "text": "Le prix Goncourt",
+          "correct": true
+        },
+        {
+          "text": "Le prix Nobel de littérature",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle l'a reçu pour 'Le premier accroc coûte deux cents francs'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_118",
+      "question": "Gala, première épouse du poète Paul Éluard, a quitté celui-ci pour épouser quel peintre ?",
+      "answers": [
+        {
+          "text": "Pablo Picasso",
+          "correct": false
+        },
+        {
+          "text": "Salvador Dalí",
+          "correct": true
+        },
+        {
+          "text": "René Magritte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gala est restée la muse de Dalí pendant des décennies.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_119",
+      "question": "Selon le mythe, quelle erreur Orphée commet-il en remontant des Enfers avec Eurydice ?",
+      "answers": [
+        {
+          "text": "Il lui adresse la parole",
+          "correct": false
+        },
+        {
+          "text": "Il arrête de jouer de la lyre",
+          "correct": false
+        },
+        {
+          "text": "Il se retourne pour la regarder",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eurydice disparaît alors définitivement dans le royaume des morts.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_120",
+      "question": "Dans le mythe de Cupidon et Psyché, comment Psyché perd-elle son amant invisible ?",
+      "answers": [
+        {
+          "text": "Elle brise un miroir enchanté",
+          "correct": false
+        },
+        {
+          "text": "Elle prononce son nom à voix haute",
+          "correct": false
+        },
+        {
+          "text": "Elle l'éclaire d'une lampe et une goutte d'huile le réveille",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot grec 'psyché' signifie à la fois 'âme' et 'papillon'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_121",
+      "question": "Qui a écrit en 1740 la première version connue du conte 'La Belle et la Bête' ?",
+      "answers": [
+        {
+          "text": "Madame d'Aulnoy",
+          "correct": false
+        },
+        {
+          "text": "Madame de Villeneuve",
+          "correct": true
+        },
+        {
+          "text": "Charles Perrault",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La version courte la plus célèbre est de Madame Leprince de Beaumont, publiée en 1756.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_122",
+      "question": "Sous quelle forme est écrit le roman 'Les Liaisons dangereuses' de Laclos ?",
+      "answers": [
+        {
+          "text": "Des dialogues de théâtre",
+          "correct": false
+        },
+        {
+          "text": "Un journal intime",
+          "correct": false
+        },
+        {
+          "text": "Une suite de lettres",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roman est paru en 1782 et son auteur était officier d'artillerie.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_123",
+      "question": "D'après son propre récit dans 'La Vita nuova', à quel âge Dante voit-il Béatrice pour la première fois ?",
+      "answers": [
+        {
+          "text": "À neuf ans",
+          "correct": true
+        },
+        {
+          "text": "À vingt et un ans",
+          "correct": false
+        },
+        {
+          "text": "À quinze ans",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Béatrice épousera un autre homme et mourra jeune. Elle guide ensuite le poète au Paradis dans la 'Divine Comédie'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_124",
+      "question": "Selon le mythe, quel détroit Léandre traverse-t-il chaque nuit à la nage pour rejoindre Héro ?",
+      "answers": [
+        {
+          "text": "Le détroit de Messine",
+          "correct": false
+        },
+        {
+          "text": "Le Bosphore",
+          "correct": false
+        },
+        {
+          "text": "L'Hellespont, aujourd'hui les Dardanelles",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Héro allumait une lampe au sommet d'une tour pour le guider.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_125",
+      "question": "À l'origine, quel couple de la 'Divine Comédie' de Dante représentait 'Le Baiser' de Rodin ?",
+      "answers": [
+        {
+          "text": "Orphée et Eurydice",
+          "correct": false
+        },
+        {
+          "text": "Paolo et Francesca",
+          "correct": true
+        },
+        {
+          "text": "Dante et Béatrice",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La sculpture faisait d'abord partie de 'La Porte de l'Enfer'. Paolo y tient encore un livre dans la main.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_126",
+      "question": "De quoi est en partie recouvert 'Le Baiser' de Gustav Klimt ?",
+      "answers": [
+        {
+          "text": "De feuilles d'or",
+          "correct": true
+        },
+        {
+          "text": "De dentelle blanche",
+          "correct": false
+        },
+        {
+          "text": "De plumes de paon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le tableau est conservé à Vienne.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_127",
+      "question": "Quelle femme apparaît dans de nombreuses toiles de Chagall, souvent flottant dans les airs avec lui ?",
+      "answers": [
+        {
+          "text": "Bella, son épouse",
+          "correct": true
+        },
+        {
+          "text": "Gala, muse de Dalí",
+          "correct": false
+        },
+        {
+          "text": "Dora Maar, compagne de Picasso",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chagall a gardé ce thème des amoureux volants pendant toute sa carrière.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_128",
+      "question": "Dans quel cimetière parisien trouve-t-on un 'Baiser' de Brancusi sculpté sur une tombe ?",
+      "answers": [
+        {
+          "text": "Au cimetière du Montparnasse",
+          "correct": true
+        },
+        {
+          "text": "Au cimetière de Passy",
+          "correct": false
+        },
+        {
+          "text": "Au cimetière de Montmartre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans cette sculpture de 1909, les deux amants ne forment qu'un seul bloc de pierre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_129",
+      "question": "Dans 'Les Amants' de René Magritte, que cache-t-on aux deux personnes qui s'embrassent ?",
+      "answers": [
+        {
+          "text": "Leurs visages, voilés d'un tissu",
+          "correct": true
+        },
+        {
+          "text": "Leurs mains, serrées dans des gants",
+          "correct": false
+        },
+        {
+          "text": "Leurs yeux, fermés par des masques",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Magritte, peintre belge, en a réalisé deux versions en 1928.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_130",
+      "question": "Pour séduire une femelle, le manchot Adélie lui offre quoi ?",
+      "answers": [
+        {
+          "text": "Un poisson",
+          "correct": false
+        },
+        {
+          "text": "Un caillou",
+          "correct": true
+        },
+        {
+          "text": "Une plume",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les cailloux servent ensuite à construire le nid, et certains mâles en volent aux voisins.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_131",
+      "question": "Chez l'hippocampe, qui porte les petits dans une poche ?",
+      "answers": [
+        {
+          "text": "La femelle",
+          "correct": false
+        },
+        {
+          "text": "Les deux à tour de rôle",
+          "correct": false
+        },
+        {
+          "text": "Le mâle",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon l'espèce, le mâle donne naissance à plusieurs centaines de petits.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_132",
+      "question": "Quel grand oiseau marin forme souvent un couple fidèle pour la vie après une parade nuptiale dansée ?",
+      "answers": [
+        {
+          "text": "Le canard colvert",
+          "correct": false
+        },
+        {
+          "text": "L'albatros",
+          "correct": true
+        },
+        {
+          "text": "Le goéland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les partenaires perfectionnent leur danse au fil des années.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_133",
+      "question": "Chez quel insecte le mâle risque-t-il de finir dévoré par sa partenaire après l'accouplement ?",
+      "answers": [
+        {
+          "text": "La mante religieuse",
+          "correct": true
+        },
+        {
+          "text": "La coccinelle",
+          "correct": false
+        },
+        {
+          "text": "Le criquet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cela n'arrive pas à chaque fois, mais assez souvent pour donner à l'insecte sa réputation.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_134",
+      "question": "Quel petit poisson japonais dessine sur le sable des cercles géométriques d'environ deux mètres pour séduire ?",
+      "answers": [
+        {
+          "text": "Un hippocampe",
+          "correct": false
+        },
+        {
+          "text": "Un poisson-clown",
+          "correct": false
+        },
+        {
+          "text": "Un poisson-globe",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Longtemps un mystère, l'auteur de ces cercles n'a été identifié qu'en 2011. Ils servent de nid où la femelle vient pondre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_135",
+      "question": "Que devient la somptueuse traîne du paon après la saison des amours ?",
+      "answers": [
+        {
+          "text": "Elle pâlit sans jamais tomber",
+          "correct": false
+        },
+        {
+          "text": "Elle tombe puis repousse l'année suivante",
+          "correct": true
+        },
+        {
+          "text": "Elle reste intacte toute sa vie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces plumes ne sont pas la queue elle-même : elles poussent au-dessus d'elle.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_136",
+      "question": "Chez le crapaud accoucheur, le mâle transporte quoi autour de ses pattes arrière ?",
+      "answers": [
+        {
+          "text": "Sa partenaire, accrochée à son dos",
+          "correct": false
+        },
+        {
+          "text": "Les œufs, enroulés en chapelet",
+          "correct": true
+        },
+        {
+          "text": "Des brins d'herbe tressés en nid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il les garde jusqu'à l'éclosion, puis les dépose dans l'eau. En France, on l'appelle aussi l'alyte.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_137",
+      "question": "Que lance l'escargot de jardin à son partenaire avant l'accouplement ?",
+      "answers": [
+        {
+          "text": "Une goutte de venin",
+          "correct": false
+        },
+        {
+          "text": "Un dard calcaire",
+          "correct": true
+        },
+        {
+          "text": "Un jet de bave toxique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque escargot est à la fois mâle et femelle, et le dard aide ses spermatozoïdes à survivre.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_138",
+      "question": "Pourquoi les loutres de mer se tiennent-elles souvent la patte pendant leur sommeil ?",
+      "answers": [
+        {
+          "text": "Pour partager leur nourriture",
+          "correct": false
+        },
+        {
+          "text": "Pour ne pas dériver chacune de son côté",
+          "correct": true
+        },
+        {
+          "text": "Pour se débarrasser des algues",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elles s'enroulent parfois aussi dans des algues pour rester en place.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_139",
+      "question": "Que devient le faux-bourdon qui féconde une reine abeille ?",
+      "answers": [
+        {
+          "text": "Il meurt aussitôt",
+          "correct": true
+        },
+        {
+          "text": "Il devient gardien de la ruche",
+          "correct": false
+        },
+        {
+          "text": "Il devient roi de la ruche",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'accouplement a lieu en plein vol et la reine s'accouple avec de nombreux mâles.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_140",
+      "question": "Quel oiseau australien construit une tonnelle décorée d'objets souvent bleus pour séduire ?",
+      "answers": [
+        {
+          "text": "L'oiseau jardinier",
+          "correct": true
+        },
+        {
+          "text": "Le pic-vert",
+          "correct": false
+        },
+        {
+          "text": "Le martin-pêcheur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Certains mâles peignent même l'intérieur avec des baies écrasées.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_141",
+      "question": "Quel oiseau gonfle une énorme poche rouge sous le bec pour séduire ?",
+      "answers": [
+        {
+          "text": "Le toucan",
+          "correct": false
+        },
+        {
+          "text": "Le perroquet",
+          "correct": false
+        },
+        {
+          "text": "La frégate",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mâle doit rester gonflé longtemps pour attirer l'attention d'une femelle en vol.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_142",
+      "question": "En argot, que signifie 'rouler une galoche' ?",
+      "answers": [
+        {
+          "text": "Danser un slow",
+          "correct": false
+        },
+        {
+          "text": "Embrasser avec la langue",
+          "correct": true
+        },
+        {
+          "text": "Offrir un bouquet de fleurs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En anglais, ce baiser s'appelle un 'French kiss'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_143",
+      "question": "Combien de fois bat environ le cœur d'un adulte au repos en une journée ?",
+      "answers": [
+        {
+          "text": "Environ 10 000 fois",
+          "correct": false
+        },
+        {
+          "text": "Environ 1 million de fois",
+          "correct": false
+        },
+        {
+          "text": "Environ 100 000 fois",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il pompe aussi plusieurs milliers de litres de sang par jour.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_144",
+      "question": "Quelle hormone, souvent appelée 'hormone des câlins', est libérée lors d'une étreinte ?",
+      "answers": [
+        {
+          "text": "La mélatonine",
+          "correct": false
+        },
+        {
+          "text": "L'ocytocine",
+          "correct": true
+        },
+        {
+          "text": "L'insuline",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle joue aussi un rôle dans l'accouchement et l'allaitement.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_145",
+      "question": "De quel côté la majorité des gens inclinent-ils la tête pour s'embrasser ?",
+      "answers": [
+        {
+          "text": "Vers la gauche",
+          "correct": false
+        },
+        {
+          "text": "Vers la droite",
+          "correct": true
+        },
+        {
+          "text": "Autant d'un côté que de l'autre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une étude de 2003 a observé des couples dans des gares, aéroports et parcs : environ deux tiers tournaient à droite.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_146",
+      "question": "Comment appelle-t-on la peur d'embrasser ?",
+      "answers": [
+        {
+          "text": "La philématophobie",
+          "correct": true
+        },
+        {
+          "text": "La glossophobie",
+          "correct": false
+        },
+        {
+          "text": "La gamophobie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La gamophobie est la peur du mariage, et la glossophobie celle de parler en public.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_147",
+      "question": "Le 'syndrome du cœur brisé' porte le nom médical de 'Takotsubo'. Que désigne ce mot en japonais ?",
+      "answers": [
+        {
+          "text": "Une fleur de cerisier",
+          "correct": false
+        },
+        {
+          "text": "Un piège à poulpes",
+          "correct": true
+        },
+        {
+          "text": "Un oiseau sacré",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La forme du cœur pendant la crise ressemble à celle de ce pot. Un choc émotionnel violent peut la déclencher.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_148",
+      "question": "Selon une croyance antique, l'annulaire gauche serait relié par une veine à quel organe ?",
+      "answers": [
+        {
+          "text": "Au cœur",
+          "correct": true
+        },
+        {
+          "text": "Au cerveau",
+          "correct": false
+        },
+        {
+          "text": "À l'estomac",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les Romains parlaient de la 'vena amoris', une veine qui n'existe pas en réalité.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_149",
+      "question": "Selon la tradition, qui a offert en 1477 une des premières bagues de fiançailles en diamant à Marie de Bourgogne ?",
+      "answers": [
+        {
+          "text": "Maximilien d'Autriche",
+          "correct": true
+        },
+        {
+          "text": "Charles le Téméraire",
+          "correct": false
+        },
+        {
+          "text": "Louis XI",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Maximilien l'a épousée la même année à Gand.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_150",
+      "question": "Dans le Sud-Ouest, que sert-on traditionnellement aux jeunes mariés tard dans la nuit ou au petit matin ?",
+      "answers": [
+        {
+          "text": "Le tourin, une soupe à l'ail",
+          "correct": true
+        },
+        {
+          "text": "Le pot-au-feu",
+          "correct": false
+        },
+        {
+          "text": "La bouillabaisse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On disait que cette soupe redonnait des forces aux mariés.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_151",
+      "question": "Quel gâteau de mariage français est un cône de petits choux caramélisés ?",
+      "answers": [
+        {
+          "text": "L'opéra",
+          "correct": false
+        },
+        {
+          "text": "Le croquembouche",
+          "correct": true
+        },
+        {
+          "text": "Le mille-feuille",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom vient de 'croque en bouche'.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_152",
+      "question": "Quelle reine a popularisé la robe de mariée blanche lors de son mariage en 1840 ?",
+      "answers": [
+        {
+          "text": "Marie-Antoinette",
+          "correct": false
+        },
+        {
+          "text": "La reine Victoria",
+          "correct": true
+        },
+        {
+          "text": "La reine Élisabeth Ire",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Avant elle, les mariées portaient souvent leur plus belle robe, quelle qu'en soit la couleur.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_153",
+      "question": "En France, quelle cérémonie est obligatoire avant tout mariage religieux ?",
+      "answers": [
+        {
+          "text": "Un contrat devant notaire",
+          "correct": false
+        },
+        {
+          "text": "Le mariage civil à la mairie",
+          "correct": true
+        },
+        {
+          "text": "Une annonce dans un journal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La cérémonie religieuse n'a aucune valeur légale en France.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_154",
+      "question": "Depuis 1959, quel mariage inattendu le droit français autorise-t-il avec l'accord du Président ?",
+      "answers": [
+        {
+          "text": "Sans passer par la mairie",
+          "correct": false
+        },
+        {
+          "text": "Avec plus d'un conjoint",
+          "correct": false
+        },
+        {
+          "text": "Avec un fiancé décédé",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La loi a été adoptée après la rupture du barrage de Malpasset, en décembre 1959.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_155",
+      "question": "Dans la comptine anglo-saxonne du mariage ('quelque chose de vieux, de neuf, d'emprunté...'), quelle couleur est citée ?",
+      "answers": [
+        {
+          "text": "Le rouge",
+          "correct": false
+        },
+        {
+          "text": "Le vert",
+          "correct": false
+        },
+        {
+          "text": "Le bleu",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le bleu symbolise traditionnellement la fidélité.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_156",
+      "question": "Quel âge a Juliette au début de « Roméo et Juliette » de Shakespeare ?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 5,
+      "max": 40,
+      "unit": "ans",
+      "difficulty": "medium",
+      "fun_fact": "Son père dit qu'elle n'a pas encore vu quatorze étés ; Shakespeare l'a rajeunie par rapport à sa source.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_157",
+      "question": "Combien d'épouses Henri VIII d'Angleterre a-t-il eues en tout ?",
+      "type": "estimate",
+      "answer": 6,
+      "min": 0,
+      "max": 20,
+      "unit": "épouses",
+      "difficulty": "easy",
+      "fun_fact": "Deux mariages ont été annulés, deux épouses exécutées, une est morte après avoir donné naissance à l'héritier, et Catherine Parr lui a survécu.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_158",
+      "question": "Combien de sonnets compte le recueil de Shakespeare publié en 1609 ?",
+      "type": "estimate",
+      "answer": 154,
+      "min": 0,
+      "max": 500,
+      "unit": "sonnets",
+      "difficulty": "medium",
+      "fun_fact": "La plupart s'adressent à un jeune homme et à une « dame brune » ; le célèbre « Shall I compare thee to a summer's day » porte le numéro 18.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_159",
+      "question": "En quelle année le duc Charles d'Orléans a-t-il écrit, à la Tour de Londres, le plus ancien poème de Saint-Valentin conservé ?",
+      "type": "estimate",
+      "answer": 1415,
+      "min": 1200,
+      "max": 1800,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Capturé à Azincourt, il écrivait à son épouse ; le manuscrit est conservé à la British Library.",
+      "category": "Saint-Valentin"
+    },
+    {
+      "id": "saint_valentin_fr_160",
+      "question": "Pendant combien de semaines « I Will Always Love You » de Whitney Houston est-elle restée n° 1 du Billboard Hot 100 américain en 1992-93 ?",
+      "type": "estimate",
+      "answer": 14,
+      "min": 0,
+      "max": 40,
+      "unit": "semaines",
+      "difficulty": "hard",
+      "fun_fact": "La chanson a été écrite par Dolly Parton en 1973 comme adieu à son mentor Porter Wagoner.",
+      "category": "Saint-Valentin"
+    }
+  ]
+}

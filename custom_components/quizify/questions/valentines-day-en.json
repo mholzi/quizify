@@ -1,0 +1,3328 @@
+{
+  "name": "Valentine's Day",
+  "language": "en",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "02-01",
+    "end": "02-14",
+    "label": "💘 Valentine's season"
+  },
+  "questions": [
+    {
+      "id": "valentines_day_en_001",
+      "question": "In 1969 the Catholic Church changed something about the feast of St Valentine. What?",
+      "answers": [
+        {
+          "text": "It moved the feast to Easter week",
+          "correct": false
+        },
+        {
+          "text": "It made the feast last two days",
+          "correct": false
+        },
+        {
+          "text": "It dropped the feast from its general calendar",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Church still recognises him as a saint and local calendars may keep the feast, but very little reliable information about his life survives.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_002",
+      "question": "According to legend, how did the jailed Valentine sign a farewell note to the jailer's daughter?",
+      "answers": [
+        {
+          "text": "'Yours until death'",
+          "correct": false
+        },
+        {
+          "text": "'From your Valentine'",
+          "correct": true
+        },
+        {
+          "text": "'Your faithful priest'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The tale is a later legend and does not appear in the earliest records, but it is often told as the origin of signing cards this way.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_003",
+      "question": "According to legend, why did Emperor Claudius II throw Valentine into prison?",
+      "answers": [
+        {
+          "text": "For stealing from the imperial treasury",
+          "correct": false
+        },
+        {
+          "text": "For secretly marrying young couples",
+          "correct": true
+        },
+        {
+          "text": "For mocking him in poems",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The legend says the emperor had banned marriage for young soldiers, believing single men fought better.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_004",
+      "question": "Which ancient Roman festival in mid-February, with priests running around in goat skins, is often linked to Valentine's Day?",
+      "answers": [
+        {
+          "text": "Lupercalia",
+          "correct": true
+        },
+        {
+          "text": "Saturnalia",
+          "correct": false
+        },
+        {
+          "text": "Floralia",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Historians doubt the neat story that the Church simply replaced Lupercalia with St Valentine's Day.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_005",
+      "question": "Relics said to be St Valentine's were given by Pope Gregory XVI in 1836 to a church in which city?",
+      "answers": [
+        {
+          "text": "Dublin",
+          "correct": true
+        },
+        {
+          "text": "Galway",
+          "correct": false
+        },
+        {
+          "text": "Cork",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "They rest in Whitefriar Street Carmelite Church, where couples still visit around 14 February.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_006",
+      "question": "Besides lovers, St Valentine is traditionally invoked as a patron saint against which ailment?",
+      "answers": [
+        {
+          "text": "Toothache",
+          "correct": false
+        },
+        {
+          "text": "Epilepsy",
+          "correct": true
+        },
+        {
+          "text": "Seasickness",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Epilepsy was once called 'St Valentine's sickness' in some German-speaking regions.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_007",
+      "question": "In Chaucer's 14th-century poem 'Parlement of Foules', what happens on St Valentine's Day?",
+      "answers": [
+        {
+          "text": "Birds gather to choose their mates",
+          "correct": true
+        },
+        {
+          "text": "Knights draw lots for ladies",
+          "correct": false
+        },
+        {
+          "text": "Villagers crown a love queen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Many scholars see this poem as one of the earliest literary links between the saint's day and romance.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_008",
+      "question": "A famous early valentine poem, written around 1415, was composed by a captured French duke in which London landmark?",
+      "answers": [
+        {
+          "text": "Westminster Abbey",
+          "correct": false
+        },
+        {
+          "text": "The Tower of London",
+          "correct": true
+        },
+        {
+          "text": "Hampton Court",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Charles, Duke of Orleans, was captured at Agincourt in 1415 and held in England for around 25 years; the manuscript is in the British Library.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_009",
+      "question": "The name Valentine comes from a Latin word meaning what?",
+      "answers": [
+        {
+          "text": "Faithful",
+          "correct": false
+        },
+        {
+          "text": "Beloved",
+          "correct": false
+        },
+        {
+          "text": "Strong, healthy",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The same root gave us words like 'valiant' and 'value'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_010",
+      "question": "On Valentine's Day 1400, King Charles VI of France is said to have founded a 'Court of Love'. What was it meant to judge?",
+      "answers": [
+        {
+          "text": "Disputes between dowry lawyers",
+          "correct": false
+        },
+        {
+          "text": "Poetry contests and lovers' quarrels",
+          "correct": true
+        },
+        {
+          "text": "Royal marriage contracts",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Charles VI is better remembered as 'the Mad' because of his bouts of mental illness.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_011",
+      "question": "In Rome's church of Santa Maria in Cosmedin, what decorates the skull said to be St Valentine's?",
+      "answers": [
+        {
+          "text": "A crown of flowers",
+          "correct": true
+        },
+        {
+          "text": "A velvet hood",
+          "correct": false
+        },
+        {
+          "text": "A silver mask",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The same church houses the Mouth of Truth marble disc that Audrey Hepburn made famous in Roman Holiday.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_012",
+      "question": "In Japan, what is the chocolate women give to bosses and colleagues out of social duty called?",
+      "answers": [
+        {
+          "text": "Jibun-choco",
+          "correct": false
+        },
+        {
+          "text": "Giri-choco",
+          "correct": true
+        },
+        {
+          "text": "Honmei-choco",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 2018 Godiva Japan ran a newspaper ad urging women to stop giving giri-choco; 'giri' means obligation.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_013",
+      "question": "In Japan, men traditionally return Valentine's gifts a month later on which date?",
+      "answers": [
+        {
+          "text": "1 March",
+          "correct": false
+        },
+        {
+          "text": "1 April",
+          "correct": false
+        },
+        {
+          "text": "14 March",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The custom later spread to South Korea, Taiwan and parts of China.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_014",
+      "question": "In Japan, who traditionally gives chocolate on 14 February?",
+      "answers": [
+        {
+          "text": "Children to teachers",
+          "correct": false
+        },
+        {
+          "text": "Women to men",
+          "correct": true
+        },
+        {
+          "text": "Men to women",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many Japanese women now also buy chocolate for friends and for themselves, and department stores hold huge chocolate fairs.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_015",
+      "question": "In Japan, what is chocolate that women buy as a treat for themselves on 14 February called?",
+      "answers": [
+        {
+          "text": "Jibun-choco",
+          "correct": true
+        },
+        {
+          "text": "Tomo-choco",
+          "correct": false
+        },
+        {
+          "text": "Honmei-choco",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Jibun' means 'oneself'; chocolate for close friends is called tomo-choco.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_016",
+      "question": "According to the most common account, White Day in Japan began as a sweet-shop campaign for which treat?",
+      "answers": [
+        {
+          "text": "Rice crackers",
+          "correct": false
+        },
+        {
+          "text": "Marshmallows",
+          "correct": true
+        },
+        {
+          "text": "Cheesecake",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A Fukuoka confectioner is usually credited with pushing it in the late 1970s as Marshmallow Day, though other trade groups also claim a role.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_017",
+      "question": "In Japan's 'sanbai-gaeshi' custom, how much should a man's White Day gift be worth?",
+      "answers": [
+        {
+          "text": "Half the Valentine gift",
+          "correct": false
+        },
+        {
+          "text": "The same as the Valentine gift",
+          "correct": false
+        },
+        {
+          "text": "Three times the Valentine gift",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sanbai-gaeshi means 'triple return', though many Japanese treat it as a joke rather than a rule.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_018",
+      "question": "Wales has its own lovers' day on 25 January, named after which saint?",
+      "answers": [
+        {
+          "text": "St Teilo",
+          "correct": false
+        },
+        {
+          "text": "St David",
+          "correct": false
+        },
+        {
+          "text": "St Dwynwen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Legend says she was one of the many daughters of the fifth-century King Brychan.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_019",
+      "question": "According to legend, where did St Dwynwen retire to after her love ended unhappily?",
+      "answers": [
+        {
+          "text": "Bardsey Island",
+          "correct": false
+        },
+        {
+          "text": "Caldey Island",
+          "correct": false
+        },
+        {
+          "text": "Llanddwyn Island, Anglesey",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "At her well there, the movements of sacred fish were said to foretell the fortunes of lovers.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_020",
+      "question": "In the legend of St Dwynwen, an angel grants her three wishes. Which one was among them?",
+      "answers": [
+        {
+          "text": "That she would become a queen",
+          "correct": false
+        },
+        {
+          "text": "That she would live forever",
+          "correct": false
+        },
+        {
+          "text": "That she would never marry",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In the story, the potion she took to forget her sweetheart Maelon turned him into a block of ice.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_021",
+      "question": "What handcrafted item have Welsh suitors traditionally carved as a love token?",
+      "answers": [
+        {
+          "text": "A wooden spoon",
+          "correct": true
+        },
+        {
+          "text": "A wooden comb",
+          "correct": false
+        },
+        {
+          "text": "A wooden ring",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many include keys, hearts and a ball trapped in a cage, all carved from a single piece of wood.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_022",
+      "question": "On a traditional Welsh love spoon, what does a carved wheel signify?",
+      "answers": [
+        {
+          "text": "'I want a big family'",
+          "correct": false
+        },
+        {
+          "text": "'I will work hard for you'",
+          "correct": true
+        },
+        {
+          "text": "'I will keep your secrets'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A ball trapped in a cage is the motif often read as the number of children hoped for.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_023",
+      "question": "Finland's name for 14 February, Ystavanpaiva, translates as what?",
+      "answers": [
+        {
+          "text": "Friend's Day",
+          "correct": true
+        },
+        {
+          "text": "Heart's Day",
+          "correct": false
+        },
+        {
+          "text": "Sweetheart's Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Estonia's 'sobrapaev' means the same, and in both countries cards go to friends as well as partners.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_024",
+      "question": "In South Korea, a love-themed day falls on which date of nearly every month?",
+      "answers": [
+        {
+          "text": "The 1st",
+          "correct": false
+        },
+        {
+          "text": "The 20th",
+          "correct": false
+        },
+        {
+          "text": "The 14th",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "January's is Diary Day, when couples traditionally swap diaries for the year.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_025",
+      "question": "On 14 April in South Korea, singles who got nothing in February or March traditionally eat what?",
+      "answers": [
+        {
+          "text": "Black sesame porridge",
+          "correct": false
+        },
+        {
+          "text": "Black bean noodles",
+          "correct": true
+        },
+        {
+          "text": "Black rice cake",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The day is called Black Day, and some singles even dress in black.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_026",
+      "question": "Which day does South Korea's 14th-of-the-month calendar assign to 14 June?",
+      "answers": [
+        {
+          "text": "Hug Day",
+          "correct": false
+        },
+        {
+          "text": "Kiss Day",
+          "correct": true
+        },
+        {
+          "text": "Rose Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hug Day comes at the very end of the cycle, on 14 December.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_027",
+      "question": "In Slovenian folklore, what does St Valentine supposedly bring on 14 February?",
+      "answers": [
+        {
+          "text": "The first swallow",
+          "correct": false
+        },
+        {
+          "text": "The first lamb",
+          "correct": false
+        },
+        {
+          "text": "The key to the roots",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Slovenes traditionally say that birds marry on St Gregory's Day, 12 March.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_028",
+      "question": "Which first spring flower is traditionally tucked into a Danish gaekkebrev, a paper-cut love poem?",
+      "answers": [
+        {
+          "text": "A crocus",
+          "correct": false
+        },
+        {
+          "text": "A daffodil",
+          "correct": false
+        },
+        {
+          "text": "A snowdrop",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Gaek' means joker or fool, and the Danish word for snowdrop, 'vintergaek', means 'winter fool'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_029",
+      "question": "How does the anonymous sender sign a Danish gaekkebrev?",
+      "answers": [
+        {
+          "text": "With their postcode",
+          "correct": false
+        },
+        {
+          "text": "With dots, one for each letter of their name",
+          "correct": true
+        },
+        {
+          "text": "With a drawn flower",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "If the recipient guesses the sender, they win an Easter egg; if they guess wrong, they owe one.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_030",
+      "question": "Which large-scale Valentine's event do many Philippine cities stage, often free of charge?",
+      "answers": [
+        {
+          "text": "Mass proposals",
+          "correct": false
+        },
+        {
+          "text": "Mass honeymoon cruises",
+          "correct": false
+        },
+        {
+          "text": "Mass weddings",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many of the couples have already lived together for years.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_031",
+      "question": "Brazil's lovers' day, Dia dos Namorados, falls on 12 June, the eve of the feast of which saint?",
+      "answers": [
+        {
+          "text": "St Francis",
+          "correct": false
+        },
+        {
+          "text": "St Christopher",
+          "correct": false
+        },
+        {
+          "text": "St Anthony",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Single women traditionally perform charms to St Anthony in the hope of finding a husband.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_032",
+      "question": "Each year thousands of letters addressed to Shakespeare's Juliet arrive in which Italian city?",
+      "answers": [
+        {
+          "text": "Padua",
+          "correct": false
+        },
+        {
+          "text": "Verona",
+          "correct": true
+        },
+        {
+          "text": "Mantua",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Volunteers reply by hand, and the famous balcony of her 'house' is a 20th-century addition.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_033",
+      "question": "Which ancient Persian festival honouring love, women and the earth is sometimes called Iran's Valentine's Day?",
+      "answers": [
+        {
+          "text": "Sepandarmazgan",
+          "correct": true
+        },
+        {
+          "text": "Chaharshanbe Suri",
+          "correct": false
+        },
+        {
+          "text": "Yalda",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It is named after Spenta Armaiti, the Zoroastrian guardian spirit of the earth.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_034",
+      "question": "In the Chinese Qixi legend, which birds form a bridge so two separated lovers can meet?",
+      "answers": [
+        {
+          "text": "Cranes",
+          "correct": false
+        },
+        {
+          "text": "Swallows",
+          "correct": false
+        },
+        {
+          "text": "Magpies",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The cowherd and the weaver girl are identified with the stars Altair and Vega, split by the Milky Way.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_035",
+      "question": "Qixi, the Chinese lovers' festival, falls on which day of the lunar calendar?",
+      "answers": [
+        {
+          "text": "The first day of the first month",
+          "correct": false
+        },
+        {
+          "text": "The seventh day of the seventh month",
+          "correct": true
+        },
+        {
+          "text": "The fifteenth day of the eighth month",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It usually lands in August, and girls traditionally showed off their needlework skills.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_036",
+      "question": "Why do many Chinese couples treat 20 May as a day of love?",
+      "answers": [
+        {
+          "text": "It was the date of the first Beijing mass wedding",
+          "correct": false
+        },
+        {
+          "text": "It is the birthday of the Qixi weaver girl",
+          "correct": false
+        },
+        {
+          "text": "The digits 5-2-0 sound like 'I love you'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Large numbers of couples choose that date to register their marriage.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_037",
+      "question": "In Colombia, the 'Day of Love and Friendship' is celebrated in which month?",
+      "answers": [
+        {
+          "text": "September",
+          "correct": true
+        },
+        {
+          "text": "February",
+          "correct": false
+        },
+        {
+          "text": "June",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Colombians mark it with the secret-friend gift exchange known as 'amigo secreto'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_038",
+      "question": "On Catalonia's Sant Jordi, 23 April, what do women traditionally give men?",
+      "answers": [
+        {
+          "text": "A book",
+          "correct": true
+        },
+        {
+          "text": "A bottle of wine",
+          "correct": false
+        },
+        {
+          "text": "A scarf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "UNESCO chose 23 April for World Book Day partly inspired by this Catalan tradition.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_039",
+      "question": "In the Sant Jordi legend, what grew from the blood of the slain dragon?",
+      "answers": [
+        {
+          "text": "A field of poppies",
+          "correct": false
+        },
+        {
+          "text": "A golden apple tree",
+          "correct": false
+        },
+        {
+          "text": "A red rose bush",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "St George is also the patron saint of England, Georgia and Portugal.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_040",
+      "question": "Bulgaria's 14 February is also Trifon Zarezan, a folk feast centred on which task?",
+      "answers": [
+        {
+          "text": "Pruning the vines",
+          "correct": true
+        },
+        {
+          "text": "Shearing the sheep",
+          "correct": false
+        },
+        {
+          "text": "Sowing the wheat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Revellers pour wine over the vines and crown a 'king of the vineyard'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_041",
+      "question": "Romania's own lovers' day, Dragobete, falls on which date?",
+      "answers": [
+        {
+          "text": "24 February",
+          "correct": true
+        },
+        {
+          "text": "14 March",
+          "correct": false
+        },
+        {
+          "text": "1 March",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tradition says that birds start pairing up that day, and young villagers share a Dragobete kiss.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_042",
+      "question": "Which Jewish holiday on the 15th of Av is often called Israel's day of love?",
+      "answers": [
+        {
+          "text": "Tu BiShvat",
+          "correct": false
+        },
+        {
+          "text": "Purim",
+          "correct": false
+        },
+        {
+          "text": "Tu B'Av",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Mishnah describes unmarried women dancing in the vineyards in borrowed white dresses.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_043",
+      "question": "On Valentine's Day 2014, Pope Francis welcomed thousands of whom to St Peter's Square?",
+      "answers": [
+        {
+          "text": "Engaged couples",
+          "correct": true
+        },
+        {
+          "text": "Retired priests",
+          "correct": false
+        },
+        {
+          "text": "Golden-wedding couples",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He told them that three words, 'may I', 'thank you' and 'sorry', keep a marriage alive.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_044",
+      "question": "Which West African cocoa producer marks 14 February as National Chocolate Day?",
+      "answers": [
+        {
+          "text": "Ghana",
+          "correct": true
+        },
+        {
+          "text": "Nigeria",
+          "correct": false
+        },
+        {
+          "text": "Ivory Coast",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was launched in 2007 to boost local chocolate eating and tourism.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_045",
+      "question": "In India's popular 'Valentine Week', which day opens the week on 7 February?",
+      "answers": [
+        {
+          "text": "Teddy Day",
+          "correct": false
+        },
+        {
+          "text": "Rose Day",
+          "correct": true
+        },
+        {
+          "text": "Hug Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Propose, Chocolate, Teddy, Promise, Hug and Kiss Day follow before 14 February.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_046",
+      "question": "Which Umbrian city, where Valentine is said to have been bishop, holds a 14 February lovers' festival?",
+      "answers": [
+        {
+          "text": "Gubbio",
+          "correct": false
+        },
+        {
+          "text": "Orvieto",
+          "correct": false
+        },
+        {
+          "text": "Terni",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Its basilica of San Valentino holds relics of the saint, who is traditionally placed in the 3rd century.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_047",
+      "question": "On Chap Goh Mei in Malaysia, single women traditionally throw what into the sea hoping to find a husband?",
+      "answers": [
+        {
+          "text": "Red roses",
+          "correct": false
+        },
+        {
+          "text": "Mandarin oranges",
+          "correct": true
+        },
+        {
+          "text": "Origami cranes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Women often wrote their names and phone numbers on the fruit; the day is seen as a Chinese Valentine's Day.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_048",
+      "question": "Sweden's name for 14 February, 'Alla hjartans dag', literally means what?",
+      "answers": [
+        {
+          "text": "All Hearts' Day",
+          "correct": true
+        },
+        {
+          "text": "All Lovers' Eve",
+          "correct": false
+        },
+        {
+          "text": "All Roses' Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Scandinavia the day only became widely celebrated in recent decades.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_049",
+      "question": "Russia's own day of family, love and fidelity on 8 July uses which flower as its symbol?",
+      "answers": [
+        {
+          "text": "Chamomile",
+          "correct": true
+        },
+        {
+          "text": "Tulip",
+          "correct": false
+        },
+        {
+          "text": "Lily of the valley",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It honours Saints Peter and Fevronia of Murom and became an official holiday in 2008.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_050",
+      "question": "On 9 October in Valencia, what do men traditionally give their sweethearts?",
+      "answers": [
+        {
+          "text": "Wreaths of orange blossom",
+          "correct": false
+        },
+        {
+          "text": "A bottle of horchata",
+          "correct": false
+        },
+        {
+          "text": "Marzipan fruits wrapped in a cloth",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The tradition is called the mocadora, from 'mocador', the Valencian word for handkerchief; 9 October is also the Day of the Valencian Community.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_051",
+      "question": "Which sitcom character invented 'Galentine's Day', 13 February, to celebrate female friendship?",
+      "answers": [
+        {
+          "text": "Rachel Green",
+          "correct": false
+        },
+        {
+          "text": "Leslie Knope",
+          "correct": true
+        },
+        {
+          "text": "Liz Lemon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It comes from 'Parks and Recreation' in 2010, where Leslie hosts a brunch for her closest friends.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_052",
+      "question": "In Norfolk folklore, which 'Jack' knocks on doors in mid-February, leaves gifts on the doorstep, then vanishes?",
+      "answers": [
+        {
+          "text": "Jack-in-the-Green",
+          "correct": false
+        },
+        {
+          "text": "Jack Valentine",
+          "correct": true
+        },
+        {
+          "text": "Jack Frost",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The custom is mostly confined to Norfolk and nearby parts of East Anglia, and some families still keep it.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_053",
+      "question": "In many American classrooms, what is the usual etiquette for children's Valentine cards?",
+      "answers": [
+        {
+          "text": "Everyone in the class gets one",
+          "correct": true
+        },
+        {
+          "text": "Only the teacher gets one",
+          "correct": false
+        },
+        {
+          "text": "Only best friends get one",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Classes often decorate a shoebox as a mailbox to collect the cards.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_054",
+      "question": "Why did US shops sell no Sweethearts candy hearts for Valentine's Day in 2019?",
+      "answers": [
+        {
+          "text": "Their maker had shut down",
+          "correct": true
+        },
+        {
+          "text": "A food-dye ban took effect",
+          "correct": false
+        },
+        {
+          "text": "There was a sugar shortage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spangler Candy bought the brand and the hearts returned in 2020.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_055",
+      "question": "Esther Howland, called the 'Mother of the American Valentine', built her card business around what method?",
+      "answers": [
+        {
+          "text": "A team of women assembling cards at home",
+          "correct": true
+        },
+        {
+          "text": "A steam-powered factory press",
+          "correct": false
+        },
+        {
+          "text": "Woodblocks carved by her father",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "She was inspired by an English valentine and imported paper lace from England.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_056",
+      "question": "Which 1840 British postal reform made sending a valentine cheap and set off a boom in cards?",
+      "answers": [
+        {
+          "text": "The telegraph network",
+          "correct": false
+        },
+        {
+          "text": "The Uniform Penny Post",
+          "correct": true
+        },
+        {
+          "text": "The postcode system",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Before it, the receiver paid on delivery, with the price depending on distance.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_057",
+      "question": "What were the 'valentine writers' sold in late-1700s Britain?",
+      "answers": [
+        {
+          "text": "Guides to courtship dances",
+          "correct": false
+        },
+        {
+          "text": "Booklets of ready-made love verses",
+          "correct": true
+        },
+        {
+          "text": "Quills with heart-shaped feathers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "They let tongue-tied suitors copy rhymes, a forerunner of printed cards.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_058",
+      "question": "In Victorian times, what were 'vinegar valentines'?",
+      "answers": [
+        {
+          "text": "Cards printed in sour-smelling ink",
+          "correct": false
+        },
+        {
+          "text": "Cards with recipes for pickled gifts",
+          "correct": false
+        },
+        {
+          "text": "Insulting cards sent to people you disliked",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many carried mocking verses and caricatures and were sent anonymously.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_059",
+      "question": "According to old English folklore, what should a girl put under her pillow on Valentine's Eve to dream of her future husband?",
+      "answers": [
+        {
+          "text": "A sprig of mistletoe",
+          "correct": false
+        },
+        {
+          "text": "Bay leaves",
+          "correct": true
+        },
+        {
+          "text": "A horseshoe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The recipe said to pin one leaf at each corner of the pillow and one in the middle.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_060",
+      "question": "In 17th-century England, how were many people assigned a valentine for the year?",
+      "answers": [
+        {
+          "text": "By drawing names from a hat",
+          "correct": true
+        },
+        {
+          "text": "By a coin toss at church",
+          "correct": false
+        },
+        {
+          "text": "By a village matchmaker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Samuel Pepys wrote in his diary about valentines being drawn and gifts being given.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_061",
+      "question": "Which Colorado town re-mails thousands of valentines each year with a special postmark and verse?",
+      "answers": [
+        {
+          "text": "Loveland",
+          "correct": true
+        },
+        {
+          "text": "Telluride",
+          "correct": false
+        },
+        {
+          "text": "Aspen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Valentine Re-Mailing Program there began in the 1940s.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_062",
+      "question": "Old British folklore said that seeing which bird on Valentine's morning meant a girl would marry a sailor?",
+      "answers": [
+        {
+          "text": "A swan",
+          "correct": false
+        },
+        {
+          "text": "An owl",
+          "correct": false
+        },
+        {
+          "text": "A robin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A sparrow meant a poor but happy husband, and a goldfinch a rich one.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_063",
+      "question": "In an English rhyme printed in 1784, the ancestor of 'Roses are red', what is said to be sweet?",
+      "answers": [
+        {
+          "text": "The cream",
+          "correct": false
+        },
+        {
+          "text": "The sugar",
+          "correct": false
+        },
+        {
+          "text": "The honey",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "A similar line about roses red and violets blue appears in Spenser's 'The Faerie Queene' of 1590.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_064",
+      "question": "In which Shakespeare play does a character sing 'Tomorrow is Saint Valentine's day'?",
+      "answers": [
+        {
+          "text": "Hamlet",
+          "correct": true
+        },
+        {
+          "text": "Twelfth Night",
+          "correct": false
+        },
+        {
+          "text": "Romeo and Juliet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ophelia sings it in a scene of madness, a sad twist on a day of love.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_065",
+      "question": "In Carol Ann Duffy's poem 'Valentine', what does the speaker give instead of red roses?",
+      "answers": [
+        {
+          "text": "An onion",
+          "correct": true
+        },
+        {
+          "text": "A cactus",
+          "correct": false
+        },
+        {
+          "text": "A lemon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Duffy was UK Poet Laureate from 2009 to 2019, and the poem is a school-syllabus staple.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_066",
+      "question": "In 1477 Margery Brews wrote one of the earliest English valentine letters to her fiance. What worried her?",
+      "answers": [
+        {
+          "text": "Whether the wedding date would hold",
+          "correct": false
+        },
+        {
+          "text": "Whether he would go to war in France",
+          "correct": false
+        },
+        {
+          "text": "Whether her dowry was big enough",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The couple did marry, and the letters survive in the Paston family papers.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_067",
+      "question": "When Juliet asks 'Wherefore art thou Romeo?', what is she really asking?",
+      "answers": [
+        {
+          "text": "Why he has to be a Montague",
+          "correct": true
+        },
+        {
+          "text": "Which way he came",
+          "correct": false
+        },
+        {
+          "text": "Where he is hiding",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The printed text only says she appears 'above' at a window; the word 'balcony' is not Shakespeare's.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_068",
+      "question": "Which British family firm is credited with the first heart-shaped box of chocolates, in the 1860s?",
+      "answers": [
+        {
+          "text": "Fry's",
+          "correct": false
+        },
+        {
+          "text": "Cadbury",
+          "correct": true
+        },
+        {
+          "text": "Rowntree's",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Richard Cadbury painted some of the box designs himself, and boxes were made to be kept as keepsakes.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_069",
+      "question": "To make 'Cocoa Essence' in the 1860s, Cadbury pressed out something it then used for eating chocolate. What?",
+      "answers": [
+        {
+          "text": "Cocoa butter",
+          "correct": true
+        },
+        {
+          "text": "Sugar syrup",
+          "correct": false
+        },
+        {
+          "text": "Cocoa husks",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The surplus helped fuel the Victorian boom in boxed chocolates.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_070",
+      "question": "Which Italian chocolate hides a short love message on a slip of paper inside the wrapper?",
+      "answers": [
+        {
+          "text": "Ferrero Rocher",
+          "correct": false
+        },
+        {
+          "text": "Kinder Bueno",
+          "correct": false
+        },
+        {
+          "text": "Baci Perugina",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Baci' means 'kisses', and the sweet was first called 'Cazzotto', meaning 'punch', for its lumpy shape.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_071",
+      "question": "Which British sweet, stamped with phrases like 'Be Mine', is made by Swizzels?",
+      "answers": [
+        {
+          "text": "Love Hearts",
+          "correct": true
+        },
+        {
+          "text": "Jelly Tots",
+          "correct": false
+        },
+        {
+          "text": "Fruit Gums",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Swizzels, based in New Mills, Derbyshire, also makes Parma Violets and Refreshers.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_072",
+      "question": "In ancient Greece and Rome, the rose was sacred to which goddess of love?",
+      "answers": [
+        {
+          "text": "Athena",
+          "correct": false
+        },
+        {
+          "text": "Demeter",
+          "correct": false
+        },
+        {
+          "text": "Aphrodite",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fossils show that roses grew on Earth some 35 million years ago, long before people.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_073",
+      "question": "Which pair of South American countries are the biggest suppliers of roses flown to the US around 14 February?",
+      "answers": [
+        {
+          "text": "Colombia and Ecuador",
+          "correct": true
+        },
+        {
+          "text": "Brazil and Argentina",
+          "correct": false
+        },
+        {
+          "text": "Chile and Peru",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ecuador's altitude and equatorial sunlight give its roses long stems and large buds.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_074",
+      "question": "Victorians sent coded messages in a small posy called what?",
+      "answers": [
+        {
+          "text": "A tussie-mussie",
+          "correct": true
+        },
+        {
+          "text": "A cravat",
+          "correct": false
+        },
+        {
+          "text": "A pomander",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Each flower carried a meaning, and flower dictionaries were Victorian bestsellers.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_075",
+      "question": "Why can't breeders produce a truly blue rose by crossbreeding?",
+      "answers": [
+        {
+          "text": "Roses lack the gene for the blue pigment delphinidin",
+          "correct": true
+        },
+        {
+          "text": "Bees refuse to pollinate blue petals",
+          "correct": false
+        },
+        {
+          "text": "Blue pigments poison the rose plant",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A Japanese company announced a bluish-mauve rose made by gene engineering in 2004.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_076",
+      "question": "Roses belong to the same plant family as which fruit?",
+      "answers": [
+        {
+          "text": "Apple",
+          "correct": true
+        },
+        {
+          "text": "Grape",
+          "correct": false
+        },
+        {
+          "text": "Orange",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pears, plums, cherries, strawberries and almonds belong to the rose family too.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_077",
+      "question": "A famous 1477 diamond engagement ring, often cited as the first documented one, was set with stones forming which shape?",
+      "answers": [
+        {
+          "text": "The letter M",
+          "correct": true
+        },
+        {
+          "text": "A cross",
+          "correct": false
+        },
+        {
+          "text": "A heart",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It was given by Archduke Maximilian of Austria to Mary of Burgundy.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_078",
+      "question": "What sits above the heart on an Irish Claddagh ring?",
+      "answers": [
+        {
+          "text": "A key",
+          "correct": false
+        },
+        {
+          "text": "A crown",
+          "correct": true
+        },
+        {
+          "text": "A dove",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Worn on the right hand with the heart pointing outward it traditionally means single; pointing inward, taken.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_079",
+      "question": "What was the trick behind Victorian 'acrostic' rings?",
+      "answers": [
+        {
+          "text": "A coiled spring popped the ring open",
+          "correct": false
+        },
+        {
+          "text": "A tiny map of the giver's town was engraved",
+          "correct": false
+        },
+        {
+          "text": "Gemstone initials spelled a word like 'dearest'",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "DEAREST would use diamond, emerald, amethyst, ruby, emerald, sapphire and topaz.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_080",
+      "question": "In Ovid's myth, what does Cupid's lead-tipped arrow do?",
+      "answers": [
+        {
+          "text": "Makes its victim flee from love",
+          "correct": true
+        },
+        {
+          "text": "Makes its victim fall asleep",
+          "correct": false
+        },
+        {
+          "text": "Makes its victim fall in love at once",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ovid has Cupid shoot Apollo with a gold arrow and Daphne with a lead one, so she flees and turns into a laurel tree.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_081",
+      "question": "Who wrote 'I Will Always Love You', the song Whitney Houston turned into a worldwide hit?",
+      "answers": [
+        {
+          "text": "Dolly Parton",
+          "correct": true
+        },
+        {
+          "text": "Stevie Nicks",
+          "correct": false
+        },
+        {
+          "text": "Carole King",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Parton wrote it in 1973 as a farewell to her mentor Porter Wagoner, when she left his TV show.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_082",
+      "question": "Elvis's 'Can't Help Falling in Love' borrows its melody from what older piece?",
+      "answers": [
+        {
+          "text": "A 19th-century Viennese waltz",
+          "correct": false
+        },
+        {
+          "text": "A 17th-century English hymn",
+          "correct": false
+        },
+        {
+          "text": "An 18th-century French love song",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The French song is 'Plaisir d'amour' from 1784; Elvis recorded his version for the 1961 film 'Blue Hawaii'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_083",
+      "question": "Which Beatles song did Frank Sinatra call the greatest love song of the past fifty years?",
+      "answers": [
+        {
+          "text": "'Yesterday'",
+          "correct": false
+        },
+        {
+          "text": "'Michelle'",
+          "correct": false
+        },
+        {
+          "text": "'Something'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sinatra often introduced it as his favourite Lennon-McCartney song, although George Harrison wrote it.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_084",
+      "question": "Beyonce sang which Etta James classic for the Obamas' first dance at the 2009 inaugural ball?",
+      "answers": [
+        {
+          "text": "'Unforgettable'",
+          "correct": false
+        },
+        {
+          "text": "'The Way You Look Tonight'",
+          "correct": false
+        },
+        {
+          "text": "'At Last'",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The song dates from 1941, when it appeared in the film 'Sun Valley Serenade', long before Etta James recorded it in 1960.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_085",
+      "question": "Which singer joined Diana Ross for the 1981 duet 'Endless Love'?",
+      "answers": [
+        {
+          "text": "Lionel Richie",
+          "correct": true
+        },
+        {
+          "text": "Smokey Robinson",
+          "correct": false
+        },
+        {
+          "text": "Stevie Wonder",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Richie also wrote the song, for the 1981 film of the same name.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_086",
+      "question": "How did Celine Dion first react to the offer to sing the 'Titanic' theme?",
+      "answers": [
+        {
+          "text": "She asked for a French version",
+          "correct": false
+        },
+        {
+          "text": "She said no at first",
+          "correct": true
+        },
+        {
+          "text": "She demanded a role in the film",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Composer James Horner secretly recorded a demo with her, which helped persuade director James Cameron to put a song in the film.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_087",
+      "question": "Which Italian tenor recorded a 2017 duet version of Ed Sheeran's 'Perfect'?",
+      "answers": [
+        {
+          "text": "Placido Domingo",
+          "correct": false
+        },
+        {
+          "text": "Andrea Bocelli",
+          "correct": true
+        },
+        {
+          "text": "Jose Carreras",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sheeran has said the song was inspired by his future wife, Cherry Seaborn.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_088",
+      "question": "Adele's break-up album '21' got its title from what?",
+      "answers": [
+        {
+          "text": "Her age while making it",
+          "correct": true
+        },
+        {
+          "text": "Her lucky number",
+          "correct": false
+        },
+        {
+          "text": "Its number of tracks",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Her debut album was '19', and she later released '25' and '30' in the same style.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_089",
+      "question": "For what kind of film was 'Unchained Melody' originally written in 1955?",
+      "answers": [
+        {
+          "text": "A prison film",
+          "correct": true
+        },
+        {
+          "text": "A western",
+          "correct": false
+        },
+        {
+          "text": "A war film",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Righteous Brothers' 1965 version found a second life in the 1990 film 'Ghost'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_090",
+      "question": "How did the world first hear The Beatles' 'All You Need Is Love' in 1967?",
+      "answers": [
+        {
+          "text": "On a London rooftop",
+          "correct": false
+        },
+        {
+          "text": "Live in a global satellite TV broadcast",
+          "correct": true
+        },
+        {
+          "text": "At a Royal Albert Hall concert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The 'Our World' broadcast linked countries by satellite, and friends such as Mick Jagger joined the studio crowd.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_091",
+      "question": "Which Shakespeare play inspired Taylor Swift's hit 'Love Story'?",
+      "answers": [
+        {
+          "text": "Much Ado About Nothing",
+          "correct": false
+        },
+        {
+          "text": "Othello",
+          "correct": false
+        },
+        {
+          "text": "Romeo and Juliet",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Swift gave the tale a happy ending, and she re-released the song as 'Taylor's Version' on 12 February 2021.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_092",
+      "question": "'Love Is in the Air' was co-written by the older brother of which hard-rock band's guitarists?",
+      "answers": [
+        {
+          "text": "Deep Purple",
+          "correct": false
+        },
+        {
+          "text": "AC/DC",
+          "correct": true
+        },
+        {
+          "text": "Black Sabbath",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "That brother, George Young, also co-produced AC/DC's early albums with his writing partner Harry Vanda.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_093",
+      "question": "Edith Piaf's stage name comes from Parisian slang for which small bird?",
+      "answers": [
+        {
+          "text": "Swallow",
+          "correct": false
+        },
+        {
+          "text": "Nightingale",
+          "correct": false
+        },
+        {
+          "text": "Sparrow",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nightclub owner Louis Leplee nicknamed her 'La Mome Piaf', the 'little sparrow', when she sang on the streets of Paris.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_094",
+      "question": "How old was George Michael when he co-wrote 'Careless Whisper'?",
+      "answers": [
+        {
+          "text": "Twenty-five",
+          "correct": false
+        },
+        {
+          "text": "Twenty-two",
+          "correct": false
+        },
+        {
+          "text": "Seventeen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He shared the writing with Andrew Ridgeley, and the saxophone riff was played by Steve Gregory.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_095",
+      "question": "Eric Clapton wrote 'Wonderful Tonight' while waiting for Pattie Boyd to do what?",
+      "answers": [
+        {
+          "text": "Finish a photo shoot",
+          "correct": false
+        },
+        {
+          "text": "Get ready for a party",
+          "correct": true
+        },
+        {
+          "text": "Pack for a holiday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Boyd had earlier been married to George Harrison, before she married Clapton in 1979.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_096",
+      "question": "In The Beatles' 'Michelle', which language do some of the lyrics use?",
+      "answers": [
+        {
+          "text": "French",
+          "correct": true
+        },
+        {
+          "text": "Spanish",
+          "correct": false
+        },
+        {
+          "text": "Italian",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "McCartney asked Jan Vaughan, a French teacher, to translate the French lines.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_097",
+      "question": "Which famous line from 'Casablanca' is never actually said that way in the film?",
+      "answers": [
+        {
+          "text": "'Here's looking at you, kid'",
+          "correct": false
+        },
+        {
+          "text": "'We'll always have Paris'",
+          "correct": false
+        },
+        {
+          "text": "'Play it again, Sam'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ilsa says 'Play it, Sam', and Rick later says 'You played it for her, you can play it for me.'",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_098",
+      "question": "Whose hands really drew the sketch of Rose in 'Titanic'?",
+      "answers": [
+        {
+          "text": "Director James Cameron's",
+          "correct": true
+        },
+        {
+          "text": "Leonardo DiCaprio's",
+          "correct": false
+        },
+        {
+          "text": "A Paris art student's",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cameron also drew the other sketches Jack makes in the film.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_099",
+      "question": "What kind of shop does William Thacker run in 'Notting Hill'?",
+      "answers": [
+        {
+          "text": "A record shop",
+          "correct": false
+        },
+        {
+          "text": "A travel bookshop",
+          "correct": true
+        },
+        {
+          "text": "A flower stall",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Anna Scott tells him she is 'just a girl, standing in front of a boy, asking him to love her.'",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_100",
+      "question": "How does Mark confess his feelings to Juliet at her door in 'Love Actually'?",
+      "answers": [
+        {
+          "text": "With handwritten cue cards",
+          "correct": true
+        },
+        {
+          "text": "With a serenade",
+          "correct": false
+        },
+        {
+          "text": "With a letter under the door",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He turns up pretending to be a carol singer, with a stereo playing Christmas music.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_101",
+      "question": "Whose name does Ross blurt out at the altar while marrying Emily in 'Friends'?",
+      "answers": [
+        {
+          "text": "Phoebe's",
+          "correct": false
+        },
+        {
+          "text": "Monica's",
+          "correct": false
+        },
+        {
+          "text": "Rachel's",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The wedding takes place in London, in the season four finale.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_102",
+      "question": "What is Baby's real first name in 'Dirty Dancing'?",
+      "answers": [
+        {
+          "text": "Florence",
+          "correct": false
+        },
+        {
+          "text": "Frances",
+          "correct": true
+        },
+        {
+          "text": "Francesca",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Her surname is Houseman, and '(I've Had) The Time of My Life' won the Oscar for Best Original Song.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_103",
+      "question": "What does Westley really mean each time he answers 'As you wish' in 'The Princess Bride'?",
+      "answers": [
+        {
+          "text": "I forgive you",
+          "correct": false
+        },
+        {
+          "text": "I love you",
+          "correct": true
+        },
+        {
+          "text": "Let's run away",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The film was adapted by William Goldman from his own 1973 novel.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_104",
+      "question": "Who speaks the line 'I'll have what she's having' in 'When Harry Met Sally'?",
+      "answers": [
+        {
+          "text": "Meg Ryan's real-life mother",
+          "correct": false
+        },
+        {
+          "text": "Director Rob Reiner's mother",
+          "correct": true
+        },
+        {
+          "text": "A famous New York waitress",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The scene was shot at Katz's Delicatessen in New York, where a sign now marks the table.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_105",
+      "question": "What are Sam and Molly doing in the famous 'Unchained Melody' scene in 'Ghost'?",
+      "answers": [
+        {
+          "text": "Baking bread",
+          "correct": false
+        },
+        {
+          "text": "Painting a wall",
+          "correct": false
+        },
+        {
+          "text": "Making pottery",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Whoopi Goldberg won the Oscar for Best Supporting Actress for the same film.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_106",
+      "question": "Where does Jim propose to Pam in the US version of 'The Office'?",
+      "answers": [
+        {
+          "text": "At a beach",
+          "correct": false
+        },
+        {
+          "text": "At a gas station in the rain",
+          "correct": true
+        },
+        {
+          "text": "On the office rooftop",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "They marry in the episode 'Niagara', near Niagara Falls.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_107",
+      "question": "In the famous spaghetti scene of 'Lady and the Tramp', what does Tramp nudge toward Lady?",
+      "answers": [
+        {
+          "text": "A bone",
+          "correct": false
+        },
+        {
+          "text": "A sausage",
+          "correct": false
+        },
+        {
+          "text": "A meatball",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Walt Disney reportedly wanted to cut the scene as too silly, until animator Frank Thomas won him over.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_108",
+      "question": "Where do Sam and Annie finally meet in 'Sleepless in Seattle'?",
+      "answers": [
+        {
+          "text": "Atop the Empire State Building",
+          "correct": true
+        },
+        {
+          "text": "On the Brooklyn Bridge",
+          "correct": false
+        },
+        {
+          "text": "Under the Space Needle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It is a tribute to the 1957 film 'An Affair to Remember', which uses the same meeting spot.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_109",
+      "question": "'Bridget Jones's Diary' is a modern retelling of which classic novel?",
+      "answers": [
+        {
+          "text": "Jane Eyre",
+          "correct": false
+        },
+        {
+          "text": "Pride and Prejudice",
+          "correct": true
+        },
+        {
+          "text": "Emma",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Colin Firth played Mr Darcy in the 1995 BBC series, and author Helen Fielding named her hero Mark Darcy.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_110",
+      "question": "In 'WALL-E', what does the name of the robot EVE stand for?",
+      "answers": [
+        {
+          "text": "Earth Visual Examination Robot",
+          "correct": false
+        },
+        {
+          "text": "Extraterrestrial Vegetation Evaluator",
+          "correct": true
+        },
+        {
+          "text": "Energy Value Estimation Rover",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sound designer Ben Burtt created the voices of WALL-E himself.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_111",
+      "question": "How old is Juliet in Shakespeare's 'Romeo and Juliet'?",
+      "answers": [
+        {
+          "text": "Almost fourteen",
+          "correct": true
+        },
+        {
+          "text": "Nearly eighteen",
+          "correct": false
+        },
+        {
+          "text": "Exactly sixteen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Shakespeare based the play on Arthur Brooke's 1562 poem 'The Tragicall Historye of Romeus and Juliet'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_112",
+      "question": "Who answers the thousands of letters addressed to Juliet that arrive in Verona?",
+      "answers": [
+        {
+          "text": "Volunteers called Juliet's Secretaries",
+          "correct": true
+        },
+        {
+          "text": "Staff of the main post office",
+          "correct": false
+        },
+        {
+          "text": "Actors from the Verona opera",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The 2010 film 'Letters to Juliet' is based on this tradition.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_113",
+      "question": "What was the working title of Jane Austen's 'Pride and Prejudice'?",
+      "answers": [
+        {
+          "text": "'Elinor and Marianne'",
+          "correct": false
+        },
+        {
+          "text": "'Second Thoughts'",
+          "correct": false
+        },
+        {
+          "text": "'First Impressions'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "She drafted it in 1796-97, but it was only published in 1813.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_114",
+      "question": "Under what name was 'Wuthering Heights' first published in 1847?",
+      "answers": [
+        {
+          "text": "Currer Bell",
+          "correct": false
+        },
+        {
+          "text": "Ellis Bell",
+          "correct": true
+        },
+        {
+          "text": "Acton Bell",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kate Bush's debut single 'Wuthering Heights', inspired by the novel, reached number one in the UK in 1978.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_115",
+      "question": "In the medieval legend, what makes Tristan and Isolde fall madly in love?",
+      "answers": [
+        {
+          "text": "A cursed ring they both touch",
+          "correct": false
+        },
+        {
+          "text": "A love potion drunk by mistake",
+          "correct": true
+        },
+        {
+          "text": "A spell cast by a jealous witch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wagner's opera 'Tristan und Isolde' premiered in Munich in 1865.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_116",
+      "question": "What mistake costs Orpheus his bride Eurydice for good as they leave the underworld?",
+      "answers": [
+        {
+          "text": "He speaks to her",
+          "correct": false
+        },
+        {
+          "text": "He drinks from the river Lethe",
+          "correct": false
+        },
+        {
+          "text": "He glances back at her",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "His lyre playing was said to charm animals, trees and even stones.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_117",
+      "question": "What does the name of Cupid's bride Psyche mean in Greek?",
+      "answers": [
+        {
+          "text": "Light",
+          "correct": false
+        },
+        {
+          "text": "Soul",
+          "correct": true
+        },
+        {
+          "text": "Beauty",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Greek word 'psyche' also meant 'butterfly', which is why she is often shown with butterfly wings.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_118",
+      "question": "According to the Roman writer Pliny, how did Cleopatra win a bet with Antony over the costliest dinner?",
+      "answers": [
+        {
+          "text": "She drank a priceless pearl dissolved in vinegar",
+          "correct": true
+        },
+        {
+          "text": "She served a feast on plates of solid gold",
+          "correct": false
+        },
+        {
+          "text": "She fed him honey from a golden sphinx",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pliny says the second pearl was later cut in two to decorate a statue of Venus in Rome.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_119",
+      "question": "In Shakespeare's Sonnet 130, what is 'far more red' than his mistress's lips?",
+      "answers": [
+        {
+          "text": "Poppies",
+          "correct": false
+        },
+        {
+          "text": "Cherries",
+          "correct": false
+        },
+        {
+          "text": "Coral",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The poem mocks the clichés of love poetry, yet ends by calling his love as rare as any woman 'belied with false compare'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_120",
+      "question": "Why are Elizabeth Barrett Browning's love poems called 'Sonnets from the Portuguese'?",
+      "answers": [
+        {
+          "text": "She translated them from a Portuguese poet",
+          "correct": false
+        },
+        {
+          "text": "She wrote them while living in Lisbon",
+          "correct": false
+        },
+        {
+          "text": "Robert's pet name for her was 'my little Portuguese'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The collection includes the famous line 'How do I love thee? Let me count the ways.'",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_121",
+      "question": "How old was Dante, by his own account, when he first saw Beatrice?",
+      "answers": [
+        {
+          "text": "About fifteen",
+          "correct": false
+        },
+        {
+          "text": "About nine",
+          "correct": true
+        },
+        {
+          "text": "About twenty",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He writes that he met her again nine years later, when she greeted him on a Florence street.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_122",
+      "question": "Who is hidden in the attic of Thornfield Hall in 'Jane Eyre'?",
+      "answers": [
+        {
+          "text": "Rochester's twin brother",
+          "correct": false
+        },
+        {
+          "text": "Jane's lost mother",
+          "correct": false
+        },
+        {
+          "text": "Rochester's first wife",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jean Rhys retold her story in the 1966 novel 'Wide Sargasso Sea'.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_123",
+      "question": "Which playwright wrote of Helen of Troy: 'the face that launched a thousand ships'?",
+      "answers": [
+        {
+          "text": "Ben Jonson",
+          "correct": false
+        },
+        {
+          "text": "William Shakespeare",
+          "correct": false
+        },
+        {
+          "text": "Christopher Marlowe",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The line comes from his play 'Doctor Faustus', about a scholar who sells his soul to the devil.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_124",
+      "question": "In Ovid's tale of Pyramus and Thisbe, how do the forbidden lovers talk?",
+      "answers": [
+        {
+          "text": "Shouting across a river",
+          "correct": false
+        },
+        {
+          "text": "Passing notes tied to a pigeon",
+          "correct": false
+        },
+        {
+          "text": "Whispering through a crack in a wall",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Shakespeare parodied the tale in 'A Midsummer Night's Dream', where amateur actors perform it and one plays the Wall.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_125",
+      "question": "What precious material did Gustav Klimt use to decorate 'The Kiss'?",
+      "answers": [
+        {
+          "text": "Mother-of-pearl",
+          "correct": false
+        },
+        {
+          "text": "Gold leaf",
+          "correct": true
+        },
+        {
+          "text": "Crushed pearls",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Austrian state bought the painting straight from a 1908 exhibition in Vienna.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_126",
+      "question": "Rodin's marble sculpture 'The Kiss' originally portrayed lovers from which literary work?",
+      "answers": [
+        {
+          "text": "Homer's 'Odyssey'",
+          "correct": false
+        },
+        {
+          "text": "Dante's 'Divine Comedy'",
+          "correct": true
+        },
+        {
+          "text": "Shakespeare's 'Romeo and Juliet'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The lovers, Paolo and Francesca, were killed by her husband; Rodin removed the group from his 'Gates of Hell' as it seemed too happy for the setting.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_127",
+      "question": "In Chagall's painting 'The Birthday', what is the artist doing as he kisses his beloved Bella?",
+      "answers": [
+        {
+          "text": "Standing on a ladder",
+          "correct": false
+        },
+        {
+          "text": "Floating in mid-air",
+          "correct": true
+        },
+        {
+          "text": "Sitting on a roof",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chagall painted it in 1915, the year he married Bella Rosenfeld.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_128",
+      "question": "What unusual thing did Frida Kahlo and Diego Rivera do in 1940?",
+      "answers": [
+        {
+          "text": "Marry each other a second time",
+          "correct": true
+        },
+        {
+          "text": "Open a joint gallery in Paris",
+          "correct": false
+        },
+        {
+          "text": "Paint a joint mural in New York",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Frida's parents had compared the match to an elephant and a dove.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_129",
+      "question": "In Magritte's painting 'The Lovers' (1928), what covers the kissing couple's faces?",
+      "answers": [
+        {
+          "text": "Paper bags",
+          "correct": false
+        },
+        {
+          "text": "White cloth",
+          "correct": true
+        },
+        {
+          "text": "Venetian masks",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Magritte painted two versions of it in 1928.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_130",
+      "question": "What do male Adelie penguins famously offer a possible mate as a courtship gift?",
+      "answers": [
+        {
+          "text": "A snowball",
+          "correct": false
+        },
+        {
+          "text": "A freshly caught fish",
+          "correct": false
+        },
+        {
+          "text": "A pebble for the nest",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pebbles are scarce, so males sometimes steal them from neighbours' nests.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_131",
+      "question": "What does a male bowerbird build to impress a mate?",
+      "answers": [
+        {
+          "text": "A tunnel of mud and clay",
+          "correct": false
+        },
+        {
+          "text": "A floating raft of leaves",
+          "correct": false
+        },
+        {
+          "text": "A decorated structure of sticks",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Male satin bowerbirds prefer blue objects such as bottle caps and straws, and even 'paint' the bower with chewed plant matter.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_132",
+      "question": "Among seahorses, who carries the babies until they are born?",
+      "answers": [
+        {
+          "text": "The mother",
+          "correct": false
+        },
+        {
+          "text": "Both parents in turn",
+          "correct": false
+        },
+        {
+          "text": "The father",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pairs of some species greet each other with a daily dance.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_133",
+      "question": "What risk does a male praying mantis face when mating?",
+      "answers": [
+        {
+          "text": "Being eaten by the female",
+          "correct": true
+        },
+        {
+          "text": "Being buried alive",
+          "correct": false
+        },
+        {
+          "text": "Being stung by the female",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A male can keep mating even after losing his head, because the control for the act sits in his abdomen.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_134",
+      "question": "How does a male giraffe check whether a female is ready to mate?",
+      "answers": [
+        {
+          "text": "By tasting her urine",
+          "correct": true
+        },
+        {
+          "text": "By listening to her hum",
+          "correct": false
+        },
+        {
+          "text": "By comparing neck lengths",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The curled-lip behaviour afterwards is called the flehmen response and is seen in many mammals.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_135",
+      "question": "How do flamingos court a mate?",
+      "answers": [
+        {
+          "text": "Males carry shiny stones to females",
+          "correct": false
+        },
+        {
+          "text": "Males sing duets from treetops",
+          "correct": false
+        },
+        {
+          "text": "Groups march and flick their heads in unison",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Both parents later feed their chick a red 'crop milk' made in their throats.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_136",
+      "question": "In some deep-sea anglerfish, what happens when a tiny male finds a female?",
+      "answers": [
+        {
+          "text": "He rides her back for a day",
+          "correct": false
+        },
+        {
+          "text": "He fuses to her body for life",
+          "correct": true
+        },
+        {
+          "text": "He builds her a nest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In these species the pair's blood vessels join, so he is fed by her while supplying sperm.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_137",
+      "question": "Why do females of the firefly genus Photuris copy the flash signals of other firefly species?",
+      "answers": [
+        {
+          "text": "To lure males and eat them",
+          "correct": true
+        },
+        {
+          "text": "To hide from bats",
+          "correct": false
+        },
+        {
+          "text": "To confuse rival females",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "By eating the males they gain defensive chemicals called lucibufagins.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_138",
+      "question": "What gift does a male nursery web spider traditionally bring to a female?",
+      "answers": [
+        {
+          "text": "A silk-wrapped insect",
+          "correct": true
+        },
+        {
+          "text": "A freshly spun web",
+          "correct": false
+        },
+        {
+          "text": "A tiny bouquet of leaves",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Some males cheat by wrapping inedible items, such as seeds or empty husks.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_139",
+      "question": "In an 1860 letter, Darwin said the sight of what made him feel sick because it puzzled his theory?",
+      "answers": [
+        {
+          "text": "A giraffe's long neck",
+          "correct": false
+        },
+        {
+          "text": "A tiger's stripes",
+          "correct": false
+        },
+        {
+          "text": "A peacock's tail feather",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It pushed him toward his idea of sexual selection, published in 'The Descent of Man' in 1871.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_140",
+      "question": "What do male white-spotted pufferfish create on the seabed to woo females?",
+      "answers": [
+        {
+          "text": "A tower of shells",
+          "correct": false
+        },
+        {
+          "text": "Elaborate circle patterns in the sand",
+          "correct": true
+        },
+        {
+          "text": "A garden of arranged corals",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Divers puzzled over the 'mystery circles' off Japan from 1995 until the pufferfish was identified as the artist in 2011.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_141",
+      "question": "Why do sea otters hold paws while sleeping?",
+      "answers": [
+        {
+          "text": "To warn each other of sharks",
+          "correct": false
+        },
+        {
+          "text": "To keep their paws dry",
+          "correct": false
+        },
+        {
+          "text": "To avoid drifting apart",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sea otters have the thickest fur of any mammal.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_142",
+      "question": "According to one popular theory, the heart symbol's shape comes from the seed pod of which ancient plant?",
+      "answers": [
+        {
+          "text": "Mandrake",
+          "correct": false
+        },
+        {
+          "text": "Silphium",
+          "correct": true
+        },
+        {
+          "text": "Lavender",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The ancient colony of Cyrene grew rich exporting silphium and put its seed pod on its coins.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_143",
+      "question": "What is the scientific study of kissing called?",
+      "answers": [
+        {
+          "text": "Phrenology",
+          "correct": false
+        },
+        {
+          "text": "Philematology",
+          "correct": true
+        },
+        {
+          "text": "Philatelics",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The name comes from the Greek word 'philema', meaning kiss.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_144",
+      "question": "Which hormone, nicknamed the 'cuddle hormone', is released during hugs and childbirth?",
+      "answers": [
+        {
+          "text": "Oxytocin",
+          "correct": true
+        },
+        {
+          "text": "Melatonin",
+          "correct": false
+        },
+        {
+          "text": "Insulin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It is also released during breastfeeding.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_145",
+      "question": "Which small rodent is a famous model for studying lifelong pair bonding?",
+      "answers": [
+        {
+          "text": "The brown rat",
+          "correct": false
+        },
+        {
+          "text": "The guinea pig",
+          "correct": false
+        },
+        {
+          "text": "The prairie vole",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Its close relative the montane vole does not form pair bonds.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_146",
+      "question": "'Broken heart syndrome' is named after what Japanese item?",
+      "answers": [
+        {
+          "text": "A paper lantern",
+          "correct": false
+        },
+        {
+          "text": "An octopus pot",
+          "correct": true
+        },
+        {
+          "text": "A rice basket",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The condition, 'takotsubo', was first described in Japan in 1990, and the swollen heart resembles the pot.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_147",
+      "question": "When kissing, which way do most people tilt their heads?",
+      "answers": [
+        {
+          "text": "Evenly left and right",
+          "correct": false
+        },
+        {
+          "text": "To the right",
+          "correct": true
+        },
+        {
+          "text": "To the left",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A 2003 study of couples in public places found about two thirds tilted right.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_148",
+      "question": "According to an ancient belief, why is the wedding ring worn on the left ring finger?",
+      "answers": [
+        {
+          "text": "A vein there was thought to lead to the heart",
+          "correct": true
+        },
+        {
+          "text": "It was the finger of royal rings",
+          "correct": false
+        },
+        {
+          "text": "It is the weakest finger to protect",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Anatomists have found no such special vein; the circulation is similar in every finger.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_149",
+      "question": "Which Austrian archduke gave Mary of Burgundy what is usually cited as the first diamond engagement ring, in 1477?",
+      "answers": [
+        {
+          "text": "Leopold",
+          "correct": false
+        },
+        {
+          "text": "Ferdinand",
+          "correct": false
+        },
+        {
+          "text": "Maximilian",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The ring reportedly held diamonds arranged in the shape of the letter M.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_150",
+      "question": "The tossing of the bridal bouquet is often traced back to guests who tried to grab what from the bride?",
+      "answers": [
+        {
+          "text": "A slice of her cake",
+          "correct": false
+        },
+        {
+          "text": "Her wedding ring",
+          "correct": false
+        },
+        {
+          "text": "A piece of her dress",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tradition says the bouquet was thrown to distract the crowd.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_151",
+      "question": "In the English wedding rhyme, what goes 'in her shoe'?",
+      "answers": [
+        {
+          "text": "A rose petal",
+          "correct": false
+        },
+        {
+          "text": "A silver sixpence",
+          "correct": true
+        },
+        {
+          "text": "A four-leaf clover",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The rhyme is recorded in Victorian England.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_152",
+      "question": "Which monarch's 1840 wedding made white wedding dresses fashionable?",
+      "answers": [
+        {
+          "text": "Queen Victoria",
+          "correct": true
+        },
+        {
+          "text": "Marie Antoinette",
+          "correct": false
+        },
+        {
+          "text": "Queen Elizabeth I",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "She married Prince Albert on 10 February 1840.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_153",
+      "question": "In Wales, what handcarved gift has traditionally been given as a love token?",
+      "answers": [
+        {
+          "text": "A woven blanket",
+          "correct": false
+        },
+        {
+          "text": "A wooden love spoon",
+          "correct": true
+        },
+        {
+          "text": "A knitted scarf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wales celebrates its patron saint of lovers, St Dwynwen, on 25 January.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_154",
+      "question": "In Scotland's 'blackening' custom, what happens to the bride or groom before the wedding?",
+      "answers": [
+        {
+          "text": "Friends cover them in messy food and soot",
+          "correct": true
+        },
+        {
+          "text": "They are locked in a castle dungeon overnight",
+          "correct": false
+        },
+        {
+          "text": "They must walk barefoot to the church",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It is meant as a good-luck test and is still done in parts of Scotland.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_155",
+      "question": "Which poet of ancient Lesbos is famed for lyric poems about love and desire?",
+      "answers": [
+        {
+          "text": "Pindar",
+          "correct": false
+        },
+        {
+          "text": "Sappho",
+          "correct": true
+        },
+        {
+          "text": "Hesiod",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Her name gave us the word 'sapphic', and 'lesbian' comes from her home island.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_156",
+      "question": "How old is Juliet at the start of Shakespeare's 'Romeo and Juliet'?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 5,
+      "max": 40,
+      "unit": "years",
+      "difficulty": "medium",
+      "fun_fact": "Her father says she has not yet seen fourteen summers; Shakespeare made her younger than in his source poem.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_157",
+      "question": "How many wives did Henry VIII of England have in total?",
+      "type": "estimate",
+      "answer": 6,
+      "min": 0,
+      "max": 20,
+      "unit": "wives",
+      "difficulty": "easy",
+      "fun_fact": "Two marriages were annulled, two wives were executed, one died after giving birth to his heir, and Catherine Parr outlived him.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_158",
+      "question": "How many sonnets are in Shakespeare's 1609 collection?",
+      "type": "estimate",
+      "answer": 154,
+      "min": 0,
+      "max": 500,
+      "unit": "sonnets",
+      "difficulty": "medium",
+      "fun_fact": "Most address a young man and a 'dark lady'; the famous 'Shall I compare thee to a summer's day' is number 18.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_159",
+      "question": "In which year did the French duke Charles d'Orléans write, in the Tower of London, the oldest surviving valentine poem?",
+      "type": "estimate",
+      "answer": 1415,
+      "min": 1200,
+      "max": 1800,
+      "unit": "year",
+      "difficulty": "hard",
+      "fun_fact": "He had been captured at Agincourt and wrote to his wife; the manuscript is held by the British Library.",
+      "category": "Valentine's Day"
+    },
+    {
+      "id": "valentines_day_en_160",
+      "question": "For how many weeks did Whitney Houston's 'I Will Always Love You' stay at number 1 on the US Billboard Hot 100 in 1992-93?",
+      "type": "estimate",
+      "answer": 14,
+      "min": 0,
+      "max": 40,
+      "unit": "weeks",
+      "difficulty": "hard",
+      "fun_fact": "The song was written by Dolly Parton in 1973 as a farewell to her mentor Porter Wagoner.",
+      "category": "Valentine's Day"
+    }
+  ]
+}

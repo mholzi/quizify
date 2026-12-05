@@ -146,6 +146,16 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
         theme="halloween",
         packs=("halloween-de", "halloween-en", "halloween-es", "halloween-fr"),
     ),
+    # February's seasonal packs: same shape as the holiday packs above.
+    EstimateSet(
+        theme="valentines-day",
+        packs=(
+            "valentinstag-de",
+            "valentines-day-en",
+            "san-valentin-es",
+            "saint-valentin-fr",
+        ),
+    ),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
