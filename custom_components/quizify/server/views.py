@@ -36,7 +36,6 @@ from .pack_submission import (
 from .preset_store import PresetStore, PresetValidationError
 from .rate_limit import SlidingWindowLimiter
 from .serializers import (
-    build_game_status_response,
     snapshot_house_entities,
     snapshot_tts_entities,
 )
@@ -438,13 +437,6 @@ async def dashboard_view(request: web.Request) -> web.Response:
 async def analytics_view(request: web.Request) -> web.Response:
     """Serve the analytics HTML page."""
     return await _serve_html(request, "analytics.html")
-
-
-async def game_status_view(request: web.Request) -> web.Response:
-    """Return current game status."""
-    ctx = _get_ctx(request)
-    game_id = request.query.get("game_id")
-    return web.json_response(build_game_status_response(ctx.game, game_id))
 
 
 async def status_view(request: web.Request) -> web.Response:
@@ -1051,38 +1043,6 @@ async def preset_delete_view(request: web.Request) -> web.Response:
     return web.json_response({"deleted": preset_id})
 
 
-async def question_stats_view(request: web.Request) -> web.Response:
-    """Return per-question difficulty stats.
-
-    Query params:
-      - ``mode``: ``hardest`` (default) or ``easiest``
-      - ``limit``: 1..100, default 25
-      - ``min_shown``: minimum times a question must have been shown
-        before it counts, default 3 (filters out noisy one-off misses)
-    """
-    if not _is_admin_authenticated(request):
-        return _unauthorized()
-    ctx = _get_ctx(request)
-    if ctx.question_stats is None:
-        return web.json_response({"questions": []})
-
-    mode = request.query.get("mode", "hardest")
-    try:
-        limit = max(1, min(int(request.query.get("limit", "25")), 100))
-    except (TypeError, ValueError):
-        limit = 25
-    try:
-        min_shown = max(1, int(request.query.get("min_shown", "3")))
-    except (TypeError, ValueError):
-        min_shown = 3
-
-    if mode == "easiest":
-        items = ctx.question_stats.get_easiest(limit=limit, min_shown=min_shown)
-    else:
-        items = ctx.question_stats.get_hardest(limit=limit, min_shown=min_shown)
-    return web.json_response({"mode": mode, "questions": items})
-
-
 async def all_time_leaderboard_view(request: web.Request) -> web.Response:
     """Return the all-time leaderboard (across every recorded game).
 
@@ -1357,14 +1317,12 @@ ROUTES: list[tuple[str, str, _RouteHandler]] = [
     # {{VERSION}} placeholder in sw.js gets substituted. Registered
     # before add_static so the templated copy wins over the raw file.
     ("GET", "/quizify/static/sw.js", sw_view),
-    ("GET", "/api/quizify/game-status", game_status_view),
     ("GET", "/api/quizify/status", status_view),
     ("GET", "/api/quizify/featured-pack", featured_pack_view),
     ("GET", "/api/quizify/tts-entities", tts_entities_view),
     ("GET", "/api/quizify/house-entities", house_entities_view),
     ("GET", "/api/quizify/analytics/data", analytics_data_view),
     ("GET", "/api/quizify/all-time", all_time_leaderboard_view),
-    ("GET", "/api/quizify/question-stats", question_stats_view),
     # Saved game presets (#433) — all three gated on the admin token: they do
     # not expose secrets, but they change what the next game will be, and
     # these routes carry no HA auth.

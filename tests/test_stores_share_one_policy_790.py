@@ -73,7 +73,7 @@ class TestQuestionStats:
 
         await svc.load()
 
-        assert svc.get_hardest() == []
+        assert svc._data["questions"] == {}
         # Still usable afterwards — this is the #588 path.
         svc.record_round("q1", [(True, 2.0)])
         await svc.save_if_dirty()

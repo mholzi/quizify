@@ -561,7 +561,7 @@ or `pack-submit` behind HA auth would lock every player out of the game.
 | `/api/quizify/flag-question` | POST | **Writes** a flag record to disk | A player must be able to report a bad question mid-game. |
 | `/api/quizify/flags` | GET | **Discloses** flagged questions | Low-sensitivity game metadata; host reads it from the same un-authed admin page. |
 | `/api/quizify/pack-submit` | POST | Proxies a composed pack to the worker (rate-limited, optional shared secret) | Composed by the host in the un-authed admin UI; inert until `community_submit_url` is configured. |
-| `/api/quizify/analytics/data`, `/all-time`, `/question-stats` | GET | **Discloses** game/leaderboard analytics | Shown on the un-authed TV/analytics surfaces. |
+| `/api/quizify/analytics/data`, `/all-time` | GET | **Discloses** game/leaderboard analytics | Shown on the un-authed TV/analytics surfaces. |
 
 **Remote exposure rule (CRITICAL).** Because these endpoints are un-authed,
 **remote exposure must be fronted by Home Assistant auth — or not done at all.**
