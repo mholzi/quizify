@@ -21,6 +21,7 @@ from .game_events import QuizifyEventEmitter
 from .house_settings import HouseSettings, VoiceStatus
 from .lights import QuizifyPartyLights
 from .lobby_music import QuizifyLobbyMusic
+from .phase_feed import PhaseFeed
 from .sound_effects import QuizifySoundEffects
 from .speaker_volume import SpeakerVolume
 from .tts import QuizifyTTSAnnouncer
@@ -116,6 +117,9 @@ def build_house_consumers(
     # the host's volume and which restores it once.
     voice_status = VoiceStatus()
     volume = SpeakerVolume(hass, settings)
+    # One phase feed for the four phase-driven consumers (#1347): the game's
+    # state callback is turned into ``(prev, new)`` once, not once per consumer.
+    phases = PhaseFeed(game_state)
     consumers = HouseConsumers(
         settings=settings,
         # The house-lights master defaults to CONF_HOUSE_EVENTS_ENABLED (off out
@@ -124,7 +128,7 @@ def build_house_consumers(
         # colour (#1185: off means off); the resting colour also has its own
         # "lights follow the game" switch.
         party_lights=QuizifyPartyLights(
-            hass=hass, game_state=game_state, settings=settings
+            hass=hass, game_state=game_state, settings=settings, phases=phases
         ),
         tts_announcer=QuizifyTTSAnnouncer(
             hass=hass,
@@ -132,17 +136,18 @@ def build_house_consumers(
             settings=settings,
             voice_status=voice_status,
             speaker_volume=volume,
+            phases=phases,
         ),
         # Lobby music shares the TTS media_player entity (no separate field).
         lobby_music=QuizifyLobbyMusic(
-            hass=hass, game_state=game_state, settings=settings
+            hass=hass, game_state=game_state, settings=settings, phases=phases
         ),
         # HA event backbone (#366) — fires quizify_* bus events at game
         # milestones so the host can drive their own automations. Gated behind
         # the same master toggle, and always inert on the standalone dev server
         # (no bus).
         event_emitter=QuizifyEventEmitter(
-            hass=hass, game_state=game_state, settings=settings
+            hass=hass, game_state=game_state, settings=settings, phases=phases
         ),
         # Room SFX (#494 Phase 3): one-shot stings on the shared media_player,
         # driven off the quizify_* bus events. Hybrid source — per-cue override

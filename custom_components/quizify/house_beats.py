@@ -26,15 +26,23 @@ narration has its own independent master in the TTS panel — routing speech
 through the bus would silence the quizmaster on every install that has
 narration on and house events off.
 
-Part of #1347: the phase-driven consumers (lights, TTS, lobby music, emitter)
-still derive their transitions from ``register_state_callback``; moving those
-onto this hub is a follow-up.
+Every beat is a typed event (:class:`QuestionShown`, :class:`Reveal`, ...)
+published to the subscribers, in a fixed order: the narrator, then the HA
+event emitter, then anything added with :meth:`HouseBeats.subscribe`. The two
+built-in subscribers translate an event into the consumer's own method, so the
+consumers keep their API and the hub no longer names their methods.
+
+The phase-driven consumers (lights, TTS, lobby music, emitter) get their
+``(prev, new)`` transitions from :class:`~custom_components.quizify.phase_feed.
+PhaseFeed`, which is the other half of #1347.
 """
 
 from __future__ import annotations
 
 import logging
-from typing import TYPE_CHECKING, Any
+from collections.abc import Callable
+from dataclasses import dataclass
+from typing import TYPE_CHECKING, Any, Union
 
 if TYPE_CHECKING:
     from .game.questions import Question
@@ -45,18 +53,178 @@ if TYPE_CHECKING:
 _LOGGER = logging.getLogger(__name__)
 
 
-class HouseBeats:
-    """Fan one game beat out to the narrator and the HA event emitter.
+# -- Typed beats --------------------------------------------------------
 
-    Both consumers are optional: ``None`` is the standalone dev server and an
-    HA install with no TTS entity, and stays a silent no-op. They are re-wired
-    through :attr:`tts_announcer` / :attr:`event_emitter` at setup and on
-    options reloads.
+
+@dataclass(frozen=True)
+class QuestionShown:
+    """A question just went out to the room."""
+
+    question: Question
+    round_no: int
+    total_rounds: int
+    options: list[str] | None = None
+
+
+@dataclass(frozen=True)
+class TimeRunningOut:
+    """The answer window is running down (every timer tick)."""
+
+    seconds_remaining: float
+
+
+@dataclass(frozen=True)
+class Reveal:
+    """The answer is out and the round has been scored.
+
+    ``milestones`` are the streak milestones held for this round as
+    ``(name, streak, bonus)``; they ride the reveal sentence (#1185).
+    """
+
+    game_state: QuizifyGameState
+    summary: RoundSummary | None
+    milestones: tuple[tuple[str, int, int], ...] = ()
+
+
+@dataclass(frozen=True)
+class StreakMilestone:
+    """A held streak milestone, published right after its :class:`Reveal`."""
+
+    player_name: str
+    streak: int
+    bonus: int
+
+
+@dataclass(frozen=True)
+class HotSeatStarted:
+    """The chair has been sold."""
+
+    hot_seat: Any
+
+
+@dataclass(frozen=True)
+class WagerOpen:
+    """The betting window is open."""
+
+    game_state: QuizifyGameState
+    seconds: float
+
+
+@dataclass(frozen=True)
+class LightningStarted:
+    """The fast round is starting."""
+
+    game_state: QuizifyGameState
+    lightning: Any
+
+
+@dataclass(frozen=True)
+class PlayerJoined:
+    """Somebody walked into the lobby."""
+
+    player_name: str
+    is_admin: bool
+
+
+@dataclass(frozen=True)
+class GameEnded:
+    """The finale is on screen."""
+
+    game_state: QuizifyGameState
+
+
+HouseBeat = Union[  # noqa: UP007 - evaluated at runtime, keep it plain
+    QuestionShown,
+    TimeRunningOut,
+    Reveal,
+    StreakMilestone,
+    HotSeatStarted,
+    WagerOpen,
+    LightningStarted,
+    PlayerJoined,
+    GameEnded,
+]
+
+BeatSubscriber = Callable[[HouseBeat], None]
+
+
+def _narrator(announcer: QuizifyTTSAnnouncer) -> BeatSubscriber:
+    """The narrator's side of each beat: which line it is asked to say."""
+
+    def on_beat(beat: HouseBeat) -> None:
+        if isinstance(beat, QuestionShown):
+            announcer.announce_question(
+                beat.question, beat.round_no, beat.total_rounds, beat.options
+            )
+        elif isinstance(beat, TimeRunningOut):
+            announcer.announce_countdown(beat.seconds_remaining)
+        elif isinstance(beat, Reveal):
+            announcer.announce_reveal(
+                beat.game_state,
+                beat.summary,
+                [(name, streak) for name, streak, _bonus in beat.milestones],
+            )
+        elif isinstance(beat, HotSeatStarted):
+            announcer.announce_hot_seat_started(
+                getattr(beat.hot_seat, "seat_holder", "") or "",
+                getattr(beat.hot_seat, "winning_stake", 0),
+            )
+        elif isinstance(beat, WagerOpen):
+            announcer.announce_wager_open()
+        elif isinstance(beat, LightningStarted):
+            announcer.announce_lightning_started()
+        elif isinstance(beat, PlayerJoined):
+            announcer.announce_join(beat.player_name, beat.is_admin)
+        # StreakMilestone and GameEnded: spoken inside the reveal / not at all.
+
+    return on_beat
+
+
+def _emitter(emitter: QuizifyEventEmitter) -> BeatSubscriber:
+    """The HA bus's side of each beat."""
+
+    def on_beat(beat: HouseBeat) -> None:
+        if isinstance(beat, QuestionShown):
+            emitter.notify_question_shown(
+                beat.question, beat.round_no, beat.total_rounds
+            )
+        elif isinstance(beat, TimeRunningOut):
+            emitter.notify_time_running_out(beat.seconds_remaining)
+        elif isinstance(beat, Reveal):
+            emitter.notify_answer_revealed(beat.game_state, beat.summary)
+        elif isinstance(beat, StreakMilestone):
+            emitter.notify_streak_milestone(
+                beat.player_name, beat.streak, beat.bonus
+            )
+        elif isinstance(beat, HotSeatStarted):
+            emitter.notify_hot_seat_started(beat.hot_seat)
+        elif isinstance(beat, WagerOpen):
+            emitter.notify_wager_open(beat.game_state, beat.seconds)
+        elif isinstance(beat, LightningStarted):
+            emitter.notify_lightning_started(beat.game_state, beat.lightning)
+        elif isinstance(beat, GameEnded):
+            emitter.notify_game_ended(beat.game_state)
+        # PlayerJoined: narration only, there is no bus event for it.
+
+    return on_beat
+
+
+
+class HouseBeats:
+    """Publish one game beat as a typed event to the narrator and the emitter.
+
+    Both built-in subscribers are optional: ``None`` is the standalone dev
+    server and an HA install with no TTS entity, and stays a silent no-op. They
+    are re-wired through :attr:`tts_announcer` / :attr:`event_emitter` at setup
+    and on options reloads.
     """
 
     def __init__(self) -> None:
-        self.tts_announcer: QuizifyTTSAnnouncer | None = None
-        self.event_emitter: QuizifyEventEmitter | None = None
+        self._tts_announcer: QuizifyTTSAnnouncer | None = None
+        self._event_emitter: QuizifyEventEmitter | None = None
+        self._narrator_sub: BeatSubscriber | None = None
+        self._emitter_sub: BeatSubscriber | None = None
+        self._extra_subs: list[BeatSubscriber] = []
         # Streak milestones scored this round, held until the reveal (#1185).
         # The server scores an answer the moment it is tapped, but a milestone
         # said out loud then tells the room the answer was right while the
@@ -65,21 +233,50 @@ class HouseBeats:
         # anything left over from an earlier one.
         self._held_milestones: list[tuple[int, str, int, int]] = []
 
-    def _fire(self, consumer: object | None, method: str, *args: object) -> None:
-        """Deliver one beat to one consumer, or do nothing (#886).
+    @property
+    def tts_announcer(self) -> QuizifyTTSAnnouncer | None:
+        return self._tts_announcer
 
-        Both guards are load-bearing. ``None`` must stay a silent no-op rather
-        than an Optional threaded through every dispatch point; and a broken
-        TTS entity is not a reason to stall a game loop, which is why the
-        exception is logged and swallowed here — the ``MilestoneSink`` contract
-        says these never raise.
+    @tts_announcer.setter
+    def tts_announcer(self, announcer: QuizifyTTSAnnouncer | None) -> None:
+        self._tts_announcer = announcer
+        self._narrator_sub = None if announcer is None else _narrator(announcer)
+
+    @property
+    def event_emitter(self) -> QuizifyEventEmitter | None:
+        return self._event_emitter
+
+    @event_emitter.setter
+    def event_emitter(self, emitter: QuizifyEventEmitter | None) -> None:
+        self._event_emitter = emitter
+        self._emitter_sub = None if emitter is None else _emitter(emitter)
+
+    def subscribe(self, subscriber: BeatSubscriber) -> Callable[[], None]:
+        """Add a subscriber after the narrator and emitter; returns its unsubscribe."""
+        self._extra_subs.append(subscriber)
+
+        def _unsubscribe() -> None:
+            if subscriber in self._extra_subs:
+                self._extra_subs.remove(subscriber)
+
+        return _unsubscribe
+
+    def publish(self, beat: HouseBeat) -> None:
+        """Deliver one beat to every subscriber, in a fixed order (#886).
+
+        The order is the narrator, the emitter, then the extras. A subscriber
+        that is not wired is skipped, and one that raises is logged and
+        swallowed — a broken TTS entity is not a reason to stall a game loop,
+        and the ``MilestoneSink`` contract says these never raise.
         """
-        if consumer is None:
-            return
-        try:
-            getattr(consumer, method)(*args)
-        except Exception:  # noqa: BLE001
-            _LOGGER.exception("House beat %s raised", method)
+        subscribers = (self._narrator_sub, self._emitter_sub, *self._extra_subs)
+        for subscriber in subscribers:
+            if subscriber is None:
+                continue
+            try:
+                subscriber(beat)
+            except Exception:  # noqa: BLE001
+                _LOGGER.exception("House beat %s raised", type(beat).__name__)
 
     # -- MilestoneSink (game/drivers/protocols.py) ----------------------
 
@@ -101,21 +298,7 @@ class HouseBeats:
         self._held_milestones = [
             m for m in self._held_milestones if m[0] == round_no
         ]
-        self._fire(
-            self.tts_announcer,
-            "announce_question",
-            question,
-            round_no,
-            total_rounds,
-            options,
-        )
-        self._fire(
-            self.event_emitter,
-            "notify_question_shown",
-            question,
-            round_no,
-            total_rounds,
-        )
+        self.publish(QuestionShown(question, round_no, total_rounds, options))
 
     def time_running_out(self, seconds_remaining: float) -> None:
         """The answer window is running down (#789).
@@ -124,10 +307,7 @@ class HouseBeats:
         guard and its own threshold — the spoken warning at 10s, the light
         pulse at 5s — so this stays a plain fan-out.
         """
-        self._fire(self.tts_announcer, "announce_countdown", seconds_remaining)
-        self._fire(
-            self.event_emitter, "notify_time_running_out", seconds_remaining
-        )
+        self.publish(TimeRunningOut(seconds_remaining))
 
     def reveal(
         self, game_state: QuizifyGameState, summary: RoundSummary | None = None
@@ -138,29 +318,14 @@ class HouseBeats:
         its chair's question, which is not the round summary (#1092).
         """
         milestones = self._drain_milestones(game_state)
-        self._fire(
-            self.tts_announcer,
-            "announce_reveal",
-            game_state,
-            summary,
-            [(name, streak) for name, streak, _bonus in milestones],
-        )
-        self._fire(
-            self.event_emitter, "notify_answer_revealed", game_state, summary
-        )
+        self.publish(Reveal(game_state, summary, tuple(milestones)))
         # The streak goes out WITH the reveal, never before it (#1185): the
         # bus event used to fire on the tap, and the lights and the speaker
         # riding on it told the room the answer was right while a question was
         # still live. Same payload, later moment — after the reveal event, so
         # an automation always sees the answer first.
         for name, streak, bonus in milestones:
-            self._fire(
-                self.event_emitter,
-                "notify_streak_milestone",
-                name,
-                streak,
-                bonus,
-            )
+            self.publish(StreakMilestone(name, streak, bonus))
 
     def _drain_milestones(
         self, game_state: QuizifyGameState
@@ -195,13 +360,7 @@ class HouseBeats:
         it. The bus event carries the percentage and the field size as well,
         which speech would only clutter.
         """
-        self._fire(
-            self.tts_announcer,
-            "announce_hot_seat_started",
-            getattr(hot_seat, "seat_holder", "") or "",
-            getattr(hot_seat, "winning_stake", 0),
-        )
-        self._fire(self.event_emitter, "notify_hot_seat_started", hot_seat)
+        self.publish(HotSeatStarted(hot_seat))
 
     def wager_open(self, game_state: QuizifyGameState, seconds: float) -> None:
         """The betting window is open (#656/#708).
@@ -211,22 +370,13 @@ class HouseBeats:
         players already have on screen. The bus event gets the deadline,
         because an automation has no screen.
         """
-        self._fire(self.tts_announcer, "announce_wager_open")
-        self._fire(
-            self.event_emitter, "notify_wager_open", game_state, seconds
-        )
+        self.publish(WagerOpen(game_state, seconds))
 
     def lightning_started(
         self, game_state: QuizifyGameState, lightning: Any
     ) -> None:
         """The fast round is starting (#42/#708)."""
-        self._fire(self.tts_announcer, "announce_lightning_started")
-        self._fire(
-            self.event_emitter,
-            "notify_lightning_started",
-            game_state,
-            lightning,
-        )
+        self.publish(LightningStarted(game_state, lightning))
 
     # -- Beats no driver reports ----------------------------------------
 
@@ -259,7 +409,7 @@ class HouseBeats:
         the host's own admin-as-player tab is skipped inside the announcer so
         the room never hears the host announce themselves.
         """
-        self._fire(self.tts_announcer, "announce_join", player_name, is_admin)
+        self.publish(PlayerJoined(player_name, is_admin))
 
     def game_ended(self, game_state: QuizifyGameState) -> None:
         """The finale is on screen (#366).
@@ -267,4 +417,4 @@ class HouseBeats:
         Bus only: the announcer says its piece in :meth:`reveal` for the final
         round, and the finale itself has no spoken line.
         """
-        self._fire(self.event_emitter, "notify_game_ended", game_state)
+        self.publish(GameEnded(game_state))

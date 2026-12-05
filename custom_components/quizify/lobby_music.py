@@ -27,6 +27,7 @@ from typing import TYPE_CHECKING
 from .game.state import GamePhase, QuizifyGameState
 from .ha_service import fire_and_forget_service
 from .house_settings import HouseSettings, clean_str
+from .phase_feed import PhaseFeed, PhaseSubscription
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
@@ -41,6 +42,7 @@ class QuizifyLobbyMusic:
         game_state: QuizifyGameState,
         media_player_entity_id: str | None = None,
         settings: HouseSettings | None = None,
+        phases: PhaseFeed | None = None,
     ) -> None:
         """Build the lobby-music player.
 
@@ -54,7 +56,9 @@ class QuizifyLobbyMusic:
             media_player=clean_str(media_player_entity_id)
         )
         self._game = game_state
-        self._last_phase: GamePhase | None = None
+        # Phase transitions arrive as (prev, new) from the shared feed (#1347).
+        self._phases = phases if phases is not None else PhaseFeed(game_state)
+        self._phase_sub: PhaseSubscription | None = None
         # Track whether we currently believe music is playing so we only
         # issue one stop on leaving the lobby (not on every state push), and on
         # WHICH speaker — the configured entity can change under us now that an
@@ -77,12 +81,12 @@ class QuizifyLobbyMusic:
         return self._hass is not None and bool(self._media_player_entity_id)
 
     def attach(self) -> None:
-        self._game.register_state_callback(self._on_state_changed)
+        self._phase_sub = self._phases.subscribe(self._on_phase)
         # Evaluate the current phase once on attach (#411). The state-callback
         # path only fires on a phase *change*, so a fresh instance built by an
         # options reload while the game already sits in the LOBBY would never
         # start the music until the phase moved away and back. Reusing
-        # ``_on_state_changed`` (with ``_last_phase is None``) resumes LOBBY
+        # ``_on_state_changed`` (after a ``resync``) resumes LOBBY
         # music immediately and is a safe no-op for any non-lobby phase.
         self._on_state_changed()
 
@@ -99,22 +103,24 @@ class QuizifyLobbyMusic:
         """
         if self._playing:
             self._stop()
-        self._last_phase = None
+        if self._phase_sub is not None:
+            self._phase_sub.resync()
         self._on_state_changed()
 
     def detach(self) -> None:
-        self._game.unregister_state_callback(self._on_state_changed)
+        if self._phase_sub is not None:
+            self._phase_sub.close()
+            self._phase_sub = None
         # Best-effort: stop any lingering playback when we're torn down
         # (e.g. options reload swaps this instance for a fresh one).
         if self._playing:
             self._stop()
 
     def _on_state_changed(self) -> None:
-        phase = self._game.phase
-        if phase == self._last_phase:
-            return
-        self._last_phase = phase
+        """Re-read the game's phase (a state callback fired)."""
+        self._phases.notify(self._on_phase)
 
+    def _on_phase(self, prev: GamePhase | None, phase: GamePhase) -> None:
         if not self.is_configured:
             return
 

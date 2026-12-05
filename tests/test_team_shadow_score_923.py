@@ -375,13 +375,13 @@ _ALLOWED_SCORE_READERS: dict[str, str] = {
     _key("sensor.py", "QuizifyTopScoreSensor", "native_value", "leader"): (
         "GameState.leader, a participant since #923"
     ),
-    _key("game_events.py", "QuizifyEventEmitter", "_on_state_changed", "leader"): (
+    _key("game_events.py", "QuizifyEventEmitter", "_on_phase", "leader"): (
         "GameState.leader, a participant since #923"
     ),
     _key("game_events.py", "QuizifyEventEmitter", "notify_game_ended", "participant"): (
         "a row of get_standings() (#747)"
     ),
-    _key("tts.py", "QuizifyTTSAnnouncer", "_on_state_changed", "leader"): (
+    _key("tts.py", "QuizifyTTSAnnouncer", "_on_phase", "leader"): (
         "GameState.leader, a participant since #923"
     ),
     _key("tts.py", "QuizifyTTSAnnouncer", "_announce_standings_fragment", "top[0]"): (

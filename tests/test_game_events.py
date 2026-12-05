@@ -395,9 +395,9 @@ def test_attach_detach_registers_callback():
     game = _FakeGame()
     t = _emitter(_FakeHass(), game)
     t.attach()
-    assert t._on_state_changed in game.callbacks
+    assert t._phases.notify in game.callbacks
     t.detach()
-    assert t._on_state_changed not in game.callbacks
+    assert t._phases.notify not in game.callbacks
 
 
 def test_options_reload_does_not_re_fire_game_started():

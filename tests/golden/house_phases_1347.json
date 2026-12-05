@@ -1,0 +1,220 @@
+[
+ {
+  "data": {
+   "game_id": null,
+   "player_count": 2,
+   "round_count": 3
+  },
+  "kind": "event",
+  "name": "quizify_game_started"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "media_content_id": "http://x/lobby.mp3",
+   "media_content_type": "music"
+  },
+  "kind": "service",
+  "name": "media_player.play_media"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "repeat": "all"
+  },
+  "kind": "service",
+  "name": "media_player.repeat_set"
+ },
+ {
+  "data": {
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "transition": 1.5
+  },
+  "kind": "service",
+  "name": "light.turn_off"
+ },
+ {
+  "data": {
+   "brightness_pct": 70,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    232,
+    138,
+    127
+   ],
+   "transition": 0.5
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer"
+  },
+  "kind": "service",
+  "name": "media_player.media_stop"
+ },
+ {
+  "data": {},
+  "kind": "event",
+  "name": "quizify_finale_started"
+ },
+ {
+  "data": {
+   "score": 90,
+   "winner_name": "Lena"
+  },
+  "kind": "event",
+  "name": "quizify_winner_decided"
+ },
+ {
+  "data": {
+   "brightness_pct": 60,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    127,
+    168,
+    151
+   ],
+   "transition": 1.0
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "brightness_pct": 70,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    232,
+    138,
+    127
+   ],
+   "transition": 0.5
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "brightness_pct": 60,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    127,
+    168,
+    151
+   ],
+   "transition": 1.0
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "brightness_pct": 90,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    232,
+    196,
+    127
+   ],
+   "transition": 2.0
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "entity_id": "tts.cloud",
+   "media_player_entity_id": "media_player.wohnzimmer",
+   "message": "Das Spiel ist vorbei. Gewonnen hat Lena mit 90 Punkten!"
+  },
+  "kind": "service",
+  "name": "tts.speak"
+ },
+ {
+  "data": {
+   "brightness_pct": 40,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    232,
+    196,
+    127
+   ],
+   "transition": 1.5
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "media_content_id": "http://x/lobby.mp3",
+   "media_content_type": "music"
+  },
+  "kind": "service",
+  "name": "media_player.play_media"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "repeat": "all"
+  },
+  "kind": "service",
+  "name": "media_player.repeat_set"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer"
+  },
+  "kind": "service",
+  "name": "media_player.media_stop"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "media_content_id": "http://x/lobby.mp3",
+   "media_content_type": "music"
+  },
+  "kind": "service",
+  "name": "media_player.play_media"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "repeat": "all"
+  },
+  "kind": "service",
+  "name": "media_player.repeat_set"
+ },
+ {
+  "data": {
+   "brightness_pct": 40,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    232,
+    196,
+    127
+   ],
+   "transition": 1.5
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ }
+]
