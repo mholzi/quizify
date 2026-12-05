@@ -359,13 +359,17 @@
       "errNameRequired": "Donne un nom au préréglage.",
       "errNameTooLong": "Ce nom est trop long - 40 caractères maximum.",
       "errLimitReached": "Tu peux enregistrer 20 préréglages au maximum. Supprime-en un d'abord.",
-      "errUnknown": "Ce préréglage n'existe plus. Recharge la page."
+      "errUnknown": "Ce préréglage n'existe plus. Recharge la page.",
+      "errTimerRange": "Le minuteur doit être compris entre 5 et 300 secondes."
     },
     "eigene": {
       "q1": "Quels thèmes ?",
       "q2": "Quelle difficulté ?",
       "q3": "Combien de questions ?",
       "q4": "Combien de temps par question ?",
+      "timerCustom": "Autre",
+      "timerCustomLabel": "Secondes par question (5 à 300)",
+      "timerCustomHint": "secondes (5-300)",
       "q5": "Quelle langue ?",
       "q6": "Manche éclair ?",
       "lightningHint": "Manche rapide surprise en cours de partie",

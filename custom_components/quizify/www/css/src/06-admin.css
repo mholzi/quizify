@@ -412,3 +412,14 @@ footer {
 .admin-install-actions .btn {
     min-height: 44px;
 }
+
+/* #1328: the Custom timer field under the timer chips */
+.timer-custom-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+.timer-custom-row[hidden] { display: none; }
+.timer-custom-input { width: 6em; text-align: center; }
+.timer-custom-unit { opacity: 0.7; font-size: var(--fs-2); }

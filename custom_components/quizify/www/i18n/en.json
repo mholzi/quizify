@@ -359,13 +359,17 @@
       "errNameRequired": "Give the preset a name.",
       "errNameTooLong": "That name is too long - use at most 40 characters.",
       "errLimitReached": "You can save at most 20 presets. Delete one first.",
-      "errUnknown": "That preset no longer exists. Reload the page."
+      "errUnknown": "That preset no longer exists. Reload the page.",
+      "errTimerRange": "Timer must be between 5 and 300 seconds."
     },
     "eigene": {
       "q1": "Which topics?",
       "q2": "How hard?",
       "q3": "How many questions?",
       "q4": "How long per question?",
+      "timerCustom": "Custom",
+      "timerCustomLabel": "Seconds per question (5 to 300)",
+      "timerCustomHint": "seconds (5-300)",
       "q5": "Which language?",
       "q6": "Lightning round?",
       "lightningHint": "Surprise fast round mid-game",

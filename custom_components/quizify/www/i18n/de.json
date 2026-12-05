@@ -359,13 +359,17 @@
       "errNameRequired": "Gib der Vorlage einen Namen.",
       "errNameTooLong": "Der Name ist zu lang - höchstens 40 Zeichen.",
       "errLimitReached": "Es lassen sich höchstens 20 Vorlagen speichern. Lösche zuerst eines.",
-      "errUnknown": "Diese Vorlage gibt es nicht mehr. Lade die Seite neu."
+      "errUnknown": "Diese Vorlage gibt es nicht mehr. Lade die Seite neu.",
+      "errTimerRange": "Der Timer muss zwischen 5 und 300 Sekunden liegen."
     },
     "eigene": {
       "q1": "Welche Themen?",
       "q2": "Wie schwer?",
       "q3": "Wie viele Fragen?",
       "q4": "Wie viel Zeit pro Frage?",
+      "timerCustom": "Andere",
+      "timerCustomLabel": "Sekunden pro Frage (5 bis 300)",
+      "timerCustomHint": "Sekunden (5-300)",
       "q5": "In welcher Sprache?",
       "q6": "Blitzrunde?",
       "lightningHint": "Überraschungs-Schnellrunde mitten im Spiel",
