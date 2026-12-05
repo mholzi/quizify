@@ -1276,6 +1276,8 @@ class QuizifyGameState:
 
         # Tally the milestone hit (engine already folded the bonus into points).
         if milestone_bonus:
+            player.round_milestone_bonus = milestone_bonus
+            player.round_milestone_streak = player.streak
             player.streak_milestone_bonus_total += milestone_bonus
             player.streak_milestones_hit += 1
 
@@ -1621,6 +1623,9 @@ class QuizifyGameState:
                     points_earned=player.round_score,
                     new_streak=player.streak,
                     new_total=player.score,
+                    # #1335: the TV's streak chip reads these off the summary.
+                    milestone_bonus=player.round_milestone_bonus,
+                    milestone_streak=player.round_milestone_streak,
                 )
             )
 

@@ -101,6 +101,10 @@ class PlayerSession:
     # panel and rolled into all-time stats; reset in reset_for_new_game.
     streak_milestone_bonus_total: int = 0
     streak_milestones_hit: int = 0
+    # This round's milestone, remembered at the tap so the settlement results
+    # built at the reveal can carry it to the TV chip (#1335). Cleared per round.
+    round_milestone_bonus: int = 0
+    round_milestone_streak: int = 0
 
     # ---- Participant shape (#1107) ------------------------------------
     # A solo player is ranked next to teams, so it answers to the two
@@ -153,6 +157,8 @@ class PlayerSession:
         self.last_answer_correct = False
         self.round_score = 0
         self.round_score_breakdown = {}
+        self.round_milestone_bonus = 0
+        self.round_milestone_streak = 0
         # Wager is per-round — clear so the previous round's wager doesn't
         # accidentally apply on the next final-round attempt (replays etc.).
         self.wager = None
