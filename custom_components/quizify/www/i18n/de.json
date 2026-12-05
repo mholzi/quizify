@@ -328,6 +328,11 @@
     "back": "Zurück",
     "lobbyStillOpen": "Lobby noch offen · {count, plural, one{1 Spieler} other{# Spieler}}",
     "backToLobby": "Zurück zur Lobby",
+    "updatePendingTitle": "Update geladen, Neustart ausstehend",
+    "updatePendingBody": "Einige Teile des Spiels funktionieren erst nach einem Neustart von Home Assistant.",
+    "updatePendingHowTo": "So startest du neu",
+    "updatePendingSteps": "1. Öffne Home Assistant, Einstellungen, System.\n2. Tippe oben rechts auf das Ein/Aus-Symbol, dann auf Home Assistant neu starten.\n3. Komm nach etwa einer Minute hierher zurück.",
+    "updatePendingOpenSettings": "Systemeinstellungen öffnen",
     "pickMode": "Wähle einen Modus",
     "apply": "Übernehmen",
     "preset": {

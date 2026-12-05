@@ -91,6 +91,26 @@
                         data-i18n="setup.backToLobby">Back to lobby</button>
             </div>
 
+            <!-- #1341: a HACS update without a Home Assistant restart leaves the
+                 new pages talking to the old game server in memory. admin.js
+                 compares this page's quizify-version tag with
+                 /api/quizify/status and shows this notice on a mismatch, only
+                 on a quiet screen. Host only: phones and TV show nothing. -->
+            <div id="setup-update-pending" class="lobby-e-notice setup-update-pending hidden" role="status">
+                <b data-i18n="setup.updatePendingTitle">Update downloaded, restart pending</b>
+                <span data-i18n="setup.updatePendingBody">Some parts of the game won't work until you restart Home Assistant.</span>
+                <button type="button" id="setup-update-howto-btn" class="btn btn-secondary"
+                        aria-expanded="false" aria-controls="setup-update-steps"
+                        data-i18n="setup.updatePendingHowTo">How to restart</button>
+                <div id="setup-update-steps" class="setup-update-steps hidden">
+                    <p data-i18n="setup.updatePendingSteps">1. Open Home Assistant, Settings, System.
+2. Tap the power icon at the top right, then Restart Home Assistant.
+3. Come back here after about a minute.</p>
+                    <a class="btn btn-secondary" href="/config/system" target="_top"
+                       data-i18n="setup.updatePendingOpenSettings">Open system settings</a>
+                </div>
+            </div>
+
             <!-- HERO (variant A) -->
             <div id="setup-hero" class="setup-hero">
                 <h1 class="setup-hero-headline" data-i18n-lines="setup.hero"><span>Ready for a</span><br><span class="accent">round of Quizify?</span></h1>

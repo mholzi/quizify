@@ -448,7 +448,12 @@ async def game_status_view(request: web.Request) -> web.Response:
 
 
 async def status_view(request: web.Request) -> web.Response:
-    """Return integration status."""
+    """Return integration status.
+
+    ``version`` is the version of the code loaded in memory (``ctx.version``).
+    Consumer: the host page's restart-pending check (#1341, admin.js) compares
+    it with the quizify-version tag stamped into the page from disk. Keep it.
+    """
     ctx = _get_ctx(request)
     return web.json_response({"version": ctx.version, "status": "ok"})
 

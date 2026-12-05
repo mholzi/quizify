@@ -3107,6 +3107,17 @@ footer {
     gap: var(--space-sm);
 }
 
+.setup-update-pending {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs) var(--space-sm);
+}
+.setup-update-pending > b { flex-basis: 100%; }
+.setup-update-steps { flex-basis: 100%; }
+.setup-update-steps p { white-space: pre-line; margin: 0 0 var(--space-xs); text-align: left; }
+
 .setup-house-retry { margin-left: var(--space-sm); }
 .pack-submit-section.is-unavailable > .pack-submit-card:not(.pack-submit-unavailable) { display: none; }
 .pack-submit-unavailable p,
