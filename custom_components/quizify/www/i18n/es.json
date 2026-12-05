@@ -340,7 +340,12 @@
       "classicMeta": "10 preguntas · Media · 30 s",
       "marathonMeta": "20 preguntas · Difícil · 45 s",
       "kidsMeta": "5 preguntas · Fácil · 180 s",
-      "customMeta": "Elige tú la categoría, la dificultad y las preguntas"
+      "customMeta": "Elige tú la categoría, la dificultad y las preguntas",
+      "errGeneric": "No se pudo guardar la plantilla - inténtalo de nuevo.",
+      "errNameRequired": "Ponle un nombre a la plantilla.",
+      "errNameTooLong": "El nombre es demasiado largo: máximo 40 caracteres.",
+      "errLimitReached": "Solo se pueden guardar hasta 20 plantillas. Borra una primero.",
+      "errUnknown": "Esa plantilla ya no existe. Recarga la página."
     },
     "eigene": {
       "q1": "¿Qué temas?",

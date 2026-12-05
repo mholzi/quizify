@@ -1015,15 +1015,18 @@ async def preset_save_view(request: web.Request) -> web.Response:
     try:
         payload = await request.json()
     except (json.JSONDecodeError, ValueError):
-        return web.json_response({"error": "invalid JSON"}, status=400)
+        return web.json_response(
+            {"error": "invalid JSON", "code": "invalid_json"}, status=400
+        )
 
     try:
         record = await _preset_store(request).save(payload)
     except PresetValidationError as err:
-        # The message is authored for a caller, not a log line — the admin UI
-        # shows it verbatim, so "at most 20 presets can be saved" beats a bare
-        # 400 the host has to guess about.
-        return web.json_response({"error": str(err)}, status=400)
+        # #1332: ``error`` stays for API callers and logs; the admin UI maps
+        # ``code`` to a localized sentence instead of showing the English text.
+        return web.json_response(
+            {"error": str(err), "code": err.code}, status=400
+        )
     return web.json_response({"preset": record})
 
 
@@ -1033,9 +1036,13 @@ async def preset_delete_view(request: web.Request) -> web.Response:
         return _unauthorized()
     preset_id = request.query.get("id", "")
     if not preset_id:
-        return web.json_response({"error": "id is required"}, status=400)
+        return web.json_response(
+            {"error": "id is required", "code": "id_required"}, status=400
+        )
     if not await _preset_store(request).delete(preset_id):
-        return web.json_response({"error": "unknown preset id"}, status=404)
+        return web.json_response(
+            {"error": "unknown preset id", "code": "unknown_id"}, status=404
+        )
     return web.json_response({"deleted": preset_id})
 
 

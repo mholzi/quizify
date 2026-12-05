@@ -92,7 +92,7 @@ def test_saving_opens_the_modal_rather_than_prompting() -> None:
 def test_a_refusal_keeps_the_dialog_and_the_typed_name() -> None:
     """The whole point of the error state.
 
-    An alert() throws the name away; this writes the server's sentence under
+    An alert() throws the name away; this writes a localized sentence under
     the field and leaves the input untouched.
     """
     body = _without_comments(
@@ -100,7 +100,7 @@ def test_a_refusal_keeps_the_dialog_and_the_typed_name() -> None:
     )
 
     assert "window.alert" not in body
-    assert "errorEl.textContent = err.message" in body
+    assert "errorEl.textContent = text" in body  # #1332: localized, not err.message
     assert "errorEl.classList.remove('hidden')" in body
 
 
