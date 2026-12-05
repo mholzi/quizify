@@ -1,0 +1,3328 @@
+{
+  "name": "San Valentín",
+  "language": "es",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "02-01",
+    "end": "02-14",
+    "label": "💘 Temporada de San Valentín"
+  },
+  "questions": [
+    {
+      "id": "san_valentin_es_001",
+      "question": "Según la leyenda, ¿por qué fue encarcelado San Valentín en la antigua Roma?",
+      "answers": [
+        {
+          "text": "Por casar en secreto a soldados, que tenían prohibido el matrimonio",
+          "correct": true
+        },
+        {
+          "text": "Por falsificar monedas para pagar a sus fieles",
+          "correct": false
+        },
+        {
+          "text": "Por criticar al emperador en una obra de teatro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según la tradición, el emperador Claudio II creía que los soldados solteros luchaban mejor. De la vida real del santo se sabe muy poco.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_002",
+      "question": "¿A qué papa se atribuye haber fijado, en el año 496, el 14 de febrero como fiesta de San Valentín?",
+      "answers": [
+        {
+          "text": "Gregorio Magno",
+          "correct": false
+        },
+        {
+          "text": "Gelasio I",
+          "correct": true
+        },
+        {
+          "text": "León Magno",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En su decreto de 496, Gelasio I habló de Valentín entre los mártires cuyos nombres se veneran, pero cuyas hazañas solo Dios conoce.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_003",
+      "question": "¿Qué decidió la Iglesia católica en 1969 con la fiesta de San Valentín?",
+      "answers": [
+        {
+          "text": "Convertirla en solemnidad para todo el mundo",
+          "correct": false
+        },
+        {
+          "text": "Trasladarla al 14 de marzo para no coincidir con la Cuaresma",
+          "correct": false
+        },
+        {
+          "text": "Sacarla del calendario general por falta de datos históricos fiables",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fue parte de la reforma del calendario litúrgico tras el Concilio Vaticano II, y la fiesta sigue celebrándose a escala local.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_004",
+      "question": "¿Qué antigua fiesta romana de mediados de febrero se cita a menudo, aunque se discute, como antecesora del día de los enamorados?",
+      "answers": [
+        {
+          "text": "Las Bacanales",
+          "correct": false
+        },
+        {
+          "text": "Los Lupercales",
+          "correct": true
+        },
+        {
+          "text": "Las Saturnales",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En los Lupercales, los sacerdotes golpeaban a las mujeres con tiras de piel de cabra, pues se creía que favorecía la fertilidad.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_005",
+      "question": "¿Dónde estaba preso, hacia 1415, el duque Carlos de Orleans cuando escribió el que se considera poema de San Valentín más antiguo conservado?",
+      "answers": [
+        {
+          "text": "En el castillo de Edimburgo",
+          "correct": false
+        },
+        {
+          "text": "En la Bastilla de París",
+          "correct": false
+        },
+        {
+          "text": "En la Torre de Londres",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cayó prisionero en la batalla de Azincourt y pasó unos 25 años cautivo en Inglaterra.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_006",
+      "question": "En la iglesia carmelita de Whitefriar Street se veneran reliquias atribuidas a San Valentín. ¿En qué ciudad está?",
+      "answers": [
+        {
+          "text": "En Dublín",
+          "correct": true
+        },
+        {
+          "text": "En Cork",
+          "correct": false
+        },
+        {
+          "text": "En Galway",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, el papa Gregorio XVI las regaló en 1836 al carmelita irlandés John Spratt.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_007",
+      "question": "¿Qué ciudad italiana, ligada por la tradición al obispo Valentín, celebra cada 14 de febrero la 'Fiesta de la Promesa'?",
+      "answers": [
+        {
+          "text": "Terni",
+          "correct": true
+        },
+        {
+          "text": "Padua",
+          "correct": false
+        },
+        {
+          "text": "Siena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En Terni, parejas de novios acuden a la basílica del santo para renovar su compromiso.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_008",
+      "question": "Según la leyenda, ¿cómo firmó San Valentín la nota que dejó a la hija ciega de su carcelero?",
+      "answers": [
+        {
+          "text": "Siempre tu salvador",
+          "correct": false
+        },
+        {
+          "text": "De tu Valentín",
+          "correct": true
+        },
+        {
+          "text": "Con todo mi corazón",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Esta anécdota no aparece en las fuentes medievales más antiguas sobre el santo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_009",
+      "question": "En Japón, ¿quién regala chocolate a quién tradicionalmente el 14 de febrero?",
+      "answers": [
+        {
+          "text": "Las mujeres a los hombres",
+          "correct": true
+        },
+        {
+          "text": "Los hombres a las mujeres",
+          "correct": false
+        },
+        {
+          "text": "Los niños a sus abuelos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los hombres corresponden un mes más tarde, el 14 de marzo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_010",
+      "question": "En 'giri-choco', el chocolate japonés para jefes y colegas, ¿qué significa 'giri'?",
+      "answers": [
+        {
+          "text": "Secreto",
+          "correct": false
+        },
+        {
+          "text": "Amistad",
+          "correct": false
+        },
+        {
+          "text": "Obligación",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En los últimos años, muchas empresas y trabajadoras japonesas han cuestionado esta costumbre.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_011",
+      "question": "¿Para quién es en Japón el 'honmei-choco'?",
+      "answers": [
+        {
+          "text": "Para el mejor amigo",
+          "correct": false
+        },
+        {
+          "text": "Para el jefe de la oficina",
+          "correct": false
+        },
+        {
+          "text": "Para la persona de quien se está enamorado o enamorada",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Muchas japonesas lo preparan a mano para demostrar más cariño.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_012",
+      "question": "¿Qué se celebra en Japón el 14 de marzo?",
+      "answers": [
+        {
+          "text": "El Día de la Novia, con bodas masivas",
+          "correct": false
+        },
+        {
+          "text": "El White Day, cuando ellos devuelven el regalo",
+          "correct": true
+        },
+        {
+          "text": "El Día de las Flores, con ramos blancos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El White Day también se celebra en Corea del Sur y en Taiwán.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_013",
+      "question": "Según la regla 'sanbai gaeshi' del White Day japonés, ¿cuánto debería valer el regalo de vuelta?",
+      "answers": [
+        {
+          "text": "La mitad",
+          "correct": false
+        },
+        {
+          "text": "Exactamente lo mismo",
+          "correct": false
+        },
+        {
+          "text": "Dos o tres veces lo recibido",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Entre los regalos de respuesta hay dulces, pero también joyas o ropa.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_014",
+      "question": "¿Cuándo celebra Gales el día de Santa Dwynwen, patrona de los enamorados?",
+      "answers": [
+        {
+          "text": "El 1 de marzo",
+          "correct": false
+        },
+        {
+          "text": "El 14 de abril",
+          "correct": false
+        },
+        {
+          "text": "El 25 de enero",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, Dwynwen vivió en el siglo V y su santuario está en la isla de Llanddwyn, en Anglesey.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_015",
+      "question": "¿Qué objeto tallado en madera regalan tradicionalmente los galeses como prenda de amor?",
+      "answers": [
+        {
+          "text": "Un zueco decorado",
+          "correct": false
+        },
+        {
+          "text": "Un peine de boj",
+          "correct": false
+        },
+        {
+          "text": "Una cuchara de amor",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cada símbolo tallado, como el corazón, la llave o la cadena, tiene su propio significado.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_016",
+      "question": "¿A quién se dedica en Finlandia el 14 de febrero, más que a las parejas?",
+      "answers": [
+        {
+          "text": "A los vecinos",
+          "correct": false
+        },
+        {
+          "text": "A los amigos",
+          "correct": true
+        },
+        {
+          "text": "A los abuelos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fecha se llama Ystävänpäivä, que significa 'día de los amigos'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_017",
+      "question": "En Corea del Sur, el 14 de abril es el día de los solteros. ¿Qué comen ese día?",
+      "answers": [
+        {
+          "text": "Arroz con pollo frito",
+          "correct": false
+        },
+        {
+          "text": "Fideos con salsa negra de soja",
+          "correct": true
+        },
+        {
+          "text": "Pastel de arroz con miel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ese día se conoce como Black Day. Y es solo una de las fechas: hay un 14 con nombre propio casi cada mes, como el Rose Day en mayo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_018",
+      "question": "Según el refrán esloveno del 12 de marzo, día de San Gregorio, ¿qué hacen los pájaros?",
+      "answers": [
+        {
+          "text": "Se casan",
+          "correct": true
+        },
+        {
+          "text": "Cambian de plumaje",
+          "correct": false
+        },
+        {
+          "text": "Empiezan a cantar de noche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Por eso esa fecha se considera en Eslovenia un antiguo día de los enamorados.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_019",
+      "question": "¿Qué flor blanca prensada se envía tradicionalmente en Dinamarca como regalo de amor y amistad en esta época del año?",
+      "answers": [
+        {
+          "text": "El lirio del valle",
+          "correct": false
+        },
+        {
+          "text": "El edelweiss",
+          "correct": false
+        },
+        {
+          "text": "La campanilla de invierno",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En el 'gækkebrev' danés, el remitente firma con puntos en lugar de nombre; si el destinatario lo adivina, gana un huevo de Pascua.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_020",
+      "question": "En muchas ciudades de Filipinas, ¿qué se organiza cada 14 de febrero para cientos de parejas a la vez?",
+      "answers": [
+        {
+          "text": "Procesiones de farolillos",
+          "correct": false
+        },
+        {
+          "text": "Maratones de baile",
+          "correct": false
+        },
+        {
+          "text": "Bodas colectivas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Muchas de esas ceremonias son gratuitas y las organizan los propios ayuntamientos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_021",
+      "question": "¿Qué santo, patrono de los casamenteros, celebra Brasil el 13 de junio, justo después del Dia dos Namorados?",
+      "answers": [
+        {
+          "text": "San Cristóbal",
+          "correct": false
+        },
+        {
+          "text": "San Roque",
+          "correct": false
+        },
+        {
+          "text": "San Antonio",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las 'simpatías' de Santo Antônio son rituales de solteras para encontrar novio. El Dia dos Namorados se fijó en junio en los años cuarenta, y se suele contar que fue por motivos comerciales.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_022",
+      "question": "Cada año llegan a Verona miles de cartas dirigidas a Julieta. ¿Quién las responde?",
+      "answers": [
+        {
+          "text": "Los monjes de un convento",
+          "correct": false
+        },
+        {
+          "text": "Voluntarias llamadas 'secretarias de Julieta'",
+          "correct": true
+        },
+        {
+          "text": "Un robot del ayuntamiento",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El famoso balcón se añadió a la casa en el siglo XX.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_023",
+      "question": "¿Cómo se llama el día persa del amor, la tierra y las mujeres, que se celebra a finales de febrero?",
+      "answers": [
+        {
+          "text": "Nowruz",
+          "correct": false
+        },
+        {
+          "text": "Yalda",
+          "correct": false
+        },
+        {
+          "text": "Sepandarmazgan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se celebra el 5 de Esfand del calendario persa, hacia el 24 de febrero.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_024",
+      "question": "En la leyenda china del Qixi, un pastor y una tejedora se reencuentran sobre un puente. ¿De qué animales está hecho?",
+      "answers": [
+        {
+          "text": "De grullas",
+          "correct": false
+        },
+        {
+          "text": "De golondrinas",
+          "correct": false
+        },
+        {
+          "text": "De urracas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En la leyenda, los dos amantes se asocian con las estrellas Altair y Vega, separadas por la Vía Láctea.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_025",
+      "question": "¿Cuándo cae el Qixi, el 'San Valentín chino'?",
+      "answers": [
+        {
+          "text": "El primer día de la primavera",
+          "correct": false
+        },
+        {
+          "text": "El día del solsticio de invierno",
+          "correct": false
+        },
+        {
+          "text": "El séptimo día del séptimo mes lunar",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La leyenda dice que los enamorados solo pueden verse una vez al año, esa noche.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_026",
+      "question": "¿Qué fecha se ha convertido en China en un 'día del te quiero' porque su pronunciación recuerda a esa frase en mandarín?",
+      "answers": [
+        {
+          "text": "El 2 de febrero",
+          "correct": false
+        },
+        {
+          "text": "El 20 de mayo",
+          "correct": true
+        },
+        {
+          "text": "El 8 de agosto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Muchas parejas chinas eligen ese día para registrar su matrimonio.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_027",
+      "question": "¿Qué país africano productor de cacao celebra el 14 de febrero el Día Nacional del Chocolate?",
+      "answers": [
+        {
+          "text": "Namibia",
+          "correct": false
+        },
+        {
+          "text": "Ghana",
+          "correct": true
+        },
+        {
+          "text": "Kenia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fecha nació en 2007 para promover el consumo local de cacao y el turismo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_028",
+      "question": "¿Cómo se llama la fiesta tradicional rumana de los enamorados, el 24 de febrero?",
+      "answers": [
+        {
+          "text": "Dragobete",
+          "correct": true
+        },
+        {
+          "text": "Mărțișor",
+          "correct": false
+        },
+        {
+          "text": "Drăgaica",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Según la tradición popular, ese día las aves se emparejan.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_029",
+      "question": "En Norfolk, Inglaterra, ¿qué personaje misterioso llama a la puerta y deja regalos antes de San Valentín?",
+      "answers": [
+        {
+          "text": "El tío Cupido",
+          "correct": false
+        },
+        {
+          "text": "Lord Corazón",
+          "correct": false
+        },
+        {
+          "text": "Jack Valentine",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Después de llamar, el visitante desaparece sin que nadie le vea.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_030",
+      "question": "¿Cómo se llama en Japón el chocolate que muchas mujeres se regalan a sí mismas en San Valentín?",
+      "answers": [
+        {
+          "text": "Jibun-choco",
+          "correct": true
+        },
+        {
+          "text": "Sensei-choco",
+          "correct": false
+        },
+        {
+          "text": "Jiman-choco",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los grandes almacenes japoneses montan en febrero ferias de chocolate de lujo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_031",
+      "question": "¿Qué dos regalos se intercambian en Cataluña el 23 de abril, día de Sant Jordi?",
+      "answers": [
+        {
+          "text": "Un clavel y un abanico",
+          "correct": false
+        },
+        {
+          "text": "Una rosa y un libro",
+          "correct": true
+        },
+        {
+          "text": "Un bombón y una carta",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Unesco eligió el 23 de abril como Día Mundial del Libro en 1995, a propuesta de España.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_032",
+      "question": "Según la leyenda de Sant Jordi, ¿qué brotó de la sangre del dragón?",
+      "answers": [
+        {
+          "text": "Un rosal",
+          "correct": true
+        },
+        {
+          "text": "Un olivo",
+          "correct": false
+        },
+        {
+          "text": "Un manantial",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Montblanc, en Tarragona, se proclama escenario de la leyenda.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_033",
+      "question": "En el Sant Jordi tradicional, ¿qué regalaba ella a él?",
+      "answers": [
+        {
+          "text": "Una rosa",
+          "correct": false
+        },
+        {
+          "text": "Un libro",
+          "correct": true
+        },
+        {
+          "text": "Una corbata",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El libro se sumó a la rosa ya en el siglo XX; hoy ambos suelen regalarse las dos cosas.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_034",
+      "question": "¿Qué comunidad vecina de Cataluña celebra también el 23 de abril como su día oficial, por San Jorge?",
+      "answers": [
+        {
+          "text": "La Rioja",
+          "correct": false
+        },
+        {
+          "text": "Navarra",
+          "correct": false
+        },
+        {
+          "text": "Aragón",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "San Jorge es patrón de Aragón, de Cataluña y de Inglaterra, entre otros.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_035",
+      "question": "¿En qué mes celebra Colombia el Día del Amor y la Amistad, en lugar de febrero?",
+      "answers": [
+        {
+          "text": "En septiembre",
+          "correct": true
+        },
+        {
+          "text": "En noviembre",
+          "correct": false
+        },
+        {
+          "text": "En junio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se celebra el tercer sábado de septiembre.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_036",
+      "question": "¿Qué juego de regalos anónimos es típico en Colombia durante el Día del Amor y la Amistad?",
+      "answers": [
+        {
+          "text": "El baile de máscaras",
+          "correct": false
+        },
+        {
+          "text": "La caza del tesoro",
+          "correct": false
+        },
+        {
+          "text": "El amigo secreto",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El mismo juego se juega en Navidad en muchos países, donde se llama amigo invisible.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_037",
+      "question": "¿Con qué acontecimiento espacial coincide el Día del Amigo argentino, el 20 de julio?",
+      "answers": [
+        {
+          "text": "El lanzamiento del Sputnik",
+          "correct": false
+        },
+        {
+          "text": "El vuelo de Yuri Gagarin",
+          "correct": false
+        },
+        {
+          "text": "La llegada del hombre a la Luna",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La fecha fue propuesta por el argentino Enrique Febbraro, que envió miles de cartas a personas de todo el mundo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_038",
+      "question": "En la leyenda de los Amantes de Teruel, ¿qué le pidió Diego a Isabel antes de morir?",
+      "answers": [
+        {
+          "text": "Una rosa",
+          "correct": false
+        },
+        {
+          "text": "Su perdón",
+          "correct": false
+        },
+        {
+          "text": "Un beso",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según la leyenda, ella lo besó durante el funeral y murió a su lado.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_039",
+      "question": "¿Cómo se llama la fiesta que cada febrero recrea en Teruel la historia de Isabel de Segura y Diego de Marcilla?",
+      "answers": [
+        {
+          "text": "Las Bodas de Isabel de Segura",
+          "correct": true
+        },
+        {
+          "text": "La Romería de Santa Isabel",
+          "correct": false
+        },
+        {
+          "text": "La Vaquilla del Ángel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La ciudad se llena cada año de ambiente medieval durante esos días.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_040",
+      "question": "¿Qué detalle tienen las esculturas del mausoleo de los Amantes de Teruel?",
+      "answers": [
+        {
+          "text": "Sostienen entre ambos una rosa de alabastro",
+          "correct": false
+        },
+        {
+          "text": "Sus manos casi se tocan, sin llegar a unirse",
+          "correct": true
+        },
+        {
+          "text": "Se miran con los ojos abiertos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son obra del escultor Juan de Ávalos, de los años cincuenta.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_041",
+      "question": "¿Qué dulce valenciano, hecho de frutas de mazapán envueltas en un pañuelo, se regala el 9 de octubre?",
+      "answers": [
+        {
+          "text": "El fartó",
+          "correct": false
+        },
+        {
+          "text": "La mocadorà",
+          "correct": true
+        },
+        {
+          "text": "El turrón de Jijona",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El 9 de octubre es el Día de la Comunitat Valenciana y también la fiesta de San Dionís.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_042",
+      "question": "¿Cómo se llama en México el 14 de febrero, para incluir también a los amigos?",
+      "answers": [
+        {
+          "text": "Día de la Ternura",
+          "correct": false
+        },
+        {
+          "text": "Día de la Hermandad",
+          "correct": false
+        },
+        {
+          "text": "Día del Amor y la Amistad",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son muy típicos los globos de helio con forma de corazón.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_043",
+      "question": "En México, ¿qué gesto musical clásico se hace a la pareja con mariachis bajo su ventana?",
+      "answers": [
+        {
+          "text": "Una pastorela",
+          "correct": false
+        },
+        {
+          "text": "Una serenata",
+          "correct": true
+        },
+        {
+          "text": "Una posada",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La serenata nace de la costumbre europea de cantar de noche bajo la ventana de la amada.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_044",
+      "question": "¿Cómo se llama el 14 de febrero en Guatemala?",
+      "answers": [
+        {
+          "text": "Día del Abrazo",
+          "correct": false
+        },
+        {
+          "text": "Día de la Ternura",
+          "correct": false
+        },
+        {
+          "text": "Día del Cariño",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se acostumbra regalar flores, chocolates y mensajes de afecto.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_045",
+      "question": "¿En qué estado de EE. UU. empezó Esther Howland, en los años 1840, a hacer tarjetas de San Valentín con encajes y cintas?",
+      "answers": [
+        {
+          "text": "Ohio",
+          "correct": false
+        },
+        {
+          "text": "Georgia",
+          "correct": false
+        },
+        {
+          "text": "Massachusetts",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se inspiró en una tarjeta inglesa; hoy se la conoce como la madre de la tarjeta de San Valentín estadounidense.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_046",
+      "question": "¿Qué reforma postal de 1840 hizo que se disparase en Gran Bretaña el envío de tarjetas de San Valentín?",
+      "answers": [
+        {
+          "text": "El franqueo uniforme de un penique",
+          "correct": true
+        },
+        {
+          "text": "La creación del primer buzón rojo",
+          "correct": false
+        },
+        {
+          "text": "El reparto de cartas en bicicleta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ese mismo año se puso en circulación el primer sello adhesivo del mundo, el Penny Black.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_047",
+      "question": "En la época victoriana circulaban las 'vinegar valentines'. ¿Qué eran?",
+      "answers": [
+        {
+          "text": "Tarjetas solo para casados",
+          "correct": false
+        },
+        {
+          "text": "Tarjetas perfumadas con vinagre",
+          "correct": false
+        },
+        {
+          "text": "Tarjetas burlonas e insultantes",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Solían enviarse de forma anónima.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_048",
+      "question": "Tras morir Beethoven apareció una carta de amor sin nombre de destinataria. ¿Cómo la llama él?",
+      "answers": [
+        {
+          "text": "Mi amada inmortal",
+          "correct": true
+        },
+        {
+          "text": "Mi estrella lejana",
+          "correct": false
+        },
+        {
+          "text": "Mi eterna musa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los historiadores siguen debatiendo quién era; una de las candidatas más citadas es Antonie Brentano.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_049",
+      "question": "En la Rima XXI de Bécquer, ¿qué contesta el poeta cuando le preguntan qué es poesía mientras ella lo mira?",
+      "answers": [
+        {
+          "text": "Que la poesía es ella, la mujer amada",
+          "correct": true
+        },
+        {
+          "text": "Que es el silencio de la noche",
+          "correct": false
+        },
+        {
+          "text": "Que es el recuerdo de un sueño",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las Rimas se publicaron en 1871, un año después de la muerte del poeta.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_050",
+      "question": "¿Qué poeta del Siglo de Oro cerró un soneto con el verso 'polvo serán, mas polvo enamorado'?",
+      "answers": [
+        {
+          "text": "Francisco de Quevedo",
+          "correct": true
+        },
+        {
+          "text": "Luis de Góngora",
+          "correct": false
+        },
+        {
+          "text": "Garcilaso de la Vega",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El soneto se titula 'Amor constante más allá de la muerte'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_051",
+      "question": "¿Qué poeta chileno publicó 'Veinte poemas de amor y una canción desesperada' siendo casi un adolescente?",
+      "answers": [
+        {
+          "text": "Pablo Neruda",
+          "correct": true
+        },
+        {
+          "text": "Vicente Huidobro",
+          "correct": false
+        },
+        {
+          "text": "Gabriela Mistral",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El libro salió en 1924, cuando Neruda tenía 19 o 20 años.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_052",
+      "question": "En el 'Poema 20' de Neruda, ¿qué versos dice el poeta que puede escribir 'esta noche'?",
+      "answers": [
+        {
+          "text": "Los más alegres",
+          "correct": false
+        },
+        {
+          "text": "Los más tristes",
+          "correct": true
+        },
+        {
+          "text": "Los más largos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El poema incluye el famoso verso: 'Es tan corto el amor, y es tan largo el olvido'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_053",
+      "question": "En el soneto 18 de Shakespeare, ¿con qué compara el poeta a la persona amada?",
+      "answers": [
+        {
+          "text": "Con un día de verano",
+          "correct": true
+        },
+        {
+          "text": "Con una rosa de abril",
+          "correct": false
+        },
+        {
+          "text": "Con una noche de luna",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Concluye que su belleza será eterna porque seguirá viviendo en los versos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_054",
+      "question": "En muchos colegios de EE. UU., ¿a quién se da una tarjeta de San Valentín el 14 de febrero?",
+      "answers": [
+        {
+          "text": "Solo al profesor",
+          "correct": false
+        },
+        {
+          "text": "A todos los compañeros de clase",
+          "correct": true
+        },
+        {
+          "text": "Solo a la persona favorita",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A menudo las tarjetas van acompañadas de golosinas.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_055",
+      "question": "¿Qué chocolatero británico es famoso por popularizar, en la década de 1860, las cajas de bombones decoradas, también con forma de corazón?",
+      "answers": [
+        {
+          "text": "John Mackintosh",
+          "correct": false
+        },
+        {
+          "text": "Joseph Fry",
+          "correct": false
+        },
+        {
+          "text": "Richard Cadbury",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eran tan bonitas que muchas se reutilizaban para guardar cartas y recuerdos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_056",
+      "question": "¿Qué llevan impreso los caramelos de colores con forma de corazón, típicos de EE. UU., llamados 'conversation hearts'?",
+      "answers": [
+        {
+          "text": "El horóscopo del día",
+          "correct": false
+        },
+        {
+          "text": "Frases cortas como 'BE MINE'",
+          "correct": true
+        },
+        {
+          "text": "Chistes sobre el amor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La idea de imprimir mensajes en caramelos se atribuye a Daniel Chase, en la década de 1860.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_057",
+      "question": "¿Qué nombre, que significa 'puñetazo', tuvo al principio el bombón italiano Baci de Perugina?",
+      "answers": [
+        {
+          "text": "Nocciolino",
+          "correct": false
+        },
+        {
+          "text": "Cazzotto",
+          "correct": true
+        },
+        {
+          "text": "Cuoricino",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lo creó Luisa Spagnoli en 1922 con restos de avellana, y hoy cada bombón trae una frase de amor.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_058",
+      "question": "Según una hipótesis muy citada, ¿con qué planta de la antigua Cirene se relaciona la forma del corazón estilizado?",
+      "answers": [
+        {
+          "text": "El silfio",
+          "correct": true
+        },
+        {
+          "text": "El acanto",
+          "correct": false
+        },
+        {
+          "text": "El loto",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Las monedas de Cirene mostraban su semilla con forma de corazón.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_059",
+      "question": "¿Con qué dos ingredientes se prepara el 'pa de Sant Jordi' catalán?",
+      "answers": [
+        {
+          "text": "Anchoas y aceitunas",
+          "correct": false
+        },
+        {
+          "text": "Queso y sobrasada",
+          "correct": true
+        },
+        {
+          "text": "Jamón serrano y tomate",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los colores del queso y la sobrasada recuerdan a la senyera, la bandera catalana.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_060",
+      "question": "¿Qué dulce blando lanzó en 1977 una confitería de Fukuoka como regalo de vuelta para los hombres, antecedente del White Day?",
+      "answers": [
+        {
+          "text": "Malvaviscos",
+          "correct": true
+        },
+        {
+          "text": "Bolitas de sésamo",
+          "correct": false
+        },
+        {
+          "text": "Caramelos de menta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Poco después el sector confitero nacional convirtió la idea en el White Day.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_061",
+      "question": "¿Qué dulce alemán con forma de corazón, decorado con frases de glaseado, se regala en ferias y en el Oktoberfest?",
+      "answers": [
+        {
+          "text": "El brezel dulce",
+          "correct": false
+        },
+        {
+          "text": "El Berliner",
+          "correct": false
+        },
+        {
+          "text": "El Lebkuchenherz",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Suelen llevar frases como 'Ich liebe dich' y se cuelgan al cuello con una cinta.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_062",
+      "question": "¿Qué negocio tenía la familia Neuhaus antes de que en 1912 inventase el bombón belga relleno?",
+      "answers": [
+        {
+          "text": "Una farmacia que cubría medicinas con chocolate",
+          "correct": true
+        },
+        {
+          "text": "Una fábrica de licores",
+          "correct": false
+        },
+        {
+          "text": "Una panadería de pan especiado",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jean Neuhaus abrió la farmacia en Bruselas en 1857.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_063",
+      "question": "¿Qué cuarto tipo de chocolate, de color rosado natural, presentó Barry Callebaut en 2017?",
+      "answers": [
+        {
+          "text": "El chocolate rosé",
+          "correct": false
+        },
+        {
+          "text": "El chocolate ruby",
+          "correct": true
+        },
+        {
+          "text": "El chocolate blond",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su color y su sabor afrutado proceden de unos granos especiales de cacao, sin colorantes añadidos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_064",
+      "question": "¿Qué significa 'Theobroma', el nombre científico del cacao?",
+      "answers": [
+        {
+          "text": "Alimento de los dioses",
+          "correct": true
+        },
+        {
+          "text": "Oro de los aztecas",
+          "correct": false
+        },
+        {
+          "text": "Lágrima del bosque",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lo bautizó Linneo en 1753.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_065",
+      "question": "En el lenguaje de las flores, ¿qué suele simbolizar una rosa blanca?",
+      "answers": [
+        {
+          "text": "Pureza e inocencia",
+          "correct": true
+        },
+        {
+          "text": "Pasión ardiente",
+          "correct": false
+        },
+        {
+          "text": "Celos y rencor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En época victoriana la rosa amarilla podía significar celos; hoy se asocia más bien a la amistad.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_066",
+      "question": "¿Qué color de rosa se asocia con la gratitud y la admiración?",
+      "answers": [
+        {
+          "text": "Rosa claro",
+          "correct": true
+        },
+        {
+          "text": "Negro",
+          "correct": false
+        },
+        {
+          "text": "Naranja",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La rosa naranja suele expresar fascinación y deseo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_067",
+      "question": "¿En qué época se puso de moda en Europa el 'lenguaje de las flores', con diccionarios de significados?",
+      "answers": [
+        {
+          "text": "En la Edad Media",
+          "correct": false
+        },
+        {
+          "text": "En la época victoriana",
+          "correct": true
+        },
+        {
+          "text": "En el Renacimiento",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se enviaban mensajes secretos en pequeños ramilletes llamados 'tussie-mussie'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_068",
+      "question": "¿En qué imperio observó, hacia 1717, lady Mary Wortley Montagu un código de mensajes con flores y objetos que dio a conocer en Inglaterra?",
+      "answers": [
+        {
+          "text": "En el ruso",
+          "correct": false
+        },
+        {
+          "text": "En el otomano",
+          "correct": true
+        },
+        {
+          "text": "En el mogol",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El código se conoce como 'selam' y ella lo describió en sus cartas desde Constantinopla.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_069",
+      "question": "Según una versión del mito griego, ¿por qué se volvió roja la rosa blanca?",
+      "answers": [
+        {
+          "text": "Por la sangre de Afrodita, herida por una espina",
+          "correct": true
+        },
+        {
+          "text": "Por el fuego robado por Prometeo",
+          "correct": false
+        },
+        {
+          "text": "Por el vino derramado de Dioniso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En otra versión, las rosas rojas nacen de la sangre de Adonis.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_070",
+      "question": "Según una leyenda alemana, un caballero cayó al río al coger una flor azul para su dama. ¿Qué le gritó al lanzársela?",
+      "answers": [
+        {
+          "text": "'¡No me olvides!'",
+          "correct": true
+        },
+        {
+          "text": "'¡Espérame!'",
+          "correct": false
+        },
+        {
+          "text": "'¡Sé feliz!'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Desde entonces la flor ha simbolizado el amor fiel; en alemán se llama Vergissmeinnicht.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_071",
+      "question": "¿De qué países llega, sobre todo, la mayoría de las rosas que se venden en EE. UU. por San Valentín?",
+      "answers": [
+        {
+          "text": "De Países Bajos e Italia",
+          "correct": false
+        },
+        {
+          "text": "De Marruecos y Egipto",
+          "correct": false
+        },
+        {
+          "text": "De Colombia y Ecuador",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Viajan en aviones de carga refrigerados hasta Miami, la principal puerta de entrada de flores cortadas.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_072",
+      "question": "Las llamadas 'rosas negras', ¿de qué color son realmente?",
+      "answers": [
+        {
+          "text": "Verde botella",
+          "correct": false
+        },
+        {
+          "text": "Azul marino intenso",
+          "correct": false
+        },
+        {
+          "text": "Rojo muy oscuro, casi negro",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una variedad famosa es la 'Black Baccara'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_073",
+      "question": "¿Qué pigmento, que da el azul a otras flores, le falta a la rosa, de modo que no existen rosas azules naturales?",
+      "answers": [
+        {
+          "text": "El caroteno",
+          "correct": false
+        },
+        {
+          "text": "La clorofila",
+          "correct": false
+        },
+        {
+          "text": "La delfinidina",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se han creado rosas modificadas genéticamente de tono azulado, pero no ocurren en la naturaleza.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_074",
+      "question": "En la tradición persa y turca, ¿qué flor roja se regala como declaración de amor?",
+      "answers": [
+        {
+          "text": "El geranio",
+          "correct": false
+        },
+        {
+          "text": "El tulipán",
+          "correct": true
+        },
+        {
+          "text": "La peonía",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En la leyenda persa de Farhad y Shirin, de la sangre de Farhad brotaron tulipanes rojos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_075",
+      "question": "¿Qué tres símbolos lleva el anillo irlandés de Claddagh?",
+      "answers": [
+        {
+          "text": "Trébol, arpa y espada",
+          "correct": false
+        },
+        {
+          "text": "Estrella, nudo y ancla",
+          "correct": false
+        },
+        {
+          "text": "Corazón, manos y corona",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según cómo se lleva en la mano, indica si la persona está libre o comprometida.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_076",
+      "question": "¿Qué lema de 1947, escrito por la redactora Frances Gerety, convirtió el diamante en el anillo de compromiso habitual?",
+      "answers": [
+        {
+          "text": "'Un diamante vale más que mil palabras'",
+          "correct": false
+        },
+        {
+          "text": "'Un diamante es para siempre'",
+          "correct": true
+        },
+        {
+          "text": "'El amor brilla, el diamante también'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La revista Advertising Age lo eligió en 1999 como el mejor eslogan del siglo XX.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_077",
+      "question": "Según una creencia antigua, ¿por qué se lleva la alianza en el dedo anular izquierdo?",
+      "answers": [
+        {
+          "text": "Es el dedo más fuerte de la mano",
+          "correct": false
+        },
+        {
+          "text": "Se creía que una vena iba de ese dedo al corazón",
+          "correct": true
+        },
+        {
+          "text": "Cupido lo señalaba con su flecha",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La anatomía lo desmiente, pero la idea se conoce como 'vena amoris'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_078",
+      "question": "¿Qué serie de televisión inventó el 'Galentine's Day', el 13 de febrero entre amigas?",
+      "answers": [
+        {
+          "text": "Gilmore Girls",
+          "correct": false
+        },
+        {
+          "text": "The Office",
+          "correct": false
+        },
+        {
+          "text": "Parks and Recreation",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En la serie, la protagonista Leslie Knope lo celebra con un desayuno de gofres.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_079",
+      "question": "¿Por qué se eligió el 11 de noviembre como Día de los Solteros en China?",
+      "answers": [
+        {
+          "text": "Porque 11/11 son cuatro unos, como cuatro solitarios",
+          "correct": true
+        },
+        {
+          "text": "Porque se fundó la primera agencia matrimonial",
+          "correct": false
+        },
+        {
+          "text": "Porque ese día termina la cosecha del arroz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Alibaba lo convirtió en 2009 en un festival de compras masivo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_080",
+      "question": "Según una superstición muy extendida, ¿qué regalo 'corta' la relación de pareja?",
+      "answers": [
+        {
+          "text": "Un cojín",
+          "correct": false
+        },
+        {
+          "text": "Un llavero",
+          "correct": false
+        },
+        {
+          "text": "Un cuchillo",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La contramedida tradicional es que quien lo recibe pague una moneda simbólica.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_081",
+      "question": "¿Qué grupo británico tocó 'Bésame mucho' en su audición para el sello Decca el 1 de enero de 1962?",
+      "answers": [
+        {
+          "text": "The Beatles",
+          "correct": true
+        },
+        {
+          "text": "The Searchers",
+          "correct": false
+        },
+        {
+          "text": "Gerry and the Pacemakers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Consuelo Velázquez, la autora mexicana del bolero, contó que lo compuso siendo muy joven y que aún no había recibido ningún beso.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_082",
+      "question": "¿En qué deporte soñaba triunfar Julio Iglesias antes de que un accidente de coche en 1963 lo llevara a la música?",
+      "answers": [
+        {
+          "text": "En el ciclismo de carretera",
+          "correct": false
+        },
+        {
+          "text": "En el boxeo profesional",
+          "correct": false
+        },
+        {
+          "text": "En el fútbol, como portero",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Durante la convalecencia, una enfermera le regaló una guitarra y empezó a componer.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_083",
+      "question": "¿Con qué apodo se conoció a Rocío Jurado, la voz de 'Se nos rompió el amor'?",
+      "answers": [
+        {
+          "text": "La Faraona",
+          "correct": false
+        },
+        {
+          "text": "La más grande",
+          "correct": true
+        },
+        {
+          "text": "La Chunga",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nació en Chipiona (Cádiz) y allí sigue siendo un símbolo local.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_084",
+      "question": "El 'Sol de México', Luis Miguel, tiene una curiosidad sobre su cuna: ¿dónde nació?",
+      "answers": [
+        {
+          "text": "En San Juan, Puerto Rico",
+          "correct": true
+        },
+        {
+          "text": "En Ciudad de México",
+          "correct": false
+        },
+        {
+          "text": "En Sevilla, España",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su álbum 'Romance' (1991) devolvió los boleros clásicos a un público joven.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_085",
+      "question": "Antes de lanzarse como solista con 'A Dios le pido', ¿qué tipo de banda lideró Juanes en Medellín?",
+      "answers": [
+        {
+          "text": "Una orquesta de salsa",
+          "correct": false
+        },
+        {
+          "text": "Un grupo de vallenato",
+          "correct": false
+        },
+        {
+          "text": "Una banda de heavy metal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre completo es Juan Esteban Aristizábal Vásquez y nació en Carolina del Príncipe (Antioquia).",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_086",
+      "question": "¿Con qué cantante grabó Alejandro Sanz el dúo 'La tortura' en 2005?",
+      "answers": [
+        {
+          "text": "Con Paulina Rubio",
+          "correct": false
+        },
+        {
+          "text": "Con Shakira",
+          "correct": true
+        },
+        {
+          "text": "Con Thalía",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se publicó en el álbum 'Fijación oral, vol. 1' y reunió a un madrileño con una barranquillera.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_087",
+      "question": "¿En qué ciudad se fundó en 1944 el trío de boleros Los Panchos, formado por mexicanos y un puertorriqueño?",
+      "answers": [
+        {
+          "text": "En Ciudad de México",
+          "correct": false
+        },
+        {
+          "text": "En La Habana",
+          "correct": false
+        },
+        {
+          "text": "En Nueva York",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lo formaron Alfredo Gil, Chucho Navarro y el puertorriqueño Hernando Avilés.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_088",
+      "question": "'Somos novios', del mexicano Armando Manzanero, fue un gran éxito en EE. UU. a comienzos de los setenta con letra en inglés y la voz de ¿qué cantante?",
+      "answers": [
+        {
+          "text": "Dean Martin",
+          "correct": false
+        },
+        {
+          "text": "Bing Crosby",
+          "correct": false
+        },
+        {
+          "text": "Perry Como",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En inglés se tituló 'It's Impossible'. Manzanero nació en Ticul, Yucatán.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_089",
+      "question": "¿De qué país era Osvaldo Farrés, autor del bolero 'Quizás, quizás, quizás'?",
+      "answers": [
+        {
+          "text": "De Cuba",
+          "correct": true
+        },
+        {
+          "text": "De México",
+          "correct": false
+        },
+        {
+          "text": "De Argentina",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nat King Cole lo cantó en español, y esa versión suena en la película 'In the Mood for Love'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_090",
+      "question": "Agustín Lara escribió la canción 'Granada' en 1932. ¿Qué le pasaba entonces con la ciudad andaluza?",
+      "answers": [
+        {
+          "text": "La visitaba en su luna de miel",
+          "correct": false
+        },
+        {
+          "text": "Vivía allí desde niño",
+          "correct": false
+        },
+        {
+          "text": "Aún no la conocía",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lara se casó en 1945 con la actriz María Félix.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_091",
+      "question": "Camilo Sesto, el de 'Vivir así es morir de amor', protagonizó en España ¿qué famoso musical?",
+      "answers": [
+        {
+          "text": "'Jesucristo Superstar'",
+          "correct": true
+        },
+        {
+          "text": "'Los miserables'",
+          "correct": false
+        },
+        {
+          "text": "'Grease'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nació en Alcoy (Alicante) como Camilo Blanes Cortés.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_092",
+      "question": "La melodía de 'Can't Help Falling in Love' de Elvis Presley procede de una canción francesa del siglo XVIII. ¿De cuál?",
+      "answers": [
+        {
+          "text": "'La vie en rose'",
+          "correct": false
+        },
+        {
+          "text": "'Plaisir d'amour'",
+          "correct": true
+        },
+        {
+          "text": "'La Marsellesa'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Esa pieza es de 1784 y la compuso Jean-Paul-Égide Martini, apodado 'Martini el Alemán'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_093",
+      "question": "¿Quién compuso 'I Will Always Love You', el gran éxito de Whitney Houston?",
+      "answers": [
+        {
+          "text": "Diane Warren",
+          "correct": false
+        },
+        {
+          "text": "Dolly Parton",
+          "correct": true
+        },
+        {
+          "text": "Carole King",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elvis quiso grabarla, pero su representante exigía la mitad de los derechos; Dolly se negó.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_094",
+      "question": "¿Con qué leyenda del country grabó Julio Iglesias el dúo 'To All the Girls I've Loved Before'?",
+      "answers": [
+        {
+          "text": "Con Kenny Rogers",
+          "correct": false
+        },
+        {
+          "text": "Con Willie Nelson",
+          "correct": true
+        },
+        {
+          "text": "Con Johnny Cash",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La canción la escribieron Albert Hammond y Hal David a mediados de los años setenta.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_095",
+      "question": "¿Qué músico haitiano-estadounidense cantó con Shakira en 'Hips Don't Lie' (2006)?",
+      "answers": [
+        {
+          "text": "Akon",
+          "correct": false
+        },
+        {
+          "text": "Wyclef Jean",
+          "correct": true
+        },
+        {
+          "text": "Pitbull",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fue el primer número uno de Shakira en la lista Billboard Hot 100 de EE. UU.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_096",
+      "question": "'Eres tú', de Mocedades, representó a España en Eurovisión en 1973. ¿Qué puesto consiguió?",
+      "answers": [
+        {
+          "text": "El primero",
+          "correct": false
+        },
+        {
+          "text": "El quinto",
+          "correct": false
+        },
+        {
+          "text": "El segundo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Con el título 'Touch the Wind' llegó al top 10 de la lista Billboard de EE. UU.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_097",
+      "question": "¿Qué película de Almodóvar, con dos hombres que cuidan a dos mujeres en coma, ganó el Oscar al mejor guion original?",
+      "answers": [
+        {
+          "text": "'Hable con ella'",
+          "correct": true
+        },
+        {
+          "text": "'Volver'",
+          "correct": false
+        },
+        {
+          "text": "'La piel que habito'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Almodóvar ya había ganado antes el Oscar a la mejor película extranjera con 'Todo sobre mi madre'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_098",
+      "question": "En 'Casablanca', ¿qué ciudad recuerdan Rick e Ilsa con la frase 'Siempre nos quedará ...'?",
+      "answers": [
+        {
+          "text": "Marsella",
+          "correct": false
+        },
+        {
+          "text": "Lisboa",
+          "correct": false
+        },
+        {
+          "text": "París",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nadie dice exactamente 'Tócala otra vez, Sam' en la película: Ilsa pide 'Tócala, Sam'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_099",
+      "question": "Las manos que dibujan a Rose desnuda en 'Titanic' no son las de DiCaprio. ¿De quién son?",
+      "answers": [
+        {
+          "text": "De Kate Winslet",
+          "correct": false
+        },
+        {
+          "text": "De un dibujante de Disney",
+          "correct": false
+        },
+        {
+          "text": "Del director, James Cameron",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cameron dibujó también los bocetos del cuaderno de Jack.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_100",
+      "question": "Una telenovela colombiana sobre una secretaria brillante y poco glamurosa inspiró en EE. UU. la serie con America Ferrera. ¿Cómo se titula?",
+      "answers": [
+        {
+          "text": "'Ugly Betty'",
+          "correct": true
+        },
+        {
+          "text": "'Desperate Secretary'",
+          "correct": false
+        },
+        {
+          "text": "'Fashion Girl'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Salma Hayek fue productora ejecutiva de esa versión.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_101",
+      "question": "¿Qué frase pronuncia Scarlett O'Hara al final de 'Lo que el viento se llevó'?",
+      "answers": [
+        {
+          "text": "'Después de todo, mañana será otro día'",
+          "correct": true
+        },
+        {
+          "text": "'Tara nunca me abandonará'",
+          "correct": false
+        },
+        {
+          "text": "'Mañana lo olvidaré todo'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La frase de Rhett, 'Francamente, querida...', encabeza la lista de citas de cine del American Film Institute.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_102",
+      "question": "En la escena más famosa de 'Ghost', ¿qué hacen Demi Moore y Patrick Swayze con las manos?",
+      "answers": [
+        {
+          "text": "Pintan un cuadro juntos",
+          "correct": false
+        },
+        {
+          "text": "Amasan pan en la cocina",
+          "correct": false
+        },
+        {
+          "text": "Modelan arcilla en un torno",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "'Unchained Melody' se compuso en 1955 para una película de cárceles, 'Unchained'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_103",
+      "question": "¿Qué contiene la cinta que el proyeccionista Alfredo le deja en herencia a Totó en 'Cinema Paradiso'?",
+      "answers": [
+        {
+          "text": "Los besos que la censura cortó",
+          "correct": true
+        },
+        {
+          "text": "Los finales de sus estrenos favoritos",
+          "correct": false
+        },
+        {
+          "text": "Las cartas de amor de Elena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La película italiana ganó el Oscar a la mejor película de habla no inglesa.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_104",
+      "question": "¿Qué hito logró 'La Bella y la Bestia' (Disney, 1991) en los Oscar de 1992?",
+      "answers": [
+        {
+          "text": "Primera animada nominada a mejor película",
+          "correct": true
+        },
+        {
+          "text": "Ganó el Oscar a mejor película",
+          "correct": false
+        },
+        {
+          "text": "Primera nominada a mejor actriz",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ganó los premios a la mejor banda sonora y a la mejor canción original.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_105",
+      "question": "¿Qué comparten los dos perros en la escena más romántica de 'La dama y el vagabundo'?",
+      "answers": [
+        {
+          "text": "Un plato de espaguetis",
+          "correct": true
+        },
+        {
+          "text": "Un hueso enorme",
+          "correct": false
+        },
+        {
+          "text": "Una salchicha asada",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según se cuenta, Walt Disney dudaba de la escena y los animadores tuvieron que defenderla.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_106",
+      "question": "En 'Como agua para chocolate', Tita cocina el ramo de rosas que le regaló Pedro. ¿Qué plato resulta?",
+      "answers": [
+        {
+          "text": "Codornices en pétalos de rosa",
+          "correct": true
+        },
+        {
+          "text": "Paella de marisco",
+          "correct": false
+        },
+        {
+          "text": "Sopa de lima",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El título alude a estar 'como agua para chocolate': tan enfadado que se hierve, como el agua del chocolate.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_107",
+      "question": "En el 'Romeo y Julieta' de Franco Zeffirelli (1968), ¿qué tenían de especial los dos protagonistas?",
+      "answers": [
+        {
+          "text": "Eran pareja en la vida real",
+          "correct": false
+        },
+        {
+          "text": "Eran hermanos en la vida real",
+          "correct": false
+        },
+        {
+          "text": "Eran adolescentes, de 16 y 15 años",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La película ganó los Oscar a la mejor fotografía y al mejor vestuario.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_108",
+      "question": "En 'Cuando Harry encontró a Sally', ¿quién dice la frase '...quiero lo mismo que ella' tras la escena del restaurante?",
+      "answers": [
+        {
+          "text": "La actriz Carrie Fisher",
+          "correct": false
+        },
+        {
+          "text": "La madre del director, Rob Reiner",
+          "correct": true
+        },
+        {
+          "text": "Una camarera del local real",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La escena se rodó en Katz's Delicatessen, en Nueva York.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_109",
+      "question": "¿Qué objeto de jardín viaja por el mundo en 'Amélie' para animar al padre de la protagonista?",
+      "answers": [
+        {
+          "text": "Un gnomo",
+          "correct": true
+        },
+        {
+          "text": "Una regadera",
+          "correct": false
+        },
+        {
+          "text": "Un flamenco de plástico",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Amélie conquista a Nino siguiendo pistas por París, donde él colecciona fotos rotas de fotomatón.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_110",
+      "question": "El guion original de 'Pretty Woman', mucho más oscuro, se titulaba '3000'. ¿A qué se refería ese número?",
+      "answers": [
+        {
+          "text": "A los dólares que Edward pagaba a Vivian",
+          "correct": true
+        },
+        {
+          "text": "A la habitación del hotel donde se alojan",
+          "correct": false
+        },
+        {
+          "text": "Al total de sus compras en Rodeo Drive",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La versión final suavizó el tono y acabó siendo una comedia romántica.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_111",
+      "question": "¿Qué era en realidad Aldonza Lorenzo, la mujer a la que Don Quijote convierte en su dama Dulcinea?",
+      "answers": [
+        {
+          "text": "Una criada de la venta",
+          "correct": false
+        },
+        {
+          "text": "Una labradora de El Toboso",
+          "correct": true
+        },
+        {
+          "text": "Una dama noble de Madrid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Él mismo inventó el nombre 'Dulcinea del Toboso', que le parecía 'músico y peregrino'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_112",
+      "question": "En la obra de Shakespeare, ¿cuánto tiempo pasa desde que Romeo y Julieta se conocen hasta que mueren?",
+      "answers": [
+        {
+          "text": "Alrededor de un mes",
+          "correct": false
+        },
+        {
+          "text": "Casi un año",
+          "correct": false
+        },
+        {
+          "text": "Menos de una semana",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se casan al día siguiente de conocerse, y Julieta aún no ha cumplido los catorce años.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_113",
+      "question": "¿Cómo muere Calisto, el enamorado de Melibea, en 'La Celestina'?",
+      "answers": [
+        {
+          "text": "Cae de una escalera al huir del jardín",
+          "correct": true
+        },
+        {
+          "text": "Ahogado en un pozo",
+          "correct": false
+        },
+        {
+          "text": "En un duelo con el padre de ella",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Melibea, desesperada, se arroja después desde una torre.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_114",
+      "question": "¿Qué responde Bécquer a la pregunta '¿Qué es poesía?' en una de sus rimas más famosas?",
+      "answers": [
+        {
+          "text": "'Poesía... eres tú'",
+          "correct": true
+        },
+        {
+          "text": "'Poesía es el mar'",
+          "correct": false
+        },
+        {
+          "text": "'Poesía es el viento'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Las 'Rimas' se publicaron en 1871, un año después de morir el poeta sevillano a los 34 años.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_115",
+      "question": "Contando la canción final, ¿cuántos poemas tiene 'Veinte poemas de amor y una canción desesperada', de Neruda?",
+      "answers": [
+        {
+          "text": "Veinte",
+          "correct": false
+        },
+        {
+          "text": "Veintiuno",
+          "correct": true
+        },
+        {
+          "text": "Veintidós",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Neruda lo publicó en 1924, con solo 19 años.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_116",
+      "question": "¿Cuánto tiempo espera Florentino Ariza para volver a declararse a Fermina Daza en la novela de García Márquez?",
+      "answers": [
+        {
+          "text": "Unos veinte años",
+          "correct": false
+        },
+        {
+          "text": "Más de cincuenta años",
+          "correct": true
+        },
+        {
+          "text": "Casi diez años",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "García Márquez se inspiró en el noviazgo de sus padres, y su padre trabajaba como telegrafista.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_117",
+      "question": "¿Qué error comete Orfeo al sacar a Eurídice del Hades y la pierde para siempre?",
+      "answers": [
+        {
+          "text": "Deja de tocar la lira",
+          "correct": false
+        },
+        {
+          "text": "Se vuelve a mirarla antes de salir",
+          "correct": true
+        },
+        {
+          "text": "Pronuncia su nombre en voz alta",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Antes había conmovido a Hades y a Perséfone con la música de su lira.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_118",
+      "question": "¿Cómo descubre Psique el rostro de su misterioso esposo, Cupido, que solo la visita de noche?",
+      "answers": [
+        {
+          "text": "Le acerca una lámpara de aceite",
+          "correct": true
+        },
+        {
+          "text": "Lo espía en un espejo de agua",
+          "correct": false
+        },
+        {
+          "text": "Le quita una venda de seda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una gota de aceite caliente lo despierta y él huye. En griego, 'psyché' significa alma y también mariposa.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_119",
+      "question": "Según la leyenda de los Amantes de Teruel, ¿qué le pide Diego de Marcilla a Isabel, ya casada con otro, antes de morir?",
+      "answers": [
+        {
+          "text": "Un beso, que ella le niega",
+          "correct": true
+        },
+        {
+          "text": "Que huya con él a Aragón",
+          "correct": false
+        },
+        {
+          "text": "Un anillo de recuerdo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según la leyenda, Isabel lo besa en el funeral y muere junto a él; hoy sus momias se conservan en Teruel.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_120",
+      "question": "En la leyenda medieval, ¿cómo se enamoran Tristán e Isolda?",
+      "answers": [
+        {
+          "text": "Se bañan en una fuente mágica",
+          "correct": false
+        },
+        {
+          "text": "Beben por error una poción de amor",
+          "correct": true
+        },
+        {
+          "text": "Un hada los hechiza en un bosque",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La poción estaba destinada a Isolda y al rey Marcos, su futuro esposo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_121",
+      "question": "En el mito de Píramo y Tisbe, que contó Ovidio, ¿qué árbol tiñe de oscuro sus frutos con la sangre de los amantes?",
+      "answers": [
+        {
+          "text": "El cerezo",
+          "correct": false
+        },
+        {
+          "text": "El granado",
+          "correct": false
+        },
+        {
+          "text": "El moral",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Shakespeare parodió este mito en 'Sueño de una noche de verano'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_122",
+      "question": "¿A quién iba a ver Leandro cuando cruzaba a nado el Helesponto cada noche, según el mito?",
+      "answers": [
+        {
+          "text": "A Psique, esposa de Cupido",
+          "correct": false
+        },
+        {
+          "text": "A Hero, sacerdotisa de Afrodita",
+          "correct": true
+        },
+        {
+          "text": "A Tisbe, vecina de Babilonia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lord Byron cruzó a nado ese estrecho en 1810 para imitar al héroe del mito.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_123",
+      "question": "¿En qué fechas se representa tradicionalmente en España el 'Don Juan Tenorio' de Zorrilla?",
+      "answers": [
+        {
+          "text": "Por San Valentín, en febrero",
+          "correct": false
+        },
+        {
+          "text": "Hacia Todos los Santos, en noviembre",
+          "correct": true
+        },
+        {
+          "text": "Por San Juan, en junio",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se estrenó en Madrid en 1844 y termina en un cementerio con la salvación de Don Juan.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_124",
+      "question": "Según Hesíodo, ¿de qué nació Afrodita, la diosa del amor?",
+      "answers": [
+        {
+          "text": "Del rocío del Olimpo",
+          "correct": false
+        },
+        {
+          "text": "De la espuma del mar",
+          "correct": true
+        },
+        {
+          "text": "De una lágrima de Zeus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hesíodo explicaba su nombre con 'aphrós', 'espuma'; en Homero, en cambio, es hija de Zeus y Dione.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_125",
+      "question": "Además de óleo, ¿qué material usó Gustav Klimt para dar brillo a las ropas de los amantes en 'El beso'?",
+      "answers": [
+        {
+          "text": "Pan de oro",
+          "correct": true
+        },
+        {
+          "text": "Hilos de seda",
+          "correct": false
+        },
+        {
+          "text": "Polvo de mármol",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se inspiró en los mosaicos bizantinos de Rávena que había visto en 1903.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_126",
+      "question": "¿De qué obra literaria sacó Rodin a los amantes de su escultura 'El beso', concebida para 'La puerta del Infierno'?",
+      "answers": [
+        {
+          "text": "De 'La Divina Comedia' de Dante",
+          "correct": true
+        },
+        {
+          "text": "Del 'Decamerón' de Boccaccio",
+          "correct": false
+        },
+        {
+          "text": "De 'Romeo y Julieta'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los amantes son Paolo y Francesca; Rodin acabó retirando el grupo de la puerta.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_127",
+      "question": "¿Quién es la mujer que flota junto al pintor en cuadros de Marc Chagall como 'El cumpleaños'?",
+      "answers": [
+        {
+          "text": "Su esposa, Bella",
+          "correct": true
+        },
+        {
+          "text": "Su hermana, Anyuta",
+          "correct": false
+        },
+        {
+          "text": "Su madre, Feiga-Ita",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se conocieron en 1909 en Vítebsk, hoy en Bielorrusia.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_128",
+      "question": "Los padres de Frida Kahlo describieron su boda con Diego Rivera como la unión de un elefante y una...",
+      "answers": [
+        {
+          "text": "Hormiga",
+          "correct": false
+        },
+        {
+          "text": "Mariposa",
+          "correct": false
+        },
+        {
+          "text": "Paloma",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pareja se casó en 1929, se divorció en 1939 y volvió a casarse en 1940 en San Francisco.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_129",
+      "question": "¿Qué cubre los rostros de la pareja que se besa en 'Los amantes', de René Magritte?",
+      "answers": [
+        {
+          "text": "Pétalos de rosa",
+          "correct": false
+        },
+        {
+          "text": "Paños de tela",
+          "correct": true
+        },
+        {
+          "text": "Máscaras venecianas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Magritte pintó varias versiones de ese motivo en 1928.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_130",
+      "question": "¿Qué regalo ofrece el pingüino Adelia macho a la hembra para conquistarla?",
+      "answers": [
+        {
+          "text": "Una piedrecita para el nido",
+          "correct": true
+        },
+        {
+          "text": "Una concha marina",
+          "correct": false
+        },
+        {
+          "text": "Una pluma brillante",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Algunos machos roban piedras del nido de sus vecinos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_131",
+      "question": "¿Qué construye el pájaro jardinero macho para atraer a la hembra?",
+      "answers": [
+        {
+          "text": "Un nido flotante de ramas",
+          "correct": false
+        },
+        {
+          "text": "Un puente colgante de lianas",
+          "correct": false
+        },
+        {
+          "text": "Una glorieta decorada con objetos de colores",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Algunas especies ordenan los objetos por tamaño para crear una ilusión óptica.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_132",
+      "question": "Entre los caballitos de mar, ¿quién lleva los huevos hasta que nacen las crías?",
+      "answers": [
+        {
+          "text": "Los dos, por turnos",
+          "correct": false
+        },
+        {
+          "text": "El macho, en una bolsa",
+          "correct": true
+        },
+        {
+          "text": "La hembra, en una bolsa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Muchas parejas se saludan cada mañana con un baile.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_133",
+      "question": "¿Qué peligro corre el macho de la mantis religiosa durante el apareamiento?",
+      "answers": [
+        {
+          "text": "Que lo paralice un picotazo",
+          "correct": false
+        },
+        {
+          "text": "Que la hembra lo devore",
+          "correct": true
+        },
+        {
+          "text": "Que le arranque las alas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sin cabeza, el macho puede seguir copulando.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_134",
+      "question": "¿Cómo comprueba una jirafa macho si la hembra está receptiva?",
+      "answers": [
+        {
+          "text": "Probando su orina",
+          "correct": true
+        },
+        {
+          "text": "Comparando sus manchas",
+          "correct": false
+        },
+        {
+          "text": "Midiendo su altura",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ese gesto, con la boca abierta y el labio curvado, se llama flehmen.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_135",
+      "question": "En ciertas especies de rape abisal, ¿qué le ocurre al diminuto macho al encontrar a una hembra?",
+      "answers": [
+        {
+          "text": "Se convierte en hembra",
+          "correct": false
+        },
+        {
+          "text": "Construye un nido de burbujas",
+          "correct": false
+        },
+        {
+          "text": "Se fusiona con su cuerpo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Llega a compartir el sistema sanguíneo de ella y vive de su cuerpo.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_136",
+      "question": "¿Cómo se buscan pareja las luciérnagas?",
+      "answers": [
+        {
+          "text": "Con vibraciones en el suelo",
+          "correct": false
+        },
+        {
+          "text": "Con destellos propios de cada especie",
+          "correct": true
+        },
+        {
+          "text": "Con cantos al atardecer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Las hembras de Photuris imitan destellos de otras especies para atraer a los machos y devorarlos.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_137",
+      "question": "¿Qué obra dibuja en la arena del fondo marino un pez globo macho para atraer pareja?",
+      "answers": [
+        {
+          "text": "Un enorme círculo con surcos",
+          "correct": true
+        },
+        {
+          "text": "Un corazón de conchas",
+          "correct": false
+        },
+        {
+          "text": "Una espiral de coral",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los buceadores japoneses la vieron en 1995 y la especie no se describió hasta 2011.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_138",
+      "question": "¿Qué hacen algunos machos tramposos de la araña Pisaura mirabilis con su regalo nupcial envuelto en seda?",
+      "answers": [
+        {
+          "text": "Lo bañan en veneno",
+          "correct": false
+        },
+        {
+          "text": "Lo adornan con una flor",
+          "correct": false
+        },
+        {
+          "text": "Lo dejan vacío o con algo sin valor",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El regalo suele ser una presa envuelta en seda que entretiene a la hembra mientras se aparean.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_139",
+      "question": "¿Por qué las nutrias marinas suelen dormir agarradas de las patas?",
+      "answers": [
+        {
+          "text": "Para sincronizar su respiración",
+          "correct": false
+        },
+        {
+          "text": "Para no separarse con la corriente",
+          "correct": true
+        },
+        {
+          "text": "Para turnarse la vigilancia",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "También se envuelven en algas para anclarse.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_140",
+      "question": "Roy y Silo, dos pingüinos macho del zoo de Central Park, lograron algo insólito. ¿Qué?",
+      "answers": [
+        {
+          "text": "Construir un nido con basura",
+          "correct": false
+        },
+        {
+          "text": "Fugarse del zoo una noche",
+          "correct": false
+        },
+        {
+          "text": "Criar a una polluela llamada Tango",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su historia inspiró el cuento infantil 'And Tango Makes Three', de 2005.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_141",
+      "question": "¿Qué truco usan algunos machos de sepia gigante para acercarse a una hembra vigilada por otro macho?",
+      "answers": [
+        {
+          "text": "Sueltan una nube de tinta perfumada",
+          "correct": false
+        },
+        {
+          "text": "Se disfrazan de hembra",
+          "correct": true
+        },
+        {
+          "text": "Esperan a que el rival se duerma",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pueden lucir el patrón de hembra en un lado del cuerpo y el de macho en el otro.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_142",
+      "question": "Según un estudio holandés de 2014, ¿cuántas bacterias pasan de una boca a otra en un beso de diez segundos?",
+      "answers": [
+        {
+          "text": "Unos 80 millones",
+          "correct": true
+        },
+        {
+          "text": "Unos 800 millones",
+          "correct": false
+        },
+        {
+          "text": "Unas 80.000",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las parejas que se besan a menudo acaban compartiendo parte de su flora bucal.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_143",
+      "question": "¿Cómo se llama la ciencia que estudia el beso?",
+      "answers": [
+        {
+          "text": "Filematología",
+          "correct": true
+        },
+        {
+          "text": "Filología",
+          "correct": false
+        },
+        {
+          "text": "Filatelia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Viene del griego 'philema', que significa beso.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_144",
+      "question": "¿Qué hormona, apodada 'del abrazo', libera el cerebro al abrazarse y besarse?",
+      "answers": [
+        {
+          "text": "La melatonina",
+          "correct": false
+        },
+        {
+          "text": "La insulina",
+          "correct": false
+        },
+        {
+          "text": "La oxitocina",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su nombre viene del griego y significa 'parto rápido'.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_145",
+      "question": "El 'síndrome del corazón roto' lleva el nombre japonés de una trampa para pulpos. ¿Cuál?",
+      "answers": [
+        {
+          "text": "Hikikomori",
+          "correct": false
+        },
+        {
+          "text": "Takotsubo",
+          "correct": true
+        },
+        {
+          "text": "Karōshi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Descrito en Japón en los años noventa, deja el ventrículo con forma de esa vasija y suele recuperarse.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_146",
+      "question": "Un estudio de 2015 sobre 168 culturas halló que el beso romántico en los labios...",
+      "answers": [
+        {
+          "text": "Existe en todas",
+          "correct": false
+        },
+        {
+          "text": "Aparece en menos de la mitad",
+          "correct": true
+        },
+        {
+          "text": "Existe en casi todas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Faltaba, por ejemplo, en gran parte de África subsahariana.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_147",
+      "question": "Al besarse, ¿hacia qué lado inclina la cabeza la mayoría de la gente?",
+      "answers": [
+        {
+          "text": "Hacia la izquierda",
+          "correct": false
+        },
+        {
+          "text": "Hacia la derecha",
+          "correct": true
+        },
+        {
+          "text": "No la inclina",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un estudio de 2003 observó a parejas en estaciones y playas; unos dos tercios giraban a la derecha.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_148",
+      "question": "En las bodas españolas y latinoamericanas, ¿cuántas monedas componen las arras tradicionales?",
+      "answers": [
+        {
+          "text": "Trece",
+          "correct": true
+        },
+        {
+          "text": "Siete",
+          "correct": false
+        },
+        {
+          "text": "Doce",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se asocian con Cristo y los doce apóstoles y simbolizan la prosperidad del matrimonio.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_149",
+      "question": "En muchas bodas de México y Latinoamérica se coloca un lazo sobre los hombros de los novios. ¿Qué forma suele tener?",
+      "answers": [
+        {
+          "text": "Un corazón",
+          "correct": false
+        },
+        {
+          "text": "Un ocho, símbolo de unión",
+          "correct": true
+        },
+        {
+          "text": "Una espiral",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A veces el lazo es un rosario o una guirnalda de flores.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_150",
+      "question": "Según una antigua creencia, ¿qué tenía de especial el dedo anular de la mano izquierda?",
+      "answers": [
+        {
+          "text": "Era el que más sentía el frío",
+          "correct": false
+        },
+        {
+          "text": "Era el más corto de la mano",
+          "correct": false
+        },
+        {
+          "text": "Una vena lo unía con el corazón",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los romanos la llamaban 'vena amoris', aunque la anatomía no la respalda.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_151",
+      "question": "¿Qué reina popularizó el vestido de novia blanco al casarse en 1840?",
+      "answers": [
+        {
+          "text": "Catalina de Aragón",
+          "correct": false
+        },
+        {
+          "text": "María Antonieta",
+          "correct": false
+        },
+        {
+          "text": "Victoria del Reino Unido",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Antes, las novias solían llevar su mejor vestido, de cualquier color.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_152",
+      "question": "La 'Marcha nupcial' de Mendelssohn, que suena al salir los novios, se compuso para una obra de teatro. ¿Cuál?",
+      "answers": [
+        {
+          "text": "'Sueño de una noche de verano'",
+          "correct": true
+        },
+        {
+          "text": "'Romeo y Julieta'",
+          "correct": false
+        },
+        {
+          "text": "'La fierecilla domada'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se puso de moda tras la boda de la hija de la reina Victoria en 1858.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_153",
+      "question": "¿Qué le cortan al novio en muchas bodas españolas para vender los trozos a los invitados?",
+      "answers": [
+        {
+          "text": "Los calcetines",
+          "correct": false
+        },
+        {
+          "text": "La corbata",
+          "correct": true
+        },
+        {
+          "text": "El cinturón",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Con ese dinero se ayuda a pagar el viaje de bodas.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_154",
+      "question": "¿Qué archiduque regaló en 1477 el primer anillo de compromiso con diamante documentado?",
+      "answers": [
+        {
+          "text": "Felipe el Hermoso",
+          "correct": false
+        },
+        {
+          "text": "Fernando de Aragón",
+          "correct": false
+        },
+        {
+          "text": "Maximiliano de Austria",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La destinataria fue María de Borgoña y se casaron ese mismo año.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_155",
+      "question": "¿Qué eslogan de 1947 convirtió el diamante en regalo de compromiso casi obligado?",
+      "answers": [
+        {
+          "text": "'Brilla tu amor, brilla el diamante'",
+          "correct": false
+        },
+        {
+          "text": "'Un diamante es para siempre'",
+          "correct": true
+        },
+        {
+          "text": "'Sí quiero, con diamantes'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La redactora Frances Gerety lo escribió para De Beers y se eligió el mejor eslogan del siglo XX.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_156",
+      "question": "¿Qué edad tiene Julieta al comienzo de 'Romeo y Julieta' de Shakespeare?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 5,
+      "max": 40,
+      "unit": "años",
+      "difficulty": "medium",
+      "fun_fact": "Su padre dice que aún no ha cumplido catorce veranos; Shakespeare la hizo más joven que en su fuente.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_157",
+      "question": "¿Cuántas esposas tuvo en total Enrique VIII de Inglaterra?",
+      "type": "estimate",
+      "answer": 6,
+      "min": 0,
+      "max": 20,
+      "unit": "esposas",
+      "difficulty": "easy",
+      "fun_fact": "Dos matrimonios fueron anulados, dos esposas ejecutadas, una murió tras dar a luz al heredero y Catalina Parr le sobrevivió.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_158",
+      "question": "¿Cuántos sonetos tiene la colección de Shakespeare publicada en 1609?",
+      "type": "estimate",
+      "answer": 154,
+      "min": 0,
+      "max": 500,
+      "unit": "sonetos",
+      "difficulty": "medium",
+      "fun_fact": "La mayoría se dirige a un joven y a una 'dama oscura'; el célebre 'Shall I compare thee to a summer's day' es el número 18.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_159",
+      "question": "¿En qué año escribió el duque francés Carlos de Orleans, preso en la Torre de Londres, el poema de san Valentín más antiguo que se conserva?",
+      "type": "estimate",
+      "answer": 1415,
+      "min": 1200,
+      "max": 1800,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "Lo habían capturado en Azincourt y escribió a su esposa; el manuscrito se guarda en la British Library.",
+      "category": "San Valentín"
+    },
+    {
+      "id": "san_valentin_es_160",
+      "question": "¿Cuántas semanas estuvo 'I Will Always Love You' de Whitney Houston en el primer puesto del Billboard Hot 100 de EE. UU. en 1992-93?",
+      "type": "estimate",
+      "answer": 14,
+      "min": 0,
+      "max": 40,
+      "unit": "semanas",
+      "difficulty": "hard",
+      "fun_fact": "La canción la escribió Dolly Parton en 1973 como despedida de su mentor Porter Wagoner.",
+      "category": "San Valentín"
+    }
+  ]
+}
