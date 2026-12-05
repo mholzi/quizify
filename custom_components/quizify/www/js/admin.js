@@ -249,8 +249,9 @@
         adminFinaleH2h: document.getElementById('admin-finale-h2h'),
         adminEveningTally: document.getElementById('admin-evening-tally'),
         newGameBtn: document.getElementById('new-game-btn'),
-        starHint: document.getElementById('admin-star-hint'),
-        starHintDismiss: document.getElementById('admin-star-hint-dismiss'),
+        starCard: document.getElementById('admin-star-card'),
+        starCardGive: document.getElementById('admin-star-give'),
+        starCardNo: document.getElementById('admin-star-no'),
         lobbyBackBtn: document.getElementById('lobby-back-btn'),
         // #1213: the setup screen's "lobby still open" line and its way back.
         setupLobbyOpen: document.getElementById('setup-lobby-open'),
@@ -3363,9 +3364,9 @@
         var standings = window.QuizifyRenderShared.finaleStandings(msg);
         renderPodium(els.adminPodium, standings.podium);
         renderLeaderboard(els.adminFinaleLeaderboard, standings.leaderboard);
-        _updateStarHint(msg && msg.game_id);
-        // #1185 P11: one card at a time — the install offer wins this once.
-        if (_updateInstallOffer(msg && msg.game_id) && els.starHint) els.starHint.hidden = true;
+        // #1185 P11: one card at a time — the install offer wins, the star
+        // card waits for a later finale.
+        _updateStarCard(msg && msg.game_id, _updateInstallOffer(msg && msg.game_id));
     }
 
     // ---- Install offer on the end screen (#1185 P11) ----
@@ -3413,38 +3414,51 @@
         if (add && _pwaInstall) _pwaInstall.run();
     }
 
-    // GitHub star hint under "Start New Game". Only from the third finished
-    // game on this device, and never again once dismissed. Each game counts
-    // once: the last counted game_id is stored with the tally, so a reload or
-    // a reconnect into the same finale (the snapshot carries the same id)
-    // does not count it again. Any storage failure keeps the hint hidden.
-    var STAR_HINT_GAMES_KEY = 'quizify_finished_games';
-    var STAR_HINT_DISMISSED_KEY = 'quizify_star_hint_dismissed';
-    var STAR_HINT_MIN_GAMES = 3;
+    // GitHub star card on the host finale. Shown on exactly one finale:
+    // from the second finished game on this device, never next to the
+    // install offer, and never for a host who dismissed the old star line
+    // (#1104). Each game counts once: the last counted game_id is stored
+    // with the tally, so a reload or a reconnect into the same finale (the
+    // snapshot carries the same id) does not count it again. The finale it
+    // first appeared on is remembered; a reload of that finale shows it
+    // again, every later finale never — tapped, dismissed or ignored. Any
+    // storage failure keeps the card hidden.
+    var STAR_GAMES_KEY = 'quizify_finished_games';
+    var STAR_DISMISSED_KEY = 'quizify_star_hint_dismissed';
+    var STAR_CARD_SHOWN_KEY = 'quizify_star_card_shown';
+    var STAR_CARD_MIN_GAMES = 2;
 
-    function _updateStarHint(gameId) {
-        if (!els.starHint) return;
+    function _updateStarCard(gameId, installShowing) {
+        if (!els.starCard) return;
         var show = false;
         try {
-            if (localStorage.getItem(STAR_HINT_DISMISSED_KEY) !== '1') {
-                var saved = JSON.parse(localStorage.getItem(STAR_HINT_GAMES_KEY) || 'null');
+            if (localStorage.getItem(STAR_DISMISSED_KEY) !== '1') {
+                var saved = JSON.parse(localStorage.getItem(STAR_GAMES_KEY) || 'null');
                 var count = (saved && typeof saved.count === 'number') ? saved.count : 0;
                 var last = (saved && typeof saved.last === 'string') ? saved.last : null;
                 if (gameId && gameId !== last) {
                     count += 1;
-                    localStorage.setItem(STAR_HINT_GAMES_KEY,
+                    localStorage.setItem(STAR_GAMES_KEY,
                         JSON.stringify({ count: count, last: gameId }));
                 }
-                show = count >= STAR_HINT_MIN_GAMES;
+                var shownOn = localStorage.getItem(STAR_CARD_SHOWN_KEY);
+                if (!gameId || installShowing) {
+                    show = false;
+                } else if (shownOn) {
+                    show = shownOn === gameId;
+                } else if (count >= STAR_CARD_MIN_GAMES) {
+                    localStorage.setItem(STAR_CARD_SHOWN_KEY, gameId);
+                    show = true;
+                }
             }
-        } catch (e) { show = false; /* storage unavailable — no hint */ }
-        els.starHint.hidden = !show;
+        } catch (e) { show = false; /* storage unavailable — no card */ }
+        els.starCard.hidden = !show;
     }
 
-    function _dismissStarHint() {
-        if (els.starHint) els.starHint.hidden = true;
+    function _dismissStarCard() {
+        if (els.starCard) els.starCard.hidden = true;
         try {
-            localStorage.setItem(STAR_HINT_DISMISSED_KEY, '1');
+            localStorage.setItem(STAR_DISMISSED_KEY, '1');
         } catch (e) { /* storage unavailable — hidden for this view only */ }
     }
 
@@ -5053,7 +5067,10 @@
         showView('setup');
         _forgetLobbyReload();
     });
-    on(els.starHintDismiss, 'click', _dismissStarHint);
+    // The star link opens GitHub in a new tab on its own; both buttons
+    // just close the card for good.
+    on(els.starCardGive, 'click', _dismissStarCard);
+    on(els.starCardNo, 'click', _dismissStarCard);
 
     // Lightning Round (issue #42 mechanics, #285 auto-trigger). It now fires
     // automatically mid-game and auto-advances, so there is no manual start /

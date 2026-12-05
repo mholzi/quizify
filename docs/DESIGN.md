@@ -454,8 +454,7 @@ transitions; the baseline holds them.
 → ghost; `.btn-ghost` (pack submit) → ghost, now in 02-shared; `.admin-header-btn`
 → ghost (the install button keeps its coral); `.qz-team-leaveBtn` → ghost;
 `.scoring-btn` → secondary; `.lobby-back-btn` → secondary (keeps its pill);
-`.invite-copy-btn` → secondary; `.pwa-ios-hint-close`, `.admin-star-hint-dismiss`
-→ icon. The red confirm button gets the primary's weight (700).
+`.invite-copy-btn` → secondary; `.pwa-ios-hint-close` → icon. The red confirm button gets the primary's weight (700).
 
 Left on their own look on purpose: the phone answer cards (`.answer-btn`), the
 host's "Next question" bar (already `.btn-primary .btn-lg`), `.btn-resume` (sage

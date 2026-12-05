@@ -1033,6 +1033,19 @@
                 </div>
             </section>
 
+            <!-- GitHub star card: on exactly one finale, from the second
+                 finished game on this device, never next to the install
+                 offer above (_updateStarCard in admin.js). Replaces the
+                 muted line under "Start new game" from #1104. -->
+            <section class="card-section mt-md admin-star-card" id="admin-star-card" hidden>
+                <p class="admin-install-title" data-i18n="admin.starCardTitle">Did you enjoy it?</p>
+                <p class="admin-install-body" data-i18n="admin.starCardBody">Quizify is a hobby project with no ads. A star on GitHub helps others find it.</p>
+                <div class="admin-install-actions">
+                    <a class="btn btn-primary" id="admin-star-give" href="https://github.com/mholzi/quizify" target="_blank" rel="noopener" data-i18n="admin.starCardGive">⭐ Give a star</a>
+                    <button type="button" class="btn btn-secondary" id="admin-star-no" data-i18n="admin.starCardNo">No thanks</button>
+                </div>
+            </section>
+
             <!-- The Lightning Round is now an automatic mid-game event (#285);
                  the manual "⚡ Lightning Round" entry button was retired. -->
             <div class="admin-actions lobby-actions--sticky mt-lg">
@@ -1042,13 +1055,6 @@
                     <span data-i18n="admin.nextGame">Next game</span>
                     <span data-i18n="admin.nextGameSub">· same guests</span>
                 </button>
-                <!-- GitHub star hint: from the third finished game on this
-                     device, until dismissed (_updateStarHint in admin.js). -->
-                <p id="admin-star-hint" class="admin-star-hint" hidden>
-                    <a href="https://github.com/mholzi/quizify" target="_blank" rel="noopener" data-i18n="admin.starHint">Enjoying Quizify? A ⭐ on GitHub helps others find it.</a>
-                    <button type="button" id="admin-star-hint-dismiss" class="admin-star-hint-dismiss btn-icon-only"
-                            aria-label="Dismiss hint" data-i18n-aria-label="admin.starHintDismiss">×</button>
-                </p>
             </div>
         </div>
 
