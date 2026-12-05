@@ -28,7 +28,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import SettingsPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these
@@ -81,7 +81,7 @@ def _entity_in_domain(entity_id: str, domain: str, field: str) -> str:
     return ""
 
 
-def apply_tts_config(handler: QuizifyWebSocketHandler, tts: dict[str, Any]) -> None:
+def apply_tts_config(handler: SettingsPort, tts: dict[str, Any]) -> None:
     """Push a flat TTS-settings dict onto the announcer (#281).
 
     Shared by ``start_game`` (config nested under ``data["tts"]``) and the
@@ -89,7 +89,7 @@ def apply_tts_config(handler: QuizifyWebSocketHandler, tts: dict[str, Any]) -> N
     announcer is wired (standalone dev server, HA without a TTS entity);
     guarded so a malformed payload can't break the caller.
     """
-    announcer = handler._tts_announcer
+    announcer = handler.tts_announcer
     if announcer is None:
         return
     try:
@@ -122,7 +122,7 @@ def apply_tts_config(handler: QuizifyWebSocketHandler, tts: dict[str, Any]) -> N
 
 
 async def handle_configure_tts(
-    handler: QuizifyWebSocketHandler,
+    handler: SettingsPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -134,10 +134,10 @@ async def handle_configure_tts(
     otherwise player-join narration (which fires before ``start_game``)
     would never speak. The payload is the flat TTS-settings object.
     """
-    handler._apply_tts_config(data or {})
+    handler.apply_tts_config(data or {})
 
 
-def apply_house_config(handler: QuizifyWebSocketHandler, house: dict[str, Any]) -> None:
+def apply_house_config(handler: SettingsPort, house: dict[str, Any]) -> None:
     """Push the flat "House Plays Along" settings dict onto its consumers.
 
     Shared by ``start_game`` (config nested under ``data["house"]``) and the
@@ -202,13 +202,13 @@ def apply_house_config(handler: QuizifyWebSocketHandler, house: dict[str, Any]) 
     # slider, and only then does Quizify touch the speaker's volume.
     volume = _pct_or_none(house.get("volume"))
     max_brightness = _pct_or_none(house.get("light_max_brightness"))
-    for consumer in (handler._party_lights, handler._sound_effects):
+    for consumer in (handler.party_lights, handler.sound_effects):
         settings = getattr(consumer, "_settings", None)
         if settings is not None:
             settings.volume_pct = volume
             settings.max_brightness_pct = max_brightness
 
-    lights = handler._party_lights
+    lights = handler.party_lights
     if lights is not None:
         try:
             lights.configure(
@@ -227,7 +227,7 @@ def apply_house_config(handler: QuizifyWebSocketHandler, house: dict[str, Any]) 
         except Exception:  # noqa: BLE001
             _LOGGER.exception("House party-lights configure raised")
 
-    effects = handler._sound_effects
+    effects = handler.sound_effects
     if effects is not None:
         try:
             effects.configure(
@@ -241,7 +241,7 @@ def apply_house_config(handler: QuizifyWebSocketHandler, house: dict[str, Any]) 
         except Exception:  # noqa: BLE001
             _LOGGER.exception("House sound-effects configure raised")
 
-    emitter = handler._event_emitter
+    emitter = handler.event_emitter
     if emitter is not None:
         try:
             # The emitter has no per-cue toggles of its own — the bus events
@@ -255,7 +255,7 @@ def apply_house_config(handler: QuizifyWebSocketHandler, house: dict[str, Any]) 
 
 
 async def handle_house_probe(
-    handler: QuizifyWebSocketHandler,
+    handler: SettingsPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -268,9 +268,9 @@ async def handle_house_probe(
     run anybody's automations. Each consumer is guarded on its own.
     """
     for consumer in (
-        handler._tts_announcer,
-        handler._party_lights,
-        handler._sound_effects,
+        handler.tts_announcer,
+        handler.party_lights,
+        handler.sound_effects,
     ):
         probe = getattr(consumer, "probe_reveal", None)
         if probe is None:
@@ -293,7 +293,7 @@ def _pct_or_none(value: Any) -> int | None:
 
 
 async def handle_configure_house(
-    handler: QuizifyWebSocketHandler,
+    handler: SettingsPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -309,11 +309,11 @@ async def handle_configure_house(
     — the applier only reconfigures long-lived consumers — so the lobby path
     is safe by construction. The payload is the flat house-settings object.
     """
-    handler._apply_house_config(data or {})
+    handler.apply_house_config(data or {})
 
 
 async def handle_set_language(
-    handler: QuizifyWebSocketHandler,
+    handler: SettingsPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -350,11 +350,11 @@ async def handle_set_language(
     if language == game_state.language:
         return
     game_state.language = language
-    await handler._broadcast_state_projected(game_state)
+    await handler.broadcast_state_projected(game_state)
 
 
 async def handle_set_difficulty(
-    handler: QuizifyWebSocketHandler,
+    handler: SettingsPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -387,4 +387,4 @@ async def handle_set_difficulty(
     if difficulty == game_state.difficulty:
         return
     game_state.difficulty = difficulty
-    await handler._broadcast_state_projected(game_state)
+    await handler.broadcast_state_projected(game_state)

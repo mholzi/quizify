@@ -24,14 +24,14 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
 
     from custom_components.quizify.analytics import PlayerStanding
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import BroadcastPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
 _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
-async def announce_host_presence(handler: QuizifyWebSocketHandler) -> None:
+async def announce_host_presence(handler: BroadcastPort) -> None:
     """Broadcast the host-presence flag when, and only when, it changes.
 
     Called wherever an admin socket is added or dropped and wherever the
@@ -39,16 +39,16 @@ async def announce_host_presence(handler: QuizifyWebSocketHandler) -> None:
     unicast: every phone in the room needs it, and the two screens that do
     not (the host page knows, the television does not care) ignore it.
     """
-    game_state = handler._get_game_state()
+    game_state = handler.get_game_state()
     if game_state is None:
         return
-    connected = handler._host_connected(game_state)
-    if connected == handler._host_presence_sent:
+    connected = handler.host_connected(game_state)
+    if connected == handler.host_presence_sent:
         return
-    previous = handler._host_presence_sent
-    handler._host_presence_sent = connected
+    previous = handler.host_presence_sent
+    handler.host_presence_sent = connected
     try:
-        await handler._conn.broadcast(
+        await handler.conn.broadcast(
             # ``host_connected``, not ``connected`` (#848). One fact needs
             # one name: the snapshot has always carried it under this key,
             # and ``_rememberHostFlag`` in player-core.js — the only reader
@@ -67,11 +67,11 @@ async def announce_host_presence(handler: QuizifyWebSocketHandler) -> None:
         # this: the broadcast died in a cancelled task with the flag
         # already flipped, and every later announcement deduped against a
         # value no phone had ever been told.
-        handler._host_presence_sent = previous
+        handler.host_presence_sent = previous
         raise
 
 
-def announce_host_presence_soon(handler: QuizifyWebSocketHandler) -> None:
+def announce_host_presence_soon(handler: BroadcastPort) -> None:
     """Announce host presence from a task the closing socket cannot kill.
 
     ``_handle_disconnect`` runs inside the ``finally`` of ``handle()``, and
@@ -97,25 +97,25 @@ def announce_host_presence_soon(handler: QuizifyWebSocketHandler) -> None:
     ``_host_connected`` when it runs, so a host who came back in the
     meantime is never announced gone.
     """
-    handler._host_presence_task = asyncio.ensure_future(
-        handler._announce_host_presence()
+    handler.host_presence_task = asyncio.ensure_future(
+        handler.announce_host_presence()
     )
-    handler._host_presence_task.add_done_callback(handler._log_task_exception)
+    handler.host_presence_task.add_done_callback(handler.log_task_exception)
 
 
-def cancel_host_presence(handler: QuizifyWebSocketHandler) -> None:
+def cancel_host_presence(handler: BroadcastPort) -> None:
     """Drop a pending host-presence announcement (integration teardown).
 
     Connection-scoped, not round-scoped: whether anybody is hosting the
     room has nothing to do with which round it is on. Only
     ``cleanup_game_tasks()`` reaches this.
     """
-    if handler._host_presence_task is not None:
-        handler._host_presence_task.cancel()
-        handler._host_presence_task = None
+    if handler.host_presence_task is not None:
+        handler.host_presence_task.cancel()
+        handler.host_presence_task = None
 
 
-async def dispatch_analytics_followups(handler: QuizifyWebSocketHandler) -> None:
+async def dispatch_analytics_followups(handler: BroadcastPort) -> None:
     """Everything true only once the game is recorded (#624, #612, #613).
 
     One handler because one event: the season standing per player, the
@@ -123,12 +123,12 @@ async def dispatch_analytics_followups(handler: QuizifyWebSocketHandler) -> None
     at the same instant, and registering three handlers for the same event
     would make their order an accident of dict insertion.
     """
-    await handler._dispatch_all_time_standings()
-    await handler._dispatch_evening_tally()
-    await handler._dispatch_end_head_to_head()
+    await handler.dispatch_all_time_standings()
+    await handler.dispatch_evening_tally()
+    await handler.dispatch_end_head_to_head()
 
 
-async def dispatch_evening_tally(handler: QuizifyWebSocketHandler) -> None:
+async def dispatch_evening_tally(handler: BroadcastPort) -> None:
     """Broadcast tonight's running score to the TV (#612).
 
     Rides the same ``analytics_recorded`` event as the season standing: the
@@ -137,7 +137,7 @@ async def dispatch_evening_tally(handler: QuizifyWebSocketHandler) -> None:
     Broadcast rather than per-player — unlike the season standing, this is
     the room's number, and the TV is the screen it belongs on.
     """
-    gs = handler._get_game_state()
+    gs = handler.get_game_state()
     if gs is None:
         return
     analytics = gs.stats_service
@@ -148,12 +148,12 @@ async def dispatch_evening_tally(handler: QuizifyWebSocketHandler) -> None:
         # One game so far, or no sitting in progress. Saying nothing beats
         # restating the podium that is already on screen.
         return
-    await handler._conn.broadcast_to_admins_and_dashboards(
+    await handler.conn.broadcast_to_admins_and_dashboards(
         {"type": "evening_tally", **tally}
     )
 
 
-async def dispatch_all_time_standings(handler: QuizifyWebSocketHandler) -> None:
+async def dispatch_all_time_standings(handler: BroadcastPort) -> None:
     """Send each player their own season standing, after the game landed.
 
     Fired by ``analytics_recorded`` (#624), not with the finale: the record
@@ -166,12 +166,12 @@ async def dispatch_all_time_standings(handler: QuizifyWebSocketHandler) -> None:
     the player's own rank. Fail-soft throughout: no analytics, an unknown
     name or a closed socket each just means no line, exactly as on join.
     """
-    game_state = handler._get_game_state()
+    game_state = handler.get_game_state()
     if game_state is None:
         return
     sends = []
     for player in game_state.get_players():
-        if not handler._conn.is_connection_open(player.connection_id):
+        if not handler.conn.is_connection_open(player.connection_id):
             continue
         # The player's OWN name, the same key the join frame used (#932).
         # #923 moved this to the entrant, so a team member's phone showed
@@ -184,11 +184,11 @@ async def dispatch_all_time_standings(handler: QuizifyWebSocketHandler) -> None:
         # with no history of their own gets no line, exactly as they got
         # none in the lobby; the alternative is a team's record wearing a
         # person's wording.
-        standing = handler._all_time_standing(player.name)
+        standing = handler.all_time_standing(player.name)
         if standing is None:
             continue
         sends.append(
-            handler._conn.send_to_player(
+            handler.conn.send_to_player(
                 player,
                 {"type": "all_time_update", "all_time": standing},
             )
@@ -198,7 +198,7 @@ async def dispatch_all_time_standings(handler: QuizifyWebSocketHandler) -> None:
 
 
 def all_time_standing(
-    handler: QuizifyWebSocketHandler,
+    handler: BroadcastPort,
     name: str,
 ) -> PlayerStanding | None:
     """This player's own all-time placing for the lobby line (#371).
@@ -207,7 +207,7 @@ def all_time_standing(
     name that never finished a game all return ``None``, and the client
     simply renders no line. A join must never fail over a decoration.
     """
-    gs = handler._get_game_state()
+    gs = handler.get_game_state()
     if gs is None:
         return None
     analytics = gs.stats_service
@@ -217,7 +217,7 @@ def all_time_standing(
 
 
 async def broadcast_finale(
-    handler: QuizifyWebSocketHandler,
+    handler: BroadcastPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Build and broadcast the finale message (podium + superlatives).
@@ -262,4 +262,4 @@ async def broadcast_finale(
         packs=packs,
         game_id=game_state.game_id,
     )
-    await handler._conn.broadcast(finale_msg)
+    await handler.conn.broadcast(finale_msg)

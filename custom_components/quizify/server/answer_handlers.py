@@ -36,7 +36,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import AnswerPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
@@ -44,7 +44,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 async def handle_submit_answer(
-    handler: QuizifyWebSocketHandler,
+    handler: AnswerPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -53,10 +53,10 @@ async def handle_submit_answer(
     # ``all_submitted()`` decides early reveal off ``connected`` (#882);
     # reap first so a room-mate whose socket died a moment ago cannot hold
     # the whole room on the full timer.
-    handler._reap_closed_connections(game_state)
-    player = handler._player_for_ws(game_state, ws)
+    handler.reap_closed_connections(game_state)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     if game_state.phase != GamePhase.QUESTION_ACTIVE:
@@ -71,23 +71,23 @@ async def handle_submit_answer(
     if current_q is not None and getattr(current_q, "is_estimate", False):
         guess_raw = data.get("guess")
         if not isinstance(guess_raw, (int, float)) or isinstance(guess_raw, bool):
-            await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid guess")
+            await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid guess")
             return
         err = game_state.submit_guess(player.name, float(guess_raw))
         if err is None:
             # #939: a guess moves the room's "N/M answered" exactly like a
             # tap does (#619) — solo and team guess alike. Without this the
             # tracker sat on 0/N for every estimate round.
-            handler._mark_progress_dirty()
-            await handler._conn.send(ws, {"type": "guess_accepted"})
+            handler.mark_progress_dirty()
+            await handler.conn.send(ws, {"type": "guess_accepted"})
         else:
             # Fallback text comes from ERROR_FALLBACK_TEXT (#812).
-            await handler._conn.send_error(ws, err)
+            await handler.conn.send_error(ws, err)
         return
 
     shuffled_index = data.get("answer_index")
     if shuffled_index is None or not isinstance(shuffled_index, int):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer index")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer index")
         return
 
     # Map shuffled index back to original index — use the player's
@@ -96,7 +96,7 @@ async def handle_submit_answer(
     if 0 <= shuffled_index < len(player_shuffle):
         original_index = player_shuffle[shuffled_index]
     else:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_INVALID_ACTION, "Answer index out of range"
         )
         return
@@ -108,17 +108,17 @@ async def handle_submit_answer(
         # anything. Every member — the setter included — gets the standing
         # answer in their own answer order, so the dots appear on the same
         # question for all of them.
-        await handler._round_out.send_team_answer(
+        await handler.round_out.send_team_answer(
             game_state, result, setter=player.name
         )
-        handler._mark_progress_dirty()
+        handler.mark_progress_dirty()
         return
 
     if isinstance(result, AnswerResult):
         # #619: the room can see who it is waiting for. Coalesced, so a
         # simultaneous tap-storm is one frame, not one per tap.
-        handler._mark_progress_dirty()
-        await handler._conn.send(ws, {
+        handler.mark_progress_dirty()
+        await handler.conn.send(ws, {
             "type": "answer_result",
             "correct": result.correct,
             "points_earned": result.points_earned,
@@ -155,11 +155,11 @@ async def handle_submit_answer(
         # path races with all-submitted (#3 in logical review).
     elif isinstance(result, str):
         # Fallback text comes from ERROR_FALLBACK_TEXT (#812).
-        await handler._conn.send_error(ws, result)
+        await handler.conn.send_error(ws, result)
 
 
 async def handle_reaction(
-    handler: QuizifyWebSocketHandler,
+    handler: AnswerPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -172,7 +172,7 @@ async def handle_reaction(
     correct answerer caps at _REACTION_BONUS_CAP_PER_ROUND incoming
     bonuses so a 6-player room can't pile 5 free points on the
     leader every reveal."""
-    reactor = handler._player_for_ws(game_state, ws)
+    reactor = handler.player_for_ws(game_state, ws)
     if not reactor:
         return  # silent: reactions are best-effort, not a hard error
 
@@ -185,7 +185,7 @@ async def handle_reaction(
     # (player, emoji) pairs within a window collapse to one broadcast,
     # which is where the amplification came from. Floating animations work
     # in any phase, same as before — just batched.
-    handler._enqueue_reaction(reactor.name, emoji)
+    handler.enqueue_reaction(reactor.name, emoji)
 
     # Bonus path: only during reveal, only once per round per reactor.
     if game_state.phase != GamePhase.ANSWER_REVEAL:
@@ -225,7 +225,7 @@ async def handle_reaction(
         # it is reset per game in reset_for_new_game() (#167) and the cap
         # logic lives with the state it guards (#364).
         if not recipient.add_reaction_bonus(
-            round_num, handler._REACTION_BONUS_CAP_PER_ROUND
+            round_num, handler.REACTION_BONUS_CAP_PER_ROUND
         ):
             continue  # recipient already at the per-round cap
         # ``to_players`` stays a list of PLAYER names: it is what each
@@ -248,24 +248,24 @@ async def handle_reaction(
         # ~150ms flush window instead of emitting a full-leaderboard frame
         # per reactor right here. The points are already awarded above; the
         # flush builds one ``reaction_bonus`` reflecting the whole batch.
-        handler._reaction_bonus_from[reactor.name] = None
+        handler.reaction_bonus_from[reactor.name] = None
         for recipient_name in bonus_recipients:
-            handler._reaction_bonus_to[recipient_name] = None
+            handler.reaction_bonus_to[recipient_name] = None
         # The visual reaction above already armed the flush task, but arm it
         # defensively so a bonus can never sit undrained.
-        handler._ensure_reaction_flush()
+        handler.ensure_reaction_flush()
 
 
 async def handle_use_powerup(
-    handler: QuizifyWebSocketHandler,
+    handler: AnswerPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Handle power-up usage."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     target_id = data.get("target_player_id")
@@ -298,7 +298,7 @@ async def handle_use_powerup(
                     shuffled_remove_idx = shuffled_idx
                     break
 
-            await handler._conn.send(ws, {
+            await handler.conn.send(ws, {
                 "type": "powerup_applied",
                 "powerup_type": "joker",
                 "source_player": result.source_player,
@@ -307,14 +307,14 @@ async def handle_use_powerup(
             # Public broadcast w/o joker_remove_index — opponents get a
             # "Player X used Joker" toast (the removed-answer index is
             # per-shuffle so it stays in the private send above).
-            await handler._conn.broadcast({
+            await handler.conn.broadcast({
                 "type": "powerup_applied",
                 "powerup_type": "joker",
                 "source_player": result.source_player,
             })
         elif result.type == PowerUpType.STEAL:
             effect_data["stolen_points"] = result.stolen_points
-            await handler._conn.broadcast(effect_data)
+            await handler.conn.broadcast(effect_data)
         else:
             # FREEZE: tell the target how long the lockout lasts so the
             # client can show a countdown overlay (#300). Server is the
@@ -322,6 +322,6 @@ async def handle_use_powerup(
             # what the client does with this.
             if result.type == PowerUpType.FREEZE:
                 effect_data["freeze_duration"] = FREEZE_DURATION
-            await handler._conn.broadcast(effect_data)
+            await handler.conn.broadcast(effect_data)
     elif isinstance(result, str):
-        await handler._conn.send_error(ws, result, "Power-up not available")
+        await handler.conn.send_error(ws, result, "Power-up not available")

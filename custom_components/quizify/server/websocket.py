@@ -46,6 +46,7 @@ from custom_components.quizify.server.broadcasters import (
     WagerBroadcaster,
 )
 from custom_components.quizify.server.connection import ConnectionManager
+from custom_components.quizify.server.handler_ports import PortForwardingMixin
 from custom_components.quizify.server.host_identity import HostCapability
 from custom_components.quizify.server.interrupted_game import InterruptedGameMarker
 from custom_components.quizify.server.origin import reject_cross_origin
@@ -131,7 +132,7 @@ MSG_JOIN_TEAM = "join_team"
 MSG_LEAVE_TEAM = "leave_team"
 
 
-class QuizifyWebSocketHandler:
+class QuizifyWebSocketHandler(PortForwardingMixin):
     """Handle WebSocket connections for Quizify."""
 
     HEARTBEAT_INTERVAL = 30
@@ -473,53 +474,6 @@ class QuizifyWebSocketHandler:
     def conn(self) -> ConnectionManager:
         """The connection manager owned by this handler (public accessor)."""
         return self._conn
-
-    # Public surface the extracted modules use through the narrow ports in
-    # ``server/ports.py`` (#1343). Each forwards to the private member at
-    # call time, so a test that replaces ``_conn`` or patches a private
-    # method is still honoured.
-
-    @property
-    def runtime(self) -> Any:
-        """The runtime this handler was built with."""
-        return self._runtime
-
-    @property
-    def round_messages(self) -> RoundMessageBuilder:
-        """The round message builder."""
-        return self._round_messages
-
-    @property
-    def hot_seat_out(self) -> HotSeatBroadcaster:
-        """The Hot Seat's fan-out."""
-        return self._hot_seat_out
-
-    @property
-    def lightning_out(self) -> LightningBroadcaster:
-        """The Lightning Round's fan-out."""
-        return self._lightning_out
-
-    def player_for_ws(
-        self, game_state: QuizifyGameState, ws: web.WebSocketResponse
-    ) -> PlayerSession | None:
-        """The player sitting on *ws*, or None."""
-        return self._player_for_ws(game_state, ws)
-
-    def host_connected(self, game_state: QuizifyGameState) -> bool:
-        """Whether anybody is hosting this room right now."""
-        return self._host_connected(game_state)
-
-    def snapshot(self, game_state: QuizifyGameState) -> dict:
-        """The state snapshot plus the host-presence flag."""
-        return self._snapshot(game_state)
-
-    def cancel_admin_pause(self) -> None:
-        """Cancel the deferred admin-disconnect pause."""
-        self._cancel_admin_pause()
-
-    async def close_wager_window(self, game_state: QuizifyGameState) -> None:
-        """Close the final round's betting window."""
-        await self._close_wager_window(game_state)
 
     def _check_rate_limit(self, ws: web.WebSocketResponse) -> bool:
         """Record a message for ``ws`` and report whether it is within the
