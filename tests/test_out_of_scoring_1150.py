@@ -650,7 +650,7 @@ def test_members_stay_on_the_team_and_a_member_fetches_it_back(
 def test_a_team_late_joiner_seed_ignores_the_teams_members(
     teams: tuple[QuizifyGameState, str, str],
 ) -> None:
-    game, sofa, _ = teams
+    game, sofa, kitchen = teams
     _gone(game, "Anna")
     _gone(game, "Ben")
     _round(game)
@@ -659,6 +659,13 @@ def test_a_team_late_joiner_seed_ignores_the_teams_members(
         assert player is not None
         player.score = score
         player.rounds_played = 1
+    # Team mode books points on the team row (#923, #1337): the seed averages
+    # those, so give each team the figure its members were given above.
+    for team_id, score in ((sofa, 900), (kitchen, 100)):
+        team = game._team_registry.get(team_id)
+        assert team is not None
+        team.score = score
+        team.rounds_played = 1
     assert game.take_out_of_scoring(sofa) is True
     assert game.add_player("Late", "conn-late") == (True, None)
     assert game.get_player("Late").score == 100  # type: ignore[union-attr]
