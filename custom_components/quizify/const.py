@@ -78,6 +78,14 @@ ERR_ALREADY_JOINED = "ALREADY_JOINED"
 #: ERR_INVALID_ACTION so a whole room behind one NAT that trips the window is
 #: told to wait, rather than being shown a generic failure it cannot act on.
 ERR_JOIN_RATE_LIMITED = "JOIN_RATE_LIMITED"
+#: Host-side refusals (#1333). They used to ship as ERR_INVALID_ACTION, whose
+#: key is written for a guest ("Wait a moment for the next question") and read
+#: wrong on the host page. ERR_INVALID_ACTION stays for the guest-facing cases.
+ERR_HOST_KICK_LOBBY_ONLY = "HOST_KICK_LOBBY_ONLY"
+ERR_HOST_KICK_ADMIN = "HOST_KICK_ADMIN"
+ERR_HOST_PLAYER_NOT_FOUND = "HOST_PLAYER_NOT_FOUND"
+ERR_HOST_SCORING_LOCKED = "HOST_SCORING_LOCKED"
+ERR_HOST_CANNOT_ADVANCE = "HOST_CANNOT_ADVANCE"
 
 #: English fallback text for every error code above (#812).
 #:
@@ -148,6 +156,23 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
     ERR_JOIN_RATE_LIMITED: (
         "Too many join attempts. "
         "Wait about a minute, then try again."
+    ),
+    ERR_HOST_KICK_LOBBY_ONLY: (
+        "Players can only be removed in the lobby. "
+        "Once the game has started, end it first."
+    ),
+    ERR_HOST_KICK_ADMIN: "The host can't be removed from the game.",
+    ERR_HOST_PLAYER_NOT_FOUND: (
+        "That player is no longer in the game. "
+        "The list is out of date."
+    ),
+    ERR_HOST_SCORING_LOCKED: (
+        "That row's scoring can't be changed right now. "
+        "The list updates in a moment."
+    ),
+    ERR_HOST_CANNOT_ADVANCE: (
+        "You can't move on from here right now. "
+        "Wait until the current question is revealed."
     ),
 }
 

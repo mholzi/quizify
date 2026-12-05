@@ -613,7 +613,12 @@
     "SUBMIT_DISABLED": "Packs einreichen ist auf diesem Home Assistant ausgeschaltet.",
     "ADMIN_REQUIRED": "Dieses Fenster ist nicht der Host, deshalb wurde der Befehl abgelehnt. Öffne die Host-Seite erneut über Home Assistant.",
     "ALREADY_JOINED": "Du bist auf diesem Gerät schon im Spiel. Geh zurück zu dem Tab, mit dem du beigetreten bist.",
-    "JOIN_RATE_LIMITED": "Zu viele Beitritts-Versuche. Warte etwa eine Minute und versuch es dann noch mal."
+    "JOIN_RATE_LIMITED": "Zu viele Beitritts-Versuche. Warte etwa eine Minute und versuch es dann noch mal.",
+    "HOST_KICK_LOBBY_ONLY": "Spieler lassen sich nur in der Lobby entfernen. Beende zuerst das laufende Spiel.",
+    "HOST_KICK_ADMIN": "Der Host kann nicht aus dem Spiel entfernt werden.",
+    "HOST_PLAYER_NOT_FOUND": "Dieser Spieler ist nicht mehr im Spiel. Die Liste ist nicht aktuell.",
+    "HOST_SCORING_LOCKED": "Die Wertung dieser Zeile lässt sich gerade nicht ändern. Die Liste aktualisiert sich gleich.",
+    "HOST_CANNOT_ADVANCE": "Von hier aus geht es gerade nicht weiter. Warte, bis die aktuelle Frage aufgelöst ist."
   },
   "notHost": {
     "title": "Dieses Gerät\nist nicht der Host.",

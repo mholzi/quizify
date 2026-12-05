@@ -613,7 +613,12 @@
     "SUBMIT_DISABLED": "El envío de paquetes está desactivado en este Home Assistant.",
     "ADMIN_REQUIRED": "Esta ventana no es la del anfitrión, así que el comando se ha rechazado. Vuelve a abrir la página del anfitrión desde Home Assistant.",
     "ALREADY_JOINED": "Ya estás en esta partida desde este dispositivo. Vuelve a la pestaña con la que te uniste.",
-    "JOIN_RATE_LIMITED": "Demasiados intentos de unirse. Espera un minuto y vuelve a intentarlo."
+    "JOIN_RATE_LIMITED": "Demasiados intentos de unirse. Espera un minuto y vuelve a intentarlo.",
+    "HOST_KICK_LOBBY_ONLY": "Solo se puede expulsar a jugadores en el vestíbulo. Termina primero la partida en curso.",
+    "HOST_KICK_ADMIN": "No se puede expulsar al anfitrión de la partida.",
+    "HOST_PLAYER_NOT_FOUND": "Ese jugador ya no está en la partida. La lista no está actualizada.",
+    "HOST_SCORING_LOCKED": "Ahora no se puede cambiar la puntuación de esa fila. La lista se actualizará enseguida.",
+    "HOST_CANNOT_ADVANCE": "Ahora no se puede avanzar desde aquí. Espera a que se resuelva la pregunta actual."
   },
   "notHost": {
     "title": "Este dispositivo\nno es el anfitrión.",
