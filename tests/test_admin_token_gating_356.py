@@ -77,7 +77,6 @@ _GATED = [
     # tts-entities sibling, since it enumerates the host's light/media/scene
     # entities.
     views.house_entities_view,
-    views.question_stats_view,
 ]
 
 

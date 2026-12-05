@@ -394,3 +394,12 @@ class TestStatusEndpoint:
         payload = json.loads(resp.body)
         assert payload["version"] == "9.9.9-test"
         assert payload["status"] == "ok"
+
+
+def test_dead_endpoints_removed_1349_status_kept() -> None:
+    """#1349: game-status and question-stats had no consumer and are gone;
+    /status stays (the host page's version check reads it, #1341)."""
+    paths = {path for _method, path, _handler in _views.ROUTES}
+    assert "/api/quizify/game-status" not in paths
+    assert "/api/quizify/question-stats" not in paths
+    assert "/api/quizify/status" in paths

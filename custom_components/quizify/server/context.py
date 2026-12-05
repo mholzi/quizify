@@ -38,7 +38,8 @@ def read_manifest_version() -> str:
 
     Single source of truth for every cache-buster the frontend uses
     (``?v=`` query strings, the service-worker ``CACHE_VERSION``, the
-    ``/api/quizify/status`` payload). Bumping ``manifest.json`` is all
+    ``/api/quizify/status`` payload, read by the host page's version
+    check, #1341). Bumping ``manifest.json`` is all
     a release needs.
 
     BLOCKING (``read_text``) — must NOT be called on the event loop (#343).

@@ -101,29 +101,6 @@ def snapshot_house_entities(hass: Any) -> dict[str, list[dict[str, str]]]:
     }
 
 
-def build_game_status_response(
-    game_state: QuizifyGameState | None,
-    game_id: str | None,
-) -> dict[str, Any]:
-    """Build the game-status JSON payload."""
-    if not game_id or not game_state or game_state.game_id != game_id:
-        return {
-            "exists": False,
-            "phase": None,
-            "can_join": False,
-        }
-
-    return {
-        "exists": True,
-        "phase": game_state.phase.value,
-        # WAGER_ACTIVE joins like a live round (#656) — the betting window is
-        # part of the final round, and locking newcomers out of it would put a
-        # dead spot in the one place a late guest is most likely to arrive.
-        "can_join": game_state.phase.value
-        in ("LOBBY", "WAGER_ACTIVE", "QUESTION_ACTIVE", "ANSWER_REVEAL"),
-    }
-
-
 def serialize_wager_window(
     question: Question,
     round_num: int,

@@ -243,30 +243,14 @@ class TestQuestionStats:
         # Round 2: 1 correct (3s).
         qs.record_round("q1", [(True, 3.0)])
 
-        hardest = qs.get_hardest(min_shown=1)
-        q = next(x for x in hardest if x["question_id"] == "q1")
+        q = qs._data["questions"]["q1"]
         # 4 submissions total, 3 correct → rate = 0.75
         assert q["shown_count"] == 4
         assert q["correct_count"] == 3
-        assert q["correct_rate"] == pytest.approx(0.75, rel=1e-3)
+        assert q["correct_count"] / q["shown_count"] == pytest.approx(0.75, rel=1e-3)
         # avg = (5 + 7 + 3) / 3 = 5.0
-        assert q["avg_time_correct"] == pytest.approx(5.0, rel=1e-3)
-
-    @pytest.mark.asyncio
-    async def test_get_hardest_filters_by_min_shown(self, tmp_path: Path) -> None:
-        rt = _Runtime(tmp_path)
-        qs = QuestionStatsService(rt)
-        await qs.load()
-        # q_easy: shown 5x, always correct → high rate
-        for _ in range(5):
-            qs.record_round("q_easy", [(True, 1.0)])
-        # q_noise: shown 1x, wrong → 0% but should be excluded by min_shown=3
-        qs.record_round("q_noise", [(False, 1.0)])
-
-        hardest = qs.get_hardest(min_shown=3)
-        ids = [x["question_id"] for x in hardest]
-        assert "q_noise" not in ids
-        assert "q_easy" in ids
+        avg = q["total_time_correct"] / q["correct_count"]
+        assert avg == pytest.approx(5.0, rel=1e-3)
 
     @pytest.mark.asyncio
     async def test_save_round_trips(self, tmp_path: Path) -> None:
@@ -278,8 +262,7 @@ class TestQuestionStats:
 
         qs2 = QuestionStatsService(rt)
         await qs2.load()
-        items = qs2.get_hardest(min_shown=1)
-        q = next(x for x in items if x["question_id"] == "qX")
+        q = qs2._data["questions"]["qX"]
         # Two submissions in the recorded round, one correct.
         assert q["shown_count"] == 2
         assert q["correct_count"] == 1

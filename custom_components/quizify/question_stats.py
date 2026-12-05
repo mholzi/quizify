@@ -16,7 +16,7 @@ import asyncio
 import logging
 import time
 from collections.abc import Iterable
-from typing import TYPE_CHECKING, Any, TypedDict
+from typing import TYPE_CHECKING, TypedDict
 
 from .storage import JsonFile
 
@@ -146,37 +146,6 @@ class QuestionStatsService:
                 shown += s["shown_count"]
                 correct += s.get("correct_count", 0)
         return shown, correct
-
-    def get_hardest(self, limit: int = 25, min_shown: int = 3) -> list[dict[str, Any]]:
-        """Questions with the LOWEST correct rate, gated by min_shown so a
-        one-time miss doesn't dominate the list."""
-        items: list[dict[str, Any]] = []
-        for q in self._data["questions"].values():
-            if q["shown_count"] < min_shown:
-                continue
-            rate = q["correct_count"] / q["shown_count"] if q["shown_count"] else 0.0
-            avg = (
-                q["total_time_correct"] / q["correct_count"]
-                if q["correct_count"] else None
-            )
-            items.append({
-                "question_id": q["question_id"],
-                "shown_count": q["shown_count"],
-                "correct_count": q["correct_count"],
-                "correct_rate": round(rate, 3),
-                "avg_time_correct": round(avg, 2) if avg is not None else None,
-                "last_shown": q["last_shown"],
-            })
-        items.sort(key=lambda x: x["correct_rate"])
-        return items[:limit]
-
-    def get_easiest(self, limit: int = 25, min_shown: int = 3) -> list[dict[str, Any]]:
-        """Inverse of get_hardest — highest correct rate."""
-        hardest = self.get_hardest(
-            limit=len(self._data["questions"]), min_shown=min_shown
-        )
-        hardest.sort(key=lambda x: x["correct_rate"], reverse=True)
-        return hardest[:limit]
 
     async def save_if_dirty(self) -> None:
         """Persist if any record_round happened since the last save.
