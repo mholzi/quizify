@@ -102,7 +102,13 @@ jobs:
         # behind a perpetual skip (#313, #328).
         env:
           QUIZIFY_REQUIRE_NODE: "1"
-        run: pytest tests/ -v
+        # respx (pulled in by pytest-homeassistant) imports httpx from its own
+        # pytest plugin; HA 2026.12 aliases httpx to httpx2 and refuses to run
+        # after that. Load the HA plugin first on the modern leg (#1325).
+        run: |
+          P=""
+          python -c "import pytest_homeassistant" 2>/dev/null && P="-p pytest_homeassistant"
+          pytest $P tests/ -v
 
       - name: Byte-compile component (catches syntax errors)
         # Runs on both legs on purpose: this is what keeps the shipped code
