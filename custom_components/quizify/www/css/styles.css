@@ -3050,7 +3050,6 @@ footer {
     font-size: clamp(32px, 4vw, 56px);
     line-height: 1;
     animation: floating-reaction-board-rise 3s ease-out forwards;
-    will-change: transform, opacity;
 }
 
 @keyframes floating-reaction-board-rise {

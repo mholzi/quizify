@@ -1368,7 +1368,6 @@ body.dashboard-body {
     font-size: clamp(40px, 4vw, 72px);
     line-height: 1;
     animation: dashboard-reaction-rise 3s ease-out forwards;
-    will-change: transform, opacity;
 }
 
 @keyframes dashboard-reaction-rise {
