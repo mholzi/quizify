@@ -149,7 +149,7 @@ class TestNoBootstrapWindowAfterGrace:
         await _expire_grace(handler._conn)
 
         # A different LAN address asks for admin without presenting a token.
-        granted = await handler._grant_admin("admin", None, _request("192.168.1.99"))
+        granted = await handler.grant_admin("admin", None, _request("192.168.1.99"))
         assert granted is False, (
             "the grace period re-opened the admin bootstrap window for any "
             "LAN client (#725)"
@@ -157,7 +157,7 @@ class TestNoBootstrapWindowAfterGrace:
 
         # The host's own tab still authenticates with the token it kept.
         assert (
-            await handler._grant_admin("admin", host_token, _request()) is True
+            await handler.grant_admin("admin", host_token, _request()) is True
         )
 
     @pytest.mark.asyncio

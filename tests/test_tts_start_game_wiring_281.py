@@ -86,7 +86,7 @@ def handler(game, hass, monkeypatch):
     # the fire-and-forget TTS task is flushed with a real ``await sleep(0)`` in
     # the tests, so a stubbed sleep would silently swallow the announcement.
     h.START_REDIRECT_GRACE = 0
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
     # Wire a real announcer (the unit under test) to the fake hass.
     h._tts_announcer = QuizifyTTSAnnouncer(
         hass=hass,
@@ -105,7 +105,7 @@ async def test_start_game_applies_tts_config_and_narrates_question(
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",
@@ -146,7 +146,7 @@ async def test_start_game_tts_disabled_stays_silent(handler, game, hass) -> None
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",
@@ -168,7 +168,7 @@ async def test_missing_tts_block_defaults_disabled(handler, game, hass) -> None:
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {"category": "geographie", "num_rounds": 5, "language": "de"},
         game,
@@ -184,7 +184,7 @@ async def test_configure_tts_applies_before_game(handler, game, hass) -> None:
     # The lobby-time configure_tts message configures the announcer up-front so
     # pre-game join narration works (it fires before start_game).
     admin = _ws()
-    await handler._handle_configure_tts(
+    await handler.handle_configure_tts(
         admin,
         {
             "enabled": True,
@@ -204,12 +204,12 @@ async def test_player_join_narrates_in_lobby(handler, game, hass) -> None:
     game.language = "de"
     admin = _ws()
     # Configure narration during the lobby, like admin.js does on connect.
-    await handler._handle_configure_tts(
+    await handler.handle_configure_tts(
         admin, {"enabled": True, "announce_join": True}, game
     )
     # A real player joins the lobby.
     player_ws = _ws()
-    await handler._handle_join(player_ws, {"name": "Lisa"}, game)
+    await handler.handle_join(player_ws, {"name": "Lisa"}, game)
     await asyncio.sleep(0)
 
     speak = [c for c in hass.calls if c[1] == "speak"]
@@ -221,11 +221,11 @@ async def test_player_join_narrates_in_lobby(handler, game, hass) -> None:
 async def test_admin_join_not_narrated(handler, game, hass) -> None:
     game.language = "de"
     admin = _ws()
-    await handler._handle_configure_tts(
+    await handler.handle_configure_tts(
         admin, {"enabled": True, "announce_join": True}, game
     )
     # The host's own admin-as-player join must stay silent.
-    await handler._handle_join(admin, {"name": "Host", "is_admin": True}, game)
+    await handler.handle_join(admin, {"name": "Host", "is_admin": True}, game)
     await asyncio.sleep(0)
     assert [c for c in hass.calls if c[1] == "speak"] == []
 
@@ -236,7 +236,7 @@ async def test_round_evaluated_narrates_reveal(handler, game, hass) -> None:
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": "geographie",

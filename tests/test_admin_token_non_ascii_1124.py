@@ -159,7 +159,7 @@ class TestHandshakeReleasesSlot:
         async def _boom(*_args: object, **_kwargs: object) -> bool:
             raise RuntimeError("handshake failure")
 
-        handler._grant_admin = _boom  # type: ignore[method-assign]
+        handler.grant_admin = _boom  # type: ignore[method-assign]
         client = await _make_client(handler)
         try:
             for _ in range(handler.MAX_CONNECTIONS_PER_IP * 3):

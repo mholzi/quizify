@@ -210,12 +210,12 @@ async def _run_one_auction(
     hs.start_auction_clock()
     assert hs.record_bid("Anna", 50) is True
 
-    handler._start_hot_seat_loop(game)
+    handler.start_hot_seat_loop(game)
     for _ in range(200):
         await asyncio.sleep(0.01)
         if game.phase == GamePhase.HOT_SEAT_REVEAL:
             break
-    handler._cancel_hot_seat_loop()
+    handler.cancel_hot_seat_loop()
     assert game.phase == GamePhase.HOT_SEAT_REVEAL, (
         "the auction never reached settlement — the test setup drifted"
     )
@@ -292,7 +292,7 @@ class TestTheAuction:
         emitter = _Emitter()
         handler.set_tts_announcer(announcer)  # type: ignore[arg-type]
         handler.set_event_emitter(emitter)  # type: ignore[arg-type]
-        handler._emit_question = AsyncMock()  # the fallback question
+        handler.emit_question = AsyncMock()  # the fallback question
 
         game.phase = GamePhase.ANSWER_REVEAL
         for score, player in enumerate(game.get_players(), start=1):
@@ -304,12 +304,12 @@ class TestTheAuction:
         hs.start_auction_clock()
         # No bids at all.
 
-        handler._start_hot_seat_loop(game)
+        handler.start_hot_seat_loop(game)
         for _ in range(100):
             await asyncio.sleep(0.01)
             if game.phase != GamePhase.HOT_SEAT_AUCTION:
                 break
-        handler._cancel_hot_seat_loop()
+        handler.cancel_hot_seat_loop()
 
         assert "announce_hot_seat_started" not in _names(announcer)
         assert "notify_hot_seat_started" not in _names(emitter)
@@ -398,8 +398,8 @@ class TestTheBettingWindow:
         handler = QuizifyWebSocketHandler(
             runtime=_FakeRuntime(tmp_path), game_state_provider=lambda: game
         )
-        handler._start_wager_window(game)
-        handler._cancel_wager_window()
+        handler.start_wager_window(game)
+        handler.cancel_wager_window()
 
         assert seen["milestones"] is handler.house_beats
 
@@ -425,9 +425,9 @@ class TestTheLightningRound:
         handler.set_event_emitter(emitter)  # type: ignore[arg-type]
 
         assert game.start_lightning_round() is True
-        handler._start_lightning_loop(game)
+        handler.start_lightning_loop(game)
         await asyncio.sleep(0.05)
-        handler._cancel_lightning_loop()
+        handler.cancel_lightning_loop()
 
         assert _names(announcer) == ["announce_lightning_started"], (
             "the lightning round was neither announced, nor left unnarrated "
@@ -447,9 +447,9 @@ class TestTheLightningRound:
         assert game.start_lightning_round() is True
         lr = game.lightning
         assert lr is not None
-        handler._start_lightning_loop(game)
+        handler.start_lightning_loop(game)
         await asyncio.sleep(0.05)
-        handler._cancel_lightning_loop()
+        handler.cancel_lightning_loop()
 
         fired = [d for (t, d) in hass.bus.fired if t == EVENT_LIGHTNING_STARTED]
         assert fired, "quizify_lightning_started never reached the bus — #708"

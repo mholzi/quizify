@@ -75,7 +75,7 @@ async def test_cleanup_game_tasks_cancels_pending_admin_pause(
     handler: QuizifyWebSocketHandler,
 ) -> None:
     """A scheduled admin-pause task is cancelled by cleanup_game_tasks()."""
-    handler._schedule_admin_pause("Admin")
+    handler.schedule_admin_pause("Admin")
     task = handler._admin_pause_task
     assert task is not None
     assert not task.done()
@@ -93,13 +93,13 @@ async def test_reset_game_cancels_pending_admin_pause(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState
 ) -> None:
     """A scheduled admin-pause task is cancelled by _handle_reset_game()."""
-    handler._schedule_admin_pause("Admin")
+    handler.schedule_admin_pause("Admin")
     task = handler._admin_pause_task
     assert task is not None
     assert not task.done()
 
     admin_ws = _ws()
-    await handler._handle_reset_game(admin_ws, game)
+    await handler.handle_reset_game(admin_ws, game)
 
     assert handler._admin_pause_task is None
     await asyncio.sleep(0)
@@ -120,7 +120,7 @@ async def test_admin_pause_task_surfaces_its_exception(
     handler._get_game_state = _boom  # type: ignore[assignment]
 
     with caplog.at_level(logging.ERROR):
-        handler._schedule_admin_pause("Admin")
+        handler.schedule_admin_pause("Admin")
         task = handler._admin_pause_task
         assert task is not None
         with pytest.raises(RuntimeError):

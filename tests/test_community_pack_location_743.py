@@ -469,7 +469,7 @@ async def test_reload_packs_refused_mid_game(http_hass: HomeAssistant) -> None:
     with pytest.raises(ServiceValidationError):
         await hass.services.async_call(DOMAIN, "reload_packs", {}, blocking=True)
 
-    domain_view(hass)["ws_handler"]._cancel_timer_tick()
+    domain_view(hass)["ws_handler"].cancel_timer_tick()
 
 
 async def test_reload_packs_without_setup_raises_validation_error(

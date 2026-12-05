@@ -153,12 +153,12 @@ def test_the_flag_is_the_reset_rule_inverted(handler, game) -> None:
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
 
-    assert handler._is_reset_authorized(guest_ws, False, game) is True
+    assert handler.is_reset_authorized(guest_ws, False, game) is True
     assert handler._host_connected(game) is False
 
     handler._conn.add_connection(_ws(), is_admin=True, is_dashboard=False)
 
-    assert handler._is_reset_authorized(guest_ws, False, game) is False
+    assert handler.is_reset_authorized(guest_ws, False, game) is False
     assert handler._host_connected(game) is True
 
 
@@ -190,10 +190,10 @@ async def test_the_arrival_is_broadcast(handler, game) -> None:
     guest_ws = _ws()
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
 
     handler._conn.add_connection(_ws(), is_admin=True, is_dashboard=False)
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
 
     assert _frames(guest_ws, "host_presence") == [
         {"type": "host_presence", "host_connected": False},
@@ -218,7 +218,7 @@ async def test_the_departure_is_broadcast(handler, game) -> None:
     guest_ws = _ws()
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
 
     # Exactly what handle()'s finally block does: read the flag, drop the
     # socket, then hand the disconnect on.
@@ -243,7 +243,7 @@ async def test_a_second_admin_tab_leaving_is_not_a_departure(handler, game) -> N
     guest_ws = _ws()
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
 
     handler._conn.remove_connection(second)
     await handler._handle_disconnect(second, was_admin=True)
@@ -264,7 +264,7 @@ async def test_only_changes_go_on_the_wire(handler, game) -> None:
     handler._conn.add_connection(_ws(), is_admin=True, is_dashboard=False)
 
     for _ in range(4):
-        await handler._announce_host_presence()
+        await handler.announce_host_presence()
 
     assert _frames(guest_ws, "host_presence") == [
         {"type": "host_presence", "host_connected": True}
@@ -285,7 +285,7 @@ async def test_the_host_playing_keeps_the_flag_up_when_their_tab_closes(
     game.add_player("Guest", guest_ws)
     game.add_player("Host")
     game.get_player("Host").is_admin = True
-    await handler._announce_host_presence()
+    await handler.announce_host_presence()
 
     handler._conn.remove_connection(admin_ws)
     await handler._handle_disconnect(admin_ws, was_admin=True)
@@ -311,10 +311,10 @@ def test_the_connect_path_announces() -> None:
         "self._conn.add_connection(ws, is_admin=is_admin, is_dashboard=is_dashboard)",
         1,
     )[1][:800]
-    assert "await self._announce_host_presence()" in fresh
+    assert "await self.announce_host_presence()" in fresh
 
     upgrade = source.split("Admin authenticated via admin_auth frame", 1)[1][:600]
-    assert "await self._announce_host_presence()" in upgrade
+    assert "await self.announce_host_presence()" in upgrade
 
 
 def test_every_snapshot_the_handler_sends_goes_through_the_wrapper() -> None:
@@ -360,9 +360,9 @@ def test_the_announcer_is_not_left_unused(handler) -> None:
     # (#1124), where ``self`` is ``handler``.
     joins = (_WEBSOCKET_PY.parent / "join_handlers.py").read_text("utf-8")
 
-    awaited = source.count("await self._announce_host_presence()") + joins.count(
+    awaited = source.count("await self.announce_host_presence()") + joins.count(
         "await handler.announce_host_presence()"
     )
-    scheduled = source.count("self._announce_host_presence_soon()")
+    scheduled = source.count("self.announce_host_presence_soon()")
     assert awaited >= 4
     assert scheduled >= 2  # the two hooks in _handle_disconnect

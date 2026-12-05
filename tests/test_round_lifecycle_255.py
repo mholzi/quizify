@@ -290,7 +290,7 @@ class TestWagerAfterAnswerRejected:
         handler._conn = _Conn()
         ws = bind(handler._conn, gs, "Alice", _fake_ws())
 
-        await handler._handle_submit_wager(ws, {"wager": 50}, gs)
+        await handler.handle_submit_wager(ws, {"wager": 50}, gs)
 
         # The stale wager was not applied — the point of #255.
         assert gs.get_player("Alice").wager in (None, 0)

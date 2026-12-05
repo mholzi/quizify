@@ -160,7 +160,7 @@ async def _restart(request: web.Request) -> web.Response:
     # Detach the marker first: a dying process does not get to tidy up its
     # file, and the reset below would otherwise note LOBBY and remove it.
     marker._file = None
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
     await handler._conn.cleanup()
     await handler._conn.close_all_connections()
     # Memory is gone: players, the round, every session token — and the

@@ -88,7 +88,7 @@ def handler(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHandler:
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
     h._conn.broadcast = AsyncMock()
-    h._mark_roster_dirty = MagicMock()
+    h.mark_roster_dirty = MagicMock()
     return h
 
 
@@ -113,7 +113,7 @@ async def test_a_rebind_tells_the_old_socket_and_nothing_else(handler, game) -> 
     new_ws = _ws()
     handler._conn.add_connection(new_ws, is_admin=False, is_dashboard=False)
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         new_ws, {"session_token": token, "name": "Anna"}, game
     )
 
@@ -133,7 +133,7 @@ async def test_a_plain_reload_notifies_nobody(handler, game) -> None:
     old_ws.closed = True
     new_ws = _ws()
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         new_ws, {"session_token": token, "name": "Anna"}, game
     )
 
@@ -150,7 +150,7 @@ async def test_the_host_pages_own_socket_is_not_warned(handler, game) -> None:
     token = handler._conn.tokens.issue("Host")
     _running(game)
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         _ws(), {"session_token": token, "name": "Host"}, game
     )
 
@@ -164,7 +164,7 @@ async def test_a_reload_into_the_same_game_stays_silent(handler, game) -> None:
     _running(game, "game-a")
     ws = _ws()
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         ws, {"session_token": token, "name": "Anna", "last_game_id": "game-a"}, game
     )
 
@@ -180,7 +180,7 @@ async def test_a_reload_in_the_lobby_before_any_game_stays_silent(
     assert game.game_id is None and game.phase == GamePhase.LOBBY
     ws = _ws()
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         ws, {"session_token": token, "name": "Anna", "last_game_id": ""}, game
     )
 
@@ -206,7 +206,7 @@ async def test_a_seat_from_a_game_that_is_over_asks_first(
     game.phase = phase
     ws = _ws()
 
-    await handler._handle_reconnect(
+    await handler.handle_reconnect(
         ws, {"session_token": token, "name": "Anna", "last_game_id": stored}, game
     )
 
@@ -215,7 +215,7 @@ async def test_a_seat_from_a_game_that_is_over_asks_first(
     assert handler._player_for_ws(game, ws) is None
     assert handler._conn.tokens.resolve(token) == "Anna"
 
-    await handler._handle_reconnect(ws, {"session_token": token, "name": "Anna"}, game)
+    await handler.handle_reconnect(ws, {"session_token": token, "name": "Anna"}, game)
     assert "reconnected" in _types(ws)
 
 
@@ -227,7 +227,7 @@ async def test_a_reconnect_without_the_field_is_unchanged(handler, game) -> None
     game.phase = GamePhase.FINALE
     ws = _ws()
 
-    await handler._handle_reconnect(ws, {"session_token": token, "name": "Anna"}, game)
+    await handler.handle_reconnect(ws, {"session_token": token, "name": "Anna"}, game)
 
     assert "reconnected" in _types(ws)
 

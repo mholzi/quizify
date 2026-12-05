@@ -104,11 +104,11 @@ class TestReactionFlushDrain:
             # its broadcasts — exactly the window the bug stranded.
             if not injected["done"]:
                 injected["done"] = True
-                handler._enqueue_reaction("Bob", "🎉")
+                handler.enqueue_reaction("Bob", "🎉")
 
         handler._conn.broadcast = fake_broadcast  # type: ignore[assignment]
 
-        handler._enqueue_reaction("Alice", "👏")
+        handler.enqueue_reaction("Alice", "👏")
         await _wait_flush_idle(handler)
 
         pairs = _pairs(broadcasts)
@@ -128,11 +128,11 @@ class TestReactionFlushDrain:
         async def fake_broadcast(msg: dict) -> None:
             broadcasts.append(msg)
             if remaining:
-                handler._enqueue_reaction("Bob", remaining.pop(0))
+                handler.enqueue_reaction("Bob", remaining.pop(0))
 
         handler._conn.broadcast = fake_broadcast  # type: ignore[assignment]
 
-        handler._enqueue_reaction("Alice", "👏")
+        handler.enqueue_reaction("Alice", "👏")
         await _wait_flush_idle(handler)
 
         pairs = _pairs(broadcasts)
@@ -148,7 +148,7 @@ class TestReactionFlushDrain:
         re-arming when nothing arrives during the flush."""
         handler._conn.broadcast = AsyncMock()
 
-        handler._enqueue_reaction("Alice", "👏")
+        handler.enqueue_reaction("Alice", "👏")
         await _wait_flush_idle(handler)
 
         handler._conn.broadcast.assert_awaited_once()

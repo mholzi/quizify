@@ -319,7 +319,7 @@ async def test_a_finished_game_says_it_is_finished(
 
     ws = _ws()
     handler._conn.add_connection(ws, is_admin=False, is_dashboard=False)
-    await handler._handle_join(ws, {"name": "Guest"}, game)
+    await handler.handle_join(ws, {"name": "Guest"}, game)
 
     assert sent, "the join was refused without telling the phone anything"
     assert sent[-1]["code"] == ERR_GAME_ENDED
@@ -342,7 +342,7 @@ async def test_a_duplicate_self_join_has_its_own_code(
     handler._conn.add_connection(ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", handler._conn.connection_id(ws))
 
-    await handler._handle_join(ws, {"name": "Someone Else"}, game)
+    await handler.handle_join(ws, {"name": "Someone Else"}, game)
 
     assert sent, "the duplicate self-join was refused silently"
     assert sent[-1]["code"] == ERR_ALREADY_JOINED, (

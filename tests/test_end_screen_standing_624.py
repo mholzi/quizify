@@ -66,7 +66,7 @@ def test_the_dispatcher_is_registered_for_that_event() -> None:
     whose order would be an accident of dict insertion."""
     source = (_CC / "server" / "websocket.py").read_text("utf-8")
 
-    assert '"analytics_recorded": self._dispatch_analytics_followups' in source
+    assert '"analytics_recorded": self.dispatch_analytics_followups' in source
     # The follow-ups moved to ``server/game_broadcasts.py`` (#1124); ``self``
     # is ``handler`` there.
     moved = (_CC / "server" / "game_broadcasts.py").read_text("utf-8")

@@ -183,7 +183,7 @@ async def _answer_result_frame(
     handler._tts_announcer = MagicMock()
     handler._event_emitter = MagicMock()
 
-    await handler._handle_submit_answer(ws, {"answer_index": 0}, gs)
+    await handler.handle_submit_answer(ws, {"answer_index": 0}, gs)
 
     frames = [
         call.args[1]

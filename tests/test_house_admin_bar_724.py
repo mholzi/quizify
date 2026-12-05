@@ -79,7 +79,7 @@ def handler(game: QuizifyGameState, tmp_path: Path, monkeypatch):
     h._conn.send_error = _send_error  # type: ignore[assignment]
     h._conn._safe_send = _noop  # type: ignore[assignment]
     h._conn.broadcast_to_admins_and_dashboards = _noop  # type: ignore[assignment]
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
 
     h.set_party_lights(MagicMock())
     h.set_sound_effects(MagicMock())
@@ -193,7 +193,7 @@ async def test_player_admin_starts_the_game_without_touching_the_room(
 
 
 def test_light_entities_outside_the_light_domain_are_dropped(handler) -> None:
-    handler._apply_house_config(
+    handler.apply_house_config(
         {**_HOUSE, "light_entities": ["light.living_room", "lock.front_door"]}
     )
     kwargs = handler._party_lights.configure.call_args.kwargs
@@ -201,7 +201,7 @@ def test_light_entities_outside_the_light_domain_are_dropped(handler) -> None:
 
 
 def test_media_player_and_scene_overrides_are_domain_checked(handler) -> None:
-    handler._apply_house_config(
+    handler.apply_house_config(
         {
             **_HOUSE,
             "media_player": "switch.garage_door",
@@ -215,7 +215,7 @@ def test_media_player_and_scene_overrides_are_domain_checked(handler) -> None:
 
 
 def test_tts_entity_overrides_are_domain_checked(handler) -> None:
-    handler._apply_tts_config(
+    handler.apply_tts_config(
         {
             "enabled": True,
             "tts_entity": "notify.everyone",
@@ -230,7 +230,7 @@ def test_tts_entity_overrides_are_domain_checked(handler) -> None:
 def test_valid_overrides_still_reach_their_consumers(handler) -> None:
     """The allowlist must not eat the legitimate case — this is the regression
     the domain check itself could cause."""
-    handler._apply_house_config(_HOUSE)
+    handler.apply_house_config(_HOUSE)
     lights_kw = handler._party_lights.configure.call_args.kwargs
     assert lights_kw["light_entities"] == ["light.living_room"]
     assert lights_kw["winner_scene_entity"] == "scene.party"

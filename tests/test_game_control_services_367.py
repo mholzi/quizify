@@ -101,7 +101,7 @@ async def test_pause_ws_and_service_paths_match(tmp_path: Path) -> None:
     handler = _make_handler(gs_ws, tmp_path)
 
     # WS admin path.
-    await handler._handle_pause_game(_fake_ws(), gs_ws)
+    await handler.handle_pause_game(_fake_ws(), gs_ws)
     # Service-core path.
     paused = await handler.admin_action_pause(gs_svc)
 
@@ -134,7 +134,7 @@ async def test_resume_service_core_roundtrips_paused(tmp_path: Path) -> None:
     assert gs.phase == GamePhase.PAUSED
     assert await handler.admin_action_resume(gs) is True
     assert gs.phase == GamePhase.QUESTION_ACTIVE
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
 
     # Resuming a non-paused game is a no-op → False (service raises on it).
     assert await handler.admin_action_resume(gs) is False
@@ -153,14 +153,14 @@ async def test_next_round_core_matches_ws_advance(tmp_path: Path) -> None:
     assert gs_ws.phase == GamePhase.ANSWER_REVEAL
     assert gs_svc.phase == GamePhase.ANSWER_REVEAL
 
-    await handler._handle_next_question(_fake_ws(), gs_ws)
+    await handler.handle_next_question(_fake_ws(), gs_ws)
     await handler.admin_action_next_round(gs_svc)
 
     assert gs_ws.round == 2
     assert gs_svc.round == 2
     assert gs_ws.phase == GamePhase.QUESTION_ACTIVE
     assert gs_svc.phase == GamePhase.QUESTION_ACTIVE
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
 
 
 @pytest.mark.asyncio
@@ -290,7 +290,7 @@ async def test_start_game_service_transitions_and_broadcasts(
     assert game.phase == GamePhase.QUESTION_ACTIVE
     assert game.round == 1
     assert spy.await_count >= 1  # entities + clients refreshed
-    ws_handler._cancel_timer_tick()
+    ws_handler.cancel_timer_tick()
 
     # A second start while a game is running is refused, not a silent wipe.
     with pytest.raises(ServiceValidationError):
@@ -314,7 +314,7 @@ async def test_pause_then_resume_roundtrip(http_hass: HomeAssistant) -> None:
     await hass.services.async_call(DOMAIN, "resume", {}, blocking=True)
     await hass.async_block_till_done()
     assert game.phase == GamePhase.QUESTION_ACTIVE
-    domain_view(hass)["ws_handler"]._cancel_timer_tick()
+    domain_view(hass)["ws_handler"].cancel_timer_tick()
 
     # Resuming when not paused → validation error.
     with pytest.raises(ServiceValidationError):
@@ -350,7 +350,7 @@ async def test_next_round_advances_and_end_game_ends(
     await hass.async_block_till_done()
     assert game.round == 2
     assert game.phase == GamePhase.QUESTION_ACTIVE
-    ws_handler._cancel_timer_tick()
+    ws_handler.cancel_timer_tick()
 
     await hass.services.async_call(DOMAIN, "end_game", {}, blocking=True)
     assert game.phase == GamePhase.FINALE

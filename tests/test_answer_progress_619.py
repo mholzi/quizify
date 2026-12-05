@@ -155,7 +155,7 @@ async def test_a_tap_storm_is_one_broadcast(
         game.add_player(name)
 
     for _ in range(5):
-        handler._mark_progress_dirty()
+        handler.mark_progress_dirty()
     await _flush(handler)
 
     assert len(_progress_frames(handler)) == 1
@@ -177,7 +177,7 @@ async def test_the_frame_reflects_the_room_at_flush_time(
     game.add_player("Anna")
     game.add_player("Ben")
 
-    handler._mark_progress_dirty()
+    handler.mark_progress_dirty()
     game.get_player("Anna").submit_answer(0, 0.0)
     game.get_player("Ben").submit_answer(1, 0.0)
     await _flush(handler)
@@ -191,10 +191,10 @@ async def test_cleanup_cancels_the_pending_flush(
 ) -> None:
     """A teardown with a flush in flight must not fire into a dead game."""
     game.add_player("Anna")
-    handler._mark_progress_dirty()
+    handler.mark_progress_dirty()
     assert handler._progress_flush_task is not None
 
-    handler._cancel_progress_flush()
+    handler.cancel_progress_flush()
 
     assert handler._progress_flush_task is None
     assert handler._progress_dirty is False

@@ -69,7 +69,7 @@ def handler(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHandler:
 
 async def _reason(handler, game, token: str) -> str | None:
     ws = _ws()
-    await handler._handle_reconnect(ws, {"session_token": token, "name": "Ben"}, game)
+    await handler.handle_reconnect(ws, {"session_token": token, "name": "Ben"}, game)
     frames = [c.args[0] for c in ws.send_json.await_args_list]
     failed = [f for f in frames if f.get("type") == "reconnect_failed"]
     assert len(failed) == 1, frames
@@ -180,7 +180,7 @@ async def test_the_lobby_snapshot_carries_the_notice(handler, game) -> None:
 @pytest.mark.asyncio
 async def test_a_reset_clears_the_notice(handler, game) -> None:
     handler.interrupted_game._notice = {"reason": "restart", "at": 1}
-    await handler._handle_reset_game(_ws(), game)
+    await handler.handle_reset_game(_ws(), game)
     assert handler._snapshot(game)["interrupted_game"] is None
 
 
@@ -190,7 +190,7 @@ async def test_a_reset_then_a_sleeping_phone_says_reset(handler, game) -> None:
     ok, _err = game.add_player("Ben", "cid")
     assert ok
     token = handler._conn.tokens.issue("Ben")
-    await handler._handle_reset_game(_ws(), game)
+    await handler.handle_reset_game(_ws(), game)
     assert await _reason(handler, game, token) == "reset"
 
 

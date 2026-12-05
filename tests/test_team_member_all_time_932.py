@@ -134,7 +134,7 @@ async def test_a_team_member_gets_their_own_record_not_the_teams(
     game.set_stats_services(analytics, None)
     handler = _handler(game, tmp_path)
 
-    await handler._dispatch_all_time_standings()
+    await handler.dispatch_all_time_standings()
 
     sent = _standings_sent(handler)
     assert "Anna" in sent, "the member must still get a line"
@@ -162,11 +162,11 @@ async def test_the_end_line_matches_the_one_the_lobby_showed_them(
     game.set_stats_services(analytics, None)
     handler = _handler(game, tmp_path)
 
-    await handler._dispatch_all_time_standings()
+    await handler.dispatch_all_time_standings()
 
     sent = _standings_sent(handler)
     for name in ("Anna", "Bert", "Cleo"):
-        assert sent.get(name) == handler._all_time_standing(name), name
+        assert sent.get(name) == handler.all_time_standing(name), name
 
 
 @pytest.mark.asyncio
@@ -182,7 +182,7 @@ async def test_a_member_with_no_history_gets_no_line_rather_than_the_teams(
     game.set_stats_services(await _analytics(tmp_path), None)
     handler = _handler(game, tmp_path)
 
-    await handler._dispatch_all_time_standings()
+    await handler.dispatch_all_time_standings()
 
     assert "Bert" not in _standings_sent(handler)
 
@@ -201,7 +201,7 @@ async def test_the_solo_player_in_the_same_room_is_unchanged(
     game.set_stats_services(analytics, None)
     handler = _handler(game, tmp_path)
 
-    await handler._dispatch_all_time_standings()
+    await handler.dispatch_all_time_standings()
 
     cleo = _standings_sent(handler)["Cleo"]
     assert cleo["games_played"] == 4
@@ -221,7 +221,7 @@ async def test_solo_mode_keeps_sending_one_standing_per_phone(
     game.set_stats_services(analytics, None)
     handler = _handler(game, tmp_path)
 
-    await handler._dispatch_all_time_standings()
+    await handler.dispatch_all_time_standings()
 
     sent = _standings_sent(handler)
     assert set(sent) == {"Anna", "Cleo"}

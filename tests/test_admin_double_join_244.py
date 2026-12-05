@@ -79,7 +79,7 @@ class TestAdminDoubleJoin:
     ) -> None:
         # First admin-as-player join over the admin WS — succeeds.
         admin_ws = _ws()
-        await handler._handle_join(
+        await handler.handle_join(
             admin_ws, {"name": "Host", "is_admin": True}, game
         )
         assert _names(game) == ["Host"]
@@ -87,7 +87,7 @@ class TestAdminDoubleJoin:
 
         # Same connection tries to join AGAIN under a different name —
         # must be rejected, no second/ghost player created.
-        await handler._handle_join(
+        await handler.handle_join(
             admin_ws, {"name": "HostGhost", "is_admin": True}, game
         )
         assert _names(game) == ["Host"]
@@ -99,7 +99,7 @@ class TestAdminDoubleJoin:
         self, handler: QuizifyWebSocketHandler, game: QuizifyGameState
     ) -> None:
         admin_ws = _ws()
-        await handler._handle_join(
+        await handler.handle_join(
             admin_ws, {"name": "Host", "is_admin": True}, game
         )
         assert game.get_player("Host") is not None
@@ -115,12 +115,12 @@ class TestAdminDoubleJoin:
         # The old admin WS has dropped by then (browser navigated away), so
         # mark it closed before the re-join, mirroring the live flow.
         ws1 = _ws()
-        await handler._handle_join(ws1, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws1, {"name": "Host", "is_admin": True}, game)
         ws1.closed = True
         host = game.get_player("Host")
         host.connected = False
         ws2 = _ws()
-        await handler._handle_join(ws2, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws2, {"name": "Host", "is_admin": True}, game)
         assert _names(game) == ["Host"]
         handler._conn.send_error.assert_not_called()
 
@@ -129,7 +129,7 @@ class TestAdminDoubleJoin:
         self, handler: QuizifyWebSocketHandler, game: QuizifyGameState
     ) -> None:
         # Each player on their own connection — all join fine.
-        await handler._handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
-        await handler._handle_join(_ws(), {"name": "Alice"}, game)
-        await handler._handle_join(_ws(), {"name": "Bob"}, game)
+        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(_ws(), {"name": "Alice"}, game)
+        await handler.handle_join(_ws(), {"name": "Bob"}, game)
         assert _names(game) == ["Host", "Alice", "Bob"]

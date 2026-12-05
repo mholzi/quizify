@@ -119,7 +119,7 @@ async def test_a_solo_guess_sends_one_answer_progress_frame(
     _seat(handler, game, "Cleo")
     _start_estimate_round(game)
 
-    await handler._handle_submit_answer(anna_ws, {"guess": 200}, game)
+    await handler.handle_submit_answer(anna_ws, {"guess": 200}, game)
     await _flush(handler)
 
     frames = _progress_frames(handler)
@@ -142,7 +142,7 @@ async def test_a_team_guess_sends_one_answer_progress_frame(
     game.create_team("Sessel", "Ben")
     _start_estimate_round(game)
 
-    await handler._handle_submit_answer(anna_ws, {"guess": 200}, game)
+    await handler.handle_submit_answer(anna_ws, {"guess": 200}, game)
     await _flush(handler)
 
     frames = _progress_frames(handler)
@@ -160,12 +160,12 @@ async def test_a_refused_guess_does_not_mark_progress(
     anna_ws = _seat(handler, game, "Anna")
     _seat(handler, game, "Ben")
     _start_estimate_round(game)
-    await handler._handle_submit_answer(anna_ws, {"guess": 200}, game)
+    await handler.handle_submit_answer(anna_ws, {"guess": 200}, game)
     await _flush(handler)
     handler._conn.broadcast.reset_mock()  # type: ignore[attr-defined]
 
     # A second guess from a solo player is ALREADY_SUBMITTED.
-    await handler._handle_submit_answer(anna_ws, {"guess": 300}, game)
+    await handler.handle_submit_answer(anna_ws, {"guess": 300}, game)
     await _flush(handler)
 
     handler._conn.send_error.assert_awaited()  # type: ignore[attr-defined]

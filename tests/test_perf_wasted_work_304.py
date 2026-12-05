@@ -155,7 +155,7 @@ class TestReactionCoalescing:
         h._conn.broadcast = _capture  # type: ignore[assignment]
 
         for _ in range(20):
-            await h._handle_reaction(ws, {"emoji": "🎉"}, gs)
+            await h.handle_reaction(ws, {"emoji": "🎉"}, gs)
 
         # Buffered, not yet flushed.
         assert broadcasts == []
@@ -185,9 +185,9 @@ class TestReactionCoalescing:
         broadcasts: list[dict] = []
         h._conn.broadcast = lambda m: broadcasts.append(m) or asyncio.sleep(0)  # type: ignore[assignment,return-value]
 
-        await h._handle_reaction(a, {"emoji": "🎉"}, gs)
-        await h._handle_reaction(b, {"emoji": "👏"}, gs)
-        await h._handle_reaction(a, {"emoji": "🎉"}, gs)  # dup of first
+        await h.handle_reaction(a, {"emoji": "🎉"}, gs)
+        await h.handle_reaction(b, {"emoji": "👏"}, gs)
+        await h.handle_reaction(a, {"emoji": "🎉"}, gs)  # dup of first
 
         await asyncio.sleep(h._REACTION_FLUSH_WINDOW + 0.05)
 
@@ -209,7 +209,7 @@ class TestReactionCoalescing:
         ws = bind(h._conn, gs, "Alice", _fake_ws())
         h._conn.broadcast = lambda m: asyncio.sleep(0)  # type: ignore[assignment]
 
-        await h._handle_reaction(ws, {"emoji": "🎉"}, gs)
+        await h.handle_reaction(ws, {"emoji": "🎉"}, gs)
         assert h._reaction_flush_task is not None
         assert h._reaction_buffer
 
@@ -243,7 +243,7 @@ class TestReactionCoalescing:
         h._conn.broadcast = lambda m: sent.append(m) or asyncio.sleep(0)  # type: ignore[assignment,return-value]
 
         bob_before = gs.get_player("Bob").score
-        await h._handle_reaction(a, {"emoji": "🎉"}, gs)
+        await h.handle_reaction(a, {"emoji": "🎉"}, gs)
 
         # The point award still fires synchronously inside _handle_reaction.
         assert gs.get_player("Bob").score == bob_before + 1

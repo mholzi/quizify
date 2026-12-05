@@ -123,7 +123,7 @@ class TestAdminRedirectPause:
         assert game.phase == GamePhase.QUESTION_ACTIVE
         assert handler._admin_pause_task is not None
         # Cleanup
-        handler._cancel_admin_pause()
+        handler.cancel_admin_pause()
 
     @pytest.mark.asyncio
     async def test_admin_reconnects_in_time_cancels_pause(
@@ -146,7 +146,7 @@ class TestAdminRedirectPause:
         # _handle_reconnect / _handle_join do via _cancel_admin_pause).
         admin.connected = True
         game.bind_player_connection(admin, handler._conn.connection_id(_ws()))
-        handler._cancel_admin_pause()
+        handler.cancel_admin_pause()
 
         # Wait past the grace period. Pause must NOT have fired.
         await asyncio.sleep(handler.ADMIN_REDIRECT_GRACE * 2)
@@ -246,7 +246,7 @@ class TestAdminRedirectPause:
 
         # Reconnect (cancels first task)
         admin.connected = True
-        handler._cancel_admin_pause()
+        handler.cancel_admin_pause()
         assert handler._admin_pause_task is None
 
         # Disconnect again
@@ -264,4 +264,4 @@ class TestAdminRedirectPause:
             pass
         assert first_task.cancelled() or first_task.done()
         # Cleanup
-        handler._cancel_admin_pause()
+        handler.cancel_admin_pause()

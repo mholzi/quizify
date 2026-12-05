@@ -42,26 +42,26 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
 # intentional alias of ``next_question`` (#270). ``admin_connect`` /
 # ``reset_game`` are handled out-of-band and are NOT in this map.
 ROUTING = {
-    ws_mod.MSG_JOIN: "_handle_join",
-    ws_mod.MSG_SUBMIT_ANSWER: "_handle_submit_answer",
-    ws_mod.MSG_USE_POWERUP: "_handle_use_powerup",
-    ws_mod.MSG_LIGHTNING_ANSWER: "_handle_lightning_answer",
-    ws_mod.MSG_RECONNECT: "_handle_reconnect",
+    ws_mod.MSG_JOIN: "handle_join",
+    ws_mod.MSG_SUBMIT_ANSWER: "handle_submit_answer",
+    ws_mod.MSG_USE_POWERUP: "handle_use_powerup",
+    ws_mod.MSG_LIGHTNING_ANSWER: "handle_lightning_answer",
+    ws_mod.MSG_RECONNECT: "handle_reconnect",
     ws_mod.MSG_GET_STATE: "_handle_get_state",
-    ws_mod.MSG_REACTION: "_handle_reaction",
-    ws_mod.MSG_SUBMIT_WAGER: "_handle_submit_wager",
-    ws_mod.MSG_START_GAME: "_handle_start_game",
-    ws_mod.MSG_NEXT_QUESTION: "_handle_next_question",
-    ws_mod.MSG_NEXT_ROUND: "_handle_next_question",
-    ws_mod.MSG_ADMIN_SKIP: "_handle_admin_skip",
-    ws_mod.MSG_END_GAME: "_handle_end_game",
-    ws_mod.MSG_PLAY_AGAIN: "_handle_play_again",
-    ws_mod.MSG_BACK_TO_LOBBY: "_handle_back_to_lobby",
-    ws_mod.MSG_PAUSE_GAME: "_handle_pause_game",
-    ws_mod.MSG_RESUME_GAME: "_handle_resume_game",
-    ws_mod.MSG_KICK_PLAYER: "_handle_kick_player",
-    ws_mod.MSG_SET_SCORING: "_handle_set_scoring",
-    ws_mod.MSG_CONFIGURE_TTS: "_handle_configure_tts",
+    ws_mod.MSG_REACTION: "handle_reaction",
+    ws_mod.MSG_SUBMIT_WAGER: "handle_submit_wager",
+    ws_mod.MSG_START_GAME: "handle_start_game",
+    ws_mod.MSG_NEXT_QUESTION: "handle_next_question",
+    ws_mod.MSG_NEXT_ROUND: "handle_next_question",
+    ws_mod.MSG_ADMIN_SKIP: "handle_admin_skip",
+    ws_mod.MSG_END_GAME: "handle_end_game",
+    ws_mod.MSG_PLAY_AGAIN: "handle_play_again",
+    ws_mod.MSG_BACK_TO_LOBBY: "handle_back_to_lobby",
+    ws_mod.MSG_PAUSE_GAME: "handle_pause_game",
+    ws_mod.MSG_RESUME_GAME: "handle_resume_game",
+    ws_mod.MSG_KICK_PLAYER: "handle_kick_player",
+    ws_mod.MSG_SET_SCORING: "handle_set_scoring",
+    ws_mod.MSG_CONFIGURE_TTS: "handle_configure_tts",
 }
 
 ADMIN_REQUIRED = {
@@ -145,7 +145,7 @@ async def test_message_routes_to_correct_handler(
     that one — when dispatched through _handle_message."""
     h = _handler(game, tmp_path)
     # Grant admin so admin-required types reach their handler.
-    h._is_authorized_admin = lambda *a, **k: True  # type: ignore[assignment]
+    h.is_authorized_admin = lambda *a, **k: True  # type: ignore[assignment]
 
     # Replace every distinct handler with an AsyncMock spy so we can prove
     # exactly one fired and no cross-talk happened.

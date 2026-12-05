@@ -122,7 +122,7 @@ async def test_opening_a_team_confirms_to_her_and_shows_up_for_him(
     anna_ws = _seat(h, game, "Anna")
     _seat(h, game, "Jan")
 
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
 
     joined = _of_type(_to(h, anna_ws), "team_joined")
     assert joined, "the founder needs to know her team exists"
@@ -140,11 +140,11 @@ async def test_his_joining_lands_on_her_screen(
     """Without this broadcast the founder cannot tell whether it worked."""
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
     team_id = game.get_team_of("Anna")["team_id"]
     h._broadcasts.clear()  # type: ignore[attr-defined]
 
-    await h._handle_join_team(jan_ws, {"team_id": team_id}, game)
+    await h.handle_join_team(jan_ws, {"team_id": team_id}, game)
 
     update = _of_type(h._broadcasts, "teams_update")  # type: ignore[attr-defined]
     assert update, "a join must reach the room, not just the joiner"
@@ -156,9 +156,9 @@ async def test_the_last_member_out_dissolves_the_team_for_everyone(
     h: QuizifyWebSocketHandler, game: QuizifyGameState
 ) -> None:
     anna_ws = _seat(h, game, "Anna")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
 
-    await h._handle_leave_team(anna_ws, {}, game)
+    await h.handle_leave_team(anna_ws, {}, game)
 
     assert _of_type(_to(h, anna_ws), "team_left")
     assert h._broadcasts[-1]["teams"] == []  # type: ignore[attr-defined]
@@ -170,12 +170,12 @@ async def test_a_latecomer_after_the_start_is_told_teams_are_set(
 ) -> None:
     """The lobby has to answer this itself, or the host will be asked."""
     anna_ws = _seat(h, game, "Anna")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
     late_ws = _seat(h, game, "Late")
     game.phase = GamePhase.QUESTION_ACTIVE
     team_id = game.get_team_of("Anna")["team_id"]
 
-    await h._handle_join_team(late_ws, {"team_id": team_id}, game)
+    await h.handle_join_team(late_ws, {"team_id": team_id}, game)
 
     assert h._errors.get(id(late_ws)), "a refusal has to say something"  # type: ignore[attr-defined]
     assert game.get_team_of("Late") is None
@@ -187,11 +187,11 @@ async def test_joining_a_team_that_just_dissolved_is_refused_not_recreated(
 ) -> None:
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
     stale_id = game.get_team_of("Anna")["team_id"]
-    await h._handle_leave_team(anna_ws, {}, game)
+    await h.handle_leave_team(anna_ws, {}, game)
 
-    await h._handle_join_team(jan_ws, {"team_id": stale_id}, game)
+    await h.handle_join_team(jan_ws, {"team_id": stale_id}, game)
 
     assert h._errors.get(id(jan_ws))  # type: ignore[attr-defined]
     assert game.team_registry.all_teams() == []
@@ -214,8 +214,8 @@ async def test_the_standing_answer_reaches_every_member_in_their_own_order(
     """
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
-    await h._handle_join_team(
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
     game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
@@ -224,7 +224,7 @@ async def test_the_standing_answer_reaches_every_member_in_their_own_order(
     game.set_player_shuffle("Anna", [2, 0, 1, 3])
     game.set_player_shuffle("Jan", [0, 1, 2, 3])
 
-    await h._handle_submit_answer(anna_ws, {"answer_index": 0}, game)
+    await h.handle_submit_answer(anna_ws, {"answer_index": 0}, game)
 
     anna_msg = _of_type(_to(h, anna_ws), "team_answer")
     jan_msg = _of_type(_to(h, jan_ws), "team_answer")
@@ -241,13 +241,13 @@ async def test_a_team_tap_does_not_send_an_answer_result(
 ) -> None:
     """Nothing is scored at tap time, so nothing may claim points."""
     anna_ws = _seat(h, game, "Anna")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
     game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
                     language="en")
     game.start_next_question()
     game.set_player_shuffle("Anna", [0, 1, 2, 3])
 
-    await h._handle_submit_answer(anna_ws, {"answer_index": 0}, game)
+    await h.handle_submit_answer(anna_ws, {"answer_index": 0}, game)
 
     assert _of_type(_to(h, anna_ws), "team_answer"), "the tap has to be accepted"
     assert not _of_type(_to(h, anna_ws), "answer_result")
@@ -260,8 +260,8 @@ async def test_the_lock_is_sent_to_the_whole_team(
     """It is the team's brake — one member's tap quiets everyone's buttons."""
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
-    await h._handle_join_team(
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
     game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
@@ -272,7 +272,7 @@ async def test_the_lock_is_sent_to_the_whole_team(
     game.set_player_shuffle("Anna", [0, 1, 2, 3])
     game.set_player_shuffle("Jan", [0, 1, 2, 3])
 
-    await h._handle_submit_answer(anna_ws, {"answer_index": 1}, game)
+    await h.handle_submit_answer(anna_ws, {"answer_index": 1}, game)
 
     for ws in (anna_ws, jan_ws):
         msg = _of_type(_to(h, ws), "team_answer")[-1]
@@ -306,8 +306,8 @@ async def test_every_member_reads_the_same_reveal(
     """
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
-    await h._handle_join_team(
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
     game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
@@ -315,7 +315,7 @@ async def test_every_member_reads_the_same_reveal(
     game.start_next_question()
     game.set_player_shuffle("Anna", [0, 1, 2, 3])
     game.set_player_shuffle("Jan", [2, 1, 0, 3])
-    await h._handle_submit_answer(anna_ws, {"answer_index": 0}, game)
+    await h.handle_submit_answer(anna_ws, {"answer_index": 0}, game)
     game.evaluate_round()
 
     summary = h._round_messages.build_round_summary(game)
@@ -349,8 +349,8 @@ async def test_a_lightning_tap_reaches_the_team_not_the_scoreboard(
     """
     anna_ws = _seat(h, game, "Anna")
     jan_ws = _seat(h, game, "Jan")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
-    await h._handle_join_team(
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
     game.start_lightning_round(category="picture-round-en", language="en")
@@ -359,7 +359,7 @@ async def test_a_lightning_tap_reaches_the_team_not_the_scoreboard(
     lr._shuffles["Anna"] = [2, 0, 1]
     lr._shuffles["Jan"] = [0, 1, 2]
 
-    await h._handle_lightning_answer(anna_ws, {"answer_index": 0}, game)
+    await h.handle_lightning_answer(anna_ws, {"answer_index": 0}, game)
 
     assert not _of_type(_to(h, anna_ws), "lightning_answer_result")
     anna_msg = _of_type(_to(h, anna_ws), "lightning_team_answer")
@@ -379,12 +379,12 @@ async def test_a_solo_lightning_tap_is_unchanged(
     """A player in no team still gets the ordinary ack that locks her phone."""
     anna_ws = _seat(h, game, "Anna")
     mira_ws = _seat(h, game, "Mira")
-    await h._handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
     game.start_lightning_round(category="picture-round-en", language="en")
     game.begin_lightning_questions()
     game.lightning._shuffles["Mira"] = [0, 1, 2]
 
-    await h._handle_lightning_answer(mira_ws, {"answer_index": 1}, game)
+    await h.handle_lightning_answer(mira_ws, {"answer_index": 1}, game)
 
     assert _of_type(_to(h, mira_ws), "lightning_answer_result")
     assert not _of_type(_to(h, mira_ws), "lightning_team_answer")

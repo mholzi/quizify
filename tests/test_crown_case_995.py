@@ -113,7 +113,7 @@ class TestCrownIsCaseInsensitive995:
         _seat_stale_admin(game, "Host")
 
         with caplog.at_level(logging.WARNING, logger=_WS_LOGGER):
-            await h._handle_join(
+            await h.handle_join(
                 _ws(),
                 {"name": "HOST", "is_admin": True, "admin_token": token},
                 game,
@@ -138,7 +138,7 @@ class TestCrownIsCaseInsensitive995:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "HOST", "is_admin": True}, game)
 
         names = list(game._player_registry.players)  # noqa: SLF001
         assert names == ["Host"], "the crown decision re-spelled the slot"
@@ -161,7 +161,7 @@ class TestCrownIsCaseInsensitive995:
 
         # Plain player-join form: no ``is_admin`` claim, no token, and a
         # casing the stored slot does not use.
-        await h._handle_join(_ws(), {"name": "HOST"}, game)
+        await h.handle_join(_ws(), {"name": "HOST"}, game)
 
         host = game.get_player("Host")
         assert host.connected is True, "the slot was not reclaimed"
@@ -176,7 +176,7 @@ class TestCrownIsCaseInsensitive995:
         h, _tok = await _handler_with_token(game)
         _seat_stale_admin(game, "Host")
 
-        await h._handle_join(_ws(), {"name": "Attacker", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Attacker", "is_admin": True}, game)
 
         assert game.get_player("Attacker").is_admin is False
         assert game.get_player("Host").is_admin is True
@@ -191,7 +191,7 @@ class TestCrownIsCaseInsensitive995:
         game.add_player("Host")
         game.get_player("Host").is_admin = True  # connected
 
-        await h._handle_join(_ws(), {"name": "Guest", "is_admin": True}, game)
+        await h.handle_join(_ws(), {"name": "Guest", "is_admin": True}, game)
 
         assert game.get_player("Guest").is_admin is False
         assert game.get_player("Host").is_admin is True

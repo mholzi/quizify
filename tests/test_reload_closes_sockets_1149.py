@@ -275,13 +275,13 @@ async def test_handshake_in_flight_during_unload_is_closed_too(
     """A socket not yet registered when unload ran still must not stay behind."""
     entry, client = room
     handler = domain_view(hass)["ws_handler"]
-    real_grant = handler._grant_admin
+    real_grant = handler.grant_admin
 
     async def _grant_while_unloading(role, token, request):
         await handler.retire()
         return await real_grant(role, token, request)
 
-    with patch.object(handler, "_grant_admin", side_effect=_grant_while_unloading):
+    with patch.object(handler, "grant_admin", side_effect=_grant_while_unloading):
         ws = await client.ws_connect(WS_PATH)
         await _assert_closed_by_server(ws)
 

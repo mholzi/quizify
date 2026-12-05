@@ -76,7 +76,7 @@ def test_guest_cannot_reset_while_the_host_tab_is_connected(
     assert game.get_admin() is None, "precondition: no admin PLAYER slot is taken"
     assert handler._conn.has_admin_connections() is True
 
-    assert handler._is_reset_authorized(guest_ws, False, game) is False
+    assert handler.is_reset_authorized(guest_ws, False, game) is False
 
 
 def test_the_orphaned_crown_hatch_still_opens(handler, game: QuizifyGameState) -> None:
@@ -87,7 +87,7 @@ def test_the_orphaned_crown_hatch_still_opens(handler, game: QuizifyGameState) -
     game.add_player("Guest", guest_ws)
 
     assert handler._conn.has_admin_connections() is False
-    assert handler._is_reset_authorized(guest_ws, False, game) is True
+    assert handler.is_reset_authorized(guest_ws, False, game) is True
 
 
 def test_the_host_can_always_reset(handler, game: QuizifyGameState) -> None:
@@ -95,7 +95,7 @@ def test_the_host_can_always_reset(handler, game: QuizifyGameState) -> None:
     admin_ws = _ws()
     handler._conn.add_connection(admin_ws, is_admin=True, is_dashboard=False)
 
-    assert handler._is_reset_authorized(admin_ws, True, game) is True
+    assert handler.is_reset_authorized(admin_ws, True, game) is True
 
 
 def test_a_dashboard_alone_does_not_block_recovery(
@@ -111,4 +111,4 @@ def test_a_dashboard_alone_does_not_block_recovery(
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
 
-    assert handler._is_reset_authorized(guest_ws, False, game) is True
+    assert handler.is_reset_authorized(guest_ws, False, game) is True

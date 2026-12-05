@@ -72,7 +72,7 @@ def handler(game: QuizifyGameState, monkeypatch) -> QuizifyWebSocketHandler:
     )
     # The tick loop counts real wall-clock time; neutralise it. These tests
     # assert the configured duration, not the countdown itself.
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
     return h
 
 
@@ -96,7 +96,7 @@ async def test_long_timer_reaches_the_round(
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": None,
@@ -126,7 +126,7 @@ async def test_out_of_range_timer_still_falls_back(
     game.add_player("Markus", admin)
     game.get_player("Markus").is_admin = True
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         admin,
         {
             "category": None,

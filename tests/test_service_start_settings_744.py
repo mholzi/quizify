@@ -205,7 +205,7 @@ async def test_a_socketless_start_does_not_mute_the_narrator(
     )
     handler.set_tts_announcer(announcer)
     # The lobby-time push from admin.js.
-    handler._apply_tts_config({"enabled": True, "announce_reveal": False})
+    handler.apply_tts_config({"enabled": True, "announce_reveal": False})
     assert announcer._enabled is True
 
     await handler.admin_action_start_game(gs)
@@ -230,10 +230,10 @@ async def test_an_admin_start_with_a_tts_block_still_applies_it(
         media_player_entity_id="media_player.kitchen",
     )
     handler.set_tts_announcer(announcer)
-    handler._apply_tts_config({"enabled": True})
+    handler.apply_tts_config({"enabled": True})
     assert announcer._enabled is True
 
-    await handler._after_start_game(gs, {"enabled": False})
+    await handler.after_start_game(gs, {"enabled": False})
 
     assert announcer._enabled is False
 

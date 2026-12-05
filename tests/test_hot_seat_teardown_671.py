@@ -126,7 +126,7 @@ async def test_reset_game_cancels_hot_seat_loop(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState
 ) -> None:
     task = _pending_hot_seat_task(handler)
-    await handler._handle_reset_game(_ws(), game)
+    await handler.handle_reset_game(_ws(), game)
     await _assert_cancelled(handler, task)
 
 
@@ -137,7 +137,7 @@ async def test_start_game_cancels_hot_seat_loop(
     """A start that lands during a detour must not leave the loop running."""
     game.add_player("Anna")
     task = _pending_hot_seat_task(handler)
-    await handler._handle_start_game(_ws(), {"num_rounds": 3}, game)
+    await handler.handle_start_game(_ws(), {"num_rounds": 3}, game)
     await _assert_cancelled(handler, task)
 
 
@@ -148,5 +148,5 @@ async def test_play_again_cancels_hot_seat_loop(
     game.add_player("Anna")
     game.start_game(num_rounds=3)
     task = _pending_hot_seat_task(handler)
-    await handler._handle_play_again(_ws(), game)
+    await handler.handle_play_again(_ws(), game)
     await _assert_cancelled(handler, task)

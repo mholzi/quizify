@@ -114,7 +114,7 @@ async def test_the_player_is_findable_under_the_name_that_was_stored(
     handler: QuizifyWebSocketHandler, game: QuizifyGameState, raw: str
 ) -> None:
     """The lookup the join itself performs has to hit."""
-    await handler._handle_join(_ws(), {"name": raw}, game)
+    await handler.handle_join(_ws(), {"name": raw}, game)
 
     canonical = sanitize_player_name(raw)
     assert game.get_player(canonical) is not None
@@ -131,7 +131,7 @@ async def test_the_session_token_resolves_to_the_stored_player(
     Issued under the raw name, it resolved to a player that does not exist, the
     token got revoked and the score became unreachable mid-game.
     """
-    await handler._handle_join(_ws(), {"name": raw}, game)
+    await handler.handle_join(_ws(), {"name": raw}, game)
 
     canonical = sanitize_player_name(raw)
     token = next(iter(handler._conn.tokens.live_tokens_for(canonical)), None)
@@ -149,7 +149,7 @@ async def test_the_host_keeps_the_crown(
     A host joining with a family emoji in their name silently ended up without
     the crown and could not advance rounds from the player tab.
     """
-    await handler._handle_join(_ws(), {"name": raw, "is_admin": True}, game)
+    await handler.handle_join(_ws(), {"name": raw, "is_admin": True}, game)
 
     player = game.get_player(sanitize_player_name(raw))
     assert player is not None
@@ -169,8 +169,8 @@ async def test_an_idempotent_rejoin_is_not_treated_as_a_second_player(
     """
     raw = "Anna 👩‍👦"
     ws = _ws()
-    await handler._handle_join(ws, {"name": raw}, game)
-    await handler._handle_join(ws, {"name": raw}, game)
+    await handler.handle_join(ws, {"name": raw}, game)
+    await handler.handle_join(ws, {"name": raw}, game)
 
     names = [p.name for p in game.get_players()]
     assert names == [sanitize_player_name(raw)]

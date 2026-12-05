@@ -104,7 +104,7 @@ async def test_reset_clears_players_admin_and_phase(
     assert game.phase == GamePhase.QUESTION_ACTIVE
     assert len(game.get_players()) == 3
 
-    await handler._handle_reset_game(admin_ws, game)
+    await handler.handle_reset_game(admin_ws, game)
 
     assert game.phase == GamePhase.LOBBY
     assert game.get_players() == []
@@ -134,7 +134,7 @@ async def test_reset_signal_reaches_admin_as_player_before_socket_closes(
 
     assert game.phase == GamePhase.LOBBY
 
-    await handler._handle_reset_game(admin_ws, game)
+    await handler.handle_reset_game(admin_ws, game)
 
     delivered = handler._delivered  # type: ignore[attr-defined]
     # Both the admin-as-player tab AND the player phone must have received
@@ -172,7 +172,7 @@ async def test_reset_during_active_game_delivers_to_all_players(
     game.start_next_question()
     assert game.phase == GamePhase.QUESTION_ACTIVE
 
-    await handler._handle_reset_game(admin_ws, game)
+    await handler.handle_reset_game(admin_ws, game)
 
     delivered = handler._delivered  # type: ignore[attr-defined]
     for ws in (admin_ws, p1_ws, p2_ws):

@@ -140,7 +140,7 @@ async def test_a_team_victory_does_not_get_a_members_name_under_it(
     game.set_stats_services(_analytics(tmp_path, _HISTORY), None)
     game.phase = GamePhase.FINALE
 
-    await handler._dispatch_end_head_to_head()
+    await handler.dispatch_end_head_to_head()
 
     (frame,) = _duels(handler)
     assert frame["at"] == "finale"
@@ -172,7 +172,7 @@ async def test_entrants_that_have_met_keep_their_duel(
     )
     game.phase = GamePhase.FINALE
 
-    await handler._dispatch_end_head_to_head()
+    await handler.dispatch_end_head_to_head()
 
     (frame,) = _duels(handler)
     assert (frame["left"], frame["right"]) == ("Sofa", "Cleo")
@@ -193,7 +193,7 @@ async def test_the_guest_who_joined_no_team_is_still_an_entrant(
     )
     game.phase = GamePhase.FINALE
 
-    await handler._dispatch_end_head_to_head()
+    await handler.dispatch_end_head_to_head()
 
     (frame,) = _duels(handler)
     assert {frame["left"], frame["right"]} == {"Cleo", "Dora"}
@@ -213,7 +213,7 @@ async def test_the_lobby_shows_the_duel_while_both_play_alone(
         game.add_player(name)
     game.set_stats_services(_analytics(tmp_path, _HISTORY), None)
 
-    await handler._send_head_to_head(game)
+    await handler.send_head_to_head(game)
 
     (frame,) = _duels(handler)
     assert frame["at"] == "lobby"
@@ -234,7 +234,7 @@ async def test_opening_a_team_takes_the_lobby_line_off_the_screen(
     ws = _ws()
     handler._player_for_ws = lambda gs, w: gs.get_player("Anna")  # type: ignore[assignment]
 
-    await handler._handle_create_team(ws, {"name": "Sofa"}, game)
+    await handler.handle_create_team(ws, {"name": "Sofa"}, game)
 
     (frame,) = _duels(handler)
     assert frame == {"type": "head_to_head", "at": "lobby"}, (
@@ -255,7 +255,7 @@ async def test_leaving_the_team_brings_the_duel_back(
     ws = _ws()
     handler._player_for_ws = lambda gs, w: gs.get_player("Anna")  # type: ignore[assignment]
 
-    await handler._handle_leave_team(ws, {}, game)
+    await handler.handle_leave_team(ws, {}, game)
 
     (frame,) = _duels(handler)
     assert (frame["left"], frame["right"]) == ("Anna", "Cleo")
@@ -273,7 +273,7 @@ async def test_joining_a_team_recomputes_it_too(
     ws = _ws()
     handler._player_for_ws = lambda gs, w: gs.get_player("Anna")  # type: ignore[assignment]
 
-    await handler._handle_join_team(
+    await handler.handle_join_team(
         ws, {"team_id": game.get_team_of("Bert")["team_id"]}, game
     )
 
@@ -295,7 +295,7 @@ async def test_a_room_without_teams_is_untouched(
     game.set_stats_services(_analytics(tmp_path, _HISTORY), None)
     game.phase = GamePhase.FINALE
 
-    await handler._dispatch_end_head_to_head()
+    await handler.dispatch_end_head_to_head()
 
     (frame,) = _duels(handler)
     assert frame == {

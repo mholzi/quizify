@@ -80,7 +80,7 @@ def handler(tmp_path: Path) -> QuizifyWebSocketHandler:
 
 async def _issued_token(handler: QuizifyWebSocketHandler) -> str:
     """Bootstrap once, the way the host's first tab does, and return the token."""
-    assert await handler._grant_admin("admin", None, _request("192.168.1.2"))
+    assert await handler.grant_admin("admin", None, _request("192.168.1.2"))
     token = handler._conn._admin_session_token
     assert token
     return token
@@ -91,7 +91,7 @@ async def _grant_via_module(h, role, token, request):  # noqa: ANN001, ANN202
 
 
 async def _grant_via_delegate(h, role, token, request):  # noqa: ANN001, ANN202
-    return await h._grant_admin(role, token, request)
+    return await h.grant_admin(role, token, request)
 
 
 _GRANTS = pytest.mark.parametrize(
@@ -149,8 +149,8 @@ async def test_rejected_token_is_not_logged(handler, caplog) -> None:
     token = await _issued_token(handler)
     wrong = "wrong-token-value-1124"
     with caplog.at_level(logging.DEBUG, logger=_WS_LOGGER):
-        assert await handler._grant_admin("admin", wrong, _request()) is False
-        assert await handler._grant_admin("admin", token, _request()) is True
+        assert await handler.grant_admin("admin", wrong, _request()) is False
+        assert await handler.grant_admin("admin", token, _request()) is True
 
     text = "\n".join(r.getMessage() for r in caplog.records)
     assert "INVALID token rejected" in text
@@ -171,7 +171,7 @@ async def test_admin_connect_sends_the_token_only_to_that_socket(handler) -> Non
     ws = object()
     handler._snapshot = lambda gs: {"phase": "LOBBY"}
 
-    await handler._handle_admin_connect(ws, _GameState())
+    await handler.handle_admin_connect(ws, _GameState())
 
     # The state frame, then the host's scoring status (#1150), both to this ws.
     sends = [call.args for call in handler._conn.send.await_args_list]
@@ -199,23 +199,23 @@ def test_is_authorized_admin(handler, ws_admin, player, expected) -> None:
     handler._player_for_ws = lambda gs, ws: player
     gs = _GameState()
     assert admin_auth.is_authorized_admin(handler, object(), ws_admin, gs) is expected
-    assert handler._is_authorized_admin(object(), ws_admin, gs) is expected
+    assert handler.is_authorized_admin(object(), ws_admin, gs) is expected
 
 
 def test_reset_refused_for_a_guest_while_a_host_is_connected(handler) -> None:
     handler._player_for_ws = lambda gs, ws: _Player(is_admin=False)
     gs = _GameState(admin=_Player(is_admin=True, connected=True))
-    assert handler._is_reset_authorized(object(), False, gs) is False
+    assert handler.is_reset_authorized(object(), False, gs) is False
     assert admin_auth.is_reset_authorized(handler, object(), False, gs) is False
 
 
 def test_reset_allowed_for_a_guest_when_nobody_hosts(handler) -> None:
     handler._player_for_ws = lambda gs, ws: _Player(is_admin=False)
     gs = _GameState(admin=_Player(is_admin=True, connected=False))
-    assert handler._is_reset_authorized(object(), False, gs) is True
+    assert handler.is_reset_authorized(object(), False, gs) is True
 
 
 def test_reset_always_allowed_for_the_admin(handler) -> None:
     handler._player_for_ws = lambda gs, ws: None
     gs = _GameState(admin=_Player(is_admin=True, connected=True))
-    assert handler._is_reset_authorized(object(), True, gs) is True
+    assert handler.is_reset_authorized(object(), True, gs) is True

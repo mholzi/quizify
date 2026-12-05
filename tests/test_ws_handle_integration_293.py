@@ -229,7 +229,7 @@ class TestReconnectHappyPath:
         game.get_player("Dora").connected = False
 
         new_ws = _ws_mock()
-        await handler._handle_reconnect(
+        await handler.handle_reconnect(
             new_ws, {"session_token": token, "name": "Dora"}, game
         )
 

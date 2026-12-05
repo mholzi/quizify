@@ -76,7 +76,7 @@ def handler(game: QuizifyGameState, monkeypatch) -> QuizifyWebSocketHandler:
     monkeypatch.setattr(
         "custom_components.quizify.server.websocket.asyncio.sleep", AsyncMock()
     )
-    monkeypatch.setattr(h, "_start_timer_tick", lambda *a, **k: None)
+    monkeypatch.setattr(h, "start_timer_tick", lambda *a, **k: None)
     return h
 
 
@@ -98,7 +98,7 @@ class TestNextQuestionLobbyGate:
         assert game.phase == GamePhase.LOBBY
         assert game.game_id is None
 
-        await handler._handle_next_question(admin, game)
+        await handler.handle_next_question(admin, game)
 
         handler._conn.send_error.assert_awaited()
         code = handler._conn.send_error.await_args.args[1]
@@ -117,7 +117,7 @@ class TestNextQuestionLobbyGate:
         game.add_player("Markus", admin)
         game.get_player("Markus").is_admin = True
 
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "geographie", "num_rounds": 5, "language": "de",
              "timer_duration": 30},
@@ -157,7 +157,7 @@ class TestNumRoundsValidation:
         game.add_player("Markus", admin)
         game.get_player("Markus").is_admin = True
 
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "geographie", "num_rounds": raw, "language": "de",
              "timer_duration": 30},
@@ -181,7 +181,7 @@ class TestLightningToggleWiring:
         game.add_player("Markus", admin)
         game.get_player("Markus").is_admin = True
         # No lightning_enabled key → default ON → a target is armed.
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "geographie", "num_rounds": 10, "language": "de"},
             game,
@@ -199,7 +199,7 @@ class TestLightningToggleWiring:
         admin = _ws()
         game.add_player("Markus", admin)
         game.get_player("Markus").is_admin = True
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {
                 "category": "geographie",
@@ -243,7 +243,7 @@ class TestEmptyPackErrorCode:
         game.add_player("Markus", admin)
         game.get_player("Markus").is_admin = True
 
-        await handler._handle_start_game(
+        await handler.handle_start_game(
             admin,
             {"category": "this-pack-does-not-exist", "num_rounds": 5,
              "language": "de", "timer_duration": 30},
@@ -274,7 +274,7 @@ class TestAdminSkip:
         game.start_next_question()
         assert game.phase == GamePhase.QUESTION_ACTIVE
 
-        await handler._handle_admin_skip(admin, game)
+        await handler.handle_admin_skip(admin, game)
 
         assert game.phase == GamePhase.ANSWER_REVEAL
         # Not reported as an invalid action.
@@ -293,7 +293,7 @@ class TestAdminSkip:
         game.evaluate_round()
         assert game.phase == GamePhase.ANSWER_REVEAL
 
-        await handler._handle_admin_skip(admin, game)
+        await handler.handle_admin_skip(admin, game)
         # Advanced into the next question.
         assert game.phase == GamePhase.QUESTION_ACTIVE
         assert game.round == 2

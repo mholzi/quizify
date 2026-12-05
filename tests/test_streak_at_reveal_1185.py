@@ -178,7 +178,7 @@ def room(tmp_path: Path):
 
 
 async def _answer(room) -> None:
-    await room.handler._handle_submit_answer(_ws(), {"answer_index": 0}, room.game)
+    await room.handler.handle_submit_answer(_ws(), {"answer_index": 0}, room.game)
     await room.hass.settle()
 
 

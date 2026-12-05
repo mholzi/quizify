@@ -67,26 +67,26 @@ async def test_empty_payload_uses_last_settings(tmp_path) -> None:  # noqa: ANN0
     gs.reset_to_lobby()
     handler = _handler(gs, tmp_path)
 
-    await handler._handle_start_game(_ws(), {}, gs)
+    await handler.handle_start_game(_ws(), {}, gs)
 
     assert gs.phase != GamePhase.LOBBY
     assert gs.language == "en"
     assert gs.total_rounds == 4
     assert gs.last_settings["lightning_enabled"] is False
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_empty_payload_uses_lobby_language(tmp_path) -> None:  # noqa: ANN001
     gs = _game(tmp_path)
     handler = _handler(gs, tmp_path)
-    await handler._handle_set_language(_ws(), {"language": "es"}, gs)
+    await handler.handle_set_language(_ws(), {"language": "es"}, gs)
     assert gs.last_settings is None
 
-    await handler._handle_start_game(_ws(), {}, gs)
+    await handler.handle_start_game(_ws(), {}, gs)
 
     assert gs.language == "es"
     assert gs.total_rounds == 10
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_full_payload_beats_last_settings_and_lobby(tmp_path) -> None:  # noqa: ANN001
@@ -94,9 +94,9 @@ async def test_full_payload_beats_last_settings_and_lobby(tmp_path) -> None:  # 
     gs.start_game(num_rounds=4, language="en", lightning_enabled=False)
     gs.reset_to_lobby()
     handler = _handler(gs, tmp_path)
-    await handler._handle_set_language(_ws(), {"language": "fr"}, gs)
+    await handler.handle_set_language(_ws(), {"language": "fr"}, gs)
 
-    await handler._handle_start_game(
+    await handler.handle_start_game(
         _ws(),
         {
             "category": None,
@@ -117,7 +117,7 @@ async def test_full_payload_beats_last_settings_and_lobby(tmp_path) -> None:  # 
     assert gs.total_rounds == 7
     assert gs.last_settings["lightning_enabled"] is True
     assert gs.last_settings["difficulty"] is None
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_fresh_lobby_empty_payload_is_the_factory_game(tmp_path) -> None:  # noqa: ANN001
@@ -125,12 +125,12 @@ async def test_fresh_lobby_empty_payload_is_the_factory_game(tmp_path) -> None: 
     gs = _game(tmp_path)
     handler = _handler(gs, tmp_path)
 
-    await handler._handle_start_game(_ws(), {}, gs)
+    await handler.handle_start_game(_ws(), {}, gs)
 
     assert gs.language == "de"
     assert gs.total_rounds == 10
     assert gs.last_settings["difficulty"] is None
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_lobby_label_matches_the_start_that_follows_1365(tmp_path) -> None:  # noqa: ANN001
@@ -145,14 +145,14 @@ async def test_lobby_label_matches_the_start_that_follows_1365(tmp_path) -> None
     gs.start_game(num_rounds=5, language="en", difficulty="easy")
     gs.reset_to_lobby()
     handler = _handler(gs, tmp_path)
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "medium"}, gs)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "medium"}, gs)
 
     assert gs.phase == GamePhase.LOBBY
     assert serialize_state_snapshot(gs)["difficulty"] == "easy"
 
-    await handler._handle_start_game(_ws(), {}, gs)
+    await handler.handle_start_game(_ws(), {}, gs)
     assert gs.difficulty == "easy"
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
 
 async def test_last_settings_beat_a_lobby_pick_and_label_agrees_1365(tmp_path) -> None:  # noqa: ANN001
@@ -162,9 +162,9 @@ async def test_last_settings_beat_a_lobby_pick_and_label_agrees_1365(tmp_path) -
     gs.start_game(num_rounds=5, language="en", difficulty="easy")
     gs.reset_to_lobby()
     handler = _handler(gs, tmp_path)
-    await handler._handle_set_difficulty(_ws(), {"difficulty": "hard"}, gs)
+    await handler.handle_set_difficulty(_ws(), {"difficulty": "hard"}, gs)
 
     assert serialize_state_snapshot(gs)["difficulty"] == "easy"
-    await handler._handle_start_game(_ws(), {}, gs)
+    await handler.handle_start_game(_ws(), {}, gs)
     assert gs.difficulty == "easy"
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()

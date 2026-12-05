@@ -138,12 +138,12 @@ async def _run_one_auction(
     hs.start_auction_clock()
     assert hs.record_bid("Anna", 50) is True
 
-    handler._start_hot_seat_loop(game)
+    handler.start_hot_seat_loop(game)
     for _ in range(200):
         await asyncio.sleep(0.01)
         if game.phase == GamePhase.HOT_SEAT_REVEAL:
             break
-    handler._cancel_hot_seat_loop()
+    handler.cancel_hot_seat_loop()
     assert game.phase == GamePhase.HOT_SEAT_REVEAL, (
         "the auction never reached settlement — the test setup drifted"
     )

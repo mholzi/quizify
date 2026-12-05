@@ -159,7 +159,7 @@ class TestKickedScreen:
         game.get_player("Admin").is_admin = True
         game.phase = GamePhase.LOBBY
 
-        await handler._handle_kick_player(admin_ws, {"player_name": "Vic"}, game)
+        await handler.handle_kick_player(admin_ws, {"player_name": "Vic"}, game)
 
         payloads = _sent_payloads(target_ws)
         assert any(p.get("type") == "kicked" for p in payloads), payloads
@@ -213,7 +213,7 @@ class TestGuessAck:
         gs.get_current_question.return_value = question
         gs.submit_guess.return_value = None
 
-        await handler._handle_submit_answer(ws, {"guess": 42}, gs)
+        await handler.handle_submit_answer(ws, {"guess": 42}, gs)
 
         assert any(p.get("type") == "guess_accepted" for p in _sent_payloads(ws))
 
@@ -265,7 +265,7 @@ class TestStreakMilestoneRemoved:
         handler._event_emitter = emitter
 
         try:
-            await handler._handle_submit_answer(ws, {"answer_index": 0}, gs)
+            await handler.handle_submit_answer(ws, {"answer_index": 0}, gs)
 
             broadcast_types = [
                 call.args[0].get("type")

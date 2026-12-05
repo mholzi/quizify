@@ -287,7 +287,7 @@ class TestHandler:
         anna = state.get_player("Anna")
 
         anna_ws = ws_of(handler._conn, state, "Anna")
-        await handler._handle_submit_wager(anna_ws, {"wager": 40}, state)
+        await handler.handle_submit_wager(anna_ws, {"wager": 40}, state)
 
         assert anna.wager == 40
         assert conn.errors == []
@@ -308,7 +308,7 @@ class TestHandler:
         anna = state.get_player("Anna")
 
         anna_ws = ws_of(handler._conn, state, "Anna")
-        await handler._handle_submit_wager(anna_ws, {"wager": 100}, state)
+        await handler.handle_submit_wager(anna_ws, {"wager": 100}, state)
 
         assert anna.wager is None
         assert not [m for m in conn.sent if m.get("type") == "wager_accepted"]
@@ -321,11 +321,11 @@ class TestHandler:
         state.start_next_question()
         handler, conn = _handler()
 
-        await handler._handle_submit_wager(
+        await handler.handle_submit_wager(
             ws_of(handler._conn, state, "Anna"), {"wager": 10}, state
         )
         assert state.phase is GamePhase.WAGER_ACTIVE
-        await handler._handle_submit_wager(
+        await handler.handle_submit_wager(
             ws_of(handler._conn, state, "Tom"), {"wager": 20}, state
         )
 
@@ -358,7 +358,7 @@ class TestHandler:
         question = state.start_next_question()
         handler, conn = _handler()
 
-        await handler._open_wager_window(state, question)
+        await handler.open_wager_window(state, question)
         assert state.phase is GamePhase.WAGER_ACTIVE
         await asyncio.sleep(0.3)
 
@@ -378,7 +378,7 @@ class TestHandler:
         state.start_next_question()
         handler, _conn = _handler()
 
-        await handler._handle_admin_skip(ws_of(handler._conn, state, "Anna"), state)
+        await handler.handle_admin_skip(ws_of(handler._conn, state, "Anna"), state)
 
         assert state.phase is GamePhase.QUESTION_ACTIVE
 
@@ -390,8 +390,8 @@ class TestHandler:
         question = state.start_next_question()
         handler, conn = _handler()
 
-        await handler._open_wager_window(state, question)
-        handler._cancel_wager_window()  # don't leave a live deadline in a test
+        await handler.open_wager_window(state, question)
+        handler.cancel_wager_window()  # don't leave a live deadline in a test
 
         windows = [m for m in conn.sent if m.get("type") == "wager_window"]
         assert len(windows) == 2

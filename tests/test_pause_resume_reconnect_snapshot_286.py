@@ -214,8 +214,8 @@ async def test_manual_resume_broadcasts_projected_and_submit_scores(
     assert game.phase == GamePhase.PAUSED
 
     # No-op the tick task so the handler doesn't spin up a real timer loop.
-    h._start_timer_tick = lambda gs: None  # type: ignore[assignment]
-    await h._handle_resume_game(alice_ws, game)
+    h.start_timer_tick = lambda gs: None  # type: ignore[assignment]
+    await h.handle_resume_game(alice_ws, game)
     assert game.phase == GamePhase.QUESTION_ACTIVE
 
     question = game.get_current_question()
@@ -264,9 +264,9 @@ async def test_admin_reconnect_auto_resume_broadcasts_to_players(
     assert game.pause(reason="admin_disconnected") is True
     assert game.phase == GamePhase.PAUSED
 
-    h._start_timer_tick = lambda gs: None  # type: ignore[assignment]
+    h.start_timer_tick = lambda gs: None  # type: ignore[assignment]
     new_admin_ws = _ws()
-    await h._handle_reconnect(
+    await h.handle_reconnect(
         new_admin_ws, {"session_token": token}, game
     )
 
