@@ -54,6 +54,10 @@
     var myTeamId = null;
     var send = null;
     var pickOpen = false;   // did this player say "with someone"?
+    // #1331: did this player say "alone"? That answer collapses the block to
+    // one quiet line instead of removing it, so a team opened later is still
+    // one tap away. Cleared the moment the player is in a team.
+    var aloneChosen = false;
     var lockTimer = null;
 
     function myTeam() {
@@ -79,10 +83,16 @@
         var ask = $('team-ask');
         var pick = $('team-pick');
         var mineEl = $('team-mine');
+        var solo = $('team-solo');
+        var keepAlone = $('team-keep-alone');
 
         // In a team: the list and the question step away entirely. What is
         // left is the one thing that still matters — who is in it.
         if (mine) {
+            aloneChosen = false;
+            section.classList.remove('is-solo');
+            if (solo) solo.classList.add('hidden');
+            if (keepAlone) keepAlone.classList.add('hidden');
             if (ask) ask.classList.add('hidden');
             if (pick) pick.classList.add('hidden');
             if (mineEl) mineEl.classList.remove('hidden');
@@ -103,8 +113,22 @@
         }
 
         if (mineEl) mineEl.classList.add('hidden');
-        if (ask) ask.classList.toggle('hidden', pickOpen);
+        // #1331: "alone" is a quiet line, not a gone block. The line shows
+        // while the picker is closed; the picker then offers the way back.
+        var showSolo = aloneChosen && !pickOpen;
+        section.classList.toggle('is-solo', showSolo);
+        if (ask) ask.classList.toggle('hidden', pickOpen || aloneChosen);
         if (pick) pick.classList.toggle('hidden', !pickOpen);
+        if (solo) solo.classList.toggle('hidden', !showSolo);
+        if (keepAlone) keepAlone.classList.toggle('hidden', !aloneChosen);
+        if (showSolo) {
+            var soloText = $('team-solo-text');
+            if (soloText) {
+                soloText.textContent = t('teams.playingAlone') + (teams.length
+                    ? ' \u00b7 ' + t('teams.openCount', { count: teams.length })
+                    : '');
+            }
+        }
         if (!pickOpen) return;
 
         var list = $('team-list');
@@ -148,11 +172,27 @@
         var aloneBtn = $('team-alone-btn');
         if (aloneBtn) {
             aloneBtn.addEventListener('click', function () {
-                // Answering "alone" is a real answer: the whole team block
-                // disappears rather than sitting there asking again.
+                // Answering "alone" is a real answer: the block stops asking
+                // and collapses to one line (#1331) that reopens the picker.
                 pickOpen = false;
-                var section = $('team-section');
-                if (section) section.classList.add('hidden');
+                aloneChosen = true;
+                renderLobby();
+            });
+        }
+
+        var soloBtn = $('team-solo');
+        if (soloBtn) {
+            soloBtn.addEventListener('click', function () {
+                pickOpen = true;
+                renderLobby();
+            });
+        }
+
+        var keepAloneBtn = $('team-keep-alone');
+        if (keepAloneBtn) {
+            keepAloneBtn.addEventListener('click', function () {
+                pickOpen = false;
+                renderLobby();
             });
         }
 

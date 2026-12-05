@@ -1218,6 +1218,7 @@
     var myTeamId = null;
     var send = null;
     var pickOpen = false;
+    var aloneChosen = false;
     var lockTimer = null;
 
     function myTeam() {
@@ -1239,8 +1240,14 @@
         var ask = $('team-ask');
         var pick = $('team-pick');
         var mineEl = $('team-mine');
+        var solo = $('team-solo');
+        var keepAlone = $('team-keep-alone');
 
         if (mine) {
+            aloneChosen = false;
+            section.classList.remove('is-solo');
+            if (solo) solo.classList.add('hidden');
+            if (keepAlone) keepAlone.classList.add('hidden');
             if (ask) ask.classList.add('hidden');
             if (pick) pick.classList.add('hidden');
             if (mineEl) mineEl.classList.remove('hidden');
@@ -1261,8 +1268,20 @@
         }
 
         if (mineEl) mineEl.classList.add('hidden');
-        if (ask) ask.classList.toggle('hidden', pickOpen);
+        var showSolo = aloneChosen && !pickOpen;
+        section.classList.toggle('is-solo', showSolo);
+        if (ask) ask.classList.toggle('hidden', pickOpen || aloneChosen);
         if (pick) pick.classList.toggle('hidden', !pickOpen);
+        if (solo) solo.classList.toggle('hidden', !showSolo);
+        if (keepAlone) keepAlone.classList.toggle('hidden', !aloneChosen);
+        if (showSolo) {
+            var soloText = $('team-solo-text');
+            if (soloText) {
+                soloText.textContent = t('teams.playingAlone') + (teams.length
+                    ? ' \u00b7 ' + t('teams.openCount', { count: teams.length })
+                    : '');
+            }
+        }
         if (!pickOpen) return;
 
         var list = $('team-list');
@@ -1307,8 +1326,24 @@
         if (aloneBtn) {
             aloneBtn.addEventListener('click', function () {
                 pickOpen = false;
-                var section = $('team-section');
-                if (section) section.classList.add('hidden');
+                aloneChosen = true;
+                renderLobby();
+            });
+        }
+
+        var soloBtn = $('team-solo');
+        if (soloBtn) {
+            soloBtn.addEventListener('click', function () {
+                pickOpen = true;
+                renderLobby();
+            });
+        }
+
+        var keepAloneBtn = $('team-keep-alone');
+        if (keepAloneBtn) {
+            keepAloneBtn.addEventListener('click', function () {
+                pickOpen = false;
+                renderLobby();
             });
         }
 

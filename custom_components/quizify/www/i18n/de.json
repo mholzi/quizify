@@ -92,7 +92,11 @@
     "leaveTeam": "Team verlassen",
     "dissolved": "Team aufgelöst — du spielst für dich.",
     "closedAfterStart": "Teams stehen für dieses Spiel — du spielst allein mit.",
-    "standingAnswer": "{name} hat gesetzt"
+    "standingAnswer": "{name} hat gesetzt",
+    "playingAlone": "Du spielst allein",
+    "joinATeam": "Team beitreten",
+    "openCount": "{count, plural, one{1 Team offen} other{# Teams offen}}",
+    "keepAlone": "Lieber allein weiterspielen"
   },
   "admin": {
     "category": "Kategorie",

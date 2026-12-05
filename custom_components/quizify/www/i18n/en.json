@@ -92,7 +92,11 @@
     "leaveTeam": "Leave team",
     "dissolved": "Team dissolved — you play for yourself.",
     "closedAfterStart": "Teams are set for this game — you play on your own.",
-    "standingAnswer": "{name} set this"
+    "standingAnswer": "{name} set this",
+    "playingAlone": "Playing alone",
+    "joinATeam": "Join a team",
+    "openCount": "{count, plural, one{1 team open} other{# teams open}}",
+    "keepAlone": "Keep playing alone"
   },
   "admin": {
     "category": "Category",
