@@ -105,8 +105,8 @@ def _capability(msg_type: str) -> HostCapability:
 
 def _fake_handler(player, host_connected: bool) -> MagicMock:  # noqa: ANN001
     h = MagicMock()
-    h._player_for_ws = lambda gs, ws: player
-    h._host_connected = lambda gs: host_connected
+    h.player_for_ws = lambda gs, ws: player
+    h.host_connected = lambda gs: host_connected
     return h
 
 

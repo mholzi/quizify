@@ -22,7 +22,7 @@ validation in ``connection.py``. ``_host_connected`` stays on the handler too:
 the host-presence snapshot and broadcast read it as well as the reset rule.
 
 Calls back into the handler go through its method names
-(``handler._player_for_ws``, ``handler._host_connected``, read by
+(``handler.player_for_ws``, ``handler.host_connected``, read by
 ``host_identity``), exactly as ``self.`` did before, so a test that patches
 one of them still sees it used.
 """
@@ -43,7 +43,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import AdminAuthPort
 
 # Same logger name as before the move (#1124): the admin-auth info/warning
 # lines keep landing under ``custom_components.quizify.server.websocket``,
@@ -52,7 +52,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 async def grant_admin(
-    handler: QuizifyWebSocketHandler,
+    handler: AdminAuthPort,
     role: str | None,
     admin_token: str | None,
     request: web.Request,
@@ -69,11 +69,11 @@ async def grant_admin(
         return False
     # Ensure the persisted token is loaded before evaluating rules.
     # async_load_admin_token() is idempotent and cheap after first call.
-    await handler._conn.async_load_admin_token()
-    if admin_token and handler._conn.validate_admin_token(admin_token):
+    await handler.conn.async_load_admin_token()
+    if admin_token and handler.conn.validate_admin_token(admin_token):
         _LOGGER.info("Admin authenticated with valid session token")
         return True
-    if await handler._conn.try_bootstrap_admin():
+    if await handler.conn.try_bootstrap_admin():
         # Bootstrap: no token has ever been issued on this HA instance.
         # try_bootstrap_admin() grants + persists the token atomically
         # under a lock, so exactly one of two racing first-connections
@@ -103,14 +103,14 @@ async def grant_admin(
 
 
 async def handle_admin_connect(
-    handler: QuizifyWebSocketHandler,
+    handler: AdminAuthPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
     """Send full state to admin on connect."""
     # Cancel admin disconnect task if reconnecting
-    if handler._conn.has_pending_admin_disconnect():
-        handler._conn.cancel_admin_disconnect()
+    if handler.conn.has_pending_admin_disconnect():
+        handler.conn.cancel_admin_disconnect()
         _LOGGER.info("Admin reconnected, cancelled disconnect timeout")
 
     # #895c: and the deferred host-disconnect pause, for the same reason.
@@ -122,11 +122,11 @@ async def handle_admin_connect(
     # cancelled the timer: four seconds later every phone in the room was
     # shown the "host disconnected" pause overlay while the host was
     # sitting on the admin page, watching the same game.
-    handler._cancel_admin_pause()
+    handler.cancel_admin_pause()
 
-    admin_token = handler._conn.get_or_create_admin_token()
+    admin_token = handler.conn.get_or_create_admin_token()
 
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
     state["join_url"] = "/quizify/player"
     state["admin_session_token"] = admin_token
@@ -136,7 +136,7 @@ async def handle_admin_connect(
     # fetch racing the token's arrival (#356/#501). ``hass`` is None on the
     # standalone dev server → empty lists → the dropdowns' "configure in HA"
     # fallback, exactly like the HTTP endpoint.
-    hass = getattr(handler._runtime, "hass", None)
+    hass = getattr(handler.runtime, "hass", None)
     entities = snapshot_tts_entities(hass)
     state["tts_entities"] = entities["tts"]
     state["media_players"] = entities["media_players"]
@@ -147,13 +147,13 @@ async def handle_admin_connect(
     # (not three top-level keys) to keep the frame's namespace tidy — the
     # panel reads state.house_entities.{lights,media_players,scenes}.
     state["house_entities"] = snapshot_house_entities(hass)
-    await handler._conn.send(ws, state)
+    await handler.conn.send(ws, state)
     # #1150: a reloaded host page has to find its "not in the scoring" rows.
-    await handler._conn.send(ws, serialize_scoring_status(game_state))
+    await handler.conn.send(ws, serialize_scoring_status(game_state))
 
 
 def is_authorized_admin(
-    handler: QuizifyWebSocketHandler,
+    handler: AdminAuthPort,
     ws: web.WebSocketResponse,
     is_admin: bool,
     game_state: QuizifyGameState,
@@ -169,7 +169,7 @@ def is_authorized_admin(
 
 
 def is_reset_authorized(
-    handler: QuizifyWebSocketHandler,
+    handler: AdminAuthPort,
     ws: web.WebSocketResponse,
     is_admin: bool,
     game_state: QuizifyGameState,

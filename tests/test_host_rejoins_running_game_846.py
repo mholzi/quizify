@@ -90,7 +90,7 @@ def test_the_admin_connect_frame_is_that_snapshot() -> None:
         "\ndef ", 1
     )[0]
 
-    assert "state = handler._snapshot(game_state)" in body
+    assert "state = handler.snapshot(game_state)" in body
     assert 'state["type"] = "game_state"' in body
 
 
