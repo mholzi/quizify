@@ -48,10 +48,11 @@ def test_the_event_fires_only_after_the_record_succeeds() -> None:
 
     The `return` in the except branch is the whole guarantee here.
     """
-    source = (_CC / "game" / "state.py").read_text("utf-8")
-    body = _py_function(source, "    def _record_analytics(self)")
+    # The body moved to the end-game controller (#1344).
+    source = (_CC / "game" / "end_game_controller.py").read_text("utf-8")
+    body = _py_function(source, "    def record_analytics(self)")
 
-    assert 'self._fire_broadcast("analytics_recorded")' in body
+    assert 'g._fire_broadcast("analytics_recorded")' in body
     except_at = body.index("Failed to record analytics")
     fire_at = body.index('_fire_broadcast("analytics_recorded")')
     assert except_at < fire_at, "the fire must sit after the failure path"
