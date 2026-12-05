@@ -117,18 +117,21 @@ def _internal_state_events() -> set[str]:
     Home Assistant — the same reason ``test_frame_surface_coverage_787`` parses
     ``protocol.py`` with ``ast``.
     """
-    tree = ast.parse((_PKG / "game" / "state.py").read_text("utf-8"))
+    # The state's controllers fire events too (#1344): read the whole game/
+    # package, not just state.py.
     events: set[str] = set()
-    for node in ast.walk(tree):
-        if not isinstance(node, ast.Call):
-            continue
-        func = node.func
-        if getattr(func, "attr", None) != "_fire_broadcast":
-            continue
-        if node.args and isinstance(node.args[0], ast.Constant):
-            value = node.args[0].value
-            if isinstance(value, str):
-                events.add(value)
+    for path in sorted((_PKG / "game").glob("*.py")):
+        tree = ast.parse(path.read_text("utf-8"))
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.Call):
+                continue
+            func = node.func
+            if getattr(func, "attr", None) != "_fire_broadcast":
+                continue
+            if node.args and isinstance(node.args[0], ast.Constant):
+                value = node.args[0].value
+                if isinstance(value, str):
+                    events.add(value)
     assert events, "no _fire_broadcast() calls found — this guard reads nothing"
     return events
 

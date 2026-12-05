@@ -30,8 +30,8 @@ from ..const import (
     coerce_auto_advance,
 )
 from .calibration import GroupCalibrator
+from .end_game_controller import EndGameController
 from .estimate_controller import EstimateController
-from .highlights import compute_superlatives
 from .hot_seat_controller import HotSeatController
 from .lightning_controller import LightningController
 from .out_of_scoring import (  # noqa: F401 - TV_LEADERBOARD_ROWS re-exported
@@ -55,9 +55,9 @@ from .questions import (
     QuestionBank,
 )
 from .round_close_controller import RoundCloseController
-from .scoring import calculate_podium
 from .scoring_engine import ScoreComputation, ScoringEngine
 from .team import ANSWER_CHANGE_LOCK_SECONDS, Team, TeamRegistry
+from .team_roster import TeamRosterController
 from .team_settlement import TeamSettlementController
 from .timer import QuestionTimer
 from .types import TIME_LIMITS, Difficulty
@@ -299,6 +299,8 @@ class QuizifyGameState:
         self._powerup_controller = PowerUpController(self)
         self._out_of_scoring = OutOfScoringController(self)
         self._round_close = RoundCloseController(self)
+        self._end_game_controller = EndGameController(self)
+        self._team_roster = TeamRosterController(self)
 
         # Estimate scoring and team settlement (#275/#365/#602), moved out of
         # this class in #1116. Neither keeps state of its own; this class
@@ -462,41 +464,20 @@ class QuizifyGameState:
         return self._team_registry.is_active
 
     def create_team(self, name: str, founder: str) -> dict | None:
-        """Open a team in the lobby. Returns the team's wire shape.
-
-        Lobby only — teams are fixed from the start of the game
-        (Markus, 2026-08-12), so a request arriving mid-round is refused here
-        rather than handled halfway.
-        """
-        if self.phase != GamePhase.LOBBY:
-            return None
-        if self._player_registry.get_player(founder) is None:
-            return None
-        team = self._team_registry.create(name, founder)
-        return team.to_dict()
+        """Open a team in the lobby. Returns the team's wire shape (lobby only)."""
+        return self._team_roster.create_team(name, founder)
 
     def join_team(self, team_id: str, player_name: str) -> dict | None:
         """Move a player into an existing team (lobby only)."""
-        if self.phase != GamePhase.LOBBY:
-            return None
-        if self._player_registry.get_player(player_name) is None:
-            return None
-        team = self._team_registry.join(team_id, player_name)
-        return team.to_dict() if team else None
+        return self._team_roster.join_team(team_id, player_name)
 
     def leave_team(self, player_name: str) -> bool:
         """Leave the current team (lobby only). Empty teams dissolve."""
-        if self.phase != GamePhase.LOBBY:
-            return False
-        if self._team_registry.get_by_member(player_name) is None:
-            return False
-        self._team_registry.leave(player_name)
-        return True
+        return self._team_roster.leave_team(player_name)
 
     def get_team_of(self, player_name: str) -> dict | None:
         """The team dict this player is in, or None. Test seam for team-flow tests."""
-        team = self._team_registry.get_by_member(player_name)
-        return team.to_dict() if team else None
+        return self._team_roster.get_team_of(player_name)
 
     # ------------------------------------------------------------------
     # Player registry delegation
@@ -1587,200 +1568,20 @@ class QuizifyGameState:
         return getattr(self, "_pause_reason", None)
 
     def end_game(self) -> dict[str, Any]:
-        """End the game and transition to FINALE.
-
-        Idempotent: re-entry while already in FINALE returns the cached
-        finale payload without recomputing the podium/superlatives, firing
-        a second ``game_ended`` broadcast, or recording analytics again.
-        Two WS code paths (end-of-last-round + explicit end-game) could
-        otherwise reach this and double-broadcast the finale + record the
-        game twice in analytics. (#255.)
-        """
-        if self.phase == GamePhase.FINALE and self._finale_data is not None:
-            return self._finale_data
-
-        # #1150: a tap on the last reveal has no later reveal to wait for, and
-        # the podium below is frozen for good. The podium itself is the news,
-        # so no banner goes with it.
-        self._apply_out_of_scoring(announce=False)
-
-        self.phase = GamePhase.FINALE
-        self._current_question = None
-        self.clear_auto_advance()
-
-        # Cache podium and superlatives once so the state snapshot can reuse
-        # them. In team mode the participants are the teams (#365) — the podium
-        # and the awards are computed by the same code, one rung up.
-        self._collect_team_powerup_stats()
-        participants = self.get_ranked_participants()
-        self._finale_podium = calculate_podium(participants)
-        self._finale_superlatives = compute_superlatives(participants)
-
-        podium = self._finale_podium
-
-        finale_data = {
-            "phase": GamePhase.FINALE.value,
-            # Domain objects (#747). ``end_game``'s return never reaches a
-            # client — it is the idempotency cache — so it holds the standings
-            # rather than a second, drift-prone copy of the wire format.
-            "leaderboard": self.get_standings(),
-            "podium": [
-                {"name": p.name, "score": p.score, "rank": i + 1}
-                for i, p in enumerate(podium)
-            ],
-            "total_rounds": self.round,
-        }
-        self._finale_data = finale_data
-
-        # Record to analytics
-        self._record_analytics()
-
-        # Save question history so next game prioritises least-recently-shown.
-        # The write is offloaded to an executor thread so end_game never
-        # blocks the event loop on disk I/O (issue #222).
-        self._flush_history()
-
-        # Persist any per-question stats accumulated this game.
-        if self._question_stats is not None:
-            # Bind to a local so the narrowed (non-None) type survives into the
-            # nested coroutine closure (mypy can't assume the attribute stays
-            # non-None across the await).
-            question_stats = self._question_stats
-
-            async def _save_qs() -> None:
-                try:
-                    await question_stats.save_if_dirty()
-                except Exception:  # noqa: BLE001
-                    _LOGGER.exception("Failed to save question stats")
-
-            if self._runtime is not None:
-                self._runtime.create_task(_save_qs())
-            else:
-                asyncio.ensure_future(_save_qs())
-
-        _LOGGER.info("Game ended after %d rounds", self.round)
-        self._fire_broadcast("game_ended")
-
-        return finale_data
+        """End the game and transition to FINALE (idempotent, #255)."""
+        return self._end_game_controller.end_game()
 
     async def async_load_history(self) -> None:
-        """Load persisted question history off the event loop (#222).
-
-        Called once from ``async_setup_entry`` after construction. The
-        blocking ``read_text`` of ``question_history.json`` runs in an
-        executor thread. A no-op when no runtime is wired.
-        """
-        if self._runtime is None:
-            return
-        history_path = self._runtime.data_dir / "question_history.json"
-        await self._question_bank.load_history_async(history_path, self._runtime)
+        """Load persisted question history off the event loop (#222)."""
+        await self._end_game_controller.async_load_history()
 
     def _flush_history(self, *, end_of_game: bool = True) -> None:
-        """Persist question history without blocking the event loop (#222).
-
-        ``end_of_game=False`` is the mid-game write after a detour (Lightning
-        recap, Hot Seat reveal): it persists the history but keeps the
-        per-game shown set, which later detours use to avoid repeating a
-        question from this game (#1019). Only ``end_game`` clears it.
-
-        When a runtime is available (HA or standalone), the blocking
-        ``write_text`` of ``question_history.json`` is offloaded to an
-        executor thread via a fire-and-forget task — mirroring how the
-        per-question stats are saved in ``end_game``. Without a runtime
-        (bare unit tests) it falls back to the synchronous flush so the
-        behaviour and the on-disk result are unchanged.
-        """
-        bank = self._question_bank
-        runtime = self._runtime
-
-        # No runtime, or no running event loop (bare synchronous unit tests):
-        # fall back to the synchronous write. The on-disk result is identical;
-        # there is no loop to block in that path.
-        if end_of_game:
-            bank.reset_shown_this_game()
-
-        if runtime is None:
-            bank.save_history()
-            return
-        try:
-            asyncio.get_running_loop()
-        except RuntimeError:
-            bank.save_history()
-            return
-
-        async def _do_flush() -> None:
-            try:
-                await bank.save_history_async(runtime)
-            except Exception:  # noqa: BLE001
-                _LOGGER.exception("Failed to save question history")
-
-        runtime.create_task(_do_flush())
+        """Persist question history without blocking the event loop (#222)."""
+        self._end_game_controller.flush_history(end_of_game=end_of_game)
 
     def _record_analytics(self) -> None:
         """Record game to analytics service if available."""
-        if not self._stats_service or not self.game_id:
-            return
-
-        # Bind the narrowed (non-None) values to locals so they survive into
-        # the nested coroutine closure below (mypy re-widens self.* across the
-        # await boundary).
-        stats_service = self._stats_service
-        game_id = self.game_id
-
-        duration = int(time.time() - (self._game_start_time or time.time()))
-        # Participants, not players (#923). What gets written here is the
-        # record of who played and who won: the all-time standings, the
-        # evening tally (#612) and the end-screen head-to-head (#613) are all
-        # built from it, and the season standing pushed to each phone (#624)
-        # comes back out of it. In team mode the entrant is the team, so a
-        # per-person map wrote a shadow score into the season table and put
-        # "Tonight: Bert 2 wins" under a podium that says team Sofa won.
-        # ``get_ranked_participants`` is the same list the podium is drawn
-        # from; in solo mode it is exactly ``get_players()``.
-        participants = self.get_ranked_participants()
-        players = {p.name: p.score for p in participants}
-        # Per-participant details feed the all-time rollup (best streak,
-        # milestone hits). Keep this map narrow so the analytics module never
-        # sees the full domain object — easier to evolve independently.
-        player_details = {
-            p.name: {
-                "best_streak": p.max_streak,
-                "streak_milestones_hit": p.streak_milestones_hit,
-            }
-            for p in participants
-        }
-
-        async def _do_record() -> None:
-            try:
-                await stats_service.record_game(
-                    game_id=game_id,
-                    category=self.category,
-                    difficulty=self.difficulty,
-                    num_rounds=self.round,
-                    players=players,
-                    duration_seconds=duration,
-                    started_at=(
-                        int(self._game_start_time) if self._game_start_time else None
-                    ),
-                    player_details=player_details,
-                )
-            except Exception:  # noqa: BLE001
-                _LOGGER.exception("Failed to record analytics")
-                return
-            # #624: only NOW does the all-time table include the game that just
-            # finished. The finale is broadcast long before this — deliberately,
-            # so a slow disk never delays the end screen — so a standing sent
-            # with the finale would be the one from BEFORE this game and would
-            # contradict the podium the player is looking at.
-            #
-            # Hence a second, later event. A player who has already closed the
-            # tab simply never receives it, which is the correct outcome.
-            self._fire_broadcast("analytics_recorded")
-
-        if self._runtime is not None:
-            self._runtime.create_task(_do_record())
-        else:
-            asyncio.ensure_future(_do_record())
+        self._end_game_controller.record_analytics()
 
     def reset_to_lobby(self) -> None:
         """Reset the game back to lobby state for a new game."""
