@@ -2285,6 +2285,53 @@ a[href]:not(.btn):active {
     cursor: pointer;
 }
 
+.qz-team.is-solo {
+    padding: var(--space-xs) var(--space-md);
+}
+
+.qz-team-solo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    width: 100%;
+    min-height: 44px;
+    padding: 0;
+    background: none;
+    border: 0;
+    font-family: var(--font-system);
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.qz-team-soloText {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.qz-team-soloLink {
+    flex: 0 0 auto;
+    font-weight: var(--font-weight-semibold);
+    color: var(--coral-ink);
+}
+
+.qz-team-keepAlone {
+    display: block;
+    margin: var(--space-sm) auto 0;
+    min-height: 44px;
+    padding: var(--space-xs) var(--space-sm);
+    background: none;
+    border: 0;
+    font-family: var(--font-system);
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+    text-decoration: underline;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
 .qz-team-note {
     margin: var(--space-sm) 0 0;
     font-size: var(--fs-2);

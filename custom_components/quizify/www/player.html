@@ -199,6 +199,14 @@
                     </div>
                 </div>
 
+                <!-- #1331: what "Alone" collapses to. One line, tap = open the
+                     picker below. Text and count are painted by player-team.js. -->
+                <button type="button" class="qz-team-solo hidden" id="team-solo">
+                    <span aria-hidden="true">🙋</span>
+                    <span class="qz-team-soloText" id="team-solo-text" data-i18n="teams.playingAlone">Playing alone</span>
+                    <span class="qz-team-soloLink" data-i18n="teams.joinATeam">Join a team</span>
+                </button>
+
                 <div class="qz-team-pick hidden" id="team-pick">
                     <p class="qz-team-pickTitle" data-i18n="teams.existingTeams">Open teams</p>
                     <div class="qz-team-list" id="team-list" aria-live="polite"></div>
@@ -216,6 +224,7 @@
                         <button type="button" id="team-name-cancel" class="btn btn-secondary qz-team-nameBtn" data-i18n="teams.cancel">Cancel</button>
                     </div>
                     <p class="qz-team-nameHint hidden" id="team-name-hint" data-i18n="teams.nameHint">The name is optional — leave it and we'll suggest one.</p>
+                    <button type="button" class="qz-team-keepAlone hidden" id="team-keep-alone" data-i18n="teams.keepAlone">Keep playing alone</button>
                 </div>
 
                 <div class="qz-team-mine hidden" id="team-mine">

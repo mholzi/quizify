@@ -71,7 +71,7 @@ function makeEl(id) {
 // and every answer tap would be swallowed before it reached the server.
 const HIDDEN_AT_REST = [
   'team-pick', 'team-mine', 'team-note', 'team-name-row', 'team-name-hint',
-  'team-empty', 'team-chip', 'frozen-overlay', 'submitted-confirmation',
+  'team-empty', 'team-chip', 'team-solo', 'team-keep-alone', 'frozen-overlay', 'submitted-confirmation',
   'estimate-submitted-confirmation',
 ];
 
@@ -143,6 +143,51 @@ try {
   if (scenario === 'alone') {
     get('team-alone-btn').click();
     out.sectionHidden = get('team-section').classList.contains('hidden');
+    out.pickHidden = get('team-pick').classList.contains('hidden');
+  }
+
+  if (scenario === 'alone-line') {
+    const snap = (k) => {
+      out[k] = {
+        sectionHidden: get('team-section').classList.contains('hidden'),
+        solo: get('team-solo').classList.contains('hidden') ? null : get('team-solo-text').textContent,
+        askHidden: get('team-ask').classList.contains('hidden'),
+        pickHidden: get('team-pick').classList.contains('hidden'),
+        keepHidden: get('team-keep-alone').classList.contains('hidden'),
+        isSolo: get('team-section').classList.contains('is-solo'),
+      };
+    };
+    get('team-alone-btn').click();
+    snap('afterAlone');
+    // Ben opens a team: the line counts it live.
+    team.handleTeamsUpdate({ teams: [{ team_id: 't1', name: 'Sofa', color: 'coral', members: ['Ben'] }] });
+    snap('oneOpen');
+    team.handleTeamsUpdate({ teams: [
+      { team_id: 't1', name: 'Sofa', color: 'coral', members: ['Ben'] },
+      { team_id: 't2', name: 'Balkon', color: 'sky', members: ['Lea'] },
+    ] });
+    snap('twoOpen');
+    get('team-solo').click();
+    snap('reopened');
+    out.listHtml = get('team-list').innerHTML;
+    get('team-keep-alone').click();
+    snap('kept');
+    // Reopen and actually join: the line and the link are gone for good.
+    get('team-solo').click();
+    team.handleTeamJoined({ team: { team_id: 't1', name: 'Sofa', color: 'coral', members: ['Ben', 'Anna'] } });
+    snap('joined');
+    // Leaving puts her in the picker, with no "keep alone" link: she never
+    // chose alone this time round.
+    team.handleTeamLeft();
+    snap('left');
+  }
+
+  if (scenario === 'never-alone') {
+    team.handleTeamsUpdate({ teams: [{ team_id: 't1', name: 'Sofa', color: 'coral', members: ['Ben'] }] });
+    out.askHidden = get('team-ask').classList.contains('hidden');
+    out.soloHidden = get('team-solo').classList.contains('hidden');
+    get('team-together-btn').click();
+    out.keepHidden = get('team-keep-alone').classList.contains('hidden');
     out.pickHidden = get('team-pick').classList.contains('hidden');
   }
 
@@ -340,9 +385,68 @@ def test_answering_alone_ends_the_question(tmp_path: Path) -> None:
     """A block that keeps asking is worse than never asking."""
     out = _run(tmp_path, "alone")
 
-    assert out["sectionHidden"] is True, "the team block must go away entirely"
+    assert out["sectionHidden"] is False, "#1331: the block collapses, it does not vanish"
     assert out["pickHidden"] is True, "and it must not have opened the list"
     assert out["sent"] == [], "saying 'alone' is not a server action"
+
+
+def test_alone_collapses_to_a_line_that_reopens_the_picker_1331(tmp_path: Path) -> None:
+    out = _run(tmp_path, "alone-line")
+
+    after = out["afterAlone"]
+    assert after["solo"] == "teams.playingAlone", "no open team: just the quiet line"
+    assert after["askHidden"] is True and after["pickHidden"] is True
+    assert after["isSolo"] is True
+
+    # The count follows teams_update live (en plural lives in the i18n bundle;
+    # the harness shows the key and params are asserted below).
+    assert out["oneOpen"]["solo"].startswith("teams.playingAlone \u00b7 "), out["oneOpen"]
+    assert out["twoOpen"]["solo"].startswith("teams.playingAlone \u00b7 "), out["twoOpen"]
+
+    reopened = out["reopened"]
+    assert reopened["solo"] is None, "the line steps aside for the picker"
+    assert reopened["pickHidden"] is False
+    assert reopened["keepHidden"] is False, "the picker offers the way back"
+    assert "Sofa" in out["listHtml"] and "Balkon" in out["listHtml"]
+
+    kept = out["kept"]
+    assert kept["pickHidden"] is True and kept["solo"] is not None, "keep alone -> line again"
+
+    joined = out["joined"]
+    assert joined["solo"] is None and joined["keepHidden"] is True
+    assert joined["isSolo"] is False and joined["sectionHidden"] is False
+
+    left = out["left"]
+    assert left["pickHidden"] is False and left["keepHidden"] is True
+    assert left["solo"] is None
+
+
+def test_without_alone_the_flow_is_unchanged_1331(tmp_path: Path) -> None:
+    out = _run(tmp_path, "never-alone")
+
+    assert out["askHidden"] is False, "the question still shows until answered"
+    assert out["soloHidden"] is True
+    assert out["pickHidden"] is False
+    assert out["keepHidden"] is True, "no way back to a choice never made"
+
+
+def test_alone_line_markup_i18n_and_css_1331() -> None:
+    html = (REPO / "custom_components/quizify/www/player.html").read_text(encoding="utf-8")
+    section = html[html.index('id="team-section"') : html.index("</section>", html.index('id="team-section"'))]
+    assert 'id="team-solo"' in section and 'id="team-keep-alone"' in section
+    css = (REPO / "custom_components/quizify/www/css/src/04-lobby.css").read_text(encoding="utf-8")
+    for sel in (".qz-team-solo", ".qz-team-keepAlone", ".qz-team.is-solo"):
+        assert sel in css, sel
+    for lang in ("en", "de", "es", "fr"):
+        bundle = json.loads(
+            (REPO / f"custom_components/quizify/www/i18n/{lang}.json").read_text(encoding="utf-8")
+        )["teams"]
+        for key in ("playingAlone", "joinATeam", "openCount", "keepAlone"):
+            assert bundle.get(key), f"{lang}: teams.{key}"
+        assert "plural" in bundle["openCount"] and "{count" in bundle["openCount"]
+    # Teams close at game start: the line lives inside the lobby's team
+    # section, so it leaves with the lobby, like the team block does.
+    assert "team-solo" in BUNDLE_JS.read_text(encoding="utf-8")
 
 
 def test_only_saying_with_someone_reveals_the_list(tmp_path: Path) -> None:
