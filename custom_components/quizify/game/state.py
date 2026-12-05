@@ -1727,8 +1727,16 @@ class QuizifyGameState:
 
     def resume(self) -> bool:
         """Resume a paused game. Returns True if resume happened."""
+        paused_at = self._phase_controller.paused_at
         if not self._phase_controller.resume():
             return False
+        if paused_at is not None:
+            # The round clock just moved forward by the pause length; the
+            # teams' standing answer stamps must follow so the speed bonus
+            # reads real elapsed time (#1336).
+            delta = time.monotonic() - paused_at
+            for team in self._team_registry.all_teams():
+                team.shift_response_times(delta)
         self._notify_state_callbacks()
         return True
 

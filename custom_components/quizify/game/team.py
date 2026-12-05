@@ -213,6 +213,19 @@ class Team:
         self.answered_at = now
         return True
 
+    def shift_response_times(self, delta: float) -> None:
+        """Move the standing answer/guess timestamps forward by ``delta`` (#1336).
+
+        A pause moves the round clock forward by its length; the stamps have
+        to follow, or the speed bonus (``answered_at - round_start_time``)
+        clamps to zero for a team that answered before the pause. It also
+        keeps the change lock frozen across the pause.
+        """
+        if self.answered_at is not None:
+            self.answered_at += delta
+        if self.guessed_at is not None:
+            self.guessed_at += delta
+
     def reset_round(self) -> None:
         """Clear the per-round answer state before the next question."""
         self.current_answer = None
