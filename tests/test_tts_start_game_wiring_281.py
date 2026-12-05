@@ -76,6 +76,9 @@ def handler(game, hass, monkeypatch):
     runtime = _FakeRuntime(game._runtime.data_dir)  # type: ignore[attr-defined]
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
+    # Token store loaded and empty: a fresh install, where the first admin
+    # claim is token-free (#1339).
+    h._conn._admin_token_loaded = True
     h._conn.broadcast = AsyncMock()
     h._conn.send_error = AsyncMock()
     h._conn.broadcast_to_admins_and_dashboards = AsyncMock()
