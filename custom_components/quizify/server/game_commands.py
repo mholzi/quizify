@@ -75,13 +75,11 @@ def _fill_missing_start_fields(
         fallback["category"] = categories
     if "language" not in fallback and game_state.language:
         fallback["language"] = game_state.language
-    if (
-        "difficulty" not in fallback
-        and game_state.difficulty
-        and game_state.difficulty != DIFFICULTY_DEFAULT
-    ):
+    if game_state.difficulty and game_state.difficulty != DIFFICULTY_DEFAULT:
         # A lobby still on the constructor default says nothing; "medium"
-        # would also narrow the factory mixed pool to medium questions.
+        # would also narrow the factory mixed pool to medium questions. A pick
+        # the host made in this lobby beats the last game's (#1365), the same
+        # rule ``lobby_difficulty`` shows on the phone's badge.
         fallback["difficulty"] = game_state.difficulty
     return {**fallback, **data}
 

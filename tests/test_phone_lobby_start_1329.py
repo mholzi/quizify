@@ -131,3 +131,40 @@ async def test_fresh_lobby_empty_payload_is_the_factory_game(tmp_path) -> None: 
     assert gs.total_rounds == 10
     assert gs.last_settings["difficulty"] is None
     handler._cancel_round_tasks()
+
+
+async def test_lobby_label_matches_the_start_that_follows_1365(tmp_path) -> None:  # noqa: ANN001
+    """The lobby snapshot shows what a bare start will run, not the stale pick.
+
+    After an Easy game the host page reconnects and pushes its default
+    (Medium); the phone lobby label read Medium while the start replayed Easy.
+    """
+    from custom_components.quizify.server.serializers import serialize_state_snapshot
+
+    gs = _game(tmp_path)
+    gs.start_game(num_rounds=5, language="en", difficulty="easy")
+    gs.reset_to_lobby()
+    handler = _handler(gs, tmp_path)
+    await handler._handle_set_difficulty(_ws(), {"difficulty": "medium"}, gs)
+
+    assert gs.phase == GamePhase.LOBBY
+    assert serialize_state_snapshot(gs)["difficulty"] == "easy"
+
+    await handler._handle_start_game(_ws(), {}, gs)
+    assert gs.difficulty == "easy"
+    handler._cancel_round_tasks()
+
+
+async def test_lobby_label_follows_a_pick_made_in_this_lobby_1365(tmp_path) -> None:  # noqa: ANN001
+    from custom_components.quizify.server.serializers import serialize_state_snapshot
+
+    gs = _game(tmp_path)
+    gs.start_game(num_rounds=5, language="en", difficulty="easy")
+    gs.reset_to_lobby()
+    handler = _handler(gs, tmp_path)
+    await handler._handle_set_difficulty(_ws(), {"difficulty": "hard"}, gs)
+
+    assert serialize_state_snapshot(gs)["difficulty"] == "hard"
+    await handler._handle_start_game(_ws(), {}, gs)
+    assert gs.difficulty == "hard"
+    handler._cancel_round_tasks()
