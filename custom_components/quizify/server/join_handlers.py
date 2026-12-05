@@ -234,7 +234,7 @@ async def handle_join(
         # skipped inside the announcer so the room doesn't hear the host
         # announce themselves. Pre-game lobby joins narrate because the
         # admin pushes the TTS config on connect via ``configure_tts``.
-        handler._player_joined(
+        handler.house_beats.player_joined(
             name, bool(player_obj.is_admin) if player_obj else False
         )
     else:

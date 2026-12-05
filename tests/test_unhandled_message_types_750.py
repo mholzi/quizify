@@ -276,7 +276,7 @@ class TestStreakMilestoneRemoved:
 
             # #1185: held until the reveal — nothing reaches the room yet.
             emitter.notify_streak_milestone.assert_not_called()
-            handler.reveal(gs)
+            handler.house_beats.reveal(gs)
             emitter.notify_streak_milestone.assert_called_once_with("Ann", 5, 50)
             assert announcer.announce_reveal.call_args.args[2] == [("Ann", 5)]
 

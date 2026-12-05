@@ -219,7 +219,7 @@ async def test_the_reveal_carries_the_streak(room) -> None:
     try:
         await _answer(room)
         room.game.phase = GamePhase.ANSWER_REVEAL
-        room.handler.reveal(room.game)
+        room.handler.house_beats.reveal(room.game)
         await room.hass.settle()
 
         speech = room.hass.of("tts.speak")
@@ -244,8 +244,8 @@ async def test_the_reveal_carries_the_streak(room) -> None:
 async def test_a_milestone_is_said_once(room) -> None:
     try:
         await _answer(room)
-        room.handler.reveal(room.game)
-        room.handler.reveal(room.game)
+        room.handler.house_beats.reveal(room.game)
+        room.handler.house_beats.reveal(room.game)
         await room.hass.settle()
         assert len(room.hass.of("quizify_streak_milestone")) == 1
         spoken = " ".join(s.data["message"] for s in room.hass.of("tts.speak"))
@@ -261,10 +261,10 @@ async def test_a_stale_milestone_never_reaches_a_later_reveal(room) -> None:
     about a different question."""
     try:
         await _answer(room)
-        room.handler.question_shown(_question(), 4, 10, ["A", "B"])
+        room.handler.house_beats.question_shown(_question(), 4, 10, ["A", "B"])
         room.game.round = 4
         room.hass.clear()
-        room.handler.reveal(room.game)
+        room.handler.house_beats.reveal(room.game)
         await room.hass.settle()
         assert room.hass.of("quizify_streak_milestone") == []
         assert all("in Folge" not in s.data["message"] for s in room.hass.of("tts.speak"))

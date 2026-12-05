@@ -122,7 +122,7 @@ def start_lightning_loop(
     handler._cancel_lightning_loop()
     driver = LightningDriver(
         handler._lightning_out,
-        milestones=handler,
+        milestones=handler.house_beats,
         splash_grace=handler.LIGHTNING_SPLASH_GRACE,
         splash_hold=handler.AUTO_LIGHTNING_SPLASH_HOLD,
     )
@@ -185,7 +185,7 @@ def start_hot_seat_loop(
     handler._cancel_hot_seat_loop()
     driver = HotSeatDriver(
         handler._hot_seat_out,
-        milestones=handler,
+        milestones=handler.house_beats,
         reveal_hold=handler.HOT_SEAT_REVEAL_HOLD,
     )
     handler._hot_seat_task = asyncio.ensure_future(driver.run(game_state))
@@ -337,7 +337,7 @@ def start_wager_window(
     driver = WagerWindowDriver(
         handler._wager_out,
         duration=WAGER_WINDOW_DURATION,
-        milestones=handler,
+        milestones=handler.house_beats,
     )
     handler._wager_window_task = asyncio.create_task(driver.run(game_state))
 
@@ -450,7 +450,7 @@ async def emit_question(
     # ONE question milestone from the dispatch point (#789): narration
     # (#281, with the canonical shuffled order so spoken letters match the
     # TV grid) plus the HA bus event (#366) fan out inside question_shown.
-    handler.question_shown(
+    handler.house_beats.question_shown(
         question, game_state.round, game_state.total_rounds, shuffled_texts
     )
 
@@ -496,7 +496,7 @@ def start_timer_tick(
     # driver so the module-level name stays the single knob a test (or a
     # future runtime setting) can turn.
     driver = NormalRoundDriver(
-        handler._round_out, milestones=handler, tick_interval=TICK_INTERVAL
+        handler._round_out, milestones=handler.house_beats, tick_interval=TICK_INTERVAL
     )
     handler._timer_tick_task = asyncio.ensure_future(driver.run(game_state))
     handler._timer_tick_task.add_done_callback(handler._log_task_exception)

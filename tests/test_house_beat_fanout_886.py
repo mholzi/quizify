@@ -37,7 +37,7 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
 )
 
-_WS_LOGGER = "custom_components.quizify.server.websocket"
+_WS_LOGGER = "custom_components.quizify.house_beats"
 
 
 class _FakeRuntime:
@@ -133,11 +133,11 @@ _FANOUT: list[tuple[str, tuple, list[tuple[str, tuple]], list[tuple[str, tuple]]
     ),
     # Held until the reveal (#1185): a milestone reaches nobody on the tap.
     # tests/test_streak_at_reveal_1185.py follows it to the reveal.
-    ("_streak_milestone", ("Anna", 5, 40), [], []),
+    ("streak_milestone", ("Anna", 5, 40), [], []),
     # Narration only — there is no quizify_player_joined event.
-    ("_player_joined", ("Anna", False), [("announce_join", ("Anna", False))], []),
+    ("player_joined", ("Anna", False), [("announce_join", ("Anna", False))], []),
     # Bus only — the finale has no spoken line of its own.
-    ("_game_ended", (_GAME_STATE,), [], [("notify_game_ended", (_GAME_STATE,))]),
+    ("game_ended", (_GAME_STATE,), [], [("notify_game_ended", (_GAME_STATE,))]),
 ]
 
 _IDS = [beat for beat, _args, _tts, _bus in _FANOUT]
@@ -159,7 +159,7 @@ def test_each_beat_reaches_exactly_its_consumers(
     handler.set_tts_announcer(announcer)
     handler.set_event_emitter(emitter)
 
-    getattr(handler, beat)(*args)
+    getattr(handler.house_beats, beat)(*args)
 
     assert announcer.calls == tts
     assert emitter.calls == bus
@@ -174,7 +174,7 @@ def test_every_beat_is_a_silent_no_op_with_nothing_wired(
     ``None`` is a normal state for both consumers, so a beat must not raise and
     must not need an Optional threaded through the dispatch point that fires it.
     """
-    getattr(handler, beat)(*args)
+    getattr(handler.house_beats, beat)(*args)
 
 
 @pytest.mark.parametrize(("beat", "args", "tts", "bus"), _FANOUT, ids=_IDS)
@@ -205,7 +205,7 @@ def test_one_broken_consumer_does_not_cost_the_other_its_beat(
     handler.set_event_emitter(emitter)
 
     with caplog.at_level(logging.ERROR, logger=_WS_LOGGER):
-        getattr(handler, beat)(*args)
+        getattr(handler.house_beats, beat)(*args)
 
     assert emitter.calls == bus
     if tts:

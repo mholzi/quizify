@@ -1,0 +1,169 @@
+[
+ {
+  "data": {
+   "question_type": "multiple_choice",
+   "round": 3,
+   "total_rounds": 10
+  },
+  "kind": "event",
+  "name": "quizify_question_shown"
+ },
+ {
+  "data": {
+   "seconds_remaining": 4.5
+  },
+  "kind": "event",
+  "name": "quizify_time_running_out"
+ },
+ {
+  "data": {
+   "entity_id": "tts.cloud",
+   "media_player_entity_id": "media_player.wohnzimmer",
+   "message": "Frage 3 von 10: Welcher Fisch wechselt zwischen Salz- und S\u00fc\u00dfwasser? Die Antwortm\u00f6glichkeiten sind: A, A. B, B."
+  },
+  "kind": "service",
+  "name": "tts.speak"
+ },
+ {
+  "data": {
+   "brightness_pct": 45,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "transition": 0.15
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "correct_count": 1,
+   "correct_option_index": 0,
+   "correct_option_text": "Europ\u00e4ischer Aal",
+   "round": 3,
+   "total_players": 1
+  },
+  "kind": "event",
+  "name": "quizify_answer_revealed"
+ },
+ {
+  "data": {
+   "bonus": 25,
+   "player_name": "Lena",
+   "streak": 3
+  },
+  "kind": "event",
+  "name": "quizify_streak_milestone"
+ },
+ {
+  "data": {
+   "bonus": 50,
+   "player_name": "Bob",
+   "streak": 5
+  },
+  "kind": "event",
+  "name": "quizify_streak_milestone"
+ },
+ {
+  "data": {
+   "entity_id": "tts.cloud",
+   "media_player_entity_id": "media_player.wohnzimmer",
+   "message": "Die richtige Antwort ist Europ\u00e4ischer Aal. Lena hatte recht. Lena hat jetzt 3 in Folge. Bob hat jetzt 5 in Folge."
+  },
+  "kind": "service",
+  "name": "tts.speak"
+ },
+ {
+  "data": {
+   "entity_id": "media_player.wohnzimmer",
+   "media_content_id": "http://x/correct.mp3",
+   "media_content_type": "music"
+  },
+  "kind": "service",
+  "name": "media_player.play_media"
+ },
+ {
+  "data": {
+   "brightness_pct": 85,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    120,
+    200,
+    140
+   ],
+   "transition": 0.3
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "bid_pct": 50,
+   "bidder_count": 1,
+   "entrant_name": "Anna",
+   "player_name": "Anna",
+   "stake": 10
+  },
+  "kind": "event",
+  "name": "quizify_hot_seat_started"
+ },
+ {
+  "data": {
+   "round": 3,
+   "seconds": 20.0,
+   "total_rounds": 10
+  },
+  "kind": "event",
+  "name": "quizify_wager_open"
+ },
+ {
+  "data": {
+   "player_count": 0,
+   "question_count": 5,
+   "seconds_per_question": 15
+  },
+  "kind": "event",
+  "name": "quizify_lightning_started"
+ },
+ {
+  "data": {
+   "leaderboard": []
+  },
+  "kind": "event",
+  "name": "quizify_game_ended"
+ },
+ {
+  "data": {
+   "brightness_pct": 92,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    255,
+    150,
+    120
+   ],
+   "transition": 0.15
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ },
+ {
+  "data": {
+   "brightness_pct": 92,
+   "entity_id": [
+    "light.wohnzimmer"
+   ],
+   "rgb_color": [
+    255,
+    150,
+    120
+   ],
+   "transition": 0.15
+  },
+  "kind": "service",
+  "name": "light.turn_on"
+ }
+]

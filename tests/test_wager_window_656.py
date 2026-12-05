@@ -116,6 +116,7 @@ class _Conn(FakeConnection):
 
 
 def _handler():
+    from custom_components.quizify.house_beats import HouseBeats  # noqa: PLC0415
     from custom_components.quizify.server.websocket import (  # noqa: PLC0415
         QuizifyWebSocketHandler,
     )
@@ -128,8 +129,7 @@ def _handler():
     handler._timer_tick_task = None
     # Optional collaborators the question fan-out consults; None = not wired,
     # which is what a standalone dev server looks like.
-    handler._tts_announcer = None
-    handler._event_emitter = None
+    handler.house_beats = HouseBeats()
     return handler, conn
 
 
