@@ -15,8 +15,8 @@ SERVER = Path(__file__).resolve().parent.parent / "custom_components/quizify/ser
 
 # ``handler._x`` private accesses in the extracted modules, and modules whose
 # functions still take the whole handler. Only ever lower these.
-MAX_PRIVATE_ACCESSES = 124  # was 417, 370, 305 before steps 1-3
-MAX_WHOLE_HANDLER_MODULES = 2  # was 13, 7, 4 before steps 1-3
+MAX_PRIVATE_ACCESSES = 5  # was 417, 370, 305, 124 before steps 1-4 (docstrings)
+MAX_WHOLE_HANDLER_MODULES = 0  # was 13, 7, 4, 2 before steps 1-4
 
 _PRIVATE = re.compile(r"\bhandler\._\w+")
 _WHOLE = re.compile(r"(?<![\w])handler:\s*QuizifyWebSocketHandler")

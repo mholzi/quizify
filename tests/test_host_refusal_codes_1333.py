@@ -33,13 +33,13 @@ _HOST_CODES = (
 
 def _handler() -> MagicMock:
     handler = MagicMock()
-    handler._conn.send_error = AsyncMock()
+    handler.conn.send_error = AsyncMock()
     return handler
 
 
 def _sent_code(handler: MagicMock) -> str:
-    handler._conn.send_error.assert_awaited_once()
-    return handler._conn.send_error.await_args.args[1]
+    handler.conn.send_error.assert_awaited_once()
+    return handler.conn.send_error.await_args.args[1]
 
 
 def _game(*names: str) -> QuizifyGameState:
@@ -93,7 +93,7 @@ def test_scoring_locked() -> None:
 
 def test_cannot_advance_maps_to_host_code() -> None:
     h = _handler()
-    h._advance_round = AsyncMock(return_value=const.ERR_INVALID_ACTION)
+    h.advance_round = AsyncMock(return_value=const.ERR_INVALID_ACTION)
     asyncio.run(game_commands.handle_next_question(h, MagicMock(), MagicMock()))
     assert _sent_code(h) == const.ERR_HOST_CANNOT_ADVANCE
 

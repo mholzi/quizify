@@ -114,6 +114,14 @@ class PortForwardingMixin:
     start_lightning_loop = _fwd("_start_lightning_loop")
     start_timer_tick = _fwd("_start_timer_tick")
     start_wager_window = _fwd("_start_wager_window")
+    # JoinService / GameCommandPort (step 4).
+    resolve_admin_claim = _fwd("_resolve_admin_claim")
+    mark_roster_dirty = _fwd("_mark_roster_dirty")
+    cancel_round_tasks = _fwd("_cancel_round_tasks")
+    after_start_game = _fwd("_after_start_game")
+    start_next_question = _fwd("_start_next_question")
+    handle_next_question = _fwd("_handle_next_question")
+    handle_reset_game = _fwd("_handle_reset_game")
 
     # The task/flush state lives in ``RoundTasks`` (``server/round_tasks.py``).
     # Created lazily so a handler assembled with ``__new__`` in a test has it.
