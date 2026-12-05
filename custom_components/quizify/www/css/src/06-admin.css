@@ -301,37 +301,6 @@ footer {
     100% { transform: translateY(-78vh) scale(1.1); opacity: 0; }
 }
 
-/* GitHub star hint under "Start New Game" on the host finale. Muted on
-   purpose: one quiet line after the game, never a banner. */
-.admin-star-hint {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-xs);
-    margin: 0;
-    font-size: var(--fs-2);
-    line-height: 1.4;
-    color: var(--color-text-muted);
-    text-align: center;
-}
-
-.admin-star-hint[hidden] { display: none; }
-
-.admin-star-hint a {
-    color: var(--color-text-primary);
-    text-decoration: underline;
-    text-decoration-color: var(--color-accent-primary);
-    text-underline-offset: 2px;
-}
-
-.admin-star-hint-dismiss {
-    flex: none;
-    width: 28px;
-    height: 28px;
-    font-size: var(--fs-3);                      /* look: .btn-icon-only (#1204) */
-    cursor: pointer;
-}
-
 /* #1182 L4: the host lobby's restart notice. A quiet sun-tinted line, the
    state system's "back" tone, not an error: nothing is broken now, a game
    was lost earlier. */
@@ -422,6 +391,10 @@ footer {
 /* #1185 P11: the install offer on the host's end screen — once, with a
    reason and a "Later". */
 .admin-install-card[hidden] { display: none; }
+/* The GitHub star card borrows the install card's title, body and actions:
+   one finale, then never again (_updateStarCard). */
+.admin-star-card[hidden] { display: none; }
+.admin-star-card a.btn { text-decoration: none; }
 .admin-install-title {
     margin: 0;
     font-weight: var(--font-weight-bold);

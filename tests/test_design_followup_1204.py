@@ -142,7 +142,6 @@ VARIANTS = [
     ("admin.html", 'id="reset-game-btn"', "btn-ghost"),
     ("admin.html", 'id="pwa-install-btn"', "btn-ghost"),
     ("admin.html", 'id="lobby-back-btn"', "btn-secondary"),
-    ("admin.html", 'id="admin-star-hint-dismiss"', "btn-icon-only"),
     ("admin.html", 'id="pwa-ios-hint-close"', "btn-icon-only"),
 ]
 
@@ -166,7 +165,6 @@ FAMILY_RULES = {
     "05-finale.css": [".scoring-btn {"],
     "04-lobby.css": [".qz-team-leaveBtn {"],
     "01-base.css": [".admin-header-btn {", ".pwa-ios-hint-close {"],
-    "06-admin.css": [".admin-star-hint-dismiss {"],
 }
 
 
