@@ -2667,7 +2667,22 @@ class QuizifyGameState:
             row = self._participant_by_entrant(entrant)
             if row is not None:
                 excluded.update(row.members)
-        return self._player_registry.get_average_score(exclude=excluded)
+        if not self.team_mode:
+            return self._player_registry.get_average_score(exclude=excluded)
+        # Team mode books points on Team.score and leaves members at 0 (#923),
+        # so averaging PlayerSession.score would seed a newcomer with ~0 against
+        # teams on hundreds of points (#1337). Average over the rows the
+        # leaderboard actually shows (teams plus solo players), same rule as
+        # solo play: only rows that have completed a round count.
+        scored = [
+            row
+            for row in self._all_participants()
+            if row.rounds_played > 0
+            and not (row.members and excluded.issuperset(row.members))
+        ]
+        if not scored:
+            return 0
+        return round(sum(row.score for row in scored) / len(scored))
 
     def _player_returned(self, name: str) -> None:
         """A phone came back: the guest is in again, the count starts over."""
