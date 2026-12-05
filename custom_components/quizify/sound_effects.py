@@ -42,7 +42,7 @@ import contextlib
 import logging
 import time
 from pathlib import Path
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING
 
 from .game_events import (
     EVENT_ANSWER_REVEALED,
@@ -50,7 +50,7 @@ from .game_events import (
     EVENT_WINNER_DECIDED,
 )
 from .ha_service import fire_and_forget_service, hass_callback
-from .house_settings import CUE_KEYS, HouseSettings, clean_str
+from .house_settings import CUE_KEYS, HouseSettings, VoiceStatus, clean_str
 
 if TYPE_CHECKING:
     from collections.abc import Callable
@@ -58,6 +58,7 @@ if TYPE_CHECKING:
     from homeassistant.core import Event, HomeAssistant
 
     from .game.state import QuizifyGameState
+    from .speaker_volume import SpeakerVolume
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -109,6 +110,8 @@ class QuizifySoundEffects:
         cue_urls: dict[str, str | None] | None = None,
         enabled: bool = True,
         settings: HouseSettings | None = None,
+        voice_status: VoiceStatus | None = None,
+        speaker_volume: SpeakerVolume | None = None,
     ) -> None:
         """Build the room-SFX player.
 
@@ -133,6 +136,8 @@ class QuizifySoundEffects:
             },
         )
         self._game = game_state
+        # Shared with the TTS announcer, which writes it (#1185, #1348).
+        self.voice_status = voice_status if voice_status is not None else VoiceStatus()
         # Resolved bundled-default URLs, computed ONCE at attach_events() time so
         # we never stat the disk on the event hot path (#475). Cue key -> URL for
         # every cue whose default file exists AND for which we could build a base
@@ -163,7 +168,7 @@ class QuizifySoundEffects:
         self._fanfare_task: asyncio.Task | None = None
         # Sets the host's volume before a cue and restores it after (#1185);
         # wired by house.py, ``None`` standalone.
-        self.speaker_volume: Any = None
+        self.speaker_volume: SpeakerVolume | None = speaker_volume
 
     # ------------------------------------------------------------------
     # Per-game configuration (#494 Phase 4 — the "House Plays Along" panel)
@@ -322,7 +327,7 @@ class QuizifySoundEffects:
     @property
     def _voice_owns_speaker(self) -> bool:
         """True while the quizmaster voice is on (#1185): it owns the speaker."""
-        return bool(self._settings.voice_active)
+        return self.voice_status.voice_active
 
     @hass_callback
     def _on_answer_revealed(self, event: Event) -> None:

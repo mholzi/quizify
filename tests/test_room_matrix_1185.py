@@ -19,7 +19,10 @@ import pytest
 _REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_REPO))
 
-from custom_components.quizify.house_settings import HouseSettings  # noqa: E402
+from custom_components.quizify.house_settings import (  # noqa: E402
+    HouseSettings,
+    VoiceStatus,
+)
 from custom_components.quizify.lights import QuizifyPartyLights  # noqa: E402
 from custom_components.quizify.server.settings_handlers import (  # noqa: E402
     handle_house_probe,
@@ -95,9 +98,12 @@ async def test_the_probe_plays_a_reveal_and_fires_no_event() -> None:
         tts_entity="tts.x", cue_urls={c: f"http://x/{c}.mp3" for c in ("correct", "wrong", "streak", "winner")},
     )
     game = SimpleNamespace(language="de", round=0, register_state_callback=lambda cb: None)
-    tts = QuizifyTTSAnnouncer(hass, game, settings=settings)
+    status = VoiceStatus()
+    tts = QuizifyTTSAnnouncer(hass, game, settings=settings, voice_status=status)
     lights = QuizifyPartyLights(hass, game, settings=settings)
-    sounds = QuizifySoundEffects(hass, game, settings=settings)
+    sounds = QuizifySoundEffects(
+        hass, game, settings=settings, voice_status=status
+    )
     handler = SimpleNamespace(_tts_announcer=tts, _party_lights=lights, _sound_effects=sounds)
 
     # Voice off: light + sting.

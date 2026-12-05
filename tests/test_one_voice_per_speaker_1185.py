@@ -28,7 +28,10 @@ from custom_components.quizify.game_events import (  # noqa: E402
     EVENT_STREAK_MILESTONE,
     EVENT_WINNER_DECIDED,
 )
-from custom_components.quizify.house_settings import HouseSettings  # noqa: E402
+from custom_components.quizify.house_settings import (  # noqa: E402
+    HouseSettings,
+    VoiceStatus,
+)
 from custom_components.quizify.lights import QuizifyPartyLights  # noqa: E402
 from custom_components.quizify.sound_effects import QuizifySoundEffects  # noqa: E402
 from custom_components.quizify.tts import QuizifyTTSAnnouncer  # noqa: E402
@@ -58,8 +61,18 @@ def _settings() -> HouseSettings:
     )
 
 
+_STATUS: dict[int, VoiceStatus] = {}
+
+
+def _status(settings: HouseSettings) -> VoiceStatus:
+    """One voice status per settings object, shared by sounds and announcer."""
+    return _STATUS.setdefault(id(settings), VoiceStatus())
+
+
 def _sounds(hass: FakeHass, settings: HouseSettings) -> QuizifySoundEffects:
-    sounds = QuizifySoundEffects(hass, _Game(), settings=settings)
+    sounds = QuizifySoundEffects(
+        hass, _Game(), settings=settings, voice_status=_status(settings)
+    )
     sounds.attach_events()
     return sounds
 
@@ -82,7 +95,9 @@ def _reveal(hass: FakeHass, *, milestones: int = 0, correct: int = 3) -> None:
 
 
 def _voice_on(hass: FakeHass, settings: HouseSettings) -> QuizifyTTSAnnouncer:
-    announcer = QuizifyTTSAnnouncer(hass, _Game(), settings=settings)
+    announcer = QuizifyTTSAnnouncer(
+        hass, _Game(), settings=settings, voice_status=_status(settings)
+    )
     announcer.configure(
         enabled=True, announce_question=True, announce_reveal=True, announce_standings=True
     )
@@ -94,7 +109,7 @@ async def test_no_sting_while_the_voice_is_on() -> None:
     hass, settings = FakeHass(), _settings()
     _sounds(hass, settings)
     _voice_on(hass, settings)
-    assert settings.voice_active is True
+    assert _status(settings).voice_active is True
     _reveal(hass, milestones=1)
     await hass.settle()
     assert _played(hass) == []
@@ -151,7 +166,7 @@ async def test_voice_switched_off_gives_the_speaker_back() -> None:
     announcer.configure(
         enabled=False, announce_question=True, announce_reveal=True, announce_standings=True
     )
-    assert settings.voice_active is False
+    assert _status(settings).voice_active is False
     _reveal(hass)
     await hass.settle()
     assert _played(hass) == ["correct.mp3"]
@@ -222,3 +237,20 @@ async def test_streak_light_queues_behind_the_reveal_flash(monkeypatch) -> None:
     assert colours[0] == (120, 200, 140)  # the green reveal flash showed
     assert colours.count((255, 150, 120)) == 2  # one double pulse, not two
     await hass.drain()
+
+
+def test_house_consumers_share_one_voice_status_and_volume() -> None:
+    """The announcer writes it, the room sounds read it: one instance (#1348)."""
+    from custom_components.quizify.house import build_house_consumers
+
+    consumers = build_house_consumers(None, {}, _Game())
+    tts, sfx = consumers.tts_announcer, consumers.sound_effects
+    assert tts.voice_status is sfx.voice_status
+    assert tts.speaker_volume is not None
+    assert tts.speaker_volume is sfx.speaker_volume
+    assert not hasattr(consumers.settings, "voice_active")
+
+    sfx.voice_status.voice_active = True
+    assert sfx._voice_owns_speaker is True
+    tts.voice_status.voice_active = False
+    assert sfx._voice_owns_speaker is False
