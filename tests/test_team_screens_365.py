@@ -182,6 +182,17 @@ try {
     snap('left');
   }
 
+  if (scenario === 'alone-zero') {
+    get('team-alone-btn').click();
+    get('team-solo').click();
+    out.pickHidden = get('team-pick').classList.contains('hidden');
+    out.soloHidden = get('team-solo').classList.contains('hidden');
+    out.emptyHidden = get('team-empty').classList.contains('hidden');
+    out.openBtnHidden = get('team-open-btn').classList.contains('hidden');
+    get('team-open-btn').click();
+    get('team-name-confirm').click();
+  }
+
   if (scenario === 'never-alone') {
     team.handleTeamsUpdate({ teams: [{ team_id: 't1', name: 'Sofa', color: 'coral', members: ['Ben'] }] });
     out.askHidden = get('team-ask').classList.contains('hidden');
@@ -419,6 +430,17 @@ def test_alone_collapses_to_a_line_that_reopens_the_picker_1331(tmp_path: Path) 
     left = out["left"]
     assert left["pickHidden"] is False and left["keepHidden"] is True
     assert left["solo"] is None
+
+
+def test_alone_line_reopens_picker_with_zero_teams_1331(tmp_path: Path) -> None:
+    """No dead end: with no team open the line still opens the picker, and
+    the guest can create a team from there."""
+    out = _run(tmp_path, "alone-zero")
+
+    assert out["pickHidden"] is False and out["soloHidden"] is True
+    assert out["emptyHidden"] is False, "empty picker says so"
+    assert out["openBtnHidden"] is False, "creation stays reachable"
+    assert [m["type"] for m in out["sent"]] == ["create_team"]
 
 
 def test_without_alone_the_flow_is_unchanged_1331(tmp_path: Path) -> None:
