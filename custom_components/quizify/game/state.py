@@ -412,15 +412,10 @@ class QuizifyGameState:
     def lobby_difficulty(self) -> str | None:
         """The difficulty a bare ``start_game`` from the lobby will run (#1365).
 
-        A pick the host made in this lobby (anything but the constructor
-        default, which the host page also pushes on connect and so says
-        nothing) wins; otherwise the last game's difficulty, which is what a
-        phone-lobby start replays (#1329); otherwise the lobby's own value.
-        The lobby label and the start resolver both read this, so the badge
-        cannot describe a different game than the one that follows.
+        ``last_settings`` always wins (#1329), so when the last game recorded a
+        difficulty (even ``None`` for mixed) that is what the lobby label shows;
+        otherwise the lobby's own value.
         """
-        if self.difficulty and self.difficulty != DIFFICULTY_DEFAULT:
-            return self.difficulty
         last = self._last_settings
         if last and "difficulty" in last:
             return last["difficulty"]

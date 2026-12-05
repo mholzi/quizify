@@ -155,7 +155,7 @@ async def test_lobby_label_matches_the_start_that_follows_1365(tmp_path) -> None
     handler._cancel_round_tasks()
 
 
-async def test_lobby_label_follows_a_pick_made_in_this_lobby_1365(tmp_path) -> None:  # noqa: ANN001
+async def test_last_settings_beat_a_lobby_pick_and_label_agrees_1365(tmp_path) -> None:  # noqa: ANN001
     from custom_components.quizify.server.serializers import serialize_state_snapshot
 
     gs = _game(tmp_path)
@@ -164,7 +164,7 @@ async def test_lobby_label_follows_a_pick_made_in_this_lobby_1365(tmp_path) -> N
     handler = _handler(gs, tmp_path)
     await handler._handle_set_difficulty(_ws(), {"difficulty": "hard"}, gs)
 
-    assert serialize_state_snapshot(gs)["difficulty"] == "hard"
+    assert serialize_state_snapshot(gs)["difficulty"] == "easy"
     await handler._handle_start_game(_ws(), {}, gs)
-    assert gs.difficulty == "hard"
+    assert gs.difficulty == "easy"
     handler._cancel_round_tasks()
