@@ -15,7 +15,7 @@ class PowerUpType(str, Enum):  # noqa: UP042 — StrEnum changes str()/serializa
 
     JOKER = "joker"  # removes one wrong answer
     DOUBLE_POINTS = "double_points"  # this round counts double
-    FREEZE = "freeze"  # opponent timer pauses 5s
+    FREEZE = "freeze"  # opponent locked out of answering 5s (clock keeps running)
     TIME_BOOST = "time_boost"  # own timer +5s
     STEAL = "steal"  # steal half of target's round points
 

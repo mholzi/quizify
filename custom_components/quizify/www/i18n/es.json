@@ -227,7 +227,7 @@
     "steal": "Robar",
     "jokerHint": "Elimina una respuesta incorrecta",
     "doublePointsHint": "Duplica tus puntos en esta pregunta",
-    "freezeHint": "Pausa el temporizador de otro jugador durante 5 segundos",
+    "freezeHint": "Impide responder a otro jugador durante 5 segundos; su reloj sigue corriendo",
     "timeBoostHint": "Te da 5 segundos más",
     "stealHint2": "Te llevas la mitad de lo que otro jugador ha ganado en esta pregunta",
     "pickFreezeTitle": "Congela a un jugador",

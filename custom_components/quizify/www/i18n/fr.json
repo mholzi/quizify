@@ -227,7 +227,7 @@
     "steal": "Vol",
     "jokerHint": "Élimine une mauvaise réponse",
     "doublePointsHint": "Double tes points sur cette question",
-    "freezeHint": "Met en pause le chrono d’un autre joueur pendant 5 secondes",
+    "freezeHint": "Empêche un autre joueur de répondre pendant 5 secondes ; son chrono continue",
     "timeBoostHint": "Te donne 5 secondes de plus",
     "stealHint2": "Prend la moitié des points qu’un autre joueur a marqués sur cette question",
     "pickFreezeTitle": "Geler un joueur",
