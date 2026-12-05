@@ -249,7 +249,8 @@ class TestQuestionStats:
         assert q["correct_count"] == 3
         assert q["correct_count"] / q["shown_count"] == pytest.approx(0.75, rel=1e-3)
         # avg = (5 + 7 + 3) / 3 = 5.0
-        assert q["total_time_correct"] / q["correct_count"] == pytest.approx(5.0, rel=1e-3)
+        avg = q["total_time_correct"] / q["correct_count"]
+        assert avg == pytest.approx(5.0, rel=1e-3)
 
     @pytest.mark.asyncio
     async def test_save_round_trips(self, tmp_path: Path) -> None:
