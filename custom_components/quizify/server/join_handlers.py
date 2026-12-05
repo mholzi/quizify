@@ -8,8 +8,12 @@ the handler as their first argument. The handler keeps ``_handle_join`` /
 and the tests reach them by those names.
 
 Pure move. The session-token checks and the crown decision did not change:
-``handle_join`` still hands the admin claim to ``handler._resolve_admin_claim``
+``handle_join`` still hands the admin claim to ``handler.resolve_admin_claim``
 (``admin_claim.py``), and the admin gate stays in ``_handle_message``.
+
+Since #1343 the functions take ``JoinService`` (``server/ports.py``) instead
+of the whole handler; its public names forward to the private ones at call
+time, so the token calls (``conn.tokens``) are the same calls as before.
 """
 
 from __future__ import annotations
@@ -38,7 +42,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import JoinService
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
@@ -46,7 +50,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 async def handle_join(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -56,8 +60,8 @@ async def handle_join(
     # down any slot whose transport is already dead before deciding
     # whether this name is taken. ``reaped`` is what turns a collision
     # with the caller's own ghost into a reclaim rather than a refusal.
-    reaped = handler._reap_closed_connections(game_state)
-    connection_id = handler._conn.connection_id(ws)
+    reaped = handler.reap_closed_connections(game_state)
+    connection_id = handler.conn.connection_id(ws)
 
     # Canonicalize ONCE, here, before anything is keyed on the name (#603).
     # The registry sanitizes on store; using the raw name afterwards meant
@@ -69,7 +73,7 @@ async def handle_join(
     name = sanitize_player_name(data.get("name", ""))
 
     if not name:
-        await handler._conn.send_error(ws, ERR_NAME_INVALID, "Name is required")
+        await handler.conn.send_error(ws, ERR_NAME_INVALID, "Name is required")
         return
 
     # Defense in depth against a second self-join (#244, cousin of #207).
@@ -84,7 +88,7 @@ async def handle_join(
     # duplicate join. A re-join under the SAME name is idempotent and
     # handled by the reconnect path in PlayerRegistry.add_player, so it is
     # explicitly allowed here (no-op rejoin / lobby refresh).
-    existing = handler._player_for_ws(game_state, ws)
+    existing = handler.player_for_ws(game_state, ws)
     if (
         existing is not None
         and existing.connected
@@ -96,7 +100,7 @@ async def handle_join(
             existing.name,
             name,
         )
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws,
             ERR_ALREADY_JOINED,
             "Already joined as a player",
@@ -156,7 +160,7 @@ async def handle_join(
             name = player_obj.name
 
         # Cancel pending removal on reconnect
-        handler._conn.cancel_pending_removal(name)
+        handler.conn.cancel_pending_removal(name)
 
         # #1338: a slot taken over by name has exactly one live token holder:
         # whoever just typed the name. Every token issued for it before is
@@ -168,15 +172,15 @@ async def handle_join(
         # phone now gets ``reconnect_failed`` and joins as "Name 2" instead
         # of fighting over the row.
         if reclaimed_slot:
-            handler._conn.tokens.revoke_player(name, RECONNECT_EXPIRED)
+            handler.conn.tokens.revoke_player(name, RECONNECT_EXPIRED)
 
         # Generate session token for reconnect
-        session_token = handler._conn.tokens.issue(name)
+        session_token = handler.conn.tokens.issue(name)
 
         # Who wears the crown after this join is its own four-case
         # decision (#985); ``_resolve_admin_claim`` holds it.
         if player_obj is not None:
-            handler._resolve_admin_claim(game_state, player_obj, name, data)
+            handler.resolve_admin_claim(game_state, player_obj, name, data)
 
         # If a lightning round is mid-flight, register the late joiner so
         # they can score from the next question on (issue #42).
@@ -192,14 +196,14 @@ async def handle_join(
         # (It no longer wipes the token on expiry — #725 — but leaving it
         # armed would keep has_pending_admin_disconnect() lying.)
         if player_obj and player_obj.is_admin:
-            handler._cancel_admin_pause()
-            handler._conn.cancel_admin_disconnect()
+            handler.cancel_admin_pause()
+            handler.conn.cancel_admin_disconnect()
             # #842: the host is back on the wire as a player.
-            await handler._announce_host_presence()
+            await handler.announce_host_presence()
 
         # Send join confirmation with session token and assigned color
         powerup = game_state.get_player_powerup(name)
-        await handler._conn.send(ws, {
+        await handler.conn.send(ws, {
             "type": "joined",
             "player_id": name,
             "powerup": powerup.value if powerup else None,
@@ -211,7 +215,7 @@ async def handle_join(
             # is per-player data, it never changes mid-lobby, and putting
             # it in the coalesced roster frame would ship everyone's
             # history to every phone. ``None`` for a first-timer.
-            "all_time": handler._all_time_standing(name),
+            "all_time": handler.all_time_standing(name),
         })
 
         # Send current state to the joining player. Project the
@@ -219,16 +223,16 @@ async def handle_join(
         # shuffle order for the answer buttons, own timer, flat reveal —
         # otherwise a mid-round joiner mis-scores their taps and sees an
         # empty reveal.
-        state = handler._snapshot(game_state)
+        state = handler.snapshot(game_state)
         if player_obj is not None:
-            state = handler._round_messages.project_snapshot_for_player(
+            state = handler.round_messages.project_snapshot_for_player(
                 game_state, snapshot=state, player=player_obj
             )
         state["type"] = "game_state"
-        await handler._conn.send(ws, state)
+        await handler.conn.send(ws, state)
 
         # Broadcast player list to everyone — coalesced (#453).
-        handler._mark_roster_dirty("player_joined")
+        handler.mark_roster_dirty("player_joined")
 
         # Narrate the join (#281). The host's own admin-as-player tab is
         # skipped inside the announcer so the room doesn't hear the host
@@ -250,34 +254,34 @@ async def handle_join(
         # coverage is asserted against ``add_player`` itself rather than
         # against whichever local dict happened to come first in this file.
         if error_code:
-            await handler._conn.send_error(ws, error_code)
+            await handler.conn.send_error(ws, error_code)
         else:
             # A refusal with no code at all: nothing to localize, so say
             # the one thing that is certainly true.
-            await handler._conn.send_error(
+            await handler.conn.send_error(
                 ws, ERR_INVALID_ACTION, "Failed to join"
             )
 
 
 async def handle_reconnect(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Handle player reconnect with session token."""
     token = data.get("session_token", "")
-    name = handler._conn.tokens.resolve(token)
+    name = handler.conn.tokens.resolve(token)
 
     if not name:
         # Token not found — the client shows the join form. #1182: with the
         # reason, so a phone that slept through a reset or a restart can say
         # what happened instead of "we could not bring you back".
-        await handler._conn.send(
+        await handler.conn.send(
             ws,
             {
                 "type": "reconnect_failed",
-                "reason": handler._conn.tokens.failure_reason(token),
+                "reason": handler.conn.tokens.failure_reason(token),
             },
         )
         return
@@ -285,8 +289,8 @@ async def handle_reconnect(
     player = game_state.get_player(name)
     if not player:
         # Player was fully removed — token stale
-        handler._conn.tokens.revoke(token)
-        await handler._conn.send(
+        handler.conn.tokens.revoke(token)
+        await handler.conn.send(
             ws, {"type": "reconnect_failed", "reason": RECONNECT_REMOVED}
         )
         return
@@ -299,7 +303,7 @@ async def handle_reconnect(
     # blip never carries it, and neither does a reload into the same
     # running game, so both stay silent.
     if "last_game_id" in data and _seat_is_stale(game_state, data["last_game_id"]):
-        await handler._conn.send(ws, {"type": "reconnect_stale"})
+        await handler.conn.send(ws, {"type": "reconnect_stale"})
         return
 
     # #1150: asked before the bind below puts them back in. The phone thanks
@@ -310,9 +314,9 @@ async def handle_reconnect(
     # connection manager (#882); the game model only learns the new
     # opaque handle.
     previous_connection = player.connection_id
-    game_state.bind_player_connection(player, handler._conn.connection_id(ws))
+    game_state.bind_player_connection(player, handler.conn.connection_id(ws))
     player.connected = True
-    handler._conn.cancel_pending_removal(name)
+    handler.conn.cancel_pending_removal(name)
 
     # #1193: the socket this seat is taken from is told so, instead of
     # sitting on an empty question it will never get. The frame carries
@@ -331,10 +335,10 @@ async def handle_reconnect(
     # isn't still counted as away. Since #725 the grace no longer wipes
     # the persisted token, only reports "no admin socket attached".
     if player.is_admin:
-        handler._cancel_admin_pause()
-        handler._conn.cancel_admin_disconnect()
+        handler.cancel_admin_pause()
+        handler.conn.cancel_admin_disconnect()
         # #842: same host, resumed rather than freshly joined.
-        await handler._announce_host_presence()
+        await handler.announce_host_presence()
 
     _LOGGER.info("Player session-reconnected: %s", name)
 
@@ -348,45 +352,45 @@ async def handle_reconnect(
         and game_state.get_pause_reason() == "admin_disconnected"
         and game_state.resume()
     ):
-        handler._start_timer_tick(game_state)
+        handler.start_timer_tick(game_state)
         # Broadcast the resumed state to EVERY player (#287). Without
         # this, the other players stay frozen on the "Host disconnected"
         # paused-view (player-core.js only leaves it on a game_state
         # message) while their timers tick down → scored as timeouts.
         # Per-player PROJECTED — same mechanism as the manual-resume
         # fix (#286) so answer buttons keep the right shuffle order.
-        await handler._broadcast_state_projected(game_state)
+        await handler.broadcast_state_projected(game_state)
         _LOGGER.info("Auto-resumed after admin reconnect")
 
     # Generate a fresh token and revoke old one
-    new_token = handler._conn.tokens.rotate(token, name)
+    new_token = handler.conn.tokens.rotate(token, name)
 
     # Send reconnect success with new token
     powerup = game_state.get_player_powerup(name)
     own_row = game_state.get_ranked_participant_for(name)
-    await handler._conn.send(ws, {
+    await handler.conn.send(ws, {
         "type": "reconnected",
         "player_id": name,
         "session_token": new_token,
         "powerup": powerup.value if powerup else None,
         # Same per-player standing as the join frame (#371) — a player who
         # reloads their phone in the lobby must not lose the line.
-        "all_time": handler._all_time_standing(name),
+        "all_time": handler.all_time_standing(name),
         "welcome_back_score": own_row.score if was_out and own_row else None,
     })
 
     # Send full game state, projected into THIS player's frame (#253):
     # the reconnect snapshot otherwise carries canonical answer order
     # (mis-scoring taps) and a nested round_summary the reveal can't read.
-    state = handler._snapshot(game_state)
-    state = handler._round_messages.project_snapshot_for_player(
+    state = handler.snapshot(game_state)
+    state = handler.round_messages.project_snapshot_for_player(
         game_state, snapshot=state, player=player
     )
     state["type"] = "game_state"
-    await handler._conn.send(ws, state)
+    await handler.conn.send(ws, state)
 
     # Broadcast updated player list — coalesced (#453).
-    handler._mark_roster_dirty("player_joined")
+    handler.mark_roster_dirty("player_joined")
 
 
 def _seat_is_stale(game_state: QuizifyGameState, last_game_id: object) -> bool:
@@ -405,105 +409,105 @@ def _seat_is_stale(game_state: QuizifyGameState, last_game_id: object) -> bool:
 
 
 async def _tell_superseded_socket(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     previous_connection: str | None,
     ws: web.WebSocketResponse,
 ) -> None:
     """Send ``session_moved`` to the socket a reconnect took the seat from."""
-    current = handler._conn.connection_id(ws)
+    current = handler.conn.connection_id(ws)
     if not previous_connection or previous_connection == current:
         return
-    old_ws = handler._conn.socket_for(previous_connection)
+    old_ws = handler.conn.socket_for(previous_connection)
     if old_ws is None or old_ws.closed:
         return
     # The host page's own socket hands its seat to /quizify/player on
     # purpose (the join-as-player redirect); it is not a phone to warn.
-    if handler._conn.is_admin_connection(old_ws):
+    if handler.conn.is_admin_connection(old_ws):
         return
-    await handler._conn.send(old_ws, {"type": "session_moved"})
+    await handler.conn.send(old_ws, {"type": "session_moved"})
 
 
 async def handle_create_team(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Open a team and put the requesting player in it (lobby only)."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     team = game_state.create_team(str(data.get("name", ""))[:24], player.name)
     if team is None:
         # Teams are fixed once the game starts — a latecomer plays alone.
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_TEAM_CLOSED, "Teams are set for this game"
         )
         return
 
-    await handler._conn.send(ws, {"type": "team_joined", "team": team})
-    await handler._round_out.send_teams_update(game_state)
+    await handler.conn.send(ws, {"type": "team_joined", "team": team})
+    await handler.round_out.send_teams_update(game_state)
     # #931: forming or dissolving a team changes who the entrants
     # are, so the duel underneath the roster is about different rows
     # now. Teams do not move the roster, so nothing else recomputes
     # it here and the old line would simply stay up.
-    await handler._send_head_to_head(game_state)
+    await handler.send_head_to_head(game_state)
 
 
 async def handle_join_team(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Join an existing team (lobby only)."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     team = game_state.join_team(str(data.get("team_id", "")), player.name)
     if team is None:
         # Either the game has started or the team dissolved while the
         # player was tapping it — the same answer either way: it is gone.
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_TEAM_CLOSED, "That team is no longer open"
         )
         return
 
-    await handler._conn.send(ws, {"type": "team_joined", "team": team})
-    await handler._round_out.send_teams_update(game_state)
+    await handler.conn.send(ws, {"type": "team_joined", "team": team})
+    await handler.round_out.send_teams_update(game_state)
     # #931: forming or dissolving a team changes who the entrants
     # are, so the duel underneath the roster is about different rows
     # now. Teams do not move the roster, so nothing else recomputes
     # it here and the old line would simply stay up.
-    await handler._send_head_to_head(game_state)
+    await handler.send_head_to_head(game_state)
 
 
 async def handle_leave_team(
-    handler: QuizifyWebSocketHandler,
+    handler: JoinService,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Leave the current team (lobby only). The last one out dissolves it."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     if not game_state.leave_team(player.name):
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_TEAM_CLOSED, "Teams are set for this game"
         )
         return
 
-    await handler._conn.send(ws, {"type": "team_left"})
-    await handler._round_out.send_teams_update(game_state)
+    await handler.conn.send(ws, {"type": "team_left"})
+    await handler.round_out.send_teams_update(game_state)
     # #931: forming or dissolving a team changes who the entrants
     # are, so the duel underneath the roster is about different rows
     # now. Teams do not move the roster, so nothing else recomputes
     # it here and the old line would simply stay up.
-    await handler._send_head_to_head(game_state)
+    await handler.send_head_to_head(game_state)

@@ -22,6 +22,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.analytics import PlayerStanding
+    from custom_components.quizify.game.player import PlayerSession
     from custom_components.quizify.game.state import QuizifyGameState
     from custom_components.quizify.game_events import QuizifyEventEmitter
     from custom_components.quizify.lights import QuizifyPartyLights
@@ -31,6 +32,9 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
         RoundBroadcaster,
     )
     from custom_components.quizify.server.connection import ConnectionManager
+    from custom_components.quizify.server.interrupted_game import (
+        InterruptedGameMarker,
+    )
     from custom_components.quizify.server.round_message_builder import (
         RoundMessageBuilder,
     )
@@ -289,3 +293,121 @@ class RoundFlowPort(ConnectionPort, Protocol):
     def start_lightning_loop(
         self, game_state: QuizifyGameState, *, auto_dismiss_splash: bool = False
     ) -> None: ...
+
+
+class JoinService(PlayerLookupPort, Protocol):
+    """What ``join_handlers`` needs (join, reconnect, teams).
+
+    The session-token rules stay on ``conn.tokens`` (``token_registry.py``)
+    and the crown decision on ``resolve_admin_claim`` (``admin_claim.py``);
+    this port only names the calls, it decides nothing.
+    """
+
+    house_beats: Any
+
+    @property
+    def round_messages(self) -> RoundMessageBuilder: ...
+
+    @property
+    def round_out(self) -> RoundBroadcaster: ...
+
+    def reap_closed_connections(self, game_state: QuizifyGameState) -> set[str]: ...
+
+    def resolve_admin_claim(
+        self,
+        game_state: QuizifyGameState,
+        player_obj: PlayerSession,
+        name: str,
+        data: dict,
+    ) -> None: ...
+
+    def cancel_admin_pause(self) -> None: ...
+
+    async def announce_host_presence(self) -> None: ...
+
+    def all_time_standing(self, name: str) -> PlayerStanding | None: ...
+
+    def snapshot(self, game_state: QuizifyGameState) -> dict: ...
+
+    def mark_roster_dirty(self, event_type: str) -> None: ...
+
+    def start_timer_tick(self, game_state: QuizifyGameState) -> None: ...
+
+    async def broadcast_state_projected(
+        self,
+        game_state: QuizifyGameState,
+        *,
+        extra: dict[str, Any] | None = None,
+    ) -> None: ...
+
+    async def send_head_to_head(self, game_state: QuizifyGameState) -> None: ...
+
+
+class GameCommandPort(ConnectionPort, Protocol):
+    """What ``game_commands`` needs (start, next, skip, end, pause, reset, kick).
+
+    The admin gates are not here: ``_handle_message`` asks ``host_identity.may``
+    before any of these commands is dispatched.
+    """
+
+    START_REDIRECT_GRACE: float
+    interrupted_game: InterruptedGameMarker
+
+    def resolve_start_settings(
+        self,
+        game_state: QuizifyGameState,
+        preset: dict[str, Any] | None = None,
+        overrides: dict[str, Any] | None = None,
+    ) -> dict[str, Any]: ...
+
+    def snapshot(self, game_state: QuizifyGameState) -> dict: ...
+
+    def cancel_round_tasks(self) -> None: ...
+
+    def cancel_timer_tick(self) -> None: ...
+
+    def cancel_lightning_loop(self) -> None: ...
+
+    def cancel_hot_seat_loop(self) -> None: ...
+
+    def start_timer_tick(self, game_state: QuizifyGameState) -> None: ...
+
+    def mark_roster_dirty(self, event_type: str) -> None: ...
+
+    def apply_tts_config(self, tts: dict[str, Any]) -> None: ...
+
+    def apply_house_config(self, house: dict[str, Any]) -> None: ...
+
+    async def after_start_game(
+        self,
+        game_state: QuizifyGameState,
+        tts_config: dict | None = None,
+        house_config: dict | None = None,
+    ) -> None: ...
+
+    async def start_next_question(self, game_state: QuizifyGameState) -> None: ...
+
+    async def advance_round(self, game_state: QuizifyGameState) -> str | None: ...
+
+    async def handle_next_question(
+        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
+    ) -> None: ...
+
+    async def handle_reset_game(
+        self, ws: web.WebSocketResponse, game_state: QuizifyGameState
+    ) -> None: ...
+
+    async def close_wager_window(self, game_state: QuizifyGameState) -> None: ...
+
+    async def broadcast_state_projected(
+        self,
+        game_state: QuizifyGameState,
+        *,
+        extra: dict[str, Any] | None = None,
+    ) -> None: ...
+
+    async def admin_action_end_game(self, game_state: QuizifyGameState) -> None: ...
+
+    async def admin_action_pause(self, game_state: QuizifyGameState) -> bool: ...
+
+    async def admin_action_resume(self, game_state: QuizifyGameState) -> bool: ...

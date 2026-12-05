@@ -361,7 +361,7 @@ def test_the_announcer_is_not_left_unused(handler) -> None:
     joins = (_WEBSOCKET_PY.parent / "join_handlers.py").read_text("utf-8")
 
     awaited = source.count("await self._announce_host_presence()") + joins.count(
-        "await handler._announce_host_presence()"
+        "await handler.announce_host_presence()"
     )
     scheduled = source.count("self._announce_host_presence_soon()")
     assert awaited >= 4

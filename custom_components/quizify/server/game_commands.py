@@ -10,11 +10,12 @@ keeps ``_handle_start_game`` / ``_after_start_game`` / ``_handle_next_question``
 ``admin_action_*`` methods as one-line delegates, because the ``_DISPATCH``
 table, the service layer and the tests reach them by those names.
 
-The functions call each other through the handler (``handler._after_start_game``
+The functions call each other through the handler (``handler.after_start_game``
 and so on), not directly, so a test that patches a handler method still sees
-every call. The admin gates stay where they were: ``_handle_message`` checks
-admin rights before dispatching, and ``handle_reset_game`` still asks
-``handler._is_reset_authorized``.
+every call. Since #1343 they take ``GameCommandPort`` (``server/ports.py``),
+whose public names forward to the handler's private ones at call time. The
+admin gates stay where they were: ``_handle_message`` asks ``host_identity.may``
+before dispatching any of these commands.
 """
 
 from __future__ import annotations
@@ -45,7 +46,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import GameCommandPort
 
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
@@ -53,7 +54,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 def _fill_missing_start_fields(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
     data: dict,
 ) -> dict:
@@ -87,7 +88,7 @@ def _fill_missing_start_fields(
 
 
 async def handle_start_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -119,7 +120,7 @@ async def handle_start_game(
     # paths in the first place. Cancelling a task that isn't there costs
     # nothing; the reset_to_lobby below stays phase-gated because it
     # touches state, not tasks.
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
 
     if game_state.phase != GamePhase.LOBBY:
         game_state.reset_to_lobby()
@@ -198,13 +199,13 @@ async def handle_start_game(
             if str(err) == ERR_NO_QUESTIONS_REMAINING
             else ERR_GAME_ALREADY_STARTED
         )
-        await handler._conn.send_error(ws, code, str(err))
+        await handler.conn.send_error(ws, code, str(err))
         return
 
     # Socket-independent continuation (TTS config, grace, first question).
     # Shared with the HA ``quizify.start_game`` service so the WS path and
     # the service path drive one implementation (#367).
-    await handler._after_start_game(
+    await handler.after_start_game(
         game_state,
         data.get("tts"),
         house_config=data.get("house"),
@@ -212,7 +213,7 @@ async def handle_start_game(
 
 
 async def after_start_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
     tts_config: dict | None = None,
     house_config: dict | None = None,
@@ -239,7 +240,7 @@ async def after_start_game(
     # leaves whatever the lobby-time push installed, which is the only
     # non-destructive reading of "no per-game override".
     if tts_config:
-        handler._apply_tts_config(tts_config)
+        handler.apply_tts_config(tts_config)
 
     # Apply the "House Plays Along" settings the same way (#494 Phase 4) —
     # the admin panel rides them on the start_game payload under ``house``,
@@ -247,7 +248,7 @@ async def after_start_game(
     # reason: ``{}`` would silently disarm lights/SFX/events that the host
     # had switched on in the config-entry options.
     if house_config:
-        handler._apply_house_config(house_config)
+        handler.apply_house_config(house_config)
 
     # Snapshot the game_id start_game just minted (#352). We're about to
     # yield the loop for the grace sleep below; another admin socket can
@@ -284,11 +285,11 @@ async def after_start_game(
         return
 
     # Start the first question
-    await handler._start_next_question(game_state)
+    await handler.start_next_question(game_state)
 
 
 async def admin_action_start_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
     preset: dict[str, Any] | None = None,
     overrides: dict[str, Any] | None = None,
@@ -320,25 +321,25 @@ async def admin_action_start_game(
     game_state.start_game(**settings)
     # No ``tts`` block: the narration config the host set up in the lobby
     # over ``configure_tts`` is left exactly as it is (#744).
-    await handler._after_start_game(game_state)
+    await handler.after_start_game(game_state)
 
 
 async def handle_next_question(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
     """Handle admin next_question command."""
-    err = await handler._advance_round(game_state)
+    err = await handler.advance_round(game_state)
     if err is not None:
         # Host-facing refusal (#1333): own code, not the guest-worded one.
         if err == ERR_INVALID_ACTION:
             err = ERR_HOST_CANNOT_ADVANCE
-        await handler._conn.send_error(ws, err, "Cannot advance now")
+        await handler.conn.send_error(ws, err, "Cannot advance now")
 
 
 async def advance_round(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> str | None:
     """Advance to the next question — socket-independent core (#367).
@@ -359,9 +360,9 @@ async def advance_round(
         # game is not ending here — the host is settling one detour and
         # resuming the round it interrupted. Killing the admin-pause task
         # would swallow a genuine host disconnect that is still pending.
-        handler._cancel_lightning_loop()
+        handler.cancel_lightning_loop()
         if game_state.resume_after_lightning():
-            await handler._start_next_question(game_state)
+            await handler.start_next_question(game_state)
         return None
 
     # Hot Seat reveal (#616): the host's advance settles the detour and
@@ -369,9 +370,9 @@ async def advance_round(
     if game_state.phase == GamePhase.HOT_SEAT_REVEAL:
         # DELIBERATE SUBSET (#746), same reasoning as the branch above:
         # one detour settles, the game carries on.
-        handler._cancel_hot_seat_loop()
+        handler.cancel_hot_seat_loop()
         if game_state.resume_after_hot_seat():
-            await handler._start_next_question(game_state)
+            await handler.start_next_question(game_state)
         return None
 
     if game_state.phase not in (GamePhase.LOBBY, GamePhase.ANSWER_REVEAL):
@@ -388,12 +389,12 @@ async def advance_round(
     if game_state.phase == GamePhase.LOBBY and game_state.game_id is None:
         return ERR_INVALID_ACTION
 
-    await handler._start_next_question(game_state)
+    await handler.start_next_question(game_state)
     return None
 
 
 async def admin_action_next_round(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Advance to the next question — HA-service entry point (#367).
@@ -403,13 +404,13 @@ async def admin_action_next_round(
     the service can surface a clear ``ServiceValidationError`` instead of
     silently no-opping.
     """
-    err = await handler._advance_round(game_state)
+    err = await handler.advance_round(game_state)
     if err is not None:
         raise ValueError(err)
 
 
 async def handle_admin_skip(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -427,7 +428,7 @@ async def handle_admin_skip(
         # #656: mid-window, skip means "stop waiting for bets" — the
         # question has not been asked yet, so there is nothing to abandon.
         # Close the window and ask it; anyone who has not bet has no bet.
-        await handler._close_wager_window(game_state)
+        await handler.close_wager_window(game_state)
         return
     if game_state.phase == GamePhase.QUESTION_ACTIVE:
         # Stop the countdown and evaluate now. evaluate_round()'s
@@ -435,14 +436,14 @@ async def handle_admin_skip(
         # the summary broadcast, same as the timer-expiry auto-evaluate.
         # DELIBERATE SUBSET (#746): a skip cuts the QUESTION short, it
         # does not end the round or the game. Only the clock stops.
-        handler._cancel_timer_tick()
+        handler.cancel_timer_tick()
         game_state.evaluate_round()
         return
-    await handler._handle_next_question(ws, game_state)
+    await handler.handle_next_question(ws, game_state)
 
 
 async def handle_end_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -451,7 +452,7 @@ async def handle_end_game(
 
 
 async def admin_action_end_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> None:
     """End the game now — socket-independent core (#367).
@@ -466,7 +467,7 @@ async def admin_action_end_game(
     # scoreboard after the end screen was up. The hot-seat loop and the
     # deferred admin pause were free to outlive the finale for the same
     # reason. The game is over: every round-scoped task goes.
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
     # end_game() fires the ``game_ended`` state event, which the
     # BroadcastDispatcher routes to _broadcast_finale — that's the single
     # finale broadcast source. Calling _broadcast_finale here too would
@@ -476,7 +477,7 @@ async def admin_action_end_game(
 
 
 async def handle_pause_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -488,7 +489,7 @@ async def handle_pause_game(
 
 
 async def admin_action_pause(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> bool:
     """Pause the current question — socket-independent core (#367).
@@ -502,17 +503,17 @@ async def admin_action_pause(
     # Stop sending tick updates while paused.
     # DELIBERATE SUBSET (#746): a pause freezes the clock and nothing
     # else — the round is still live and resume() restarts it.
-    handler._cancel_timer_tick()
+    handler.cancel_timer_tick()
     # pause_reason rides along in the snapshot itself since #703, so it
     # is identical here and on every reconnect.
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
-    await handler._conn.broadcast(state)
+    await handler.conn.broadcast(state)
     return True
 
 
 async def handle_resume_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -521,7 +522,7 @@ async def handle_resume_game(
 
 
 async def admin_action_resume(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> bool:
     """Resume a paused game — socket-independent core (#367).
@@ -536,14 +537,14 @@ async def admin_action_resume(
     # carries canonical answer order, so a plain broadcast here mis-scored
     # ~2/3 of taps after resume because the players re-render their answer
     # buttons from it while submit_answer maps through their own shuffle.
-    await handler._broadcast_state_projected(game_state)
+    await handler.broadcast_state_projected(game_state)
     # Restart the per-player tick loop.
-    handler._start_timer_tick(game_state)
+    handler.start_timer_tick(game_state)
     return True
 
 
 async def handle_play_again(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -555,21 +556,21 @@ async def handle_play_again(
     never saw a start_game on this instance), fall back to reset.
     """
     if not game_state.last_settings:
-        await handler._handle_reset_game(ws, game_state)
+        await handler.handle_reset_game(ws, game_state)
         return
     settings = game_state.last_settings
     # #407 (follow-up to #362), via the #746 registry: nothing from the
     # finished game may run into the rematch — a stale pause task would
     # pause round 1, a lingering lightning loop would broadcast stale
     # frames over it.
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
     # Reset to LOBBY first so start_game's phase guard passes; keeps
     # players (reset_to_lobby leaves connected players in place).
     game_state.reset_to_lobby()
     try:
         game_state.start_game(**settings)
     except ValueError as err:
-        await handler._conn.send_error(ws, ERR_GAME_ALREADY_STARTED, str(err))
+        await handler.conn.send_error(ws, ERR_GAME_ALREADY_STARTED, str(err))
         return
     # Snapshot the freshly-minted game_id before the grace sleep (#352) —
     # same concurrency guard as _handle_start_game: a reset_game or a
@@ -588,11 +589,11 @@ async def handle_play_again(
             game_state.phase,
         )
         return
-    await handler._start_next_question(game_state)
+    await handler.start_next_question(game_state)
 
 
 async def handle_back_to_lobby(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -610,22 +611,22 @@ async def handle_back_to_lobby(
     away, which is what ``end_game`` / ``reset_game`` are for.
     """
     if game_state.phase != GamePhase.FINALE:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_NOT_FINALE, "Next game is only available after the final"
         )
         return
     # Same round-scoped task sweep as every other way out of a game (#746).
-    # Deliberately NOT handler._conn.cleanup(): that also cancels the pending
+    # Deliberately NOT handler.conn.cleanup(): that also cancels the pending
     # player-removal tasks, which would turn away seats into permanent ones.
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
     game_state.reset_to_lobby()
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
-    await handler._conn.broadcast(state)
+    await handler.conn.broadcast(state)
 
 
 async def handle_reset_game(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
@@ -645,12 +646,12 @@ async def handle_reset_game(
     # #362 + #746: every round-scoped task, in one call. A deferred
     # admin-disconnect pause surviving this would undo the reset the
     # moment it fires into the fresh lobby.
-    handler._cancel_round_tasks()
+    handler.cancel_round_tasks()
     # Cancel any pending admin-disconnect timer and stale player-removal
     # tasks from the finished game.
-    await handler._conn.cleanup()
+    await handler.conn.cleanup()
     # Wipe player session tokens to prevent cross-game reuse.
-    handler._conn.tokens.revoke_all()
+    handler.conn.tokens.revoke_all()
     # #1182: the host chose a fresh start; the restart notice has done its job.
     handler.interrupted_game.clear_notice()
 
@@ -666,7 +667,7 @@ async def handle_reset_game(
     stale_wses = [
         sock
         for sock in (
-            handler._conn.socket_for(p.connection_id)
+            handler.conn.socket_for(p.connection_id)
             for p in game_state.get_players()
         )
         if sock is not None
@@ -679,11 +680,11 @@ async def handle_reset_game(
     # Tell every currently-connected client to reset its view to the
     # initial screen (admin → setup, players → join). This MUST run
     # while the sockets are still open.
-    await handler._conn.broadcast({"type": "game_reset"})
+    await handler.conn.broadcast({"type": "game_reset"})
 
-    state = handler._snapshot(game_state)
+    state = handler.snapshot(game_state)
     state["type"] = "game_state"
-    await handler._conn.broadcast(state)
+    await handler.conn.broadcast(state)
 
     # Now close the (snapshotted) player sockets so abandoned/stale
     # connections actually die. Real clients have already received the
@@ -695,7 +696,7 @@ async def handle_reset_game(
 
 
 async def handle_kick_player(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -705,25 +706,25 @@ async def handle_kick_player(
     Admins can always end the game first if they want a hard reset.
     """
     if game_state.phase != GamePhase.LOBBY:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_HOST_KICK_LOBBY_ONLY, "Players can only be kicked from the lobby"
         )
         return
 
     target_name = (data.get("player_name") or data.get("name") or "").strip()
     if not target_name:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Missing player_name")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Missing player_name")
         return
 
     target = game_state.get_player(target_name)
     if not target:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_HOST_PLAYER_NOT_FOUND, "Player not found"
         )
         return
 
     if target.is_admin:
-        await handler._conn.send_error(ws, ERR_HOST_KICK_ADMIN, "Cannot kick the admin")
+        await handler.conn.send_error(ws, ERR_HOST_KICK_ADMIN, "Cannot kick the admin")
         return
 
     # Tell the target first, then close. The message is what puts the
@@ -733,9 +734,9 @@ async def handle_kick_player(
     # matters: send before close, or the client never reads it. We don't
     # rely on the closed event reaching us — remove_player flushes state
     # immediately and the WS cleanup path is idempotent.
-    target_ws = handler._conn.socket_for(target.connection_id)
+    target_ws = handler.conn.socket_for(target.connection_id)
     game_state.remove_player(target.name)
-    handler._conn.tokens.revoke_player(target.name)
+    handler.conn.tokens.revoke_player(target.name)
 
     if target_ws is not None and not target_ws.closed:
         try:
@@ -749,11 +750,11 @@ async def handle_kick_player(
     _LOGGER.info("Admin kicked player: %s", target.name)
 
     # Coalesced roster broadcast (#453).
-    handler._mark_roster_dirty("player_left")
+    handler.mark_roster_dirty("player_left")
 
 
 async def handle_set_scoring(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -768,7 +769,7 @@ async def handle_set_scoring(
     entrant = data.get("entrant_id")
     out = data.get("out")
     if not isinstance(entrant, str) or not isinstance(out, bool):
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_INVALID_ACTION, "Missing entrant_id or out"
         )
         return
@@ -779,14 +780,14 @@ async def handle_set_scoring(
         else game_state.bring_back_to_scoring(entrant)
     )
     if not done:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_HOST_SCORING_LOCKED, "That row cannot change its scoring now"
         )
     await send_scoring_status(handler, game_state)
 
 
 async def send_scoring_status(
-    handler: QuizifyWebSocketHandler,
+    handler: GameCommandPort,
     game_state: QuizifyGameState,
 ) -> None:
     """Send the host's scoring frame to the host's sockets.
@@ -798,20 +799,20 @@ async def send_scoring_status(
     frame = serialize_scoring_status(game_state)
     targets = {
         sock
-        for sock, is_admin in handler._conn.iter_admin_and_dashboard_ws()
+        for sock, is_admin in handler.conn.iter_admin_and_dashboard_ws()
         if is_admin
     }
     for player in game_state.get_players():
         if player.is_admin and player.connected:
-            sock = handler._conn.socket_for(player.connection_id)
+            sock = handler.conn.socket_for(player.connection_id)
             if sock is not None:
                 targets.add(sock)
     for sock in targets:
-        await handler._conn.send(sock, frame)
+        await handler.conn.send(sock, frame)
 
 
 async def send_scoring_notices(
-    handler: QuizifyWebSocketHandler, game_state: QuizifyGameState
+    handler: GameCommandPort, game_state: QuizifyGameState
 ) -> None:
     """Put the queued sentences on the television, and only there (#1150)."""
     notices = game_state.drain_scoring_notices()
@@ -819,7 +820,7 @@ async def send_scoring_notices(
         return
     dashboards = [
         sock
-        for sock, is_admin in handler._conn.iter_admin_and_dashboard_ws()
+        for sock, is_admin in handler.conn.iter_admin_and_dashboard_ws()
         if not is_admin
     ]
     for notice in notices:
@@ -829,4 +830,4 @@ async def send_scoring_notices(
             "name": notice["name"],
         }
         for sock in dashboards:
-            await handler._conn.send(sock, frame)
+            await handler.conn.send(sock, frame)

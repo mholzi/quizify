@@ -336,7 +336,7 @@ def test_every_team_handler_recomputes_the_lobby_duel() -> None:
     source = (_CC / "server" / "join_handlers.py").read_text("utf-8")
     for name in ("handle_create_team", "handle_join_team", "handle_leave_team"):
         body = source.split(f"async def {name}", 1)[1].split("\nasync def ", 1)[0]
-        assert "_send_head_to_head" in body, name
+        assert "send_head_to_head" in body, name
 
 
 def test_both_renderers_read_an_empty_frame_as_hide() -> None:
