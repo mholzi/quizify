@@ -5,6 +5,22 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.30.0-RC1] — 2026-12-05
+
+**Your Lobby, Your Rules**
+
+Since 1.29.0 the focus has been on starting games from the phone lobby, so your evening begins the way you meant it to. The library holds steady at 11,091 questions in 78 packs.
+
+### 📱 Phone starts remember your setup
+
+Starting a game from the phone lobby no longer throws you back to factory settings. Quizify now fills in the choices from your last game, so hosts can get the next round going from their phone with a setup that already feels familiar.
+
+### 🌍 The lobby language carries through
+
+A non-German evening could previously turn into a German game when started from the phone. The language chosen in the lobby is now applied to the game, and a difficulty picked there is respected too, so players get the quiz the host prepared.
+
+Also: the README now covers what was new in 1.29.0.
+
 ## [1.29.0] — 2026-12-04
 
 **Quizify Speaks French**
