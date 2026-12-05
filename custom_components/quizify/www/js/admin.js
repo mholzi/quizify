@@ -256,6 +256,10 @@
         setupLobbyOpen: document.getElementById('setup-lobby-open'),
         setupLobbyOpenText: document.getElementById('setup-lobby-open-text'),
         setupLobbyReturnBtn: document.getElementById('setup-lobby-return-btn'),
+        // #1341: restart-pending notice (HACS update, no HA restart yet).
+        setupUpdatePending: document.getElementById('setup-update-pending'),
+        setupUpdateHowtoBtn: document.getElementById('setup-update-howto-btn'),
+        setupUpdateSteps: document.getElementById('setup-update-steps'),
         // Lightning Round (issue #42 mechanics, #285 auto-trigger). The manual
         // start / start-questions / end / again controls were retired; only
         // the display elements + the recap "Continue" button remain.
@@ -1978,6 +1982,8 @@
                 if (sock !== ws) return;
                 reconnectAttempts = 0;
                 updateConnectionStatus('connected');
+                // #1341: a reconnect may follow a restart; re-compare versions.
+                if (typeof checkRestartPending === 'function') checkRestartPending();
                 // Send the token out-of-URL first so the server can grant admin
                 // before admin_connect. On a fresh bootstrap there is no saved
                 // token yet — the server grants admin on the token-less handshake
@@ -5091,6 +5097,59 @@
         return /Android/i.test(ua) && /Home ?Assistant/i.test(ua);
     }
 
+    // ---- #1341: restart-pending notice ----
+    // After a HACS update without a Home Assistant restart the pages (served
+    // from disk, version stamped into <meta name="quizify-version">) run
+    // against the old game server still in memory. /api/quizify/status reports
+    // the loaded code's version; a difference means "restart pending". Both
+    // come from manifest.json as plain strings, so a trimmed string compare is
+    // exact. A failed fetch, a non-JSON answer or a missing/placeholder tag
+    // means no notice: unknown is not a mismatch.
+    var _restartPending = false;
+
+    function _normVersion(v) {
+        return typeof v === 'string' ? v.trim() : '';
+    }
+
+    function _pageVersion() {
+        var m = document.querySelector('meta[name="quizify-version"]');
+        var v = _normVersion(m && m.getAttribute('content'));
+        return v.indexOf('{{') === 0 ? '' : v;
+    }
+
+    function _renderRestartPending() {
+        if (!els.setupUpdatePending) return;
+        // Waits for a quiet screen (same gate as the service-worker reload).
+        var show = _restartPending && window.quizifyIsIdleForReload();
+        els.setupUpdatePending.classList.toggle('hidden', !show);
+    }
+
+    function checkRestartPending() {
+        var page = _pageVersion();
+        if (!page) return Promise.resolve();
+        return fetch('/api/quizify/status', { cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (data) {
+                var loaded = _normVersion(data && data.version);
+                _restartPending = !!loaded && loaded !== page;
+                _renderRestartPending();
+            })
+            .catch(function () { /* no notice on a failed check */ });
+    }
+
+    function initRestartPending() {
+        if (!els.setupUpdatePending) return;
+        if (els.setupUpdateHowtoBtn) {
+            els.setupUpdateHowtoBtn.addEventListener('click', function () {
+                var open = els.setupUpdateSteps.classList.toggle('hidden') === false;
+                els.setupUpdateHowtoBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+        }
+        checkRestartPending();
+        // Quiet screens come and go without an event of their own; re-evaluate.
+        setInterval(_renderRestartPending, 3000);
+    }
+
     // ---- Generate join URL ----
     var _statsLinkBound = false;
 
@@ -5245,6 +5304,7 @@
     // #706: the Stats button sits on the setup screen, so it is bound here
     // rather than on the way into the lobby.
     initStatsLink();
+    initRestartPending();
 
     connect();
     // #1182 L9: the first connection is 'connecting'; nothing to re-establish.

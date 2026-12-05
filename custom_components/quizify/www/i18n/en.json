@@ -328,6 +328,11 @@
     "back": "Back",
     "lobbyStillOpen": "Lobby still open · {count, plural, one{1 player} other{# players}}",
     "backToLobby": "Back to lobby",
+    "updatePendingTitle": "Update downloaded, restart pending",
+    "updatePendingBody": "Some parts of the game won't work until you restart Home Assistant.",
+    "updatePendingHowTo": "How to restart",
+    "updatePendingSteps": "1. Open Home Assistant, Settings, System.\n2. Tap the power icon at the top right, then Restart Home Assistant.\n3. Come back here after about a minute.",
+    "updatePendingOpenSettings": "Open system settings",
     "pickMode": "Pick a mode",
     "apply": "Apply",
     "preset": {

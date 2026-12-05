@@ -328,6 +328,11 @@
     "back": "Retour",
     "lobbyStillOpen": "Salon encore ouvert · {count, plural, one{# joueur} other{# joueurs}}",
     "backToLobby": "Retour au salon",
+    "updatePendingTitle": "Mise à jour téléchargée, redémarrage en attente",
+    "updatePendingBody": "Certaines parties du jeu ne fonctionneront pas tant que vous n'aurez pas redémarré Home Assistant.",
+    "updatePendingHowTo": "Comment redémarrer",
+    "updatePendingSteps": "1. Ouvrez Home Assistant, Paramètres, Système.\n2. Touchez l'icône d'alimentation en haut à droite, puis Redémarrer Home Assistant.\n3. Revenez ici après environ une minute.",
+    "updatePendingOpenSettings": "Ouvrir les paramètres système",
     "pickMode": "Choisis un mode",
     "apply": "Appliquer",
     "preset": {

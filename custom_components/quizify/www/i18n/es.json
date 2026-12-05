@@ -328,6 +328,11 @@
     "back": "Atrás",
     "lobbyStillOpen": "La sala sigue abierta · {count, plural, one{1 jugador} other{# jugadores}}",
     "backToLobby": "Volver a la sala",
+    "updatePendingTitle": "Actualización descargada, reinicio pendiente",
+    "updatePendingBody": "Algunas partes del juego no funcionarán hasta que reinicies Home Assistant.",
+    "updatePendingHowTo": "Cómo reiniciar",
+    "updatePendingSteps": "1. Abre Home Assistant, Ajustes, Sistema.\n2. Toca el icono de encendido arriba a la derecha y elige Reiniciar Home Assistant.\n3. Vuelve aquí pasado aproximadamente un minuto.",
+    "updatePendingOpenSettings": "Abrir ajustes del sistema",
     "pickMode": "Elige un modo",
     "apply": "Aplicar",
     "preset": {
