@@ -25,6 +25,7 @@ import logging
 from typing import TYPE_CHECKING, Any
 
 from custom_components.quizify.const import (
+    DIFFICULTY_DEFAULT,
     ERR_GAME_ALREADY_STARTED,
     ERR_INVALID_ACTION,
     ERR_NO_QUESTIONS_REMAINING,
@@ -43,6 +44,40 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
 # Same logger name as before the move (#1124), so a host's ``logger:`` config
 # for ``custom_components.quizify.server.websocket`` still covers these lines.
 _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
+
+
+def _fill_missing_start_fields(
+    handler: QuizifyWebSocketHandler,
+    game_state: QuizifyGameState,
+    data: dict,
+) -> dict:
+    """Resolve the fields a ``start_game`` payload omits (#1329).
+
+    The host's phone lobby sends ``start_game`` with ``{}``; reading every
+    field with a factory default turned an English evening into a German
+    mixed 10-question game. A field the payload does NOT carry is now resolved
+    the way the HA service path does (``resolve_start_settings``): the last
+    game's settings first, then the lobby's own language/difficulty (pushed by
+    ``set_language`` / ``set_difficulty``). A key the payload does carry, even
+    with a ``None`` value like the host page's "mixed", always wins, so the
+    host page, which sends every field, is unchanged.
+    """
+    fallback = handler.resolve_start_settings(game_state)
+    # The wire spells a multi-pack pick as a list under ``category``.
+    categories = fallback.pop("categories", None)
+    if categories:
+        fallback["category"] = categories
+    if "language" not in fallback and game_state.language:
+        fallback["language"] = game_state.language
+    if (
+        "difficulty" not in fallback
+        and game_state.difficulty
+        and game_state.difficulty != DIFFICULTY_DEFAULT
+    ):
+        # A lobby still on the constructor default says nothing; "medium"
+        # would also narrow the factory mixed pool to medium questions.
+        fallback["difficulty"] = game_state.difficulty
+    return {**fallback, **data}
 
 
 async def handle_start_game(
@@ -83,6 +118,7 @@ async def handle_start_game(
     if game_state.phase != GamePhase.LOBBY:
         game_state.reset_to_lobby()
 
+    data = _fill_missing_start_fields(handler, game_state, data)
     raw_category = data.get("category")
     difficulty = data.get("difficulty")
     num_rounds = data.get("num_rounds", 10)
