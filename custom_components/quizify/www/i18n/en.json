@@ -617,7 +617,7 @@
     "join": "Join as a player",
     "tv": "Open the TV screen",
     "hostTitle": "Are you the host?",
-    "hostHint": "Open this page on the device you started on. To host from here instead, run the action quizify.reset_admin_session in Home Assistant, then reload."
+    "hostHint": "Open this page on the device you started on. To host from here instead, go to Developer tools > Actions in Home Assistant, run \"Quizify: Reset admin session\", then reload this page."
   },
   "page": {
     "titleAdmin": "Quizify — Host",

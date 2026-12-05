@@ -617,7 +617,7 @@
     "join": "Unirse como jugador",
     "tv": "Abrir la pantalla de la tele",
     "hostTitle": "¿Eres el anfitrión?",
-    "hostHint": "Abre esta página en el dispositivo con el que empezaste. Para ser el anfitrión desde aquí, ejecuta la acción quizify.reset_admin_session en Home Assistant y recarga la página."
+    "hostHint": "Abre esta página en el dispositivo con el que empezaste. Para ser el anfitrión desde aquí, ve en Home Assistant a Herramientas para desarrolladores > Acciones, ejecuta «Quizify: Restablecer sesión de administrador» y recarga esta página."
   },
   "page": {
     "titleAdmin": "Quizify — Anfitrión",
