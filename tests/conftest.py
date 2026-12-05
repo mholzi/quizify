@@ -175,7 +175,8 @@ def _quizify_config_dir_is_temporary(tmp_path, monkeypatch):
     ``HARuntime.data_dir`` is ``hass.config.path("quizify")``, and under the
     test harness ``hass.config`` points at
     the harness' ``testing_config/`` — a directory
-    INSIDE the installed venv package (old harness) or the repo (new one), which nothing cleans between runs. So
+    INSIDE the installed venv package (old harness) or the repo (new one),
+    which nothing cleans between runs. So
     every test that set the integration up appended to files there: an
     analytics.json past 100 KB, a question_history.json past 28 KB, a
     question_stats.json, and a presets.json that gained one entry per run.

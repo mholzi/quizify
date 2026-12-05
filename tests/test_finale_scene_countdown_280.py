@@ -311,7 +311,6 @@ pytest.importorskip("tests.ha_harness").require()
 
 from homeassistant import data_entry_flow  # noqa: E402
 from homeassistant.core import HomeAssistant  # noqa: E402
-from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 from custom_components.quizify.const import (  # noqa: E402
     CONF_FINALE_SCENE,
@@ -319,6 +318,7 @@ from custom_components.quizify.const import (  # noqa: E402
     CONF_TTS_ENTITY,
     DOMAIN,
 )
+from tests.ha_harness import MockConfigEntry  # noqa: E402
 
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
 

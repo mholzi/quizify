@@ -25,9 +25,8 @@ def test_no_test_file_imports_a_harness_package_directly() -> None:
             continue
         for number, line in enumerate(path.read_text().splitlines(), 1):
             code = line.split("#", 1)[0].strip()
-            if code.startswith(("import ", "from ", "pytest.importorskip")) and _NAMES.search(
-                code
-            ):
+            starts = code.startswith(("import ", "from ", "pytest.importorskip"))
+            if starts and _NAMES.search(code):
                 offenders.append(f"{path.name}:{number}: {line.strip()}")
     assert not offenders, "route these through tests/ha_harness.py:\n" + "\n".join(
         offenders

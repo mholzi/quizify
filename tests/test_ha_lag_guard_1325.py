@@ -26,8 +26,8 @@ from __future__ import annotations
 
 import json
 import re
-import urllib.error
-import urllib.request
+import subprocess
+import sys
 
 import pytest
 
@@ -58,9 +58,23 @@ def releases_behind(installed: str, stable_versions: list[str]) -> int:
     return len(newer)
 
 
+_FETCH = (
+    "import json, sys, urllib.request;"
+    "print(json.dumps(json.load(urllib.request.urlopen(sys.argv[1], timeout=15))))"
+)
+
+
 def _fetch_stable_versions() -> list[str]:
-    with urllib.request.urlopen(_PYPI, timeout=15) as response:  # noqa: S310
-        data = json.load(response)
+    # A subprocess, because the HA harness disables sockets and DNS inside the
+    # test process (pytest-socket); the guard must really reach PyPI.
+    out = subprocess.run(  # noqa: S603
+        [sys.executable, "-c", _FETCH, _PYPI],
+        capture_output=True,
+        text=True,
+        timeout=30,
+        check=True,
+    ).stdout
+    data = json.loads(out)
     return [
         version
         for version, files in data["releases"].items()
@@ -111,7 +125,7 @@ def test_the_modern_leg_follows_home_assistant_stable() -> None:
 
     try:
         stable = _fetch_stable_versions()
-    except (OSError, urllib.error.URLError, ValueError, KeyError) as err:
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError) as err:
         pytest.skip(f"PyPI unreachable, lag guard not evaluated: {err}")
 
     behind = releases_behind(installed.split("+")[0], stable)
