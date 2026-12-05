@@ -101,9 +101,9 @@ def test_live_finale_frame_carries_the_game_id() -> None:
 _SCRIPT = r"""
 require(%(stub)s);
 function memStore() {
-    var d = {};
+    var d = Object.create(null);
     return {
-        getItem: function (k) { return Object.prototype.hasOwnProperty.call(d, k) ? d[k] : null; },
+        getItem: function (k) { return k in d ? d[k] : null; },
         setItem: function (k, v) { d[k] = String(v); },
         removeItem: function (k) { delete d[k]; }
     };
@@ -116,7 +116,10 @@ var els = { starCard: card };
 %(admin)s
 
 function fresh() { localStorage = memStore(); card.hidden = true; }
-function fin(id, install) { _updateStarCard(id, !!install); return card.hidden ? 0 : 1; }
+function fin(id, install) {
+    _updateStarCard(id, !!install);
+    return card.hidden ? 0 : 1;
+}
 var out = {};
 
 // 1st game hidden, 2nd shown, reload of the 2nd still shown, 3rd never.
