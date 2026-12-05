@@ -180,8 +180,9 @@ async def test_admin_required_type_rejected_for_non_admin(
     assert game.phase == GamePhase.LOBBY
 
     # Spy on the handler the type dispatches to so we can assert it never ran.
-    handler_fn, admin_required = h._DISPATCH[msg_type]
-    assert admin_required is True, f"{msg_type} should be admin_required"
+    handler_fn, capability = h._DISPATCH[msg_type]
+    # #1346: the boolean admin flag became a HostCapability.
+    assert capability.needs_host, f"{msg_type} should be admin_required"
 
     await h._handle_message(rogue_ws, {"type": msg_type}, is_admin=False)
 
@@ -225,8 +226,8 @@ def test_dispatch_table_admin_flags_match_expected(
     h = _handler(game, tmp_path)
     table = h._DISPATCH
 
-    actual_admin = {t for t, (_, req) in table.items() if req}
-    actual_non_admin = {t for t, (_, req) in table.items() if not req}
+    actual_admin = {t for t, (_, cap) in table.items() if cap.needs_host}
+    actual_non_admin = {t for t, (_, cap) in table.items() if not cap.needs_host}
 
     assert actual_admin == ADMIN_REQUIRED_TYPES
     assert actual_non_admin == NON_ADMIN_TYPES

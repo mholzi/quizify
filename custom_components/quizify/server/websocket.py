@@ -30,6 +30,7 @@ from custom_components.quizify.server import (
     batched_updates,
     game_broadcasts,
     game_commands,
+    host_identity,
     hot_seat_handlers,
     join_handlers,
     lightning_handlers,
@@ -45,6 +46,7 @@ from custom_components.quizify.server.broadcasters import (
     WagerBroadcaster,
 )
 from custom_components.quizify.server.connection import ConnectionManager
+from custom_components.quizify.server.host_identity import HostCapability
 from custom_components.quizify.server.interrupted_game import InterruptedGameMarker
 from custom_components.quizify.server.origin import reject_cross_origin
 from custom_components.quizify.server.rate_limit import SlidingWindowLimiter
@@ -113,10 +115,18 @@ MSG_HOUSE_PROBE = "house_probe"
 MSG_SET_LANGUAGE = "set_language"
 MSG_SET_DIFFICULTY = "set_difficulty"
 
-# Admin messages that require WS-level admin (a real ?role=admin tab) rather
-# than the admin-as-player relaxation ``_is_authorized_admin`` allows. These
-# two reach Home Assistant service calls with host-supplied entity ids (#724).
-_WS_ADMIN_ONLY = frozenset({MSG_CONFIGURE_TTS, MSG_CONFIGURE_HOUSE, MSG_HOUSE_PROBE})
+# Which connection may send what is one rule since #1346: every message type
+# carries a ``HostCapability`` (the ``_DISPATCH`` entries below, and
+# ``_OUT_OF_BAND_CAPABILITY`` for the two routed before the table) and
+# ``host_identity.may`` is the only place that checks it. The three admin
+# messages that reach Home Assistant service calls with host-supplied entity
+# ids (#724) carry ``HostCapability.ADMIN_TAB``.
+_OUT_OF_BAND_CAPABILITY: dict[str, HostCapability] = {
+    # Hands out the admin session token: a real ?role=admin tab only.
+    MSG_ADMIN_CONNECT: HostCapability.ADMIN_TAB,
+    # The recovery escape hatch (#207).
+    MSG_RESET_GAME: HostCapability.HOST_OR_ORPHANED,
+}
 MSG_CREATE_TEAM = "create_team"
 MSG_JOIN_TEAM = "join_team"
 MSG_LEAVE_TEAM = "leave_team"
@@ -730,13 +740,17 @@ class QuizifyWebSocketHandler:
             await self._conn.send_error(ws, ERR_GAME_NOT_STARTED, "No active game")
             return
 
-        # ``admin_connect`` and ``reset_game`` use a different / special
-        # authorization path than the boolean ``admin_required`` table below,
-        # so they are handled out-of-band first.
+        # ``admin_connect`` and ``reset_game`` are routed before the dispatch
+        # table (own handlers, own refusals), but authorized by the same rule
+        # as everything in it: ``host_identity.may`` (#1346).
         if msg_type == MSG_ADMIN_CONNECT:
-            # WS-level admin only (not the player-as-admin ``_is_authorized_admin``
-            # relaxation) — an admin_connect must come from a real ?role=admin tab.
-            if not is_admin:
+            # A real ?role=admin tab only, not the crowned player. Refused
+            # with INVALID_ACTION / "Admin only" and no warning: admin.js
+            # reads exactly that pair as "this page is not the host"
+            # (#586, #1053, #1201).
+            if not self._may(
+                ws, is_admin, game_state, _OUT_OF_BAND_CAPABILITY[msg_type]
+            ):
                 await self._conn.send_error(ws, ERR_INVALID_ACTION, "Admin only")
                 return
             await self._handle_admin_connect(ws, game_state)
@@ -750,7 +764,9 @@ class QuizifyWebSocketHandler:
             # the host has no other way back to a clean lobby. Reset is safe
             # and idempotent — it can only return the game to its initial
             # state, never escalate privilege — so this cannot be abused.
-            if not self._is_reset_authorized(ws, is_admin, game_state):
+            if not self._may(
+                ws, is_admin, game_state, _OUT_OF_BAND_CAPABILITY[msg_type]
+            ):
                 await self._conn.send_error(
                     ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
                 )
@@ -767,56 +783,48 @@ class QuizifyWebSocketHandler:
             await self._conn.send_error(ws, ERR_INVALID_ACTION, "Unknown message type")
             return
 
-        handler, admin_required = entry
+        handler, capability = entry
 
-        # #724: two admin messages need WS-level admin, not the
-        # admin-as-player relaxation. ``configure_house`` and ``configure_tts``
-        # forward host-supplied entity ids into light.turn_on, scene.turn_on,
-        # media_player.play_media and tts.speak - Home Assistant service calls
-        # against the whole house. The ``is_admin: true`` join claim (#208) was
-        # accepted as "claim the single admin slot of the quiz"; it was never
-        # meant to reach HA services, and a host who runs the game from the
-        # ?role=admin tab leaves that player slot free all evening for any
-        # guest to take. Same bar as ``admin_connect`` above.
-        # Same bar, same reason, different carrier: the ``tts`` and ``house``
-        # blocks ride the start payload straight into ``_apply_tts_config`` /
-        # ``_apply_house_config``. A player-admin may still start the game (that
-        # IS the #208 flow) — the room's lights, speakers and scenes just stay on
-        # whatever the host configured. Stripped here rather than in the handler
-        # so the authoritative ``is_admin`` decides, not a second lookup.
-        if msg_type == MSG_START_GAME and not is_admin:
+        if not self._may(ws, is_admin, game_state, capability):
+            # Centralized guard — same error code/message for every refused
+            # command (#586). ``HostCapability.HOST`` accepts either WS-level
+            # admin (admin tab via ?role=admin) OR the player whose session
+            # wears the crown (admin-as-player flow, #208): without that
+            # relaxation the admin-as-player flow could never advance
+            # LOBBY → QUESTION_ACTIVE. ``HostCapability.ADMIN_TAB`` (#724)
+            # does not: ``configure_house``, ``configure_tts`` and
+            # ``house_probe`` forward host-supplied entity ids into
+            # light.turn_on, scene.turn_on, media_player.play_media and
+            # tts.speak - Home Assistant service calls against the whole
+            # house. The ``is_admin: true`` join claim was accepted as "claim
+            # the single admin slot of the quiz"; it was never meant to reach
+            # HA services.
+            _LOGGER.warning(
+                "Refused %s from a connection without the %s capability — "
+                "the client is told, not just ignored (#586, #724)",
+                msg_type,
+                capability.value,
+            )
+            await self._conn.send_error(
+                ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
+            )
+            return
+
+        # #724, same bar, different carrier: the ``tts`` and ``house`` blocks
+        # ride the start payload straight into ``_apply_tts_config`` /
+        # ``_apply_house_config``. A crowned player may still start the game
+        # (that IS the #208 flow) — the room's lights, speakers and scenes
+        # just stay on whatever the host configured. Stripped here rather
+        # than in the handler so the same rule decides, not a second lookup.
+        if msg_type == MSG_START_GAME and not self._may(
+            ws, is_admin, game_state, HostCapability.ADMIN_TAB
+        ):
             if data.get("tts") or data.get("house"):
                 _LOGGER.warning(
                     "Dropped the tts/house blocks of start_game from a "
                     "connection without the WS admin role (#724)"
                 )
             data = {k: v for k, v in data.items() if k not in ("tts", "house")}
-
-        if msg_type in _WS_ADMIN_ONLY and not is_admin:
-            _LOGGER.warning(
-                "Refused %s from a connection without the WS admin role (#724)",
-                msg_type,
-            )
-            await self._conn.send_error(
-                ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
-            )
-            return
-
-        if admin_required and not self._is_authorized_admin(ws, is_admin, game_state):
-            # Centralized admin guard — same error code/message as the legacy
-            # per-type checks. ``_is_authorized_admin`` accepts either WS-level
-            # admin (admin tab via ?role=admin) OR a player whose session has
-            # is_admin=True (admin-as-player flow). Without that relaxation the
-            # admin-as-player flow could never advance LOBBY → QUESTION_ACTIVE.
-            _LOGGER.warning(
-                "Refused admin command %s from a connection without the admin "
-                "role — the client is told, not just ignored (#586)",
-                msg_type,
-            )
-            await self._conn.send_error(
-                ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
-            )
-            return
 
         # Every handler in ``_DISPATCH`` is normalized to the uniform
         # ``(self, ws, data, game_state)`` signature (arity mismatches are
@@ -1510,6 +1518,16 @@ class QuizifyWebSocketHandler:
     # Admin auth helper
     # ------------------------------------------------------------------
 
+    def _may(
+        self,
+        ws: web.WebSocketResponse,
+        is_admin: bool,
+        game_state: QuizifyGameState,
+        capability: HostCapability,
+    ) -> bool:
+        """Delegate: see :func:`host_identity.may`, the one host rule (#1346)."""
+        return host_identity.may(self, ws, is_admin, game_state, capability)
+
     def _is_authorized_admin(
         self, ws: web.WebSocketResponse, is_admin: bool, game_state: QuizifyGameState
     ) -> bool:
@@ -2020,7 +2038,7 @@ class QuizifyWebSocketHandler:
     # Static message-dispatch table (#363)
     # ------------------------------------------------------------------
     # Built ONCE at class-definition time — NOT rebuilt per inbound message.
-    # Maps message-type → (handler, admin_required). Every handler is adapted
+    # Maps message-type → (handler, HostCapability) (#1346). Every handler is adapted
     # to the uniform ``(self, ws, data, game_state)`` signature so the
     # centralized guard in ``_handle_message`` invokes them identically,
     # regardless of whether the underlying ``_handle_*`` method also needs
@@ -2034,138 +2052,138 @@ class QuizifyWebSocketHandler:
                  QuizifyGameState],
                 Any,
             ],
-            bool,
+            HostCapability,
         ],
     ] = {
         # --- non-admin (player) message types ---
         MSG_JOIN: (
             lambda self, ws, data, gs: self._handle_join(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_SUBMIT_ANSWER: (
             lambda self, ws, data, gs: self._handle_submit_answer(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_USE_POWERUP: (
             lambda self, ws, data, gs: self._handle_use_powerup(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_LIGHTNING_ANSWER: (
             lambda self, ws, data, gs: self._handle_lightning_answer(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_RECONNECT: (
             lambda self, ws, data, gs: self._handle_reconnect(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_GET_STATE: (
             lambda self, ws, data, gs: self._handle_get_state(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_REACTION: (
             lambda self, ws, data, gs: self._handle_reaction(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_SUBMIT_WAGER: (
             lambda self, ws, data, gs: self._handle_submit_wager(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_HOT_SEAT_BID: (
             lambda self, ws, data, gs: hot_seat_handlers.handle_hot_seat_bid(
                 self, ws, data, gs
             ),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_HOT_SEAT_BET: (
             lambda self, ws, data, gs: hot_seat_handlers.handle_hot_seat_bet(
                 self, ws, data, gs
             ),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_HOT_SEAT_ANSWER: (
             lambda self, ws, data, gs: hot_seat_handlers.handle_hot_seat_answer(
                 self, ws, data, gs
             ),
-            False,
+            HostCapability.ANYONE,
         ),
-        # --- admin-required message types ---
+        # --- host message types (HOST; ADMIN_TAB for the #724 three) ---
         MSG_START_GAME: (
             lambda self, ws, data, gs: self._handle_start_game(ws, data, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_NEXT_QUESTION: (
             lambda self, ws, data, gs: self._handle_next_question(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_NEXT_ROUND: (
             lambda self, ws, data, gs: self._handle_next_question(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_ADMIN_SKIP: (
             lambda self, ws, data, gs: self._handle_admin_skip(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_END_GAME: (
             lambda self, ws, data, gs: self._handle_end_game(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_PLAY_AGAIN: (
             lambda self, ws, data, gs: self._handle_play_again(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_BACK_TO_LOBBY: (
             lambda self, ws, data, gs: self._handle_back_to_lobby(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_PAUSE_GAME: (
             lambda self, ws, data, gs: self._handle_pause_game(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_RESUME_GAME: (
             lambda self, ws, data, gs: self._handle_resume_game(ws, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_KICK_PLAYER: (
             lambda self, ws, data, gs: self._handle_kick_player(ws, data, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_SET_SCORING: (
             lambda self, ws, data, gs: self._handle_set_scoring(ws, data, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_CONFIGURE_TTS: (
             lambda self, ws, data, gs: self._handle_configure_tts(ws, data, gs),
-            True,
+            HostCapability.ADMIN_TAB,
         ),
         MSG_CONFIGURE_HOUSE: (
             lambda self, ws, data, gs: self._handle_configure_house(ws, data, gs),
-            True,
+            HostCapability.ADMIN_TAB,
         ),
         MSG_HOUSE_PROBE: (
             lambda self, ws, data, gs: settings_handlers.handle_house_probe(
                 self, ws, data, gs
             ),
-            True,
+            HostCapability.ADMIN_TAB,
         ),
         MSG_SET_LANGUAGE: (
             lambda self, ws, data, gs: self._handle_set_language(ws, data, gs),
-            True,
+            HostCapability.HOST,
         ),
         MSG_SET_DIFFICULTY: (
             lambda self, ws, data, gs: self._handle_set_difficulty(ws, data, gs),
-            True,
+            HostCapability.HOST,
         ),
         # --- teams (#365): player messages, refused outside the lobby ---
         MSG_CREATE_TEAM: (
             lambda self, ws, data, gs: self._handle_create_team(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_JOIN_TEAM: (
             lambda self, ws, data, gs: self._handle_join_team(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
         MSG_LEAVE_TEAM: (
             lambda self, ws, data, gs: self._handle_leave_team(ws, data, gs),
-            False,
+            HostCapability.ANYONE,
         ),
     }
