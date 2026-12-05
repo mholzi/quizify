@@ -878,6 +878,8 @@
         return _scoreDeltas.html(name);
     }
 
+    var MAX_FLOATING_REACTIONS = 24;
+
     function showDashboardReaction(emoji) {
         // Reveal only. Over a live question the movement competes with
         // reading the answers, which is the one thing the board is for.
@@ -889,6 +891,10 @@
         el.className = 'dashboard-floating-reaction';
         el.textContent = emoji;
         el.style.left = (6 + Math.random() * 84) + '%';
+        // #1340: cap concurrent floaters; drop the oldest so fresh ones show.
+        while (els.reactionLayer.children.length >= MAX_FLOATING_REACTIONS) {
+            els.reactionLayer.removeChild(els.reactionLayer.firstChild);
+        }
         els.reactionLayer.appendChild(el);
         setTimeout(function () {
             if (el.parentNode) el.parentNode.removeChild(el);

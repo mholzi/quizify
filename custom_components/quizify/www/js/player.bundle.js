@@ -6169,6 +6169,8 @@
         }
     }
 
+    var MAX_FLOATING_REACTIONS = 12;
+
     function showFloatingReaction(emoji, playerName) {
         var container = document.getElementById('reaction-container');
         if (!container) return;
@@ -6177,6 +6179,9 @@
         el.className = 'floating-reaction';
         el.textContent = emoji;
         el.style.left = (20 + Math.random() * 60) + '%';
+        while (container.children.length >= MAX_FLOATING_REACTIONS) {
+            container.removeChild(container.firstChild);
+        }
         container.appendChild(el);
 
         setTimeout(function () {
