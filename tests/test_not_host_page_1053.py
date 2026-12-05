@@ -82,8 +82,8 @@ DESIGN_EN = {
     "hostTitle": "Are you the host?",
     "hostHint": (
         "Open this page on the device you started on. To host from here "
-        "instead, run the action quizify.reset_admin_session in Home "
-        "Assistant, then reload."
+        "instead, go to Developer tools > Actions in Home Assistant, run "
+        "\"Quizify: Reset admin session\", then reload this page."
     ),
 }
 
@@ -606,7 +606,7 @@ def test_the_view_holds_no_control_only_two_plain_links() -> None:
 def test_the_view_shows_the_host_token_nowhere() -> None:
     """The only way back it names is the Home Assistant service."""
     view = _not_host_view()
-    assert any("quizify.reset_admin_session" in t for t in view.text)
+    assert any("Quizify: Reset admin session" in t for t in view.text)
     markup = " ".join(view.text).lower()
     assert "token" not in markup
     source = _ADMIN_JS.read_text("utf-8")

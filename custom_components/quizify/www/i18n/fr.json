@@ -617,7 +617,7 @@
     "join": "Jouer",
     "tv": "Ouvrir l’écran de la télé",
     "hostTitle": "Tu es l’animateur ?",
-    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, exécute l’action quizify.reset_admin_session dans Home Assistant, puis recharge."
+    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, va dans Home Assistant sous Outils de développement > Actions, exécute « Quizify : Réinitialiser la session admin », puis recharge cette page."
   },
   "page": {
     "titleAdmin": "Quizify — Animateur",
