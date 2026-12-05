@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import time
 from pathlib import Path
+from unittest.mock import patch
 
 import pytest
 
@@ -206,3 +207,43 @@ def test_teams_are_untouched_when_nobody_formed_one(tmp_path: Path) -> None:
     result = st.submit_answer("Solo", 0)
     assert isinstance(result, AnswerResult)
     assert result.player_id == "Solo"
+
+
+def test_a_pause_does_not_hand_the_earlier_answer_the_full_bonus(
+    game: QuizifyGameState,
+) -> None:
+    """#1336: resume shifts the round clock, so the stamps must follow.
+
+    Anna answers 4 s into the round, the game pauses for 10 s. The bonus must
+    be computed from the 4 s of real play, not clamped to zero elapsed.
+    """
+    correct = _correct_index(game)
+    team = _team(game)
+    start = game._round_start_time
+    assert start is not None
+    game.submit_answer("Anna", correct)
+    team.answered_at = start + 4.0
+
+    real_monotonic = time.monotonic
+    base = real_monotonic()
+    clock = {"now": base}
+    with patch("time.monotonic", lambda: clock["now"]):
+        assert game.pause()
+        clock["now"] = base + 10.0
+        assert game.resume()
+
+    assert game._round_start_time == pytest.approx(start + 10.0, abs=0.5)
+    elapsed = team.answered_at - game._round_start_time
+    assert elapsed == pytest.approx(4.0, abs=0.5)
+
+    game.evaluate_round()
+    paused_points = team.score
+
+    game2_elapsed_zero = None  # reference: instant answer scores more
+    game.start_next_question()
+    game.submit_answer("Anna", _correct_index(game))
+    team.answered_at = game._round_start_time
+    before = team.score
+    game.evaluate_round()
+    game2_elapsed_zero = team.score - before
+    assert paused_points < game2_elapsed_zero
