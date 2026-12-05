@@ -52,6 +52,7 @@ from custom_components.quizify.server.interrupted_game import InterruptedGameMar
 from custom_components.quizify.server.origin import reject_cross_origin
 from custom_components.quizify.server.rate_limit import SlidingWindowLimiter
 from custom_components.quizify.server.round_message_builder import RoundMessageBuilder
+from custom_components.quizify.server.round_tasks import RoundTasks
 from custom_components.quizify.server.serializers import (
     serialize_state_snapshot,
 )
@@ -281,6 +282,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             # cannot act on the next setup's game or arm timers after teardown.
             return None if self._retired else game_state_provider()
 
+        self._round_tasks = RoundTasks()
         self._runtime = runtime
         self._get_game_state = _game_unless_retired
         self._conn = ConnectionManager(runtime, _game_unless_retired)
@@ -291,19 +293,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # __init__.py setup/teardown) use a contract-bearing accessor instead
         # of reaching into the private ``_conn`` attribute. Backed by
         # ``_conn`` so test fixtures that assign ``handler._conn`` still work.
-        self._timer_tick_task: asyncio.Task | None = None
-        # Closes the final round's betting window at its deadline (#656).
-        # Cancelled together with the tick task, so every path that stops a
-        # round (reset, end, skip, next question) stops this too.
-        self._wager_window_task: asyncio.Task | None = None
-        # Deferred-pause task scheduled by _handle_disconnect when the
-        # admin-as-player WS closes mid-question. Cancelled by reconnect
-        # or join when admin comes back within ADMIN_REDIRECT_GRACE.
-        self._admin_pause_task: asyncio.Task | None = None
-        # Starts the next question when the reveal's auto-advance pause runs
-        # out (#1249). Round-scoped: every advance, end, reset and start
-        # cancels it, so a pause can never outlive the reveal it belongs to.
-        self._auto_advance_task: asyncio.Task | None = None
         # Last value of the host-presence flag actually put on the wire (#842),
         # so the announcer broadcasts transitions rather than every socket
         # event. None until the first announcement.
@@ -313,10 +302,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # task and is held here for the same reason every other fire-and-forget
         # task in this file is: so it is not garbage-collected mid-flight.
         self._host_presence_task: asyncio.Task | None = None
-        # Drives the fast lightning-round loop (issue #42). Distinct from
-        # the normal per-question tick task so the two modes can't fight.
-        self._lightning_task: asyncio.Task | None = None
-        self._hot_seat_task: asyncio.Task | None = None
         # The house-beat hub (#1347): every game beat fans out to the narrator
         # and the HA event emitter from here, not from this class. The
         # announcer and emitter are optional and wired by __init__.py after
@@ -386,8 +371,6 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # player hammering one emoji collapses to a single float per window
         # while distinct reactions still get through. Wire shape is unchanged —
         # one ``reaction`` message per distinct buffered reaction.
-        self._reaction_buffer: dict[tuple[str, str], None] = {}
-        self._reaction_flush_task: asyncio.Task | None = None
         # Reveal reaction-BONUS coalescing (#416). Each distinct reactor's first
         # reveal reaction used to broadcast its own ``reaction_bonus`` carrying a
         # FULL serialized leaderboard (up to P×P frames in a reaction-mashing
@@ -410,15 +393,10 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # join/leave animation; the ``players`` list is always authoritative,
         # re-serialized from live game state at flush time (correctness: the
         # final roster is always sent).
-        self._roster_dirty: bool = False
-        self._roster_last_type: str = "player_joined"
-        self._roster_flush_task: asyncio.Task | None = None
         # #619: answer-progress rides its own coalescing window, same shape as
         # the roster one (#453). A broadcast per accepted answer would be the
         # O(N²) fan-out that #453 removed, re-introduced on a hotter path — a
         # room of eight taps eight times per round, not once per game.
-        self._progress_dirty = False
-        self._progress_flush_task: asyncio.Task | None = None
 
     # ------------------------------------------------------------------
     # The four fan-out objects the drivers actually talk to (#881)
