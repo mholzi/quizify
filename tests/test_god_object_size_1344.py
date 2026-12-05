@@ -1,0 +1,32 @@
+"""Guard for #1344: the three god objects must not grow.
+
+``websocket.py``, ``game/state.py`` and ``www/js/admin.js`` keep collecting
+code. This test caps each at its current line count. The numbers may only go
+DOWN: when you move code out of one of these files, lower its cap here.
+"""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent / "custom_components/quizify"
+
+# Only ever lower these. (state.py was 3026 before the PowerUpController split.)
+MAX_LINES = {
+    "server/websocket.py": 2001,
+    "game/state.py": 2831,
+    "www/js/admin.js": 5736,
+}
+
+
+def test_god_objects_do_not_grow() -> None:
+    """Each tracked file stays at or below its cap."""
+    over = {}
+    for rel, cap in MAX_LINES.items():
+        lines = len((ROOT / rel).read_text(encoding="utf-8").splitlines())
+        if lines > cap:
+            over[rel] = f"{lines} > {cap}"
+    assert not over, (
+        f"God objects grew (#1344): {over}. Move code into its own module "
+        "instead, or, if you split code out, lower the cap in this test."
+    )
