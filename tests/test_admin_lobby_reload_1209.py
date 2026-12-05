@@ -42,6 +42,7 @@ from tests.test_not_host_page_1053 import _block, _Room, _token_in
 
 _REPO = Path(__file__).resolve().parent.parent
 _ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_CLIENT_CORE = _REPO / "custom_components" / "quizify" / "www" / "js" / "client-core.js"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
 _NEEDS_NODE = pytest.mark.skipif(
@@ -134,12 +135,6 @@ QZ.els(['setup-screen', 'lobby-screen', 'game-view', 'not-host-screen',
 window.QuizifyRenderShared = {
     rosterList: function (p) { return Array.isArray(p) ? p : Object.values(p || {}); }
 };
-var saved = [];
-window.QuizifyClientCore = {
-    // #1212: the host seat, in this tab; never the shared player session.
-    saveHostSeat: function (t, n) { saved.push([t, n]); }
-};
-
 // One tab's sessionStorage: it survives page() (the reload), nothing else does.
 var store = {};
 var sessionStorage = {
@@ -149,6 +144,11 @@ var sessionStorage = {
     setItem: function (k, v) { store[k] = String(v); },
     removeItem: function (k) { delete store[k]; }
 };
+global.sessionStorage = sessionStorage;
+global.localStorage = { getItem: function () { return null; },
+                        setItem: function () {}, removeItem: function () {} };
+// #1346: the real owner of the host seat (#1212), on this tab's store.
+QZ.load(%(client_core)s);
 var location = { href: 'http://quizify.local/quizify/admin', search: '' };
 window.location = location;
 
@@ -193,7 +193,7 @@ function initJoinUrl() { joinUrl += 1; }
 function page() {
     _adminJoinedAs = null; _redirecting = false; currentPhase = 'LOBBY';
     _notHost = false; _hostConfirmedSock = null; ws = {};
-    sent = []; applied = []; joinUrl = 0; saved = [];
+    sent = []; applied = []; joinUrl = 0;
     selectedRounds = 10; selectedDifficulty = 'medium'; selectedTimer = 30;
     selectedLightning = true; selectedHotSeat = true; selectedPowerups = true;
     selectedWager = true; selectedLanguage = 'en'; selectedCategories = [];
@@ -263,7 +263,6 @@ def _run(steps: str) -> dict:
         m.group(0)
         for pat in (
             r"^\s*var LOBBY_RELOAD_KEY = .*;$",
-            r"^\s*var ADMIN_SEAT_TOKEN_KEY = .*;$",
             r"^\s*var _notHost = false;$",
             r"^\s*var _hostConfirmedSock = null;$",
         )
@@ -272,6 +271,7 @@ def _run(steps: str) -> dict:
     reset = "_lobbyReloadDone = false;" if "_lobbyReloadDone" in source else ""
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
+        "client_core": json.dumps(str(_CLIENT_CORE)),
         "code": "\n\n".join(
             [*flags, "var _lobbyReloadDone = false;"]
             + [b for b in (_block(source, sig) for sig in _BLOCKS) if b]
@@ -300,8 +300,9 @@ def test_a_reload_in_the_lobby_takes_the_seat_and_the_lobby_back() -> None:
         R.joinUrl = joinUrl;
         R.joinedAs = _adminJoinedAs;
         routeMessage({ type: 'reconnected', session_token: 'seat-2' });
-        R.seatToken = store.quizify_admin_seat_token;
-        R.saved = saved;
+        R.seatToken = store.quizify_host_seat_token;
+        R.seatName = store.quizify_host_seat_name;
+        R.oldKey = store.quizify_admin_seat_token || null;
         """
     )
     assert r["beforeAnswer"] == ["setup"]
@@ -331,11 +332,12 @@ def test_a_reload_in_the_lobby_takes_the_seat_and_the_lobby_back() -> None:
         }
     ], "Start after the reload sends what the host picked, not the defaults"
     assert r["joinedAs"] == "Host"
-    # The rotated token replaces the dead one in both stores: this tab's and
-    # the host seat the redirect at Start reconnects by (#1212: also this
-    # tab's own, never the shared player session).
+    # The rotated token replaces the dead one in the host seat, the one
+    # store the next reload and the redirect at Start both read (#1346;
+    # #1212: this tab's own, never the shared player session).
     assert r["seatToken"] == "seat-2"
-    assert r["saved"] == [["seat-2", "Host"]]
+    assert r["seatName"] == "Host"
+    assert r["oldKey"] is None, "no second copy of the seat (#1346)"
 
 
 @_NEEDS_NODE
@@ -358,7 +360,7 @@ def test_only_the_host_confirmation_acts() -> None:
 @pytest.mark.parametrize(
     "setup",
     [
-        "delete store.quizify_admin_seat_token;",
+        "delete store.quizify_host_seat_token;",
         "ROSTER = [{ name: 'Guest', connected: true }];",
         "sessionStorage.removeItem('quizify_admin_name');",
     ],
@@ -372,7 +374,7 @@ def test_no_reconnect_without_a_seat_of_our_own(setup: str) -> None:
         {setup}
         confirm();
         R.sent = types(); R.view = active();
-        R.seatToken = store.quizify_admin_seat_token || null;
+        R.seatToken = store.quizify_host_seat_token || null;
         """
     )
     assert "reconnect" not in r["sent"]
@@ -418,7 +420,7 @@ def test_a_failed_reconnect_forgets_the_token() -> None:
         hostJoinsAndOpensLobby();
         page(); confirm();
         routeMessage({ type: 'reconnect_failed', reason: 'unknown' });
-        R.seatToken = store.quizify_admin_seat_token || null;
+        R.seatToken = store.quizify_host_seat_token || null;
         """
     )
     assert r["seatToken"] is None
@@ -432,16 +434,20 @@ def test_a_failed_reconnect_forgets_the_token() -> None:
         ("backButton();", True),
         # Reset / new game from any surface.
         ("routeMessage({ type: 'game_reset' });", False),
-        # The game started (from any surface) without the host playing.
+        # The game started (from any surface). The lobby is gone, the seat
+        # is not: a started game does not end it (#1346); the server still
+        # holds it, and only a lobby frame that lists it lets this page use
+        # it again.
         (
             "_adminJoinedAs = null; sessionStorage.removeItem('quizify_admin_name');"
             " routeMessage({ type: 'game_state', phase: 'QUESTION_ACTIVE' });",
-            False,
+            True,
         ),
         # The game started with the host playing along: this tab becomes
-        # the player page; a later /quizify/admin here (player-end "New
-        # game") must start on setup.
-        ("routeMessage({ type: 'game_state', phase: 'QUESTION_ACTIVE' });", False),
+        # the player page, which resumes on the same seat (#1212, #1346); a
+        # later /quizify/admin here (player-end "New game") must start on
+        # setup.
+        ("routeMessage({ type: 'game_state', phase: 'QUESTION_ACTIVE' });", True),
     ],
     ids=["back-to-setup", "reset", "game-started", "redirect-at-start"],
 )
@@ -453,7 +459,7 @@ def test_leaving_the_lobby_reloads_onto_setup(
         hostJoinsAndOpensLobby();
         {leave}
         R.lobbyKey = store.quizify_admin_lobby || null;
-        R.seatToken = !!store.quizify_admin_seat_token;
+        R.seatToken = !!store.quizify_host_seat_token;
         page();
         _redirecting = false;
         confirm([]);

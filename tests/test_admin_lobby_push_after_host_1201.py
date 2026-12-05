@@ -58,6 +58,9 @@ console.warn = function () {};
 
 var made = [];
 window.QuizifyClientCore = {
+    // #1346: no host seat in this tab.
+    getHostSeat: function () { return { token: null, name: null, game: null }; },
+    clearHostSeat: function () {},
     backoffDelay: function () { return 1000; },
     createSocket: function (path, opts) {
         var s = { readyState: 0, opts: opts, sent: [],

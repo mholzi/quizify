@@ -249,6 +249,11 @@ function showErrorToast(message) { TOASTS.push(message); }
 function _LOG_UNDELIVERED() {}
 function _t(key) { return key; }
 window.QuizifyI18n = { t: function (key) { return key; } };
+// #1346: no host seat in this tab.
+window.QuizifyClientCore = {
+    getHostSeat: function () { return { token: null, name: null, game: null }; },
+    clearHostSeat: function () {}
+};
 var HANDLED = [];
 function handleGameState(msg) { HANDLED.push(msg); }
 function handleScoringStatus() {}

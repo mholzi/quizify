@@ -57,6 +57,25 @@
     // tab and survives its reload and the same-tab redirect, which is all
     // the host seat needs. A player page never reads these keys; only a page
     // that called useHostSeat() does, and only from its own tab.
+    //
+    // #1346: this module is the ONLY owner of the host seat on the client.
+    // The admin page used to keep a second copy of the same token
+    // ('quizify_admin_seat_token') with a shorter life, cleared when the game
+    // started, while this one had to outlive the redirect. One seat, one
+    // store, one lifetime:
+    //
+    //   The host seat lives in this tab from the server's `joined` until the
+    //   seat itself ends: a reset (`game_reset`, or the player page's
+    //   forgetIdentity on reset / kick / refused rejoin / New game), a
+    //   `reconnect_failed` for it, or SESSION_MAX_AGE_MS. Starting the game
+    //   does NOT end it: the redirect to /quizify/player resumes on it.
+    //
+    // Which page may *use* it is a separate rule, kept by the callers: the
+    // admin page takes it back over its own socket only in the lobby
+    // (#1209, admin.js _resumeLobbyAfterReload), the player page only under
+    // ?admin=true (#1212, useHostSeat). Every write of a rotated token goes
+    // here, so whichever page holds the seat next reconnects with the live
+    // token, never a dead copy.
     var HOST_SEAT_KEYS = {
         token: 'quizify_host_seat_token',
         name: 'quizify_host_seat_name',
@@ -109,6 +128,26 @@
         _write(_tab(), HOST_SEAT_KEYS, token, name);
     }
 
+    /**
+     * The host's seat as this tab holds it, for the admin page (#1346).
+     * Same age rule as the player page's read; never the shared player
+     * session, whatever useHostSeat() says.
+     */
+    function getHostSeat() {
+        try {
+            var own = _tab();
+            return (own && _read(own, HOST_SEAT_KEYS, true)) ||
+                { token: null, name: null, game: null };
+        } catch (e) {
+            return { token: null, name: null, game: null };
+        }
+    }
+
+    /** The host's seat has ended (#1346): forget it in this tab. */
+    function clearHostSeat() {
+        _clear(_tab(), HOST_SEAT_KEYS);
+    }
+
     // #1193: written from every snapshot that carries `game_id` while this
     // phone holds a seat, so it follows the seat from the lobby into the
     // game and on into the next one after "Play again".
@@ -135,13 +174,9 @@
 
     function getSession() {
         try {
-            if (_hostSeat) {
-                // Only this tab's own host seat: never the shared player
-                // session, which may be a guest's on this browser.
-                var own = _tab();
-                return (own && _read(own, HOST_SEAT_KEYS, true)) ||
-                    { token: null, name: null, game: null };
-            }
+            // Only this tab's own host seat: never the shared player
+            // session, which may be a guest's on this browser.
+            if (_hostSeat) return getHostSeat();
             var durable = _durable();
             var found = durable && _read(durable, PLAYER_KEYS, true);
             // A tab that was open across the update still holds its session
@@ -167,7 +202,7 @@
     function clearSession() {
         // The host seat page leaves the shared player session alone: it may
         // be a guest's on the same browser.
-        if (_hostSeat) { _clear(_tab(), HOST_SEAT_KEYS); return; }
+        if (_hostSeat) { clearHostSeat(); return; }
         [_durable(), _tab()].forEach(function (store) { _clear(store, PLAYER_KEYS); });
     }
 
@@ -439,8 +474,9 @@
     }
 
     // The key names and `socketUrl` stay private: saveSession /
-    // getSession / clearSession (and saveHostSeat / useHostSeat for the
-    // host's own seat, #1212) are the only way in, which is the whole point
+    // getSession / clearSession (and saveHostSeat / getHostSeat /
+    // clearHostSeat / useHostSeat for the host's own seat, #1212, #1346)
+    // are the only way in, which is the whole point
     // of #787 — one owner for the spelling — and `createSocket` is the only
     // caller a page ever needs.
     window.QuizifyClientCore = {
@@ -449,6 +485,8 @@
         getSession: getSession,
         clearSession: clearSession,
         saveHostSeat: saveHostSeat,
+        getHostSeat: getHostSeat,
+        clearHostSeat: clearHostSeat,
         useHostSeat: useHostSeat,
         backoffDelay: backoffDelay,
         createSocket: createSocket,

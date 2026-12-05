@@ -43,8 +43,9 @@ _NEEDS_NODE = pytest.mark.skipif(
 
 
 def _admin_frames() -> str:
-    """The admin page's seat bookkeeping: _storeGet/_storeSet and the
-    ``joined`` .. ``reconnect_failed`` cases of handleMessage."""
+    """The admin page's seat bookkeeping: _storeGet/_storeSet, the
+    ``joined`` .. ``reconnect_failed`` cases of handleMessage, and
+    ``_afterLobbyFrame`` (#1346: what a start or a reset does to the seat)."""
     source = _ADMIN_JS.read_text("utf-8")
 
     def fn(start: str) -> str:
@@ -55,12 +56,18 @@ def _admin_frames() -> str:
     b = source.index("            case 'game_state':", a)
     cases = source[a:b]
     return (
-        "var ADMIN_SEAT_TOKEN_KEY = 'quizify_admin_seat_token';\n"
+        "var LOBBY_RELOAD_KEY = 'quizify_admin_lobby';\n"
+        + "var currentPhase = 'LOBBY';\n"
         + fn("    function _storeGet(key) {")
         + fn("    function _storeSet(key, value) {")
+        + fn("    function _forgetLobbyReload() {")
+        + fn("    function _afterLobbyFrame(msg) {")
         + "function adminFrame(msg) {\n  switch (msg.type) {\n"
         + cases
-        + "  }\n}\n"
+        + "  }\n"
+        + "  if (msg.phase) currentPhase = msg.phase;\n"
+        + "  _afterLobbyFrame(msg);\n"
+        + "}\n"
     )
 
 
