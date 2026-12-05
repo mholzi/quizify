@@ -19,7 +19,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from custom_components.quizify.game.player import PlayerSession
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import ConnectionPort
 
 # Same logger name as before the move (#1124): the crown warnings keep landing
 # under ``custom_components.quizify.server.websocket``, where a host's
@@ -28,7 +28,7 @@ _LOGGER = logging.getLogger("custom_components.quizify.server.websocket")
 
 
 def resolve_admin_claim(
-    handler: QuizifyWebSocketHandler,
+    handler: ConnectionPort,
     game_state: QuizifyGameState,
     player_obj: PlayerSession,
     name: str,
@@ -108,25 +108,25 @@ def resolve_admin_claim(
     _deny_stale_admin_transfer(stale_admin, name)
 
 
-def _has_valid_admin_token(handler: QuizifyWebSocketHandler, data: dict) -> bool:
+def _has_valid_admin_token(handler: ConnectionPort, data: dict) -> bool:
     """True when the join carries a valid admin session token (#358, #389)."""
     claim_token = data.get("admin_token")
-    return bool(claim_token and handler._conn.validate_admin_token(claim_token))
+    return bool(claim_token and handler.conn.validate_admin_token(claim_token))
 
 
-def _admin_token_ever_issued(handler: QuizifyWebSocketHandler) -> bool:
+def _admin_token_ever_issued(handler: ConnectionPort) -> bool:
     """True when an admin token exists, or may exist (#1339).
 
     An unreadable token store (#873) leaves ``_admin_token_loaded`` false;
     "don't know" counts as issued, the same CLOSED posture the dashboard
     bootstrap takes (``try_bootstrap_admin``).
     """
-    conn = handler._conn
+    conn = handler.conn
     return conn._admin_session_token is not None or not conn._admin_token_loaded
 
 
 def _grant_first_claim(
-    handler: QuizifyWebSocketHandler,
+    handler: ConnectionPort,
     player_obj: PlayerSession,
     name: str,
 ) -> None:
@@ -172,7 +172,7 @@ def _crown_token_holder(
 
 
 def _vet_inherited_crown(
-    handler: QuizifyWebSocketHandler,
+    handler: ConnectionPort,
     player_obj: PlayerSession,
     name: str,
     data: dict,

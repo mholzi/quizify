@@ -18,11 +18,11 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import LightningPort
 
 
 async def handle_lightning_answer(
-    handler: QuizifyWebSocketHandler,
+    handler: LightningPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -33,14 +33,14 @@ async def handle_lightning_answer(
     lr = game_state.lightning
     if lr is None:
         return
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     shuffled_index = data.get("answer_index")
     if not isinstance(shuffled_index, int):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer index")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer index")
         return
 
     # #405: a tap fired at ~0s can land AFTER the loop's advance() has
@@ -69,11 +69,11 @@ async def handle_lightning_answer(
     # a teammate may still change it. Every member is told what stands, in
     # their own answer order.
     if lr.team_mode and lr.entrant_for(player.name) != player.name:
-        await handler._lightning_out.send_lightning_team_answer(
+        await handler.lightning_out.send_lightning_team_answer(
             game_state, lr, player.name
         )
         return
 
-    await handler._lightning_out.send_lightning_answer_result(
+    await handler.lightning_out.send_lightning_answer_result(
         ws, lr, player.name, correct=bool(result)
     )

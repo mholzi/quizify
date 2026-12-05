@@ -33,7 +33,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import HostRolePort
 
 
 class HostRole(enum.IntEnum):
@@ -72,7 +72,7 @@ class HostCapability(enum.Enum):
 
 
 def host_role(
-    handler: QuizifyWebSocketHandler,
+    handler: HostRolePort,
     ws: web.WebSocketResponse,
     is_admin: bool,
     game_state: QuizifyGameState,
@@ -86,14 +86,14 @@ def host_role(
     """
     if is_admin:
         return HostRole.ADMIN_TAB
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if player is not None and player.is_admin:
         return HostRole.CROWNED_PLAYER
     return HostRole.NONE
 
 
 def may(
-    handler: QuizifyWebSocketHandler,
+    handler: HostRolePort,
     ws: web.WebSocketResponse,
     is_admin: bool,
     game_state: QuizifyGameState,
@@ -111,5 +111,5 @@ def may(
         # ``_host_connected`` is also what the ``host_presence`` frame
         # broadcasts (#842), so the flag the phones read and the rule
         # enforced here cannot drift.
-        return not handler._host_connected(game_state)
+        return not handler.host_connected(game_state)
     return False

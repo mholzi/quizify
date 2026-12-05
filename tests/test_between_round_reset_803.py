@@ -476,7 +476,7 @@ def test_the_server_would_have_accepted_the_reset_all_along() -> None:
     decision = (_CC / "server" / "host_identity.py").read_text("utf-8")
     decision = decision.split("def may(", 1)[1]
     decision = decision.split("\ndef ", 1)[0]
-    assert "return not handler._host_connected(game_state)" in decision
+    assert "return not handler.host_connected(game_state)" in decision
 
     source = (_CC / "server" / "websocket.py").read_text("utf-8")
 

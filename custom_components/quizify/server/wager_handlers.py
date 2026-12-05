@@ -25,11 +25,11 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import WagerPort
 
 
 async def handle_submit_wager(
-    handler: QuizifyWebSocketHandler,
+    handler: WagerPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -45,9 +45,9 @@ async def handle_submit_wager(
     everything at no risk. The phase check below is the fix — once the
     question is out, the betting is over.
     """
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
     if game_state.round != game_state.total_rounds:
@@ -66,7 +66,7 @@ async def handle_submit_wager(
     # would quietly stop existing.
     question = game_state.get_current_question()
     if question is not None and question.is_estimate:
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_INVALID_ACTION, "Wager not available on estimate rounds"
         )
         return
@@ -82,7 +82,7 @@ async def handle_submit_wager(
     # the commitment is the team's standing answer, since no member is
     # ever marked ``submitted`` there (#365/#804).
     if game_state.wager_is_locked(player.name):
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_INVALID_ACTION, "Wager locked after answering"
         )
         return
@@ -94,16 +94,16 @@ async def handle_submit_wager(
         # arg-type mismatch is the intended defensive path.
         wager_int = int(wager)  # type: ignore[arg-type]
     except (TypeError, ValueError):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid wager")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid wager")
         return
     if not 0 <= wager_int <= 100:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Wager must be 0-100")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Wager must be 0-100")
         return
 
     # In team mode the bet belongs to the team and is staked against the
     # team's score (#804); any member may place it and the last one counts.
     game_state.record_wager(player.name, wager_int)
-    await handler._conn.send(
+    await handler.conn.send(
         ws,
         {
             "type": "wager_accepted",
@@ -111,10 +111,10 @@ async def handle_submit_wager(
         },
     )
     # Host/TV tally — how many bets are in, never how big they are (#656).
-    await handler._conn.broadcast_to_admins_and_dashboards(
-        handler._round_messages.build_wager_progress(game_state)
+    await handler.conn.broadcast_to_admins_and_dashboards(
+        handler.round_messages.build_wager_progress(game_state)
     )
     # Everyone in: close early rather than making a decided table sit out
     # the rest of the deadline.
     if not game_state.players_missing_wager():
-        await handler._close_wager_window(game_state)
+        await handler.close_wager_window(game_state)

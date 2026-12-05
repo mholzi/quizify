@@ -21,11 +21,11 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
-    from custom_components.quizify.server.websocket import QuizifyWebSocketHandler
+    from custom_components.quizify.server.ports import HotSeatPort
 
 
 async def handle_hot_seat_bid(
-    handler: QuizifyWebSocketHandler,
+    handler: HotSeatPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
@@ -39,9 +39,9 @@ async def handle_hot_seat_bid(
     In team mode the bidder is the team (#804): one bid, staked against
     the team's score, and the member who places it takes the chair.
     """
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
     if game_state.phase != GamePhase.HOT_SEAT_AUCTION:
         return  # silent: the window is shut
@@ -52,30 +52,30 @@ async def handle_hot_seat_bid(
     try:
         pct = int(data.get("bid"))  # type: ignore[arg-type]
     except (TypeError, ValueError):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid bid")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid bid")
         return
     if not 0 <= pct <= 100:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Bid must be 0-100")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Bid must be 0-100")
         return
     if not hs.record_bid(player.name, pct):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Bid already placed")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Bid already placed")
         return
 
-    await handler._hot_seat_out.send_hot_seat_bid_accepted(
+    await handler.hot_seat_out.send_hot_seat_bid_accepted(
         ws, hs, player.name, pct=pct
     )
 
 
 async def handle_hot_seat_bet(
-    handler: QuizifyWebSocketHandler,
+    handler: HotSeatPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Accept a spectator's optional stake on the seat holder (#616)."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
     if game_state.phase != GamePhase.HOT_SEAT:
         return  # silent: betting window shut
@@ -88,7 +88,7 @@ async def handle_hot_seat_bet(
         # into a profit. In team mode the refusal covers the seat holder's
         # whole team (#804) — they stake the same purse, so the hedge is
         # available to any of them.
-        await handler._conn.send_error(
+        await handler.conn.send_error(
             ws, ERR_INVALID_ACTION, "The hot seat does not bet"
         )
         return
@@ -99,35 +99,35 @@ async def handle_hot_seat_bet(
         # only moves it forward of the call so `side` reaches `record_bet`
         # as a `str` (#986). A missing or non-string "side" already ended
         # here with exactly this message, via `record_bet` returning False.
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Bet not accepted")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Bet not accepted")
         return
     try:
         pct = int(data.get("bet"))  # type: ignore[arg-type]
     except (TypeError, ValueError):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid bet")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid bet")
         return
     if not 0 <= pct <= 100:
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Bet must be 0-100")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Bet must be 0-100")
         return
     if not hs.record_bet(player.name, side, pct):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Bet not accepted")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Bet not accepted")
         return
 
-    await handler._hot_seat_out.send_hot_seat_bet_accepted(
+    await handler.hot_seat_out.send_hot_seat_bet_accepted(
         ws, hs, player.name, side=side, pct=pct
     )
 
 
 async def handle_hot_seat_answer(
-    handler: QuizifyWebSocketHandler,
+    handler: HotSeatPort,
     ws: web.WebSocketResponse,
     data: dict,
     game_state: QuizifyGameState,
 ) -> None:
     """Record the seat holder's single answer (#616)."""
-    player = handler._player_for_ws(game_state, ws)
+    player = handler.player_for_ws(game_state, ws)
     if not player:
-        await handler._conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
+        await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
     if game_state.phase != GamePhase.HOT_SEAT:
         return
@@ -140,9 +140,9 @@ async def handle_hot_seat_answer(
     try:
         idx = int(data.get("answer"))  # type: ignore[arg-type]
     except (TypeError, ValueError):
-        await handler._conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer")
+        await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Invalid answer")
         return
     result = hs.record_answer(player.name, idx)
     if result is None:
         return
-    await handler._hot_seat_out.send_hot_seat_answer_accepted(ws)
+    await handler.hot_seat_out.send_hot_seat_answer_accepted(ws)
