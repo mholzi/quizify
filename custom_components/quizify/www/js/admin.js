@@ -1030,11 +1030,11 @@
 
     // Display names of the manually-selected topic packs, read from the
     // pack cards in the DOM. Returns [] for the 'mixed' (all-packs) case.
-    function _selectedCategoryNames() {
-        if (selectedCategory === 'mixed' || !els.categoryChips) return [];
-        var values = selectedCategory === 'multi'
+    function _selectedCategoryNames(slugs) {
+        if (selectedCategory === 'mixed' && !slugs || !els.categoryChips) return [];
+        var values = slugs || (selectedCategory === 'multi'
             ? selectedCategories
-            : [selectedCategory];
+            : [selectedCategory]);
         var names = [];
         values.forEach(function (val) {
             var chip = els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
@@ -1055,7 +1055,8 @@
         if (on === undefined) on = !card.classList.contains('hidden');
         card.classList.toggle('hidden', !on);
         if (!on) return;
-        var names = _selectedCategoryNames();
+        // #1395: last_settings win for a start; the snapshot's packs beat the form.
+        var names = _selectedCategoryNames(JSON.parse(card.dataset.packs || 'null'));
         var packs = names.length ? names.join(' · ') : _t('admin.mixedAllPacks');
         var textEl = document.getElementById('lobby-next-game-text');
         if (textEl) {
@@ -2566,10 +2567,9 @@
             var _seat = sessionStorage.getItem('quizify_admin_name');
             if (_seat && _rosterHasName(msg.players, _seat)) _adminJoinedAs = _seat;
         }
-        if (msg.phase !== 'LOBBY') {
-            var nextGameCard = document.getElementById('lobby-next-game');
-            if (nextGameCard) nextGameCard.classList.add('hidden');
-        }
+        var nextGameCard = document.getElementById('lobby-next-game');
+        if (nextGameCard && msg.phase !== 'LOBBY') nextGameCard.classList.add('hidden');
+        if (nextGameCard) nextGameCard.dataset.packs = JSON.stringify(msg.next_game_packs || null);
         if (msg.players) renderLobbyPlayers(msg.players);
         // #1182 L4: a restart mid-game threw the game away; say so in the
         // lobby until the next game starts (the server clears it then).

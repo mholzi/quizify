@@ -400,6 +400,20 @@ def resolve_correct_indices(
     return texts, correct_display, correct_original
 
 
+def _lobby_packs(game_state: QuizifyGameState) -> list[str] | None:
+    """Packs a bare lobby start will draw from (#1395); last_settings win (#1329).
+
+    The multi-select, else the single pick, else ``[]`` for mixed. ``None``
+    when no game was ever started (the host page's own form is all there is).
+    """
+    last = game_state.last_settings
+    if not last:
+        return None
+    if last.get("categories"):
+        return list(last["categories"])
+    return [last["category"]] if last.get("category") else []
+
+
 def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
     """Build the full client state snapshot (#747).
 
@@ -437,6 +451,11 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
             game_state.lobby_difficulty
             if game_state.phase == GamePhase.LOBBY
             else game_state.difficulty
+        ),
+        # #1395: the packs the next lobby start will run (last_settings win),
+        # so the host page's "Next game" card cannot show a stale pick.
+        "next_game_packs": (
+            _lobby_packs(game_state) if game_state.phase == GamePhase.LOBBY else None
         ),
         # The player client uses this to sync its UI locale with the
         # game language (player-core.js handleGameState). Without it
