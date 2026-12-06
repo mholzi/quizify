@@ -246,7 +246,8 @@ def _run_node(script: str) -> str:
 def _initial_language(ha_lang: str, chips: list[str], browser: str = "fr-FR") -> str:
     """Run admin.js's own ``selectedLanguage`` initialiser in node."""
     start = _ADMIN_JS.index("    let selectedLanguage = (function () {")
-    end = _ADMIN_JS.index("    let selectedTimer = 30;")
+    # The next statement in the core (selectedTimer moved to admin/setup.js, #1344).
+    end = _ADMIN_JS.index("    // Game state\n    let currentPhase", start)
     snippet = _ADMIN_JS[start:end]
     script = f"""
     var chipValues = {json.dumps(chips)};

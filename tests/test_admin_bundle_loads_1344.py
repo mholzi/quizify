@@ -37,6 +37,7 @@ import build_bundle  # noqa: E402
 #: Panel module -> the namespace it publishes. Add a row with each new panel.
 PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
+    "admin/setup.js": "QuizifyAdminSetup",
     "admin/house.js": "QuizifyAdminHouse",
     "admin/live-control.js": "QuizifyAdminLiveControl",
 }
@@ -80,6 +81,58 @@ def test_bundle_evaluates_without_error_and_publishes_every_namespace() -> None:
     assert report["error"] is None, f"admin.bundle.js threw on load: {report['error']}"
     for ns in PANELS.values():
         assert ns in report["namespaces"], f"window.{ns} missing after load"
+
+
+@_NEEDS_NODE
+def test_every_panel_that_takes_the_core_exposes_bind_and_its_run_steps() -> None:
+    """admin.js hands a panel its helpers through ``bind`` and calls ``run<N>``
+    where the code used to run inline. Both must exist on the namespace, or
+    the core would call something that is not there."""
+    api = _load()["api"]
+    core = (_JS / "admin.js").read_text("utf-8")
+    for ns in PANELS.values():
+        if ns == "QuizifyAdminPackNews":  # standalone: it takes nothing from the core
+            continue
+        assert api[ns].get("bind") == "function", f"window.{ns}.bind missing"
+        runs = re.findall(rf"window\.{ns}\.(run\d+)\(\);", core)
+        defined = {k for k in api[ns] if re.fullmatch(r"run\d+", k)}
+        assert set(runs) == defined, (
+            f"{ns} has init steps {sorted(defined)}, admin.js calls {sorted(set(runs))}: "
+            "a step nobody calls is init code that silently never runs"
+        )
+        for name in runs:
+            assert api[ns][name] == "function", f"window.{ns}.{name} missing"
+        # The panel is wired before any of its init runs.
+        if runs:
+            assert core.index(f"window.{ns}.bind(") < core.index(f"window.{ns}.{runs[0]}("), ns
+
+
+def test_what_admin_js_binds_is_what_each_panel_reads() -> None:
+    """The panel keeps ``var x;`` aliases and fills them in ``bind(core)``; the
+    core's context object is where they come from. A name read in the panel and
+    missing from the context is ``undefined`` until the day it is called, so
+    check both sides here, plus every cross-panel reference."""
+    core = (_JS / "admin.js").read_text("utf-8")
+    texts = {ns: (_JS / rel).read_text("utf-8") for rel, ns in PANELS.items()}
+    exported = {}
+    for ns, text in texts.items():
+        body = text[text.index(f"window.{ns} = {{") :]
+        exported[ns] = set(re.findall(r"^\s+(?:get |set )?(\w+)\s*(?::|\()", body, re.M))
+    for ns, text in texts.items():
+        if "function bind(core)" not in text:
+            continue
+        bind = text[text.index("function bind(core)") :]
+        bind = bind[: bind.index("\n    }\n")]
+        ctx = core[core.index(f"window.{ns}.bind({{") :]
+        ctx = ctx[: ctx.index("\n    });")]
+        provided = set(re.findall(r"^\s+(?:get )?(\w+)\s*(?::|\()", ctx, re.M))
+        wanted = set(re.findall(r"core\.(\w+)", bind)) | set(re.findall(r"_c\.(\w+)", text))
+        assert wanted <= provided, f"{ns} reads {sorted(wanted - provided)} that admin.js does not hand it"
+    sources = {"admin.js": core, **{ns: t for ns, t in texts.items()}}
+    for where, text in sources.items():
+        for ns, name in re.findall(r"window\.(QuizifyAdmin\w+)\.(\w+)", text):
+            if ns in exported and name != "bind":
+                assert name in exported[ns], f"{where} reads window.{ns}.{name}, which it does not export"
 
 
 @_NEEDS_NODE

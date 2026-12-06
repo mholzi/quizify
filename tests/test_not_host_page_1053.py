@@ -34,7 +34,7 @@ import subprocess
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 from aiohttp import web
@@ -349,7 +349,7 @@ def _run_page(steps: list[dict]) -> list[dict]:
         "stub": json.dumps(str(_STUB)),
         "classes": json.dumps(_shipped_classes()),
         "view_ids": json.dumps(VIEW_IDS),
-        "admin": "\n\n".join(p for p in parts if p),
+        "admin": NODE_PRELUDE + "\n\n".join(p for p in parts if p),
         "steps": "\n".join(js_steps),
     }
     out = subprocess.run(

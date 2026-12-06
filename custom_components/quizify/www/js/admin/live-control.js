@@ -46,8 +46,8 @@
             // #433: load the saved presets once the token exists. Doing it on
             // page load instead would race the token's arrival and 401 —
             // exactly the failure #501 chased for the entity dropdowns.
-            if (!_c._presetsLoaded) {
-                _c._presetsLoaded = true;
+            if (!window.QuizifyAdminSetup._presetsLoaded) {
+                window.QuizifyAdminSetup._presetsLoaded = true;
                 _loadCustomPresets();
             }
         }
@@ -81,7 +81,7 @@
         }
         // #804: teams ride the snapshot (#365), so a host screen that connects
         // late — or reloads mid-lobby — still shows who is playing with whom.
-        if (msg.teams) _c._lobbyTeams = msg.teams;
+        if (msg.teams) window.QuizifyAdminSetup._lobbyTeams = msg.teams;
         // #1156: a reload in the lobby after "Join as Player" lost
         // _adminJoinedAs while the roster still seated the host. The stored
         // name plus a roster that lists it is the proof the seat is still
@@ -1200,7 +1200,7 @@
 
     function bind(core) {
         _c = core;
-        _loadCustomPresets = core._loadCustomPresets;
+        _loadCustomPresets = window.QuizifyAdminSetup._loadCustomPresets;
         _readTtsConfig = window.QuizifyAdminHouse._readTtsConfig;
         _populateEntitySelect = window.QuizifyAdminHouse._populateEntitySelect;
         _setRoomChannel = window.QuizifyAdminHouse._setRoomChannel;
@@ -1208,10 +1208,10 @@
         _populateHouseEntities = window.QuizifyAdminHouse._populateHouseEntities;
         _readHouseConfig = window.QuizifyAdminHouse._readHouseConfig;
         _loadHouseEntities = window.QuizifyAdminHouse._loadHouseEntities;
-        renderLobbyPlayers = core.renderLobbyPlayers;
+        renderLobbyPlayers = window.QuizifyAdminSetup.renderLobbyPlayers;
         redirectToPlayer = core.redirectToPlayer;
         views = core.views;
-        _renderNextGameCard = core._renderNextGameCard;
+        _renderNextGameCard = window.QuizifyAdminSetup._renderNextGameCard;
         showView = core.showView;
         initJoinUrl = core.initJoinUrl;
         _rememberLobby = core._rememberLobby;

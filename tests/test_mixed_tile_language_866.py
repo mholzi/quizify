@@ -35,7 +35,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -227,7 +227,8 @@ def _run() -> dict:
         i18n=json.dumps(str(_I18N)),
         i18njs=json.dumps(str(_JS / "i18n.js")),
         chips=json.dumps(_server_chips()),
-        carry=_js_function(source, "function _carryI18nKey(", optional=True),
+        carry=NODE_PRELUDE
+        + _js_function(source, "function _carryI18nKey(", optional=True),
         grid=_js_function(source, "function _gridPackChipsForLang("),
         sync=_js_function(source, "function syncHeroPackChips("),
         build=_js_function(source, "function buildHeroPackChips("),

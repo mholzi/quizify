@@ -174,6 +174,8 @@ def scanned_files() -> list[Path]:
     files = sorted((WWW / "css" / "src").glob("*.css"))
     files += sorted(WWW.glob("*.html"))
     files += sorted(p for p in (WWW / "js").glob("*.js") if p.name not in SKIP_JS)
+    # The panels split out of admin.js (#1344) are source, not a bundle.
+    files += sorted((WWW / "js" / "admin").glob("*.js"))
     files += sorted((WWW / "cards").glob("*.js"))
     return files
 

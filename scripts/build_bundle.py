@@ -77,6 +77,7 @@ COMMON_MODULES = [
 # tests/test_admin_bundle_loads_1344.py loads this bundle in order under node.
 ADMIN_MODULES = [
     "admin/pack-news.js",   # window.QuizifyAdminPackNews
+    "admin/setup.js",       # window.QuizifyAdminSetup (hero pack picker, presets, chips, lobby roster, join modal, start payload)
     "admin/house.js",       # window.QuizifyAdminHouse (TTS, house presets, volume, room matrix)
     "admin/live-control.js",  # window.QuizifyAdminLiveControl (phase handlers, lightning, hot seat, scoreboard)
     "admin.js",

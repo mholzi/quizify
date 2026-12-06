@@ -155,12 +155,12 @@
       "duration": 0
     },
     "js/admin.js": {
-      "color": 2,
+      "color": 0,
       "font_size": 0,
       "radius": 0,
       "shadow": 0,
       "z_index": 0,
-      "spacing_px": 5,
+      "spacing_px": 0,
       "duration": 0
     },
     "js/client-core.js": {
@@ -332,6 +332,42 @@
       "shadow": 0,
       "z_index": 0,
       "spacing_px": 0,
+      "duration": 0
+    },
+    "js/admin/house.js": {
+      "color": 0,
+      "font_size": 0,
+      "radius": 0,
+      "shadow": 0,
+      "z_index": 0,
+      "spacing_px": 0,
+      "duration": 0
+    },
+    "js/admin/live-control.js": {
+      "color": 0,
+      "font_size": 0,
+      "radius": 0,
+      "shadow": 0,
+      "z_index": 0,
+      "spacing_px": 0,
+      "duration": 0
+    },
+    "js/admin/pack-news.js": {
+      "color": 0,
+      "font_size": 0,
+      "radius": 0,
+      "shadow": 0,
+      "z_index": 0,
+      "spacing_px": 4,
+      "duration": 0
+    },
+    "js/admin/setup.js": {
+      "color": 2,
+      "font_size": 0,
+      "radius": 0,
+      "shadow": 0,
+      "z_index": 0,
+      "spacing_px": 1,
       "duration": 0
     },
     "cards/quizify-host-card.js": {

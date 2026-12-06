@@ -54,9 +54,14 @@ def read_js(name: str) -> str:
 #: this maps both back onto the harness's own globals (``var currentPhase``,
 #: ``var _houseEls`` ...), which is what the page's single closure used to be.
 NODE_PRELUDE = r"""
+// `new Function` runs in the global scope, so it sees the harness's top-level
+// `let` / `const` as well as its `var` and function declarations.
 var _c = new Proxy({}, {
-    get: function (_t, k) { return global[k]; },
-    set: function (_t, k, v) { global[k] = v; return true; }
+    get: function (_t, k) {
+        if (typeof k !== 'string') return undefined;
+        try { return (new Function('return ' + k))(); } catch (e) { return undefined; }
+    },
+    set: function (_t, k, v) { (new Function('v', k + ' = v;'))(v); return true; }
 });
 if (typeof window === 'undefined') { global.window = global; }
 window.QuizifyAdminSetup = window.QuizifyAdminHouse =

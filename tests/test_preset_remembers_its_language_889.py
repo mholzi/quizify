@@ -37,7 +37,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -290,7 +290,8 @@ def _run(body: str) -> dict:
             "    function _applyLanguage(v) {",
             "    setupChips(els.languageChips, _applyLanguage);",
         ),
-        post=_slice(
+        post=NODE_PRELUDE
+        + _slice(
             "    function _postPreset(name, errorEl, modalId) {",
             "    function _deleteCustomPreset(",
         ),

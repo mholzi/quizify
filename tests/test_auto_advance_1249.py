@@ -19,6 +19,8 @@ from unittest.mock import AsyncMock, MagicMock
 
 import pytest
 
+from tests.admin_sources import ADMIN_SOURCES
+
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_REPO_ROOT))
 
@@ -329,6 +331,8 @@ async def test_a_guest_cannot_advance_and_the_pause_keeps_running(  # noqa: ANN0
 
 
 def _read(rel: str) -> str:
+    if rel == "js/admin.js":  # the core and the panels split out of it (#1344)
+        return ADMIN_SOURCES.read_text(encoding="utf-8")
     return (_WWW / rel).read_text(encoding="utf-8")
 
 

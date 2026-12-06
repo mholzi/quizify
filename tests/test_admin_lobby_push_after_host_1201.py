@@ -31,7 +31,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -151,7 +151,7 @@ def _run(steps: str, token: str | None = "saved") -> dict:
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
         "token": json.dumps(token),
-        "code": "\n\n".join(flags + [b for b in blocks if b]),
+        "code": NODE_PRELUDE + "\n\n".join(flags + [b for b in blocks if b]),
         "steps": steps.replace("$REFUSAL", json.dumps(REFUSAL)).replace(
             "$CONFIRM", json.dumps(CONFIRM)
         ),
