@@ -446,7 +446,7 @@ def test_the_leaderboard_badge_follows_the_multiplier(
 
 #: The generated bundles are copies of the modules; counting them would report
 #: every finding twice and let a stale build hide one.
-_GENERATED = ("player.bundle.js", "common.bundle.js")
+_GENERATED = ("player.bundle.js", "common.bundle.js", "admin.bundle.js")
 
 #: A streak-named value compared with a number, in either order —
 #: ``entry.streak > 1``, ``prevStreak >= 2``, ``3 <= msg.new_streak``.

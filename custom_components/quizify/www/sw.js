@@ -95,7 +95,7 @@ var PRECACHE_BY_PAGE = {
     admin: [
         '/quizify/static/css/styles.css?v={{ASSET_VER}}',
         '/quizify/static/js/icons.js?v={{ASSET_VER}}',
-        '/quizify/static/js/admin.js?v={{ASSET_VER}}',
+        '/quizify/static/js/admin.bundle.js?v={{ASSET_VER}}',
         '/quizify/static/js/pack-submit.js?v={{ASSET_VER}}'
     ],
     // #880 gave the television its own sheet and #829 gave it a script file;

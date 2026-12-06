@@ -45,7 +45,7 @@ _JS = _WWW / "js"
 
 #: The generated bundle is a copy of the modules; counting it would report
 #: every finding twice and let a stale build hide one.
-_GENERATED = ("player.bundle.js", "common.bundle.js")
+_GENERATED = ("player.bundle.js", "common.bundle.js", "admin.bundle.js")
 
 
 def _modules() -> list[Path]:

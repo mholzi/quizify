@@ -84,10 +84,10 @@ async def test_requests_and_declined_packs_are_not_news(tmp_path: Path) -> None:
 
 
 def test_the_banner_chips_select_the_pack() -> None:
-    src = (_JS / "admin.js").read_text("utf-8")
-    render = src[src.index("function renderPackNewsNames(lang) {") :]
-    render = render[: render.index("\n}\n")]
+    src = (_JS / "admin" / "pack-news.js").read_text("utf-8")
+    render = src[src.index("function renderNames(lang) {") :]
+    render = render[: render.index("\n    }\n")]
     assert 'class="pack-news-chip" data-slug="' in render
-    assert "selectPackFromNews(chip.getAttribute('data-slug'))" in src
+    assert "selectPack(chip.getAttribute('data-slug'))" in src
     # The second sentence ("pick it from the category list") is gone.
     assert "packNewsBody" not in src

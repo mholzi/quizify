@@ -35,7 +35,7 @@ WWW = REPO / "custom_components" / "quizify" / "www"
 SCRIPTS = REPO / "scripts"
 
 # The three that dominate the join minute.
-HEADLINE = ("js/player.bundle.js", "css/styles.css", "js/admin.js")
+HEADLINE = ("js/player.bundle.js", "css/styles.css", "js/admin.bundle.js")
 
 
 def _asset_gzip() -> ModuleType:

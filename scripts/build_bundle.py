@@ -12,6 +12,9 @@ lifecycle (``client-core.js``) and the renderers all three surfaces share
 it, which is why it is its own file rather than a prefix of the player bundle
 — the television and the host page do not load the player bundle at all.
 
+Since #1344 a third one: ``admin.bundle.js``, the host page, built from
+``admin/<panel>.js`` modules plus ``admin.js`` (the core, still the bulk).
+
 Run once before each release; the output is committed so the dev
 server and CI both pick it up.
 
@@ -65,8 +68,19 @@ COMMON_MODULES = [
     "render-shared.js",
 ]
 
+# The host page (#1344). Panels split out of admin.js live in js/admin/ and
+# each publishes one window.QuizifyAdmin* namespace; they load BEFORE admin.js,
+# which still holds the shared state, socket glue and router and calls the
+# panels at init. A panel must not reference anything defined in admin.js —
+# tests/test_admin_bundle_loads_1344.py loads this bundle in order under node.
+ADMIN_MODULES = [
+    "admin/pack-news.js",   # window.QuizifyAdminPackNews
+    "admin.js",
+]
+
 BUNDLE = JS_DIR / "player.bundle.js"
 COMMON_BUNDLE = JS_DIR / "common.bundle.js"
+ADMIN_BUNDLE = JS_DIR / "admin.bundle.js"
 
 
 def _concat(modules: list[str]) -> str:
@@ -107,6 +121,7 @@ def _write(out: Path, modules: list[str]) -> Path:
 
 def build_bundle() -> Path:
     _write(COMMON_BUNDLE, COMMON_MODULES)
+    _write(ADMIN_BUNDLE, ADMIN_MODULES)
     return _write(BUNDLE, PLAYER_MODULES)
 
 

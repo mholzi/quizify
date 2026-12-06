@@ -1,0 +1,119 @@
+/**
+ * Load the built admin.bundle.js in a permissive browser stub (#1344).
+ *
+ * The host page is one plain script, so a panel that references something
+ * defined later (or only in admin.js) fails nowhere but in the browser. This
+ * evaluates the bundle top to bottom in a fresh vm context, in file order, and
+ * prints a JSON report instead of throwing:
+ *   error       null, or {name, message} of the first exception
+ *   namespaces  which window.QuizifyAdmin* namespaces exist afterwards
+ *   modules     which panel modules, evaluated ALONE in an empty context,
+ *               loaded without error (a panel must not need the core at load)
+ *
+ * The stub is deliberately forgiving (every element answers every call), so
+ * the only thing it can catch is what it is for: ReferenceError and friends at
+ * load. Behaviour is tested elsewhere.
+ */
+'use strict';
+
+const fs = require('fs');
+const vm = require('vm');
+
+const [bundlePath, ...modulePaths] = process.argv.slice(2);
+
+function anything() {
+    const fn = function () { return anything(); };
+    return new Proxy(fn, {
+        get(_t, prop) {
+            if (prop === Symbol.toPrimitive) return () => '';
+            if (prop === 'then') return undefined;           // not a thenable
+            if (prop === 'length') return 0;
+            if (prop === 'forEach' || prop === 'map' || prop === 'filter' || prop === 'some') {
+                return function () { return []; };
+            }
+            if (prop === 'classList') return { add() {}, remove() {}, toggle() {}, contains() { return false; } };
+            if (prop === 'style' || prop === 'dataset') return {};
+            if (prop === 'options') return { length: 0 };
+            return anything();
+        },
+        set() { return true; },
+        apply() { return anything(); },
+    });
+}
+
+function makeContext() {
+    const listeners = {};
+    const doc = {
+        getElementById: () => anything(),
+        querySelector: () => null,
+        querySelectorAll: () => [],
+        createElement: () => anything(),
+        addEventListener() {},
+        removeEventListener() {},
+        readyState: 'complete',
+        visibilityState: 'visible',
+        body: anything(),
+        documentElement: anything(),
+        head: anything(),
+        title: '',
+    };
+    const store = () => ({ getItem: () => null, setItem() {}, removeItem() {} });
+    const win = {
+        document: doc,
+        localStorage: store(),
+        sessionStorage: store(),
+        location: { origin: 'http://x', host: 'x', href: 'http://x/', protocol: 'http:', search: '', pathname: '/quizify/admin' },
+        navigator: { userAgent: 'node', maxTouchPoints: 0 },
+        matchMedia: () => ({ matches: false, addEventListener() {} }),
+        addEventListener() {},
+        removeEventListener() {},
+        fetch: () => Promise.reject(new Error('offline')),
+        WebSocket: function () { return anything(); },
+        setTimeout: () => 0,
+        clearTimeout() {},
+        setInterval: () => 0,
+        clearInterval() {},
+        requestAnimationFrame: () => 0,
+        console: { log() {}, warn() {}, error() {}, info() {}, debug() {} },
+        t: (k) => k,
+        // What the pages load ahead of admin.js (i18n.js, utils.js, common.bundle.js).
+        QuizifyI18n: undefined,
+        QuizifyUtils: { escapeHtml: (s) => String(s), readAdminToken: () => null },
+        QuizifyClientCore: anything(),
+        QuizifyRenderShared: anything(),
+        QuizifyTokens: {},
+        quizifyIsIdleForReload: () => true,
+    };
+    win.window = win;
+    win.self = win;
+    win.globalThis = win;
+    return vm.createContext(win);
+}
+
+function run(path, ctx) {
+    try {
+        vm.runInContext(fs.readFileSync(path, 'utf8'), ctx, { filename: path, timeout: 5000 });
+        return null;
+    } catch (e) {
+        return { name: e && e.name, message: String(e && e.message) };
+    }
+}
+
+const report = { error: null, namespaces: [], modules: {} };
+
+// Scripts admin.html loads ahead of the bundle and the bundle really reads at
+// load: icons.js (QuizifyIcons) and utils.js (QuizifyUtils), the real ones.
+const path = require('path');
+const ctx = makeContext();
+for (const pre of ['icons.js', 'utils.js']) {
+    const err = run(path.join(path.dirname(bundlePath), pre), ctx);
+    if (err) report.preload = Object.assign({ file: pre }, err);
+}
+report.error = run(bundlePath, ctx);
+report.namespaces = Object.keys(ctx).filter((k) => /^QuizifyAdmin/.test(k)).sort();
+
+for (const m of modulePaths) {
+    const solo = makeContext();
+    report.modules[m] = run(m, solo);
+}
+process.stdout.write(JSON.stringify(report));

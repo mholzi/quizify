@@ -32,7 +32,7 @@ _WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" 
 
 # Generated or third-party: the bundles are concatenations of the files that
 # are scanned, tokens.js is generated from design/tokens.json.
-_SKIP = {"player.bundle.js", "common.bundle.js", "tokens.js"}
+_SKIP = {"player.bundle.js", "common.bundle.js", "admin.bundle.js", "tokens.js"}
 
 _DESTRUCTIVE = re.compile(r"""['"](end_game|reset_game|kick_player)['"]""")
 
@@ -49,7 +49,7 @@ _ALLOWED_LINES = {
 
 
 def _sources() -> list[Path]:
-    files = sorted((_WWW / "js").glob("*.js")) + sorted((_WWW / "cards").glob("*.js"))
+    files = sorted((_WWW / "js").glob("*.js")) + sorted((_WWW / "js" / "admin").glob("*.js")) + sorted((_WWW / "cards").glob("*.js"))
     return [f for f in files if f.name not in _SKIP]
 
 

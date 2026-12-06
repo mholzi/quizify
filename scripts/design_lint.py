@@ -60,7 +60,7 @@ CATEGORIES = (
 )
 
 #: Generated or third-party files, never counted.
-SKIP_JS = {"player.bundle.js", "common.bundle.js", "tokens.js"}
+SKIP_JS = {"player.bundle.js", "common.bundle.js", "admin.bundle.js", "tokens.js"}
 
 _BLOCK_COMMENT = re.compile(r"/\*.*?\*/", re.S)
 _LINE_COMMENT = re.compile(r"(?m)(^|[\s;{}()])//[^\n]*")

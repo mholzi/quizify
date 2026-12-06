@@ -77,7 +77,7 @@ def test_no_broadcast_living_room_purple_is_left() -> None:
 _SRC = _WWW / "css/src"
 _JS_DIR = _WWW / "js"
 #: Generated copies of modules that are checked themselves.
-_JS_GENERATED = {"player.bundle.js", "common.bundle.js"}
+_JS_GENERATED = {"player.bundle.js", "common.bundle.js", "admin.bundle.js"}
 # ``var(--x`` with or without a fallback.
 _ANY_USE = re.compile(r"var\(\s*(--[\w-]+)")
 _SET_PROPERTY = re.compile(r"setProperty\(\s*['\"](--[\w-]+)")

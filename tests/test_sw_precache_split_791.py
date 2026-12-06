@@ -38,7 +38,7 @@ LEGACY_PRECACHE = (
     "js/i18n.js",
     "js/utils.js",
     "js/icons.js",
-    "js/admin.js",
+    "js/admin.js",  # legacy list, as it stood
     "js/pack-submit.js",
     "js/player.bundle.js",
     "js/sw-update.js",
@@ -164,7 +164,7 @@ def test_the_surface_precaches_everything_its_page_loads(
 
 def test_a_player_phone_no_longer_precaches_the_admin_console() -> None:
     player = set(_precache_for("player"))
-    for admin_only in ("js/admin.js", "js/pack-submit.js"):
+    for admin_only in ("js/admin.js", "js/admin.bundle.js", "js/pack-submit.js"):
         assert admin_only not in player, (
             f"a player phone still downloads {admin_only}, which it never executes"
         )

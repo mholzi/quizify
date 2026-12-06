@@ -68,6 +68,22 @@ def test_player_bundle_in_sync() -> None:
     )
 
 
+def test_admin_bundle_in_sync() -> None:
+    """The host-page bundle (#1344): admin/<panel>.js modules + admin.js."""
+    bb = _load_script("build_bundle")
+
+    expected = bb._concat(bb.ADMIN_MODULES)
+    for module_name in bb.ADMIN_MODULES:
+        assert (bb.JS_DIR / module_name).exists(), f"missing admin module: {module_name}"
+
+    committed = bb.ADMIN_BUNDLE.read_text("utf-8")
+    assert committed == expected, (
+        "admin.bundle.js is stale — www/js/admin.js or a www/js/admin/*.js "
+        "module changed but the bundle was not rebuilt. "
+        "Run: python3 scripts/build_bundle.py"
+    )
+
+
 def test_styles_css_in_sync() -> None:
     bc = _load_script("build_css")
 
