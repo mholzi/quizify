@@ -32,7 +32,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -328,7 +328,7 @@ def _run() -> dict:
         utilsjs=json.dumps(str(_JS / "utils.js")),
         rendershared=json.dumps(str(_JS / "render-shared.js")),
         classes=json.dumps(_element_classes()),
-        admin="\n\n".join(parts),
+        admin=NODE_PRELUDE + "\n\n".join(parts),
     )
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True

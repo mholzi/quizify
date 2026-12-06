@@ -21,7 +21,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -211,7 +211,7 @@ def _run() -> dict:
         "stub": json.dumps(str(_STUB)),
         "classes": json.dumps(_html_classes()),
         "controls": json.dumps(CONTROLS),
-        "admin": "\n\n".join(p for p in parts if p),
+        "admin": NODE_PRELUDE + "\n\n".join(p for p in parts if p),
     }
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True

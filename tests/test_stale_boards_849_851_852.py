@@ -45,7 +45,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -96,6 +96,12 @@ def _slice(path: Path, start: str, end: str) -> str:
 
 
 def _node(script: str) -> dict:
+    # The panels read the core's state through _c / window.QuizifyAdmin*; map
+    # those back onto this harness's globals, right after the DOM stub installs
+    # `window` (#1344).
+    script = re.sub(
+        r'(require\("[^"]*dom_stub\.js"\);)', lambda m: m.group(1) + NODE_PRELUDE, script, count=1
+    )
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True
     )

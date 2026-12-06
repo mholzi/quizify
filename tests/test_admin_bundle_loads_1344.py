@@ -38,6 +38,7 @@ import build_bundle  # noqa: E402
 PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
     "admin/house.js": "QuizifyAdminHouse",
+    "admin/live-control.js": "QuizifyAdminLiveControl",
 }
 
 _NEEDS_NODE = pytest.mark.skipif(

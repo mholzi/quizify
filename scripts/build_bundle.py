@@ -78,6 +78,7 @@ COMMON_MODULES = [
 ADMIN_MODULES = [
     "admin/pack-news.js",   # window.QuizifyAdminPackNews
     "admin/house.js",       # window.QuizifyAdminHouse (TTS, house presets, volume, room matrix)
+    "admin/live-control.js",  # window.QuizifyAdminLiveControl (phase handlers, lightning, hot seat, scoreboard)
     "admin.js",
 ]
 

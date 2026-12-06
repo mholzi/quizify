@@ -16,7 +16,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -107,7 +107,7 @@ def _run() -> dict:
             _block(source, "function handleGameState(msg) {"),
         ]
     )
-    script = _SCRIPT % {"stub": json.dumps(str(_STUB)), "code": code}
+    script = _SCRIPT % {"stub": json.dumps(str(_STUB)), "code": NODE_PRELUDE + code}
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True
     )
