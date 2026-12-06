@@ -28,6 +28,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -254,11 +255,11 @@ console.log(JSON.stringify(out));
 
 
 def _run() -> dict:
-    source = (_JS / "admin.js").read_text(encoding="utf-8")
+    source = ADMIN_SOURCES.read_text(encoding="utf-8")
     script = _SCRIPT.format(
         stub=json.dumps(str(_STUB)),
         chips=json.dumps(_server_chips()),
-        modes=_js_var(source, "var _MC_ONLY_MODES = ["),
+        modes=NODE_PRELUDE + _js_var(source, "var _MC_ONLY_MODES = ["),
         chipsFn=_js_function(source, "function _selectedPackChips("),
         hasMc=_js_function(source, "function _selectionHasMultipleChoice("),
         gate=_js_function(source, "function applyEstimateOnlyModeGate("),

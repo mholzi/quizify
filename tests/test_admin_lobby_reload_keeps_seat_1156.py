@@ -16,11 +16,12 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
 _REPO = Path(__file__).resolve().parent.parent
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
 _NEEDS_NODE = pytest.mark.skipif(
@@ -106,7 +107,7 @@ def _run() -> dict:
             _block(source, "function handleGameState(msg) {"),
         ]
     )
-    script = _SCRIPT % {"stub": json.dumps(str(_STUB)), "code": code}
+    script = _SCRIPT % {"stub": json.dumps(str(_STUB)), "code": NODE_PRELUDE + code}
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True
     )

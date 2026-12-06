@@ -20,12 +20,11 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www"
 _ADMIN_HTML = _WWW / "admin.html"
-_ADMIN_JS = _WWW / "js" / "admin.js"
-
-
+_ADMIN_JS = ADMIN_SOURCES
 def _presets_from_js() -> dict[str, dict[str, str]]:
     js = _ADMIN_JS.read_text(encoding="utf-8")
     block = re.search(r"var _PRESETS = \[(.*?)\];", js, re.DOTALL)

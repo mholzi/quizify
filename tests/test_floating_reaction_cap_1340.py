@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -26,7 +27,7 @@ FLOATER_RULES = {
 
 @pytest.mark.parametrize("name,cap", sorted(SURFACES.items()))
 def test_cap_constant_and_oldest_drop(name: str, cap: int) -> None:
-    src = (WWW / "js" / name).read_text(encoding="utf-8")
+    src = read_js(name)
     assert re.search(rf"MAX_FLOATING_REACTIONS = {cap};", src)
     assert re.search(
         r"while \(\w+(?:\.\w+)?\.children\.length >= MAX_FLOATING_REACTIONS\) \{\s*"

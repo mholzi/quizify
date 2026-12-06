@@ -25,6 +25,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -32,7 +33,7 @@ from tests.test_session_handover_1193 import _client_code
 
 _REPO = Path(__file__).resolve().parent.parent
 _JS = _REPO / "custom_components" / "quizify" / "www" / "js"
-_ADMIN_JS = _JS / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _CORE_JS = _JS / "player-core.js"
 _CLIENT_CORE = _JS / "client-core.js"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"

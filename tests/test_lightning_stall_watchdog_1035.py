@@ -22,6 +22,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 from unittest.mock import MagicMock
 
 import pytest
@@ -292,7 +293,7 @@ def test_an_unguarded_page_is_left_alone(watchdog: dict) -> None:
     [("admin.js", "_lightningLive"), ("dashboard.js", "lightningLive")],
 )
 def test_pages_arm_the_watchdog_for_lightning(page: str, flag: str) -> None:
-    src = (_JS / page).read_text(encoding="utf-8")
+    src = read_js(page)
     assert "stallGuard: function () {" in src
     assert f"return {flag} && currentPhase === 'LIGHTNING';" in src
     # Armed by the question and the tick, disarmed by the silent splash.

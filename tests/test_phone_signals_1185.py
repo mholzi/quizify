@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -37,7 +38,7 @@ def test_every_tick_goes_through_the_answered_gate() -> None:
 
 
 def test_the_spoken_countdown_ships_off() -> None:
-    admin = (_JS / "admin.js").read_text("utf-8")
+    admin = ADMIN_SOURCES.read_text("utf-8")
     assert re.search(r"announce_countdown:\s*false", admin)
     html = (_WWW / "admin.html").read_text("utf-8")
     assert '<input type="checkbox" id="tts-announce-countdown">' in html

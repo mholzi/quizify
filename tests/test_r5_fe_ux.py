@@ -19,6 +19,7 @@ admin.js now moves focus to Cancel on open and restores it on close.
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
@@ -118,7 +119,7 @@ def test_wager_slider_aria_i18n_key() -> None:
 # --- #479: confirm-dialog focus management ------------------------------------
 
 def test_confirm_dialog_focus_code_present() -> None:
-    js = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+    js = ADMIN_SOURCES.read_text(encoding="utf-8")
     assert "openConfirmModal" in js and "closeConfirmModal" in js, (
         "confirm-modal focus helpers missing (#479)"
     )
@@ -142,7 +143,7 @@ def test_kick_modal_markup_present() -> None:
 
 
 def test_kick_uses_modal_not_confirm() -> None:
-    js = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+    js = ADMIN_SOURCES.read_text(encoding="utf-8")
     assert "openKickModal(" in js, "kick should open the themed modal (#480)"
     # The kick action is unchanged.
     assert "send('kick_player'" in js

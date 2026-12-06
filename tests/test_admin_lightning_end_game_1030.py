@@ -22,6 +22,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -29,7 +30,7 @@ from tests.test_admin_live_controls_1017 import _block
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ADMIN_HTML = _WWW / "admin.html"
 _PHASE_CONTROLLER = (
     _REPO / "custom_components" / "quizify" / "game" / "phase_controller.py"
@@ -203,7 +204,7 @@ def _run() -> dict:
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
         "end_classes": json.dumps(end_classes),
-        "admin": "\n\n".join(p for p in parts if p),
+        "admin": NODE_PRELUDE + "\n\n".join(p for p in parts if p),
     }
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True

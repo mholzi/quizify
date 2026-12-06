@@ -70,11 +70,16 @@ COMMON_MODULES = [
 
 # The host page (#1344). Panels split out of admin.js live in js/admin/ and
 # each publishes one window.QuizifyAdmin* namespace; they load BEFORE admin.js,
-# which still holds the shared state, socket glue and router and calls the
-# panels at init. A panel must not reference anything defined in admin.js —
+# which still holds the shared state, socket glue and router. A panel must not
+# touch anything from admin.js (or another panel) while it loads: admin.js
+# hands it what it needs through the panel's bind(), then calls its run*()
+# at the point where the code used to run inline.
 # tests/test_admin_bundle_loads_1344.py loads this bundle in order under node.
 ADMIN_MODULES = [
     "admin/pack-news.js",   # window.QuizifyAdminPackNews
+    "admin/setup.js",       # window.QuizifyAdminSetup (hero pack picker, presets, chips, lobby roster, join modal, start payload)
+    "admin/house.js",       # window.QuizifyAdminHouse (TTS, house presets, volume, room matrix)
+    "admin/live-control.js",  # window.QuizifyAdminLiveControl (phase handlers, lightning, hot seat, scoreboard)
     "admin.js",
 ]
 

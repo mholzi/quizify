@@ -29,6 +29,7 @@ from ..const import (
     WAGER_WINDOW_DURATION,
     coerce_auto_advance,
 )
+from .auto_advance_controller import AutoAdvanceController
 from .calibration import GroupCalibrator
 from .end_game_controller import EndGameController
 from .estimate_controller import EstimateController
@@ -245,13 +246,9 @@ class QuizifyGameState:
         # None until a game has been started at least once.
         self._last_settings: dict[str, Any] | None = None
 
-        # Auto-advance after the reveal (#1249). The setting, in seconds (0 =
-        # Off), and the pause that is running now: when it ends (monotonic
-        # clock) and which round's reveal it belongs to. The socket layer owns
-        # the task that acts on it; this is only what every client is told.
-        self._auto_advance_seconds: int = 0
-        self._auto_advance_deadline: float | None = None
-        self._auto_advance_round: int | None = None
+        # Auto-advance after the reveal (#1249): the setting and the running
+        # pause live in AutoAdvanceController (#1344).
+        self._auto_advance = AutoAdvanceController(self)
 
         # Broadcast callback — set by websocket layer
         self._broadcast_callback: (
@@ -728,7 +725,7 @@ class QuizifyGameState:
         self._powerups_enabled = powerups_enabled
         self._wager_controller.enabled = wager_enabled
         auto_advance = coerce_auto_advance(auto_advance)
-        self._auto_advance_seconds = auto_advance
+        self._auto_advance.seconds = auto_advance
         self.clear_auto_advance()
 
         self._configure_difficulty_calibrator(difficulty)
@@ -1909,58 +1906,20 @@ class QuizifyGameState:
     # ------------------------------------------------------------------
 
     def arm_auto_advance(self) -> int:
-        """Start the pause for the reveal on screen now (#1249).
-
-        Returns the pause in seconds, or 0 when nothing was armed: the setting
-        is Off, or the game is not on a normal reveal. Only ANSWER_REVEAL
-        counts. The Lightning recap and the Hot Seat reveal keep waiting for
-        the host, as they did before.
-        """
-        if self._auto_advance_seconds <= 0 or self.phase != GamePhase.ANSWER_REVEAL:
-            self.clear_auto_advance()
-            return 0
-        self._auto_advance_deadline = time.monotonic() + self._auto_advance_seconds
-        self._auto_advance_round = self.round
-        return self._auto_advance_seconds
+        """Delegate: see :meth:`AutoAdvanceController.arm`."""
+        return self._auto_advance.arm()
 
     def clear_auto_advance(self) -> None:
-        """Forget the running pause (#1249). Safe when none is running."""
-        self._auto_advance_deadline = None
-        self._auto_advance_round = None
+        """Delegate: see :meth:`AutoAdvanceController.clear`."""
+        self._auto_advance.clear()
 
     def auto_advance_status(self) -> dict[str, Any] | None:
-        """What the clients draw for the running pause, or None (#1249).
-
-        ``remaining`` is relative, like ``time_remaining`` on a question, so
-        a phone whose clock is off by a minute still counts the same seconds
-        as the television. ``final`` says the pause ends in the final results
-        rather than in another question.
-        """
-        if (
-            self._auto_advance_deadline is None
-            or self.phase != GamePhase.ANSWER_REVEAL
-            or self._auto_advance_round != self.round
-        ):
-            return None
-        remaining = max(0.0, self._auto_advance_deadline - time.monotonic())
-        return {
-            "seconds": self._auto_advance_seconds,
-            "remaining": round(remaining, 1),
-            "final": self.round >= self.total_rounds,
-        }
+        """Delegate: see :meth:`AutoAdvanceController.status`."""
+        return self._auto_advance.status()
 
     def auto_advance_due(self, round_num: int) -> bool:
-        """Whether the pause armed for ``round_num`` may advance now (#1249).
-
-        False once anything has moved on: the next question started, the game
-        ended or was reset, or a different reveal armed its own pause.
-        """
-        return (
-            self._auto_advance_deadline is not None
-            and self.phase == GamePhase.ANSWER_REVEAL
-            and self._auto_advance_round == round_num
-            and self.round == round_num
-        )
+        """Delegate: see :meth:`AutoAdvanceController.due`."""
+        return self._auto_advance.due(round_num)
 
     @property
     def wager_enabled(self) -> bool:

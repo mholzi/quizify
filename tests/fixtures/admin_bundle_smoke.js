@@ -7,6 +7,7 @@
  * prints a JSON report instead of throwing:
  *   error       null, or {name, message} of the first exception
  *   namespaces  which window.QuizifyAdmin* namespaces exist afterwards
+ *   api         for each of them, its keys and what typeof each is
  *   modules     which panel modules, evaluated ALONE in an empty context,
  *               loaded without error (a panel must not need the core at load)
  *
@@ -99,21 +100,35 @@ function run(path, ctx) {
     }
 }
 
-const report = { error: null, namespaces: [], modules: {} };
+const report = { error: null, namespaces: [], api: {}, modules: {} };
 
 // Scripts admin.html loads ahead of the bundle and the bundle really reads at
 // load: icons.js (QuizifyIcons) and utils.js (QuizifyUtils), the real ones.
 const path = require('path');
-const ctx = makeContext();
-for (const pre of ['icons.js', 'utils.js']) {
-    const err = run(path.join(path.dirname(bundlePath), pre), ctx);
-    if (err) report.preload = Object.assign({ file: pre }, err);
+// The page loads these two before the bundle, and a panel may read them while
+// it loads, so they are part of "its own context" too.
+function preload(c) {
+    for (const pre of ['icons.js', 'utils.js']) {
+        const err = run(path.join(path.dirname(bundlePath), pre), c);
+        if (err) report.preload = Object.assign({ file: pre }, err);
+    }
 }
+const ctx = makeContext();
+preload(ctx);
 report.error = run(bundlePath, ctx);
 report.namespaces = Object.keys(ctx).filter((k) => /^QuizifyAdmin/.test(k)).sort();
+for (const ns of report.namespaces) {
+    report.api[ns] = {};
+    for (const k of Object.keys(ctx[ns] || {})) {
+        // Read through the descriptor: an accessor must not be invoked here.
+        const d = Object.getOwnPropertyDescriptor(ctx[ns], k);
+        report.api[ns][k] = d && d.get ? 'accessor' : typeof ctx[ns][k];
+    }
+}
 
 for (const m of modulePaths) {
     const solo = makeContext();
+    preload(solo);
     report.modules[m] = run(m, solo);
 }
 process.stdout.write(JSON.stringify(report));

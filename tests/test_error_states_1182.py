@@ -24,6 +24,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -172,7 +173,7 @@ def _body(path: Path, signature: str) -> str:
 
 
 def test_a_failed_entity_list_is_not_none_found() -> None:
-    admin = _WWW / "js" / "admin.js"
+    admin = ADMIN_SOURCES
     populate = _body(admin, "function _populateEntitySelect(")
     assert "entities === null" in populate and "states.listError" in populate
     lights = _body(admin, "function _renderHouseLightList(")

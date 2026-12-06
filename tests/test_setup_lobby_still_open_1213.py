@@ -28,6 +28,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -36,7 +37,7 @@ from tests.test_not_host_page_1053 import _block
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ADMIN_HTML = _WWW / "admin.html"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
@@ -232,7 +233,7 @@ def _run(steps: str) -> dict:
         "i18n": json.dumps(str(_WWW / "i18n")),
         "i18njs": json.dumps(str(_WWW / "js" / "i18n.js")),
         "markup": _markup(),
-        "code": code,
+        "code": NODE_PRELUDE + code,
         "steps": steps,
     }
     out = subprocess.run(

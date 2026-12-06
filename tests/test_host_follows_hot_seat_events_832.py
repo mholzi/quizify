@@ -32,13 +32,14 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
 _JS = _WWW / "js"
-_ADMIN_JS = _JS / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ADMIN_HTML = _WWW / "admin.html"
 _I18N = _WWW / "i18n"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
@@ -327,7 +328,7 @@ def _run() -> dict:
         utilsjs=json.dumps(str(_JS / "utils.js")),
         rendershared=json.dumps(str(_JS / "render-shared.js")),
         classes=json.dumps(_element_classes()),
-        admin="\n\n".join(parts),
+        admin=NODE_PRELUDE + "\n\n".join(parts),
     )
     out = subprocess.run(
         ["node", "-e", script], capture_output=True, text=True, check=True

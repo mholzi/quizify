@@ -11,6 +11,7 @@ so we read them as text.
 """
 
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 from tests.conftest import dashboard_css
 
@@ -22,7 +23,7 @@ def test_admin_js_intercepts_cast_link_on_android_companion() -> None:
     """#377: admin.js must port the isAndroidCompanion workaround and, on
     Companion Android, navigate to the dashboard instead of relying on the
     dead target="_blank" Cast-to-TV link."""
-    admin_js = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+    admin_js = ADMIN_SOURCES.read_text(encoding="utf-8")
     assert "isAndroidCompanion" in admin_js
     # The helper must be wired to a click handler on the dashboard link.
     assert "dashboardLink" in admin_js

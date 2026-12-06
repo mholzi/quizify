@@ -35,14 +35,13 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_REPO_ROOT))
 
 _CC = _REPO_ROOT / "custom_components" / "quizify"
-_ADMIN_JS = _CC / "www" / "js" / "admin.js"
-
-
+_ADMIN_JS = ADMIN_SOURCES
 def _function_body(source: str, signature: str) -> str:
     start = source.index(signature)
     depth = 0

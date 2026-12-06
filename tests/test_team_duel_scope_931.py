@@ -42,6 +42,7 @@ from __future__ import annotations
 import asyncio
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 from typing import Any
 from unittest.mock import AsyncMock, MagicMock
 
@@ -344,7 +345,7 @@ def test_both_renderers_read_an_empty_frame_as_hide() -> None:
     text. Break this and the server would be clearing a line nobody hides."""
     for path, hide in (
         (_CC / "www" / "js" / "dashboard.js", "classList.add('hidden')"),
-        (_CC / "www" / "js" / "admin.js", "display = 'none'"),
+        (ADMIN_SOURCES, "display = 'none'"),
     ):
         script = path.read_text("utf-8")
         body = script.split("function handleHeadToHead(", 1)[1].split("\n    }", 1)[0]

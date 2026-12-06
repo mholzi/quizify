@@ -29,6 +29,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
@@ -82,7 +83,7 @@ def test_the_new_keys_exist_everywhere_and_interpolate() -> None:
 
 
 def test_the_setup_screen_no_longer_builds_german_by_hand() -> None:
-    source = (_JS / "admin.js").read_text("utf-8")
+    source = ADMIN_SOURCES.read_text("utf-8")
 
     assert "' Packs · '" not in source
     assert "' Fragen'" not in source
@@ -93,7 +94,7 @@ def test_the_setup_screen_no_longer_builds_german_by_hand() -> None:
 def test_the_flag_is_a_map_with_spanish_in_it() -> None:
     """The ternary was "English, or else German" — there is no third branch to
     add, which is why it has to stop being a ternary."""
-    source = (_JS / "admin.js").read_text("utf-8")
+    source = ADMIN_SOURCES.read_text("utf-8")
 
     assert "selectedLanguage === 'en' ? '🇬🇧' : '🇩🇪'" not in source
     assert "es: '🇪🇸'" in source

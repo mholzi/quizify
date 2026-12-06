@@ -38,7 +38,7 @@ LEGACY_PRECACHE = (
     "js/i18n.js",
     "js/utils.js",
     "js/icons.js",
-    "js/admin.js",  # legacy list, as it stood
+    "js/admin.bundle.js",  # was js/admin.js: the same code, now built from js/admin/ (#1344)
     "js/pack-submit.js",
     "js/player.bundle.js",
     "js/sw-update.js",
@@ -220,7 +220,10 @@ def test_a_player_phone_precaches_substantially_fewer_bytes() -> None:
     """
     legacy = _bytes(list(LEGACY_PRECACHE))
     player = _bytes(_precache_for("player"))
-    assert legacy > 1_100_000, "the legacy list is the baseline; it should be huge"
+    # 1.1 MB until #1344: the old admin.js was counted with its comments; the
+    # bundle that replaces it in the list is stripped (#1224), so the baseline
+    # is about 80 KB lighter. The ratio below is what the test is for.
+    assert legacy > 1_000_000, "the legacy list is the baseline; it should be huge"
     assert player < legacy * 0.78, (
         f"player precache is {player:,} B against the old {legacy:,} B — "
         "the split is not buying enough to be worth the machinery"

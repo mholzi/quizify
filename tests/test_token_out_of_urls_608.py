@@ -25,13 +25,14 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
 
 # Every file that talks to an admin-gated endpoint from the browser.
 CLIENT_FILES = (
-    _WWW / "js" / "admin.js",
+    ADMIN_SOURCES,
     _WWW / "js" / "pack-submit.js",
     _WWW / "analytics.html",
     _WWW / "js" / "player.bundle.js",
@@ -75,7 +76,7 @@ def test_the_analytics_page_no_longer_reads_the_token_from_its_url() -> None:
 
 def test_the_admin_page_has_one_place_that_attaches_the_credential() -> None:
     """A comment asking for a header was broken four times; a function cannot be."""
-    source = _strip_comments((_WWW / "js" / "admin.js").read_text("utf-8"))
+    source = _strip_comments(ADMIN_SOURCES.read_text("utf-8"))
 
     assert "function _adminFetch(url, opts)" in source
     assert "'X-Quizify-Token'" in source
@@ -87,7 +88,7 @@ def test_the_admin_page_has_one_place_that_attaches_the_credential() -> None:
 def test_the_preset_helper_routes_through_it_too() -> None:
     """It had the header already; leaving it separate would keep two copies of
     the same three lines and invite a third."""
-    source = _strip_comments((_WWW / "js" / "admin.js").read_text("utf-8"))
+    source = _strip_comments(ADMIN_SOURCES.read_text("utf-8"))
     body = source.split("function _presetFetch(opts)", 1)[1].split("\n    }", 1)[0]
 
     assert "_adminFetch(" in body

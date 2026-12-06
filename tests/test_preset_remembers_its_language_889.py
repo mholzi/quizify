@@ -37,6 +37,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -51,7 +52,7 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
     _preset_to_start_settings,
 )
 
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
 _NEEDS_NODE = pytest.mark.skipif(
@@ -289,7 +290,8 @@ def _run(body: str) -> dict:
             "    function _applyLanguage(v) {",
             "    setupChips(els.languageChips, _applyLanguage);",
         ),
-        post=_slice(
+        post=NODE_PRELUDE
+        + _slice(
             "    function _postPreset(name, errorEl, modalId) {",
             "    function _deleteCustomPreset(",
         ),

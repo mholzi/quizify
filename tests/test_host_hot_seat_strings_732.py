@@ -25,6 +25,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -38,7 +39,7 @@ PLAYER_KEYS = ("hotSeat.seatedHint", "hotSeat.sealed")
 
 
 def _admin() -> str:
-    return (WWW / "js/admin.js").read_text(encoding="utf-8")
+    return ADMIN_SOURCES.read_text(encoding="utf-8")
 
 
 def _notice_body() -> str:

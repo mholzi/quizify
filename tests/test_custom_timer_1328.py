@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -21,7 +22,7 @@ from custom_components.quizify.server.preset_store import (  # noqa: E402
 from tests.test_saved_presets_433 import _store  # noqa: E402
 
 WWW = REPO / "custom_components" / "quizify" / "www"
-ADMIN_JS = (WWW / "js" / "admin.js").read_text(encoding="utf-8")
+ADMIN_JS = ADMIN_SOURCES.read_text(encoding="utf-8")
 ADMIN_HTML = (WWW / "admin.html").read_text(encoding="utf-8")
 README = (REPO / "README.md").read_text(encoding="utf-8")
 LOCALES = ("en", "de", "fr", "es")

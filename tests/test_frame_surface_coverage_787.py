@@ -45,6 +45,7 @@ import ast
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -58,7 +59,7 @@ _PROTOCOL = _REPO / "custom_components" / "quizify" / "server" / "protocol.py"
 #: other two have always had.
 SURFACE_SOURCES = {
     "tv": _WWW / "js" / "dashboard.js",
-    "host": _WWW / "js" / "admin.js",
+    "host": ADMIN_SOURCES,
     "phone": _WWW / "js" / "player-core.js",
 }
 SURFACES = tuple(SURFACE_SOURCES)

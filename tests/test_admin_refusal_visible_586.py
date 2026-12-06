@@ -25,6 +25,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -43,7 +44,7 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
 )
 
-ADMIN_JS = _REPO_ROOT / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+ADMIN_JS = ADMIN_SOURCES
 I18N_DIR = _REPO_ROOT / "custom_components" / "quizify" / "www" / "i18n"
 
 #: The commands the reporter pressed.

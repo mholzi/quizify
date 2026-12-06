@@ -8,9 +8,10 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www"
-_JS = (_WWW / "js" / "admin.js").read_text("utf-8")
+_JS = ADMIN_SOURCES.read_text("utf-8")
 _HTML = (_WWW / "admin.html").read_text("utf-8")
 
 

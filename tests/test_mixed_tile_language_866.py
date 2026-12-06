@@ -35,6 +35,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -220,13 +221,14 @@ function tiles() {{
 
 
 def _run() -> dict:
-    source = (_JS / "admin.js").read_text(encoding="utf-8")
+    source = ADMIN_SOURCES.read_text(encoding="utf-8")
     script = _SCRIPT.format(
         stub=json.dumps(str(_STUB)),
         i18n=json.dumps(str(_I18N)),
         i18njs=json.dumps(str(_JS / "i18n.js")),
         chips=json.dumps(_server_chips()),
-        carry=_js_function(source, "function _carryI18nKey(", optional=True),
+        carry=NODE_PRELUDE
+        + _js_function(source, "function _carryI18nKey(", optional=True),
         grid=_js_function(source, "function _gridPackChipsForLang("),
         sync=_js_function(source, "function syncHeroPackChips("),
         build=_js_function(source, "function buildHeroPackChips("),

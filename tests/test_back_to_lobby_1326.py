@@ -11,6 +11,7 @@ from __future__ import annotations
 import asyncio
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -212,7 +213,7 @@ _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
 
 
 def test_host_finale_sends_back_to_lobby_and_reset_stays_in_the_header() -> None:
-    js = (_WWW / "js" / "admin.js").read_text("utf-8")
+    js = ADMIN_SOURCES.read_text("utf-8")
     html = (_WWW / "admin.html").read_text("utf-8")
     assert "_debouncedSend(els.newGameBtn, 'back_to_lobby')" in js
     # The finale button no longer opens the reset sheet; the header one does.

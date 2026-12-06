@@ -12,6 +12,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -23,7 +24,7 @@ from custom_components.quizify.server.views import admin_view, status_view  # no
 from tests.test_version_cachebuster import _fake_request  # noqa: E402
 
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
-_ADMIN_JS = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+_ADMIN_JS = ADMIN_SOURCES.read_text(encoding="utf-8")
 _ADMIN_HTML = (_WWW / "admin.html").read_text(encoding="utf-8")
 _KEYS = (
     "updatePendingTitle",
