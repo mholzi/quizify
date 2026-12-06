@@ -168,3 +168,29 @@ async def test_last_settings_beat_a_lobby_pick_and_label_agrees_1365(tmp_path) -
     await handler.handle_start_game(_ws(), {}, gs)
     assert gs.difficulty == "easy"
     handler.cancel_round_tasks()
+
+
+async def test_lobby_snapshot_names_next_start_packs_1395(tmp_path) -> None:  # noqa: ANN001
+    """The admin "Next game" card reads the packs from the snapshot (#1395).
+
+    last_settings win for a bare start, so the lobby snapshot must carry the
+    last game's packs, not leave the host page to guess "All packs".
+    """
+    from custom_components.quizify.server.serializers import serialize_state_snapshot
+
+    gs = _game(tmp_path)
+    assert serialize_state_snapshot(gs)["next_game_packs"] is None
+
+    gs.start_game(num_rounds=5, language="en", difficulty="easy", category="science-en")
+    gs.reset_to_lobby()
+    assert serialize_state_snapshot(gs)["next_game_packs"] == ["science-en"]
+
+    handler = _handler(gs, tmp_path)
+    await handler.handle_start_game(_ws(), {}, gs)
+    assert gs.category == "science-en"
+    handler.cancel_round_tasks()
+
+    gs.reset_to_lobby()
+    gs.start_game(num_rounds=5, language="en")
+    gs.reset_to_lobby()
+    assert serialize_state_snapshot(gs)["next_game_packs"] == []
