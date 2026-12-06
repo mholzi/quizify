@@ -60,6 +60,10 @@ jobs:
             requirements: requirements_test_ha_floor.txt
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Full history so tests/test_pack_version_bumped_on_change.py can
+          # find the merge base with origin/main; it fails in CI without it.
+          fetch-depth: 0
 
       - uses: actions/setup-python@v7
         with:
