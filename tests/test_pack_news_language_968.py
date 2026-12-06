@@ -19,12 +19,13 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _JS = _REPO_ROOT / "custom_components" / "quizify" / "www" / "js"
-ADMIN_JS = _JS / "admin.js"
+ADMIN_JS = ADMIN_SOURCES
 PACK_NEWS_JS = _JS / "admin" / "pack-news.js"
 
 pytestmark = pytest.mark.skipif(

@@ -35,6 +35,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -251,7 +252,7 @@ def test_the_admin_pushes_the_language_on_connect() -> None:
     """The on-connect push is what makes the FIRST phone to join correct. A
     push only on chip-change would leave a host who never touches the chip
     (because HA is already English) serving a German lobby."""
-    source = _without_comments((_JS / "admin.js").read_text("utf-8"))
+    source = _without_comments(ADMIN_SOURCES.read_text("utf-8"))
     # #1201: the on-connect push moved from `onOpen` to the handler of the
     # server's host confirmation, which runs on every (re)connect of a host.
     # tests/test_admin_lobby_push_after_host_1201.py runs it for real.
@@ -269,7 +270,7 @@ def test_the_admin_pushes_the_language_when_the_chip_changes() -> None:
     the chip row now hands that function straight to ``setupChips``. Same
     handler, same contract — the slice just follows it.
     """
-    source = _without_comments((_JS / "admin.js").read_text("utf-8"))
+    source = _without_comments(ADMIN_SOURCES.read_text("utf-8"))
     assert "setupChips(els.languageChips, _applyLanguage)" in source
     callback = source.split("function _applyLanguage(v) {", 1)[1][:900]
 
@@ -287,7 +288,7 @@ def test_start_game_still_carries_the_language() -> None:
     # ``_handle_start_game`` moved to ``server/game_commands.py`` (#1124).
     ws_source = (_CC / "server" / "game_commands.py").read_text("utf-8")
     assert 'language = data.get("language", "de")' in ws_source
-    assert "language: selectedLanguage," in (_JS / "admin.js").read_text("utf-8")
+    assert "language: selectedLanguage," in ADMIN_SOURCES.read_text("utf-8")
 
 
 # ---------------------------------------------------------------------------

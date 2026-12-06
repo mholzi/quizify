@@ -21,6 +21,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -48,7 +49,7 @@ def _core_indicator_block() -> str:
 def test_neither_surface_paints_the_dot_itself() -> None:
     """A second `getElementById('conn-status')` is how the drift started."""
     for name in ("admin.js", "player-utils.js"):
-        src = (JS / name).read_text("utf-8")
+        src = read_js(name)
         assert "getElementById('conn-status')" not in src, (
             f"{name} still builds its own connection indicator (#983)"
         )

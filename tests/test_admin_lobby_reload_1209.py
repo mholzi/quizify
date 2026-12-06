@@ -33,6 +33,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, NODE_PRELUDE
 
 import pytest
 
@@ -41,7 +42,7 @@ from custom_components.quizify.server import websocket as ws_mod
 from tests.test_not_host_page_1053 import _block, _Room, _token_in
 
 _REPO = Path(__file__).resolve().parent.parent
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _CLIENT_CORE = _REPO / "custom_components" / "quizify" / "www" / "js" / "client-core.js"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
@@ -272,7 +273,7 @@ def _run(steps: str) -> dict:
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
         "client_core": json.dumps(str(_CLIENT_CORE)),
-        "code": "\n\n".join(
+        "code": NODE_PRELUDE + "\n\n".join(
             [*flags, "var _lobbyReloadDone = false;"]
             + [b for b in (_block(source, sig) for sig in _BLOCKS) if b]
         ),

@@ -17,11 +17,12 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
 _REPO = Path(__file__).resolve().parent.parent
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
 _NEEDS_NODE = pytest.mark.skipif(

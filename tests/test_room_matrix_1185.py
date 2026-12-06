@@ -12,6 +12,7 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from types import SimpleNamespace
 
 import pytest
@@ -86,7 +87,7 @@ def test_presets_are_off_quiet_show_events() -> None:
 
 
 def test_both_stings_follow_the_one_reveal_cell() -> None:
-    js = (_WWW / "js" / "admin.js").read_text("utf-8")
+    js = ADMIN_SOURCES.read_text("utf-8")
     assert "_houseEls.sfx_wrong.checked = _houseEls.sfx_correct.checked" in js
 
 

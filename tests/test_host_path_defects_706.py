@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 from tests.conftest import dashboard_markup, dashboard_script
 
@@ -33,7 +34,7 @@ WWW = REPO / "custom_components" / "quizify" / "www"
 
 
 def _js(name: str) -> str:
-    return (WWW / "js" / name).read_text(encoding="utf-8")
+    return read_js(name)
 
 
 def _strip_comments(text: str) -> str:

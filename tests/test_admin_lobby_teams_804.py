@@ -23,13 +23,14 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
 
-ADMIN_JS = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+ADMIN_JS = ADMIN_SOURCES.read_text(encoding="utf-8")
 # #787: the grouping loop the host page and the television both wrote by hand is
 # one renderer now — admin.js still owns the card, the class names and the
 # palette index, but the "who is in which team, and who is in none" part is here.

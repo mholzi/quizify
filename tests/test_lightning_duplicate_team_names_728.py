@@ -22,6 +22,7 @@ instead of being the key.
 from __future__ import annotations
 
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -229,7 +230,7 @@ def test_the_phone_looks_itself_up_by_team_id() -> None:
 def test_the_host_screen_prints_the_name_not_the_key() -> None:
     """The recap chips are the one place an entrant key could leak onto a
     screen: their label used to BE the key. It now goes through the map."""
-    src = (_WWW_JS / "admin.js").read_text("utf-8")
+    src = ADMIN_SOURCES.read_text("utf-8")
 
     assert "recap.names" in src
     assert "names[entrant] || entrant" in src

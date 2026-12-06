@@ -21,6 +21,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
@@ -74,7 +75,7 @@ def test_the_markup_fallbacks_were_updated_too() -> None:
 
 
 def test_tapping_opens_the_sheet_instead_of_a_tab() -> None:
-    source = (_WWW / "js" / "admin.js").read_text("utf-8")
+    source = ADMIN_SOURCES.read_text("utf-8")
 
     assert "openCastModal(dashboardUrl" in source
     assert 'id="cast-tv-modal"' in (_WWW / "admin.html").read_text("utf-8")
@@ -86,7 +87,7 @@ def test_the_direct_open_survives_as_the_secondary_action() -> None:
     And the #377 Android Companion workaround has to survive with it: that
     WebView swallows target="_blank", so the frame is navigated instead.
     """
-    source = (_WWW / "js" / "admin.js").read_text("utf-8")
+    source = ADMIN_SOURCES.read_text("utf-8")
     body = source.split("function openCastModal(", 1)[1].split("\n    }", 1)[0]
 
     assert "isAndroidCompanion()" in body
@@ -99,7 +100,7 @@ def test_a_missing_modal_falls_back_to_the_old_behaviour() -> None:
     The kick-player modal sets this precedent (#480); the same reasoning
     applies here, and the failure mode without it is worse than the bug.
     """
-    source = (_WWW / "js" / "admin.js").read_text("utf-8")
+    source = ADMIN_SOURCES.read_text("utf-8")
     body = source.split("function openCastModal(", 1)[1].split("\n    }", 1)[0]
 
     assert "if (!modal)" in body

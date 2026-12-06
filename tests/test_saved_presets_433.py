@@ -20,6 +20,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -34,7 +35,7 @@ from custom_components.quizify.server.preset_store import (  # noqa: E402
 )
 
 WWW = REPO / "custom_components" / "quizify" / "www"
-ADMIN_JS = WWW / "js" / "admin.js"
+ADMIN_JS = ADMIN_SOURCES
 ADMIN_HTML = WWW / "admin.html"
 CSS = WWW / "css" / "src" / "07-player.css"
 VIEWS = REPO / "custom_components" / "quizify" / "server" / "views.py"

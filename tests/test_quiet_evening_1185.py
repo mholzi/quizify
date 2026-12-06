@@ -12,6 +12,7 @@ import asyncio
 import re
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from types import SimpleNamespace
 
 import pytest
@@ -138,7 +139,7 @@ def test_the_house_config_writes_volume_and_ceiling() -> None:
 
 
 def test_the_quiet_evening_preset_and_the_chip() -> None:
-    src = (_JS / "admin.js").read_text("utf-8")
+    src = ADMIN_SOURCES.read_text("utf-8")
     assert "QUIET_EVENING_VOLUME = 30" in src
     assert "QUIET_EVENING_BRIGHTNESS = 60" in src
     assert "QUIET_EVENING_FROM_HOUR = 21" in src

@@ -16,6 +16,7 @@ it on close.
 """
 
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
@@ -56,7 +57,7 @@ def test_toggle_focus_visible_rule_present() -> None:
 # --- #487: confirm-dialog Tab-trap installed ----------------------------------
 
 def test_confirm_modal_tab_trap_present() -> None:
-    js = (_WWW / "js" / "admin.js").read_text(encoding="utf-8")
+    js = ADMIN_SOURCES.read_text(encoding="utf-8")
     open_block = js.split("function openConfirmModal", 1)[1].split(
         "function closeConfirmModal", 1
     )[0]

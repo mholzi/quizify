@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
@@ -55,7 +56,7 @@ def test_the_string_exists_in_every_language() -> None:
 
 def test_the_admin_send_reports_failure_instead_of_swallowing_it() -> None:
     body = _function_body(
-        (_JS / "admin.js").read_text("utf-8"), "function send(type, payload, opts)"
+        ADMIN_SOURCES.read_text("utf-8"), "function send(type, payload, opts)"
     )
 
     assert "return true" in body
@@ -81,7 +82,7 @@ def test_the_button_is_not_held_when_nothing_was_sent() -> None:
     "received, working on it" — precisely the thing that did not happen.
     """
     body = _function_body(
-        (_JS / "admin.js").read_text("utf-8"), "function _debouncedSend(btn, msgType)"
+        ADMIN_SOURCES.read_text("utf-8"), "function _debouncedSend(btn, msgType)"
     )
 
     assert "if (!send(" in body

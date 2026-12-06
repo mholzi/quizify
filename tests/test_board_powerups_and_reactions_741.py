@@ -33,6 +33,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -41,7 +42,7 @@ from tests.conftest import dashboard_css, dashboard_script
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
 _DASHBOARD = _WWW / "dashboard.html"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 # #787: the specs table and the sentence builder used to sit twice, once in
 # each board. They are one function now; a board "has" them by reaching for
 # the shared module, so the checks below read the pair together.

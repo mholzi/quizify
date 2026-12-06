@@ -24,6 +24,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -31,7 +32,7 @@ _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
 _JS = _WWW / "js"
 _I18N = _WWW / "i18n"
-_ADMIN = _JS / "admin.js"
+_ADMIN = ADMIN_SOURCES
 _DASHBOARD = _JS / "dashboard.js"
 _CORE = _JS / "player-core.js"
 _PLAYER_HTML = _WWW / "player.html"

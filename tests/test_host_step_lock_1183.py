@@ -19,6 +19,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -104,7 +105,7 @@ def test_the_phone_lock_holds_for_the_floor_and_the_phase() -> None:
 def test_all_three_surfaces_share_the_numbers() -> None:
     utils = (_WWW / "js" / "player-utils.js").read_text("utf-8")
     card = (_WWW / "cards" / "quizify-host-card.js").read_text("utf-8")
-    admin = (_WWW / "js" / "admin.js").read_text("utf-8")
+    admin = ADMIN_SOURCES.read_text("utf-8")
     for src in (utils, card):
         assert "HOST_STEP_MIN_MS = 1500" in src
         assert "HOST_STEP_MAX_MS = 8000" in src

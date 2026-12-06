@@ -26,6 +26,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -77,7 +78,7 @@ def test_the_podium_renderer_exists_and_both_pages_use_it() -> None:
     assert "function podiumHtml(" in shared
 
     for name in ("dashboard.js", "admin.js"):
-        source = (JS / name).read_text("utf-8")
+        source = read_js(name)
         assert "QuizifyRenderShared.podiumHtml(" in source, (
             f"{name} does not render the podium through the shared renderer"
         )
@@ -236,7 +237,7 @@ def test_with_no_teams_the_caller_keeps_its_own_flat_branch(tmp_path: Path) -> N
 
 def test_both_boards_group_the_lobby_through_the_shared_renderer() -> None:
     for name in ("dashboard.js", "admin.js"):
-        source = (JS / name).read_text("utf-8")
+        source = read_js(name)
         assert "QuizifyRenderShared.teamGroupedRosterHtml(" in source, (
             f"{name} still groups the lobby by hand (#787)"
         )
@@ -332,7 +333,7 @@ def test_the_settlement_still_falls_back_to_the_deltas_map(tmp_path: Path) -> No
 def test_every_surface_reads_the_hot_seat_through_the_shared_helpers() -> None:
     """The three sentences the room has to hear identically on three screens."""
     for name in ("dashboard.js", "admin.js", "player-hotseat.js"):
-        source = (JS / name).read_text("utf-8")
+        source = read_js(name)
         assert "QuizifyRenderShared.hotSeatBidCountText(" in source, name
         assert "QuizifyRenderShared.hotSeatAward(" in source, name
         assert "QuizifyRenderShared.hotSeatSettlement(" in source, name
@@ -363,7 +364,7 @@ def test_the_finale_frames_two_collections_are_read_in_one_place(
     assert out["empty"] == {"podium": [], "leaderboard": []}
 
     for name in ("dashboard.js", "admin.js"):
-        source = (JS / name).read_text("utf-8")
+        source = read_js(name)
         assert "QuizifyRenderShared.finaleStandings(" in source, name
         assert "msg.all_players" not in source, (
             f"{name} still reads the legacy field name itself (#787)"

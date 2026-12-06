@@ -35,6 +35,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -220,7 +221,7 @@ function tiles() {{
 
 
 def _run() -> dict:
-    source = (_JS / "admin.js").read_text(encoding="utf-8")
+    source = ADMIN_SOURCES.read_text(encoding="utf-8")
     script = _SCRIPT.format(
         stub=json.dumps(str(_STUB)),
         i18n=json.dumps(str(_I18N)),

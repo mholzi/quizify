@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www"
 
@@ -41,7 +42,7 @@ def test_the_roster_starts_as_a_skeleton() -> None:
 
 
 def test_the_first_roster_replaces_the_skeleton() -> None:
-    js = (_WWW / "js" / "admin.js").read_text("utf-8")
+    js = ADMIN_SOURCES.read_text("utf-8")
     body = js[js.index("function renderLobbyPlayers(players) {") :]
     body = body[: body.index("applyTeamModeSetupNotes();")]
     assert "removeAttribute('aria-busy')" in body

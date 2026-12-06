@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 from tests.conftest import dashboard_css, dashboard_script
 
@@ -28,7 +29,7 @@ PLAYER_HTML = (WWW / "player.html").read_text("utf-8")
 # #829/#880: the television's code and styles are their own files now.
 DASH_CSS = dashboard_css()
 DASH_JS = dashboard_script()
-ADMIN_JS = (WWW / "js" / "admin.js").read_text("utf-8")
+ADMIN_JS = ADMIN_SOURCES.read_text("utf-8")
 LIGHTNING_JS = (WWW / "js" / "player-lightning.js").read_text("utf-8")
 I18N = {
     lang: json.loads((WWW / "i18n" / f"{lang}.json").read_text("utf-8"))

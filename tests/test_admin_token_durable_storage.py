@@ -24,6 +24,7 @@ and there is no JS test runner in this repo (same approach as
 from __future__ import annotations
 
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 REPO = Path(__file__).resolve().parent.parent
 WWW = REPO / "custom_components" / "quizify" / "www"
@@ -34,7 +35,7 @@ TOKEN_KEY = "quizify_admin_session_token"
 # Every file that reads or writes the admin token. utils.js is excluded: it is
 # the one place allowed to name the storage backend.
 CONSUMERS = [
-    WWW / "js" / "admin.js",
+    ADMIN_SOURCES,
     WWW / "js" / "pack-submit.js",
     WWW / "js" / "player-core.js",
     WWW / "js" / "player.bundle.js",

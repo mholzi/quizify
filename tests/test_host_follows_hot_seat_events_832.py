@@ -32,13 +32,14 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
 _JS = _WWW / "js"
-_ADMIN_JS = _JS / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ADMIN_HTML = _WWW / "admin.html"
 _I18N = _WWW / "i18n"
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"

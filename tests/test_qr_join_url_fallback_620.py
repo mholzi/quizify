@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 from tests.conftest import dashboard_markup, dashboard_script
 
@@ -71,7 +72,7 @@ def test_the_admin_lobby_got_the_same_treatment() -> None:
     The host reads this line aloud when a guest's phone cannot reach the code.
     """
     html = (_WWW / "admin.html").read_text("utf-8")
-    js = (_WWW / "js" / "admin.js").read_text("utf-8")
+    js = ADMIN_SOURCES.read_text("utf-8")
 
     assert 'id="admin-join-url"' in html
     assert 'data-i18n="lobby.sameWifiHint"' in html

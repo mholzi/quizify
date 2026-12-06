@@ -28,6 +28,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -254,7 +255,7 @@ console.log(JSON.stringify(out));
 
 
 def _run() -> dict:
-    source = (_JS / "admin.js").read_text(encoding="utf-8")
+    source = ADMIN_SOURCES.read_text(encoding="utf-8")
     script = _SCRIPT.format(
         stub=json.dumps(str(_STUB)),
         chips=json.dumps(_server_chips()),

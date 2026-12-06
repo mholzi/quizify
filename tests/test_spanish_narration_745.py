@@ -17,6 +17,7 @@ import asyncio
 import json
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import MagicMock
 
 import pytest
@@ -421,7 +422,7 @@ class TestAdminPanelExposesTheToggle:
         assert 'id="tts-announce-milestone"' in matrix
 
     def test_admin_js_reads_persists_and_pushes_it(self) -> None:
-        js = (_WWW / "js" / "admin.js").read_text("utf-8")
+        js = ADMIN_SOURCES.read_text("utf-8")
         assert "announce_milestone: true" in js
         assert "tts-announce-milestone" in js
         assert "saved.announce_milestone" in js

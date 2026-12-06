@@ -31,13 +31,14 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
 from tests.test_not_host_page_1053 import _block, _Room, _token_in
 
 _REPO = Path(__file__).resolve().parent.parent
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _STUB = Path(__file__).resolve().parent / "fixtures" / "dom_stub.js"
 
 _NEEDS_NODE = pytest.mark.skipif(

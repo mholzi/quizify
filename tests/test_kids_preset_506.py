@@ -25,10 +25,11 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 _WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www"
 _ADMIN_HTML = _WWW / "admin.html"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _I18N = _WWW / "i18n"
 
 # Mirrors the backend clamp in websocket.py::_handle_start_game.

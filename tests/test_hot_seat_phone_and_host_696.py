@@ -21,13 +21,14 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 REPO = Path(__file__).resolve().parent.parent
 WWW = REPO / "custom_components" / "quizify" / "www"
 
 
 def _read(name: str) -> str:
-    return (WWW / "js" / name).read_text(encoding="utf-8")
+    return read_js(name)
 
 
 def test_the_seat_grid_is_filled_not_replaced() -> None:

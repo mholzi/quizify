@@ -31,6 +31,7 @@ from __future__ import annotations
 import asyncio
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -48,9 +49,7 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
 
 WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
 ADMIN_HTML = WWW / "admin.html"
-ADMIN_JS = WWW / "js" / "admin.js"
-
-
+ADMIN_JS = ADMIN_SOURCES
 class _FakeRuntime:
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path

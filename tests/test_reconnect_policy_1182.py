@@ -20,6 +20,7 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -170,5 +171,5 @@ def test_the_waiting_screen_has_connect_now_and_no_dead_end() -> None:
 
 def test_phone_and_host_listen_for_the_network_coming_back() -> None:
     assert "addEventListener('online'" in (_JS / "player-core.js").read_text("utf-8")
-    assert "addEventListener('online'" in (_JS / "admin.js").read_text("utf-8")
-    assert "MAX_RECONNECT = " not in (_JS / "admin.js").read_text("utf-8")
+    assert "addEventListener('online'" in ADMIN_SOURCES.read_text("utf-8")
+    assert "MAX_RECONNECT = " not in ADMIN_SOURCES.read_text("utf-8")

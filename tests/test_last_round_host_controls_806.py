@@ -28,12 +28,13 @@ from __future__ import annotations
 import asyncio
 import json
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 from custom_components.quizify.game.state import GamePhase, QuizifyGameState
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ADMIN_HTML = _WWW / "admin.html"
 _LANGS = ("de", "en", "es")
 

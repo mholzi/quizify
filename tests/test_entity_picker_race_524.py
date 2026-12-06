@@ -27,10 +27,11 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 REPO = Path(__file__).resolve().parent.parent
 WWW = REPO / "custom_components" / "quizify" / "www"
-ADMIN_JS = WWW / "js" / "admin.js"
+ADMIN_JS = ADMIN_SOURCES
 STYLES = WWW / "css" / "styles.css"
 SHARED_SRC = WWW / "css" / "src" / "02-shared.css"
 

@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -25,7 +26,7 @@ from custom_components.quizify.server import views  # noqa: E402
 
 _PKG = _REPO_ROOT / "custom_components" / "quizify"
 _I18N = _PKG / "www" / "i18n"
-_ADMIN_JS = (_PKG / "www" / "js" / "admin.js").read_text("utf-8")
+_ADMIN_JS = ADMIN_SOURCES.read_text("utf-8")
 _I18N_JS = (_PKG / "www" / "js" / "i18n.js").read_text("utf-8")
 _HOST_CARD_JS = (_PKG / "www" / "cards" / "quizify-host-card.js").read_text("utf-8")
 _ADMIN_HTML = (_PKG / "www" / "admin.html").read_text("utf-8")

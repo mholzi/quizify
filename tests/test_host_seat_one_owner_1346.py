@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import shutil
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 
@@ -30,8 +31,7 @@ from tests.test_host_seat_storage_1212 import _HOST_JOINS, _reconnect
 from tests.test_host_seat_storage_1212 import _run as _run_browser
 
 _REPO = Path(__file__).resolve().parent.parent
-_ADMIN_JS = _REPO / "custom_components" / "quizify" / "www" / "js" / "admin.js"
-
+_ADMIN_JS = ADMIN_SOURCES
 _NEEDS_NODE = pytest.mark.skipif(
     shutil.which("node") is None, reason="node not installed"
 )

@@ -34,6 +34,7 @@ import subprocess
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
 from aiohttp import web
@@ -51,7 +52,7 @@ from custom_components.quizify.server.websocket import (  # noqa: E402
 )
 
 _WWW = _REPO / "custom_components" / "quizify" / "www"
-_ADMIN_JS = _WWW / "js" / "admin.js"
+_ADMIN_JS = ADMIN_SOURCES
 _ICONS_JS = _WWW / "js" / "icons.js"
 _ADMIN_HTML = _WWW / "admin.html"
 _I18N = _WWW / "i18n"

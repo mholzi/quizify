@@ -32,6 +32,7 @@ alternative:
 from __future__ import annotations
 
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -590,7 +591,7 @@ def test_every_screen_reads_the_payer_and_its_own_delta() -> None:
     assert "msg.winner_delta" in shared
     assert "msg.deltas && msg.deltas[msg.winner]" in shared
     for surface in ("dashboard.js", "admin.js", "player-hotseat.js"):
-        source = (js / surface).read_text(encoding="utf-8")
+        source = read_js(surface)
         assert "hotSeatSettlement(" in source, (
             f"{surface} does not read the settlement through the shared renderer"
         )

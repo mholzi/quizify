@@ -98,6 +98,7 @@ _KNOWN_UNDEFINED = {("js/player-reveal.js", "--sky")}
 def _module_files() -> list[Path]:
     files = sorted(_SRC.glob("*.css"))
     files += sorted(p for p in _JS_DIR.glob("*.js") if p.name not in _JS_GENERATED)
+    files += sorted((_JS_DIR / "admin").glob("*.js"))  # the panels split out of admin.js (#1344)
     return files
 
 

@@ -28,11 +28,12 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 
 REPO = Path(__file__).resolve().parent.parent
 WWW = REPO / "custom_components" / "quizify" / "www"
 ADMIN_HTML = WWW / "admin.html"
-ADMIN_JS = WWW / "js" / "admin.js"
+ADMIN_JS = ADMIN_SOURCES
 I18N = WWW / "i18n"
 
 

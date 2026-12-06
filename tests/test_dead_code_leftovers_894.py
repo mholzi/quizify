@@ -35,6 +35,7 @@ from __future__ import annotations
 import ast
 import re
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES, read_js
 
 import pytest
 
@@ -138,7 +139,7 @@ def _internal_state_events() -> set[str]:
 
 _SURFACE_ROUTERS = {
     "tv": _JS / "dashboard.js",
-    "host": _JS / "admin.js",
+    "host": ADMIN_SOURCES,
     "phone": _JS / "player-core.js",
 }
 

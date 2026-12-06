@@ -24,6 +24,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from tests.admin_sources import read_js
 import pytest
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -138,7 +139,7 @@ def test_the_canonical_escape_covers_quotes_and_missing_fields() -> None:
 @pytest.mark.parametrize("name", SURFACES)
 def test_the_surface_escapes_through_the_one_implementation(name: str) -> None:
     """Every escaping call on the surface names ``QuizifyUtils.escapeHtml``."""
-    source = (_JS / name).read_text(encoding="utf-8")
+    source = read_js(name)
     callees = _calls(source)
     assert callees, f"{name} renders no escaped text at all — did the parse break?"
     stray = {c for c in callees if not c.endswith("QuizifyUtils.escapeHtml")}
@@ -151,7 +152,7 @@ def test_the_surface_escapes_through_the_one_implementation(name: str) -> None:
 @pytest.mark.parametrize("name", SURFACES)
 def test_the_surface_defines_no_escape_of_its_own(name: str) -> None:
     """A local copy is how the three meanings came about in the first place."""
-    source = (_JS / name).read_text(encoding="utf-8")
+    source = read_js(name)
     defined = sorted(
         {
             name
@@ -176,7 +177,7 @@ def test_a_hostile_name_comes_back_escaped_from_the_surface(name: str) -> None:
     Anything else is a local helper, and is lifted out of the file and run as
     written, so a copy that cannot escape a quote says so in its own words.
     """
-    source = (_JS / name).read_text(encoding="utf-8")
+    source = read_js(name)
     for callee in sorted(_calls(source)):
         if callee.endswith("QuizifyUtils.escapeHtml"):
             prelude = f"const surfaceEscape = {callee.removeprefix('window.')};\n"

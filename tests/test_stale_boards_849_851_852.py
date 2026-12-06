@@ -45,6 +45,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from tests.admin_sources import ADMIN_SOURCES
 from unittest.mock import AsyncMock, MagicMock
 
 import pytest
@@ -71,7 +72,7 @@ _CC = _REPO / "custom_components" / "quizify"
 _WWW = _CC / "www"
 _JS = _WWW / "js"
 _I18N = _WWW / "i18n"
-_ADMIN = _JS / "admin.js"
+_ADMIN = ADMIN_SOURCES
 _CORE = _JS / "player-core.js"
 _GAME = _JS / "player-game.js"
 _LOBBY = _JS / "player-lobby.js"
