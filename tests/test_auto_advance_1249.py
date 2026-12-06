@@ -152,7 +152,7 @@ def test_coerce_auto_advance(raw, expected) -> None:  # noqa: ANN001
 
 def test_start_game_stores_the_setting_and_the_rematch_keeps_it(tmp_path) -> None:  # noqa: ANN001
     gs = _game(tmp_path, auto_advance=60)
-    assert gs._auto_advance_seconds == 60
+    assert gs._auto_advance.seconds == 60
     assert gs.last_settings["auto_advance"] == 60
 
 
@@ -160,7 +160,7 @@ def test_default_is_off(tmp_path) -> None:  # noqa: ANN001
     gs = QuizifyGameState(runtime=_Runtime(tmp_path), entry_id="test")
     gs.add_player("A")
     gs.start_game(num_rounds=3, lightning_enabled=False)
-    assert gs._auto_advance_seconds == 0
+    assert gs._auto_advance.seconds == 0
 
 
 def test_preset_and_service_layers_carry_the_setting() -> None:
@@ -179,7 +179,7 @@ async def test_start_game_message_reads_auto_advance(tmp_path) -> None:  # noqa:
     await handler.handle_start_game(
         _ws(), {"num_rounds": 3, "lightning_enabled": False, "auto_advance": 30}, gs
     )
-    assert gs._auto_advance_seconds == 30
+    assert gs._auto_advance.seconds == 30
     handler.cancel_round_tasks()
 
 

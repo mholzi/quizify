@@ -13,14 +13,15 @@ ROOT = Path(__file__).resolve().parent.parent / "custom_components/quizify"
 
 # Only ever lower these. (state.py was 3026 before the PowerUpController
 # split, 2831 before the out-of-scoring and round-close splits, 2526 before the
-# end-game and team-roster splits. websocket.py was 1933 before the #1343 delegate removal.
+# end-game and team-roster splits, 2327 before the auto-advance split.
+# websocket.py was 1933 before the #1343 delegate removal.
 # admin.js was 5736 before the pack-news panel moved to www/js/admin/pack-news.js,
 # 5536 before the house panel moved to www/js/admin/house.js, 4625 before the
 # live-control panel moved to www/js/admin/live-control.js, 3487 before the setup
 # panel moved to www/js/admin/setup.js.)
 MAX_LINES = {
     "server/websocket.py": 1474,
-    "game/state.py": 2327,
+    "game/state.py": 2286,
     "www/js/admin.js": 1726,
 }
 
