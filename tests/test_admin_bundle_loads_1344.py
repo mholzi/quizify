@@ -37,6 +37,7 @@ import build_bundle  # noqa: E402
 #: Panel module -> the namespace it publishes. Add a row with each new panel.
 PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
+    "admin/house.js": "QuizifyAdminHouse",
 }
 
 _NEEDS_NODE = pytest.mark.skipif(
