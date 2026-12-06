@@ -60,7 +60,7 @@ def _reference_corpus() -> str:
     for path in sorted(_WWW.rglob("*")):
         if not path.is_file() or path.suffix not in (".html", ".js"):
             continue
-        if path.name == "player.bundle.js":  # generated from the js/ modules
+        if path.name in ("player.bundle.js", "admin.bundle.js"):  # generated from the js/ modules
             continue
         parts.append(path.read_text("utf-8", errors="replace"))
     for path in sorted(_PKG.rglob("*.py")):

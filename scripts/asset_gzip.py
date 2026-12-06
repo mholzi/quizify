@@ -49,7 +49,7 @@ GZIP_TARGETS: tuple[str, ...] = (
     "css/tv.css",
     "js/player.bundle.js",
     "js/common.bundle.js",
-    "js/admin.js",
+    "js/admin.bundle.js",
     "js/dashboard.js",
     "js/pack-submit.js",
     "js/i18n.js",

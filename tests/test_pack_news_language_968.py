@@ -6,7 +6,8 @@ joined all of them, so the RC3 live test read "Halloween (101), Halloween
 (101), Halloween (101)" and an English host was told about Navidad, Silvester
 and Weihnachten — packs the category list below hides from them.
 
-These tests run the real top-level banner code from ``admin.js`` under node
+These tests run the real banner module (``admin/pack-news.js``, split out of
+admin.js in #1344) under node
 with a fetch that answers exactly what the RC3 host's endpoint answered, and
 read what the host would see: the banner's text, or nothing if it is hidden.
 """
@@ -22,7 +23,9 @@ from pathlib import Path
 import pytest
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-ADMIN_JS = _REPO_ROOT / "custom_components" / "quizify" / "www" / "js" / "admin.js"
+_JS = _REPO_ROOT / "custom_components" / "quizify" / "www" / "js"
+ADMIN_JS = _JS / "admin.js"
+PACK_NEWS_JS = _JS / "admin" / "pack-news.js"
 
 pytestmark = pytest.mark.skipif(
     shutil.which("node") is None, reason="node not installed"
@@ -46,11 +49,12 @@ RC3_NEWS = [
 
 
 def _top_level_code() -> str:
-    """Everything in admin.js after the admin IIFE: the banner code."""
-    src = ADMIN_JS.read_text(encoding="utf-8")
-    end = src.rfind("\n})();\n")
-    assert end != -1, "admin IIFE end not found"
-    return src[end + len("\n})();\n") :]
+    """The banner module, plus the two names the steps below call it by."""
+    return (
+        PACK_NEWS_JS.read_text(encoding="utf-8")
+        + "\nconst showPackNews = window.QuizifyAdminPackNews.show;\n"
+        + "const renderPackNewsNames = window.QuizifyAdminPackNews.renderNames;\n"
+    )
 
 
 # A DOM just big enough for the banner: an element whose innerHTML is a string,
@@ -187,5 +191,7 @@ def test_language_pick_refilters_the_banner() -> None:
     src = ADMIN_JS.read_text(encoding="utf-8")
     body = src[src.index("function _applyLanguage(v)") :]
     body = body[: body.index("\n    }\n")]
-    assert "renderPackNewsNames(v)" in body
-    assert "showPackNews(function () { return selectedLanguage; })" in src
+    assert "QuizifyAdminPackNews.renderNames(v)" in body
+    assert (
+        "QuizifyAdminPackNews.show(function () { return selectedLanguage; })" in src
+    )

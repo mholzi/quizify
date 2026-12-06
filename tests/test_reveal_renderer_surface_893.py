@@ -29,7 +29,7 @@ _REVEAL = _WWW / "js" / "player-reveal.js"
 
 #: Generated from the ``js/player-*.js`` modules — counting them would let every
 #: module function look used twice.
-_GENERATED = {"player.bundle.js", "common.bundle.js"}
+_GENERATED = {"player.bundle.js", "common.bundle.js", "admin.bundle.js"}
 
 _DEFINITION = re.compile(r"\bfunction\s+([A-Za-z_$][\w$]*)\s*\(")
 

@@ -66,7 +66,7 @@ def _reference_corpus() -> str:
     for path in sorted(_WWW.rglob("*")):
         if not path.is_file() or path.suffix not in (".html", ".js"):
             continue
-        if path.name == "player.bundle.js":  # generated from js/player-*.js
+        if path.name in ("player.bundle.js", "admin.bundle.js"):  # generated from js/player-*.js
             continue
         if path.parent.name == "i18n":
             continue
