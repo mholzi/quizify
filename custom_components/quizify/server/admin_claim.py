@@ -6,7 +6,7 @@ and split into one helper per case, unchanged. The handler keeps
 the tests reach it by that name.
 
 Only the player-join path lives here. The admin-dashboard socket
-(``?role=admin&token=...``) is authorized in ``admin_auth.py``
+(``?role=admin``) is authorized in ``admin_auth.py``
 (``grant_admin``), and so are ``is_authorized_admin`` and
 ``is_reset_authorized``.
 """
@@ -44,33 +44,21 @@ def resolve_admin_claim(
     * a claim carrying a valid admin token — the crown goes to this slot,
       off any other holder, connected or not (#1339);
     * a *connected* admin under another name — refuse the claim (#208);
-    * first claim (no admin at all) — granted token-free only while no
-      admin token has ever been issued, i.e. on a fresh install (#1339);
+    * first claim (no admin at all) without a valid token — denied; the
+      token is the proof for every claim, fresh install included (#1339);
     * a same-name reclaim of the stale admin's own slot — the crown stays
       only against a valid admin token, as in the no-claim case (#1312);
     * a *stale* admin under a DIFFERENT name — no transfer without a
       valid admin token (#358; with one, the token case above applies).
 
-    Admin-as-player: trust `is_admin: true` in the join message.
-
-    This is the Beatify pattern (which has shipped without bugs
-    for years). Earlier Quizify releases tried to cryptographically
-    validate an admin token threaded through the player's join
-    message; that pattern created a brittle state machine where
-    browser sessionStorage and server token storage could drift
-    apart with no in-product recovery (8 betas worth of bugs).
-
-    Trust trade-off: a malicious client on the LAN could send
-    `is_admin: true` and become admin. Mitigations:
-      - The user's home LAN is generally trusted.
-      - Nabu Casa already requires HA auth to reach the
-        integration through its tunnel.
-      - "First admin claims it" only applies until the first admin
-        token is issued (#1339); after that every claim needs the
-        token. Only one admin slot exists per game.
-    The persisted admin token is still validated for the pure
-    admin-dashboard WebSocket connect (`?role=admin&token=...`),
-    which is the higher-stakes path. Player joins are simpler.
+    Admin-as-player: an ``is_admin: true`` join is crowned only against the
+    admin session token (``admin_token`` in the join). The host's own tabs
+    attach it (player-core.js, admin.js read it from localStorage), and the
+    token itself is issued only through the Home Assistant sign-in pairing
+    (``views.admin_pair_view``). Quizify's routes are served without HA's
+    auth middleware, so a join that only says ``is_admin: true`` proves
+    nothing, wherever it comes from. Fail soft throughout: a claim without
+    the token joins as a plain player, it is never rejected.
     See DESIGN.md for the full rationale.
     """
     if not data.get("is_admin"):
@@ -91,7 +79,7 @@ def resolve_admin_claim(
 
     stale_admin = game_state.get_admin()
     if stale_admin is None:
-        _grant_first_claim(handler, player_obj, name)
+        _grant_first_claim(player_obj, name)
         return
 
     if _is_same_slot(stale_admin, name):
@@ -114,44 +102,22 @@ def _has_valid_admin_token(handler: ConnectionPort, data: dict) -> bool:
     return bool(claim_token and handler.conn.validate_admin_token(claim_token))
 
 
-def _admin_token_ever_issued(handler: ConnectionPort) -> bool:
-    """True when an admin token exists, or may exist (#1339).
-
-    An unreadable token store (#873) leaves ``_admin_token_loaded`` false;
-    "don't know" counts as issued, the same CLOSED posture the dashboard
-    bootstrap takes (``try_bootstrap_admin``).
-    """
-    conn = handler.conn
-    return conn._admin_session_token is not None or not conn._admin_token_loaded
-
-
 def _grant_first_claim(
-    handler: ConnectionPort,
     player_obj: PlayerSession,
     name: str,
 ) -> None:
-    """Nobody wears the crown: grant it token-free only on a fresh install."""
-    # #1339: the token-free first claim (the documented Beatify trust
-    # trade-off) used to apply whenever nobody held the crown. #389/#1312
-    # strip a crown a guest inherits under the host's name, which leaves
-    # the game with no admin at all; the next ``is_admin: true`` under any
-    # other name then walked through here. Same end state with no attacker
-    # frame when the host's phone sleeps past the lobby grace and their
-    # row is removed. Once a token exists the host's tabs carry it
-    # (player-core.js, admin.js read it from localStorage), so the token
-    # is the rule for every claim. Before the first token is issued (the
-    # host has never opened /quizify/admin) there is nothing to prove with,
-    # and the first claim stays token-free.
-    if _admin_token_ever_issued(handler):
-        _LOGGER.warning(
-            "Admin claim denied for %s: no admin holds the crown, but an "
-            "admin token has been issued and the join carries no valid "
-            "one (#1339)",
-            name,
-        )
-        player_obj.is_admin = False
-        return
-    player_obj.is_admin = True
+    """Nobody wears the crown and the claim carries no valid token: deny."""
+    # #1339 made the token the rule for every claim once one had been issued,
+    # and left a token-free first claim on a fresh install. That window is
+    # closed too: the admin token is now issued only through the Home
+    # Assistant sign-in pairing, so the host's tabs always have one to send,
+    # and a token-less claim is a plain player join on every install.
+    _LOGGER.warning(
+        "Admin claim denied for %s: no admin holds the crown and the join "
+        "carries no valid admin token",
+        name,
+    )
+    player_obj.is_admin = False
 
 
 def _crown_token_holder(

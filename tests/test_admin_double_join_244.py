@@ -46,6 +46,10 @@ def _ws(closed: bool = False) -> MagicMock:
     return ws
 
 
+# The admin token the host's tabs carry (issued by the HA pairing).
+HOST_TOKEN = "host-admin-token"
+
+
 @pytest.fixture
 def game(tmp_path: Path) -> QuizifyGameState:
     runtime = _FakeRuntime(tmp_path)
@@ -60,9 +64,10 @@ def handler(game: QuizifyGameState) -> QuizifyWebSocketHandler:
         game_state_provider=lambda: game,
     )
     h._conn = ConnectionManager(runtime, lambda: game)
-    # Token store loaded and empty: a fresh install, where the first admin
-    # claim is token-free (#1339).
+    # Token store loaded, the host already paired: an ``is_admin`` claim is
+    # crowned against this token (#1339).
     h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = HOST_TOKEN
     h._conn.broadcast = AsyncMock()
     h._conn.send_error = AsyncMock()
     return h
@@ -80,7 +85,7 @@ class TestAdminDoubleJoin:
         # First admin-as-player join over the admin WS — succeeds.
         admin_ws = _ws()
         await handler.handle_join(
-            admin_ws, {"name": "Host", "is_admin": True}, game
+            admin_ws, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game
         )
         assert _names(game) == ["Host"]
         handler._conn.send_error.assert_not_called()
@@ -100,7 +105,7 @@ class TestAdminDoubleJoin:
     ) -> None:
         admin_ws = _ws()
         await handler.handle_join(
-            admin_ws, {"name": "Host", "is_admin": True}, game
+            admin_ws, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game
         )
         assert game.get_player("Host") is not None
         assert game.get_player("Host").is_admin is True
@@ -115,12 +120,12 @@ class TestAdminDoubleJoin:
         # The old admin WS has dropped by then (browser navigated away), so
         # mark it closed before the re-join, mirroring the live flow.
         ws1 = _ws()
-        await handler.handle_join(ws1, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws1, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
         ws1.closed = True
         host = game.get_player("Host")
         host.connected = False
         ws2 = _ws()
-        await handler.handle_join(ws2, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws2, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
         assert _names(game) == ["Host"]
         handler._conn.send_error.assert_not_called()
 
@@ -129,7 +134,7 @@ class TestAdminDoubleJoin:
         self, handler: QuizifyWebSocketHandler, game: QuizifyGameState
     ) -> None:
         # Each player on their own connection — all join fine.
-        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
         await handler.handle_join(_ws(), {"name": "Alice"}, game)
         await handler.handle_join(_ws(), {"name": "Bob"}, game)
         assert _names(game) == ["Host", "Alice", "Bob"]

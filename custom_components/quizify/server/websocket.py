@@ -509,8 +509,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # Same-origin gate (#785): browsers do NOT apply CORS to a WebSocket
         # handshake, so without this any page open in a player's (or the
         # host's) browser could open this socket from their own address —
-        # inheriting the per-IP allowances and, inside the admin-bootstrap
-        # window, the admin role and its session token. Checked before
+        # inheriting the per-IP allowances. Checked before
         # prepare() so a cross-site handshake is answered with a plain HTTP
         # 403 and never upgraded. A request with no Origin still passes: the
         # dev server, the tests and non-browser clients send none, and a
@@ -532,15 +531,13 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         try:
             role = request.query.get("role")
             is_dashboard = role == "dashboard"
-            # #359: prefer the token from the ``X-Quizify-Token`` header (kept out
-            # of aiohttp/reverse-proxy access logs and browser history); fall back
-            # to the deprecated ``?token=`` query param for backward compat. A
-            # browser WS handshake can't set headers, so the admin frontend also
+            # #359: the token comes from the ``X-Quizify-Token`` header (kept out
+            # of aiohttp/reverse-proxy access logs and browser history). A
+            # browser WS handshake can't set headers, so the admin frontend
             # sends the token in a first-message ``admin_auth`` frame handled in
-            # the message loop below.
-            admin_token = request.headers.get("X-Quizify-Token") or request.query.get(
-                "token"
-            )
+            # the message loop below. The ``?token=`` query param is no longer
+            # read: no client has put it there since #359/#608.
+            admin_token = request.headers.get("X-Quizify-Token")
 
             is_admin = await self.grant_admin(role, admin_token, request)
 

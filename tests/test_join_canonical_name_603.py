@@ -78,6 +78,10 @@ def _ws(closed: bool = False) -> MagicMock:
     return ws
 
 
+# The admin token the host's tabs carry (issued by the HA pairing).
+HOST_TOKEN = "host-admin-token"
+
+
 @pytest.fixture
 def game(tmp_path: Path) -> QuizifyGameState:
     return QuizifyGameState(runtime=_FakeRuntime(tmp_path), entry_id="test")
@@ -88,9 +92,10 @@ def handler(game: QuizifyGameState) -> QuizifyWebSocketHandler:
     runtime = _FakeRuntime(game._runtime.data_dir)  # type: ignore[attr-defined]
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
-    # Token store loaded and empty: a fresh install, where the first admin
-    # claim is token-free (#1339).
+    # Token store loaded, the host already paired: an ``is_admin`` claim is
+    # crowned against this token (#1339).
     h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = HOST_TOKEN
     h._conn.broadcast = AsyncMock()
     h._conn.send = AsyncMock()
     h._conn.send_error = AsyncMock()
@@ -149,7 +154,7 @@ async def test_the_host_keeps_the_crown(
     A host joining with a family emoji in their name silently ended up without
     the crown and could not advance rounds from the player tab.
     """
-    await handler.handle_join(_ws(), {"name": raw, "is_admin": True}, game)
+    await handler.handle_join(_ws(), {"name": raw, "is_admin": True, "admin_token": HOST_TOKEN}, game)
 
     player = game.get_player(sanitize_player_name(raw))
     assert player is not None

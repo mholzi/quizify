@@ -153,10 +153,11 @@ def async_register_services(hass: HomeAssistant) -> None:
         ctx = _live_ctx(hass)
         handler = getattr(ctx, "ws_handler", None)
         if handler:
-            await handler.conn.async_clear_admin_token()
+            await handler.conn.async_reset_admin_session()
             _LOGGER.warning(
-                "Quizify admin session token RESET via HA service. "
-                "Next admin connection will bootstrap a fresh token."
+                "Quizify admin session token RESET via HA service. Every "
+                "paired device is signed out; open Quizify from the Home "
+                "Assistant sidebar to pair the host again."
             )
 
     async def start_game_service(call: ServiceCall) -> None:
@@ -244,8 +245,8 @@ def async_register_services(hass: HomeAssistant) -> None:
             len(categories),
         )
 
-    # Admin-only (#1311): wiping the token re-opens the #168 bootstrap, so a
-    # non-admin HA user (kid account, shared wall tablet) must get Unauthorized.
+    # Admin-only (#1311): wiping the token signs the host out, so a non-admin
+    # HA user (kid account, shared wall tablet) must get Unauthorized.
     async_register_admin_service(
         hass, DOMAIN, "reset_admin_session", reset_admin_session
     )

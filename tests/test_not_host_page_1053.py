@@ -12,9 +12,8 @@ hold four things:
 
 * an unrecognised page (no token, or a stale one) lands on that view;
 * a recognised host sees what it saw before, frame for frame;
-* the very first page on a fresh install is still made host
-  (``try_bootstrap_admin``), so "no token in the browser" alone is never read
-  as "not the host";
+* on a fresh install a token-less page is refused like any other; the page
+  carrying the token from the Home Assistant pairing is the host;
 * the view carries no control that changes the game, and the page sends
   nothing but the handshake while it is showing.
 
@@ -83,8 +82,9 @@ DESIGN_EN = {
     "hostTitle": "Are you the host?",
     "hostHint": (
         "Open this page on the device you started on. To host from here "
-        "instead, go to Developer tools > Actions in Home Assistant, run "
-        "\"Quizify: Reset admin session\", then reload this page."
+        "instead, open Quizify from the Home Assistant sidebar on this device, "
+        "signed in as a Home Assistant administrator. This page then takes "
+        "over as host on its own."
     ),
 }
 
@@ -129,6 +129,16 @@ class _Room:
     async def __aexit__(self, *exc: object) -> None:
         assert self.client is not None
         await self.client.close()
+
+    async def pair(self) -> str:
+        """Pair the host through Home Assistant: the token the launcher stores.
+
+        The HA sign-in itself is checked in ``views.admin_pair_view``; this is
+        what it hands out once that check passed.
+        """
+        token = await self.handler._conn.async_pair_admin()
+        assert token
+        return token
 
     async def open_admin_page(self, saved_token: str | None, *, keep: bool = False):
         """Do what ``connect()`` in admin.js does when the socket opens.
@@ -262,6 +272,7 @@ function handleScoringStatus() {}
 var selectedLanguage = 'en', selectedDifficulty = 'medium';
 function _readTtsConfig() { return {}; }
 function _readHouseConfig() { return {}; }
+%(prelude)s
 
 %(admin)s
 
@@ -286,11 +297,12 @@ console.log(JSON.stringify(OUT));
 """
 
 
-def _run_page(steps: list[dict]) -> list[dict]:
+def _run_page(steps: list[dict], prelude: str = "") -> list[dict]:
     """Feed frame batches / send attempts to the real page code.
 
-    Each step is ``{"frames": [...]}`` or ``{"send": [types...]}``; the
-    snapshot after every step comes back in order.
+    Each step is ``{"frames": [...]}``, ``{"send": [types...]}`` or
+    ``{"paired": token}`` (the pairing watcher hands the page a token, see
+    *prelude*); the snapshot after every step comes back in order.
     """
     source = _ADMIN_JS.read_text("utf-8")
     flag = re.search(r"^\s*var _notHost = false;$", source, re.M)
@@ -333,7 +345,13 @@ def _run_page(steps: list[dict]) -> list[dict]:
     ]
     js_steps = []
     for step in steps:
-        if "frames" in step:
+        if "paired" in step:
+            js_steps.append(
+                "WIRE = [];\n"
+                f"if (PAIRED_CB) PAIRED_CB({json.dumps(step['paired'])});\n"
+                "OUT.steps.push({ wire: WIRE.slice(), watch: WATCH_CALLS });"
+            )
+        elif "frames" in step:
             js_steps.append(
                 f"{json.dumps(step['frames'])}.forEach(deliver);\n"
                 "OUT.steps.push(snap());"
@@ -349,6 +367,7 @@ def _run_page(steps: list[dict]) -> list[dict]:
         "stub": json.dumps(str(_STUB)),
         "classes": json.dumps(_shipped_classes()),
         "view_ids": json.dumps(VIEW_IDS),
+        "prelude": prelude,
         "admin": NODE_PRELUDE + "\n\n".join(p for p in parts if p),
         "steps": "\n".join(js_steps),
     }
@@ -385,9 +404,9 @@ async def test_a_page_the_server_refuses_shows_not_the_host(
 ) -> None:
     async with _Room(tmp_path) as room:
         # The real host arrives first and stays.
-        host_frames, host_ws = await room.open_admin_page(None, keep=True)
+        host_frames, host_ws = await room.open_admin_page(await room.pair(), keep=True)
         host_token = _token_in(host_frames)
-        assert host_token, "precondition: the first page is the host"
+        assert host_token, "precondition: the paired page is the host"
         language, difficulty = room.game.language, room.game.difficulty
 
         # Then somebody else opens /quizify/admin.
@@ -418,6 +437,42 @@ async def test_a_page_the_server_refuses_shows_not_the_host(
     assert after["handled"] == 0
 
 
+#: A stand-in for utils.js's pairing watcher: records the callback the page
+#: registers, so a step can hand it the token a Home Assistant pairing (or the
+#: sidebar launcher, through storage) produced.
+_PAIRING_PRELUDE = """
+var PAIRED_CB = null, WATCH_CALLS = 0;
+window.QuizifyUtils = { watchAdminPairing: function (cb) {
+    WATCH_CALLS++; PAIRED_CB = cb; } };
+"""
+
+
+@_NEEDS_NODE
+@pytest.mark.asyncio
+async def test_a_refused_page_takes_the_token_from_the_ha_pairing(
+    tmp_path: Path,
+) -> None:
+    """The not-host page watches for a pairing once, and presents the token it
+    gets with the same handshake a host page opens with; the server then
+    makes that socket the host."""
+    async with _Room(tmp_path) as room:
+        frames, ws = await room.open_admin_page(None, keep=True)
+        token = await room.pair()
+        await ws.send_json({"type": "admin_auth", "token": token})
+        await ws.send_json({"type": "admin_connect"})
+        after_pairing = await room._read_to_marker(ws)
+        await ws.close()
+    assert _token_in(after_pairing) == token
+
+    steps = _run_page(
+        [{"frames": frames}, {"frames": frames}, {"paired": token}],
+        prelude=_PAIRING_PRELUDE,
+    )
+    assert steps[0]["views"] == ["notHost"]
+    assert steps[2]["watch"] == 1, "one watcher per page, not one per refusal"
+    assert steps[2]["wire"] == ["admin_auth", "admin_connect"]
+
+
 # ---------------------------------------------------------------------------
 # 2. A recognised host sees what it saw before
 # ---------------------------------------------------------------------------
@@ -425,16 +480,33 @@ async def test_a_page_the_server_refuses_shows_not_the_host(
 
 @_NEEDS_NODE
 @pytest.mark.asyncio
-async def test_the_first_page_on_a_fresh_install_is_still_made_host(
+async def test_the_first_page_on_a_fresh_install_is_not_made_host(
     tmp_path: Path,
 ) -> None:
-    """No token anywhere: the bootstrap path. The browser is exactly as empty
-    as a guest's, which is why the page may not decide from its own storage."""
+    """No token anywhere: a token-less page is refused like any other, and no
+    token is minted. The host is paired through Home Assistant instead."""
     async with _Room(tmp_path) as room:
         frames, _ = await room.open_admin_page(None)
+        assert room.handler._conn._admin_session_token is None
+
+    assert not _token_in(frames)
+    (after,) = _run_page([{"frames": frames}])
+    assert after["views"] == ["notHost"]
+    assert after["handled"] == 0
+
+
+@_NEEDS_NODE
+@pytest.mark.asyncio
+async def test_the_paired_page_on_a_fresh_install_is_made_host(
+    tmp_path: Path,
+) -> None:
+    """The page that carries the token from the HA pairing sees what the host
+    always saw."""
+    async with _Room(tmp_path) as room:
+        frames, _ = await room.open_admin_page(await room.pair())
         assert room.handler._conn.validate_admin_token(_token_in(frames) or "")
 
-    assert _token_in(frames), "the bootstrap page must be handed the host token"
+    assert _token_in(frames), "the paired page must be handed the host token"
     (after,) = _run_page([{"frames": frames}])
 
     assert after["views"] == ["setup"], "the host's page starts on setup, as before"
@@ -449,11 +521,10 @@ async def test_the_host_coming_back_with_its_token_is_recognised(
     tmp_path: Path,
 ) -> None:
     async with _Room(tmp_path) as room:
-        first, _ = await room.open_admin_page(None)
+        first, _ = await room.open_admin_page(await room.pair())
         token = _token_in(first)
         assert token
-        # A reload: the token is no longer anybody's bootstrap, it has to be
-        # presented in the admin_auth frame.
+        # A reload: the token has to be presented in the admin_auth frame.
         frames, _ = await room.open_admin_page(token)
         # The settings the host page pushes on connect did land.
         assert (room.game.language, room.game.difficulty) == ("es", "hard")
@@ -610,14 +681,20 @@ def test_the_view_holds_no_control_only_two_plain_links() -> None:
 
 
 def test_the_view_shows_the_host_token_nowhere() -> None:
-    """The only way back it names is the Home Assistant service."""
+    """The only way back it names is the Home Assistant sidebar.
+
+    enterNotHost may hand a token from the HA pairing to the socket
+    (admin_auth), but it never writes one into the page.
+    """
     view = _not_host_view()
-    assert any("Quizify: Reset admin session" in t for t in view.text)
+    assert any("Home Assistant sidebar" in t for t in view.text)
     markup = " ".join(view.text).lower()
     assert "token" not in markup
     source = _ADMIN_JS.read_text("utf-8")
     body = _block(source, "function enterNotHost() {")
-    assert body and "Token" not in body and "token" not in body
+    assert body
+    for sink in ("textContent", "innerHTML", "innerText", "setAttribute", "_t("):
+        assert sink not in body
 
 
 def test_the_view_starts_hidden() -> None:

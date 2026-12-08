@@ -135,7 +135,9 @@ async def _host_arrives_and_leaves(
         admin = await client.ws_connect(WS_PATH + "?role=admin")
         await admin.send_json({"type": "admin_auth", "token": token})
     else:
-        admin = await client.ws_connect(WS_PATH + f"?role=admin&token={token}")
+        admin = await client.ws_connect(
+            WS_PATH + "?role=admin", headers={"X-Quizify-Token": token}
+        )
 
     on_arrival = await _presence(guest)
 

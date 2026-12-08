@@ -102,6 +102,10 @@ class ConnectionManager:
         # Persistent storage for admin token (survives host restarts).
         self._store = TokenStore(runtime, _ADMIN_TOKEN_FILENAME)
         self._admin_token_loaded = False
+        # Standalone dev server only: no Home Assistant to pair against, so a
+        # token-less ``role=admin`` socket may mint the first token. Always
+        # False inside Home Assistant (see ``admin_auth.grant_admin``).
+        self.allow_open_pairing = False
 
     # ------------------------------------------------------------------
     # Connection lifecycle
@@ -290,16 +294,20 @@ class ConnectionManager:
         return hmac.compare_digest(candidate, self._admin_session_token.encode("utf-8"))
 
     async def try_bootstrap_admin(self) -> bool:
-        """Atomically grant + persist the admin token on a fresh install.
+        """Atomically mint + persist the admin token if none exists yet.
 
-        Returns True only for the single connection that wins the bootstrap
-        race; every later caller sees the token already set and returns False.
+        Returns True only for the single caller that minted the token; every
+        later caller sees the token already set and returns False.
+
+        This is the minting primitive, not an authorization decision: callers
+        reach it only after the pairing proof (a Home Assistant sign-in, see
+        :meth:`async_pair_admin` and ``views.admin_pair_view``) or on the
+        standalone dev server (:attr:`allow_open_pairing`).
 
         The whole load → check → create → persist sequence runs under
-        ``_bootstrap_lock`` so two concurrent first-connections can't both be
-        granted admin (#168). The persist is awaited (not fire-and-forget) so
-        the token is durable before admin is granted — the second connection,
-        once it acquires the lock, reliably observes it.
+        ``_bootstrap_lock`` so two concurrent pairings can't mint two tokens
+        (#168). The persist is awaited (not fire-and-forget) so the token is
+        durable before it is handed out.
         """
         async with self._bootstrap_lock:
             await self.async_load_admin_token()
@@ -307,9 +315,9 @@ class ConnectionManager:
                 # The store could not be read (#873). We do not know whether a
                 # token exists, and "don't know" must never mint a new one.
                 _LOGGER.error(
-                    "Refusing admin bootstrap: the admin token store could "
-                    "not be read, so a stored token may still exist. Call "
-                    "the quizify.reset_admin_session service to clear it "
+                    "Refusing to issue an admin token: the admin token store "
+                    "could not be read, so a stored token may still exist. "
+                    "Call the quizify.reset_admin_session service to clear it "
                     "deliberately."
                 )
                 return False
@@ -320,12 +328,40 @@ class ConnectionManager:
             await self._async_save_admin_token()
             return True
 
+    async def async_pair_admin(self) -> str | None:
+        """Return the admin token for a pairing that already proved itself.
+
+        Mints the token on first use (fresh install, or after
+        ``quizify.reset_admin_session``) and otherwise returns the existing
+        one, so a second device the host pairs does not sign the first one
+        out mid-game. None when the token store is unreadable (#873).
+        """
+        await self.try_bootstrap_admin()
+        if not self._admin_token_loaded:
+            return None
+        return self._admin_session_token
+
     async def async_clear_admin_token(self) -> None:
         """Async variant: clear in-memory token AND await the storage delete."""
         self._admin_session_token = None
         await self._async_save_admin_token()
         # Mark as loaded so any later async_load is a no-op (file is gone).
         self._admin_token_loaded = True
+
+    async def async_reset_admin_session(self) -> None:
+        """Retire the admin token and drop every admin-role socket.
+
+        Backs the ``quizify.reset_admin_session`` service. The old token stops
+        validating at once; the next pairing through Home Assistant mints a
+        new one. Open admin sockets are closed so none keeps the role it was
+        granted under the old token: the host's page reconnects, finds its
+        token refused, and pairs again from the Home Assistant sidebar.
+        """
+        await self.async_clear_admin_token()
+        # Closing ends each socket's read loop, and its normal disconnect
+        # path then unregisters it (host presence, grace timer).
+        for ws in list(self._admin_connections):
+            await self.close_socket(ws)
 
     def has_pending_admin_disconnect(self) -> bool:
         """Return True if an admin-disconnect grace-period task is running."""

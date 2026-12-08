@@ -44,6 +44,10 @@ def _ws(closed: bool = False) -> MagicMock:
     return ws
 
 
+# The admin token the host's tabs carry (issued by the HA pairing).
+HOST_TOKEN = "host-admin-token"
+
+
 @pytest.fixture
 def game(tmp_path: Path) -> QuizifyGameState:
     runtime = _FakeRuntime(tmp_path)
@@ -58,9 +62,10 @@ def handler(game: QuizifyGameState) -> QuizifyWebSocketHandler:
         game_state_provider=lambda: game,
     )
     h._conn = ConnectionManager(runtime, lambda: game)
-    # Token store loaded and empty: a fresh install, where the first admin
-    # claim is token-free (#1339).
+    # Token store loaded, the host already paired: an ``is_admin`` claim is
+    # crowned against this token (#1339).
     h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = HOST_TOKEN
     h._conn.broadcast = AsyncMock()
     return h
 
@@ -77,7 +82,7 @@ class TestSingleAdminInvariant:
         # First admin claims the crown.
         host_ws = _ws()
         await handler.handle_join(
-            host_ws, {"name": "HostQA", "is_admin": True}, game
+            host_ws, {"name": "HostQA", "is_admin": True, "admin_token": HOST_TOKEN}, game
         )
         assert _admins(game) == ["HostQA"]
 
@@ -99,7 +104,7 @@ class TestSingleAdminInvariant:
         # Admin self-joins, then re-joins under the same name (the
         # /admin → /player redirect path). Must stay admin, still single.
         ws1 = _ws()
-        await handler.handle_join(ws1, {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(ws1, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
         assert _admins(game) == ["Host"]
 
         ws2 = _ws()
@@ -110,7 +115,7 @@ class TestSingleAdminInvariant:
     async def test_non_admin_join_after_admin_stays_non_admin(
         self, handler: QuizifyWebSocketHandler, game: QuizifyGameState
     ) -> None:
-        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
+        await handler.handle_join(_ws(), {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
         await handler.handle_join(_ws(), {"name": "Bob"}, game)
         assert _admins(game) == ["Host"]
         assert game.get_player("Bob").is_admin is False

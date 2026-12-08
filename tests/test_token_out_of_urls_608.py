@@ -94,15 +94,17 @@ def test_the_preset_helper_routes_through_it_too() -> None:
     assert "_adminFetch(" in body
 
 
-def test_the_server_still_accepts_the_query_param() -> None:
-    """Scope is client-only on purpose.
+def test_the_server_no_longer_reads_the_query_param() -> None:
+    """The server half of #608, done once the clients had moved.
 
-    A phone holding a cached older `admin.js` still sends `?token=`. Dropping
-    the server fallback in the same change would answer it 401 on the entity
-    lists — the #530 lockout shape, reintroduced by a security fix.
+    #608 kept the server fallback so a phone holding a cached older
+    `admin.js` would not be answered 401. Every page has loaded its scripts
+    with the `?v=` cache-buster since, and the entity lists also ride the
+    authenticated admin-connect frame, so the fallback only kept a token-in-URL
+    path open. The header is now the only source.
     """
     views = (_REPO_ROOT / "custom_components" / "quizify" / "server" / "views.py")
     source = views.read_text("utf-8")
 
-    assert 'request.query.get("token")' in source
+    assert 'request.query.get("token")' not in source
     assert 'request.headers.get("X-Quizify-Token")' in source

@@ -4,8 +4,8 @@ The host-only data endpoints (flags, all-time leaderboard, analytics data,
 tts-entities, question-stats, pack submissions) used to be readable by any
 client that could reach port 8123 — they carry player names + free-text flag
 reasons, per-person play history and HA entity ids. They are now gated on the
-admin session token (``?token=`` or the ``X-Quizify-Token`` header); a request
-without a valid token gets 401.
+admin session token (the ``X-Quizify-Token`` header; ``?token=`` is no longer
+read); a request without a valid token gets 401.
 """
 
 from __future__ import annotations
@@ -89,14 +89,14 @@ def test_no_token_is_401(handler, tmp_path: Path) -> None:
 
 @pytest.mark.parametrize("handler", _GATED)
 def test_wrong_token_is_401(handler, tmp_path: Path) -> None:
-    resp = asyncio.run(handler(_Req(_ctx(tmp_path), query_token="nope")))
+    resp = asyncio.run(handler(_Req(_ctx(tmp_path), header_token="nope")))
     assert resp.status == 401
 
 
 @pytest.mark.parametrize("handler", _GATED)
-def test_valid_query_token_passes(handler, tmp_path: Path) -> None:
+def test_valid_query_token_is_no_longer_read(handler, tmp_path: Path) -> None:
     resp = asyncio.run(handler(_Req(_ctx(tmp_path), query_token=_TOKEN)))
-    assert resp.status != 401
+    assert resp.status == 401
 
 
 @pytest.mark.parametrize("handler", _GATED)
@@ -114,5 +114,5 @@ def test_submissions_wrapper_gates_without_token(tmp_path: Path) -> None:
 def test_missing_ws_handler_denies(tmp_path: Path) -> None:
     # Defensive: a ctx without a wired ws_handler must fail closed, not open.
     ctx = SimpleNamespace(runtime=_Runtime(tmp_path), analytics=None)
-    resp = asyncio.run(views.flag_list_view(_Req(ctx, query_token=_TOKEN)))
+    resp = asyncio.run(views.flag_list_view(_Req(ctx, header_token=_TOKEN)))
     assert resp.status == 401

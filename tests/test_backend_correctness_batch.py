@@ -344,8 +344,8 @@ class _FlagRequest:
         from custom_components.quizify.server.context import APP_CTX_KEY
 
         self.app = {APP_CTX_KEY: ctx}
-        self.query = {"token": token} if token else {}
-        self.headers: dict[str, str] = {}
+        self.query: dict[str, str] = {}
+        self.headers = {"X-Quizify-Token": token} if token else {}
 
 
 class TestFlagListNoIpLeak:

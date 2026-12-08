@@ -66,8 +66,8 @@ class _FakeConn:
 class _FakeRequest:
     def __init__(self, ctx, token: str | None = _TOKEN) -> None:  # noqa: ANN001
         self.app = {APP_CTX_KEY: ctx}
-        self.query = {"token": token} if token else {}
-        self.headers: dict[str, str] = {}
+        self.query: dict[str, str] = {}
+        self.headers = {"X-Quizify-Token": token} if token else {}
 
 
 def _call(ctx) -> dict:  # noqa: ANN001

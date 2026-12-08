@@ -3,7 +3,8 @@
 Moved out of ``QuizifyWebSocketHandler`` (issue #1124) unchanged:
 
 - :func:`grant_admin`: the admin-grant rules for a ``role=admin`` socket
-  (persisted token, bootstrap, fail soft) (#168, #359).
+  (persisted token, fail soft) (#168, #359). The first token is issued only
+  through the Home Assistant sign-in pairing (``views.admin_pair_view``).
 - :func:`handle_admin_connect`: the ``admin_connect`` reply that hands the
   admin page its session token (#356, #501, #895c).
 - :func:`is_authorized_admin`: WS-level admin or the crowned player.
@@ -60,10 +61,16 @@ async def grant_admin(
     """Evaluate the admin-grant rules for a ``role=admin`` connection.
 
     Token-source-agnostic (#359): the token may arrive via the
-    ``X-Quizify-Token`` header, the deprecated ``?token=`` query param, or
-    a first-message ``admin_auth`` frame. FAIL SOFT — a bad/absent token
-    never rejects the socket, it only withholds the admin grant, so the
-    host can never lock itself out.
+    ``X-Quizify-Token`` header or a first-message ``admin_auth`` frame (the
+    ``?token=`` query param is no longer read). FAIL SOFT — a bad/absent token
+    never rejects the socket, it only withholds the admin grant.
+
+    A socket without a valid token is never granted admin, not even on a
+    fresh install: the first admin token is issued only through the Home
+    Assistant sign-in pairing (``POST /api/quizify/admin/pair``, which the
+    launcher in the HA sidebar and the host card call). The one exception is
+    the standalone dev server, which has no Home Assistant and opts in through
+    ``conn.allow_open_pairing``.
     """
     if role != "admin":
         return False
@@ -73,28 +80,24 @@ async def grant_admin(
     if admin_token and handler.conn.validate_admin_token(admin_token):
         _LOGGER.info("Admin authenticated with valid session token")
         return True
-    if await handler.conn.try_bootstrap_admin():
-        # Bootstrap: no token has ever been issued on this HA instance.
-        # try_bootstrap_admin() grants + persists the token atomically
-        # under a lock, so exactly one of two racing first-connections
-        # wins (#168). The loser gets player role only.
+    if handler.conn.allow_open_pairing and await handler.conn.try_bootstrap_admin():
+        # Standalone dev server only (no Home Assistant to pair against).
         _LOGGER.warning(
-            "ADMIN BOOTSTRAP: granting admin to first connection "
-            "(ip=%s). Future restarts will require the persisted "
-            "token. If this was NOT you, reset the integration.",
+            "Dev server: first admin token issued to a token-less admin "
+            "connection (ip=%s)",
             request.remote,
         )
         return True
     if admin_token:
-        # A token was presented but failed validation — this is the
-        # interesting signal (real intrusion attempt or stale token).
+        # A token was presented but failed validation (stale after a reset,
+        # or simply wrong).
         _LOGGER.warning(
             "Admin connection attempt with INVALID token rejected (ip=%s)",
             request.remote,
         )
     else:
-        # No token presented and one is already on disk — the most common
-        # cause is a fresh browser tab on the home LAN, not an attack.
+        # No token presented. The most common cause is a fresh browser tab
+        # that has not been paired through Home Assistant yet.
         _LOGGER.debug(
             "Admin connection attempt without token (ip=%s)",
             request.remote,

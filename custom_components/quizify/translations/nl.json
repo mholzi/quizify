@@ -54,7 +54,7 @@
     "services": {
         "reset_admin_session": {
             "name": "Admin-sessie resetten",
-            "description": "Wist het opgeslagen admin-sessietoken. Gebruik dit als je geen toegang meer hebt tot het admin-paneel omdat het token niet meer synchroon loopt. De volgende admin-verbinding maakt een nieuw token aan."
+            "description": "Wist het opgeslagen admin-sessietoken en meldt alle gekoppelde apparaten af. Open Quizify daarna via de zijbalk van Home Assistant om de host opnieuw te koppelen."
         },
         "start_game": {
             "name": "Spel starten",

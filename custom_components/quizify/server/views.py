@@ -25,7 +25,8 @@ from aiohttp import web
 from ..game.seasons import is_in_season, parse_season, pick_active_season
 from .context import require_ctx
 from .flag_store import FlagStore
-from .origin import check_unauthenticated_post
+from .ha_auth import bearer_token, ha_user_for_token
+from .origin import check_unauthenticated_post, reject_cross_origin
 from .pack_news import PackNewsStore
 from .pack_submission import (
     PackSubmissionStore,
@@ -184,11 +185,12 @@ def _is_admin_authenticated(request: web.Request) -> bool:
     registered on ``hass.http.app.router`` with NO HA auth, so without a gate
     any client that can reach port 8123 (including the internet on a
     port-forwarded install) can read them. Gate them on the admin session token
-    the admin page already holds, sent as ``?token=`` or the ``X-Quizify-Token``
-    header. Same credential as the admin WebSocket — no new secret, no HA-login
-    requirement, and the unauthenticated player/dashboard flow is untouched.
+    the admin page already holds, sent as the ``X-Quizify-Token`` header (the
+    ``?token=`` query param is no longer read, #608). Same credential as the
+    admin WebSocket; the player/dashboard flow, which needs no sign-in, is
+    untouched.
     """
-    token = request.query.get("token") or request.headers.get("X-Quizify-Token")
+    token = request.headers.get("X-Quizify-Token")
     if not token:
         return False
     conn = getattr(getattr(_get_ctx(request), "ws_handler", None), "conn", None)
@@ -200,6 +202,49 @@ def _is_admin_authenticated(request: web.Request) -> bool:
 def _unauthorized() -> web.Response:
     """401 for a request that failed the admin-token gate (#356)."""
     return web.json_response({"error": "unauthorized"}, status=401)
+
+
+async def admin_pair_view(request: web.Request) -> web.Response:
+    """Pair this browser as the host through its Home Assistant sign-in.
+
+    ``POST /api/quizify/admin/pair`` with ``Authorization: Bearer <HA access
+    token>``. The launcher in the HA sidebar and the host card call it; both
+    run inside the Home Assistant frontend and can read the signed-in user's
+    access token. A token that resolves to an active, non-system HA user (see
+    :func:`ha_auth.ha_user_for_token`) is answered with the admin session
+    token, minted on first use. The browser stores it where the admin page
+    reads it, so the host opening Quizify from the sidebar is paired without
+    an extra step.
+
+    401 without a valid HA token, 503 while the admin token store is
+    unreadable (#873). The HA token travels in a header, never in the URL.
+    """
+    ctx = _get_ctx(request)
+    if reject_cross_origin(request, ctx.runtime, "admin pairing"):
+        return web.json_response({"error": "forbidden_origin"}, status=403)
+    hass = getattr(ctx.runtime, "hass", None)
+    user = ha_user_for_token(hass, bearer_token(request))
+    if user is None:
+        _LOGGER.warning(
+            "Admin pairing refused: no valid Home Assistant sign-in (ip=%s)",
+            request.remote,
+        )
+        return _unauthorized()
+    conn = getattr(getattr(ctx, "ws_handler", None), "conn", None)
+    if conn is None:  # pragma: no cover — ws_handler is always wired in prod
+        return web.json_response({"error": "unavailable"}, status=503)
+    token = await conn.async_pair_admin()
+    if token is None:
+        return web.json_response({"error": "token_store_unreadable"}, status=503)
+    _LOGGER.info(
+        "Admin paired through Home Assistant sign-in (user=%s, ip=%s)",
+        getattr(user, "name", None),
+        request.remote,
+    )
+    return web.json_response(
+        {"admin_session_token": token},
+        headers={"Cache-Control": "no-store"},
+    )
 
 
 def _get_live_version(fallback: str) -> str:
@@ -1316,6 +1361,8 @@ ROUTES: list[tuple[str, str, _RouteHandler]] = [
     # before add_static so the templated copy wins over the raw file.
     ("GET", "/quizify/static/sw.js", sw_view),
     ("GET", "/api/quizify/status", status_view),
+    # The first admin token is issued here, against a Home Assistant sign-in.
+    ("POST", "/api/quizify/admin/pair", admin_pair_view),
     ("GET", "/api/quizify/featured-pack", featured_pack_view),
     ("GET", "/api/quizify/tts-entities", tts_entities_view),
     ("GET", "/api/quizify/house-entities", house_entities_view),

@@ -642,12 +642,9 @@
         if (ws && (ws.readyState === WebSocket.OPEN || ws.readyState === WebSocket.CONNECTING)) return;
         var savedToken = QuizifyUtils.readAdminToken();
         var sock = null;
-        // #359: the admin session token used to be appended to the WS URL as
-        // ?token=..., where it leaked into aiohttp / reverse-proxy access logs
-        // and browser history. It is now sent as the FIRST WebSocket frame
-        // (admin_auth) below, before admin_connect or any other traffic, so it
-        // never lands in a URL. The server still accepts ?token= as a
-        // deprecated fallback, but we no longer put it there.
+        // #359: the admin token travels as the FIRST frame (admin_auth), never
+        // in the URL, where it leaked into access logs and browser history.
+        // The server no longer reads ?token= at all.
         sock = ws = window.QuizifyClientCore.createSocket('/api/quizify/ws?role=admin', {
             logPrefix: '[Quizify Admin]',
             onOpen: function () {
@@ -658,10 +655,8 @@
                 updateConnectionStatus('connected');
                 // #1341: a reconnect may follow a restart; re-compare versions.
                 if (typeof checkRestartPending === 'function') checkRestartPending();
-                // Send the token out-of-URL first so the server can grant admin
-                // before admin_connect. On a fresh bootstrap there is no saved
-                // token yet — the server grants admin on the token-less handshake
-                // (bootstrap path), so skipping admin_auth here is safe.
+                // Token first, so the server can grant admin before
+                // admin_connect. No token: "Admin only", then enterNotHost.
                 if (savedToken) send('admin_auth', { token: savedToken });
                 send('admin_connect', {});
                 // The lobby settings (TTS #281, house #494, language #776,
@@ -755,8 +750,8 @@
     // The page used to swallow that answer as handshake noise and stay on its
     // default setup view: a setup and a lobby wired to nothing. Now it says
     // so. The state is decided by the server's answer alone, never by whether
-    // a token happens to sit in this browser: a first visit to a fresh install
-    // has no token either, and is granted the host role (try_bootstrap_admin).
+    // a token happens to sit in this browser. It then pairs through Home
+    // Assistant, or takes the token the sidebar launcher stores (utils.js).
     var _notHost = false;
     // The handshake is all a refused page may send. It is repeated on every
     // reconnect, which is how the page finds its way back by itself once the
@@ -775,6 +770,11 @@
         // dialog opened in that moment must not stay on top of this page.
         if (typeof closeAdminJoinModal === 'function') closeAdminJoinModal();
         showView('notHost');
+        var u = window.QuizifyUtils;
+        if (u && u.watchAdminPairing) u.watchAdminPairing(function (tok) {
+            if (!_notHost || !ws || ws.readyState !== WebSocket.OPEN) return;
+            send('admin_auth', { token: tok }); send('admin_connect', {});
+        });
     }
 
     function leaveNotHost() {
