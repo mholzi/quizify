@@ -8,7 +8,7 @@
     // Panels split out of this file (#1344): see js/admin/.
     const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     // ---- State ----
@@ -1306,7 +1306,7 @@
     });
     // "Change packs": the same round trip as the lobby's Settings button.
     on('lobby-next-game-change', 'click', function () {
-        showView('setup');
+        _packsEditedByHost(); showView('setup'); // #1402
         _forgetLobbyReload();
     });
     // The star link opens GitHub in a new tab on its own; both buttons

@@ -616,7 +616,7 @@
         if (!card) return;
         if (on === undefined) on = !card.classList.contains('hidden');
         card.classList.toggle('hidden', !on);
-        if (!on) return;
+        if (!on) { delete card.dataset.packsEdited; return; }
         var names = _selectedCategoryNames(JSON.parse(card.dataset.packs || 'null'));
         var packs = names.length ? names.join(' · ') : _t('admin.mixedAllPacks');
         var textEl = document.getElementById('lobby-next-game-text');
@@ -625,6 +625,13 @@
             textEl.setAttribute('data-i18n-params', JSON.stringify(params));
             textEl.textContent = _t('lobby.nextGame', params);
         }
+    }
+
+    function _packsEditedByHost() {
+        var card = document.getElementById('lobby-next-game');
+        if (!card) return;
+        card.dataset.packsEdited = '1';
+        card.dataset.packs = 'null';
     }
 
     var _MC_ONLY_MODES = [
@@ -1554,6 +1561,7 @@
         set _presetsLoaded(v) { _presetsLoaded = v; },
         _loadCustomPresets: _loadCustomPresets,
         _renderNextGameCard: _renderNextGameCard,
+        _packsEditedByHost: _packsEditedByHost,
         _worldCupChipForLang: _worldCupChipForLang,
         syncHeroFeatureCardState: syncHeroFeatureCardState,
         syncHeroPackChips: syncHeroPackChips,
@@ -2391,8 +2399,13 @@
             if (_seat && _rosterHasName(msg.players, _seat)) _c._adminJoinedAs = _seat;
         }
         var nextGameCard = document.getElementById('lobby-next-game');
-        if (nextGameCard && msg.phase !== 'LOBBY') nextGameCard.classList.add('hidden');
-        if (nextGameCard) nextGameCard.dataset.packs = JSON.stringify(msg.next_game_packs || null);
+        if (nextGameCard && msg.phase !== 'LOBBY') {
+            nextGameCard.classList.add('hidden');
+            delete nextGameCard.dataset.packsEdited;
+        }
+        if (nextGameCard && !nextGameCard.dataset.packsEdited) {
+            nextGameCard.dataset.packs = JSON.stringify(msg.next_game_packs || null);
+        }
         if (msg.players) renderLobbyPlayers(msg.players);
         var restartNotice = document.getElementById('lobby-restart-notice');
         if (restartNotice) {
@@ -3181,7 +3194,7 @@
     'use strict';
     const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     let ws = null;
@@ -4055,7 +4068,7 @@
         _debouncedSend(els.newGameBtn, 'back_to_lobby');
     });
     on('lobby-next-game-change', 'click', function () {
-        showView('setup');
+        _packsEditedByHost(); showView('setup');
         _forgetLobbyReload();
     });
     on(els.starCardGive, 'click', _dismissStarCard);
