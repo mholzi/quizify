@@ -1,10 +1,10 @@
 reset_admin_session:
   name: Reset admin session
   description: >-
-    Wipe the persisted admin session token. Use this if you can't access
-    the admin panel because the saved token is out of sync (e.g. browser
-    cleared, persistent storage edited externally). The next admin
-    connection will bootstrap a fresh token. Only callable by HA admins.
+    Wipe the persisted admin session token and sign every paired device
+    out. Use this if a device you no longer trust holds the host role, or
+    the saved token is out of sync. Open Quizify from the Home Assistant
+    sidebar afterwards to pair the host again. Only callable by HA admins.
   fields: {}
 
 start_game:

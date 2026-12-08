@@ -582,11 +582,18 @@ def test_snapshot_house_missing_domain_is_empty_not_error() -> None:
 # ---------------------------------------------------------------------------
 
 
+_HOST_TOKEN = "host-admin-token"
+
+
 def _make_handler(tmp_path: Path, hass=None) -> QuizifyWebSocketHandler:  # noqa: ANN001
     runtime = _FakeRuntime(tmp_path, hass=hass)
     game = QuizifyGameState(runtime=runtime, entry_id="test")
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
+    # The host already paired through Home Assistant: its socket presents
+    # this token (header) and is granted admin.
+    h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = _HOST_TOKEN
     return h
 
 
@@ -614,7 +621,9 @@ async def test_admin_connect_frame_carries_house_entities(tmp_path: Path) -> Non
     handler = _make_handler(tmp_path, hass=_house_hass())
     client = await _make_client(handler)
     try:
-        ws = await client.ws_connect(WS_PATH + "?role=admin")
+        ws = await client.ws_connect(
+            WS_PATH + "?role=admin", headers={"X-Quizify-Token": _HOST_TOKEN}
+        )
         msg = await _first_game_state(ws)
 
         assert "admin_session_token" in msg  # still authenticated as before
@@ -640,7 +649,9 @@ async def test_admin_connect_frame_house_entities_empty_without_hass(
     handler = _make_handler(tmp_path, hass=None)
     client = await _make_client(handler)
     try:
-        ws = await client.ws_connect(WS_PATH + "?role=admin")
+        ws = await client.ws_connect(
+            WS_PATH + "?role=admin", headers={"X-Quizify-Token": _HOST_TOKEN}
+        )
         msg = await _first_game_state(ws)
         assert msg["house_entities"] == {
             "lights": [],
@@ -664,8 +675,8 @@ class _GateReq:
 
     def __init__(self, ctx, *, token: str | None = None) -> None:  # noqa: ANN001
         self.app = {APP_CTX_KEY: ctx}
-        self.query: dict[str, str] = {} if token is None else {"token": token}
-        self.headers: dict[str, str] = {}
+        self.query: dict[str, str] = {}
+        self.headers = {} if token is None else {"X-Quizify-Token": token}
 
 
 class _GateConn:

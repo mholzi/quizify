@@ -61,6 +61,10 @@ def _ws() -> MagicMock:
     return ws
 
 
+# The admin token the host's tabs carry (issued by the HA pairing).
+HOST_TOKEN = "host-admin-token"
+
+
 @pytest.fixture
 def game(tmp_path: Path) -> QuizifyGameState:
     return QuizifyGameState(runtime=_FakeRuntime(tmp_path), entry_id="test")
@@ -76,9 +80,10 @@ def handler(game, hass, monkeypatch):
     runtime = _FakeRuntime(game._runtime.data_dir)  # type: ignore[attr-defined]
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
-    # Token store loaded and empty: a fresh install, where the first admin
-    # claim is token-free (#1339).
+    # Token store loaded, the host already paired: an ``is_admin`` claim is
+    # crowned against this token (#1339).
     h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = HOST_TOKEN
     h._conn.broadcast = AsyncMock()
     h._conn.send_error = AsyncMock()
     h._conn.broadcast_to_admins_and_dashboards = AsyncMock()
@@ -225,7 +230,7 @@ async def test_admin_join_not_narrated(handler, game, hass) -> None:
         admin, {"enabled": True, "announce_join": True}, game
     )
     # The host's own admin-as-player join must stay silent.
-    await handler.handle_join(admin, {"name": "Host", "is_admin": True}, game)
+    await handler.handle_join(admin, {"name": "Host", "is_admin": True, "admin_token": HOST_TOKEN}, game)
     await asyncio.sleep(0)
     assert [c for c in hass.calls if c[1] == "speak"] == []
 

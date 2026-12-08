@@ -54,7 +54,7 @@
     "services": {
         "reset_admin_session": {
             "name": "Réinitialiser la session admin",
-            "description": "Efface le jeton de session admin persistant. À utiliser si vous ne pouvez plus accéder au panneau admin parce que le jeton est désynchronisé. La prochaine connexion admin générera un nouveau jeton."
+            "description": "Efface le jeton de session admin persistant et déconnecte tous les appareils associés. Ouvrez ensuite Quizify depuis la barre latérale de Home Assistant pour associer à nouveau l’hôte."
         },
         "start_game": {
             "name": "Démarrer la partie",

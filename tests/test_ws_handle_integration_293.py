@@ -73,10 +73,14 @@ async def _make_client(handler: QuizifyWebSocketHandler) -> TestClient:
     return client
 
 
-async def _connect(client: TestClient, query: str = ""):
+async def _connect(client: TestClient, query: str = "", token: str | None = None):
     """Open a WS and yield to the loop so the server's handle() has run far
-    enough to register the connection (add_connection) before we assert on it."""
-    ws = await client.ws_connect(WS_PATH + query)
+    enough to register the connection (add_connection) before we assert on it.
+
+    *token* rides the ``X-Quizify-Token`` header, the handshake's only token
+    source since ``?token=`` stopped being read."""
+    headers = {"X-Quizify-Token": token} if token is not None else None
+    ws = await client.ws_connect(WS_PATH + query, headers=headers)
     # The client's ws_connect returns at handshake time; the server's
     # add_connection runs a tick later. Let the server task progress.
     for _ in range(20):
@@ -103,17 +107,17 @@ def _handler_of(client: TestClient) -> QuizifyWebSocketHandler:
 
 class TestAdminAuthMatrix:
     @pytest.mark.asyncio
-    async def test_fresh_install_bootstrap_grants_admin(
+    async def test_fresh_install_token_less_admin_is_a_player(
         self, handler: QuizifyWebSocketHandler
     ) -> None:
-        """First-ever ?role=admin connect on a fresh install bootstraps admin
-        and a token is persisted."""
+        """First-ever ?role=admin connect on a fresh install, without a token:
+        player role, and no token is minted (pairing goes through HA)."""
         client = await _make_client(handler)
         try:
             ws = await _connect(client, "?role=admin")
-            # Bootstrap must have granted admin and persisted a token.
-            assert handler._conn._admin_session_token is not None
-            assert len(handler._conn._admin_connections) == 1
+            assert handler._conn._admin_session_token is None
+            assert len(handler._conn._admin_connections) == 0
+            assert len(handler._conn.connections) == 1
             await ws.close()
         finally:
             await client.close()
@@ -128,7 +132,7 @@ class TestAdminAuthMatrix:
         token = handler._conn.get_or_create_admin_token()
         client = await _make_client(handler)
         try:
-            ws = await _connect(client, f"?role=admin&token={token}")
+            ws = await _connect(client, "?role=admin", token=token)
             assert len(handler._conn._admin_connections) == 1
             await ws.close()
         finally:
@@ -143,7 +147,7 @@ class TestAdminAuthMatrix:
         handler._conn.get_or_create_admin_token()  # a token now exists
         client = await _make_client(handler)
         try:
-            ws = await _connect(client, "?role=admin&token=wrong-token")
+            ws = await _connect(client, "?role=admin", token="wrong-token")
             assert len(handler._conn._admin_connections) == 0
             await ws.close()
         finally:
@@ -194,9 +198,10 @@ class TestDisconnectCleanup:
         timeout must actually be scheduled. Before the fix, remove_connection
         ran first so is_admin_connection() was already False and the timeout
         never armed."""
+        token = handler._conn.get_or_create_admin_token()
         client = await _make_client(handler)
         try:
-            ws = await _connect(client, "?role=admin")
+            ws = await _connect(client, "?role=admin", token=token)
             assert len(handler._conn._admin_connections) == 1
             await ws.close()
             await asyncio.sleep(0.1)

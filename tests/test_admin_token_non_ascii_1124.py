@@ -124,7 +124,9 @@ class TestHandshakeReleasesSlot:
         try:
             for _ in range(handler.MAX_CONNECTIONS_PER_IP * 3):
                 ws = await client.ws_connect(
-                    WS_PATH, params={"role": "admin", "token": "ä"}
+                    WS_PATH,
+                    params={"role": "admin"},
+                    headers={"X-Quizify-Token": "ä"},
                 )
                 await ws.close()
                 await _wait_ip_count(handler, 0)
@@ -133,7 +135,7 @@ class TestHandshakeReleasesSlot:
 
             # The address still gets in, and the real token still grants admin.
             ws = await client.ws_connect(
-                WS_PATH, params={"role": "admin", "token": _TOKEN}
+                WS_PATH, params={"role": "admin"}, headers={"X-Quizify-Token": _TOKEN}
             )
             await _wait_ip_count(handler, 1)
             assert handler._conn.has_admin_connections()

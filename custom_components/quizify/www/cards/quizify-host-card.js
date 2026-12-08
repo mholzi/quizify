@@ -17,11 +17,13 @@
  * than touching localStorage directly — utils.js is the one place allowed to
  * name the storage key (see tests/test_admin_token_durable_storage.py).
  *
- * That sharing has a consequence worth stating plainly: the token only exists
- * once the admin page has run on this browser. On a tablet that never opened
- * /quizify/admin the card cannot authenticate, so it renders an explicit link
- * instead of dead buttons. #530 was exactly that failure mode — a silent empty
- * surface — and it cost a release candidate.
+ * A browser without a stored token pairs itself first: the card runs inside
+ * the Home Assistant frontend, so it posts to /api/quizify/admin/pair through
+ * hass.callApi, which sends the signed-in user's HA access token as a Bearer
+ * header. Pairing needs a Home Assistant administrator; for anyone else, and
+ * when the pairing fails, the card renders an explicit link instead of dead
+ * buttons. #530 was exactly that failure mode — a silent empty surface — and
+ * it cost a release candidate.
  */
 (function () {
     'use strict';
@@ -359,6 +361,11 @@
                 this._render();
                 this._loadLabels();
             }
+            // The card attached before Lovelace handed it hass, so its first
+            // connect could not pair. Try once more now that it can.
+            if (!this._pairTried && !this._removed && !this._ws && this._status === 'no-token') {
+                this._connect();
+            }
         }
 
         connectedCallback() {
@@ -420,7 +427,9 @@
                 self._token = (window.QuizifyUtils && window.QuizifyUtils.readAdminToken())
                     ? window.QuizifyUtils.readAdminToken()
                     : null;
-
+                return self._token ? self._token : self._pair();
+            }).then(function (token) {
+                self._token = token || null;
                 if (!self._token) {
                     // No credential on this browser yet. Say so — never render a
                     // control surface that silently does nothing (#530).
@@ -430,6 +439,22 @@
                 }
                 self._open();
             });
+        }
+
+        // Pair this browser as the host through the Home Assistant sign-in.
+        // Resolves to the admin token (also stored for the admin page) or null.
+        _pair() {
+            var hass = this._hass;
+            if (!hass || typeof hass.callApi !== 'function') return Promise.resolve(null);
+            this._pairTried = true;
+            return Promise.resolve(hass.callApi('POST', 'quizify/admin/pair'))
+                .then(function (body) {
+                    var tok = body && body.admin_session_token;
+                    if (typeof tok !== 'string' || !tok) return null;
+                    if (window.QuizifyUtils) window.QuizifyUtils.writeAdminToken(tok);
+                    return tok;
+                })
+                .catch(function () { return null; });
         }
 
         _open() {

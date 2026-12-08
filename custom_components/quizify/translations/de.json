@@ -54,7 +54,7 @@
     "services": {
         "reset_admin_session": {
             "name": "Admin-Sitzung zurücksetzen",
-            "description": "Löscht das gespeicherte Admin-Session-Token. Nutze dies, wenn du nicht auf das Admin-Panel zugreifen kannst, weil das gespeicherte Token nicht mehr synchron ist. Die nächste Admin-Verbindung erzeugt ein neues Token."
+            "description": "Löscht das gespeicherte Admin-Session-Token und meldet alle gekoppelten Geräte ab. Öffne Quizify danach über die Home-Assistant-Seitenleiste, um den Host neu zu koppeln."
         },
         "start_game": {
             "name": "Spiel starten",

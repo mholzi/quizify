@@ -54,7 +54,7 @@
     "services": {
         "reset_admin_session": {
             "name": "Restablecer sesión de administrador",
-            "description": "Borra el token de sesión de administrador guardado. Úsalo si no puedes acceder al panel de administración porque el token está desincronizado. La próxima conexión de administrador generará un token nuevo."
+            "description": "Borra el token de sesión de administrador guardado y cierra la sesión de todos los dispositivos vinculados. Después, abre Quizify desde la barra lateral de Home Assistant para volver a vincular al anfitrión."
         },
         "start_game": {
             "name": "Iniciar juego",

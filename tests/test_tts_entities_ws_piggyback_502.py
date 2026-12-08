@@ -103,11 +103,18 @@ class _FakeRuntime:
         return await loop.run_in_executor(None, func, *args)
 
 
+_HOST_TOKEN = "host-admin-token"
+
+
 def _make_handler(tmp_path: Path, hass=None) -> QuizifyWebSocketHandler:  # noqa: ANN001
     runtime = _FakeRuntime(tmp_path, hass=hass)
     game = QuizifyGameState(runtime=runtime, entry_id="test")
     h = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     h._conn = ConnectionManager(runtime, lambda: game)
+    # The host already paired through Home Assistant: its socket presents
+    # this token (header) and is granted admin.
+    h._conn._admin_token_loaded = True
+    h._conn._admin_session_token = _HOST_TOKEN
     return h
 
 
@@ -137,7 +144,7 @@ async def _first_game_state(ws) -> dict:  # noqa: ANN001
 
 @pytest.mark.asyncio
 async def test_admin_connect_frame_includes_entity_lists(tmp_path: Path) -> None:
-    """A freshly-bootstrapped admin receives tts_entities + media_players on the
+    """A paired admin receives tts_entities + media_players on the
     admin-connect frame — no separate token-gated HTTP fetch needed."""
     hass = _FakeHass(
         {
@@ -151,9 +158,11 @@ async def test_admin_connect_frame_includes_entity_lists(tmp_path: Path) -> None
     handler = _make_handler(tmp_path, hass=hass)
     client = await _make_client(handler)
     try:
-        # No token yet → the first ?role=admin connection wins bootstrap and is
-        # granted admin, so _handle_admin_connect fires.
-        ws = await client.ws_connect(WS_PATH + "?role=admin")
+        # The paired host's socket is granted admin, so _handle_admin_connect
+        # fires.
+        ws = await client.ws_connect(
+            WS_PATH + "?role=admin", headers={"X-Quizify-Token": _HOST_TOKEN}
+        )
         msg = await _first_game_state(ws)
 
         assert "admin_session_token" in msg  # still authenticated as before
@@ -175,7 +184,9 @@ async def test_admin_connect_frame_empty_lists_without_hass(tmp_path: Path) -> N
     handler = _make_handler(tmp_path, hass=None)
     client = await _make_client(handler)
     try:
-        ws = await client.ws_connect(WS_PATH + "?role=admin")
+        ws = await client.ws_connect(
+            WS_PATH + "?role=admin", headers={"X-Quizify-Token": _HOST_TOKEN}
+        )
         msg = await _first_game_state(ws)
         assert msg["tts_entities"] == []
         assert msg["media_players"] == []

@@ -579,13 +579,15 @@ or `pack-submit` behind HA auth would lock every player out of the game.
   header would let any client spoof the bucket key) — see
   `server/pack_submission.py`.
 
-**Admin-as-player join (`is_admin: true`) — accepted #208 trade-off.** The
-server trusts `is_admin: true` in the join message at face value rather than
-requiring the admin session token on the player join (see the 2026-04-28
-Decisions Log entry). A malicious LAN client can therefore claim the single
-admin slot. This is an accepted LAN trade-off, not a bug: the home LAN is
-trusted, remote access is gated by HA auth per the rule above, and only one
-admin slot exists per game. Behaviour is intentionally left unchanged.
+**Admin pairing through Home Assistant sign-in.** The admin session token is
+issued only through `POST /api/quizify/admin/pair`, which takes the signed-in
+user's Home Assistant access token as a Bearer header (an active Home
+Assistant administrator). The launcher in the HA sidebar and the host card call it, so the
+host opening Quizify from the sidebar is paired without an extra step. A
+`role=admin` socket or an `is_admin: true` join without a valid admin token
+gets the player role, on a fresh install too. `quizify.reset_admin_session`
+retires the token and closes open admin sockets; the next pairing issues a
+new one. (This replaces the 2026-04-28 "trust `is_admin: true`" model.)
 
 **Hardened in #259** (defence-in-depth, no behaviour change for legitimate use):
 the admin session-token comparison now uses `hmac.compare_digest`
@@ -608,6 +610,7 @@ config.
 | 2026-06-09 | Player-phone podium → "Podium Reborn" | Rising blocks with muted single-hue tonal gradients; admin/TV keep the cream shelf. Scoped exception to the no-gradient rule. |
 | 2026-06-10 | App-wide icon system → "Rounded Duotone" SVG line icons (#212) | Shared `www/js/icons.js`; emoji pulled out of `theme.*` i18n strings. |
 | 2026-06-11 | Security model documented; constant-time admin-token compare (#259) | LAN-first exposure posture is intentional; remote exposure must be fronted by HA auth. |
+| 2026-12-08 | Admin pairing through Home Assistant sign-in | The first admin token is issued only against a valid HA access token; `is_admin: true` joins need the admin token. Replaces the 2026-04-28 admin-as-player trust model. |
 | 2026-07 | Dark mode CSS removed (#383, #397) | All pages force `data-theme="light"`; the dark CSS could never apply. |
 | 2026-09-05 | Display face drops to DM Sans; all faces bundled (#737, #738) | Cabinet Grotesk's licence forbids redistributing the files, and fetching it leaked every guest's IP. |
 | 2026-11-02 | Motion spec finished: round 1 (#1171) and round 2 (#1172) | Every duration and delay is a `--dur-*` token so reduced motion and `.a11y` can zero them together. |

@@ -3691,6 +3691,11 @@
         _notHost = true;
         if (typeof closeAdminJoinModal === 'function') closeAdminJoinModal();
         showView('notHost');
+        var u = window.QuizifyUtils;
+        if (u && u.watchAdminPairing) u.watchAdminPairing(function (tok) {
+            if (!_notHost || !ws || ws.readyState !== WebSocket.OPEN) return;
+            send('admin_auth', { token: tok }); send('admin_connect', {});
+        });
     }
 
     function leaveNotHost() {

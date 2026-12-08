@@ -145,6 +145,9 @@ def build_app(data_dir: Path) -> web.Application:
         # re-setup); in standalone it's always the same instance.
         game_state_provider=lambda: ctx_holder["ctx"].game,
     )
+    # No Home Assistant here to pair the host against: the first token-less
+    # admin connection gets the admin token, as it did before HA pairing.
+    ws_handler._conn.allow_open_pairing = True
 
     ctx = AppContext(
         runtime=runtime,

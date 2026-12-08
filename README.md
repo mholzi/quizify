@@ -123,11 +123,11 @@ Quizify also installs as a **Progressive Web App** — once you've opened `/quiz
 
 ### Hosting Requires a Home Assistant Login
 
-The admin side of Quizify is protected by **your Home Assistant login**. The first time you open `/quizify/admin` on a device, you're sent to the normal HA login screen; after that the device stays signed in and opening Quizify is instant.
+The admin side of Quizify is protected by **your Home Assistant login**. Open Quizify from the Home Assistant sidebar and that browser is paired as the host through your HA sign-in: Quizify hands it a persistent **admin token**, and opening Quizify after that is instant. Any Home Assistant administrator can pair a device this way.
 
-The first connection from a fresh HA instance also bootstraps a persistent **admin token** — only the device that bootstrapped it can fire `start_game`, `reset_game`, `end_game`, or `kick_player`. If a stranger finds the URL on your home network, they can connect as a player but **cannot** start, reset, or control the game.
+Only paired devices can fire `start_game`, `reset_game`, `end_game`, or `kick_player`. If a stranger finds the URL on your home network, they can connect as a player but **cannot** start, reset, or control the game.
 
-> Lost your admin tab? Call the `quizify.reset_admin_session` service from Developer Tools → Services. The next admin connection re-bootstraps a fresh token.
+> Admin page says "This device isn't the host"? Open Quizify from the Home Assistant sidebar on that device; it pairs on its own. The `quizify.reset_admin_session` service signs every paired device out, and the next pairing issues a new token.
 
 **Players are unaffected** — joining at `/quizify/player` stays password-free, so guests still scan the QR code and play with zero friction.
 
@@ -811,7 +811,7 @@ The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes fo
 - If you see "still need X more" stuck on the screen, do a hard refresh (Ctrl/Cmd + Shift + R) — your browser may be cached on an older release.
 
 **Admin tab can't fire `start_game` ("Admin only" error)?**
-- Your device hasn't bootstrapped the admin token. Run the `quizify.reset_admin_session` service from Developer Tools → Services. The next admin connection re-bootstraps a fresh token.
+- Your device isn't paired yet. Open Quizify from the Home Assistant sidebar on that device, signed in as a Home Assistant administrator; the launcher pairs it as the host.
 
 **Players can't connect?**
 - Verify Home Assistant is accessible on the network the players are on.

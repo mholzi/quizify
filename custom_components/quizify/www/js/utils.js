@@ -84,9 +84,9 @@
     // exactly one place.
     //
     // It used to be kept in sessionStorage, which dies with the tab. The
-    // server, meanwhile, persists its copy to disk and only ever bootstraps
-    // a NEW token when no token exists at all (connection.py
-    // try_bootstrap_admin). Closing the tab — or restarting HA — therefore
+    // server, meanwhile, persists its copy to disk and only ever issues a NEW
+    // token when no token exists at all (connection.py try_bootstrap_admin).
+    // Closing the tab — or restarting HA — therefore
     // orphaned the credential: no client could present it, and no client
     // could earn a replacement. Every fresh admin tab was refused with
     // "Admin only", so the admin-connect frame never arrived and the setup
@@ -118,6 +118,116 @@
         return null;
     }
 
+    // ---- Pairing this browser as the host through Home Assistant -------
+    //
+    // The admin token is issued only against a Home Assistant sign-in:
+    // POST /api/quizify/admin/pair with the signed-in user's HA access token
+    // as a Bearer header (server/views.py admin_pair_view). Quizify is served
+    // from the Home Assistant origin, so a page running inside the HA
+    // frontend (the sidebar launcher, or the admin page when it is opened in
+    // the panel frame) can take the token from the parent window. A page in
+    // its own tab falls back to the access token HA keeps in localStorage
+    // when "Keep me logged in" is ticked, while it is still valid. Nothing
+    // here ever puts a token in a URL.
+    function _haAuthFromParent() {
+        var p = null;
+        try { p = window.parent; } catch (e) { p = null; }
+        if (!p || p === window) return Promise.resolve(null);
+        try {
+            var hc = p.hassConnection;
+            if (hc && typeof hc.then === 'function') {
+                // HA resolves this once its socket is up; never wait forever.
+                return Promise.race([
+                    hc.then(
+                        function (c) { return (c && c.auth) || null; },
+                        function () { return null; }
+                    ),
+                    new Promise(function (resolve) { setTimeout(resolve, 4000, null); }),
+                ]);
+            }
+            var el = p.document && p.document.querySelector('home-assistant');
+            return Promise.resolve((el && el.hass && el.hass.auth) || null);
+        } catch (e) {
+            // A cross-origin parent throws on access: not Home Assistant.
+            return Promise.resolve(null);
+        }
+    }
+
+    function _haTokenFromAuth(auth) {
+        if (!auth) return Promise.resolve(null);
+        var refresh = (auth.expired && typeof auth.refreshAccessToken === 'function')
+            ? auth.refreshAccessToken()
+            : null;
+        return Promise.resolve(refresh).then(function () {
+            return auth.accessToken || (auth.data && auth.data.access_token) || null;
+        }, function () { return null; });
+    }
+
+    function _haTokenFromStorage() {
+        try {
+            var t = JSON.parse(localStorage.getItem('hassTokens') || 'null');
+            if (t && typeof t.access_token === 'string'
+                    && typeof t.expires === 'number' && t.expires > Date.now() + 10000) {
+                return t.access_token;
+            }
+        } catch (e) { /* storage disabled or not JSON */ }
+        return null;
+    }
+
+    function getHaAccessToken() {
+        return _haAuthFromParent()
+            .then(_haTokenFromAuth)
+            .catch(function () { return null; })
+            .then(function (tok) { return tok || _haTokenFromStorage(); });
+    }
+
+    // Resolves to the admin token (also written to storage) or null. One
+    // request at a time; a failed pairing is never retried in a loop here.
+    var _pairing = null;
+
+    function pairAdmin() {
+        if (_pairing) return _pairing;
+        _pairing = getHaAccessToken().then(function (haToken) {
+            if (!haToken) return null;
+            return fetch('/api/quizify/admin/pair', {
+                method: 'POST',
+                headers: { 'Authorization': 'Bearer ' + haToken },
+                credentials: 'same-origin',
+                cache: 'no-store',
+            }).then(function (r) {
+                return r.ok ? r.json() : null;
+            }).then(function (body) {
+                var tok = body && body.admin_session_token;
+                if (typeof tok !== 'string' || !tok) return null;
+                writeAdminToken(tok);
+                return tok;
+            });
+        }).catch(function () {
+            return null;
+        }).then(function (tok) {
+            _pairing = null;
+            return tok;
+        });
+        return _pairing;
+    }
+
+    // For a page the server does not treat as the host yet: onToken(token)
+    // gets the token of one pairing attempt and every token another tab
+    // stores later (the sidebar launcher pairs on load and may finish after
+    // it opened the admin tab). Only the first call per page registers.
+    var _watchingPairing = false;
+
+    function watchAdminPairing(onToken) {
+        if (_watchingPairing) return;
+        _watchingPairing = true;
+        window.addEventListener('storage', function (evt) {
+            if (evt.key === ADMIN_TOKEN_KEY && evt.newValue) onToken(evt.newValue);
+        });
+        pairAdmin().then(function (tok) {
+            if (tok) onToken(tok);
+        });
+    }
+
     window.QuizifyUtils = {
         escapeHtml: escapeHtml,
         safeImageUrl: safeImageUrl,
@@ -126,5 +236,8 @@
         readAdminToken: readAdminToken,
         writeAdminToken: writeAdminToken,
         ADMIN_TOKEN_KEY: ADMIN_TOKEN_KEY,
+        getHaAccessToken: getHaAccessToken,
+        pairAdmin: pairAdmin,
+        watchAdminPairing: watchAdminPairing,
     };
 })();

@@ -186,6 +186,10 @@
     <p class="hint" id="hint"></p>
 
     <script src="/quizify/static/js/i18n.js?v={{ASSET_VER}}"></script>
+    <!-- utils.js pairs this browser as the host through the Home Assistant
+         sign-in (QuizifyUtils.pairAdmin) and stores the admin token where
+         the admin page reads it. -->
+    <script src="/quizify/static/js/utils.js?v={{ASSET_VER}}"></script>
     <script>
         // The launcher is a plain `<a target="_blank">`, which works
         // everywhere EXCEPT the Android HA Companion App (#348, ported from
@@ -210,14 +214,26 @@
             return /Android/i.test(ua) && /Home ?Assistant/i.test(ua);
         }
 
+        // The launcher runs inside the Home Assistant sidebar panel, on the HA
+        // origin, so it can read the signed-in user's HA access token from the
+        // parent frame. It pairs this browser as the host right away, before
+        // the button is pressed, so the admin tab finds the admin token in
+        // storage. A pairing that finishes after the tab opened still
+        // arrives: the admin page listens for the token being stored.
+        var pairing = (window.QuizifyUtils && QuizifyUtils.pairAdmin)
+            ? QuizifyUtils.pairAdmin()
+            : Promise.resolve(null);
         window.addEventListener('load', async function () {
             var openBtn = document.getElementById('openBtn');
             if (openBtn) openBtn.addEventListener('click', function (evt) {
                 // Android Companion: bypass the dead target="_blank" —
-                // navigate the current iframe so Quizify actually loads.
+                // navigate the current iframe so Quizify actually loads,
+                // once the pairing has settled.
                 if (isAndroidCompanion()) {
                     evt.preventDefault();
-                    window.location.href = '/quizify/admin';
+                    var go = function () { window.location.href = '/quizify/admin'; };
+                    Promise.race([pairing, new Promise(function (r) { setTimeout(r, 5000); })])
+                        .then(go, go);
                 }
                 // Every other context lets target="_blank" do its job.
             });

@@ -130,16 +130,19 @@ class TestCrownSeizure358:
         assert game.get_player("Host").is_admin is False
 
     @pytest.mark.asyncio
-    async def test_first_claim_needs_no_token_on_fresh_install(
+    async def test_first_claim_needs_a_token_on_fresh_install(
         self, tmp_path: Path
     ) -> None:
-        # No admin exists and no admin token was ever issued (the host never
-        # opened /quizify/admin) → the first claim is granted token-free.
+        # No admin exists and no admin token was ever issued. The token is
+        # issued only through the Home Assistant pairing, so a token-less
+        # claim joins as a plain player and mints nothing.
         game = _make_game(tmp_path)
         h = await _handler_fresh_install(game)
 
         await h.handle_join(_ws(), {"name": "Host", "is_admin": True}, game)
-        assert game.get_player("Host").is_admin is True
+        assert game.get_player("Host").is_admin is False
+        assert game.get_admin() is None
+        assert h._conn._admin_session_token is None
 
     @pytest.mark.asyncio
     async def test_first_claim_needs_token_once_one_was_issued(

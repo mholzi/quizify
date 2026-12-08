@@ -129,19 +129,19 @@ class TestAdminAuthFirstMessage:
 
 class TestQueryParamFallback:
     @pytest.mark.asyncio
-    async def test_deprecated_token_query_param_still_grants_admin(
+    async def test_token_query_param_no_longer_grants_admin(
         self, handler: QuizifyWebSocketHandler
     ) -> None:
-        """The deprecated ``?token=`` fallback must keep working for mixed
-        old/new clients."""
+        """``?token=`` is no longer read: no client has sent it since #359/#608,
+        and a token in the URL lands in access logs and browser history."""
         token = handler._conn.get_or_create_admin_token()
         client = await _make_client(handler)
         try:
             ws = await _connect(
                 handler=handler, client=client, query=f"?role=admin&token={token}"
             )
-            await _wait_admin(handler, 1)
-            assert len(handler._conn._admin_connections) == 1
+            await asyncio.sleep(0.1)
+            assert len(handler._conn._admin_connections) == 0
             await ws.close()
         finally:
             await client.close()

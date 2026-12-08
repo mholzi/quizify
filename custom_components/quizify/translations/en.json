@@ -54,7 +54,7 @@
     "services": {
         "reset_admin_session": {
             "name": "Reset admin session",
-            "description": "Wipe the persisted admin session token. Use this if you can't access the admin panel because the saved token is out of sync. The next admin connection will bootstrap a fresh token."
+            "description": "Wipe the persisted admin session token and sign every paired device out. Open Quizify from the Home Assistant sidebar afterwards to pair the host again."
         },
         "start_game": {
             "name": "Start game",

@@ -11,7 +11,8 @@ and the module function cannot drift apart:
 - the right token grants admin;
 - the token is only honoured for ``role=admin``;
 - a rejected token is never written to the log;
-- the bootstrap still grants exactly once;
+- a token-less socket is never admin, fresh install included; only the dev
+  server's open pairing mints a token there, and exactly once;
 - player-as-admin and the ``reset_game`` escape hatch keep their rules.
 """
 
@@ -79,9 +80,8 @@ def handler(tmp_path: Path) -> QuizifyWebSocketHandler:
 
 
 async def _issued_token(handler: QuizifyWebSocketHandler) -> str:
-    """Bootstrap once, the way the host's first tab does, and return the token."""
-    assert await handler.grant_admin("admin", None, _request("192.168.1.2"))
-    token = handler._conn._admin_session_token
+    """Pair once, the way the Home Assistant sign-in does, and return the token."""
+    token = await handler._conn.async_pair_admin()
     assert token
     return token
 
@@ -139,7 +139,15 @@ async def test_token_only_counts_for_role_admin(handler, grant) -> None:
 
 @_GRANTS
 @pytest.mark.asyncio
-async def test_bootstrap_grants_exactly_once(handler, grant) -> None:
+async def test_fresh_install_grants_no_token_less_admin(handler, grant) -> None:
+    assert await grant(handler, "admin", None, _request("192.168.1.2")) is False
+    assert handler._conn._admin_session_token is None
+
+
+@_GRANTS
+@pytest.mark.asyncio
+async def test_dev_open_pairing_grants_exactly_once(handler, grant) -> None:
+    handler._conn.allow_open_pairing = True
     assert await grant(handler, "admin", None, _request("192.168.1.2")) is True
     assert await grant(handler, "admin", None, _request("192.168.1.3")) is False
 

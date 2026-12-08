@@ -64,7 +64,7 @@ async def _read_to_marker(ws) -> list[dict]:  # noqa: ANN001
 
 async def _lobby_with_host_seat(room: _Room):  # noqa: ANN202
     """Host page joins as player over its own socket, a guest on a phone."""
-    frames, admin_ws = await room.open_admin_page(None, keep=True)
+    frames, admin_ws = await room.open_admin_page(await room.pair(), keep=True)
     admin_token = _token_in(frames)
     assert admin_token
     await admin_ws.send_json(

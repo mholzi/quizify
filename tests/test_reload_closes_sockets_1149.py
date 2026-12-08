@@ -75,6 +75,18 @@ async def room(hass: HomeAssistant, aiohttp_client):
     await client.close()
 
 
+@pytest.fixture
+async def host_token(room, hass_access_token: str) -> str:
+    """Pair the host through its Home Assistant sign-in, as the launcher does."""
+    _entry, client = room
+    resp = await client.post(
+        "/api/quizify/admin/pair",
+        headers={"Authorization": f"Bearer {hass_access_token}"},
+    )
+    assert resp.status == 200
+    return (await resp.json())["admin_session_token"]
+
+
 async def _unload(hass: HomeAssistant, entry: MockConfigEntry) -> None:
     assert await hass.config_entries.async_unload(entry.entry_id) is True
     await hass.async_block_till_done()
@@ -121,11 +133,11 @@ async def _server_side_finished(conn: ConnectionManager) -> None:
 
 
 async def test_unload_closes_every_role_of_socket(
-    hass: HomeAssistant, room
+    hass: HomeAssistant, room, host_token
 ) -> None:
     """Admin, television and phone all get a close, so all three reconnect."""
     entry, client = room
-    admin, frame = await _admin(client)
+    admin, frame = await _admin(client, host_token)
     assert frame["type"] == "game_state"
     dashboard = await client.ws_connect(f"{WS_PATH}?role=dashboard")
     phone = await client.ws_connect(WS_PATH)
@@ -139,12 +151,12 @@ async def test_unload_closes_every_role_of_socket(
 
 
 async def test_closing_arms_nothing_on_the_retired_handler(
-    hass: HomeAssistant, room
+    hass: HomeAssistant, room, host_token
 ) -> None:
     """The disconnect path runs after teardown and must not start timers."""
     entry, client = room
     old_conn = domain_view(hass)["ws_handler"].conn
-    admin, _ = await _admin(client)
+    admin, _ = await _admin(client, host_token)
     phone = await client.ws_connect(WS_PATH)
     await phone.send_json({"type": "join", "name": "Anna"})
     await _next_of_type(phone, "joined", "game_state")
@@ -159,12 +171,12 @@ async def test_closing_arms_nothing_on_the_retired_handler(
 
 
 async def test_admin_token_reauthenticates_on_the_live_handler(
-    hass: HomeAssistant, room
+    hass: HomeAssistant, room, host_token
 ) -> None:
     """The host keeps their rights after the forced reconnect, strangers don't."""
     entry, client = room
     old_handler = domain_view(hass)["ws_handler"]
-    admin, frame = await _admin(client)
+    admin, frame = await _admin(client, host_token)
     token = frame["admin_session_token"]
     # The token write is fire-and-forget on some paths; the reload must read it.
     await hass.async_block_till_done()
@@ -196,11 +208,11 @@ async def test_admin_token_reauthenticates_on_the_live_handler(
 
 
 async def test_host_presence_reaches_a_phone_that_got_back_first(
-    hass: HomeAssistant, room
+    hass: HomeAssistant, room, host_token
 ) -> None:
     """#842: the phone hears the host return, so the guest reset disarms."""
     entry, client = room
-    admin, frame = await _admin(client)
+    admin, frame = await _admin(client, host_token)
     token = frame["admin_session_token"]
     await hass.async_block_till_done()
 
@@ -222,7 +234,7 @@ async def test_host_presence_reaches_a_phone_that_got_back_first(
 
 
 async def test_socket_left_open_cannot_touch_the_new_game(
-    hass: HomeAssistant, room
+    hass: HomeAssistant, room, host_token
 ) -> None:
     """A socket that survives unload and setup gets ERR_GAME_NOT_STARTED.
 
@@ -232,7 +244,7 @@ async def test_socket_left_open_cannot_touch_the_new_game(
     """
     entry, client = room
     old_handler = domain_view(hass)["ws_handler"]
-    admin, _ = await _admin(client)
+    admin, _ = await _admin(client, host_token)
     phone = await client.ws_connect(WS_PATH)
 
     with patch.object(ConnectionManager, "close_all_connections", autospec=True):

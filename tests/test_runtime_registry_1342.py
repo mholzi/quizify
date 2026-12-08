@@ -97,7 +97,9 @@ async def test_views_answer_503_after_unload(loaded) -> None:
     hass, entry = loaded
     assert await hass.config_entries.async_unload(entry.entry_id)
     await hass.async_block_till_done()
-    request = SimpleNamespace(app=hass.http.app, query={"token": "x"}, headers={})
+    request = SimpleNamespace(
+        app=hass.http.app, query={}, headers={"X-Quizify-Token": "x"}
+    )
     with pytest.raises(web.HTTPServiceUnavailable):
         views._is_admin_authenticated(request)  # type: ignore[arg-type]
     with pytest.raises(web.HTTPServiceUnavailable):

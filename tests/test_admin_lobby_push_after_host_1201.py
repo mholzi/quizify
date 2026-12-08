@@ -301,7 +301,7 @@ async def test_a_non_host_load_draws_one_refusal_and_no_warning(
     tmp_path: Path, caplog: pytest.LogCaptureFixture
 ) -> None:
     async with _Room(tmp_path) as room:
-        host_frames, host_ws = await room.open_admin_page(None, keep=True)
+        host_frames, host_ws = await room.open_admin_page(await room.pair(), keep=True)
         assert _token_in(host_frames)
         caplog.clear()
         with caplog.at_level(logging.DEBUG):
@@ -322,7 +322,7 @@ async def test_a_non_host_load_draws_one_refusal_and_no_warning(
 @pytest.mark.asyncio
 async def test_a_host_reconnect_still_applies_the_settings(tmp_path: Path) -> None:
     async with _Room(tmp_path) as room:
-        first, _ = await room.open_admin_page(None)
+        first, _ = await room.open_admin_page(await room.pair())
         token = _token_in(first)
         room.game.language, room.game.difficulty = "de", "medium"
         frames, _ = await room.open_admin_page(token)
