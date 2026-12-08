@@ -626,7 +626,7 @@
         if (!card) return;
         if (on === undefined) on = !card.classList.contains('hidden');
         card.classList.toggle('hidden', !on);
-        if (!on) return;
+        if (!on) { delete card.dataset.packsEdited; return; }
         // #1395: last_settings win for a start; the snapshot's packs beat the form.
         var names = _selectedCategoryNames(JSON.parse(card.dataset.packs || 'null'));
         var packs = names.length ? names.join(' · ') : _t('admin.mixedAllPacks');
@@ -636,6 +636,19 @@
             textEl.setAttribute('data-i18n-params', JSON.stringify(params));
             textEl.textContent = _t('lobby.nextGame', params);
         }
+    }
+
+    // #1402: the snapshot's packs are what a phone-lobby start replays, but
+    // once the host re-picks packs on the setup form ("Change packs") the
+    // admin Start sends that form, so the form must win from then on.
+    // `data-packs-edited` on the card is that flag: handleGameState stops
+    // refreshing `data-packs` while it is set and clears it outside the lobby;
+    // _renderNextGameCard(false) (a reset) clears it too.
+    function _packsEditedByHost() {
+        var card = document.getElementById('lobby-next-game');
+        if (!card) return;
+        card.dataset.packsEdited = '1';
+        card.dataset.packs = 'null';
     }
 
     // ---- #890: the three modes that need a multiple-choice pool ----
@@ -1861,6 +1874,7 @@
         set _presetsLoaded(v) { _presetsLoaded = v; },
         _loadCustomPresets: _loadCustomPresets,
         _renderNextGameCard: _renderNextGameCard,
+        _packsEditedByHost: _packsEditedByHost,
         _worldCupChipForLang: _worldCupChipForLang,
         syncHeroFeatureCardState: syncHeroFeatureCardState,
         syncHeroPackChips: syncHeroPackChips,

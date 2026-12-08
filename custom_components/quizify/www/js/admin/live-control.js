@@ -92,8 +92,14 @@
             if (_seat && _rosterHasName(msg.players, _seat)) _c._adminJoinedAs = _seat;
         }
         var nextGameCard = document.getElementById('lobby-next-game');
-        if (nextGameCard && msg.phase !== 'LOBBY') nextGameCard.classList.add('hidden');
-        if (nextGameCard) nextGameCard.dataset.packs = JSON.stringify(msg.next_game_packs || null);
+        if (nextGameCard && msg.phase !== 'LOBBY') {
+            nextGameCard.classList.add('hidden');
+            delete nextGameCard.dataset.packsEdited; // #1402
+        }
+        // #1402: once the host re-picked packs, the form beats the snapshot.
+        if (nextGameCard && !nextGameCard.dataset.packsEdited) {
+            nextGameCard.dataset.packs = JSON.stringify(msg.next_game_packs || null);
+        }
         if (msg.players) renderLobbyPlayers(msg.players);
         // #1182 L4: a restart mid-game threw the game away; say so in the
         // lobby until the next game starts (the server clears it then).
