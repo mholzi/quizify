@@ -5,6 +5,34 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.30.0-RC4] — 2026-12-09
+
+**The Party Carries On**
+
+Since 1.29.0 the library grew from 11,091 to 11,775 questions in 82 packs.
+
+### 🔁 Rematch without rejoining
+
+The finale's Next game button returns everyone to the lobby, keeping seats and teams.
+
+### 🔑 Safer host seat
+
+First-time host pairing now requires a Home Assistant administrator sign-in. Old sessions can't take over reclaimed seats or the crown.
+
+### ⏱️ Easier setup
+
+Hosts can set timers from 5 to 300 seconds. Phone-lobby starts reuse your last settings.
+
+### 💘 Fresh questions
+
+Valentine's Day packs arrive in all four languages, and French theme packs gain picture questions.
+
+### 👥 Fairer team play
+
+Pauses no longer inflate speed bonuses, late joiners get an average score, and solo players can still join teams.
+
+Also: updates awaiting a restart are flagged, TV streak milestones appear, and host errors read clearly.
+
 ## [1.30.0-RC3] — 2026-12-06
 
 **Stay for Another Round**
