@@ -165,6 +165,7 @@
     var closeConfirmModal;
     var showErrorToast;
     var _pushDifficulty;
+    var _sendLobbyPush;
     var on;
     var openKickModal;
     var _readTtsConfig;
@@ -1100,7 +1101,16 @@
         });
     }
 
+    function _pushLobbySettings() {
+        var payload = _buildStartGamePayload();
+        delete payload.tts;
+        delete payload.house;
+        _sendLobbyPush('set_lobby_settings', payload);
+    }
+
     function run1() {
+        on(els.startGameBtn, 'click', _pushLobbySettings);
+        on(els.setupLobbyReturnBtn, 'click', _pushLobbySettings);
         _wireSetupHeroAndPresets();
         updateHeroSummary();
         markActivePreset();
@@ -1515,6 +1525,7 @@
         closeConfirmModal = core.closeConfirmModal;
         showErrorToast = core.showErrorToast;
         _pushDifficulty = core._pushDifficulty;
+        _sendLobbyPush = core._sendLobbyPush;
         on = core.on;
         openKickModal = core.openKickModal;
         _readTtsConfig = window.QuizifyAdminHouse._readTtsConfig;
@@ -3414,6 +3425,7 @@
         closeConfirmModal: closeConfirmModal,
         showErrorToast: showErrorToast,
         _pushDifficulty: _pushDifficulty,
+        _sendLobbyPush: _sendLobbyPush,
         on: on,
         get currentPhase() { return currentPhase; },
         get _adminJoinedAs() { return _adminJoinedAs; },

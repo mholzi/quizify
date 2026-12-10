@@ -522,6 +522,9 @@ CLIENT_MESSAGE_TYPES: frozenset[str] = OUT_OF_BAND_CLIENT_TYPES | frozenset({
     # else, so the lobby snapshot described the PREVIOUS game — a room set to
     # Easy told the phones Medium.
     "set_difficulty",
+    # #1406: the setup form's picks (packs, rounds, rules), pushed when the
+    # host returns to the lobby so a phone-lobby start runs what the card shows.
+    "set_lobby_settings",
     # Lightning Round (issue #42 mechanics, #285 auto-trigger): the round now
     # fires automatically mid-game — there is no host start/end action any
     # more. Players still submit via lightning_answer (separate from

@@ -300,6 +300,7 @@
         closeConfirmModal: closeConfirmModal,
         showErrorToast: showErrorToast,
         _pushDifficulty: _pushDifficulty,
+        _sendLobbyPush: _sendLobbyPush,
         on: on,
         get currentPhase() { return currentPhase; },
         get _adminJoinedAs() { return _adminJoinedAs; },
@@ -1145,9 +1146,8 @@
     });
 
     // #1213: setup → back to the lobby that is still open. The same switch
-    // as "Open lobby": the server lobby and its players never went away, so
-    // nothing is sent; the settings changed on setup reach the game with
-    // Start in the lobby (start_game carries them).
+    // as "Open lobby": the lobby and its players never went away, so only the
+    // form's picks go to the server (setup.js, #1406); any start runs them.
     on(els.setupLobbyReturnBtn, 'click', function () {
         showView('lobby');
         _renderNextGameCard();

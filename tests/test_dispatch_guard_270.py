@@ -77,6 +77,9 @@ ADMIN_REQUIRED_TYPES = {
     # difficulty came from the previous game until start_game landed. Admin-
     # only for the same reason — it relabels the game every phone renders.
     "set_difficulty",
+    # set_lobby_settings (#1406): the setup form pushed into the lobby's start
+    # settings. Admin-only: it decides what every start runs.
+    "set_lobby_settings",
     # start_lightning / start_lightning_questions / end_lightning were retired
     # in #285 — the Lightning Round now auto-triggers mid-game, with no
     # host-facing start/end message.

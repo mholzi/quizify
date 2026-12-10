@@ -1451,6 +1451,9 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             lambda self, ws, data, gs: self.handle_set_language(ws, data, gs),
             HostCapability.HOST,
         ),
+        "set_lobby_settings": (  # #1406
+            lambda self, ws, data, gs: self.handle_set_lobby_settings(ws, data, gs),
+            HostCapability.HOST),
         MSG_SET_DIFFICULTY: (
             lambda self, ws, data, gs: self.handle_set_difficulty(ws, data, gs),
             HostCapability.HOST,

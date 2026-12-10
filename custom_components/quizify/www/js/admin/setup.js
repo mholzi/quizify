@@ -16,6 +16,7 @@
     var closeConfirmModal;
     var showErrorToast;
     var _pushDifficulty;
+    var _sendLobbyPush;
     var on;
     var openKickModal;
     var _readTtsConfig;
@@ -1247,7 +1248,22 @@
         });
     }
 
+    // #1406: a phone-lobby start replays the server's last_settings (#1329),
+    // but the "Next game" card reads this form (#1402). So when the host goes
+    // back to the lobby ("Open lobby" or the return button) the form's packs,
+    // rounds and rules are pushed: the same fields start_game carries, minus
+    // the tts/house blocks the lobby pushes own. Any start then runs what the
+    // card shows.
+    function _pushLobbySettings() {
+        var payload = _buildStartGamePayload();
+        delete payload.tts;
+        delete payload.house;
+        _sendLobbyPush('set_lobby_settings', payload);
+    }
+
     function run1() {
+        on(els.startGameBtn, 'click', _pushLobbySettings);
+        on(els.setupLobbyReturnBtn, 'click', _pushLobbySettings);
         _wireSetupHeroAndPresets();
         // Initial hero summary paint
         updateHeroSummary();
@@ -1828,6 +1844,7 @@
         closeConfirmModal = core.closeConfirmModal;
         showErrorToast = core.showErrorToast;
         _pushDifficulty = core._pushDifficulty;
+        _sendLobbyPush = core._sendLobbyPush;
         on = core.on;
         openKickModal = core.openKickModal;
         _readTtsConfig = window.QuizifyAdminHouse._readTtsConfig;
