@@ -592,6 +592,65 @@ async def handle_play_again(
     await handler.start_next_question(game_state)
 
 
+async def handle_set_lobby_settings(
+    handler: GameCommandPort,
+    ws: web.WebSocketResponse,
+    data: dict,
+    game_state: QuizifyGameState,
+) -> None:
+    """Push the host page's setup form into the lobby's start settings (#1406).
+
+    A phone-lobby start sends an empty ``start_game`` and replays
+    ``last_settings`` (#1329), while the admin card shows the packs the host
+    re-picked via "Change packs" (#1402). The picks used to reach the server
+    only with the admin's own ``start_game``, so card and phone start could
+    disagree. The admin page now sends the same fields ``start_game`` carries
+    when it returns to the lobby; only the keys present are merged, coerced the
+    way ``handle_start_game`` coerces them. LOBBY only, and only once a game
+    has been started (without one there is no snapshot for a bare start to replay).
+    """
+    if game_state.phase != GamePhase.LOBBY or not game_state.last_settings:
+        return
+    changes: dict = {}
+    if "category" in data:
+        raw = data["category"]
+        if isinstance(raw, list):
+            changes["category"] = None
+            changes["categories"] = [str(c) for c in raw] or None
+        else:
+            changes["category"] = raw or None
+            changes["categories"] = None
+    if "difficulty" in data:
+        changes["difficulty"] = data["difficulty"] or None
+    if "num_rounds" in data:
+        with contextlib.suppress(TypeError, ValueError):
+            changes["num_rounds"] = max(1, min(50, int(data["num_rounds"])))
+    if "timer_duration" in data:
+        timer = data["timer_duration"]
+        try:
+            timer = int(timer) if timer is not None else None
+        except (TypeError, ValueError):
+            timer = None
+        changes["timer_duration"] = timer if timer and 5 <= timer <= 300 else None
+    for key in (
+        "lightning_enabled",
+        "hot_seat_enabled",
+        "powerups_enabled",
+        "wager_enabled",
+    ):
+        if key in data:
+            changes[key] = _coerce_toggle(data[key], default=True)
+    if "auto_advance" in data:
+        changes["auto_advance"] = coerce_auto_advance(data["auto_advance"])
+    if isinstance(data.get("language"), str) and data["language"]:
+        changes["language"] = data["language"]
+    if not changes:
+        return
+    # ``last_settings`` is the live dict a bare start replays (#1329).
+    game_state.last_settings.update(changes)
+    await handler.broadcast_state_projected(game_state)
+
+
 async def handle_back_to_lobby(
     handler: GameCommandPort,
     ws: web.WebSocketResponse,

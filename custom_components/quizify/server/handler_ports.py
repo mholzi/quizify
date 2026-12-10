@@ -174,6 +174,7 @@ class PortForwardingMixin:
     admin_action_resume = _bound("game_commands", "admin_action_resume")
     handle_play_again = _bound("game_commands", "handle_play_again")
     handle_back_to_lobby = _bound("game_commands", "handle_back_to_lobby")
+    handle_set_lobby_settings = _bound("game_commands", "handle_set_lobby_settings")
     handle_reset_game = _bound("game_commands", "handle_reset_game")
     handle_kick_player = _bound("game_commands", "handle_kick_player")
     handle_set_scoring = _bound("game_commands", "handle_set_scoring")

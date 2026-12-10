@@ -62,6 +62,7 @@ ROUTING = {
     ws_mod.MSG_KICK_PLAYER: "handle_kick_player",
     ws_mod.MSG_SET_SCORING: "handle_set_scoring",
     ws_mod.MSG_CONFIGURE_TTS: "handle_configure_tts",
+    "set_lobby_settings": "handle_set_lobby_settings",
 }
 
 ADMIN_REQUIRED = {
