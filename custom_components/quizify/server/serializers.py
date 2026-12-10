@@ -400,6 +400,20 @@ def resolve_correct_indices(
     return texts, correct_display, correct_original
 
 
+def _lobby_total_rounds(game_state: Any) -> int:
+    """Question count shown in the snapshot (#1409).
+
+    Outside the lobby it is the running game's ``total_rounds``. In the lobby a
+    bare start replays ``last_settings`` (#1329), so those win once the host
+    changed them (``set_lobby_settings``), like the packs and difficulty.
+    """
+    if game_state.phase == GamePhase.LOBBY and game_state.last_settings:
+        raw = game_state.last_settings.get("num_rounds")
+        if isinstance(raw, int) and not isinstance(raw, bool) and raw > 0:
+            return raw
+    return game_state.total_rounds
+
+
 def _lobby_packs(game_state: QuizifyGameState) -> list[str] | None:
     """Packs a bare lobby start will draw from (#1395); last_settings win (#1329).
 
@@ -443,7 +457,9 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
         "phase": game_state.phase.value,
         "game_id": game_state.game_id,
         "round": game_state.round,
-        "total_rounds": game_state.total_rounds,
+        # #1409: in the lobby, the count the next start will run (last_settings
+        # win), not the finished game's value.
+        "total_rounds": _lobby_total_rounds(game_state),
         "category": game_state.category,
         # #1365: in the lobby, the difficulty the next start will actually run
         # (a phone-lobby start replays last_settings), not a stale label.
