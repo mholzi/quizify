@@ -106,3 +106,18 @@ async def test_ignored_without_previous_game_or_outside_lobby(tmp_path) -> None:
     assert gs.phase != GamePhase.LOBBY
     await h.handle_set_lobby_settings(_ws(), {"category": "science-en"}, gs)
     assert gs.last_settings["category"] == "animals-nature"
+
+
+async def test_lobby_snapshot_shows_pushed_question_count_1409(tmp_path) -> None:  # noqa: ANN001
+    gs, h = _setup(tmp_path)
+    gs.start_game(num_rounds=5, language="en", difficulty="easy", category="science-en")
+    gs.reset_to_lobby()
+    assert serialize_state_snapshot(gs)["total_rounds"] == 5
+
+    await h.handle_set_lobby_settings(_ws(), {"num_rounds": 10}, gs)
+    assert serialize_state_snapshot(gs)["total_rounds"] == 10
+
+    await h.handle_start_game(_ws(), {}, gs)
+    assert gs.total_rounds == 10
+    assert serialize_state_snapshot(gs)["total_rounds"] == 10
+    h.cancel_round_tasks()
