@@ -61,6 +61,19 @@ _NO_CACHE_HEADERS = {
     "Expires": "0",
 }
 
+# The served HTML pages may be framed by their own origin only (#1419). The
+# admin page holds the admin token and the launcher pairs on load, so a foreign
+# page framing either could clickjack host actions. Home Assistant's sidebar
+# panel embeds /quizify/launcher in an iframe on the same origin, which 'self'
+# keeps working. HA's own middleware adds X-Frame-Options: SAMEORIGIN unless
+# ``http: use_x_frame_options: false`` is set; sending both headers here keeps
+# the pages covered on such an install too (and on the standalone dev server).
+_HTML_HEADERS = {
+    **_NO_CACHE_HEADERS,
+    "Content-Security-Policy": "frame-ancestors 'self'",
+    "X-Frame-Options": "SAMEORIGIN",
+}
+
 _WWW_DIR = Path(__file__).parent.parent / "www"
 _MANIFEST_PATH = Path(__file__).parent.parent / "manifest.json"
 
@@ -415,7 +428,7 @@ async def _serve_html(request: web.Request, filename: str) -> web.Response:
             _render_ui_language_chips(_resolve_default_lang(ctx.ha_language)),
         )
     return web.Response(
-        text=html_content, content_type="text/html", headers=_NO_CACHE_HEADERS
+        text=html_content, content_type="text/html", headers=_HTML_HEADERS
     )
 
 
