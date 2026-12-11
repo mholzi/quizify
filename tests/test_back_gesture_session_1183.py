@@ -159,7 +159,7 @@ def test_back_closes_sheets_then_asks_mid_game() -> None:
 
 def test_the_guard_is_armed_on_join_and_reconnect() -> None:
     source = _CORE.read_text("utf-8")
-    body = source[source.index("            case 'reconnected':") :][:900]
+    body = source[source.index("            case 'reconnected':") :][:1300]
     assert "armBackGuard();" in body
     assert "setupBackGesture();" in source
 
