@@ -613,7 +613,13 @@
     "join": "Unirse como jugador",
     "tv": "Abrir la pantalla de la tele",
     "hostTitle": "¿Eres el anfitrión?",
-    "hostHint": "Abre esta página en el dispositivo con el que empezaste. Para ser el anfitrión desde aquí, abre Quizify en este dispositivo desde la barra lateral de Home Assistant, con una cuenta de administrador de Home Assistant. Esta página pasará a ser la del anfitrión por sí sola."
+    "hostHint": "Abre esta página en el dispositivo con el que empezaste. Para ser el anfitrión desde aquí, abre Quizify en este dispositivo desde la barra lateral de Home Assistant, con una cuenta de administrador de Home Assistant. Esta página pasará a ser la del anfitrión por sí sola.",
+    "checking": "Comprobando tu inicio de sesión en Home Assistant…",
+    "retry": "Reintentar",
+    "reasonNotSignedIn": "No has iniciado sesión en Home Assistant en este dispositivo.",
+    "reasonNotAdmin": "Has iniciado sesión en Home Assistant, pero no como administrador.",
+    "reasonExpired": "Tu sesión ha caducado, vuelve a abrir Quizify desde la barra lateral.",
+    "reasonNoAnswer": "Home Assistant no ha respondido."
   },
   "page": {
     "titleAdmin": "Quizify — Anfitrión",

@@ -151,7 +151,10 @@ def _run(steps: str, token: str | None = "saved") -> dict:
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
         "token": json.dumps(token),
-        "code": NODE_PRELUDE + "\n\n".join(flags + [b for b in blocks if b]),
+        # enterNotHost hands the pairing to the standalone not-host panel (#1443).
+        "code": NODE_PRELUDE
+        + "window.QuizifyAdminNotHost = { enter: function () {} };\n"
+        + "\n\n".join(flags + [b for b in blocks if b]),
         "steps": steps.replace("$REFUSAL", json.dumps(REFUSAL)).replace(
             "$CONFIRM", json.dumps(CONFIRM)
         ),

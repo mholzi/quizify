@@ -613,7 +613,13 @@
     "join": "Jouer",
     "tv": "Ouvrir l’écran de la télé",
     "hostTitle": "Tu es l’animateur ?",
-    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, ouvre Quizify sur cet appareil depuis la barre latérale de Home Assistant, connecté avec un compte administrateur Home Assistant. Cette page devient alors l’animateur toute seule."
+    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, ouvre Quizify sur cet appareil depuis la barre latérale de Home Assistant, connecté avec un compte administrateur Home Assistant. Cette page devient alors l’animateur toute seule.",
+    "checking": "Vérification de ta connexion à Home Assistant…",
+    "retry": "Réessayer",
+    "reasonNotSignedIn": "Tu n’es pas connecté à Home Assistant sur cet appareil.",
+    "reasonNotAdmin": "Tu es connecté à Home Assistant, mais pas en tant qu’administrateur.",
+    "reasonExpired": "Ta session a expiré, rouvre Quizify depuis la barre latérale.",
+    "reasonNoAnswer": "Home Assistant n’a pas répondu."
   },
   "page": {
     "titleAdmin": "Quizify — Animateur",

@@ -184,25 +184,58 @@
     // Resolves to the admin token (also written to storage) or null. One
     // request at a time; a failed pairing is never retried in a loop here.
     var _pairing = null;
+    // #1443: why the last pairing came back empty, for the not-host page:
+    // 'not_signed_in' | 'not_admin' | 'expired' | 'no_answer' (null on success).
+    var _pairReason = null;
+
+    // Did this browser ever hold a Home Assistant sign-in? (Then a missing
+    // token means it ran out, not that there never was one.)
+    function _hasStoredHaSession() {
+        try {
+            var t = JSON.parse(localStorage.getItem('hassTokens') || 'null');
+            return !!(t && typeof t.access_token === 'string');
+        } catch (e) { return false; }
+    }
+
+    function _inParentFrame() {
+        try { return !!window.parent && window.parent !== window; } catch (e) { return true; }
+    }
 
     function pairAdmin() {
         if (_pairing) return _pairing;
+        _pairReason = null;
         _pairing = getHaAccessToken().then(function (haToken) {
-            if (!haToken) return null;
+            if (!haToken) {
+                // Inside the HA frame the connection never delivered a token
+                // (the wait is capped); in a tab of its own there is none.
+                _pairReason = _inParentFrame() ? 'no_answer'
+                    : (_hasStoredHaSession() ? 'expired' : 'not_signed_in');
+                return null;
+            }
             return fetch('/api/quizify/admin/pair', {
                 method: 'POST',
                 headers: { 'Authorization': 'Bearer ' + haToken },
                 credentials: 'same-origin',
                 cache: 'no-store',
             }).then(function (r) {
-                return r.ok ? r.json() : null;
+                if (r.ok) return r.json();
+                if (r.status !== 401) { _pairReason = 'no_answer'; return null; }
+                // The 401 body says whether the sign-in was valid (#1443).
+                return r.json().then(function (b) {
+                    _pairReason = (b && b.reason === 'not_admin') ? 'not_admin' : 'expired';
+                    return null;
+                }, function () { _pairReason = 'expired'; return null; });
             }).then(function (body) {
                 var tok = body && body.admin_session_token;
-                if (typeof tok !== 'string' || !tok) return null;
+                if (typeof tok !== 'string' || !tok) {
+                    if (!_pairReason) _pairReason = 'no_answer';
+                    return null;
+                }
                 writeAdminToken(tok);
                 return tok;
             });
         }).catch(function () {
+            _pairReason = 'no_answer';
             return null;
         }).then(function (tok) {
             _pairing = null;
@@ -293,6 +326,7 @@
         ADMIN_TOKEN_KEY: ADMIN_TOKEN_KEY,
         getHaAccessToken: getHaAccessToken,
         pairAdmin: pairAdmin,
+        lastPairReason: function () { return _pairReason; },
         watchAdminPairing: watchAdminPairing,
         createWakeLock: createWakeLock,
     };

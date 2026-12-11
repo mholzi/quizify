@@ -768,8 +768,8 @@
         // dialog opened in that moment must not stay on top of this page.
         if (typeof closeAdminJoinModal === 'function') closeAdminJoinModal();
         showView('notHost');
-        var u = window.QuizifyUtils;
-        if (u && u.watchAdminPairing) u.watchAdminPairing(function (tok) {
+        // #1443: pairing, "checking" and the reason line: admin/not-host.js.
+        window.QuizifyAdminNotHost.enter(function (tok) {
             if (!_notHost || !ws || ws.readyState !== WebSocket.OPEN) return;
             send('admin_auth', { token: tok }); send('admin_connect', {});
         });

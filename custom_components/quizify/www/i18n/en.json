@@ -613,7 +613,13 @@
     "join": "Join as a player",
     "tv": "Open the TV screen",
     "hostTitle": "Are you the host?",
-    "hostHint": "Open this page on the device you started on. To host from here instead, open Quizify from the Home Assistant sidebar on this device, signed in as a Home Assistant administrator. This page then takes over as host on its own."
+    "hostHint": "Open this page on the device you started on. To host from here instead, open Quizify from the Home Assistant sidebar on this device, signed in as a Home Assistant administrator. This page then takes over as host on its own.",
+    "checking": "Checking your Home Assistant sign-in…",
+    "retry": "Try again",
+    "reasonNotSignedIn": "Not signed in to Home Assistant on this device.",
+    "reasonNotAdmin": "You're signed in to Home Assistant, but not as an administrator.",
+    "reasonExpired": "Your sign-in has expired, open it from the sidebar again.",
+    "reasonNoAnswer": "Home Assistant didn't answer."
   },
   "page": {
     "titleAdmin": "Quizify — Host",
