@@ -378,6 +378,9 @@ async def handle_reconnect(
             "player_id": name,
             "session_token": new_token,
             "powerup": powerup.value if powerup else None,
+            # #1445: the crown as the server holds it now; the client treats this
+            # as the truth rather than the ?admin=true URL flag.
+            "is_admin": player.is_admin,
             # Same per-player standing as the join frame (#371) — a player who
             # reloads their phone in the lobby must not lose the line.
             "all_time": handler.all_time_standing(name),

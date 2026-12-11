@@ -96,12 +96,14 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
         "player_id",
         "session_token",
         "powerup",
+        "is_admin",
         "all_time",
         "welcome_back_score",
         note=(
-            "The resume twin of ``joined`` — and deliberately NOT the same "
-            "shape: colour and admin flag are already on the client that is "
-            "reconnecting, so they are not resent."
+            "The resume twin of ``joined`` — not the same shape: the colour is "
+            "already on the client that is reconnecting, so it is not resent. "
+            "``is_admin`` is (#1445): the client trusts it over the "
+            "``?admin=true`` URL flag, which only asks for the crown."
         ),
     ),
     "reconnect_failed": _spec(
