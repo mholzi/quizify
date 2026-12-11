@@ -24,9 +24,10 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
+
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
