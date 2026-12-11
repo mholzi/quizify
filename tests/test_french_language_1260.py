@@ -99,11 +99,18 @@ def test_fr_uses_french_typography() -> None:
         assert " ?" not in text and " !" not in text and " :" not in text, key
 
 
-def test_fr_voice_is_tu_for_one_vous_for_the_group() -> None:
+def test_fr_voice_is_tu_everywhere() -> None:
     fr = _bundle("fr")
     assert fr["join.enterName"].startswith("Saisis")        # tu
-    assert fr["lobby.scanToJoin"].startswith("Scannez")      # vous (TV)
-    assert fr["lightning.splashTitle"] == "Préparez-vous !"
+    assert fr["lobby.scanToJoin"].startswith("Scanne")       # tu, TV too (#1447)
+    assert fr["lightning.splashTitle"] == "Prépare-toi\u00a0!"
+    # One register: no vous-form left in any French string.
+    vous = {
+        k: v
+        for k, v in fr.items()
+        if re.search(r"\b(vous|votre|vos)\b|-vous\b|\b[A-Za-zéèê]+ez\b", v)
+    }
+    assert not vous, vous
 
 
 def test_glossary_has_french_terms_and_rules() -> None:
