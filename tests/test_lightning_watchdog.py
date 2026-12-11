@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import logging
 import sys
+import time
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import AsyncMock, MagicMock
@@ -23,7 +24,15 @@ def _state(seconds: float = 0.2, questions: int = 5):
     lr = MagicMock()
     lr.index = 1
     lr.seconds_per_question = seconds
-    lr.time_remaining.return_value = seconds
+    # A real monotonic window per question, as LightningRound has (#1424).
+    clock = {"start": time.monotonic()}
+
+    def _remaining() -> float:
+        return max(0.0, seconds - (time.monotonic() - clock["start"]))
+
+    lr.time_remaining.side_effect = _remaining
+    lr.is_expired.side_effect = lambda: _remaining() <= 0.0
+    lr.restart_clock.side_effect = lambda: clock.update(start=time.monotonic())
     lr.all_connected_answered.return_value = False
     lr.advance.return_value = True
     gs = MagicMock()
@@ -116,3 +125,21 @@ async def test_watchdog_quiet_when_questions_flow(caplog) -> None:
     assert out.send_lightning_recap.await_count == 1
     assert gs.finish_lightning_round.call_count == 1
     assert not any("stalled" in r.getMessage() for r in _warnings(caplog))
+
+
+async def test_question_window_follows_the_clock_not_poll_steps() -> None:
+    """#1424: slow tick sends must not stretch the window past the countdown."""
+    gs, out = _state(seconds=0.2), _out()
+    gs.lightning.advance.return_value = False
+
+    async def _slow_tick(*_a, **_k):
+        await asyncio.sleep(0.15)
+
+    out.send_lightning_tick = _slow_tick
+    d = _driver(out)
+    started = time.monotonic()
+    assert await d._wait_out_question(gs, gs.lightning) is True
+    elapsed = time.monotonic() - started
+    # Step-counting: 0.2 s of 0.02 s polls would add 0.15 s per awaited tick
+    # on top (>= 0.35 s). On the clock it ends right at the window.
+    assert elapsed < 0.33
