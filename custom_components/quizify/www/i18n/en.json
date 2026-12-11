@@ -353,6 +353,8 @@
       "timerCustom": "Custom",
       "timerCustomLabel": "Seconds per question (5 to 300)",
       "timerCustomHint": "seconds (5-300)",
+      "roundsCustomLabel": "Number of questions (1 to 50)",
+      "roundsCustomHint": "questions (1-50)",
       "q5": "Which language?",
       "q6": "Lightning round?",
       "lightningHint": "Surprise fast round mid-game",

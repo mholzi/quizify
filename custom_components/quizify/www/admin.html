@@ -323,6 +323,15 @@
                             <button type="button" class="chip active" data-value="10">10</button>
                             <button type="button" class="chip" data-value="15">15</button>
                             <button type="button" class="chip" data-value="20">20</button>
+                            <!-- #1434: any whole number from 1 to 50, the range the
+                                 server accepts. Same pattern as the timer Custom chip. -->
+                            <button type="button" class="chip" data-value="custom" data-i18n="setup.eigene.timerCustom">Custom</button>
+                        </div>
+                        <div class="timer-custom-row" id="rounds-custom-row" hidden>
+                            <input type="number" id="rounds-custom-input" class="name-input timer-custom-input"
+                                   inputmode="numeric" min="1" max="50" step="1"
+                                   data-i18n-aria-label="setup.eigene.roundsCustomLabel" aria-label="Number of questions (1 to 50)">
+                            <span class="timer-custom-unit" data-i18n="setup.eigene.roundsCustomHint">questions (1-50)</span>
                         </div>
                     </div>
 

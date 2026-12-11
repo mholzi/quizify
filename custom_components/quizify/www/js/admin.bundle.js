@@ -1039,8 +1039,7 @@
 
     function _applyPreset(rounds, difficulty, timer, lightning, hotSeat, powerups, wager, autoAdvance) {
         if (rounds != null) {
-            selectedRounds = rounds;
-            _activateChip(els.roundsChips, String(rounds));
+            _setRounds(rounds);
         }
         if (difficulty != null) {
             selectedDifficulty = difficulty;
@@ -1099,6 +1098,34 @@
         var bad = input.value !== '' && !(n >= TIMER_MIN && n <= TIMER_MAX);
         input.classList.toggle('invalid', bad);
         input.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    }
+
+    var ROUNDS_MIN = 1;
+    var ROUNDS_MAX = 50;
+    function _clampRounds(raw, fallback) {
+        var n = parseInt(raw, 10);
+        if (isNaN(n)) n = fallback;
+        return Math.min(ROUNDS_MAX, Math.max(ROUNDS_MIN, n));
+    }
+
+    function _flagRoundsRange(input) {
+        var n = parseInt(input.value, 10);
+        var bad = input.value !== '' && !(n >= ROUNDS_MIN && n <= ROUNDS_MAX);
+        input.classList.toggle('invalid', bad);
+        input.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    }
+
+    function _setRounds(v, forceCustom) {
+        selectedRounds = _clampRounds(v, selectedRounds);
+        var chip = els.roundsChips
+            ? els.roundsChips.querySelector('.chip[data-value="' + selectedRounds + '"]') : null;
+        var custom = !!forceCustom || !chip;
+        _activateChip(els.roundsChips, custom ? 'custom' : String(selectedRounds));
+        var row = document.getElementById('rounds-custom-row');
+        var input = document.getElementById('rounds-custom-input');
+        if (row) row.hidden = !custom;
+        if (input && custom) input.value = String(selectedRounds);
+        updateSettingsSummary();
     }
 
     function _setTimer(v, forceCustom) {
@@ -1197,9 +1224,28 @@
             updateSettingsSummary();
         });
         setupChips(els.roundsChips, function (v) {
-            selectedRounds = parseInt(v, 10);
-            updateSettingsSummary();
+            if (v === 'custom') {
+                var roundsInput = document.getElementById('rounds-custom-input');
+                _setRounds(_clampRounds(roundsInput && roundsInput.value, selectedRounds), true);
+                if (roundsInput) roundsInput.focus();
+            } else {
+                _setRounds(parseInt(v, 10));
+            }
         });
+        if (roundsCustomInput) {
+            on(roundsCustomInput, 'input', function () {
+                var n = parseInt(roundsCustomInput.value, 10);
+                _flagRoundsRange(roundsCustomInput);
+                if (n >= ROUNDS_MIN && n <= ROUNDS_MAX) {
+                    selectedRounds = n;
+                    updateSettingsSummary();
+                }
+            });
+            on(roundsCustomInput, 'change', function () {
+                _setRounds(_clampRounds(roundsCustomInput.value, selectedRounds), true);
+                _flagRoundsRange(roundsCustomInput);
+            });
+        }
         setupChips(els.timerChips, function (v) {
             if (v === 'custom') {
                 var customInput = document.getElementById('timer-custom-input');
@@ -1268,6 +1314,7 @@
     }
 
     var timerCustomInput = document.getElementById('timer-custom-input');
+    var roundsCustomInput = document.getElementById('rounds-custom-input');
     var lightningToggle = document.getElementById('lightning-enabled-toggle');
     var hotSeatToggle = document.getElementById('hot-seat-enabled-toggle');
     var powerupsToggle = document.getElementById('powerups-enabled-toggle');
