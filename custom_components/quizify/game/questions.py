@@ -6,6 +6,7 @@ import json
 import logging
 import math
 import random
+import re
 import shutil
 import time
 from dataclasses import dataclass, field
@@ -261,6 +262,17 @@ def _sanitize_reveal_style(
         )
         return REVEAL_STYLE_NONE
     return style
+
+
+def _normalize_icon_key(raw: object) -> str:
+    """A pack's optional ``icon`` key (#1435), or "" when absent or malformed.
+
+    The key is only ever looked up in the icon tables (client and server) and
+    echoed into an HTML attribute, so it is limited to a short lowercase word.
+    """
+    if isinstance(raw, str) and re.fullmatch(r"[a-z]{1,20}", raw):
+        return raw
+    return ""
 
 
 def _normalize_season(raw: object) -> dict | None:
@@ -592,6 +604,13 @@ class QuestionBank:
             # the old per-request re-read always missed them → 🎲 default icon).
             "theme": raw.get("theme", "") if isinstance(raw.get("theme"), str) else "",
         }
+        # Optional per-pack icon key (#1435), e.g. "christmas" or "gamepad".
+        # Packs filed under one shared theme (``trivia``) still get their own
+        # glyph; the client falls back to the theme's icon when it is absent
+        # or unknown.
+        icon_key = _normalize_icon_key(raw.get("icon"))
+        if icon_key:
+            meta["icon"] = icon_key
         # Optional recurring seasonal window (#276). Parsed + validated here so
         # a malformed window is dropped at load time; the normalised MM-DD form
         # is stored on the pack metadata (date-agnostic) and the date check
@@ -939,6 +958,9 @@ class QuestionBank:
                     else ""
                 ),
             }
+            community_icon = _normalize_icon_key(raw.get("icon"))
+            if community_icon:
+                community_meta["icon"] = community_icon
             community_season = _normalize_season(raw.get("season"))
             if community_season is not None:
                 community_meta["season"] = community_season

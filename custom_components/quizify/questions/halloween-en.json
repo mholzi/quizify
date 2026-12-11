@@ -1,8 +1,9 @@
 {
   "name": "Halloween",
   "language": "en",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "trivia",
+  "icon": "pumpkin",
   "season": {
     "start": "10-01",
     "end": "10-31",

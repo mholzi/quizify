@@ -134,6 +134,7 @@ var selectedCategories = [];
 var _CATEGORY_TINT = {{}};
 var _FEATURED_PACK_THEME = 'worldcup';
 function _categoryIconSvg() {{ return ''; }}
+function _packIconKey(chip) {{ return chip.dataset.theme || 'mixed'; }}
 function updateCategorySummary() {{}}
 function _carryI18nKey() {{}}
 {funcs}

@@ -1,8 +1,9 @@
 {
   "name": "Estimación",
   "language": "es",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "trivia",
+  "icon": "estimate",
   "questions": [
     {
       "id": "est-es-001",

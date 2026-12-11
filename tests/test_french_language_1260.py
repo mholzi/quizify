@@ -59,7 +59,7 @@ def _placeholders(text: str) -> set[str]:
 def test_fr_bundle_has_exactly_the_english_keys() -> None:
     en, fr = _bundle("en"), _bundle("fr")
     assert set(fr) == set(en)
-    assert len(fr) == 700
+    assert len(fr) == 701
 
 
 def test_fr_bundle_has_no_empty_or_untranslated_copies() -> None:

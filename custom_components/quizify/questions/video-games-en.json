@@ -1,8 +1,9 @@
 {
   "name": "Video Games",
   "language": "en",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "trivia",
+  "icon": "gamepad",
   "questions": [
     {
       "id": "videogames_en_001",

@@ -315,6 +315,12 @@
         return window.QuizifyIcons.icon(theme);
     }
 
+    function _packIconKey(chip) {
+        var key = chip && chip.dataset.iconKey;
+        if (key && window.QuizifyIcons.has(key)) return key;
+        return (chip && chip.dataset.theme) || 'mixed';
+    }
+
     function _gridPackChipsForLang() {
         if (!els.categoryChips) return [];
         var out = [];
@@ -348,7 +354,7 @@
             var name = nameEl ? nameEl.textContent : value;
             var countEl = cat.querySelector('.pack-card-count');
             var count = countEl ? countEl.textContent : '';
-            var theme = cat.dataset.theme || 'mixed';
+            var theme = _packIconKey(cat);
 
             var tile = document.createElement('button');
             tile.type = 'button';
@@ -447,7 +453,7 @@
             if (sep && sep.nodeType === 3) sep.nodeValue = label ? ' \u00b7 ' : '';
         }
         if (badge && window.QuizifyIcons) {
-            badge.innerHTML = window.QuizifyIcons.icon(chip.dataset.theme || 'mixed');
+            badge.innerHTML = window.QuizifyIcons.icon(_packIconKey(chip));
         }
     }
 
@@ -492,6 +498,7 @@
                     var chip = els.categoryChips.querySelector(
                         '.chip[data-value="' + slug + '"]');
                     _applySeasonalBadge(chip, meta.season_label);
+                    if (chip) chip.dataset.inSeason = '1';
                 });
                 _seasonLabels = labels;
                 buildHeroPackChips();
@@ -583,6 +590,7 @@
                 t.setAttribute('aria-pressed', isActive ? 'true' : 'false');
             });
         }
+        els.categoryChips.dataset.themeFilter = theme;
         els.categoryChips.querySelectorAll('.chip[data-theme]').forEach(function (chip) {
             var matches = (theme === 'all') || (chip.dataset.theme === theme);
             chip.classList.toggle('hidden-by-theme', !matches);
@@ -612,7 +620,7 @@
         if (els.categoryChips) {
             els.categoryChips.querySelectorAll('.pack-card-icon').forEach(function (slot) {
                 var chip = slot.closest('.chip');
-                var theme = (chip && chip.dataset.theme) || 'mixed';
+                var theme = _packIconKey(chip);
                 slot.classList.add('qz-icon', 'qz-icon--' + Icons.tint(theme));
                 slot.innerHTML = Icons.icon(theme);
             });

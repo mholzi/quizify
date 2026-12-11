@@ -1034,6 +1034,13 @@ a[href]:not(.btn):active {
     display: none;
 }
 
+#category-chips[data-theme-filter="trivia"] .chip[data-value="mixed"] {
+    order: -2;
+}
+#category-chips[data-theme-filter="trivia"] .chip[data-in-season] {
+    order: -1;
+}
+
 #category-chips.chip-group--cards {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);

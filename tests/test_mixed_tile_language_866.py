@@ -169,6 +169,7 @@ var selectedCategories = [];
 var _CATEGORY_TINT = {{}};
 var _FEATURED_PACK_THEME = 'worldcup';
 function _categoryIconSvg() {{ return ''; }}
+function _packIconKey(chip) {{ return chip.dataset.theme || 'mixed'; }}
 function syncHeroFeatureCardState() {{}}
 function _isHeroPack(c) {{ return c.dataset.theme === _FEATURED_PACK_THEME; }}
 function _heroSeasonLabel() {{ return ''; }}
