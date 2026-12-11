@@ -46,6 +46,7 @@ from custom_components.quizify.const import DOMAIN  # noqa: E402
 from custom_components.quizify.server import WS_PATH  # noqa: E402
 from custom_components.quizify.server.ha_auth import (  # noqa: E402
     bearer_token,
+    ha_refusal_reason,
     ha_user_for_token,
 )
 
@@ -221,6 +222,36 @@ async def test_non_admin_user_is_refused(
     resp = await _pair(room, hass_read_only_access_token)
     assert resp.status == 401
     assert _conn(hass)._admin_session_token is None
+
+
+async def test_a_refusal_says_why_so_the_page_can_tell_the_host(
+    hass: HomeAssistant, room, hass_read_only_access_token: str
+) -> None:
+    """#1443: not an administrator, expired/unknown and missing differ."""
+    resp = await _pair(room, hass_read_only_access_token)
+    assert resp.status == 401
+    assert (await resp.json())["reason"] == "not_admin"
+    for ha_token, reason in ((None, "no_token"), ("not-a-jwt", "invalid_token")):
+        resp = await _pair(room, ha_token)
+        assert resp.status == 401
+        assert (await resp.json())["reason"] == reason
+
+
+def test_ha_refusal_reason_names_each_refusal() -> None:
+    def hass_for(**user: object) -> SimpleNamespace:
+        refresh = SimpleNamespace(user=SimpleNamespace(**user))
+        return SimpleNamespace(
+            auth=SimpleNamespace(async_validate_access_token=lambda _t: refresh)
+        )
+
+    ok = {"is_active": True, "system_generated": False, "is_admin": True}
+    assert ha_refusal_reason(hass_for(**ok), "t") is None
+    assert ha_refusal_reason(hass_for(**{**ok, "is_admin": False}), "t") == "not_admin"
+    assert ha_refusal_reason(hass_for(**{**ok, "is_active": False}), "t") == "inactive"
+    assert ha_refusal_reason(hass_for(**ok), None) == "no_token"
+    assert ha_refusal_reason(None, "t") == "no_token"
+    gone = SimpleNamespace(auth=SimpleNamespace(async_validate_access_token=lambda _t: None))
+    assert ha_refusal_reason(gone, "t") == "invalid_token"
 
 
 async def test_cross_origin_pairing_is_refused(

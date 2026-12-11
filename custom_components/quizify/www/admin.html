@@ -289,6 +289,9 @@
                             <button type="button" class="theme-tab active" data-theme="all" aria-pressed="true"><span class="theme-tab-label" data-i18n="admin.themeAll">All</span></button>
                             <button type="button" class="theme-tab" aria-pressed="false" data-theme="geography"><span class="qz-icon qz-icon--coral"></span><span class="theme-tab-label" data-i18n="theme.geography">Geo</span></button>
                             <button type="button" class="theme-tab" aria-pressed="false" data-theme="nature"><span class="qz-icon qz-icon--sage"></span><span class="theme-tab-label" data-i18n="theme.nature">Nature</span></button>
+                            <!-- #1435: the packs filed under theme "trivia" (holidays, kids, art,
+                                 games, picture rounds, estimation): in-season packs first. -->
+                            <button type="button" class="theme-tab" aria-pressed="false" data-theme="trivia"><span class="qz-icon qz-icon--sage"></span><span class="theme-tab-label" data-i18n="theme.holidays">Holidays &amp; more</span></button>
                             <button type="button" class="theme-tab" aria-pressed="false" data-theme="popculture"><span class="qz-icon qz-icon--sky"></span><span class="theme-tab-label" data-i18n="theme.popculture">Pop</span></button>
                             <button type="button" class="theme-tab" aria-pressed="false" data-theme="sport"><span class="qz-icon qz-icon--sun"></span><span class="theme-tab-label" data-i18n="theme.sport">Sport</span></button>
                             <button type="button" class="theme-tab" aria-pressed="false" data-theme="music"><span class="qz-icon qz-icon--coral"></span><span class="theme-tab-label" data-i18n="theme.music">Music</span></button>
@@ -323,6 +326,15 @@
                             <button type="button" class="chip active" data-value="10">10</button>
                             <button type="button" class="chip" data-value="15">15</button>
                             <button type="button" class="chip" data-value="20">20</button>
+                            <!-- #1434: any whole number from 1 to 50, the range the
+                                 server accepts. Same pattern as the timer Custom chip. -->
+                            <button type="button" class="chip" data-value="custom" data-i18n="setup.eigene.timerCustom">Custom</button>
+                        </div>
+                        <div class="timer-custom-row" id="rounds-custom-row" hidden>
+                            <input type="number" id="rounds-custom-input" class="name-input timer-custom-input"
+                                   inputmode="numeric" min="1" max="50" step="1"
+                                   data-i18n-aria-label="setup.eigene.roundsCustomLabel" aria-label="Number of questions (1 to 50)">
+                            <span class="timer-custom-unit" data-i18n="setup.eigene.roundsCustomHint">questions (1-50)</span>
                         </div>
                     </div>
 
@@ -807,7 +819,13 @@
              plain links to the two pages anyone on the network may open
              anyway. tests/test_not_host_page_1053.py holds it to that. -->
         <div id="not-host-screen" class="view">
-            <div class="setup-hero not-host">
+            <!-- #1443: while the first Home Assistant pairing is in flight the
+                 page does not give a verdict yet. -->
+            <p id="not-host-checking" class="not-host-checking" role="status" hidden>
+                <span class="not-host-spin" aria-hidden="true"></span>
+                <span data-i18n="notHost.checking">Checking your Home Assistant sign-in…</span>
+            </p>
+            <div id="not-host-hero" class="setup-hero not-host">
                 <span class="qz-icon qz-icon--sun not-host-icon" data-ui-icon="lock" aria-hidden="true"></span>
                 <h2 class="setup-hero-headline" data-i18n-lines="notHost.title"><span>This device</span><br><span class="accent">isn't the host.</span></h2>
                 <p class="not-host-lead" data-i18n="notHost.body">The game is run from another device. You can still play along.</p>
@@ -818,6 +836,15 @@
                 <div class="card not-host-card">
                     <h3 class="not-host-card-title" data-i18n="notHost.hostTitle">Are you the host?</h3>
                     <p class="not-host-card-body" data-i18n="notHost.hostHint">Open this page on the device you started on. To host from here instead, open Quizify from the Home Assistant sidebar on this device, signed in as a Home Assistant administrator. This page then takes over as host on its own.</p>
+                    <!-- #1443: one line saying why pairing came back empty, shown by
+                         the page once a pairing attempt has failed. -->
+                    <p id="not-host-reason" class="not-host-reason" role="status" hidden>
+                        <span data-reason="not_signed_in" data-i18n="notHost.reasonNotSignedIn" hidden>Not signed in to Home Assistant on this device.</span>
+                        <span data-reason="not_admin" data-i18n="notHost.reasonNotAdmin" hidden>You're signed in to Home Assistant, but not as an administrator.</span>
+                        <span data-reason="expired" data-i18n="notHost.reasonExpired" hidden>Your sign-in has expired, open it from the sidebar again.</span>
+                        <span data-reason="no_answer" data-i18n="notHost.reasonNoAnswer" hidden>Home Assistant didn't answer.</span>
+                        <a id="not-host-retry" href="#" data-i18n="notHost.retry">Try again</a>
+                    </p>
                 </div>
             </div>
         </div>

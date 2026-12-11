@@ -123,7 +123,7 @@ def test_gzip_siblings_are_in_sync() -> None:
             "which is only a lost 4x, but the drift guard is the point. "
             "Run: python3 scripts/build_gzip.py"
         )
-        if sibling.read_bytes() != ag.gzip_bytes(source.read_bytes()):
+        if sibling.read_bytes() != ag.gzip_bytes(ag.sibling_payload(source)):
             stale.append(rel)
 
     assert not stale, (

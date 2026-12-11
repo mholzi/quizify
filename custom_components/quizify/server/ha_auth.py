@@ -26,6 +26,40 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
 _LOGGER = logging.getLogger(__name__)
 
 
+def _resolve_user(hass: Any, token: object) -> tuple[Any | None, str | None]:
+    """Return ``(user, None)`` when *token* may host, else ``(None, reason)``.
+
+    The reasons (#1443) are what the not-host page tells the visitor:
+    ``no_token`` (nothing presented), ``invalid_token`` (unknown, expired or
+    revoked, or no Home Assistant to ask), ``not_admin`` (a valid sign-in of an
+    active person who is not an administrator) and ``inactive`` (disabled or
+    system-generated user).
+    """
+    if hass is None or not isinstance(token, str) or not token:
+        return None, "no_token"
+    try:
+        refresh_token = hass.auth.async_validate_access_token(token)
+    except Exception:  # noqa: BLE001 - any decode/validation error means "no"
+        return None, "invalid_token"
+    if refresh_token is None:
+        return None, "invalid_token"
+    user = getattr(refresh_token, "user", None)
+    if user is None:
+        return None, "invalid_token"
+    if not getattr(user, "is_active", False):
+        return None, "inactive"
+    if getattr(user, "system_generated", False):
+        return None, "inactive"
+    if not getattr(user, "is_admin", False):
+        _LOGGER.warning(
+            "Quizify host pairing refused for Home Assistant user %s: "
+            "not an administrator",
+            getattr(user, "name", None),
+        )
+        return None, "not_admin"
+    return user, None
+
+
 def ha_user_for_token(hass: Any, token: object) -> Any | None:
     """Return the HA user behind *token* when that user may host, else None.
 
@@ -36,29 +70,12 @@ def ha_user_for_token(hass: Any, token: object) -> Any | None:
     to ask, so nothing validates there. Never raises: *token* comes straight
     from the client.
     """
-    if hass is None or not isinstance(token, str) or not token:
-        return None
-    try:
-        refresh_token = hass.auth.async_validate_access_token(token)
-    except Exception:  # noqa: BLE001 - any decode/validation error means "no"
-        return None
-    if refresh_token is None:
-        return None
-    user = getattr(refresh_token, "user", None)
-    if user is None:
-        return None
-    if not getattr(user, "is_active", False):
-        return None
-    if getattr(user, "system_generated", False):
-        return None
-    if not getattr(user, "is_admin", False):
-        _LOGGER.warning(
-            "Quizify host pairing refused for Home Assistant user %s: "
-            "not an administrator",
-            getattr(user, "name", None),
-        )
-        return None
-    return user
+    return _resolve_user(hass, token)[0]
+
+
+def ha_refusal_reason(hass: Any, token: object) -> str | None:
+    """Why *token* may not host (``None`` when it may), for the pairing 401."""
+    return _resolve_user(hass, token)[1]
 
 
 def bearer_token(request: web.Request) -> str | None:

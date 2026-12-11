@@ -767,20 +767,24 @@
                     <div class="end-share-status" id="end-share-status" role="status" aria-live="polite"></div>
                 </div>
 
-                <!-- CTA stack — Nochmal spielen (play again) + Beenden (new game).
-                     Admin-only; players see the waiting message instead. -->
+                <!-- CTA stack — Next game (#1442, back_to_lobby: everyone stays in),
+                     Play again (same settings), and New game as a text link (full
+                     reset, kicks every guest). Admin-only; players see the waiting
+                     message instead. -->
                 <div id="end-admin-controls" class="end-admin-controls hidden">
-                    <button id="play-again-same-btn" class="resbtn resbtn--primary btn-primary" type="button" data-i18n="admin.playAgainSame">
+                    <button id="next-game-btn" class="resbtn resbtn--primary resbtn--stacked btn-primary" type="button">
+                        <span data-i18n="admin.nextGame">Next game</span>
+                        <small class="resbtn-sub" data-i18n="admin.nextGameSub">Everyone stays in</small>
+                    </button>
+                    <button id="play-again-same-btn" class="resbtn resbtn--secondary btn-secondary" type="button" data-i18n="admin.playAgainSame">
                         Play again
                     </button>
                     <!-- The manual "⚡ Lightning" finale entry was retired in
                          #285 — the Lightning Round is now an automatic mid-game
                          event. -->
-                    <div class="resbtn-row">
-                        <button id="new-game-btn" class="resbtn resbtn--secondary btn-secondary" type="button" data-i18n="admin.newGameShort">
-                            New game
-                        </button>
-                    </div>
+                    <button id="new-game-btn" class="resbtn resbtn--link" type="button" data-i18n="admin.newGameShort">
+                        New game
+                    </button>
                 </div>
 
                 <!-- Player message -->

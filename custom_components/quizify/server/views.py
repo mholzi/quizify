@@ -26,7 +26,7 @@ from ..const import SUPPORTED_LANGUAGES
 from ..game.seasons import is_in_season, parse_season, pick_active_season
 from .context import require_ctx
 from .flag_store import FlagStore
-from .ha_auth import bearer_token, ha_user_for_token
+from .ha_auth import bearer_token, ha_refusal_reason, ha_user_for_token
 from .origin import check_unauthenticated_post, reject_cross_origin
 from .pack_news import PackNewsStore
 from .pack_submission import (
@@ -230,20 +230,30 @@ async def admin_pair_view(request: web.Request) -> web.Response:
     reads it, so the host opening Quizify from the sidebar is paired without
     an extra step.
 
-    401 without a valid HA token, 503 while the admin token store is
-    unreadable (#873). The HA token travels in a header, never in the URL.
+    401 without a valid HA token (the body carries a ``reason``, #1443), 503
+    while the admin token store is unreadable (#873). The HA token travels in
+    a header, never in the URL.
     """
     ctx = _get_ctx(request)
     if reject_cross_origin(request, ctx.runtime, "admin pairing"):
         return web.json_response({"error": "forbidden_origin"}, status=403)
     hass = getattr(ctx.runtime, "hass", None)
-    user = ha_user_for_token(hass, bearer_token(request))
+    ha_token = bearer_token(request)
+    user = ha_user_for_token(hass, ha_token)
     if user is None:
         _LOGGER.warning(
             "Admin pairing refused: no valid Home Assistant sign-in (ip=%s)",
             request.remote,
         )
-        return _unauthorized()
+        # #1443: say why, so the not-host page can tell a non-administrator
+        # from an expired sign-in. A reason is not a secret.
+        return web.json_response(
+            {
+                "error": "unauthorized",
+                "reason": ha_refusal_reason(hass, ha_token) or "invalid_token",
+            },
+            status=401,
+        )
     conn = getattr(getattr(ctx, "ws_handler", None), "conn", None)
     if conn is None:  # pragma: no cover — ws_handler is always wired in prod
         return web.json_response({"error": "unavailable"}, status=503)
@@ -546,6 +556,32 @@ _THEME_ICONS = {
     "trivia": "🖼️",
 }
 
+# Per-pack icon keys (#1435): packs that share one theme (``trivia``) name
+# their own glyph in the pack JSON (``"icon": "christmas"``). The emoji is the
+# server-rendered stand-in the client swaps for the SVG of the same key
+# (www/js/icons.js); an unknown key falls back to the theme's icon.
+_PACK_ICONS = {
+    "christmas": "🎄",
+    "fireworks": "🎆",
+    "pumpkin": "🎃",
+    "kid": "🧒",
+    "palette": "🎨",
+    "gamepad": "🎮",
+    "picture": "🖼️",
+    "estimate": "📏",
+}
+
+
+def _pack_icon(meta: dict) -> tuple[str, str]:
+    """``(icon key, emoji)`` for a pack: its own icon, else its theme's."""
+    key = meta.get("icon", "") or ""
+    if isinstance(key, str) and key in _PACK_ICONS:
+        return key, _PACK_ICONS[key]
+    theme = meta.get("theme", "") or ""
+    if not isinstance(theme, str):
+        theme = ""
+    return "", _THEME_ICONS.get(theme, "🎲")
+
 # ---------------------------------------------------------------------------
 # Data-driven admin chips (#335). The language selector and the category/pack
 # grid in admin.html are no longer hand-maintained HTML — they are rendered
@@ -752,7 +788,7 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
         theme = meta.get("theme", "") or ""
         if not isinstance(theme, str):
             theme = ""
-        icon = _THEME_ICONS.get(theme, "🎲")
+        icon_key, icon = _pack_icon(meta)
         count = meta.get("question_count", 0)
         unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
         name_esc = _html.escape(name)
@@ -762,6 +798,9 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
             f'data-theme="{_html.escape(theme, quote=True)}" '
             f'data-icon="{icon}" data-count="{int(count)}"'
         )
+        if icon_key:
+            attrs += f' data-icon-key="{icon_key}"'
+
         # #890: how many of the pack's questions have an answer grid. Lightning,
         # the Hot Seat and the final wager all skip estimate questions, so a
         # selection whose cards add up to zero here cannot feed any of them and
@@ -939,8 +978,7 @@ def _build_featured_response(
 
     # Theme is captured into pack metadata at load time (#309), so community
     # packs resolve their real icon without re-reading the pack JSON.
-    theme = meta.get("theme", "") or ""
-    icon = _THEME_ICONS.get(theme, "🎲")
+    _icon_key, icon = _pack_icon(meta)
 
     unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
     sub = _FEATURED_SUB_TEXT.get(lang, _FEATURED_SUB_TEXT["en"])[logic_used]

@@ -353,6 +353,8 @@
       "timerCustom": "Autre",
       "timerCustomLabel": "Secondes par question (5 à 300)",
       "timerCustomHint": "secondes (5-300)",
+      "roundsCustomLabel": "Nombre de questions (1 à 50)",
+      "roundsCustomHint": "questions (1-50)",
       "q5": "Quelle langue ?",
       "q6": "Manche éclair ?",
       "lightningHint": "Manche rapide surprise en cours de partie",
@@ -500,7 +502,9 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Ouvrir Quizify",
-    "clickToLaunch": "Lance le quiz en plein écran — sans distraction."
+    "clickToLaunch": "Lance le quiz en plein écran — sans distraction.",
+    "opening": "Ouverture…",
+    "pairingFailed": "Impossible de confirmer que tu es l’animateur. L’ouverture peut te demander de te connecter."
   },
   "dashboard": {
     "leaderboard": "Classement",
@@ -609,7 +613,13 @@
     "join": "Jouer",
     "tv": "Ouvrir l’écran de la télé",
     "hostTitle": "Tu es l’animateur ?",
-    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, ouvre Quizify sur cet appareil depuis la barre latérale de Home Assistant, connecté avec un compte administrateur Home Assistant. Cette page devient alors l’animateur toute seule."
+    "hostHint": "Ouvre cette page sur l’appareil depuis lequel tu as lancé la partie. Pour animer d’ici à la place, ouvre Quizify sur cet appareil depuis la barre latérale de Home Assistant, connecté avec un compte administrateur Home Assistant. Cette page devient alors l’animateur toute seule.",
+    "checking": "Vérification de ta connexion à Home Assistant…",
+    "retry": "Réessayer",
+    "reasonNotSignedIn": "Tu n’es pas connecté à Home Assistant sur cet appareil.",
+    "reasonNotAdmin": "Tu es connecté à Home Assistant, mais pas en tant qu’administrateur.",
+    "reasonExpired": "Ta session a expiré, rouvre Quizify depuis la barre latérale.",
+    "reasonNoAnswer": "Home Assistant n’a pas répondu."
   },
   "page": {
     "titleAdmin": "Quizify — Animateur",
@@ -638,7 +648,8 @@
     "science": "Sciences",
     "history": "Histoire",
     "food": "Cuisine",
-    "tech": "Tech"
+    "tech": "Tech",
+    "holidays": "Fêtes et plus"
   },
   "packSubmit": {
     "wishTile": {

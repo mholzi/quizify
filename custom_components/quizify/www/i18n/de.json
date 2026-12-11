@@ -353,6 +353,8 @@
       "timerCustom": "Andere",
       "timerCustomLabel": "Sekunden pro Frage (5 bis 300)",
       "timerCustomHint": "Sekunden (5-300)",
+      "roundsCustomLabel": "Anzahl Fragen (1 bis 50)",
+      "roundsCustomHint": "Fragen (1-50)",
       "q5": "In welcher Sprache?",
       "q6": "Blitzrunde?",
       "lightningHint": "Überraschungs-Schnellrunde mitten im Spiel",
@@ -500,7 +502,9 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Quizify öffnen",
-    "clickToLaunch": "Quiz im Vollbild starten — keine Ablenkungen."
+    "clickToLaunch": "Quiz im Vollbild starten — keine Ablenkungen.",
+    "opening": "Wird geöffnet…",
+    "pairingFailed": "Ob du der Host bist, ließ sich nicht bestätigen. Beim Öffnen musst du dich eventuell anmelden."
   },
   "dashboard": {
     "leaderboard": "Rangliste",
@@ -609,7 +613,13 @@
     "join": "Als Spieler beitreten",
     "tv": "Fernseher-Bildschirm öffnen",
     "hostTitle": "Bist du der Host?",
-    "hostHint": "Öffne diese Seite auf dem Gerät, mit dem du gestartet hast. Willst du von hier aus hosten, öffne Quizify auf diesem Gerät über die Home-Assistant-Seitenleiste, angemeldet als Home-Assistant-Administrator. Diese Seite übernimmt dann von selbst als Host."
+    "hostHint": "Öffne diese Seite auf dem Gerät, mit dem du gestartet hast. Willst du von hier aus hosten, öffne Quizify auf diesem Gerät über die Home-Assistant-Seitenleiste, angemeldet als Home-Assistant-Administrator. Diese Seite übernimmt dann von selbst als Host.",
+    "checking": "Anmeldung bei Home Assistant wird geprüft…",
+    "retry": "Erneut versuchen",
+    "reasonNotSignedIn": "Auf diesem Gerät nicht bei Home Assistant angemeldet.",
+    "reasonNotAdmin": "Du bist bei Home Assistant angemeldet, aber nicht als Administrator.",
+    "reasonExpired": "Deine Anmeldung ist abgelaufen, öffne Quizify erneut über die Seitenleiste.",
+    "reasonNoAnswer": "Home Assistant hat nicht geantwortet."
   },
   "page": {
     "titleAdmin": "Quizify — Host",
@@ -638,7 +648,8 @@
     "science": "Wissenschaft",
     "history": "Geschichte",
     "food": "Essen",
-    "tech": "Tech"
+    "tech": "Tech",
+    "holidays": "Feste & mehr"
   },
   "packSubmit": {
     "wishTile": {

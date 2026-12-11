@@ -400,6 +400,15 @@ a[href]:not(.btn):active {
     display: none;
 }
 
+/* #1435: in the "Holidays & more" tab the packs that are in season today lead
+   (Mixed stays first), badge included; the rest keep their order. */
+#category-chips[data-theme-filter="trivia"] .chip[data-value="mixed"] {
+    order: -2;
+}
+#category-chips[data-theme-filter="trivia"] .chip[data-in-season] {
+    order: -1;
+}
+
 /* ==========================================
    Pack-Cards (chip-group--cards modifier)
    ========================================== */
