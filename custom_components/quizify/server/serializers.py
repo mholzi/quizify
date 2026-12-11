@@ -685,11 +685,11 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
             "splash_pending": game_state.lightning_splash_pending,
         }
         if lq is not None:
-            # Canonical (admin/TV) answer order; players get their own
+            # Room (admin/TV) answer order (#1414); players get their own
             # shuffle pushed via the lightning_question event.
             snapshot["lightning"]["question"] = {
                 "text": lq.question,
-                "answers": [a.text for a in lq.answers],
+                "answers": lr.room_answers(),
                 "category": lq.category,
                 "image_url": lq.image_url,
             }

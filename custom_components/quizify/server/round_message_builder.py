@@ -226,7 +226,7 @@ class RoundMessageBuilder:
           question has been broadcast yet (``question`` is then omitted).
         * ``index`` / ``num_questions`` / ``seconds_per_question`` — progress.
         * ``time_remaining`` — seconds left on the current question.
-        * ``question`` — canonical (admin/TV) answer order; players still get
+        * ``question`` — room (admin/TV) answer order (#1414); players still get
           their own shuffle via the ``lightning_question`` event.
         """
         if game_state.phase != GamePhase.LIGHTNING:
@@ -246,7 +246,7 @@ class RoundMessageBuilder:
         if q is not None:
             substate["question"] = {
                 "text": q.question,
-                "answers": [a.text for a in q.answers],
+                "answers": lr.room_answers(),
                 "category": q.category,
                 "image_url": q.image_url,
             }

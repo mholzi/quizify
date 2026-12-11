@@ -150,7 +150,7 @@ class LightningBroadcaster(_Broadcaster):
         await self._conn.broadcast_to_admins_and_dashboards({
             "type": "lightning_question",
             "question_text": q.question,
-            "answers": [a.text for a in q.answers],
+            "answers": lr.room_answers(),
             "index": lr.index,
             "num_questions": lr.num_questions,
             "seconds": lr.seconds_per_question,

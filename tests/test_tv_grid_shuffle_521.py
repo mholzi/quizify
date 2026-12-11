@@ -254,3 +254,88 @@ def test_malformed_shuffle_falls_back_to_json_order(bad_order) -> None:
         display_order=bad_order,
     )
     assert [a["text"] for a in payload["answers"]] == ["a", "b", "c"]
+
+
+# ---------------------------------------------------------------------------
+# #1414 — the lightning round leaked the same way: room order = pack-file order
+# ---------------------------------------------------------------------------
+
+
+def _lightning_state(state: QuizifyGameState, seed: int):
+    import random
+
+    from custom_components.quizify.game.lightning import LightningRound
+    from custom_components.quizify.game.questions import QuestionBank
+
+    random.seed(seed)
+    bank = QuestionBank()
+    bank.load_all_categories()
+    state.add_player("Alice")
+    lr = LightningRound(bank, ["Alice"], language="de")
+    assert lr.start() is True
+    state.phase = GamePhase.LIGHTNING
+    state._lightning = lr
+    return lr
+
+
+@pytest.mark.parametrize("seed", [1, 2, 3, 4, 5])
+def test_lightning_room_order_is_not_pack_file_order(
+    state: QuizifyGameState, builder: RoundMessageBuilder, seed: int
+) -> None:
+    """Admin/TV tiles, the game_state sub-object and the reconnect snapshot
+    all carry the same shuffled room order, never the pack-file order."""
+    lr = _lightning_state(state, seed)
+    q = lr.current_question
+    assert q is not None
+    pack_order = [a.text for a in q.answers]
+
+    room = lr.room_answers()
+    assert room != pack_order
+    assert sorted(room) == sorted(pack_order)
+
+    sub = builder._build_lightning_substate(state)
+    assert sub is not None and sub["question"]["answers"] == room
+    snap = serialize_state_snapshot(state)["lightning"]["question"]["answers"]
+    assert snap == room
+    # Stable for the whole question (a reconnect must see the same tiles).
+    assert lr.room_answers() == room
+
+
+def test_lightning_room_order_does_not_affect_scoring() -> None:
+    """Scoring maps through the player's own shuffle, not the room order."""
+    import random
+
+    from custom_components.quizify.game.lightning import LightningRound
+    from custom_components.quizify.game.questions import QuestionBank
+
+    random.seed(7)
+    bank = QuestionBank()
+    bank.load_all_categories()
+    lr = LightningRound(bank, ["A"], language="de")
+    lr.start()
+    q = lr.current_question
+    assert q is not None
+    shown = lr.shuffled_answers_for("A")
+    correct_text = next(a.text for a in q.answers if a.correct)
+    assert lr.record_answer("A", shown.index(correct_text)) is True
+    lr.advance()
+    assert lr.scores["A"] > 0
+    assert lr.build_recap()["questions"][0]["correct_answer"] == correct_text
+
+
+def test_lightning_room_order_rerolls_per_question() -> None:
+    from custom_components.quizify.game.lightning import LightningRound
+    from custom_components.quizify.game.questions import QuestionBank
+
+    bank = QuestionBank()
+    bank.load_all_categories()
+    lr = LightningRound(bank, ["A"], language="de")
+    lr.start()
+    seen = []
+    while lr.active and lr.current_question is not None:
+        q = lr.current_question
+        assert lr.room_answers() != [a.text for a in q.answers]
+        seen.append(lr.room_answers())
+        if not lr.advance():
+            break
+    assert len(seen) > 1
