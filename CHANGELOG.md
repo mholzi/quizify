@@ -5,6 +5,34 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.31.0-RC1] — 2026-12-11
+
+**Same Crowd, Fair Shot**
+
+Since 1.30.0 the library holds at 11,775 questions in 82 packs.
+
+### 🔁 Next game from any screen
+
+Phones and the host card offer Next game at the finale, and locked phones keep their seats.
+
+### 🎛️ Setup with more choice
+
+A theme tab gathers seasonal, kids and picture packs, rounds run 1 to 50, and the timer flags bad values while typing.
+
+### 🎄 In season, in step
+
+The setup spotlight follows the current season, and Mixed games skip out-of-season packs.
+
+### 🔑 A steadier host seat
+
+Guest resets wait five minutes and keep every seat, failed pairing offers a retry, and resetting the host session strips stale crowns.
+
+### ⚡ Fairer Lightning
+
+Answer tiles are shuffled, and the countdown matches the real clock.
+
+Also: duplicate team names get suffixes, paused rooms reveal early, French reads informally, and pictures load lighter.
+
 ## [1.30.0] — 2026-12-11
 
 **One More Round**
