@@ -686,6 +686,11 @@ async def handle_back_to_lobby(
     # player-removal tasks, which would turn away seats into permanent ones.
     handler.cancel_round_tasks()
     game_state.reset_to_lobby()
+    # #1421: the removal tasks armed in the finale would delete every guest
+    # whose phone is still locked (team, token). Mark them kept; a rebind
+    # (reconnect) clears the mark, so a fresh drop gets the lobby grace again.
+    for p in game_state.get_players():
+        p.kept_away = not p.connected
     state = handler.snapshot(game_state)
     state["type"] = "game_state"
     await handler.conn.broadcast(state)

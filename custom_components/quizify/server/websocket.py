@@ -1076,12 +1076,10 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
 
         async def remove_after_timeout(name: str, timeout: float) -> None:
             # #1093: only the lobby removes. Mid-game a dropped player keeps
-            # their row, score and session tokens — a guest whose phone locked
-            # for just over a minute used to vanish from the leaderboard and
-            # come back as a fresh player on the room average. The
-            # disconnected row is harmless meanwhile: ``all_submitted()`` and
-            # every fan-out skip it. Re-checked each grace period, so a
-            # departed guest still leaves once the room is back in the lobby.
+            # their row, score and session tokens (a locked phone used to
+            # vanish from the leaderboard). The disconnected row is harmless
+            # meanwhile: ``all_submitted()`` and every fan-out skip it. Re-checked
+            # each grace period, so a departed guest leaves once back in the lobby.
             while True:
                 await asyncio.sleep(timeout)
                 gs = self._get_game_state()
@@ -1091,6 +1089,8 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
                 if p is None or p.connected:
                     return
                 if gs.phase == GamePhase.LOBBY:
+                    if p.kept_away:  # #1421: away at "Next game"
+                        return
                     break
             gs.remove_player(name)
             # Clean up session tokens for this player

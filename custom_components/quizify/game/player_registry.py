@@ -87,6 +87,7 @@ class PlayerRegistry:
             self._connections.pop(player.connection_id, None)
         player.connection_id = connection_id
         if connection_id is not None:
+            player.kept_away = False  # back on a socket (#1421)
             self._connections[connection_id] = player.name
 
     def add_player(

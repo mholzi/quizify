@@ -27,6 +27,8 @@ class PlayerSession:
     score: int = 0
     streak: int = 0
     connected: bool = True
+    # Away when "Next game" opened the lobby; the lobby timer keeps it (#1421).
+    kept_away: bool = False
     is_admin: bool = False
     color: str = ""  # assigned on join from PLAYER_COLORS palette
     # True only while a question this player walked in on is still
@@ -195,6 +197,7 @@ class PlayerSession:
     def reset_for_new_game(self) -> None:
         """Reset all game-level stats for a new game."""
         self.joined_late = False
+        self.kept_away = False
         self.score = 0
         self.streak = 0
         self.round_history = []
