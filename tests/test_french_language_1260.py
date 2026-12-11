@@ -117,6 +117,33 @@ def test_fr_voice_is_tu_everywhere() -> None:
     assert not vous, vous
 
 
+_VOUS = re.compile(r"\b(vous|votre|vos)\b|-vous\b|\b(?!assez\b)[A-Za-zéèê]+ez\b")
+
+
+def _walk_strings(node: object, path: str = ""):
+    if isinstance(node, dict):
+        for key, value in node.items():
+            yield from _walk_strings(value, f"{path}.{key}")
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from _walk_strings(value, f"{path}[{index}]")
+    elif isinstance(node, str):
+        yield path, node
+
+
+def test_fr_voice_is_tu_in_tts_phrases() -> None:
+    # Spoken narration is part of the same one-register rule (#1496).
+    vous = {k: v for k, v in tts_phrases._PHRASES["fr"].items() if _VOUS.search(v)}
+    assert not vous, vous
+
+
+def test_fr_voice_is_tu_in_config_flow_translations() -> None:
+    # HA's config-flow strings (translations/fr.json) too (#1496).
+    data = json.loads((_PKG / "translations" / "fr.json").read_text("utf-8"))
+    vous = {k: v for k, v in _walk_strings(data) if _VOUS.search(v)}
+    assert not vous, vous
+
+
 def test_glossary_has_french_terms_and_rules() -> None:
     glossary = json.loads((_I18N / "glossary.json").read_text("utf-8"))
     assert "fr" in glossary["voice"]

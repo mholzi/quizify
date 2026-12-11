@@ -11,8 +11,8 @@ question packs and a full Spanish UI, so a Spanish evening showed Spanish on
 every screen and was narrated in English. The three sets are held to the same
 bar — a host talking in the room, not a translated string table.
 
-French was added in #1260 with the French UI bundle: a group is addressed as
-"vous", a single player as "tu", and a streak is "N d'affilée".
+French was added in #1260 with the French UI bundle: everyone is addressed as
+"tu", a single player and the group alike (#1496), and a streak is "N d'affilée".
 
 Templates are ``str.format`` strings; placeholders like ``{name}`` are filled
 by the caller. ``{names}`` may hold a single name or several joined by
@@ -171,7 +171,7 @@ _PHRASES: dict[str, dict[str, str]] = {
         "streak_now_single": "{names} enchaîne maintenant {streak} d’affilée.",
         "streak_now_multi": "{names} enchaînent maintenant {streak} d’affilée.",
         "hot_seat_started": "Le fauteuil va à {name} pour {points} points.",
-        "wager_open": "Manche finale. Placez vos mises !",
+        "wager_open": "Manche finale. Place tes mises !",
         "lightning_started": "Manche éclair ! Place à la vitesse.",
     },
 }
