@@ -441,7 +441,9 @@ async def handle_create_team(
         await handler.conn.send_error(ws, ERR_NOT_IN_GAME, "Not in game")
         return
 
-    team = game_state.create_team(str(data.get("name", ""))[:24], player.name)
+    # #1418: the raw name goes in; the team registry sanitizes it before
+    # the length cut, so stripped characters do not eat into the 24.
+    team = game_state.create_team(str(data.get("name", "")), player.name)
     if team is None:
         # Teams are fixed once the game starts — a latecomer plays alone.
         await handler.conn.send_error(

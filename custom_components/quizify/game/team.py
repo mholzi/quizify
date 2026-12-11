@@ -25,6 +25,8 @@ import time
 import uuid
 from dataclasses import dataclass, field
 
+from .player_registry import sanitize_player_name
+
 #: Seconds during which a freshly changed team answer cannot be changed again.
 #: Long enough to stop a tap war, short enough that the last second before the
 #: buzzer still belongs to whoever is quickest (Markus, 2026-08-12).
@@ -33,6 +35,10 @@ ANSWER_CHANGE_LOCK_SECONDS = 2.0
 #: Team names offered in the lobby. Suggestions, never a required field — the
 #: whole point of the chosen lobby flow is that joining stays one tap.
 SUGGESTED_TEAM_NAMES = ["Sofa", "Küche", "Balkon", "Garten", "Terrasse", "Flur"]
+
+#: Longest team name, in characters, after sanitizing (and after any " 2"
+#: suffix that keeps it unique).
+TEAM_NAME_MAX = 24
 
 #: Colours a team can carry, in the Soft Parlor palette order used for player
 #: dots, so a team reads like any other participant on the dashboard.
@@ -338,19 +344,37 @@ class TeamRegistry:
     def create(self, name: str, founder: str) -> Team:
         """Open a team and put its founder in it.
 
-        The name is taken as given (already trimmed by the caller); an empty
-        one falls back to a suggestion rather than rejecting the request,
-        because a nameless team is still a valid thing to want.
+        The name goes through the player-name sanitizer before the length cut
+        (#1418): NFKC, no control or format characters, so zero-width or bidi
+        characters cannot blank or spoof a team name on the TV. An empty name
+        falls back to a suggestion rather than rejecting the request, because
+        a nameless team is still a valid thing to want. A name another team
+        already carries (case-insensitive) gets a " 2", " 3", ... suffix, so
+        two teams never read the same on the TV.
         """
-        clean = (name or "").strip()[:24]
+        clean = sanitize_player_name(name or "")[:TEAM_NAME_MAX].strip()
         if not clean:
             clean = SUGGESTED_TEAM_NAMES[len(self._teams) % len(SUGGESTED_TEAM_NAMES)]
+        clean = self._unique_name(clean)
         color = TEAM_COLORS[self._next_color % len(TEAM_COLORS)]
         self._next_color += 1
         team = Team(name=clean, color=color)
         team.add_member(founder)
         self._teams[team.team_id] = team
         return team
+
+    def _unique_name(self, name: str) -> str:
+        """*name*, or *name* with the first free " N" suffix (#1418)."""
+        taken = {team.name.casefold() for team in self._teams.values()}
+        if name.casefold() not in taken:
+            return name
+        n = 2
+        while True:
+            suffix = f" {n}"
+            candidate = name[: TEAM_NAME_MAX - len(suffix)].rstrip() + suffix
+            if candidate.casefold() not in taken:
+                return candidate
+            n += 1
 
     def join(self, team_id: str, player_name: str) -> Team | None:
         """Move a player into a team, leaving their previous one first."""

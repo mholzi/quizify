@@ -43,12 +43,19 @@ class _Runtime:
 
 
 def _two_sofas(tmp_path: Path) -> QuizifyGameState:
-    """Two teams called "Sofa", plus one solo player."""
+    """Two teams called "Sofa", plus one solo player.
+
+    Since #1418 the lobby suffixes a duplicate ("Sofa 2"), so the second name
+    is set by hand: the entrant id must keep two rows apart whatever the
+    names say.
+    """
     gs = QuizifyGameState(runtime=_Runtime(tmp_path), entry_id="t")
     for name in ("Anna", "Jan", "Mira"):
         gs.add_player(name)
     gs.create_team("Sofa", "Anna")
     gs.create_team("Sofa", "Jan")
+    for team in gs.team_registry.all_teams():
+        team.name = "Sofa"
     return gs
 
 
