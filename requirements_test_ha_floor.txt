@@ -1,6 +1,6 @@
 # Test dependencies for the declared MINIMUM Home Assistant version (#740).
 #
-# hacs.json and README:447 promise Home Assistant 2024.12+, and
+# hacs.json and the README Requirements section promise Home Assistant 2024.12+, and
 # tests/test_declared_ha_floor_607.py pins why (ConfigFlowResult,
 # StaticPathConfig, the automatic OptionsFlow.config_entry property). Until
 # this file existed nothing exercised that promise — a floor is a claim about

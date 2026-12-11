@@ -11,7 +11,9 @@
 #     fixing every existing violation, so the gate now enforces them too.
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+# The Python floor of Home Assistant 2024.12 (the minimum hacs.json advertises)
+# is 3.12, so UP must not rewrite to 3.13-only syntax (#1432).
+target-version = "py312"
 
 [tool.ruff.lint]
 select = [

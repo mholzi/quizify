@@ -12,7 +12,7 @@
 # `pytest.importorskip("homeassistant")` and are skipped (not failed) where it
 # is absent.
 #
-# The declared floor — Home Assistant 2024.12.0, per hacs.json and README:447 —
+# The declared floor — Home Assistant 2024.12.0, per hacs.json and the README Requirements section —
 # is covered by the separate `requirements_test_ha_floor.txt` and the
 # `pytest-ha-floor` CI job. Between them the two files bracket the whole
 # supported range.

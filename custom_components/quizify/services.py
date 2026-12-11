@@ -31,7 +31,7 @@ if TYPE_CHECKING:
     from .server.context import AppContext
     from .server.websocket import QuizifyWebSocketHandler
 
-# Home Assistant 2026.10 moved its schema layer from voluptuous to probatio and
+# Home Assistant 2026.9 moved its schema layer from voluptuous to probatio and
 # types its APIs (``async_show_form``, ``services.async_register``) accordingly.
 # probatio is a drop-in with the same public API, and core aliases
 # ``import voluptuous`` to it at startup, so this changes nothing at runtime —
@@ -39,7 +39,7 @@ if TYPE_CHECKING:
 # checks against. Older cores do not ship probatio and keep voluptuous.
 try:
     import probatio as vol
-except ImportError:  # Home Assistant before 2026.10
+except ImportError:  # Home Assistant before 2026.9
     import voluptuous as vol  # type: ignore[no-redef]
 
 _LOGGER = logging.getLogger(__name__)

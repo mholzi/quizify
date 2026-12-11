@@ -55,7 +55,7 @@ updates:
     ignore:
       # The floor leg is frozen by design. `pytest-homeassistant-custom-component
       # ==0.13.195` is what pins Home Assistant to 2024.12.5, the minimum
-      # hacs.json and README:447 advertise, and tests/test_ci_ha_matrix_740.py
+      # hacs.json and the README Requirements section advertise, and tests/test_ci_ha_matrix_740.py
       # asserts it stays pinned exactly. A dependabot bump here would move the
       # advertised floor silently and still pass that test, because the file
       # would still contain an exact pin — just of a different release.
@@ -68,3 +68,21 @@ updates:
       # here. The discontinued old package has no releases after 0.13.375
       # anyway; the ignore keeps the floor pin from ever being "updated".
       - dependency-name: "pytest-homeassistant-custom-component"
+
+  # --- npm (tool pins that are not part of the shipped integration) ----------
+  #
+  # Playwright for the tap-target measurement and wrangler for the Cloudflare
+  # worker used to be bare `npm install` / `npx` commands that no updater can
+  # see (#1432). Both now live in a package.json with a lockfile.
+  - package-ecosystem: npm
+    directory: "/tests/ui"
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+  - package-ecosystem: npm
+    directory: "/cf-workers"
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies

@@ -446,3 +446,25 @@ def dashboard_page() -> str:
     is about only one of them.
     """
     return "\n".join((dashboard_markup(), dashboard_script(), dashboard_css()))
+
+
+@pytest.fixture(autouse=True)
+def _frontend_component_is_loaded(request):
+    """Mark ``frontend`` as set up for tests that use the ``hass`` fixture (#1432).
+
+    ``manifest.json`` lists ``frontend`` in ``dependencies`` because the panel is
+    registered through ``homeassistant.components.frontend``. Home Assistant sets
+    dependencies up before the integration, and the real component needs the
+    ``hass_frontend`` package, which the unit-test harness does not install
+    (every test that sets the entry up already stubs the two panel helpers, see
+    ``test_init_313``). Declaring the component loaded keeps that stubbing the
+    only thing standing in for it.
+    """
+    if "hass" not in request.fixturenames:
+        yield
+        return
+    hass = request.getfixturevalue("hass")
+    components = getattr(getattr(hass, "config", None), "components", None)
+    if isinstance(components, set):  # a unit test's fake ``hass`` has none
+        components.add("frontend")
+    yield
