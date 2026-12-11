@@ -42,6 +42,9 @@ sys.path.insert(0, str(_REPO_ROOT))
 
 from custom_components.quizify.game.state import QuizifyGameState  # noqa: E402
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
+from custom_components.quizify.server.host_identity import (  # noqa: E402
+    GUEST_RESET_AFTER_HOST_GONE,
+)
 from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
 )
@@ -148,13 +151,16 @@ def test_the_television_is_not_a_host(handler, game) -> None:
 
 def test_the_flag_is_the_reset_rule_inverted(handler, game) -> None:
     """Named once and used twice on purpose: a phone that armed while the
-    server would refuse the reset offers a button that does nothing."""
+    server would refuse the reset offers a button that does nothing. Since
+    #1417 the flag starts the clock and the reset opens when it runs out."""
     guest_ws = _ws()
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
 
-    assert handler.is_reset_authorized(guest_ws, False, game) is True
     assert handler._host_connected(game) is False
+    assert handler.is_reset_authorized(guest_ws, False, game) is False
+    handler.host_absence._gone_since -= GUEST_RESET_AFTER_HOST_GONE + 1
+    assert handler.is_reset_authorized(guest_ws, False, game) is True
 
     handler._conn.add_connection(_ws(), is_admin=True, is_dashboard=False)
 
@@ -340,7 +346,14 @@ def test_the_reset_rule_reads_the_same_helper() -> None:
     source = (_WEBSOCKET_PY.parent / "host_identity.py").read_text("utf-8")
     body = source.split("def may(", 1)[1].split("\ndef ", 1)[0]
 
-    assert "return not handler.host_connected(game_state)" in body
+    assert (
+        "return handler.host_gone_for(game_state) >= GUEST_RESET_AFTER_HOST_GONE"
+        in body
+    )
+    # …and the clock is fed by the one reading of the flag (#1417).
+    ws_src = _WEBSOCKET_PY.read_text("utf-8")
+    flag = ws_src.split("def _host_connected(", 1)[1].split("\n    def ", 1)[0]
+    assert "self.host_absence.observe(" in flag
 
 
 def test_the_announcer_is_not_left_unused(handler) -> None:

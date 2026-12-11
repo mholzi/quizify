@@ -86,6 +86,8 @@ class HostRolePort(PlayerLookupPort, Protocol):
 
     def host_connected(self, game_state: QuizifyGameState) -> bool: ...
 
+    def host_gone_for(self, game_state: QuizifyGameState) -> float: ...
+
 
 class AdminAuthPort(HostRolePort, Protocol):
     """What ``admin_auth`` needs (grant, reset rule, admin_connect payload)."""

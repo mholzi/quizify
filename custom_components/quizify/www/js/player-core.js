@@ -1489,9 +1489,10 @@
         if (messageEl) messageEl.textContent = t(hintKey);
 
         // #299: host-permanently-gone escape hatch. When the admin device
-        // dies for good, the server lets ANY client reset after 60s (#207),
+        // dies for good, the server lets ANY client reset after 5 min (#207,
+        // #1417),
         // but until now no non-admin view exposed a button → the game was a
-        // dead-end. Arm a 60s timer on an admin_disconnected pause that
+        // dead-end. Arm the timer on an admin_disconnected pause that
         // reveals the reset button; a non-admin then has a way out. Admins
         // already have their own resume/end bar, so skip it for them.
         if (isDisconnect && !state.isAdmin) {
@@ -1505,9 +1506,13 @@
     // Host-permanently-gone reset affordance (#299)
     // ============================================
 
-    // ~60s — mirrors the server's #207 grace window before it authorizes a
+    // #1417: the server's GUEST_RESET_AFTER_HOST_GONE (300 s, host_identity.py)
+    // plus 5 s, so a guest's tap never lands a moment before the server would
+    // take it. A wifi blip or a locked host phone ends long before this. The
+    // server's clock starts with the host_presence frame that starts this one.
+    // Before #1417: ~60s, mirroring the #207 grace window before it authorized a
     // reset_game from any client.
-    var RESET_AFFORDANCE_DELAY_MS = 60000;
+    var RESET_AFFORDANCE_DELAY_MS = 305000;
     var _resetAffordanceTimers = {};
 
     // wrapperId (optional) is an extra container revealed alongside the
@@ -1804,7 +1809,7 @@
     }
 
     // Enter (or leave) a waiting stage. Leaving takes the escape hatch with
-    // it — a hatch left armed across a phase change would pop up 60s later on
+    // it — a hatch left armed across a phase change would pop up minutes later on
     // a screen where it means nothing.
     function setResetStage(stage) {
         _resetStage = stage || null;
@@ -1835,7 +1840,7 @@
         } else {
             // The wrapper is kept hidden until the timer fires — see
             // armResetAffordance's wrapperId reveal — so a host-gone stage
-            // doesn't show an empty bordered slot for 60s.
+            // doesn't show an empty bordered slot while it waits.
             armResetAffordance(ids[0], ids[1]);
         }
     }

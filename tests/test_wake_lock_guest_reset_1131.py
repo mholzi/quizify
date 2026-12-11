@@ -273,9 +273,9 @@ def test_the_warning_exists_in_every_language() -> None:
     for lang in ("de", "en", "es"):
         bundle = json.loads((_I18N / f"{lang}.json").read_text("utf-8"))
         texts[lang] = bundle["game"]["resetGuestWarning"]
+    # #1417: a guest's reset keeps every seat and goes back to the lobby.
     assert texts["de"] == (
-        "Alle Punkte und Spieler werden gelöscht, "
-        "alle Handys landen wieder beim Beitreten."
+        "Alle Punkte werden gelöscht, alle landen mit ihrem Platz wieder in der Lobby."
     )
     assert len(set(texts.values())) == 3, "each language needs its own text"
 

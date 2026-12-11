@@ -26,6 +26,9 @@ sys.path.insert(0, str(_REPO_ROOT))
 
 from custom_components.quizify.game.state import QuizifyGameState  # noqa: E402
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
+from custom_components.quizify.server.host_identity import (  # noqa: E402
+    GUEST_RESET_AFTER_HOST_GONE,
+)
 from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
 )
@@ -81,12 +84,15 @@ def test_guest_cannot_reset_while_the_host_tab_is_connected(
 
 def test_the_orphaned_crown_hatch_still_opens(handler, game: QuizifyGameState) -> None:
     """With no admin socket at all, #207's recovery must still work — this is the
-    regression the fix itself could cause."""
+    regression the fix itself could cause. Since #1417 it opens only once the
+    host has been gone past the guest window."""
     guest_ws = _ws()
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
 
     assert handler._conn.has_admin_connections() is False
+    assert handler.is_reset_authorized(guest_ws, False, game) is False
+    handler.host_absence._gone_since -= GUEST_RESET_AFTER_HOST_GONE + 1
     assert handler.is_reset_authorized(guest_ws, False, game) is True
 
 
@@ -111,4 +117,6 @@ def test_a_dashboard_alone_does_not_block_recovery(
     handler._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
     game.add_player("Guest", guest_ws)
 
+    assert handler.host_connected(game) is False  # starts the clock (#1417)
+    handler.host_absence._gone_since -= GUEST_RESET_AFTER_HOST_GONE + 1
     assert handler.is_reset_authorized(guest_ws, False, game) is True

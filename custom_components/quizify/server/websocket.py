@@ -706,13 +706,12 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             return
 
         if msg_type == MSG_RESET_GAME:
-            # Reset is the recovery escape-hatch (#207). Besides the normal
-            # admin check, allow it whenever NO connected admin currently
-            # holds the crown: in that orphaned-crown state (the legitimate
-            # host lost its admin slot to the #209 name-disambiguation race)
-            # the host has no other way back to a clean lobby. Reset is safe
-            # and idempotent — it can only return the game to its initial
-            # state, never escalate privilege — so this cannot be abused.
+            # The host's reset wipes the room (#207). A guest's (the hatch,
+            # open only after GUEST_RESET_AFTER_HOST_GONE, #1417) goes back to
+            # the lobby with every seat kept: see handle_guest_reset.
+            if self.may(ws, is_admin, game_state, HostCapability.HOST):
+                await self.handle_reset_game(ws, game_state)
+                return
             if not self.may(
                 ws, is_admin, game_state, _OUT_OF_BAND_CAPABILITY[msg_type]
             ):
@@ -720,7 +719,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
                     ws, ERR_ADMIN_REQUIRED, "This connection is not the host"
                 )
                 return
-            await self.handle_reset_game(ws, game_state)
+            await self.handle_guest_reset(ws, game_state)
             return
 
         # msg_type comes from untyped client JSON and may be None (no "type"
@@ -1133,13 +1132,12 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         broadcasts nothing when they arrive or leave, and the grace pause
         refuses every phase but QUESTION_ACTIVE. This is that missing signal.
 
-        ``not _host_connected(...)`` is exactly "any client may reset", so the
-        flag the phone reads and the rule the server enforces cannot drift.
+        ``not _host_connected(...)`` starts the guest-reset clock (#1417), so
+        the flag the phone reads and the rule the server enforces cannot drift.
         """
-        if self._conn.has_admin_connections():
-            return True
         admin = game_state.get_admin()
-        return admin is not None and admin.connected
+        hosted = admin is not None and admin.connected
+        return self.host_absence.observe(self._conn.has_admin_connections() or hosted)
 
     def _snapshot(self, game_state: QuizifyGameState) -> dict:
         """``serialize_state_snapshot`` plus the host-presence flag (#842).

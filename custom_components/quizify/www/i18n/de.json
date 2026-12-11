@@ -209,7 +209,7 @@
     "paused": "Spiel pausiert",
     "pausedHint": "Das Spiel geht weiter, sobald der Host zurück ist",
     "pausedResetHint": "Jedes Handy im Raum kann das Spiel jetzt zurücksetzen",
-    "resetGuestWarning": "Alle Punkte und Spieler werden gelöscht, alle Handys landen wieder beim Beitreten.",
+    "resetGuestWarning": "Alle Punkte werden gelöscht, alle landen mit ihrem Platz wieder in der Lobby.",
     "stoleFromYou": "{name} hat dir {points} Punkte geklaut!",
     "stoleFromOpponent": "Geklaut: +{points} Pkt. von {name}!",
     "frozen": "Du wurdest für 5 s eingefroren!",
