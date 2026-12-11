@@ -23,6 +23,7 @@ import random
 from typing import TYPE_CHECKING
 
 from .phase_controller import GamePhase
+from .phase_transition import enter_phase
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from .hot_seat import HotSeatRound
@@ -161,8 +162,7 @@ class HotSeatController:
 
         self._round = hs
         self._round_to_resume = self._game.round
-        self._game.phase = GamePhase.HOT_SEAT_AUCTION
-        self._game._notify_state_callbacks()
+        enter_phase(self._game, GamePhase.HOT_SEAT_AUCTION)
         return True
 
     def close_hot_seat_auction(self) -> str | None:
@@ -177,8 +177,7 @@ class HotSeatController:
         winner = self._round.resolve_auction()
         if winner is None:
             return None
-        self._game.phase = GamePhase.HOT_SEAT
-        self._game._notify_state_callbacks()
+        enter_phase(self._game, GamePhase.HOT_SEAT)
         return winner
 
     def finish_hot_seat(self) -> dict[str, int]:
@@ -202,10 +201,9 @@ class HotSeatController:
             if participant.score < 0:
                 participant.score = 0
         if self._game.phase == GamePhase.HOT_SEAT:
-            self._game.phase = GamePhase.HOT_SEAT_REVEAL
             # Mid-game: persist, but keep this game's shown set (#1019).
             self._game._flush_history(end_of_game=False)
-            self._game._notify_state_callbacks()
+            enter_phase(self._game, GamePhase.HOT_SEAT_REVEAL)
         return deltas
 
     def hot_seat_round_summary(self) -> RoundSummary | None:
@@ -252,16 +250,12 @@ class HotSeatController:
         restores the round counter so the next advance lands on the
         originally-scheduled round.
         """
-        if (
-            self._game.phase != GamePhase.HOT_SEAT_REVEAL
-            or not self.in_hot_seat_detour
-        ):
+        if self._game.phase != GamePhase.HOT_SEAT_REVEAL or not self.in_hot_seat_detour:
             return False
         self._game.round = self._round_to_resume
         self._round_to_resume = 0
         self._round = None
-        self._game.phase = GamePhase.ANSWER_REVEAL
-        self._game._notify_state_callbacks()
+        enter_phase(self._game, GamePhase.ANSWER_REVEAL)
         return True
 
     def abort_hot_seat(self) -> None:
@@ -272,5 +266,8 @@ class HotSeatController:
         self._round_to_resume = 0
         self._round = None
         if self._game.phase in (GamePhase.HOT_SEAT_AUCTION, GamePhase.HOT_SEAT):
-            self._game.phase = GamePhase.ANSWER_REVEAL
+            enter_phase(self._game, GamePhase.ANSWER_REVEAL)
+            return
+        # Phase unchanged: the round counter and detour state still moved, so
+        # observers still hear about it.
         self._game._notify_state_callbacks()
