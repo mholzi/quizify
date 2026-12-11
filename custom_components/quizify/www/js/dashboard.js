@@ -1932,14 +1932,25 @@
     // holds the slide back while a removed guest's row dims first.
     function flipRows(rowEls, keys, oldTop, prevKeys, late) {
         if (window.QuizifyRenderShared.prefersReducedMotion()) return;
+        // #1439: read every new top first, then write every transform, then
+        // one forced layout, then start the transitions. Interleaving them cost
+        // up to two layouts per row.
+        var moves = [];
         Array.prototype.forEach.call(rowEls, function (row, i) {
             var key = keys[i], was = oldTop[key];
             if (was === undefined) return;
             var delta = was - row.getBoundingClientRect().top;
             if (Math.abs(delta) < 2) return;
-            if (prevKeys && prevKeys.indexOf(key) > i) row.classList.add('moved-up');
-            row.style.transform = 'translateY(' + delta + 'px)';
-            void row.offsetWidth;
+            moves.push({ row: row, delta: delta, movedUp: !!(prevKeys && prevKeys.indexOf(key) > i) });
+        });
+        if (!moves.length) return;
+        moves.forEach(function (m) {
+            if (m.movedUp) m.row.classList.add('moved-up');
+            m.row.style.transform = 'translateY(' + m.delta + 'px)';
+        });
+        void moves[0].row.offsetWidth;
+        moves.forEach(function (m) {
+            var row = m.row;
             row.classList.add('is-flipping');
             row.style.transitionDelay = late ? 'var(--dur-removed-lead)' : '';
             row.style.transform = '';
