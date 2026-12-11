@@ -541,15 +541,6 @@
     text-align: center;
 }
 
-.album-loading {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: var(--space-lg);
-    color: var(--color-text-muted);
-    font-size: var(--fs-2);
-}
-
 /* Timer */
 .timer-container {
     display: flex;
@@ -966,22 +957,9 @@
    `.pl-result-admin-bar` / `.pl-result-bar-btn*` in 08-responsive.css.
    Removed in #919; see tests/test_selector_kind_reachability_919.py. */
 
-/* Score zero state */
-.is-score-zero {
-    opacity: 0.55;
-}
-
 /* ==========================================
    Player Page: LOBBY VIEW (extras)
    ========================================== */
-
-.section-header--inline {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-sm);
-    margin-bottom: var(--space-sm);
-}
 
 .stat-badge--difficulty {
     background: rgba(183, 143, 199, 0.12);

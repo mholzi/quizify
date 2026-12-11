@@ -605,13 +605,10 @@
         // estimate-only one (or back), so the gate is re-evaluated here rather
         // than wired onto each handler separately.
         applyEstimateOnlyModeGate();
-        if (!els.categorySummary) return;
         var countEl = document.getElementById('question-count-summary');
         if (selectedCategory === 'mixed') {
-            els.categorySummary.textContent = _t('admin.categoryMixed');
             if (countEl) countEl.classList.add('hidden');
         } else if (selectedCategory === 'multi') {
-            els.categorySummary.textContent = _t('admin.categoriesCount', { count: selectedCategories.length });
             if (countEl) {
                 var total = 0;
                 selectedCategories.forEach(function (val) {
@@ -626,7 +623,6 @@
             }
         } else {
             var activeChip = els.categoryChips.querySelector('.chip.active');
-            els.categorySummary.textContent = activeChip ? activeChip.textContent : selectedCategory;
             if (countEl) {
                 var count = activeChip ? parseInt(activeChip.dataset.count || '0', 10) : 0;
                 if (count > 0) {
@@ -642,15 +638,6 @@
     }
 
     function updateSettingsSummary() {
-        if (els.gameSettingsSummary) {
-            var diffChip = els.difficultyChips ? els.difficultyChips.querySelector('.chip.active') : null;
-            var diffLabel = diffChip ? diffChip.textContent : _t('difficulties.medium');
-            els.gameSettingsSummary.textContent = _t('admin.settingsSummary', {
-                difficulty: diffLabel,
-                questions: selectedRounds,
-                timer: selectedTimer,
-            });
-        }
         updateHeroSummary();
         markActivePreset();
     }
@@ -1552,7 +1539,6 @@
         if (els.lobbyPlayerChips) els.lobbyPlayerChips.removeAttribute('aria-busy');
         _lastLobbyPlayers = list;
         playerCount = list.length;
-        if (els.lobbyPlayerCount) els.lobbyPlayerCount.textContent = playerCount;
 
         var isReady = playerCount >= LOBBY_MIN_PLAYERS;
 
@@ -1735,20 +1721,16 @@
 
     // ---- Admin Join Modal (Start Game flow) ----
 
-    function openAdminJoinModal(mode) {
-        // mode: 'start' — submit will send start_game + join the admin.
-        //       'join'  — submit will ONLY register the admin as a player
-        //                 (game stays in LOBBY). Used by the "Als Spieler
-        //                 beitreten" button so admin can join without
-        //                 starting the game.
-        _adminModalMode = mode === 'join' ? 'join' : 'start';
-        var isStart = _adminModalMode === 'start';
+    function openAdminJoinModal() {
+        // Registers the admin as a player only (game stays in LOBBY). Used by
+        // the "Als Spieler beitreten" button; the title/subtitle/label come
+        // from the static markup's join keys.
         var titleEl = document.getElementById('admin-join-modal-title');
         var subtitleEl = document.getElementById('admin-join-modal-subtitle');
         var btnLabelEl = document.getElementById('admin-join-btn-label');
-        if (titleEl) titleEl.textContent = _t(isStart ? 'admin.joinModalTitleStart' : 'admin.joinModalTitleJoin');
-        if (subtitleEl) subtitleEl.textContent = _t(isStart ? 'admin.joinModalSubtitleStart' : 'admin.joinModalSubtitleJoin');
-        if (btnLabelEl) btnLabelEl.textContent = _t(isStart ? 'admin.joinModalBtnStart' : 'admin.joinModalBtnJoin');
+        if (titleEl) titleEl.textContent = _t('admin.joinModalTitleJoin');
+        if (subtitleEl) subtitleEl.textContent = _t('admin.joinModalSubtitleJoin');
+        if (btnLabelEl) btnLabelEl.textContent = _t('admin.joinModalBtnJoin');
         if (els.adminJoinModal) els.adminJoinModal.classList.remove('hidden');
         if (els.adminNameInput) {
             els.adminNameInput.value = '';
@@ -1761,10 +1743,6 @@
         if (els.adminJoinModal) els.adminJoinModal.classList.add('hidden');
     }
 
-    // Active mode for the admin-join modal \u2014 set by openAdminJoinModal,
-    // read by the submit handler so it knows whether to send start_game
-    // or just register the admin as a player.
-    var _adminModalMode = 'start';
 
     function _readName() {
         var name = els.adminNameInput ? els.adminNameInput.value.trim() : '';
@@ -1817,33 +1795,6 @@
         };
     }
 
-    function doStartGame() {
-        // Mode "start" \u2014 admin enters name, server starts the game AND
-        // registers them as a player. Used by the legacy "Mitspielen &
-        // starten" CTA when admin wants one-tap join + start.
-        var name = _readName();
-        if (!name) return;
-
-        if (els.adminJoinBtn) {
-            els.adminJoinBtn.disabled = true;
-            var btnLabelEl = document.getElementById('admin-join-btn-label');
-            if (btnLabelEl) btnLabelEl.textContent = _t('admin.starting');
-        }
-
-        sessionStorage.setItem('quizify_admin_name', name);
-        send('start_game', _buildStartGamePayload());
-
-        // Safety timeout: if for any reason the server doesn't respond in
-        // 3s, fall back to the old behavior so the user isn't stuck.
-        setTimeout(function () {
-            if (!_c._redirecting) {
-                redirectToPlayer(name);
-            }
-        }, 3000);
-
-        closeAdminJoinModal();
-    }
-
     function doJoinAsPlayer() {
         // Mode "join" \u2014 register the admin as a player on the SAME
         // WebSocket the admin page already holds, then stay on the
@@ -1893,8 +1844,7 @@
     }
 
     function _submitAdminModal() {
-        if (_adminModalMode === 'join') doJoinAsPlayer();
-        else doStartGame();
+        doJoinAsPlayer();
     }
 
     function setupAdminJoinModal() {
@@ -1905,7 +1855,7 @@
             // must be a no-op — never open the modal again, otherwise the
             // host can create a duplicate/ghost player from one admin session.
             if (_c._adminJoinedAs) return;
-            openAdminJoinModal('join');
+            openAdminJoinModal();
         });
         on(els.adminCancelBtn, 'click', closeAdminJoinModal);
 

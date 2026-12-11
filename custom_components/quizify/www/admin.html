@@ -260,12 +260,6 @@
                      chip-group IDs (#category-chips etc.) so the existing
                      admin.js setupChips wiring works unchanged. -->
                 <div id="setup-custom" class="setup-custom hidden">
-                    <!-- Hidden category-summary kept for admin.js compat —
-                         it's still updated by updateCategorySummary() even
-                         though the F layout doesn't render a section
-                         summary. Same for game-settings-summary. -->
-                    <span id="category-summary" class="sr-only" data-i18n="admin.categoryMixed">Mixed</span>
-                    <span id="game-settings-summary" class="sr-only"></span>
 
 <!-- Topics/pack selection moved to the hero (#hero-pack-chips). This step is
                      kept in the DOM — admin.js still reads #category-chips as the source
@@ -903,11 +897,6 @@
                           data-i18n-params='{"count":2}'>2 more players to start</span>
                 </div>
 
-                <!-- The hidden player count node is referenced by
-                     admin.js — kept for code stability even though the
-                     value is no longer rendered as a section summary. -->
-                <span id="lobby-player-count" class="sr-only">0</span>
-
                 <!-- #830/#613: the duel between the two regulars in the
                      room. Broadcast to admins AND dashboards since #613, and
                      drawn on the dashboard only. -->
@@ -973,12 +962,6 @@
                 </h2>
                 <div id="game-leaderboard" class="leaderboard"></div>
             </section>
-
-            <!-- Admin answer buttons (shown during QUESTION_ACTIVE if admin joined as player) -->
-            <div id="admin-answer-area" class="admin-answer-area mt-md" style="display:none;">
-                <div id="admin-answer-buttons" class="answer-grid"></div>
-                <div id="admin-answer-status" class="admin-answer-status mt-sm"></div>
-            </div>
 
             <!-- Admin Actions — Sticky. data-end-game-slot (#1030): End Game
                  lives here and follows the host into the Lightning views
@@ -1117,8 +1100,8 @@
     <div id="admin-join-modal" class="modal qz-modal hidden" role="dialog" aria-modal="true" aria-labelledby="admin-join-modal-title">
         <div class="modal-backdrop qz-modal-backdrop"></div>
         <div class="modal-content qz-modal-card">
-            <h2 id="admin-join-modal-title" data-i18n="admin.joinModalTitleStart">Start game</h2>
-            <p id="admin-join-modal-subtitle" data-i18n="admin.joinModalSubtitleStart">What's your name? You'll play along and host the game.</p>
+            <h2 id="admin-join-modal-title" data-i18n="admin.joinModalTitleJoin">Join game</h2>
+            <p id="admin-join-modal-subtitle" data-i18n="admin.joinModalSubtitleJoin">Pick your name to play along.</p>
             <div class="form-group">
                 <input type="text" id="admin-name-input" class="name-input"
                        data-i18n-placeholder="join.namePlaceholder"
@@ -1129,7 +1112,7 @@
             <div class="modal-actions">
                 <button type="button" id="admin-join-btn" class="btn btn-primary" disabled>
                     <span class="qz-icon qz-icon--sage" data-ui-icon="play" aria-hidden="true">▶️</span>
-                    <span id="admin-join-btn-label" data-i18n="admin.joinModalBtnStart">Start and join</span>
+                    <span id="admin-join-btn-label" data-i18n="admin.joinModalBtnJoin">Join</span>
                 </button>
                 <button type="button" id="admin-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
             </div>

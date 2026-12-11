@@ -54,11 +54,6 @@
    dead-CSS scan (#797) counts as a reference. #880 moved the block to a
    .css file, which is what made the rule visible for what it is. */
 
-@keyframes playerCardJoin {
-    from { opacity: 0; transform: scale(0.9); }
-    to { opacity: 1; transform: scale(1); }
-}
-
 /* Player color dot — used in lobby cards and leaderboard */
 .player-color-dot {
     display: inline-block;

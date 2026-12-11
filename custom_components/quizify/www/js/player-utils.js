@@ -386,29 +386,6 @@
     }
 
     // ============================================
-    // Leaderboard Rendering
-    // ============================================
-
-    function renderLeaderboard(containerId, players, myName) {
-        var container = typeof containerId === 'string'
-            ? document.getElementById(containerId)
-            : containerId;
-        if (!container) return;
-
-        // Same row on all three surfaces (#787); the "(you)" badge is the only
-        // thing the phone hangs off it.
-        // #625: the audit named only player-game.js, but the same literal sat
-        // twice more in this file. `lobby.you` exists in all three bundles.
-        container.innerHTML = window.QuizifyRenderShared.leaderboardRowsHtml(players, {
-            nameSuffix: function (p) {
-                return (myName && p.name === myName)
-                    ? '<span class="you-badge">(' + _tt('lobby.you') + ')</span>'
-                    : '';
-            }
-        });
-    }
-
-    // ============================================
     // Collapsibles
     // ============================================
 
@@ -823,7 +800,6 @@
         // refused mid-reconnect needs the same, or the reason lands on a
         // screen nobody can see.
         hideReconnectingOverlay: hideReconnectingOverlay,
-        renderLeaderboard: renderLeaderboard,
         setupCollapsibles: setupCollapsibles,
         paintUiIcons: paintUiIcons,
         feedbackIconHtml: feedbackIconHtml,

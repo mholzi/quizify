@@ -438,19 +438,8 @@
         _sendLobbyPush('configure_house', cfg || _readHouseConfig());
     }
 
-    // Dim + disable everything below the master switch when it is off (same
-    // .is-disabled pattern as _syncTtsChildState): presets, the advanced
-    // section and the entity pickers.
     function _syncHouseChildState() {
         _syncRoomMatrix();
-        var on = _houseEls.enable ? !!_houseEls.enable.checked : false;
-        var sub = _houseEls.children;
-        if (sub) {
-            sub.classList.toggle('is-disabled', !on);
-            sub.querySelectorAll('input, select, button').forEach(function (el) {
-                el.disabled = !on;
-            });
-        }
     }
 
     // Which preset (if any) does this exact set of effect toggles match?
@@ -866,7 +855,6 @@
     function _initHouseToggles() {
         _houseEls = {
             enable: document.getElementById('house-enable-toggle'),
-            children: document.getElementById('house-children'),
             presets: document.getElementById('house-presets'),
             presetHint: document.getElementById('house-preset-hint'),
             advBtn: document.getElementById('house-advanced-btn'),

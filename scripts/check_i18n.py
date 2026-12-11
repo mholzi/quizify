@@ -61,8 +61,6 @@ DYNAMIC_PREFIXES = (
     "powerups.",
     "difficulties.",
     "connection.",
-    "categories.",
-    "podium.",
     "highlights.awards.",
     "highlights.details.",
 )

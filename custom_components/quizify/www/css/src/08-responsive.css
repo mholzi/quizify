@@ -101,21 +101,10 @@
     vertical-align: middle;
 }
 
-/* ── Admin answer buttons (in-game, admin-as-player) ── */
-.admin-answer-area {
-  margin-top: var(--space-md);
-}
-
 .answer-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-sm);
-}
-
-.admin-answer-status {
-  font-size: var(--fs-2);
-  color: var(--color-text-muted, #a4a4b8);
-  text-align: center;
 }
 
 /* ── Version badge ──
@@ -202,7 +191,6 @@
   height: 32px;
   font-size: var(--fs-3);
 }
-.pl-result-verdict-circle--correct { background: var(--color-success); }
 .pl-result-verdict-circle--wrong { background: var(--color-error); }
 .pl-result-verdict-circle--missed { background: var(--color-text-light); }
 

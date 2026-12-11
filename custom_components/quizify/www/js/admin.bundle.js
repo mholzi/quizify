@@ -592,13 +592,10 @@
     function updateCategorySummary() {
         updateHeroSummary();
         applyEstimateOnlyModeGate();
-        if (!els.categorySummary) return;
         var countEl = document.getElementById('question-count-summary');
         if (selectedCategory === 'mixed') {
-            els.categorySummary.textContent = _t('admin.categoryMixed');
             if (countEl) countEl.classList.add('hidden');
         } else if (selectedCategory === 'multi') {
-            els.categorySummary.textContent = _t('admin.categoriesCount', { count: selectedCategories.length });
             if (countEl) {
                 var total = 0;
                 selectedCategories.forEach(function (val) {
@@ -613,7 +610,6 @@
             }
         } else {
             var activeChip = els.categoryChips.querySelector('.chip.active');
-            els.categorySummary.textContent = activeChip ? activeChip.textContent : selectedCategory;
             if (countEl) {
                 var count = activeChip ? parseInt(activeChip.dataset.count || '0', 10) : 0;
                 if (count > 0) {
@@ -629,15 +625,6 @@
     }
 
     function updateSettingsSummary() {
-        if (els.gameSettingsSummary) {
-            var diffChip = els.difficultyChips ? els.difficultyChips.querySelector('.chip.active') : null;
-            var diffLabel = diffChip ? diffChip.textContent : _t('difficulties.medium');
-            els.gameSettingsSummary.textContent = _t('admin.settingsSummary', {
-                difficulty: diffLabel,
-                questions: selectedRounds,
-                timer: selectedTimer,
-            });
-        }
         updateHeroSummary();
         markActivePreset();
     }
@@ -1321,7 +1308,6 @@
         if (els.lobbyPlayerChips) els.lobbyPlayerChips.removeAttribute('aria-busy');
         _lastLobbyPlayers = list;
         playerCount = list.length;
-        if (els.lobbyPlayerCount) els.lobbyPlayerCount.textContent = playerCount;
 
         var isReady = playerCount >= LOBBY_MIN_PLAYERS;
 
@@ -1446,15 +1432,13 @@
         }
     }
 
-    function openAdminJoinModal(mode) {
-        _adminModalMode = mode === 'join' ? 'join' : 'start';
-        var isStart = _adminModalMode === 'start';
+    function openAdminJoinModal() {
         var titleEl = document.getElementById('admin-join-modal-title');
         var subtitleEl = document.getElementById('admin-join-modal-subtitle');
         var btnLabelEl = document.getElementById('admin-join-btn-label');
-        if (titleEl) titleEl.textContent = _t(isStart ? 'admin.joinModalTitleStart' : 'admin.joinModalTitleJoin');
-        if (subtitleEl) subtitleEl.textContent = _t(isStart ? 'admin.joinModalSubtitleStart' : 'admin.joinModalSubtitleJoin');
-        if (btnLabelEl) btnLabelEl.textContent = _t(isStart ? 'admin.joinModalBtnStart' : 'admin.joinModalBtnJoin');
+        if (titleEl) titleEl.textContent = _t('admin.joinModalTitleJoin');
+        if (subtitleEl) subtitleEl.textContent = _t('admin.joinModalSubtitleJoin');
+        if (btnLabelEl) btnLabelEl.textContent = _t('admin.joinModalBtnJoin');
         if (els.adminJoinModal) els.adminJoinModal.classList.remove('hidden');
         if (els.adminNameInput) {
             els.adminNameInput.value = '';
@@ -1467,7 +1451,6 @@
         if (els.adminJoinModal) els.adminJoinModal.classList.add('hidden');
     }
 
-    var _adminModalMode = 'start';
 
     function _readName() {
         var name = els.adminNameInput ? els.adminNameInput.value.trim() : '';
@@ -1513,28 +1496,6 @@
         };
     }
 
-    function doStartGame() {
-        var name = _readName();
-        if (!name) return;
-
-        if (els.adminJoinBtn) {
-            els.adminJoinBtn.disabled = true;
-            var btnLabelEl = document.getElementById('admin-join-btn-label');
-            if (btnLabelEl) btnLabelEl.textContent = _t('admin.starting');
-        }
-
-        sessionStorage.setItem('quizify_admin_name', name);
-        send('start_game', _buildStartGamePayload());
-
-        setTimeout(function () {
-            if (!_c._redirecting) {
-                redirectToPlayer(name);
-            }
-        }, 3000);
-
-        closeAdminJoinModal();
-    }
-
     function doJoinAsPlayer() {
         var name = _readName();
         if (!name) return;
@@ -1560,14 +1521,13 @@
     }
 
     function _submitAdminModal() {
-        if (_adminModalMode === 'join') doJoinAsPlayer();
-        else doStartGame();
+        doJoinAsPlayer();
     }
 
     function setupAdminJoinModal() {
         on(els.participateBtn, 'click', function () {
             if (_c._adminJoinedAs) return;
-            openAdminJoinModal('join');
+            openAdminJoinModal();
         });
         on(els.adminCancelBtn, 'click', closeAdminJoinModal);
 
@@ -1983,14 +1943,6 @@
 
     function _syncHouseChildState() {
         _syncRoomMatrix();
-        var on = _houseEls.enable ? !!_houseEls.enable.checked : false;
-        var sub = _houseEls.children;
-        if (sub) {
-            sub.classList.toggle('is-disabled', !on);
-            sub.querySelectorAll('input, select, button').forEach(function (el) {
-                el.disabled = !on;
-            });
-        }
     }
 
     function _detectHousePreset(cfg) {
@@ -2329,7 +2281,6 @@
     function _initHouseToggles() {
         _houseEls = {
             enable: document.getElementById('house-enable-toggle'),
-            children: document.getElementById('house-children'),
             presets: document.getElementById('house-presets'),
             presetHint: document.getElementById('house-preset-hint'),
             advBtn: document.getElementById('house-advanced-btn'),
@@ -3122,7 +3073,6 @@
     var POWERUP_BANNER_MS = 4000;
     var POWERUP_BANNER_EXIT_MS = 260;
     var SCORE_DELTA_MS = 4000;
-    var BOARD_POWERUPS = window.QuizifyRenderShared.POWERUP_SPECS;
     var POWERUP_CLASSES = {
         name: 'powerup-banner-name',
         points: 'powerup-banner-points'
@@ -3287,9 +3237,9 @@
 
 (function () {
     'use strict';
-    const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
+    const { _pushTtsConfig, _pushHouseConfig } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     let ws = null;
@@ -3406,7 +3356,6 @@
     const els = {
         categoryChips: document.getElementById('category-chips'),
         heroPackChips: document.getElementById('hero-pack-chips'),
-        categorySummary: document.getElementById('category-summary'),
         featuredSpotlight: document.getElementById('featured-spotlight'),
         spotlightTitle: document.getElementById('spotlight-title'),
         spotlightMeta: document.getElementById('spotlight-meta'),
@@ -3415,10 +3364,8 @@
         roundsChips: document.getElementById('rounds-chips'),
         timerChips: document.getElementById('timer-chips'),
         languageChips: document.getElementById('language-chips'),
-        gameSettingsSummary: document.getElementById('game-settings-summary'),
         qrContainer: document.getElementById('qr-container'),
         dashboardLink: document.getElementById('dashboard-link'),
-        lobbyPlayerCount: document.getElementById('lobby-player-count'),
         lobbyPlayerChips: document.getElementById('lobby-player-chips'),
         lobbyPlayersEmpty: document.getElementById('lobby-players-empty'),
         startGameBtn: document.getElementById('start-game-btn'),
@@ -3905,9 +3852,6 @@
                 (msg.reactions || []).forEach(function (r) {
                     showAdminReaction(r.emoji);
                 });
-                break;
-            case 'reaction':
-                showAdminReaction(msg.emoji);
                 break;
             case 'reaction_bonus':
                 handleReactionBonus(msg);
