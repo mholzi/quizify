@@ -1,8 +1,9 @@
 {
   "name": "Kunst & Literatur",
   "language": "de",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "trivia",
+  "icon": "palette",
   "questions": [
     {
       "id": "kunst_de_001",

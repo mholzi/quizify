@@ -1,8 +1,9 @@
 {
   "name": "Picture Round",
   "language": "en",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "trivia",
+  "icon": "picture",
   "questions": [
     {
       "id": "pic-en-001",

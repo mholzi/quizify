@@ -637,7 +637,8 @@
     "science": "Sciences",
     "history": "Histoire",
     "food": "Cuisine",
-    "tech": "Tech"
+    "tech": "Tech",
+    "holidays": "Fêtes et plus"
   },
   "packSubmit": {
     "wishTile": {

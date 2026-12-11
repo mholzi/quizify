@@ -546,6 +546,32 @@ _THEME_ICONS = {
     "trivia": "🖼️",
 }
 
+# Per-pack icon keys (#1435): packs that share one theme (``trivia``) name
+# their own glyph in the pack JSON (``"icon": "christmas"``). The emoji is the
+# server-rendered stand-in the client swaps for the SVG of the same key
+# (www/js/icons.js); an unknown key falls back to the theme's icon.
+_PACK_ICONS = {
+    "christmas": "🎄",
+    "fireworks": "🎆",
+    "pumpkin": "🎃",
+    "kid": "🧒",
+    "palette": "🎨",
+    "gamepad": "🎮",
+    "picture": "🖼️",
+    "estimate": "📏",
+}
+
+
+def _pack_icon(meta: dict) -> tuple[str, str]:
+    """``(icon key, emoji)`` for a pack: its own icon, else its theme's."""
+    key = meta.get("icon", "") or ""
+    if isinstance(key, str) and key in _PACK_ICONS:
+        return key, _PACK_ICONS[key]
+    theme = meta.get("theme", "") or ""
+    if not isinstance(theme, str):
+        theme = ""
+    return "", _THEME_ICONS.get(theme, "🎲")
+
 # ---------------------------------------------------------------------------
 # Data-driven admin chips (#335). The language selector and the category/pack
 # grid in admin.html are no longer hand-maintained HTML — they are rendered
@@ -752,7 +778,7 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
         theme = meta.get("theme", "") or ""
         if not isinstance(theme, str):
             theme = ""
-        icon = _THEME_ICONS.get(theme, "🎲")
+        icon_key, icon = _pack_icon(meta)
         count = meta.get("question_count", 0)
         unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
         name_esc = _html.escape(name)
@@ -762,6 +788,9 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
             f'data-theme="{_html.escape(theme, quote=True)}" '
             f'data-icon="{icon}" data-count="{int(count)}"'
         )
+        if icon_key:
+            attrs += f' data-icon-key="{icon_key}"'
+
         # #890: how many of the pack's questions have an answer grid. Lightning,
         # the Hot Seat and the final wager all skip estimate questions, so a
         # selection whose cards add up to zero here cannot feed any of them and
@@ -939,8 +968,7 @@ def _build_featured_response(
 
     # Theme is captured into pack metadata at load time (#309), so community
     # packs resolve their real icon without re-reading the pack JSON.
-    theme = meta.get("theme", "") or ""
-    icon = _THEME_ICONS.get(theme, "🎲")
+    _icon_key, icon = _pack_icon(meta)
 
     unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
     sub = _FEATURED_SUB_TEXT.get(lang, _FEATURED_SUB_TEXT["en"])[logic_used]

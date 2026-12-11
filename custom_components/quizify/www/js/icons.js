@@ -29,13 +29,21 @@
         food: '<path d="M7 3v18M5 3v6a2 2 0 0 0 4 0V3"/><path d="M16 3c-1.6 0-2.5 2.2-2.5 5s1 4 2.5 4 2.5-1.2 2.5-4-.9-5-2.5-5zM16 12v9"/>',
         tech: '<path d="M9.5 18h5M11 21h2"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.8.7 1.3 1.5 1.3 2.4h5c0-.9.5-1.7 1.3-2.4A6 6 0 0 0 12 3z"/>',
         worldcup: '<path d="M7 4h10v4a5 5 0 0 1-10 0V4z"/><path d="M7 6H4v1a3.5 3.5 0 0 0 3.5 3.5M17 6h3v1a3.5 3.5 0 0 1-3.5 3.5"/><path d="M12 13v4M9 20h6M10 20a2 2 0 0 1 2-2 2 2 0 0 1 2 2"/>',
-        // The packs that don't fit a subject theme — picture rounds and
-        // estimation (#537, #275). Without an entry they fell through to
-        // ``mixed``, so "Bilderrätsel", "Schätzfragen" and "Gemischt" wore
-        // the same glyph, and "Mixed" means something else entirely (every
-        // pack at once). A framed picture reads for both: the estimation
-        // packs are the other kind of "look at this and judge".
-        trivia: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle class="d" cx="8.5" cy="10" r="1.3"/><path d="M4 17l4.5-4.5 3 3L15 11l5 5"/>'
+        // The packs that don't fit a subject theme ship ``theme: trivia`` and
+        // pick their own glyph with a per-pack ``icon`` key (#1435). ``picture``
+        // is the framed picture the picture rounds always wore (#537, #275);
+        // ``estimate`` a ruler for the other kind of "look at this and judge".
+        // ``trivia`` itself is the generic "holidays & more" glyph: the theme
+        // tab, and any trivia pack without an icon key of its own.
+        trivia: '<path d="M12 3.5l2.4 5.2 5.6.6-4.2 3.8 1.2 5.6-5-2.9-5 2.9 1.2-5.6L4 9.3l5.6-.6z"/>',
+        picture: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle class="d" cx="8.5" cy="10" r="1.3"/><path d="M4 17l4.5-4.5 3 3L15 11l5 5"/>',
+        estimate: '<rect x="3" y="9" width="18" height="6" rx="1.5"/><path d="M7 9v3M11 9v2M15 9v3M19 9v2"/>',
+        christmas: '<path d="M12 3l5 6h-3l4 5H6l4-5H7z"/><path d="M12 14v7M9 21h6"/>',
+        fireworks: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/><circle class="d" cx="12" cy="12" r="1.2"/>',
+        pumpkin: '<path d="M12 6c-5 0-8 3-8 7s3 6 8 6 8-2 8-6-3-7-8-7z"/><path d="M12 6V3"/><path d="M9 12l1 1M15 12l-1 1M9 16h6"/>',
+        kid: '<circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/>',
+        palette: '<path d="M12 3a9 9 0 100 18c1 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 004-4c0-5-4-10-9-10z"/><circle class="d" cx="8" cy="10" r="1"/><circle class="d" cx="12" cy="7" r="1"/><circle class="d" cx="16" cy="10" r="1"/>',
+        gamepad: '<rect x="2" y="8" width="20" height="10" rx="5"/><path d="M7 11v4M5 13h4"/><circle class="d" cx="16" cy="12" r="1"/><circle class="d" cx="18" cy="14" r="1"/>'
     };
 
     // UI line icons keyed by a semantic name (NOT a theme). Used for the
@@ -91,8 +99,16 @@
     var CATEGORY_TINT = {
         mixed: 'mix', geography: 'coral', nature: 'sage', popculture: 'sky',
         sport: 'sun', music: 'coral', science: 'sage', history: 'sky',
-        food: 'sun', tech: 'coral', worldcup: 'sun', trivia: 'sage'
+        food: 'sun', tech: 'coral', worldcup: 'sun', trivia: 'sage',
+        picture: 'sage', estimate: 'sun', christmas: 'sage', fireworks: 'sun',
+        pumpkin: 'coral', kid: 'sky', palette: 'coral', gamepad: 'sky'
     };
+
+    // Is there a glyph for this key? (A pack's own icon key may be unknown to
+    // an older client; the caller then falls back to the pack's theme.)
+    function has(key) {
+        return Object.prototype.hasOwnProperty.call(CATEGORY_ICON_SVG, key);
+    }
 
     // Returns the inner SVG markup (paths only) for a theme, or the mixed
     // fallback. Use when you need to inject into an existing <svg>.
@@ -125,6 +141,7 @@
         UI_ICON_SVG: UI_ICON_SVG,
         inner: inner,
         icon: icon,
+        has: has,
         tint: tint,
         uiIcon: uiIcon
     };
