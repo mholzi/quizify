@@ -190,16 +190,7 @@ async def handle_start_game(
             auto_advance=auto_advance,
         )
     except ValueError as err:
-        # start_game raises two distinct ValueErrors: a wrong-phase
-        # "already started" and an empty-pack "no questions". Surface the
-        # right code instead of always reporting ALREADY_STARTED (#308):
-        # an empty/missing pack is a NO_QUESTIONS_REMAINING condition.
-        code = (
-            ERR_NO_QUESTIONS_REMAINING
-            if str(err) == ERR_NO_QUESTIONS_REMAINING
-            else ERR_GAME_ALREADY_STARTED
-        )
-        await handler.conn.send_error(ws, code, str(err))
+        await handler.conn.send_error(ws, _start_error_code(err), str(err))
         return
 
     # Socket-independent continuation (TTS config, grace, first question).
@@ -543,6 +534,17 @@ async def admin_action_resume(
     return True
 
 
+def _start_error_code(err: ValueError) -> str:
+    """Error code for a ``start_game`` ValueError (#308).
+
+    It raises a wrong-phase "already started" and an empty-pack "no
+    questions"; the latter is a NO_QUESTIONS_REMAINING condition.
+    """
+    if str(err) == ERR_NO_QUESTIONS_REMAINING:
+        return ERR_NO_QUESTIONS_REMAINING
+    return ERR_GAME_ALREADY_STARTED
+
+
 async def handle_play_again(
     handler: GameCommandPort,
     ws: web.WebSocketResponse,
@@ -570,7 +572,9 @@ async def handle_play_again(
     try:
         game_state.start_game(**settings)
     except ValueError as err:
-        await handler.conn.send_error(ws, ERR_GAME_ALREADY_STARTED, str(err))
+        # #1423: same mapping as handle_start_game (an empty pool is not
+        # "already started").
+        await handler.conn.send_error(ws, _start_error_code(err), str(err))
         return
     # Snapshot the freshly-minted game_id before the grace sleep (#352) —
     # same concurrency guard as _handle_start_game: a reset_game or a
