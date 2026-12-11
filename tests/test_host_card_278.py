@@ -52,7 +52,7 @@ EXPECTED_ACTIONS: dict[str, str | None] = {
     "QUESTION_ACTIVE": "admin_skip",
     "ANSWER_REVEAL": "next_question",
     "PAUSED": "resume_game",
-    "FINALE": "play_again",
+    "FINALE": "back_to_lobby",  # #1436: Play again is the secondary button
     "LIGHTNING": None,
     "LIGHTNING_RECAP": "next_question",
     "HOT_SEAT_AUCTION": None,
