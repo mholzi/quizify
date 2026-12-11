@@ -34,11 +34,10 @@ from custom_components.quizify.const import (
     ERR_HOST_PLAYER_NOT_FOUND,
     ERR_HOST_SCORING_LOCKED,
     ERR_INVALID_ACTION,
-    ERR_NO_QUESTIONS_REMAINING,
     ERR_NOT_FINALE,
     coerce_auto_advance,
 )
-from custom_components.quizify.game.state import GamePhase
+from custom_components.quizify.game.state import GamePhase, StartGameError
 from custom_components.quizify.server.serializers import serialize_scoring_status
 from custom_components.quizify.server.start_settings import _coerce_toggle
 
@@ -305,7 +304,7 @@ async def admin_action_start_game(
     packs, medium, 10 rounds, German — no matter what they had set up.
     """
     if game_state.phase != GamePhase.LOBBY:
-        raise ValueError(ERR_GAME_ALREADY_STARTED)
+        raise StartGameError(ERR_GAME_ALREADY_STARTED)
     settings = handler.resolve_start_settings(game_state, preset, overrides)
     # start_game() re-raises ERR_GAME_ALREADY_STARTED /
     # ERR_NO_QUESTIONS_REMAINING which the service surfaces to the host.
@@ -541,10 +540,11 @@ def _start_error_code(err: ValueError) -> str:
     """Error code for a ``start_game`` ValueError (#308).
 
     It raises a wrong-phase "already started" and an empty-pack "no
-    questions"; the latter is a NO_QUESTIONS_REMAINING condition.
+    questions"; the typed error carries which one as ``code`` (#1429),
+    so rewording the message cannot change the answer.
     """
-    if str(err) == ERR_NO_QUESTIONS_REMAINING:
-        return ERR_NO_QUESTIONS_REMAINING
+    if isinstance(err, StartGameError):
+        return err.code
     return ERR_GAME_ALREADY_STARTED
 
 

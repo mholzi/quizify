@@ -30,7 +30,7 @@ if TYPE_CHECKING:
 #: Hard caps. A JSON file that grows without limit is a slow leak, and the
 #: chip row stops being one-tap long before twenty entries.
 MAX_PRESETS = 20
-MAX_NAME_LENGTH = 40
+MAX_PRESET_NAME_LENGTH = 40
 
 #: Fields a preset carries. Deliberately NOT the TTS / house settings: those
 #: belong to devices, not to the shape of an evening, and a preset that
@@ -141,9 +141,9 @@ def _validate(payload: dict[str, Any]) -> dict[str, Any]:
     name = str(payload.get("name", "")).strip()
     if not name:
         raise PresetValidationError("name is required", "name_required")
-    if len(name) > MAX_NAME_LENGTH:
+    if len(name) > MAX_PRESET_NAME_LENGTH:
         raise PresetValidationError(
-            f"name must be at most {MAX_NAME_LENGTH} characters", "name_too_long"
+            f"name must be at most {MAX_PRESET_NAME_LENGTH} characters", "name_too_long"
         )
 
     record: dict[str, Any] = {

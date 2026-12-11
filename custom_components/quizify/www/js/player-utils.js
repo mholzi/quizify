@@ -56,10 +56,6 @@
     // the 30-second mark it says so honestly with a "Connect now" button.
     var MAX_RECONNECT_DELAY_MS = 30000;
     var LONG_OUTAGE_MS = 30000;
-    // Name limit lives in utils.js (QuizifyUtils.MAX_NAME_LENGTH) so the
-    // player flow and the admin modal share one rule. Mirror it locally
-    // for any legacy reference; validateName() delegates to the shared one.
-    var MAX_NAME_LENGTH = (window.QuizifyUtils && window.QuizifyUtils.MAX_NAME_LENGTH) || 20;
     // The two session-storage key names live in QuizifyClientCore since #787
     // — the host page writes them too, and one owner is the point.
 
@@ -770,21 +766,9 @@
     // ============================================
 
     function validateName(name) {
-        // Delegate to the shared, i18n-aware validator (utils.js). Kept as
-        // a thin wrapper so player-core's pu.validateName() calls are
-        // unchanged. Falls back to a local check only if utils.js somehow
-        // didn't load (it's a hard dependency, loaded before this bundle).
-        if (utils && utils.validateName) {
-            return utils.validateName(name);
-        }
-        var trimmed = (name || '').trim();
-        if (!trimmed) {
-            return { valid: false, error: 'Please enter a name' };
-        }
-        if (trimmed.length > MAX_NAME_LENGTH) {
-            return { valid: false, error: 'Name too long (max ' + MAX_NAME_LENGTH + ' characters)' };
-        }
-        return { valid: true, name: trimmed };
+        // Delegate to the shared, i18n-aware validator (utils.js, a hard
+        // dependency loaded before this bundle).
+        return utils.validateName(name);
     }
 
     // ============================================

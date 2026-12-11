@@ -22,19 +22,9 @@
     'use strict';
 
     // Same escape as utils.js, resolved at call time rather than load time so
-    // the module order can never make this silently stop escaping. The inline
-    // copy is the fallback for a page that has not loaded utils.js — it is
-    // deliberately identical, not "close enough".
+    // the module order can never make this silently stop escaping.
     function _esc(value) {
-        var u = window.QuizifyUtils;
-        if (u && u.escapeHtml) return u.escapeHtml(value);
-        if (value == null) return '';
-        return String(value)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;')
-            .replace(/'/g, '&#39;');
+        return window.QuizifyUtils.escapeHtml(value);
     }
 
     /** Translate, or fall back to the caller's English when the key is unset.

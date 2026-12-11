@@ -183,9 +183,8 @@
 
     // Tiny helpers — keep scope tight.
     function _escape(s) {
-        return String(s == null ? '' : s)
-            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        // #1429: the one shared escape (utils.js loads first).
+        return pu.escapeHtml(s);
     }
     function _hexWithAlpha(hex, alpha) {
         // Accepts #RRGGBB or already-rgba/var() — fallback to original.

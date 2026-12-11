@@ -456,15 +456,7 @@
     'use strict';
 
     function _esc(value) {
-        var u = window.QuizifyUtils;
-        if (u && u.escapeHtml) return u.escapeHtml(value);
-        if (value == null) return '';
-        return String(value)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;')
-            .replace(/'/g, '&#39;');
+        return window.QuizifyUtils.escapeHtml(value);
     }
 
     function _t(key, fallback, vars) {
