@@ -3206,6 +3206,7 @@ footer {
 }
 .timer-custom-row[hidden] { display: none; }
 .timer-custom-input { width: 6em; text-align: center; }
+.timer-custom-input.invalid, .timer-custom-input[aria-invalid="true"] { border-color: var(--color-error); }
 .timer-custom-unit { opacity: 0.7; font-size: var(--fs-2); }
 .end-container {
     display: flex;

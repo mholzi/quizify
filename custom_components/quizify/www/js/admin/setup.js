@@ -1177,6 +1177,16 @@
         return Math.min(TIMER_MAX, Math.max(TIMER_MIN, n));
     }
 
+    // #1446: mark the custom field while the typed number is outside 5-300
+    // (the field's invalid styling, no new text); cleared once it is in range,
+    // empty, or corrected on 'change'.
+    function _flagTimerRange(input) {
+        var n = parseInt(input.value, 10);
+        var bad = input.value !== '' && !(n >= TIMER_MIN && n <= TIMER_MAX);
+        input.classList.toggle('invalid', bad);
+        input.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    }
+
     // One writer for the timer: a preset value with a chip lights that chip,
     // anything else (or an explicit Custom pick) lights Custom + the field.
     function _setTimer(v, forceCustom) {
@@ -1306,6 +1316,7 @@
         if (timerCustomInput) {
             on(timerCustomInput, 'input', function () {
                 var n = parseInt(timerCustomInput.value, 10);
+                _flagTimerRange(timerCustomInput);
                 if (n >= TIMER_MIN && n <= TIMER_MAX) {
                     selectedTimer = n;
                     updateSettingsSummary();
@@ -1313,6 +1324,7 @@
             });
             on(timerCustomInput, 'change', function () {
                 _setTimer(_clampTimer(timerCustomInput.value, selectedTimer), true);
+                _flagTimerRange(timerCustomInput);
             });
         }
         if (lightningToggle) {
