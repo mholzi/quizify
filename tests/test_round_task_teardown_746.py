@@ -418,4 +418,6 @@ def test_every_registered_canceller_exists_and_is_callable() -> None:
         fn = getattr(QuizifyWebSocketHandler, canceller, None)
         assert callable(fn), f"{canceller} (for {attr}) is not a handler method"
         params = list(inspect.signature(fn).parameters)
-        assert params == ["self"], f"{canceller} must take no arguments but self"
+        # The module function names its first parameter ``handler``; it is the
+        # handler and nothing else (#1425).
+        assert len(params) == 1, f"{canceller} must take no arguments but the handler"
