@@ -605,6 +605,10 @@ Yes. The QR code uses whatever URL the admin's browser sees, so opening <code>/q
 
 The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes for each release are on the [GitHub releases page](https://github.com/mholzi/quizify/releases).
 
+### v1.30.0 — One More Round 🔁
+- **Next game, same crowd**: the finale's Next game button returns everyone to the lobby with seats and teams intact, and the lobby names the packs that will run (#1326, #1395, #1402)
+- Valentine's Day packs in four languages, first-time host pairing through a Home Assistant admin sign-in, and a custom timer from 5 to 300 seconds (#1374, #1404, #1328)
+
 ### v1.29.0 — Quizify Speaks French 🇫🇷
 - **French becomes the fourth full game language**: interface, narration and host setup in French, plus nineteen packs written in French from Geography to Halloween (#1260, #1262, #1306)
 - The TV names the player in the Hot Seat, guests can no longer take over a disconnected host's seat by typing its name, and a tap during a dropped connection no longer locks the phone (#1315, #1317, #1311, #1314)
