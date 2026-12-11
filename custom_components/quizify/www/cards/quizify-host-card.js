@@ -45,6 +45,11 @@
      * a "Connect now" button for the host who knows the server is back.
      */
     var MAX_BACKOFF_MS = 30000;
+    // #1452 (parity with #1035): while a Lightning question is live the server
+    // ticks at 1 Hz. Five seconds of silence is five missed ticks, so the
+    // socket is presumed half-open. Same window as client-core.js.
+    var STALL_TIMEOUT_MS = 5000;
+    var STALL_CHECK_MS = 1000;
 
     /*
      * #1183: a host step locks the card's buttons the moment it is sent — at
@@ -316,6 +321,12 @@
             this._retry = null;
             this._removed = false;
             this._freshAt = null;      // when the last frame arrived
+            // #1452: true between a Lightning question and its recap, the
+            // stretch in which the server ticks every second; the intro splash
+            // holds for seconds with no frame and is excluded.
+            this._lightningLive = false;
+            this._lastFrameAt = 0;
+            this._stallTimer = null;
             this._startError = '';     // a rejected quizify.start_game call
             this._onWake = this._onWake.bind(this);
             this._lang = 'en';
@@ -385,6 +396,7 @@
             if (this._lock) { clearTimeout(this._lock.timer); this._lock = null; }
             var ws = this._ws;
             this._ws = null;
+            this._stopStallWatch();
             if (ws) {
                 // Detach the handlers first (#1090): the close event fires
                 // later, possibly after a re-attach opened a new socket, and
@@ -468,9 +480,45 @@
                 return;
             }
             this._ws = ws;
+            this._stopStallWatch();
+            this._lightningLive = false;
+            this._lastFrameAt = Date.now();
+
+            // The close path, shared by a real close and a detected stall.
+            function dropped() {
+                if (self._ws !== ws) return;
+                self._ws = null;
+                self._stopStallWatch();
+                if (!self._refused) self._status = 'offline';
+                self._render();
+                self._scheduleRetry();
+            }
+
+            // #1452: the stall watchdog the other surfaces got in #1035. A
+            // half-open socket fires neither onclose nor onerror, so the card
+            // would keep showing a frozen Lightning round with a green dot.
+            // While a question is live, silence past the window drops the
+            // socket and takes the reconnect path whose game_state restores
+            // the view.
+            this._stallTimer = setInterval(function () {
+                if (self._ws !== ws || ws.readyState !== 1 /* OPEN */) return;
+                if (!self._lightningLive) return;
+                if (Date.now() - self._lastFrameAt < STALL_TIMEOUT_MS) return;
+                if (window.console && console.warn) {
+                    console.warn('[Quizify host card] No frame for ' + STALL_TIMEOUT_MS +
+                        'ms during a live round, reconnecting');
+                }
+                // Detach first so a late close cannot schedule a second retry.
+                ws.onopen = ws.onmessage = ws.onclose = ws.onerror = null;
+                try { ws.close(); } catch (e) { /* already gone */ }
+                dropped();
+            }, STALL_CHECK_MS);
+            // Never keep a non-browser host (a test harness) alive for it.
+            if (this._stallTimer && this._stallTimer.unref) this._stallTimer.unref();
 
             ws.onopen = function () {
                 if (self._ws !== ws) return;
+                self._lastFrameAt = Date.now();
                 self._attempts = 0;
                 self._retryDelay = 0;
                 if (!self._refused) self._status = 'online';
@@ -484,18 +532,13 @@
             // the buttons rendering game_state but sending nothing.
             ws.onmessage = function (evt) {
                 if (self._ws !== ws) return;
+                self._lastFrameAt = Date.now();
                 var msg;
                 try { msg = JSON.parse(evt.data); } catch (e) { return; }
                 self._handleMessage(msg);
             };
 
-            ws.onclose = function () {
-                if (self._ws !== ws) return;
-                self._ws = null;
-                if (!self._refused) self._status = 'offline';
-                self._render();
-                self._scheduleRetry();
-            };
+            ws.onclose = dropped;
 
             ws.onerror = function () { /* onclose does the reconnecting */ };
         }
@@ -512,6 +555,15 @@
          */
         _handleMessage(msg) {
             var self = this;
+            // #1452: arm the stall watchdog from the frame type. Kept out of
+            // the switch below, which lists only what the card renders.
+            var kind = msg.type || msg.event;
+            if (kind === 'lightning_question' || kind === 'lightning_tick') {
+                this._lightningLive = true;
+            } else if (kind === 'lightning_splash' || kind === 'lightning_recap'
+                    || kind === 'game_state' || kind === 'game_reset') {
+                this._lightningLive = false;
+            }
             if (this._status === 'online') this._freshAt = new Date();
             if (msg.admin_session_token && window.QuizifyUtils) {
                 window.QuizifyUtils.writeAdminToken(msg.admin_session_token);
@@ -582,6 +634,13 @@
          * up again the moment the dashboard is looked at or the network
          * returns.
          */
+        _stopStallWatch() {
+            if (this._stallTimer !== null) {
+                clearInterval(this._stallTimer);
+                this._stallTimer = null;
+            }
+        }
+
         _scheduleRetry() {
             if (this._removed || this._retry) return;
             if (typeof document !== 'undefined' && document.hidden) return;
