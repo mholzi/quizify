@@ -1276,6 +1276,19 @@
     background: rgba(232, 138, 127, 0.10);
     box-shadow: 0 4px 13px rgba(232, 138, 127, 0.16);
 }
+.hero-cat-tile .pack-card-season-badge {
+    align-self: flex-start;
+    max-width: 100%;
+    padding: 0 var(--space-sm);
+    border-radius: var(--radius-full);
+    background: var(--color-accent-brand-bg);
+    color: var(--coral-ink);
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: var(--fs-1);
+    font-weight: 700;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
 .hero-cat-tile.active::after {
     content: "\2713";
     position: absolute;

@@ -104,6 +104,35 @@
     // nothing to exclude and the hero feature card hides itself.
     var _FEATURED_PACK_THEME = 'worldcup';
 
+    // #1415: the hero card follows /api/quizify/featured-pack for the active
+    // language: the in-season pack (Christmas 1-26 Dec, New Year's Eve 27 Dec -
+    // 6 Jan, ...) when one exists, otherwise the endpoint's regular pick, which
+    // never lands on a pack whose season window is closed. `_heroPick` holds
+    // the answer per language ({value, label}; label is '' outside a season);
+    // until it arrives the card stays hidden rather than recommending a pack
+    // that may be out of season. `_seasonLabels` maps every pack that is in
+    // season today to its badge label, for the tiles under the hero.
+    var _heroPick = {};
+    var _seasonLabels = {};
+
+    function _heroPackSlug() {
+        var pick = _heroPick[_c.selectedLanguage];
+        return (pick && pick.value) || '';
+    }
+
+    function _heroSeasonLabel(slug) {
+        return _seasonLabels[slug] || '';
+    }
+
+    // The pack the hero card stands for: kept off the tile grid so it is not
+    // listed twice. Before the answer arrives that is the World Cup pack, as
+    // it always was.
+    function _isHeroPack(chip) {
+        var slug = _heroPackSlug();
+        if (slug) return chip.dataset.value === slug;
+        return chip.dataset.theme === _FEATURED_PACK_THEME;
+    }
+
     // SVG line icons + accent tints now live in the shared module
     // (www/js/icons.js, loaded before admin.js) so both admin and player
     // JS reuse one glyph set (issue #212). These thin aliases keep the
@@ -126,7 +155,7 @@
         if (!els.categoryChips) return [];
         var out = [];
         els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (c) {
-            if (c.dataset.theme === _FEATURED_PACK_THEME) return;
+            if (_isHeroPack(c)) return;
             if (c.dataset.lang === _c.selectedLanguage) out.push(c);
         });
         return out;
@@ -146,10 +175,13 @@
         if (!els.heroPackChips || !els.categoryChips) return;
         els.heroPackChips.innerHTML = '';
         var singlePack = _gridPackChipsForLang().length === 1;
+        // #1415: in-season packs lead the grid (stable: the rest keep their order).
+        var seasonTiles = [];
+        var otherTiles = [];
         els.categoryChips.querySelectorAll('.chip').forEach(function (cat) {
             var value = cat.dataset.value;
-            // World Cup packs live on the hero feature card, not the grid.
-            if (cat.dataset.theme === _FEATURED_PACK_THEME) return;
+            // The hero pack lives on the hero feature card, not the grid.
+            if (_isHeroPack(cat)) return;
             // AC2: with only one pack for this language, the "Mixed" tile is
             // redundant — skip it (the lone pack auto-selects below).
             if (value === 'mixed' && singlePack) return;
@@ -188,6 +220,8 @@
             // other label on the page.
             _carryI18nKey(nameEl, tileName);
             _carryI18nKey(countEl, tileCount);
+            var seasonLabel = _heroSeasonLabel(value);
+            if (seasonLabel) _applySeasonalBadge(tile, seasonLabel);
             tile.addEventListener('click', function () {
                 // Proxy to the real category chip so all existing selection
                 // logic (mixed/single/multi + summary) runs unchanged.
@@ -196,6 +230,9 @@
                 syncHeroPackChips();
                 syncHeroFeatureCardState();
             });
+            (seasonLabel ? seasonTiles : otherTiles).push(tile);
+        });
+        seasonTiles.concat(otherTiles).forEach(function (tile) {
             els.heroPackChips.appendChild(tile);
         });
         // AC2: when the language has a single pack and Mixed is still the
@@ -246,19 +283,66 @@
         return null;
     }
 
-    // Reflect the World Cup pack's selected state on the featured card (active
+    // #1415: the pack chip behind the hero card for the active language: the
+    // featured-pack answer once it is in, the World Cup chip before that.
+    function _heroFeatureChipForLang() {
+        if (!els.categoryChips) return null;
+        var slug = _heroPackSlug();
+        if (!slug) return _worldCupChipForLang();
+        var chip = els.categoryChips.querySelector('.chip[data-value="' + slug + '"]');
+        return (chip && chip.dataset.lang === _c.selectedLanguage) ? chip : null;
+    }
+
+    // Repaint the existing hero card from a pack chip: same elements, new
+    // words. The season label takes the place of the "New" tag; without a
+    // season the tag and its separator are dropped. The i18n keys come off
+    // the texts so a language sweep cannot put World Cup back.
+    function _paintHeroFeatureCard(chip, label) {
+        var card = els.heroFeatureCard;
+        var nameEl = chip.querySelector('.pack-card-name');
+        var countEl = chip.querySelector('.pack-card-count');
+        var titleEl = card.querySelector('.hero-feature-title');
+        var descEl = card.querySelector('.hero-feature-desc');
+        var eyebrow = card.querySelector('.hero-feature-eyebrow');
+        var badge = card.querySelector('.hero-feature-badge');
+        card.dataset.feature = chip.dataset.value;
+        if (titleEl) {
+            titleEl.removeAttribute('data-i18n');
+            titleEl.textContent = nameEl ? nameEl.textContent : chip.dataset.value;
+        }
+        if (descEl) {
+            descEl.removeAttribute('data-i18n');
+            descEl.textContent = countEl ? countEl.textContent : '';
+        }
+        if (eyebrow && eyebrow.children.length > 1) {
+            var tag = eyebrow.children[1];
+            var sep = tag.previousSibling;
+            tag.removeAttribute('data-i18n');
+            tag.textContent = label;
+            tag.classList.toggle('hidden', !label);
+            if (sep && sep.nodeType === 3) sep.nodeValue = label ? ' \u00b7 ' : '';
+        }
+        if (badge && window.QuizifyIcons) {
+            badge.innerHTML = window.QuizifyIcons.icon(chip.dataset.theme || 'mixed');
+        }
+    }
+
+    // Reflect the hero pack's selected state on the featured card (active
     // border + checkmark), mirroring the category chip for the active language.
-    // When the active language has no World Cup pack, hide the card entirely so
-    // a language like Spanish never shows a non-functional World Cup tile.
+    // With no hero pack for the language (or none yet) the card is hidden, so
+    // a language like Spanish never shows a non-functional tile and no
+    // out-of-season pack is recommended while the answer is in flight.
     function syncHeroFeatureCardState() {
         if (!els.heroFeatureCard || !els.categoryChips) return;
-        var cat = _worldCupChipForLang();
-        if (!cat) {
+        var cat = _heroFeatureChipForLang();
+        var pick = _heroPick[_c.selectedLanguage];
+        if (!cat || !pick || !pick.value) {
             els.heroFeatureCard.classList.add('hidden');
             els.heroFeatureCard.classList.remove('active');
             els.heroFeatureCard.setAttribute('aria-pressed', 'false');
             return;
         }
+        _paintHeroFeatureCard(cat, pick.label || '');
         els.heroFeatureCard.classList.remove('hidden');
         var active = cat.classList.contains('active');
         els.heroFeatureCard.classList.toggle('active', active);
@@ -289,13 +373,19 @@
             .then(function (resp) { return resp.ok ? resp.json() : null; })
             .then(function (packs) {
                 if (!packs) return;
+                var labels = {};
                 Object.keys(packs).forEach(function (slug) {
                     var meta = packs[slug];
                     if (!meta || !meta.is_seasonal || !meta.season_label) return;
+                    labels[slug] = meta.season_label;
                     var chip = els.categoryChips.querySelector(
                         '.chip[data-value="' + slug + '"]');
                     _applySeasonalBadge(chip, meta.season_label);
                 });
+                // #1415: the first-screen tiles carry the badge too, and the
+                // in-season ones lead the grid.
+                _seasonLabels = labels;
+                buildHeroPackChips();
             })
             .catch(function (e) {
                 console.warn('[quizify] applySeasonalBadges failed:', e);
@@ -371,6 +461,12 @@
                 if (data && data.value && data.title) {
                     _featuredCache[lang] = data;
                     _paintFeatured(lang, data);
+                    // #1415: the hero card follows the same answer.
+                    _heroPick[lang] = {
+                        value: data.value,
+                        label: (data.is_seasonal && data.season_label) ? data.season_label : ''
+                    };
+                    buildHeroPackChips();
                 } else {
                     // Backend has nothing to feature for this language — only
                     // hide if the synchronous fallback didn't already paint a
@@ -1905,6 +2001,7 @@
         _renderNextGameCard: _renderNextGameCard,
         _packsEditedByHost: _packsEditedByHost,
         _worldCupChipForLang: _worldCupChipForLang,
+        _heroFeatureChipForLang: _heroFeatureChipForLang,
         syncHeroFeatureCardState: syncHeroFeatureCardState,
         syncHeroPackChips: syncHeroPackChips,
         doStartGameNoJoin: doStartGameNoJoin,

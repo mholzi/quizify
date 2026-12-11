@@ -908,6 +908,13 @@ def _choose_featured_pack(
     rotation's analytics leg; then the per-language default.
     """
     seasonal_slug = pick_active_season(seasons, today)
+    if seasonal_slug is None:
+        # #1415: no season is open, so a pack that has a season window (World
+        # Cup in December, Halloween in March) is out of season and is never
+        # the recommendation. Only when nothing else exists does it stay.
+        always_on = {c: m for c, m in lang_packs.items() if seasons.get(c) is None}
+        if always_on:
+            lang_packs = always_on
     if seasonal_slug is not None:
         return seasonal_slug, "seasonal"
     if rotation == "most-played":
