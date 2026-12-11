@@ -2,6 +2,11 @@
 
 DOMAIN = "quizify"
 
+# The languages the UI, the question packs and the spoken phrases ship in (#1451).
+# Python reads this one tuple; the JS copies (``www/js/i18n.js``, the host card)
+# are pinned to it by ``tests/test_supported_languages_1451.py``.
+SUPPORTED_LANGUAGES = ("de", "en", "es", "fr")
+
 # Game configuration
 MAX_PLAYERS = 20
 # Solo play is allowed: a single player can run a full game (great for practice

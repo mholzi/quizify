@@ -27,13 +27,16 @@ streak clause appended to the reveal (#1185) and the three detour openings
 
 from __future__ import annotations
 
+from custom_components.quizify.const import (
+    SUPPORTED_LANGUAGES,  # noqa: F401 (re-export)
+)
+
 DEFAULT_LANGUAGE = "en"
 
-# Languages we ship spoken phrases for. These mirror the languages the UI and
-# the question packs ship in (de/en/es/fr) so a game is narrated in the language
-# it is played in; everything else falls back to English via
+# Languages we ship spoken phrases for: ``const.SUPPORTED_LANGUAGES`` (#1451),
+# the languages the UI and the question packs ship in, so a game is narrated in
+# the language it is played in; everything else falls back to English via
 # ``normalize_language``.
-SUPPORTED_LANGUAGES = ("de", "en", "es", "fr")
 
 # Word joining names in a spoken list ("Marco and Anna" / "Marco und Anna" /
 # "Marco y Anna"). Spanish swaps "y" for "e" before an i- sound — see

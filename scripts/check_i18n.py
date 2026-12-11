@@ -39,7 +39,7 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-LANGS = ("de", "en", "es", "fr")
+LANGS = ("de", "en", "es", "fr")  # keep equal to const.SUPPORTED_LANGUAGES (#1451 test)
 CATEGORIES = (
     "missing",
     "placeholder",

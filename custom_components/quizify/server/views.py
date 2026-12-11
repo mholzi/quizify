@@ -22,6 +22,7 @@ from typing import TYPE_CHECKING, Any
 
 from aiohttp import web
 
+from ..const import SUPPORTED_LANGUAGES
 from ..game.seasons import is_in_season, parse_season, pick_active_season
 from .context import require_ctx
 from .flag_store import FlagStore
@@ -582,7 +583,7 @@ _LANGUAGE_META = {
 }
 # Deterministic ordering for the language chips. Known languages first in this
 # order; any unknown language code is appended afterwards, alphabetically.
-_LANGUAGE_ORDER = ["de", "en", "es", "fr"]
+_LANGUAGE_ORDER = list(SUPPORTED_LANGUAGES)
 # A bundle file is named for its language: "de", or a region form like "pt-br".
 _LANG_CODE_RE = re.compile(r"[a-z]{2}(?:-[a-z]{2})?")
 
@@ -788,12 +789,9 @@ def _resolve_default_lang(ha_language: str | None) -> str:
     English (the historical default on the standalone dev server).
     """
     code = (ha_language or "").lower()
-    if code.startswith("de"):
-        return "de"
-    if code.startswith("es"):
-        return "es"
-    if code.startswith("fr"):
-        return "fr"
+    for lang in SUPPORTED_LANGUAGES:
+        if code.startswith(lang):
+            return lang
     return "en"
 
 
