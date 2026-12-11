@@ -60,7 +60,8 @@ def test_no_action_slips_back_below_a_supported_major() -> None:
     seen = set()
     for path in _workflows():
         for name, major in re.findall(
-            r"uses:\s*(actions/[\w-]+)@v(\d+)", path.read_text("utf-8")
+            r"uses:\s*(actions/[\w-]+)@[0-9a-f]{40}\s*#\s*v(\d+)",
+            path.read_text("utf-8"),
         ):
             if name not in MIN_MAJOR:
                 continue
@@ -73,6 +74,29 @@ def test_no_action_slips_back_below_a_supported_major() -> None:
     assert seen == set(MIN_MAJOR), (
         f"the scan did not find every guarded action, only {sorted(seen)}"
     )
+
+
+def test_every_third_party_action_is_pinned_to_a_commit_sha() -> None:
+    """#1420: a tag or branch ref can be re-pointed; a full SHA cannot.
+
+    Includes `hacs/action` and `home-assistant/actions/hassfest`, which ran from
+    `main` / `master`. The trailing `# <version>` comment is what dependabot
+    rewrites on a bump, so it is required too.
+    """
+    uses = []
+    for path in _workflows():
+        for line in path.read_text("utf-8").splitlines():
+            match = re.match(r"\s*-?\s*uses:\s*(\S+)(.*)", line)
+            if match and not match.group(1).startswith("./"):
+                uses.append((path.name, match.group(1), match.group(2)))
+    assert uses
+    for name, ref, rest in uses:
+        assert re.fullmatch(r"[\w./-]+@[0-9a-f]{40}", ref), (
+            f"{name}: {ref} is not pinned to a full commit SHA (#1420)"
+        )
+        assert re.match(r"\s*#\s*v?\d", rest), (
+            f"{name}: {ref} needs a trailing '# <version>' comment"
+        )
 
 
 def test_the_worker_contract_leg_runs_a_supported_node() -> None:

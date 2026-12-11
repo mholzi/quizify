@@ -11,12 +11,14 @@ version: 2
 updates:
   # --- GitHub Actions -------------------------------------------------------
   #
-  # Covers the `uses:` lines in .github/workflows/. Note what it does NOT cover:
-  # `hacs/action@main` and `home-assistant/actions/hassfest@master` in
-  # validate.yml are branch references, not versions, so they track upstream by
-  # themselves and dependabot has nothing to propose for them. That is
-  # deliberate — both validate against upstream rules that move without a commit
-  # here, which is also why validate.yml runs nightly.
+  # Covers the `uses:` lines in .github/workflows/. Every action is pinned to
+  # a full commit SHA with the release tag in a trailing comment (#1420);
+  # dependabot bumps the SHA and rewrites the comment. That includes
+  # `hacs/action` and `home-assistant/actions/hassfest`, which used to run from
+  # the moving `main` / `master` branches. They are now pinned to their latest
+  # release, so a rule change upstream reaches this repository as a reviewable
+  # dependabot PR instead of silently turning a nightly run red (or running new
+  # code with the job token unreviewed). validate.yml still runs nightly.
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
