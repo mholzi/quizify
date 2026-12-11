@@ -181,6 +181,11 @@ class LightningRound:
         self._answers: dict[int, dict[str, LightningAnswer]] = {}
         # Per-player shuffle for the CURRENT question (name -> shuffled->orig).
         self._shuffles: dict[str, list[int]] = {}
+        # Room (admin/TV) order for the CURRENT question (#1414): a shuffle of
+        # its own, so the big screen no longer shows pack-file order, where the
+        # correct answer usually sits first. Display only; scoring maps each
+        # player's tap through that player's own shuffle.
+        self._room_shuffle: list[int] = []
 
     # ------------------------------------------------------------------
     # Setup
@@ -350,9 +355,11 @@ class LightningRound:
         self._question_start = time.monotonic()
         self._answers[self.index] = {}
         self._shuffles = {}
+        self._room_shuffle = []
         q = self.current_question
         if q is None:
             return
+        self._room_shuffle = self._new_room_shuffle(len(q.answers))
         for name in self._players:
             order = list(range(len(q.answers)))
             random.shuffle(order)
@@ -384,6 +391,25 @@ class LightningRound:
         random.shuffle(order)
         self._shuffles[name] = order
         return order
+
+    @staticmethod
+    def _new_room_shuffle(n: int) -> list[int]:
+        """A permutation of ``range(n)`` that is never the identity (n >= 2)."""
+        order = list(range(n))
+        if n < 2:
+            return order
+        while order == list(range(n)):
+            random.shuffle(order)
+        return order
+
+    def room_answers(self) -> list[str]:
+        """Answer texts in the room (admin/TV) order for the current Q (#1414)."""
+        q = self.current_question
+        if q is None:
+            return []
+        if len(self._room_shuffle) != len(q.answers):
+            self._room_shuffle = self._new_room_shuffle(len(q.answers))
+        return [q.answers[i].text for i in self._room_shuffle]
 
     def shuffled_answers_for(self, name: str) -> list[str]:
         """Answer texts in this player's shuffled order for the current Q."""

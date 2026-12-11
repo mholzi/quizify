@@ -184,9 +184,15 @@ async def test_lightning_driver_reaches_every_seat_through_the_broadcaster(
         )
         assert frame["index"] == lr.index
         assert frame["num_questions"] == lr.num_questions
-    # The two screens that render an unshuffled board get the canonical order.
-    for label in ("admin", "dashboard"):
-        assert room.socks[label].one("lightning_question")["answers"] == canonical
+    # The two room screens get one shared shuffled order (#1414), never the
+    # pack-file order.
+    room_orders = [
+        room.socks[label].one("lightning_question")["answers"]
+        for label in ("admin", "dashboard")
+    ]
+    assert room_orders[0] == room_orders[1]
+    assert sorted(room_orders[0]) == sorted(canonical)
+    assert room_orders[0] != canonical
 
     # The clock and the recap are the room's, not one seat's.
     for label in room.socks:
