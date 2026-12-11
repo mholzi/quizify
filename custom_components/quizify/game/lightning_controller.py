@@ -20,6 +20,7 @@ import random
 from typing import TYPE_CHECKING
 
 from .phase_controller import GamePhase
+from .phase_transition import enter_phase
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from .lightning import LightningRound
@@ -195,12 +196,11 @@ class LightningController:
             self._fired = True
 
         self._round = lr
-        self._game.phase = GamePhase.LIGHTNING
         # Open on the intro splash (issue #201). In the auto flow (#285) the
         # WS loop advances out of it on a grace timer (no host tap);
         # begin_lightning_questions() still performs the transition.
         self._splash_pending = True
-        self._game._notify_state_callbacks()
+        enter_phase(self._game, GamePhase.LIGHTNING)
         return True
 
     def begin_lightning_questions(self) -> bool:
@@ -228,10 +228,9 @@ class LightningController:
     def finish_lightning_round(self) -> None:
         """Transition out of an active lightning round into its recap screen."""
         if self._game.phase == GamePhase.LIGHTNING:
-            self._game.phase = GamePhase.LIGHTNING_RECAP
             # Mid-game: persist, but keep this game's shown set (#1019).
             self._game._flush_history(end_of_game=False)
-            self._game._notify_state_callbacks()
+            enter_phase(self._game, GamePhase.LIGHTNING_RECAP)
 
     @property
     def in_lightning_detour(self) -> bool:
@@ -261,6 +260,5 @@ class LightningController:
         self._round_to_resume = 0
         self._round = None
         self._splash_pending = False
-        self._game.phase = GamePhase.ANSWER_REVEAL
-        self._game._notify_state_callbacks()
+        enter_phase(self._game, GamePhase.ANSWER_REVEAL)
         return True
