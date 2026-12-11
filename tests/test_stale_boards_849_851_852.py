@@ -433,7 +433,9 @@ def test_start_game_still_carries_the_difficulty() -> None:
     arrive with one."""
     # ``_handle_start_game`` moved to ``server/game_commands.py`` (#1124).
     ws_source = (_CC / "server" / "game_commands.py").read_text("utf-8")
-    assert 'difficulty = data.get("difficulty")' in ws_source
+    # #1426: the coercion is shared with the lobby push in start_settings.
+    assert "coerce_start_fields(data)" in ws_source
+    assert 'difficulty=fields.get("difficulty")' in ws_source
 
     payload_line = (
         "difficulty: selectedDifficulty === 'mixed' ? null : selectedDifficulty,"

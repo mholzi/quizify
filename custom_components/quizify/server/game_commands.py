@@ -26,6 +26,7 @@ import logging
 from typing import TYPE_CHECKING, Any
 
 from custom_components.quizify.const import (
+    DEFAULT_NUM_ROUNDS,
     DIFFICULTY_DEFAULT,
     ERR_GAME_ALREADY_STARTED,
     ERR_HOST_CANNOT_ADVANCE,
@@ -36,11 +37,10 @@ from custom_components.quizify.const import (
     ERR_INVALID_ACTION,
     ERR_NO_QUESTIONS_REMAINING,
     ERR_NOT_FINALE,
-    coerce_auto_advance,
 )
 from custom_components.quizify.game.state import GamePhase
 from custom_components.quizify.server.serializers import serialize_scoring_status
-from custom_components.quizify.server.start_settings import _coerce_toggle
+from custom_components.quizify.server.start_settings import coerce_start_fields
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
@@ -126,68 +126,22 @@ async def handle_start_game(
         game_state.reset_to_lobby()
 
     data = _fill_missing_start_fields(handler, game_state, data)
-    raw_category = data.get("category")
-    difficulty = data.get("difficulty")
-    num_rounds = data.get("num_rounds", 10)
+    fields = coerce_start_fields(data)
     language = data.get("language", "de")
-    timer_duration = data.get("timer_duration")
-    # Auto Lightning Round toggle (#285), default ON. Coerce truthily so a
-    # missing key, a JSON bool, or a "0"/"false" string all resolve
-    # sanely; only an explicit false-y value disables it.
-    lightning_enabled = _coerce_toggle(data.get("lightning_enabled"), default=True)
-    # Hot Seat auction toggle (#616), same coercion, same default.
-    hot_seat_enabled = _coerce_toggle(data.get("hot_seat_enabled"), default=True)
-    # Power-ups and the final-round wager (#742), same coercion, same
-    # default. A host who wants a plain round can now have one.
-    powerups_enabled = _coerce_toggle(data.get("powerups_enabled"), default=True)
-    wager_enabled = _coerce_toggle(data.get("wager_enabled"), default=True)
-    # Auto-advance after the reveal (#1249): 30/60/90 s, anything else Off.
-    auto_advance = coerce_auto_advance(data.get("auto_advance"))
-
-    # Validate num_rounds the same way as timer_duration (#303): the WS
-    # value reaches start_game raw, and total_rounds drives
-    # ``self.round >= self.total_rounds``. A non-int makes that comparison
-    # raise TypeError every start_next_question (game wedged); 0/negative
-    # jumps straight to FINALE. Coerce to int + clamp to 1..50, fall back
-    # to the default of 10 on anything unparseable.
-    try:
-        num_rounds = int(num_rounds)
-    except (TypeError, ValueError):
-        num_rounds = 10
-    num_rounds = max(1, min(50, num_rounds))
-
-    # category may be None (mixed), a string (single), or a list (multi)
-    if isinstance(raw_category, list):
-        category = None
-        categories = raw_category if raw_category else None
-    else:
-        category = raw_category or None
-        categories = None
-
-    # Validate timer_duration: must be a positive int in a sane range
-    # if provided, otherwise fall back to difficulty-based default.
-    timer_value: int | None = None
-    if timer_duration is not None:
-        try:
-            timer_value = int(timer_duration)
-            if timer_value < 5 or timer_value > 300:
-                timer_value = None
-        except (TypeError, ValueError):
-            timer_value = None
 
     try:
         game_state.start_game(
-            category=category,
-            categories=categories,
-            difficulty=difficulty,
-            num_rounds=num_rounds,
+            category=fields.get("category"),
+            categories=fields.get("categories"),
+            difficulty=fields.get("difficulty"),
+            num_rounds=fields.get("num_rounds", DEFAULT_NUM_ROUNDS),
             language=language,
-            timer_duration=timer_value,
-            lightning_enabled=lightning_enabled,
-            hot_seat_enabled=hot_seat_enabled,
-            powerups_enabled=powerups_enabled,
-            wager_enabled=wager_enabled,
-            auto_advance=auto_advance,
+            timer_duration=fields.get("timer_duration"),
+            lightning_enabled=fields.get("lightning_enabled", True),
+            hot_seat_enabled=fields.get("hot_seat_enabled", True),
+            powerups_enabled=fields.get("powerups_enabled", True),
+            wager_enabled=fields.get("wager_enabled", True),
+            auto_advance=fields.get("auto_advance", 0),
         )
     except ValueError as err:
         await handler.conn.send_error(ws, _start_error_code(err), str(err))
@@ -618,37 +572,7 @@ async def handle_set_lobby_settings(
     """
     if game_state.phase != GamePhase.LOBBY or not game_state.last_settings:
         return
-    changes: dict = {}
-    if "category" in data:
-        raw = data["category"]
-        if isinstance(raw, list):
-            changes["category"] = None
-            changes["categories"] = [str(c) for c in raw] or None
-        else:
-            changes["category"] = raw or None
-            changes["categories"] = None
-    if "difficulty" in data:
-        changes["difficulty"] = data["difficulty"] or None
-    if "num_rounds" in data:
-        with contextlib.suppress(TypeError, ValueError):
-            changes["num_rounds"] = max(1, min(50, int(data["num_rounds"])))
-    if "timer_duration" in data:
-        timer = data["timer_duration"]
-        try:
-            timer = int(timer) if timer is not None else None
-        except (TypeError, ValueError):
-            timer = None
-        changes["timer_duration"] = timer if timer and 5 <= timer <= 300 else None
-    for key in (
-        "lightning_enabled",
-        "hot_seat_enabled",
-        "powerups_enabled",
-        "wager_enabled",
-    ):
-        if key in data:
-            changes[key] = _coerce_toggle(data[key], default=True)
-    if "auto_advance" in data:
-        changes["auto_advance"] = coerce_auto_advance(data["auto_advance"])
+    changes: dict = coerce_start_fields(data)
     if isinstance(data.get("language"), str) and data["language"]:
         changes["language"] = data["language"]
     if not changes:
