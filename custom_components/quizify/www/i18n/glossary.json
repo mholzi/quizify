@@ -4,7 +4,7 @@
     "de": "du für eine Person, ihr für die Gruppe (auch in der Ansage)",
     "en": "you",
     "es": "tú para una persona, vosotros para el grupo (es-ES, también en la locución)",
-    "fr": "tu pour une personne, vous pour le groupe (aussi dans l’annonce)"
+    "fr": "tu partout, jamais vous (une personne comme le groupe, aussi dans l’annonce)"
   },
   "terms": [
     {"concept": "whole evening", "de": "Spiel", "en": "game", "es": "partida", "fr": "partie", "avoid": "es 'juego' (except the product name), 'ronda' for the whole game"},
