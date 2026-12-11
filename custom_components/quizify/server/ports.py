@@ -25,11 +25,14 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
     from custom_components.quizify.game.player import PlayerSession
     from custom_components.quizify.game.state import QuizifyGameState
     from custom_components.quizify.game_events import QuizifyEventEmitter
+    from custom_components.quizify.house_beats import HouseBeats
     from custom_components.quizify.lights import QuizifyPartyLights
+    from custom_components.quizify.runtime import Runtime
     from custom_components.quizify.server.broadcasters import (
         HotSeatBroadcaster,
         LightningBroadcaster,
         RoundBroadcaster,
+        WagerBroadcaster,
     )
     from custom_components.quizify.server.connection import ConnectionManager
     from custom_components.quizify.server.interrupted_game import (
@@ -55,7 +58,7 @@ class PlayerLookupPort(ConnectionPort, Protocol):
 
     def player_for_ws(
         self, game_state: QuizifyGameState, ws: web.WebSocketResponse
-    ) -> Any: ...
+    ) -> PlayerSession | None: ...
 
 
 class HotSeatPort(PlayerLookupPort, Protocol):
@@ -93,7 +96,7 @@ class AdminAuthPort(HostRolePort, Protocol):
     """What ``admin_auth`` needs (grant, reset rule, admin_connect payload)."""
 
     @property
-    def runtime(self) -> Any: ...
+    def runtime(self) -> Runtime: ...
 
     def snapshot(self, game_state: QuizifyGameState) -> dict: ...
 
@@ -130,7 +133,7 @@ class SettingsPort(ConnectionPort, Protocol):
 class AnswerPort(PlayerLookupPort, Protocol):
     """What ``answer_handlers`` needs (answers, reactions, power-ups)."""
 
-    house_beats: Any
+    house_beats: HouseBeats
     REACTION_BONUS_CAP_PER_ROUND: int
 
     @property
@@ -183,7 +186,7 @@ class BatchPort(ConnectionPort, Protocol):
     def tasks(self) -> RoundTasks: ...
 
     @property
-    def runtime(self) -> Any: ...
+    def runtime(self) -> Runtime: ...
 
     @property
     def reaction_bonus_from(self) -> dict[str, None]: ...
@@ -208,7 +211,7 @@ class BatchPort(ConnectionPort, Protocol):
     async def send_head_to_head(self, game_state: QuizifyGameState) -> None: ...
 
     async def broadcast_head_to_head(
-        self, game_state: QuizifyGameState, *, at: Any = None
+        self, game_state: QuizifyGameState, *, at: str
     ) -> None: ...
 
     async def send_scoring_status(self, game_state: QuizifyGameState) -> None: ...
@@ -217,7 +220,7 @@ class BatchPort(ConnectionPort, Protocol):
 class RoundFlowPort(ConnectionPort, Protocol):
     """What ``round_flow`` needs (question delivery, timers, detour loops)."""
 
-    house_beats: Any
+    house_beats: HouseBeats
     ADMIN_REDIRECT_GRACE: float
     AUTO_LIGHTNING_SPLASH_HOLD: float
     HOT_SEAT_REVEAL_HOLD: float
@@ -240,7 +243,7 @@ class RoundFlowPort(ConnectionPort, Protocol):
     def lightning_out(self) -> LightningBroadcaster: ...
 
     @property
-    def wager_out(self) -> Any: ...
+    def wager_out(self) -> WagerBroadcaster: ...
 
     def get_game_state(self) -> QuizifyGameState | None: ...
 
@@ -262,7 +265,7 @@ class RoundFlowPort(ConnectionPort, Protocol):
 
     def cancel_task_group(self, group: tuple[tuple[str, str], ...]) -> None: ...
 
-    async def advance_round(self, game_state: QuizifyGameState) -> None: ...
+    async def advance_round(self, game_state: QuizifyGameState) -> str | None: ...
 
     async def send_scoring_status(self, game_state: QuizifyGameState) -> None: ...
 
@@ -305,7 +308,7 @@ class JoinService(PlayerLookupPort, Protocol):
     this port only names the calls, it decides nothing.
     """
 
-    house_beats: Any
+    house_beats: HouseBeats
 
     @property
     def round_messages(self) -> RoundMessageBuilder: ...
