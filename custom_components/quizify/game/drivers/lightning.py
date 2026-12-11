@@ -195,14 +195,15 @@ class LightningDriver:
         Returns False when the phase left LIGHTNING mid-wait, i.e. the caller
         must not settle anything.
         """
-        deadline = lr.seconds_per_question
-        waited = 0.0
         step = self.POLL_INTERVAL
         # The display shows whole seconds (1 Hz), so only push a tick when the
         # ceil(remaining) actually changes — no point broadcasting at the 4 Hz
         # poll cadence (#258).
         last_shown = None
-        while waited < deadline:
+        # #1424: the window is the round's own monotonic clock (the countdown
+        # the players see), not the sum of poll sleeps, so a slow tick send
+        # cannot stretch it.
+        while not lr.is_expired():
             shown = math.ceil(lr.time_remaining())
             if shown != last_shown:
                 await self._out.send_lightning_tick(game_state, lr)
@@ -212,7 +213,6 @@ class LightningDriver:
             if lr.all_connected_answered(connected):
                 return True
             await asyncio.sleep(step)
-            waited += step
             if game_state.phase != GamePhase.LIGHTNING:
                 return False
         return True
