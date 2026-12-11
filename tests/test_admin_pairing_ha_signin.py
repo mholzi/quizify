@@ -302,6 +302,40 @@ async def test_reset_rotates_the_token_and_closes_admin_sockets(
     await ws.close()
 
 
+async def test_reset_demotes_a_player_crowned_with_the_old_token(
+    hass: HomeAssistant, room, hass_access_token: str, hass_admin_user
+) -> None:
+    """#1416: the reset takes the crown off a player slot as well.
+
+    A phone that joined as admin-as-player with the old token held
+    ``is_admin`` on its slot, and the host role is read off that slot, so it
+    kept start/next/kick/... after the token was revoked.
+    """
+    old = (await (await _pair(room, hass_access_token)).json())["admin_session_token"]
+    phone = await room.ws_connect(WS_PATH)
+    await phone.send_json(
+        {"type": "join", "name": "Hostphone", "is_admin": True, "admin_token": old}
+    )
+    await _next_of_type(phone, "joined")
+    game = domain_view(hass)["game"]
+    assert game.get_player("Hostphone").is_admin is True
+
+    await hass.services.async_call(
+        DOMAIN,
+        "reset_admin_session",
+        {},
+        blocking=True,
+        context=Context(user_id=hass_admin_user.id),
+    )
+
+    assert game.get_player("Hostphone").is_admin is False
+    assert game.get_admin() is None
+    # The phone hears about it, so its host controls go away at once.
+    frame = await _next_of_type(phone, "game_state")
+    assert frame["type"] == "game_state"
+    await phone.close()
+
+
 # ---------------------------------------------------------------------------
 # (e) ?token= is no longer read
 # ---------------------------------------------------------------------------
