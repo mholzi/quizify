@@ -123,47 +123,35 @@ ERR_NOT_FINALE = "NOT_FINALE"
 #: ``errors`` block of ``www/i18n/en.json`` — ``tests/test_error_fallback_text_812.py``
 #: pins that agreement, so the two can no longer drift.
 ERROR_FALLBACK_TEXT: dict[str, str] = {
-    ERR_NAME_TAKEN: (
-        "Someone is already playing under that name. "
-        "Pick another one."
-    ),
+    ERR_NAME_TAKEN: ("Someone is already playing under that name. Pick another one."),
     ERR_NAME_INVALID: "That name won't work. Use 1 to 20 characters.",
-    ERR_GAME_NOT_STARTED: (
-        "No game is running yet. "
-        "Wait for the host to start one."
-    ),
+    ERR_GAME_NOT_STARTED: ("No game is running yet. Wait for the host to start one."),
     ERR_GAME_ALREADY_STARTED: (
-        "A game is already running. "
-        "End it or reset it before starting a new one."
+        "A game is already running. End it or reset it before starting a new one."
     ),
     ERR_GAME_ENDED: "This game has finished. Ask the host to start a new one.",
     ERR_ROUND_EXPIRED: (
-        "Too late — time was already up. "
-        "You're back in on the next question."
+        "Too late — time was already up. You're back in on the next question."
     ),
     ERR_TEAM_LOCKED: "The team answer just changed — wait a moment",
     ERR_TEAM_CLOSED: "Teams are set for this game — you play on your own.",
     ERR_TEAM_GONE: "Team dissolved — you play for yourself.",
     ERR_ALREADY_SUBMITTED: (
-        "You've already answered this question. "
-        "Wait for the reveal."
+        "You've already answered this question. Wait for the reveal."
     ),
     ERR_FROZEN: "Frozen — wait for the freeze to end",
     ERR_NOT_IN_GAME: (
-        "You're not in this game right now. "
-        "Reload the page to join again."
+        "You're not in this game right now. Reload the page to join again."
     ),
     ERR_INVALID_ACTION: (
-        "That didn't work just now. "
-        "Wait a moment for the next question."
+        "That didn't work just now. Wait a moment for the next question."
     ),
     ERR_ADMIN_REQUIRED: (
         "This window isn't the host, so the command was refused. "
         "Open the host page again from Home Assistant."
     ),
     ERR_GAME_FULL: (
-        "The game is full. "
-        "Ask the host to make room, or watch along on the TV."
+        "The game is full. Ask the host to make room, or watch along on the TV."
     ),
     ERR_NO_QUESTIONS_REMAINING: (
         "There are no questions for these settings. "
@@ -174,8 +162,7 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
         "Go back to the tab you joined from."
     ),
     ERR_JOIN_RATE_LIMITED: (
-        "Too many join attempts. "
-        "Wait about a minute, then try again."
+        "Too many join attempts. Wait about a minute, then try again."
     ),
     ERR_HOST_KICK_LOBBY_ONLY: (
         "Players can only be removed in the lobby. "
@@ -183,12 +170,10 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
     ),
     ERR_HOST_KICK_ADMIN: "The host can't be removed from the game.",
     ERR_HOST_PLAYER_NOT_FOUND: (
-        "That player is no longer in the game. "
-        "The list is out of date."
+        "That player is no longer in the game. The list is out of date."
     ),
     ERR_HOST_SCORING_LOCKED: (
-        "That row's scoring can't be changed right now. "
-        "The list updates in a moment."
+        "That row's scoring can't be changed right now. The list updates in a moment."
     ),
     ERR_HOST_CANNOT_ADVANCE: (
         "You can't move on from here right now. "
