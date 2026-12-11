@@ -224,30 +224,10 @@
     // or reveal). The lock auto-releases when the tab goes hidden;
     // we re-acquire on visibilitychange below.
     // ============================================
-    var _wakeLock = null;
+    var _wakeLock = window.QuizifyUtils.createWakeLock();
 
-    async function _acquireWakeLock() {
-        if (!('wakeLock' in navigator)) return;  // unsupported browser
-        if (_wakeLock) return;  // already held
-        try {
-            _wakeLock = await navigator.wakeLock.request('screen');
-            _wakeLock.addEventListener('release', function () {
-                // OS released it (tab hidden, low battery, etc.) —
-                // clear so visibilitychange handler will re-acquire.
-                _wakeLock = null;
-            });
-        } catch (e) {
-            // NotAllowedError on iframes/permissions — silent.
-            _wakeLock = null;
-        }
-    }
-
-    function _releaseWakeLock() {
-        if (_wakeLock) {
-            try { _wakeLock.release(); } catch (e) { /* ignore */ }
-            _wakeLock = null;
-        }
-    }
+    function _acquireWakeLock() { return _wakeLock.acquire(); }
+    function _releaseWakeLock() { _wakeLock.release(); }
 
     function updatePageTitle(phase, msg) {
         _lastTitlePhase = phase;

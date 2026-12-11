@@ -5039,27 +5039,10 @@
     var _lastTitlePhase = null;
     var _lastTitleMsg = null;
 
-    var _wakeLock = null;
+    var _wakeLock = window.QuizifyUtils.createWakeLock();
 
-    async function _acquireWakeLock() {
-        if (!('wakeLock' in navigator)) return;
-        if (_wakeLock) return;
-        try {
-            _wakeLock = await navigator.wakeLock.request('screen');
-            _wakeLock.addEventListener('release', function () {
-                _wakeLock = null;
-            });
-        } catch (e) {
-            _wakeLock = null;
-        }
-    }
-
-    function _releaseWakeLock() {
-        if (_wakeLock) {
-            try { _wakeLock.release(); } catch (e) { }
-            _wakeLock = null;
-        }
-    }
+    function _acquireWakeLock() { return _wakeLock.acquire(); }
+    function _releaseWakeLock() { _wakeLock.release(); }
 
     function updatePageTitle(phase, msg) {
         _lastTitlePhase = phase;

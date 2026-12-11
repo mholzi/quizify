@@ -24,9 +24,10 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
+
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO = Path(__file__).resolve().parent.parent
 _WWW = _REPO / "custom_components" / "quizify" / "www"
@@ -68,7 +69,19 @@ def _wake_lock_helper(path: Path) -> str:
     start = source.index("    var WAKE_LOCK_PHASES")
     sync = source.index("    function _syncWakeLock()", start)
     end = source.index("\n    }\n", sync) + len("\n    }\n")
-    return source[start:end]
+    return _shared_wake_lock() + source[start:end]
+
+
+def _shared_wake_lock() -> str:
+    """The one helper (#1428), cut out of utils.js and exposed the way the page
+    sees it: ``window.QuizifyUtils.createWakeLock``."""
+    source = (_JS / "utils.js").read_text("utf-8")
+    start = source.index("    function createWakeLock()")
+    end = source.index("\n    }\n", start) + len("\n    }\n")
+    return (
+        source[start:end] + "\n        var window = { QuizifyUtils: "
+        "{ createWakeLock: createWakeLock } };\n"
+    )
 
 
 _WAKE_SCRIPT = """
@@ -117,7 +130,7 @@ function build(nav) {{
         {helper}
         return {{
             go: function (phase) {{ currentPhase = phase; _syncWakeLock(); }},
-            held: function () {{ return !!_wakeLock; }}
+            held: function () {{ return _wakeLock.isHeld(); }}
         }};
     }})(nav, fakeDocument);
 }}
@@ -425,3 +438,61 @@ def test_a_guest_tap_asks_before_it_wipes_the_game() -> None:
 
     assert out["closedWithItsButton"]
     assert out["sentAfterDisarm"] == 1, "a dialog whose button is gone sends nothing"
+
+
+# ---------------------------------------------------------------------------
+# One helper for every surface (#1428)
+# ---------------------------------------------------------------------------
+
+_PHONE_SCRIPT = """
+globalThis.__log = { requests: 0, releases: 0 };
+globalThis.__lock = function () {
+    return {
+        release: function () { globalThis.__log.releases++; return Promise.resolve(); },
+        addEventListener: function () {}
+    };
+};
+(function (navigator, document) {
+var log = globalThis.__log;
+%(helper)s
+function flush() { return new Promise(function (r) { setTimeout(r, 0); }); }
+(async function () {
+    var out = {};
+    var wl = createWakeLock();
+    // Two quick acquires while the first request is in flight: one request.
+    wl.acquire(); wl.acquire();
+    await flush();
+    out.requests = log.requests;
+    // Released while the request is in flight: the late lock is dropped.
+    wl.release();
+    globalThis.__resolve(); await flush(); await flush();
+    out.releases = log.releases;
+    out.held = wl.isHeld();
+    console.log(JSON.stringify(out));
+})();
+})({ wakeLock: { request: function () {
+    globalThis.__log.requests++;
+    return new Promise(function (resolve) {
+        globalThis.__resolve = function () { resolve(globalThis.__lock()); };
+    });
+} } }, { visibilityState: 'visible' });
+"""
+
+
+@_NEEDS_NODE
+def test_two_quick_acquires_make_one_request_and_a_release_in_flight_wins() -> None:
+    helper = _shared_wake_lock()
+    out = _node(_PHONE_SCRIPT % {"helper": helper})
+    assert out == {"requests": 1, "releases": 1, "held": False}
+
+
+@pytest.mark.parametrize(
+    "path", [_ADMIN, _DASHBOARD, _CORE], ids=["admin", "dashboard", "player"]
+)
+def test_every_surface_uses_the_shared_helper_and_has_no_private_copy(
+    path: Path,
+) -> None:
+    source = path.read_text("utf-8")
+    assert "QuizifyUtils.createWakeLock()" in source
+    assert "navigator.wakeLock" not in source
+    assert "_wakeLockPending" not in source
