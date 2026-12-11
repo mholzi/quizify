@@ -355,8 +355,8 @@ def test_french_join_names_and_regional_tag() -> None:
 
 
 def test_featured_pack_subtitle_for_french_has_every_logic() -> None:
-    src = (_PKG / "server" / "views.py").read_text("utf-8")
-    block = src[src.index('        "fr": {\n            "most-played"'):]
-    block = block[: block.index("        },\n") + 11]
-    for logic in ("most-played", "most-difficult", "default", "seasonal"):
-        assert f'"{logic}"' in block
+    from custom_components.quizify.server.views import _FEATURED_SUB_TEXT
+
+    assert set(_FEATURED_SUB_TEXT["fr"]) == {
+        "most-played", "most-difficult", "default", "seasonal",
+    }
