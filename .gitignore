@@ -34,6 +34,12 @@ package.json
 package-lock.json
 requirements.txt
 .ruff.toml
+# …except the two npm manifests that pin tool versions for dependabot (#1432):
+# Playwright for the tap-target job and wrangler for the Cloudflare worker.
+!tests/ui/package.json
+!tests/ui/package-lock.json
+!cf-workers/package.json
+!cf-workers/package-lock.json
 
 # ---- Tests ----
 .pytest_cache/

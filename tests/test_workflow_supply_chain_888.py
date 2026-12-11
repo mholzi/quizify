@@ -42,8 +42,9 @@ MIN_MAJOR = {
     "actions/setup-node": 7,
 }
 
-# Node 20 reached end of life on 2026-04-30.
-MIN_NODE = 22
+# Node 20 reached end of life on 2026-04-30; 22 is in maintenance until 2027-04-30,
+# so the floor is the active LTS line (#1432).
+MIN_NODE = 24
 
 
 def _workflows() -> list[Path]:
@@ -148,7 +149,7 @@ def test_the_advertised_ha_floor_is_not_dependabot_maintained() -> None:
     """`requirements_test_ha_floor.txt` is frozen on purpose (#740).
 
     Its single pin is what holds the harness at Home Assistant 2024.12.5 — the
-    minimum hacs.json and README:447 promise. A bump would move that promise
+    minimum hacs.json and the README Requirements section promise. A bump would move that promise
     with no issue, no release note and a still-green
     ``test_ci_ha_matrix_740.py``, which only checks that the pin is *exact*.
     """
@@ -167,3 +168,36 @@ def test_both_workflows_ask_for_a_read_only_token() -> None:
             f"{path.name} has no top-level read-only permissions block, so it "
             "inherits whatever the repository default grants"
         )
+
+
+# --- #1432: dependency hygiene -------------------------------------------------
+
+
+def test_manifest_declares_the_frontend_dependency_it_imports() -> None:
+    """The panel is registered through ``homeassistant.components.frontend``."""
+    import json
+
+    manifest = json.loads(
+        (REPO_ROOT / "custom_components/quizify/manifest.json").read_text("utf-8")
+    )
+    assert "frontend" in manifest["dependencies"]
+    assert "http" in manifest["dependencies"]
+
+
+def test_ruff_targets_the_ha_python_floor_and_there_is_no_uv_lock_stub() -> None:
+    """HA 2024.12 runs on 3.12; ``UP`` must not rewrite to 3.13-only syntax."""
+    pyproject = (REPO_ROOT / "pyproject.toml").read_text("utf-8")
+    assert re.search(r'^target-version = "py312"$', pyproject, re.MULTILINE)
+    assert not (REPO_ROOT / "uv.lock").exists(), "an empty uv.lock is only a lie"
+
+
+def test_playwright_and_wrangler_are_pinned_where_dependabot_can_see_them() -> None:
+    import json
+
+    for folder, tool in (("tests/ui", "playwright"), ("cf-workers", "wrangler")):
+        package = json.loads((REPO_ROOT / folder / "package.json").read_text("utf-8"))
+        assert re.fullmatch(r"\d+\.\d+\.\d+", package["devDependencies"][tool])
+        assert (REPO_ROOT / folder / "package-lock.json").is_file()
+        assert f'directory: "/{folder}"' in DEPENDABOT.read_text("utf-8")
+    taps = (WORKFLOWS / "tap-targets.yml").read_text("utf-8")
+    assert "npm install" not in taps and "npm ci --prefix tests/ui" in taps

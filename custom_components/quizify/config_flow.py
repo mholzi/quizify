@@ -33,10 +33,10 @@ from .const import (
     DOMAIN,
 )
 
-# probatio on Home Assistant 2026.10+, voluptuous before — see services.py.
+# probatio on Home Assistant 2026.9+, voluptuous before — see services.py.
 try:
     import probatio as vol
-except ImportError:  # Home Assistant before 2026.10
+except ImportError:  # Home Assistant before 2026.9
     import voluptuous as vol  # type: ignore[no-redef]
 
 _LOGGER = logging.getLogger(__name__)

@@ -64,6 +64,7 @@ practice. The integration adds its own per-client limit (5/min) in front.
 
 ```bash
 cd cf-workers
+npm ci                                             # installs the wrangler version pinned in package.json
 npx wrangler login                                  # browser → Cloudflare account mholzi
 npx wrangler kv namespace create quizify-anon-counts
 #   → paste the printed id into wrangler.toml (ANON_COUNTS), commit it

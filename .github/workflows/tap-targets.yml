@@ -36,13 +36,15 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22"
+          node-version: "24"
 
       - name: Install the dev server and Playwright
         run: |
           pip install aiohttp voluptuous
-          npm install --no-save --no-package-lock playwright@1.48.2
-          npx playwright install --with-deps chromium
+          # Playwright is pinned in tests/ui/package.json (+ lockfile) so that
+          # dependabot's npm ecosystem can see and bump it (#1432).
+          npm ci --prefix tests/ui
+          npx --prefix tests/ui playwright install --with-deps chromium
 
       - name: Measure (warnings only)
         env:

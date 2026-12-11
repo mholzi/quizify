@@ -1,0 +1,11 @@
+{
+  "name": "quizify-api-worker",
+  "private": true,
+  "description": "Cloudflare Worker for community-pack submissions. wrangler is pinned here so dependabot can see it.",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

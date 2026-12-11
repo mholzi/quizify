@@ -26,7 +26,7 @@ jobs:
     #                     <2026.3` cap held it on 2026.2 for seven months while
     #                     core reached 2026.9, which meant every removal after
     #                     2026.2 reached a user before it reached CI.
-    #   pytest-ha-floor — the 2024.12.0 minimum that hacs.json and README:447
+    #   pytest-ha-floor — the 2024.12.0 minimum that hacs.json and the README Requirements section
     #                     advertise, pinned exactly in
     #                     requirements_test_ha_floor.txt.
     #
@@ -76,10 +76,11 @@ jobs:
       # runner image that happens to drop node (#328).
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          # 22, not 20: Node 20 went end-of-life on 2026-04-30, and the
+          # 24, not 20: Node 20 went end-of-life on 2026-04-30, and the
           # `punycode` DEP0040 warnings this leg used to print came from it
-          # (#888). 22 is the current LTS line.
-          node-version: "22"
+          # (#888). 24 is the active LTS line; 22 is in maintenance and ends
+          # 2027-04-30 (#1432).
+          node-version: "24"
 
       - name: Install deps
         run: |
