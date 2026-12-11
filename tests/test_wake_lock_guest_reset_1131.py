@@ -79,8 +79,7 @@ def _shared_wake_lock() -> str:
     start = source.index("    function createWakeLock()")
     end = source.index("\n    }\n", start) + len("\n    }\n")
     return (
-        source[start:end]
-        + "\n        var window = { QuizifyUtils: "
+        source[start:end] + "\n        var window = { QuizifyUtils: "
         "{ createWakeLock: createWakeLock } };\n"
     )
 
