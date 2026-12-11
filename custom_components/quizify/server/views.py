@@ -18,7 +18,7 @@ import time
 from collections.abc import Callable
 from functools import lru_cache
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 from aiohttp import web
 
@@ -788,173 +788,202 @@ def _resolve_default_lang(ha_language: str | None) -> str:
 # two logics, alternating by day-of-year so the same logic doesn't lock
 # in for weeks. Day 0/2/4… = Most-Played (this-week winners surface).
 # Day 1/3/5… = Most-Difficult (lowest correct rate; challenges people).
-# Fallback to Geographie / Geography when no analytics data has built
-# up yet.
-_FEATURED_DEFAULT_DE = "geographie"
-_FEATURED_DEFAULT_EN = "geography"
+# Fallback to the language's Geography pack when no analytics data has built
+# up yet (#1427: es/fr have their own slugs, not the de/en ones).
+_FEATURED_DEFAULTS = {
+    "de": "geographie",
+    "en": "geography",
+    "es": "geografia-es",
+    "fr": "geographie-fr",
+}
 _FEATURED_MIN_PLAYS = 1   # need at least 1 play to qualify for most-played
 _FEATURED_MIN_SHOWN = 10  # aggregate shown_count for most-difficult
 
+# Localised subtitle per spotlight logic. Unknown languages fall back to the
+# English copy (#335). The "seasonal" entry is only the fallback: an in-season
+# pack shows its own label (e.g. "🎄 Weihnachten") instead.
+_FEATURED_SUB_TEXT = {
+    "de": {
+        "most-played": "Beliebt diese Woche",
+        "most-difficult": "Härteste Herausforderung",
+        "default": "Familienfreundlich",
+        "seasonal": "Saisonal",
+    },
+    "en": {
+        "most-played": "Popular this week",
+        "most-difficult": "Hardest challenge",
+        "default": "Family-friendly",
+        "seasonal": "Seasonal",
+    },
+    "es": {
+        "most-played": "Popular esta semana",
+        "most-difficult": "El reto más difícil",
+        "default": "Para toda la familia",
+        "seasonal": "De temporada",
+    },
+    "fr": {
+        "most-played": "Populaire cette semaine",
+        "most-difficult": "Le défi le plus corsé",
+        "default": "Pour toute la famille",
+        "seasonal": "De saison",
+    },
+}
 
-async def featured_pack_view(request: web.Request) -> web.Response:
-    """Pick the Featured Spotlight pack for the admin setup screen.
 
-    Query: ``?lang=de|en``.
+def _featured_most_played(ctx: Any, lang_packs: dict[str, dict]) -> str | None:
+    """Slug of the pack with the most games in the last 30 days, or None."""
+    if ctx.analytics is None:
+        return None
+    try:
+        metrics = ctx.analytics.compute_metrics("30d")
+        cat_plays = {
+            c["category"]: c.get("games_played", 0)
+            for c in metrics.get("category_stats", [])
+        }
+        candidates = [(cat, cat_plays.get(cat, 0)) for cat in lang_packs]
+        candidates.sort(key=lambda x: x[1], reverse=True)
+        if candidates and candidates[0][1] >= _FEATURED_MIN_PLAYS:
+            return candidates[0][0]
+    except (KeyError, AttributeError, TypeError):
+        return None
+    return None
 
-    Returns ``{value, title, meta, logic}`` where logic is the rule that
-    picked the pack — useful for tooltips and for the frontend to know
-    whether to show a "Popular" or "Hardest" badge.
 
-    Falls back to a hardcoded default if analytics + question_stats are
-    both empty (fresh install).
+def _featured_most_difficult(
+    ctx: Any, bank: Any, lang_packs: dict[str, dict]
+) -> str | None:
+    """Slug of the pack with the lowest correct rate, or None without data."""
+    if ctx.question_stats is None:
+        return None
+    try:
+        bank_categories = bank.categories
+        pack_rates: dict[str, float] = {}
+        for cat in lang_packs:
+            shown, correct = ctx.question_stats.aggregate_for_questions(
+                q.id for q in bank_categories.get(cat, [])
+            )
+            if shown >= _FEATURED_MIN_SHOWN:
+                pack_rates[cat] = correct / shown
+        if pack_rates:
+            return min(pack_rates, key=pack_rates.__getitem__)
+    except (KeyError, AttributeError, TypeError):
+        return None
+    return None
+
+
+def _featured_default_slug(lang: str, lang_packs: dict[str, dict]) -> str:
+    """Language default (Geography) if installed, else the first pack.
+
+    ``lang_packs`` must be non-empty.
     """
-    ctx = _get_ctx(request)
-    # #335: no longer clamp to de/en. Any language present in the loaded packs
-    # (e.g. ``es``) flows through; the ``lang_packs`` filter + the empty-set
-    # guard below already degrade cleanly to ``{}`` for a language with no
-    # packs, so the spotlight simply has nothing to feature rather than
-    # wrong-language fallback content.
-    lang = (request.query.get("lang") or "de").lower()
+    default = _FEATURED_DEFAULTS.get(lang, _FEATURED_DEFAULTS["en"])
+    return default if default in lang_packs else next(iter(lang_packs))
 
-    # Even day → most-played, odd day → most-difficult.
-    # tm_yday is 1-based (Jan 1 = 1), so day 1 starts with most-difficult.
-    day_of_year = _dt.datetime.now().timetuple().tm_yday
-    logic = "most-played" if day_of_year % 2 == 0 else "most-difficult"
 
-    bank = ctx.game.question_bank if ctx.game else None
-    if bank is None:
-        return web.json_response({})
+def _choose_featured_pack(
+    ctx: Any,
+    bank: Any,
+    lang: str,
+    lang_packs: dict[str, dict],
+    seasons: dict[str, Any],
+    today: _dt.date,
+    rotation: str,
+) -> tuple[str, str]:
+    """Return ``(slug, logic_used)`` for the spotlight.
 
-    # Filter packs to the requested language.
-    pack_versions = bank.get_pack_versions()
-    lang_packs = {
-        cat: meta for cat, meta in pack_versions.items()
-        if meta.get("language", "de") == lang
-    }
-    if not lang_packs:
-        return web.json_response({})
-
-    # Seasonal auto-surfacing (#276) takes priority over the day-rotation:
-    # if a pack's recurring season window is active *today*, it is pinned as
-    # the Featured Spotlight regardless of most-played/most-difficult. Outside
-    # every window this is a no-op and behaviour is exactly as before.
-    today = _dt.date.today()
-    seasons = {
-        cat: parse_season(meta.get("season"))
-        for cat, meta in lang_packs.items()
-    }
+    An active season window (#276) wins over the day rotation; then the
+    rotation's analytics leg; then the per-language default.
+    """
     seasonal_slug = pick_active_season(seasons, today)
-
-    chosen: str | None = None
-    seasonal_active = False
     if seasonal_slug is not None:
-        chosen = seasonal_slug
-        seasonal_active = True
-    elif logic == "most-played" and ctx.analytics is not None:
-        try:
-            metrics = ctx.analytics.compute_metrics("30d")
-            cat_plays = {
-                c["category"]: c.get("games_played", 0)
-                for c in metrics.get("category_stats", [])
-            }
-            candidates = [
-                (cat, cat_plays.get(cat, 0)) for cat in lang_packs
-            ]
-            candidates.sort(key=lambda x: x[1], reverse=True)
-            if candidates and candidates[0][1] >= _FEATURED_MIN_PLAYS:
-                chosen = candidates[0][0]
-        except (KeyError, AttributeError, TypeError):
-            chosen = None
-    elif logic == "most-difficult" and ctx.question_stats is not None:
-        try:
-            bank_categories = bank.categories
-            pack_rates: dict[str, float] = {}
-            for cat in lang_packs:
-                shown, correct = ctx.question_stats.aggregate_for_questions(
-                    q.id for q in bank_categories.get(cat, [])
-                )
-                if shown >= _FEATURED_MIN_SHOWN:
-                    pack_rates[cat] = correct / shown
-            if pack_rates:
-                chosen = min(pack_rates, key=pack_rates.__getitem__)
-        except (KeyError, AttributeError, TypeError):
-            chosen = None
-
-    if seasonal_active:
-        logic_used = "seasonal"
-    elif chosen is None:
-        # Fallback: prefer Geographie/Geography if present, else first pack.
-        default = _FEATURED_DEFAULT_EN if lang == "en" else _FEATURED_DEFAULT_DE
-        chosen = default if default in lang_packs else next(iter(lang_packs))
-        logic_used = "default"
+        return seasonal_slug, "seasonal"
+    if rotation == "most-played":
+        picked = _featured_most_played(ctx, lang_packs)
     else:
-        logic_used = logic
+        picked = _featured_most_difficult(ctx, bank, lang_packs)
+    if picked is not None:
+        return picked, rotation
+    return _featured_default_slug(lang, lang_packs), "default"
 
-    # Invariant: every branch above resolves `chosen` to a real pack slug — the
-    # `chosen is None` fallback always assigns one, and the seasonal/logic
-    # branches only reach the final `else` when `chosen` is already set. Assert
-    # it so the downstream `seasons.get` / `lang_packs[...]` accesses are typed
-    # as `str` (mypy can't correlate the separate `seasonal_active` flag).
-    assert chosen is not None
 
-    # The pinned pack's label (e.g. "🎄 Weihnachten") for the spotlight subtitle
-    # and the picker badge. ``season_label`` is the active label or "".
-    chosen_season = seasons.get(chosen)
-    season_label = chosen_season.label if (seasonal_active and chosen_season) else ""
+def _build_featured_response(
+    lang: str,
+    chosen: str,
+    meta: dict,
+    logic_used: str,
+    season: Any,
+) -> dict[str, Any]:
+    """Assemble the JSON payload for the chosen spotlight pack."""
+    seasonal_active = logic_used == "seasonal"
+    # The pinned pack's label (e.g. "🎄 Weihnachten") for the spotlight
+    # subtitle and the picker badge; "" when not pinned by a season.
+    season_label = season.label if (seasonal_active and season) else ""
 
-    meta = lang_packs[chosen]
-    # Theme is captured into pack metadata at load time (#309), so read it from
-    # there instead of re-opening + re-parsing the pack JSON per request. The
-    # old per-request read used ``questions_dir / f"{chosen}.json"``, which
-    # never resolved community packs (they live at
-    # ``questions/community/<stem>.json`` under a ``community-`` slug) — so a
-    # featured seasonal/most-played community pack always got the 🎲 default
-    # icon instead of its real theme. Reading from metadata fixes that and drops
-    # a blocking file read from the hot path.
+    # Theme is captured into pack metadata at load time (#309), so community
+    # packs resolve their real icon without re-reading the pack JSON.
     theme = meta.get("theme", "") or ""
     icon = _THEME_ICONS.get(theme, "🎲")
 
-    count = meta.get("question_count", 0)
-    # Localised subtitle strings per spotlight logic. In-season packs show their
-    # own label (e.g. "🎄 Weihnachten") instead of a generic rotation reason.
-    # Unknown languages fall back to the English copy (#335).
-    sub_text = {
-        "de": {
-            "most-played": "Beliebt diese Woche",
-            "most-difficult": "Härteste Herausforderung",
-            "default": "Familienfreundlich",
-            "seasonal": season_label or "Saisonal",
-        },
-        "en": {
-            "most-played": "Popular this week",
-            "most-difficult": "Hardest challenge",
-            "default": "Family-friendly",
-            "seasonal": season_label or "Seasonal",
-        },
-        "es": {
-            "most-played": "Popular esta semana",
-            "most-difficult": "El reto más difícil",
-            "default": "Para toda la familia",
-            "seasonal": season_label or "De temporada",
-        },
-        "fr": {
-            "most-played": "Populaire cette semaine",
-            "most-difficult": "Le défi le plus corsé",
-            "default": "Pour toute la famille",
-            "seasonal": season_label or "De saison",
-        },
-    }
     unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
-    sub = sub_text.get(lang, sub_text["en"])[logic_used]
+    sub = _FEATURED_SUB_TEXT.get(lang, _FEATURED_SUB_TEXT["en"])[logic_used]
+    if seasonal_active and season_label:
+        sub = season_label
+    count = meta.get("question_count", 0)
 
-    return web.json_response({
+    return {
         "value": chosen,
         "title": f"{icon} {meta.get('name', chosen)}",
         "meta": f"{count} {unit} · {sub}",
         "logic": logic_used,
         "is_seasonal": seasonal_active,
         "season_label": season_label,
-    })
+    }
+
+
+async def featured_pack_view(request: web.Request) -> web.Response:
+    """Pick the Featured Spotlight pack for the admin setup screen.
+
+    Query: ``?lang=de|en|es|fr``.
+
+    Returns ``{value, title, meta, logic, is_seasonal, season_label}`` where
+    logic is the rule that picked the pack — useful for tooltips and for the
+    frontend to know whether to show a "Popular" or "Hardest" badge.
+
+    Falls back to the language's Geography pack if analytics + question_stats
+    are both empty (fresh install).
+    """
+    ctx = _get_ctx(request)
+    # #335: no longer clamp to de/en. A language with no packs degrades to
+    # ``{}`` via the ``lang_packs`` guard below.
+    lang = (request.query.get("lang") or "de").lower()
+
+    # Even day → most-played, odd day → most-difficult.
+    # tm_yday is 1-based (Jan 1 = 1), so day 1 starts with most-difficult.
+    day_of_year = _dt.datetime.now().timetuple().tm_yday
+    rotation = "most-played" if day_of_year % 2 == 0 else "most-difficult"
+
+    bank = ctx.game.question_bank if ctx.game else None
+    if bank is None:
+        return web.json_response({})
+
+    lang_packs = {
+        cat: meta for cat, meta in bank.get_pack_versions().items()
+        if meta.get("language", "de") == lang
+    }
+    if not lang_packs:
+        return web.json_response({})
+
+    seasons = {
+        cat: parse_season(meta.get("season")) for cat, meta in lang_packs.items()
+    }
+    chosen, logic_used = _choose_featured_pack(
+        ctx, bank, lang, lang_packs, seasons, _dt.date.today(), rotation
+    )
+    return web.json_response(
+        _build_featured_response(
+            lang, chosen, lang_packs[chosen], logic_used, seasons.get(chosen)
+        )
+    )
 
 
 async def tts_entities_view(request: web.Request) -> web.Response:

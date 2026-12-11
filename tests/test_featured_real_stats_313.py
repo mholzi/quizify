@@ -203,7 +203,7 @@ def test_featured_most_played_below_threshold_falls_back(
     ctx = _make_ctx(bank, analytics, None)
     out = _featured(ctx)
     assert out["logic"] == "default"
-    assert out["value"] == "geographie"  # _FEATURED_DEFAULT_DE
+    assert out["value"] == "geographie"  # _FEATURED_DEFAULTS["de"]
 
 
 # ---------------------------------------------------------------------------
