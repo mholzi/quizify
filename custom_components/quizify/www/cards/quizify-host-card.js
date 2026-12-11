@@ -93,7 +93,9 @@
         QUESTION_ACTIVE: { labelKey: 'skip', msg: 'admin_skip' },
         ANSWER_REVEAL: { labelKey: 'next', msg: 'next_question' },
         PAUSED: { labelKey: 'resume', msg: 'resume_game' },
-        FINALE: { labelKey: 'again', msg: 'play_again' },
+        // #1436: the main finale action keeps every guest seated and opens the
+        // lobby (back_to_lobby, #1326); 'Play again' is the secondary button.
+        FINALE: { labelKey: 'nextGame', msg: 'back_to_lobby' },
         // The lightning loop is server-driven and has no host step: admin_skip
         // reaches _handle_next_question, which refuses LIGHTNING with
         // ERR_INVALID_ACTION. Say so rather than offering a button that errors.
@@ -127,7 +129,8 @@
     var SUPPORTED_LANGS = { en: true, de: true, es: true, fr: true };
     var KEYS = {
         start: 'admin.startGame', skip: 'admin.reveal', next: 'admin.nextQuestion',
-        resume: 'admin.resume', again: 'admin.playAgainSame', closeBets: 'admin.closeBets',
+        resume: 'admin.resume', again: 'admin.playAgainSame',
+        nextGame: 'admin.nextGame', nextGameSub: 'admin.nextGameSub', closeBets: 'admin.closeBets',
         lightningRunning: 'hostCard.lightningRunning', auctionRunning: 'hostCard.auctionRunning',
         seatAnswering: 'hostCard.seatAnswering', reveal: 'admin.reveal', end: 'admin.endGame',
         reset: 'admin.resetGame', kick: 'admin.kickConfirmBtn',
@@ -147,7 +150,8 @@
     };
     var FALLBACK = {
         start: 'Start game', skip: 'Reveal', next: 'Next question', resume: 'Resume',
-        again: 'Play again', closeBets: 'Close wagers',
+        again: 'Play again', nextGame: 'Next game', nextGameSub: 'Everyone stays in',
+        closeBets: 'Close wagers',
         lightningRunning: 'Lightning round running', auctionRunning: 'Bidding for the hot seat',
         seatAnswering: 'Hot seat: {name} is answering', reveal: 'Reveal', end: 'End game',
         reset: 'Reset game', kick: 'Remove',
@@ -227,6 +231,7 @@
         'font:inherit;font-weight:600;font-size:1.05em;padding:12px 16px;',
         'background:var(--primary-color);color:var(--text-primary-color)}',
         '.primary[disabled]{opacity:.5;cursor:default}',
+        '.primary .sub{display:block;font-weight:400;opacity:.85}',
         '.row{display:flex;gap:8px;flex-wrap:wrap}',
         '.row button{flex:1 1 auto;min-height:48px;min-width:88px;border-radius:10px;cursor:pointer;',
         'font:inherit;padding:10px 12px;background:transparent;',
@@ -752,6 +757,7 @@
             return {
                 label: label,
                 msg: msg,
+                sub: phase === 'FINALE' ? this._t.nextGameSub : null,
                 disabled: !msg || blocked || this._status !== 'online' || this._locked(),
                 blockedReason: blocked ? this._t.waiting : null
             };
@@ -834,7 +840,16 @@
                 html += this._confirmHtml();
             } else {
                 html += '<button class="primary" id="primary"' + (primary.disabled ? ' disabled' : '') + '>' +
-                        esc(primary.label) + '</button>';
+                        esc(primary.label) +
+                        (primary.sub ? '<small class="sub">' + esc(primary.sub) + '</small>' : '') +
+                        '</button>';
+
+                // #1436: after the finale's main action, the same-settings replay.
+                if (s && s.phase === 'FINALE') {
+                    html += '<div class="row"><button data-msg="play_again"' +
+                        (offline || this._locked() ? ' disabled' : '') + '>' +
+                        esc(t.again) + '</button></div>';
+                }
 
                 if (expanded) {
                     html += '<div class="row">';
