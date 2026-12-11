@@ -1033,6 +1033,13 @@
         return Math.min(TIMER_MAX, Math.max(TIMER_MIN, n));
     }
 
+    function _flagTimerRange(input) {
+        var n = parseInt(input.value, 10);
+        var bad = input.value !== '' && !(n >= TIMER_MIN && n <= TIMER_MAX);
+        input.classList.toggle('invalid', bad);
+        input.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    }
+
     function _setTimer(v, forceCustom) {
         selectedTimer = _clampTimer(v, selectedTimer);
         var chip = els.timerChips
@@ -1144,6 +1151,7 @@
         if (timerCustomInput) {
             on(timerCustomInput, 'input', function () {
                 var n = parseInt(timerCustomInput.value, 10);
+                _flagTimerRange(timerCustomInput);
                 if (n >= TIMER_MIN && n <= TIMER_MAX) {
                     selectedTimer = n;
                     updateSettingsSummary();
@@ -1151,6 +1159,7 @@
             });
             on(timerCustomInput, 'change', function () {
                 _setTimer(_clampTimer(timerCustomInput.value, selectedTimer), true);
+                _flagTimerRange(timerCustomInput);
             });
         }
         if (lightningToggle) {
