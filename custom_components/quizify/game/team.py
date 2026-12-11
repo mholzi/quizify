@@ -71,9 +71,6 @@ class Team:
     current_guess: float | None = None
     guess_by: str | None = None
     guessed_at: float | None = None
-    #: How often the answer changed this round. Kept for diagnostics; the
-    #: reveal screen deliberately does not show it (Markus, 2026-08-12).
-    change_count: int = 0
 
     #: The team's stake on the final question, as a PERCENT of its score
     #: (#804). Any member may set it and the last one counts, the same rule
@@ -185,8 +182,6 @@ class Team:
             return True
         if not self.can_change_answer(now):
             return False
-        if self.current_answer is not None:
-            self.change_count += 1
         self.current_answer = answer_index
         self.answer_by = by_player
         self.answered_at = now
@@ -211,8 +206,6 @@ class Team:
             return True
         if not self.can_change_answer(now):
             return False
-        if self.current_guess is not None:
-            self.change_count += 1
         self.current_guess = guess
         self.guess_by = by_player
         self.guessed_at = now
@@ -240,7 +233,6 @@ class Team:
         self.current_guess = None
         self.guess_by = None
         self.guessed_at = None
-        self.change_count = 0
         self.wager = None
         self.round_score = 0
         self.last_answer_correct = False

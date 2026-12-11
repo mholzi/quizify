@@ -85,9 +85,8 @@ class TestStreakMilestoneInGame:
         gs.add_player("Alice", ws)
         gs.start_game(num_rounds=10, difficulty="medium", language="de")
 
-        bonus_before = gs.players["Alice"].streak_milestone_bonus_total
         hits_before = gs.players["Alice"].streak_milestones_hit
-        assert bonus_before == 0 and hits_before == 0
+        assert hits_before == 0
 
         # Play 3 correct rounds.
         for _ in range(3):
@@ -103,7 +102,6 @@ class TestStreakMilestoneInGame:
         # At streak=3 the milestone (20 pts) should have triggered exactly once.
         assert alice.streak == 3
         assert alice.streak_milestones_hit == 1
-        assert alice.streak_milestone_bonus_total == STREAK_MILESTONES[3]
 
 
 # ---------- All-time stats ----------

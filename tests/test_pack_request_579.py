@@ -37,6 +37,7 @@ from custom_components.quizify.const import (  # noqa: E402
     SUBMIT_STATUS_PENDING,
 )
 from custom_components.quizify.server import pack_submission as ps  # noqa: E402
+from custom_components.quizify.server.context import APP_CTX_KEY  # noqa: E402
 from custom_components.quizify.server.pack_submission import (  # noqa: E402
     PackSubmissionStore,
     request_pack_view,
@@ -119,7 +120,7 @@ class _FakeRequest:
     """Just enough of aiohttp.web.Request for the two POST views."""
 
     def __init__(self, ctx: _FakeCtx, body: Any, remote: str = "1.2.3.4") -> None:
-        self.app = {ps.APP_CTX_KEY: ctx}
+        self.app = {APP_CTX_KEY: ctx}
         self.remote = remote
         self._body = body
         self.host = "homeassistant.local:8123"

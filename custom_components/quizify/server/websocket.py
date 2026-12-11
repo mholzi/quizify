@@ -48,7 +48,6 @@ from custom_components.quizify.server.serializers import (
 )
 from custom_components.quizify.server.start_settings import (
     _START_GAME_FIELDS,
-    _coerce_toggle,  # noqa: F401 - re-exported, tests import it from here
     _overrides_to_start_settings,
     _preset_to_start_settings,
 )
@@ -377,7 +376,7 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
         # roster is now marked dirty and a single ``player_joined`` /
         # ``player_left`` message carrying the CURRENT list is broadcast once
         # per flush window — same wire shape, one frame per window instead of
-        # one per event. ``_roster_last_type`` records the direction of the
+        # one per event. ``tasks.roster_last_type`` records the direction of the
         # last event in the window so the client still gets the right
         # join/leave animation; the ``players`` list is always authoritative,
         # re-serialized from live game state at flush time (correctness: the

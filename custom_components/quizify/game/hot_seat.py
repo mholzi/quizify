@@ -55,7 +55,7 @@ that the issue left open:
   screen renders.
 
   One bid per team, and the member who places it takes the chair. That is the
-  carrier rule team answers already use (``_pick_team_carrier``), pointed
+  carrier rule team answers already use (``pick_carrier``), pointed
   forwards instead of backwards: rather than asking afterwards who owns the
   response, the tap that commits the team's points is the tap that volunteers
   to answer for them. It also keeps the mode's own premise intact — one player

@@ -79,7 +79,10 @@ class HostCapability(enum.Enum):
 
     @property
     def needs_host(self) -> bool:
-        """True for every capability a plain guest cannot normally use."""
+        """True for every capability a plain guest cannot normally use.
+
+        Test seam (#1431): the dispatch tables are asserted through it.
+        """
         return self is not HostCapability.ANYONE
 
 

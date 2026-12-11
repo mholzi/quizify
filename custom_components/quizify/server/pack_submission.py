@@ -71,7 +71,7 @@ from ..const import (
     SUBMIT_STATUS_PENDING,
 )
 from ..storage import write_json
-from .context import APP_CTX_KEY, require_ctx  # noqa: F401  (APP_CTX_KEY re-exported)
+from .context import require_ctx
 from .origin import check_unauthenticated_post
 from .rate_limit import SlidingWindowLimiter
 
