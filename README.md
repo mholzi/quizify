@@ -414,7 +414,7 @@ Your own packs go in your **Home Assistant config directory**, at `<config>/quiz
 - Exactly **3 answers** per question
 - Exactly **1 correct** answer
 - Per-question fields the loader reads: `id` (required), `question` (required), `answers` (required), `difficulty` (default `medium`), `fun_fact` (optional), `category` (optional, falls back to pack name), `image_url` (optional — an `https://` URL, or a path under `/quizify/static/` for an image shipped with the pack; anything else is ignored)
-- Pack-level fields: `name`, `language` (`de` / `en` / `es` — only those are wired into the language chip; other ISO codes load but won't be selectable from the UI), `theme` (one of `geography`, `nature`, `popculture`, `sport`, `music`, `science`, `history`, `food`, `tech`, `worldcup`, `trivia` — drives the theme-tab filter and pack-card icon), `version`
+- Pack-level fields: `name`, `language` (`de` / `en` / `es` / `fr` get their own flag chip in the language selector; any other code still loads and gets a generic 🌐 chip showing the upper-cased code), `theme` (one of `geography`, `nature`, `popculture`, `sport`, `music`, `science`, `history`, `food`, `tech`, `worldcup`, `trivia` — drives the theme-tab filter and pack-card icon), `version`
 - File goes in `<config>/quizify/packs/` — picked up on the next `quizify.reload_packs` call, or the next restart
 
 ---
@@ -428,10 +428,11 @@ Quizify speaks your guests' language.
 - **🇩🇪 Deutsch** — Vollständige Unterstützung
 - **🇬🇧 English** — Full support
 - **🇪🇸 Español** — Compatibilidad completa
+- **🇫🇷 Français** — Prise en charge complète
 
-The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English or Spanish and the whole thing flips.
+The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-713 i18n keys, full parity between all three locales, validated in CI.
+713 i18n keys, full parity between all four locales, validated in CI.
 
 ---
 
@@ -576,13 +577,13 @@ Hit the <strong>Reset Game</strong> button (⟲ icon in the top-right of the adm
 <details>
 <summary><strong>Can I add my own questions?</strong></summary>
 <br>
-Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a JSON file in <code>custom_components/quizify/questions/</code>, restart Home Assistant, and it appears in the picker.
+Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a JSON file in <code>&lt;config&gt;/quizify/packs/</code> (<code>/config/quizify/packs/</code> on Home Assistant OS), call the <code>quizify.reload_packs</code> action, and it appears in the picker. Don't use <code>custom_components/quizify/questions/</code>: every update replaces that directory.
 </details>
 
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with twenty French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween and Valentine's Day). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers the same three languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with twenty French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween and Valentine's Day). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all four languages.
 </details>
 
 <details>
