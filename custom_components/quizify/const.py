@@ -2,6 +2,11 @@
 
 DOMAIN = "quizify"
 
+# The languages the UI, the question packs and the spoken phrases ship in (#1451).
+# Python reads this one tuple; the JS copies (``www/js/i18n.js``, the host card)
+# are pinned to it by ``tests/test_supported_languages_1451.py``.
+SUPPORTED_LANGUAGES = ("de", "en", "es", "fr")
+
 # Game configuration
 MAX_PLAYERS = 20
 # Host-settable limits for a game's length (#1426). One source for the WS
