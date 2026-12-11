@@ -17,9 +17,17 @@ from pathlib import Path
 
 import pytest
 
-_JS = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www" / "js"
+_JS = (
+    Path(__file__).resolve().parent.parent
+    / "custom_components"
+    / "quizify"
+    / "www"
+    / "js"
+)
 
-_NEEDS_NODE = pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")
+_NEEDS_NODE = pytest.mark.skipif(
+    shutil.which("node") is None, reason="node not installed"
+)
 
 
 def _flip_rows_source() -> str:
@@ -69,7 +77,9 @@ def test_tv_flip_reads_all_rows_then_writes_all_rows_with_one_forced_layout() ->
     out = json.loads(
         subprocess.run(
             ["node", "-e", script], capture_output=True, text=True, check=True
-        ).stdout.strip().splitlines()[-1]
+        )
+        .stdout.strip()
+        .splitlines()[-1]
     )
     log = out["log"]
     assert log.count("force:a") + log.count("force:b") + log.count("force:c") == 1
@@ -90,5 +100,7 @@ def test_phone_flip_has_a_pure_read_pass_before_any_write() -> None:
     first_write = block.index("moves.forEach")
     read_pass = block[:first_write]
     assert "getBoundingClientRect" in read_pass
-    assert ".style." not in read_pass, "layout reads and style writes are interleaved again"
+    assert ".style." not in read_pass, (
+        "layout reads and style writes are interleaved again"
+    )
     assert block.count("getBoundingClientRect") == 1
