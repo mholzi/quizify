@@ -197,6 +197,30 @@ async def test_joining_a_team_that_just_dissolved_is_refused_not_recreated(
     assert game.team_registry.all_teams() == []
 
 
+@pytest.mark.asyncio
+async def test_error_codes_tell_a_dissolved_team_from_a_closed_lobby_1444(
+    h: QuizifyWebSocketHandler, game: QuizifyGameState
+) -> None:
+    """#1444: in an open lobby a vanished team is TEAM_GONE; TEAM_CLOSED
+    is only for a game that has left the lobby."""
+    anna_ws = _seat(h, game, "Anna")
+    jan_ws = _seat(h, game, "Jan")
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    stale_id = game.get_team_of("Anna")["team_id"]
+    await h.handle_leave_team(anna_ws, {}, game)
+
+    await h.handle_join_team(jan_ws, {"team_id": stale_id}, game)
+    # A second Leave tap after the team already dissolved.
+    await h.handle_leave_team(anna_ws, {}, game)
+
+    assert [e["code"] for e in h._errors[id(jan_ws)]] == ["TEAM_GONE"]  # type: ignore[attr-defined]
+    assert [e["code"] for e in h._errors[id(anna_ws)]] == ["TEAM_GONE"]  # type: ignore[attr-defined]
+
+    game.phase = GamePhase.QUESTION_ACTIVE
+    await h.handle_join_team(jan_ws, {"team_id": stale_id}, game)
+    assert h._errors[id(jan_ws)][-1]["code"] == "TEAM_CLOSED"  # type: ignore[attr-defined]
+
+
 # ----------------------------------------------------------------------
 # The standing answer, per member
 # ----------------------------------------------------------------------

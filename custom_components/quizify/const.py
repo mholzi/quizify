@@ -69,6 +69,10 @@ ERR_TEAM_LOCKED = "TEAM_LOCKED"
 # the lobby can answer the two awkward cases itself ("teams are set —
 # you play alone") instead of the player going to ask the host.
 ERR_TEAM_CLOSED = "TEAM_CLOSED"
+# #1444: the lobby is still open but the named team is gone (the last member
+# left while this guest was tapping it). TEAM_CLOSED is reserved for
+# phase != LOBBY so the phone does not claim "teams are set" in an open lobby.
+ERR_TEAM_GONE = "TEAM_GONE"
 ERR_ALREADY_SUBMITTED = "ALREADY_SUBMITTED"
 ERR_FROZEN = "FROZEN"  # frozen player tried to submit during the freeze lockout (#300)
 ERR_NOT_IN_GAME = "NOT_IN_GAME"
@@ -139,6 +143,7 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
     ),
     ERR_TEAM_LOCKED: "The team answer just changed — wait a moment",
     ERR_TEAM_CLOSED: "Teams are set for this game — you play on your own.",
+    ERR_TEAM_GONE: "Team dissolved — you play for yourself.",
     ERR_ALREADY_SUBMITTED: (
         "You've already answered this question. "
         "Wait for the reveal."

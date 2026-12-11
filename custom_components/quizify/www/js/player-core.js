@@ -2111,6 +2111,7 @@
         // answer for it (teams are set / that team dissolved), and showing it
         // there is what keeps the player from asking the host (#365).
         if (msg.code === 'TEAM_CLOSED' && team) team.handleTeamError();
+        if (msg.code === 'TEAM_GONE' && team) team.handleTeamError(true);
     }
 
     // ============================================

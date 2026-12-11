@@ -580,6 +580,7 @@
     "FROZEN": "Congelado: espera a que termine",
     "TEAM_LOCKED": "La respuesta del equipo acaba de cambiar: espera un momento",
     "TEAM_CLOSED": "Los equipos ya están fijados — juegas por tu cuenta.",
+    "TEAM_GONE": "Equipo disuelto — juegas por tu cuenta.",
     "GAME_ENDED": "Esta partida ha terminado. Pide al anfitrión que empiece una nueva.",
     "NO_QUESTIONS_REMAINING": "No hay preguntas para esta configuración. Elige otros temas, otra dificultad u otro idioma.",
     "UNKNOWN": "Algo ha salido mal. Recarga la página: tus puntos se mantienen.",

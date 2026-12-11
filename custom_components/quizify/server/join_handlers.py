@@ -27,6 +27,7 @@ from custom_components.quizify.const import (
     ERR_NAME_INVALID,
     ERR_NOT_IN_GAME,
     ERR_TEAM_CLOSED,
+    ERR_TEAM_GONE,
 )
 from custom_components.quizify.game.player_registry import sanitize_player_name
 from custom_components.quizify.game.state import (
@@ -474,11 +475,17 @@ async def handle_join_team(
 
     team = game_state.join_team(str(data.get("team_id", "")), player.name)
     if team is None:
-        # Either the game has started or the team dissolved while the
-        # player was tapping it — the same answer either way: it is gone.
-        await handler.conn.send_error(
-            ws, ERR_TEAM_CLOSED, "That team is no longer open"
-        )
+        # #1444: two different reasons. After the lobby it is closed for
+        # good; inside the lobby the team just dissolved and the guest can
+        # pick another or open their own.
+        if game_state.phase != GamePhase.LOBBY:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_CLOSED, "That team is no longer open"
+            )
+        else:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_GONE, "Team dissolved — you play for yourself."
+            )
         return
 
     await handler.conn.send(ws, {"type": "team_joined", "team": team})
@@ -503,9 +510,16 @@ async def handle_leave_team(
         return
 
     if not game_state.leave_team(player.name):
-        await handler.conn.send_error(
-            ws, ERR_TEAM_CLOSED, "Teams are set for this game"
-        )
+        # #1444: in an open lobby this is a second Leave tap after the team
+        # already dissolved, not "teams are set".
+        if game_state.phase != GamePhase.LOBBY:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_CLOSED, "Teams are set for this game"
+            )
+        else:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_GONE, "Team dissolved — you play for yourself."
+            )
         return
 
     await handler.conn.send(ws, {"type": "team_left"})
