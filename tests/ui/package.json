@@ -3,6 +3,6 @@
   "private": true,
   "description": "Playwright for the tap-target measurement (tests/ui/tap_targets.cjs). Pinned here so dependabot can see it.",
   "devDependencies": {
-    "playwright": "1.48.2"
+    "playwright": "1.65.2"
   }
 }
