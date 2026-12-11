@@ -27,6 +27,7 @@ from custom_components.quizify.const import (
     ERR_NAME_INVALID,
     ERR_NOT_IN_GAME,
     ERR_TEAM_CLOSED,
+    ERR_TEAM_GONE,
 )
 from custom_components.quizify.game.player_registry import sanitize_player_name
 from custom_components.quizify.game.state import (
@@ -38,7 +39,6 @@ from custom_components.quizify.server.connection import (
 )
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
-
     from aiohttp import web
 
     from custom_components.quizify.game.state import QuizifyGameState
@@ -203,20 +203,23 @@ async def handle_join(
 
         # Send join confirmation with session token and assigned color
         powerup = game_state.get_player_powerup(name)
-        await handler.conn.send(ws, {
-            "type": "joined",
-            "player_id": name,
-            "powerup": powerup.value if powerup else None,
-            "session_token": session_token,
-            "color": player_obj.color if player_obj else "",
-            "is_admin": player_obj.is_admin if player_obj else False,
-            # All-time standing for THIS player only (#371, variant A).
-            # Rides the join frame rather than the roster broadcast: it
-            # is per-player data, it never changes mid-lobby, and putting
-            # it in the coalesced roster frame would ship everyone's
-            # history to every phone. ``None`` for a first-timer.
-            "all_time": handler.all_time_standing(name),
-        })
+        await handler.conn.send(
+            ws,
+            {
+                "type": "joined",
+                "player_id": name,
+                "powerup": powerup.value if powerup else None,
+                "session_token": session_token,
+                "color": player_obj.color if player_obj else "",
+                "is_admin": player_obj.is_admin if player_obj else False,
+                # All-time standing for THIS player only (#371, variant A).
+                # Rides the join frame rather than the roster broadcast: it
+                # is per-player data, it never changes mid-lobby, and putting
+                # it in the coalesced roster frame would ship everyone's
+                # history to every phone. ``None`` for a first-timer.
+                "all_time": handler.all_time_standing(name),
+            },
+        )
 
         # Send current state to the joining player. Project the
         # player-agnostic snapshot into THIS player's frame (#253): own
@@ -258,9 +261,7 @@ async def handle_join(
         else:
             # A refusal with no code at all: nothing to localize, so say
             # the one thing that is certainly true.
-            await handler.conn.send_error(
-                ws, ERR_INVALID_ACTION, "Failed to join"
-            )
+            await handler.conn.send_error(ws, ERR_INVALID_ACTION, "Failed to join")
 
 
 async def handle_reconnect(
@@ -370,16 +371,19 @@ async def handle_reconnect(
     # Send reconnect success with new token
     powerup = game_state.get_player_powerup(name)
     own_row = game_state.get_ranked_participant_for(name)
-    await handler.conn.send(ws, {
-        "type": "reconnected",
-        "player_id": name,
-        "session_token": new_token,
-        "powerup": powerup.value if powerup else None,
-        # Same per-player standing as the join frame (#371) — a player who
-        # reloads their phone in the lobby must not lose the line.
-        "all_time": handler.all_time_standing(name),
-        "welcome_back_score": own_row.score if was_out and own_row else None,
-    })
+    await handler.conn.send(
+        ws,
+        {
+            "type": "reconnected",
+            "player_id": name,
+            "session_token": new_token,
+            "powerup": powerup.value if powerup else None,
+            # Same per-player standing as the join frame (#371) — a player who
+            # reloads their phone in the lobby must not lose the line.
+            "all_time": handler.all_time_standing(name),
+            "welcome_back_score": own_row.score if was_out and own_row else None,
+        },
+    )
 
     # Send full game state, projected into THIS player's frame (#253):
     # the reconnect snapshot otherwise carries canonical answer order
@@ -474,11 +478,17 @@ async def handle_join_team(
 
     team = game_state.join_team(str(data.get("team_id", "")), player.name)
     if team is None:
-        # Either the game has started or the team dissolved while the
-        # player was tapping it — the same answer either way: it is gone.
-        await handler.conn.send_error(
-            ws, ERR_TEAM_CLOSED, "That team is no longer open"
-        )
+        # #1444: two different reasons. After the lobby it is closed for
+        # good; inside the lobby the team just dissolved and the guest can
+        # pick another or open their own.
+        if game_state.phase != GamePhase.LOBBY:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_CLOSED, "That team is no longer open"
+            )
+        else:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_GONE, "Team dissolved — you play for yourself."
+            )
         return
 
     await handler.conn.send(ws, {"type": "team_joined", "team": team})
@@ -503,9 +513,16 @@ async def handle_leave_team(
         return
 
     if not game_state.leave_team(player.name):
-        await handler.conn.send_error(
-            ws, ERR_TEAM_CLOSED, "Teams are set for this game"
-        )
+        # #1444: in an open lobby this is a second Leave tap after the team
+        # already dissolved, not "teams are set".
+        if game_state.phase != GamePhase.LOBBY:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_CLOSED, "Teams are set for this game"
+            )
+        else:
+            await handler.conn.send_error(
+                ws, ERR_TEAM_GONE, "Team dissolved — you play for yourself."
+            )
         return
 
     await handler.conn.send(ws, {"type": "team_left"})

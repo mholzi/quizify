@@ -580,6 +580,7 @@
     "FROZEN": "Gelé — attends la fin du gel",
     "TEAM_LOCKED": "La réponse de l’équipe vient de changer — patiente un instant",
     "TEAM_CLOSED": "Les équipes sont formées pour cette partie — tu joues seul.",
+    "TEAM_GONE": "Équipe dissoute — tu joues pour toi.",
     "GAME_ENDED": "Cette partie est terminée. Demande à l’animateur d’en lancer une nouvelle.",
     "NO_QUESTIONS_REMAINING": "Il n’y a aucune question pour ces réglages. Choisis d’autres thèmes, une autre difficulté ou une autre langue.",
     "UNKNOWN": "Un problème est survenu. Recharge la page — tes points sont conservés.",

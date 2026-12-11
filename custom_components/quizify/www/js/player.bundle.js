@@ -1404,7 +1404,12 @@
         renderChip();
     }
 
-    function handleTeamError() {
+    function handleTeamError(gone) {
+        if (gone) {
+            showNote(t('teams.dissolved'));
+            renderLobby();
+            return;
+        }
         showNote(t('teams.closedAfterStart'));
         pickOpen = false;
         renderLobby();
@@ -6197,6 +6202,7 @@
         if (game && game.releaseGuess) game.releaseGuess(msg.code);
 
         if (msg.code === 'TEAM_CLOSED' && team) team.handleTeamError();
+        if (msg.code === 'TEAM_GONE' && team) team.handleTeamError(true);
     }
 
     var JOIN_ANSWER_TIMEOUT_MS = 10000;

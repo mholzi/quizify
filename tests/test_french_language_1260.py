@@ -13,9 +13,10 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
+
+from tests.admin_sources import ADMIN_SOURCES
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(_REPO_ROOT))
@@ -58,7 +59,7 @@ def _placeholders(text: str) -> set[str]:
 def test_fr_bundle_has_exactly_the_english_keys() -> None:
     en, fr = _bundle("en"), _bundle("fr")
     assert set(fr) == set(en)
-    assert len(fr) == 689
+    assert len(fr) == 690
 
 
 def test_fr_bundle_has_no_empty_or_untranslated_copies() -> None:
@@ -71,8 +72,11 @@ def test_fr_bundle_has_no_empty_or_untranslated_copies() -> None:
 
 def test_fr_placeholders_match_english() -> None:
     en, fr = _bundle("en"), _bundle("fr")
-    bad = {k: (_placeholders(en[k]), _placeholders(fr[k]))
-           for k in en if _placeholders(en[k]) != _placeholders(fr[k])}
+    bad = {
+        k: (_placeholders(en[k]), _placeholders(fr[k]))
+        for k in en
+        if _placeholders(en[k]) != _placeholders(fr[k])
+    }
     assert not bad, bad
 
 
@@ -101,8 +105,8 @@ def test_fr_uses_french_typography() -> None:
 
 def test_fr_voice_is_tu_everywhere() -> None:
     fr = _bundle("fr")
-    assert fr["join.enterName"].startswith("Saisis")        # tu
-    assert fr["lobby.scanToJoin"].startswith("Scanne")       # tu, TV too (#1447)
+    assert fr["join.enterName"].startswith("Saisis")  # tu
+    assert fr["lobby.scanToJoin"].startswith("Scanne")  # tu, TV too (#1447)
     assert fr["lightning.splashTitle"] == "Prépare-toi\u00a0!"
     # One register: no vous-form left in any French string.
     vous = {
@@ -306,16 +310,26 @@ class TestAdminLanguageWithoutFrenchPacks:
 def test_question_pool_for_french_without_packs_is_empty(tmp_path: Path) -> None:
     """The reason the admin must not pick 'fr' yet: the bank has no fallback."""
     (tmp_path / "geography-en.json").write_text(
-        json.dumps({
-            "name": "Geography", "language": "en", "version": "1.0",
-            "theme": "geography",
-            "questions": [{
-                "id": "g1", "question": "Q?", "difficulty": "easy",
-                "answers": [{"text": "A", "correct": True},
+        json.dumps(
+            {
+                "name": "Geography",
+                "language": "en",
+                "version": "1.0",
+                "theme": "geography",
+                "questions": [
+                    {
+                        "id": "g1",
+                        "question": "Q?",
+                        "difficulty": "easy",
+                        "answers": [
+                            {"text": "A", "correct": True},
                             {"text": "B", "correct": False},
-                            {"text": "C", "correct": False}],
-            }],
-        }),
+                            {"text": "C", "correct": False},
+                        ],
+                    }
+                ],
+            }
+        ),
         encoding="utf-8",
     )
     bank = QuestionBank(questions_dir=tmp_path)
@@ -341,9 +355,17 @@ def test_french_phrases_have_exactly_the_english_keys() -> None:
 
 def test_french_phrases_format_with_the_same_placeholders() -> None:
     kwargs = {
-        "round": 2, "total": 10, "text": "Quelle est la capitale ?",
-        "options": "A, B, C", "answer": "Paris", "names": "Léa", "name": "Léa",
-        "seconds": 5, "score": 120, "streak": 3, "points": 50,
+        "round": 2,
+        "total": 10,
+        "text": "Quelle est la capitale ?",
+        "options": "A, B, C",
+        "answer": "Paris",
+        "names": "Léa",
+        "name": "Léa",
+        "seconds": 5,
+        "score": 120,
+        "streak": 3,
+        "points": 50,
     }
     for key in tts_phrases._PHRASES["en"]:
         assert tts_phrases.phrase("fr", key, **kwargs)
@@ -365,5 +387,8 @@ def test_featured_pack_subtitle_for_french_has_every_logic() -> None:
     from custom_components.quizify.server.views import _FEATURED_SUB_TEXT
 
     assert set(_FEATURED_SUB_TEXT["fr"]) == {
-        "most-played", "most-difficult", "default", "seasonal",
+        "most-played",
+        "most-difficult",
+        "default",
+        "seasonal",
     }

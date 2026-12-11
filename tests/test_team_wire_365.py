@@ -67,9 +67,7 @@ def game(tmp_path: Path) -> QuizifyGameState:
 def h(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHandler:
     """Handler with every outbound message recorded per socket."""
     runtime = _FakeRuntime(tmp_path)
-    handler = QuizifyWebSocketHandler(
-        runtime=runtime, game_state_provider=lambda: game
-    )
+    handler = QuizifyWebSocketHandler(runtime=runtime, game_state_provider=lambda: game)
     handler._conn = ConnectionManager(runtime, lambda: game)
     handler._get_game_state = lambda: game  # type: ignore[assignment]
 
@@ -197,6 +195,30 @@ async def test_joining_a_team_that_just_dissolved_is_refused_not_recreated(
     assert game.team_registry.all_teams() == []
 
 
+@pytest.mark.asyncio
+async def test_error_codes_tell_a_dissolved_team_from_a_closed_lobby_1444(
+    h: QuizifyWebSocketHandler, game: QuizifyGameState
+) -> None:
+    """#1444: in an open lobby a vanished team is TEAM_GONE; TEAM_CLOSED
+    is only for a game that has left the lobby."""
+    anna_ws = _seat(h, game, "Anna")
+    jan_ws = _seat(h, game, "Jan")
+    await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
+    stale_id = game.get_team_of("Anna")["team_id"]
+    await h.handle_leave_team(anna_ws, {}, game)
+
+    await h.handle_join_team(jan_ws, {"team_id": stale_id}, game)
+    # A second Leave tap after the team already dissolved.
+    await h.handle_leave_team(anna_ws, {}, game)
+
+    assert [e["code"] for e in h._errors[id(jan_ws)]] == ["TEAM_GONE"]  # type: ignore[attr-defined]
+    assert [e["code"] for e in h._errors[id(anna_ws)]] == ["TEAM_GONE"]  # type: ignore[attr-defined]
+
+    game.phase = GamePhase.QUESTION_ACTIVE
+    await h.handle_join_team(jan_ws, {"team_id": stale_id}, game)
+    assert h._errors[id(jan_ws)][-1]["code"] == "TEAM_CLOSED"  # type: ignore[attr-defined]
+
+
 # ----------------------------------------------------------------------
 # The standing answer, per member
 # ----------------------------------------------------------------------
@@ -218,8 +240,9 @@ async def test_the_standing_answer_reaches_every_member_in_their_own_order(
     await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
-    game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
-                    language="en")
+    game.start_game(
+        category="picture-round-en", difficulty="easy", num_rounds=2, language="en"
+    )
     game.start_next_question()
     game.set_player_shuffle("Anna", [2, 0, 1, 3])
     game.set_player_shuffle("Jan", [0, 1, 2, 3])
@@ -242,8 +265,9 @@ async def test_a_team_tap_does_not_send_an_answer_result(
     """Nothing is scored at tap time, so nothing may claim points."""
     anna_ws = _seat(h, game, "Anna")
     await h.handle_create_team(anna_ws, {"name": "Sofa"}, game)
-    game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
-                    language="en")
+    game.start_game(
+        category="picture-round-en", difficulty="easy", num_rounds=2, language="en"
+    )
     game.start_next_question()
     game.set_player_shuffle("Anna", [0, 1, 2, 3])
 
@@ -264,8 +288,9 @@ async def test_the_lock_is_sent_to_the_whole_team(
     await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
-    game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
-                    language="en")
+    game.start_game(
+        category="picture-round-en", difficulty="easy", num_rounds=2, language="en"
+    )
     game.start_next_question()
     # The per-player shuffles are handed out by the round broadcast, which
     # does not run in this harness — set them so the tap maps to an answer.
@@ -310,8 +335,9 @@ async def test_every_member_reads_the_same_reveal(
     await h.handle_join_team(
         jan_ws, {"team_id": game.get_team_of("Anna")["team_id"]}, game
     )
-    game.start_game(category="picture-round-en", difficulty="easy", num_rounds=2,
-                    language="en")
+    game.start_game(
+        category="picture-round-en", difficulty="easy", num_rounds=2, language="en"
+    )
     game.start_next_question()
     game.set_player_shuffle("Anna", [0, 1, 2, 3])
     game.set_player_shuffle("Jan", [2, 1, 0, 3])

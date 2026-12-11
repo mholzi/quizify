@@ -300,7 +300,13 @@
      * A refused team action. The lobby answers the two awkward cases itself
      * instead of leaving the player to ask the host.
      */
-    function handleTeamError() {
+    function handleTeamError(gone) {
+        // #1444: a team that just dissolved in an open lobby keeps the picker open.
+        if (gone) {
+            showNote(t('teams.dissolved'));
+            renderLobby();
+            return;
+        }
         showNote(t('teams.closedAfterStart'));
         pickOpen = false;
         renderLobby();
