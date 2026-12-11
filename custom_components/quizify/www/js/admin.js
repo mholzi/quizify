@@ -6,9 +6,9 @@
 (function () {
     'use strict';
     // Panels split out of this file (#1344): see js/admin/.
-    const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
+    const { _pushTtsConfig, _pushHouseConfig } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     // ---- State ----
@@ -180,7 +180,6 @@
     const els = {
         categoryChips: document.getElementById('category-chips'),
         heroPackChips: document.getElementById('hero-pack-chips'),
-        categorySummary: document.getElementById('category-summary'),
         featuredSpotlight: document.getElementById('featured-spotlight'),
         spotlightTitle: document.getElementById('spotlight-title'),
         spotlightMeta: document.getElementById('spotlight-meta'),
@@ -189,10 +188,8 @@
         roundsChips: document.getElementById('rounds-chips'),
         timerChips: document.getElementById('timer-chips'),
         languageChips: document.getElementById('language-chips'),
-        gameSettingsSummary: document.getElementById('game-settings-summary'),
         qrContainer: document.getElementById('qr-container'),
         dashboardLink: document.getElementById('dashboard-link'),
-        lobbyPlayerCount: document.getElementById('lobby-player-count'),
         lobbyPlayerChips: document.getElementById('lobby-player-chips'),
         lobbyPlayersEmpty: document.getElementById('lobby-players-empty'),
         startGameBtn: document.getElementById('start-game-btn'),
@@ -955,10 +952,6 @@
                 (msg.reactions || []).forEach(function (r) {
                     showAdminReaction(r.emoji);
                 });
-                break;
-            case 'reaction':
-                // Kept for one release — see player-core.js.
-                showAdminReaction(msg.emoji);
                 break;
             case 'reaction_bonus':
                 handleReactionBonus(msg);

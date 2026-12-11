@@ -595,14 +595,6 @@
                 });
                 break;
 
-            case 'reaction':
-                // Kept for one release: a phone still holding the bundle from
-                // before #896 talks to a server that has stopped sending this,
-                // and a phone that has this bundle may still be talking to a
-                // server that has not been restarted yet.
-                showFloatingReaction(msg.emoji, msg.player_name);
-                break;
-
             case 'reaction_bonus':
                 // Server awarded +1 to one or more correct answerers
                 // (gameplay idea #11). If I'm one of the recipients,

@@ -76,7 +76,7 @@ def _bundle(code: str) -> dict:
 
 @pytest.mark.parametrize("name", sorted(BOARDS))
 @pytest.mark.parametrize(
-    "message_type", ["powerup_applied", "reaction", "reaction_bonus"]
+    "message_type", ["powerup_applied", "reaction_bonus"]
 )
 def test_the_board_has_a_case_for_the_broadcast(name: str, message_type: str) -> None:
     """The frames arrived; there was nowhere to put them."""
@@ -93,10 +93,8 @@ def test_only_the_power_ups_that_hit_someone_else_reach_the_screen(name: str) ->
     JOKER / DOUBLE_POINTS / TIME_BOOST affect only the player's own turn, so
     they are deliberately absent from the table that drives the strip.
     """
-    source = BOARDS[name]()
-    assert "QuizifyRenderShared.POWERUP_SPECS" in source, (
-        f"{name} does not reach for the shared power-up table (#787)"
-    )
+    # #1430: the boards' unused BOARD_POWERUPS alias is gone; the table is
+    # reached through the shared sentence builder (checked below).
     shared = _RENDER_SHARED.read_text(encoding="utf-8")
     match = re.search(r"var POWERUP_SPECS = \{(.*?)\n    \};", shared, re.S)
     assert match, "render-shared.js has no POWERUP_SPECS table"

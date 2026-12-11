@@ -648,10 +648,6 @@
                     showDashboardReaction(r.emoji);
                 });
                 break;
-            case 'reaction':
-                // Kept for one release — see player-core.js.
-                showDashboardReaction(msg.emoji);
-                break;
             case 'reaction_bonus':
                 handleReactionBonus(msg);
                 break;
@@ -812,7 +808,6 @@
     // The specs, the sentence and the reading of `powerup_applied` are
     // the host page's too, to the character — shared since #787. Only the
     // two span class names are the board's own.
-    var BOARD_POWERUPS = window.QuizifyRenderShared.POWERUP_SPECS;
     var POWERUP_CLASSES = {
         name: 'dashboard-powerup-name',
         points: 'dashboard-powerup-points'

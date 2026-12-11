@@ -1076,7 +1076,6 @@
     // The specs, the sentence and the reading of `powerup_applied` are the
     // television's too, to the character — shared since #787. Only the two
     // span class names are the host page's own.
-    var BOARD_POWERUPS = window.QuizifyRenderShared.POWERUP_SPECS;
     var POWERUP_CLASSES = {
         name: 'powerup-banner-name',
         points: 'powerup-banner-points'

@@ -210,10 +210,6 @@ window.QuizifyI18n = (function() {
         return value;
     }
 
-    function getErrorMessage(code) {
-        return t('errors.' + code) || t('errors.UNKNOWN');
-    }
-
     var SUPPORTED_LANGUAGES = ['en', 'de', 'es', 'fr'];
 
     async function setLanguage(langCode) {
@@ -377,7 +373,6 @@ window.QuizifyI18n = (function() {
         t: t,
         formatNumber: formatNumber,
         formatDate: formatDate,
-        getErrorMessage: getErrorMessage,
         setLanguage: setLanguage,
         getLanguage: getLanguage,
         initPageTranslations: initPageTranslations,

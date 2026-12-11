@@ -428,13 +428,10 @@ async def test_an_empty_window_broadcasts_nothing(tmp_path: Path) -> None:
         "custom_components/quizify/www/js/dashboard.js",
     ],
 )
-def test_the_clients_read_both_reaction_shapes(path: str) -> None:
-    """One release of overlap (#896c).
-
-    The batched frame is what the server sends now; the single-``reaction``
-    branch stays so a phone holding a bundle from either side of this change
-    still shows the reveal's reactions.
-    """
+def test_the_clients_read_only_the_batched_reaction_frame(path: str) -> None:
+    """The batched frame is what the server sends since #896; the legacy
+    single-``reaction`` case was removed (#1430) after its one release of
+    overlap."""
     source = Path(path).read_text(encoding="utf-8")
     assert "case 'reactions':" in source, f"{path} ignores the batched frame"
-    assert "case 'reaction':" in source, f"{path} dropped the old frame early"
+    assert "case 'reaction':" not in source, f"{path} still carries the legacy frame"

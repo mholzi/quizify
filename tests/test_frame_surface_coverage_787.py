@@ -491,15 +491,7 @@ COVERAGE: dict[str, Coverage] = {
 
 #: Types a surface handles that the server does not send. Each one is a
 #: decision to keep dead weight, so each one carries the reason.
-LEGACY_ALIASES: dict[str, str] = {
-    "reaction": (
-        "#896 replaced the per-pair frame with one batched `reactions` frame "
-        "per flush window. All three surfaces keep the single-frame case for "
-        "one release, so a phone or TV holding a bundle from either side of "
-        "the change still shows the reveal's reactions. Delete the cases — and "
-        "this entry — in the release after 1.17.0."
-    ),
-}
+LEGACY_ALIASES: dict[str, str] = {}
 
 
 # ---------------------------------------------------------------------------

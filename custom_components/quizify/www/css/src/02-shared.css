@@ -339,8 +339,7 @@ a[href]:not(.btn):active {
     color: #2A2820;
 }
 
-.chip.active,
-.chip.chip--active {
+.chip.active {
     background: rgba(232, 138, 127, 0.2);
     border-color: var(--color-accent-secondary);
     color: var(--sage-ink);

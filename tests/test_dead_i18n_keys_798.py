@@ -40,9 +40,6 @@ DYNAMIC_PREFIXES = {
     "powerups.": "player-game.js:1297 — t('powerups.' + powerupType)",
     "difficulties.": "player-lobby.js:56 — t('difficulties.' + diff)",
     "connection.": "player-utils.js:235 — t('connection.' + status)",
-    # Selected by pack/category id and by place, both server-supplied.
-    "categories.": "category ids arrive from the pack metadata, not from source",
-    "podium.": "place labels are indexed by finishing position",
 }
 
 

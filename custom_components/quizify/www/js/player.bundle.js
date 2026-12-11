@@ -248,21 +248,6 @@
         return (entry && (entry.entrant_id || entry.name)) || '';
     }
 
-    function renderLeaderboard(containerId, players, myName) {
-        var container = typeof containerId === 'string'
-            ? document.getElementById(containerId)
-            : containerId;
-        if (!container) return;
-
-        container.innerHTML = window.QuizifyRenderShared.leaderboardRowsHtml(players, {
-            nameSuffix: function (p) {
-                return (myName && p.name === myName)
-                    ? '<span class="you-badge">(' + _tt('lobby.you') + ')</span>'
-                    : '';
-            }
-        });
-    }
-
     function setupCollapsibles() {
         var headers = document.querySelectorAll('.section-header-collapsible');
         for (var i = 0; i < headers.length; i++) {
@@ -541,7 +526,6 @@
         updateConnectionIndicator: updateConnectionIndicator,
         setConnectionRetry: setConnectionRetry,
         hideReconnectingOverlay: hideReconnectingOverlay,
-        renderLeaderboard: renderLeaderboard,
         setupCollapsibles: setupCollapsibles,
         paintUiIcons: paintUiIcons,
         feedbackIconHtml: feedbackIconHtml,
@@ -5287,10 +5271,6 @@
                 (msg.reactions || []).forEach(function (r) {
                     showFloatingReaction(r.emoji, r.player_name);
                 });
-                break;
-
-            case 'reaction':
-                showFloatingReaction(msg.emoji, msg.player_name);
                 break;
 
             case 'reaction_bonus':

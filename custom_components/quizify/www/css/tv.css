@@ -458,11 +458,6 @@ body {
     color: var(--color-accent-primary);
 }
 
-@keyframes logo-pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
-}
-
 .player-container {
     padding: 0 var(--space-md);
     max-width: 600px;
@@ -695,10 +690,6 @@ body {
     height: 8px;
     border-radius: 50%;
     background: var(--color-success);
-}
-
-.connection-indicator--disconnected .connection-dot {
-    background: var(--color-error);
 }
 
 button, .btn {
@@ -1003,8 +994,7 @@ a[href]:not(.btn):active {
     color: #2A2820;
 }
 
-.chip.active,
-.chip.chip--active {
+.chip.active {
     background: rgba(232, 138, 127, 0.2);
     border-color: var(--color-accent-secondary);
     color: var(--sage-ink);
@@ -1763,11 +1753,6 @@ a[href]:not(.btn):active {
     to { box-shadow: 0 0 15px rgba(232, 138, 127, 0.4); }
 }
 
-@keyframes pop-in {
-    0% { transform: scale(0); opacity: 0; }
-    100% { transform: scale(1); opacity: 1; }
-}
-
 .fun-fact-label {
     font-size: var(--fs-1);
     font-weight: var(--font-weight-bold);
@@ -1946,11 +1931,6 @@ a[href]:not(.btn):active {
 @keyframes fade-pulse {
     0%, 100% { opacity: 0.6; }
     50% { opacity: 1; }
-}
-
-@keyframes playerCardJoin {
-    from { opacity: 0; transform: scale(0.9); }
-    to { opacity: 1; transform: scale(1); }
 }
 
 .player-color-dot {
@@ -2846,11 +2826,6 @@ a[href]:not(.btn):active {
     color: var(--color-text-muted, #6E675E);
     min-height: 1.3em;
 }
-@keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.3; }
-}
-
 .qz-modal {
     position: fixed;
     inset: 0;
@@ -2966,7 +2941,6 @@ a[href]:not(.btn):active {
 }
 
 .hidden { display: none !important; }
-.mt-sm { margin-top: var(--space-sm); }
 .mt-md { margin-top: var(--space-md); }
 .mt-lg { margin-top: var(--space-lg); }
 

@@ -74,11 +74,6 @@ body {
     color: var(--color-accent-primary);   /* warm coral */
 }
 
-@keyframes logo-pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
-}
-
 /* ==========================================
    Layout
    ========================================== */
@@ -361,9 +356,5 @@ body {
     height: 8px;
     border-radius: 50%;
     background: var(--color-success);
-}
-
-.connection-indicator--disconnected .connection-dot {
-    background: var(--color-error);
 }
 
