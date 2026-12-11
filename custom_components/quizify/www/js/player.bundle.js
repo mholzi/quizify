@@ -2512,8 +2512,22 @@
     }
 
     function setupNewGameButton() {
+        var nextGameBtn = document.getElementById('next-game-btn');
         var playAgainBtn = document.getElementById('play-again-same-btn');
         var newGameBtn = document.getElementById('new-game-btn');
+
+        if (nextGameBtn) {
+            nextGameBtn.disabled = false;
+            nextGameBtn.onclick = function () {
+                var ws = state.ws;
+                if (!ws || ws.readyState !== WebSocket.OPEN) {
+                    if (newGameBtn) newGameBtn.click();
+                    return;
+                }
+                nextGameBtn.disabled = true;
+                try { ws.send(JSON.stringify({ type: 'back_to_lobby' })); } catch (e) { }
+            };
+        }
 
         if (playAgainBtn) {
             playAgainBtn.disabled = false;
