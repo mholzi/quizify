@@ -35,7 +35,12 @@ from __future__ import annotations
 
 import gzip
 import io
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from strip_comments import strip_css, strip_js  # noqa: E402
 
 REPO = Path(__file__).resolve().parent.parent
 WWW = REPO / "custom_components" / "quizify" / "www"
@@ -47,6 +52,7 @@ WWW = REPO / "custom_components" / "quizify" / "www"
 GZIP_TARGETS: tuple[str, ...] = (
     "css/styles.css",
     "css/tv.css",
+    "css/tokens.css",
     "js/player.bundle.js",
     "js/common.bundle.js",
     "js/admin.bundle.js",
@@ -62,6 +68,25 @@ GZIP_TARGETS: tuple[str, ...] = (
     "i18n/es.json",
     "i18n/fr.json",
     "site.webmanifest",
+)
+
+# Standalone assets whose served bytes (the .gz sibling) are the source minus
+# its comments (#1440). The three bundles and the two stylesheets are already
+# stripped when they are generated; these are the files browsers load as they
+# are on disk. The source keeps its comments (a client that sends no
+# Accept-Encoding: gzip still gets it as written), and stripping is idempotent
+# so a target that is already stripped is unaffected. Not the vendored
+# qrcode.min.js: third-party, already minified.
+STRIPPED_TARGETS: frozenset[str] = frozenset(
+    {
+        "js/dashboard.js",
+        "js/pack-submit.js",
+        "js/i18n.js",
+        "js/utils.js",
+        "js/icons.js",
+        "js/sw-update.js",
+        "css/tokens.css",
+    }
 )
 
 COMPRESS_LEVEL = 9
@@ -88,6 +113,21 @@ def gzip_path(source: Path) -> Path:
     return source.with_suffix(source.suffix + ".gz")
 
 
+def sibling_payload(source: Path, www: Path = WWW) -> bytes:
+    """The bytes that go into ``<source>.gz``: the file, comments stripped for
+    the standalone assets in ``STRIPPED_TARGETS`` (#1440)."""
+    data = source.read_bytes()
+    try:
+        rel = source.relative_to(www).as_posix()
+    except ValueError:
+        return data
+    if rel not in STRIPPED_TARGETS:
+        return data
+    text = data.decode("utf-8")
+    text = strip_css(text) if rel.endswith(".css") else strip_js(text)
+    return text.encode("utf-8")
+
+
 def write_gzip_sibling(source: Path) -> Path:
     """Write ``<source>.gz`` and return its path.
 
@@ -95,7 +135,7 @@ def write_gzip_sibling(source: Path) -> Path:
     a "skip if unchanged" branch is one more place for a stale sibling to hide.
     """
     out = gzip_path(source)
-    out.write_bytes(gzip_bytes(source.read_bytes()))
+    out.write_bytes(gzip_bytes(sibling_payload(source)))
     return out
 
 
