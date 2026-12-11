@@ -502,7 +502,9 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Abrir Quizify",
-    "clickToLaunch": "Inicia el quiz en pantalla completa — sin distracciones."
+    "clickToLaunch": "Inicia el quiz en pantalla completa — sin distracciones.",
+    "opening": "Abriendo…",
+    "pairingFailed": "No se pudo confirmar que eres el anfitrión. Al abrir, puede que te pida iniciar sesión."
   },
   "dashboard": {
     "leaderboard": "Clasificación",

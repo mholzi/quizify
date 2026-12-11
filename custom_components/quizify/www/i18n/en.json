@@ -502,7 +502,9 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Open Quizify",
-    "clickToLaunch": "Launch the quiz in fullscreen — no distractions."
+    "clickToLaunch": "Launch the quiz in fullscreen — no distractions.",
+    "opening": "Opening…",
+    "pairingFailed": "Couldn't confirm you're the host. Opening may ask you to sign in."
   },
   "dashboard": {
     "leaderboard": "Leaderboard",
