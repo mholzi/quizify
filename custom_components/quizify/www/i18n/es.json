@@ -370,6 +370,8 @@
       "timerCustom": "Otro",
       "timerCustomLabel": "Segundos por pregunta (5 a 300)",
       "timerCustomHint": "segundos (5-300)",
+      "roundsCustomLabel": "Número de preguntas (1 a 50)",
+      "roundsCustomHint": "preguntas (1-50)",
       "q5": "¿Qué idioma?",
       "q6": "¿Ronda relámpago?",
       "lightningHint": "Ronda rápida sorpresa a mitad de la partida",

@@ -370,6 +370,8 @@
       "timerCustom": "Andere",
       "timerCustomLabel": "Sekunden pro Frage (5 bis 300)",
       "timerCustomHint": "Sekunden (5-300)",
+      "roundsCustomLabel": "Anzahl Fragen (1 bis 50)",
+      "roundsCustomHint": "Fragen (1-50)",
       "q5": "In welcher Sprache?",
       "q6": "Blitzrunde?",
       "lightningHint": "Überraschungs-Schnellrunde mitten im Spiel",

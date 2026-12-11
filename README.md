@@ -243,7 +243,7 @@ Two paths, two sets of defaults:
 | Medium | 15 s |
 | Hard | 10 s |
 
-Both are overridable from the Custom Settings panel — pick any timer in `5–300 s` (the **Custom** chip next to the timer presets takes any whole second).
+Both are overridable from the Custom Settings panel — pick any timer in `5–300 s` (the **Custom** chip next to the timer presets takes any whole second) — the rounds row has a **Custom** chip too, any whole number from `1–50`.
 
 ### Streak Milestones
 
@@ -432,7 +432,7 @@ Quizify speaks your guests' language.
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-713 i18n keys, full parity between all four locales, validated in CI.
+715 i18n keys, full parity between all four locales, validated in CI.
 
 ---
 
