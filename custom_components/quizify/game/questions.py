@@ -9,12 +9,13 @@ import random
 import shutil
 import time
 from dataclasses import dataclass, field
+from datetime import date
 from pathlib import Path
 from typing import TYPE_CHECKING
 
 from ..const import ANSWERS_PER_QUESTION, DEFAULT_AVOID_RECENT_REPEATS
 from ..storage import read_json, write_json
-from .seasons import parse_season
+from .seasons import is_in_season, parse_season
 
 if TYPE_CHECKING:
     from ..runtime import Runtime
@@ -1225,6 +1226,7 @@ class QuestionBank:
         language: str | None = None,
         categories: list[str] | None = None,
         exclude_ids: set[str] | None = None,
+        today: date | None = None,
     ) -> list[Question]:
         """Return a history-ordered question pool **without** mutating state.
 
@@ -1236,6 +1238,12 @@ class QuestionBank:
         Priority: ``categories`` list > single ``category`` > all (mixed).
         ``exclude_ids`` drops those question ids from the pool (e.g. questions
         the main game already showed this session).
+
+        Mixed mode (neither ``categories`` nor ``category``) skips packs whose
+        recurring season window is not active on ``today`` (default: the real
+        date, same math as the packs endpoint's ``is_seasonal``). Packs
+        without a window are always in; an explicitly picked pack is never
+        filtered. If that would empty the pool, the unfiltered pool is used.
 
         When the freshness engine is ON (#436, ``set_avoid_recent_repeats``),
         the ordering is refined by exponential freshness-decay and questions
@@ -1250,7 +1258,16 @@ class QuestionBank:
         elif category is not None:
             pool = list(self._categories.get(category, []))
         else:
-            pool = [q for qs in self._categories.values() for q in qs]
+            today = today or date.today()
+            in_season = [
+                q
+                for slug, qs in self._categories.items()
+                if self._pack_in_season(slug, today)
+                for q in qs
+            ]
+            pool = in_season or [
+                q for qs in self._categories.values() for q in qs
+            ]
 
         if difficulty is not None:
             pool = [q for q in pool if q.difficulty == difficulty]
@@ -1273,6 +1290,11 @@ class QuestionBank:
             previously_shown.sort(key=lambda q: self._history.get(q.id, 0))
             return never_shown + previously_shown
         return self.shuffle_questions(pool)
+
+    def _pack_in_season(self, slug: str, today: date) -> bool:
+        """True if the pack has no season window or its window is active."""
+        season = parse_season(self._pack_versions.get(slug, {}).get("season"))
+        return season is None or is_in_season(season, today)
 
     def _freshness_weight(self, question_id: str, now: float) -> float:
         """Freshness score in ``[0.0, 1.0]`` — higher = fresher.
