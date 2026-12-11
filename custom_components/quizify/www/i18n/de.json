@@ -636,7 +636,13 @@
     "join": "Als Spieler beitreten",
     "tv": "Fernseher-Bildschirm öffnen",
     "hostTitle": "Bist du der Host?",
-    "hostHint": "Öffne diese Seite auf dem Gerät, mit dem du gestartet hast. Willst du von hier aus hosten, öffne Quizify auf diesem Gerät über die Home-Assistant-Seitenleiste, angemeldet als Home-Assistant-Administrator. Diese Seite übernimmt dann von selbst als Host."
+    "hostHint": "Öffne diese Seite auf dem Gerät, mit dem du gestartet hast. Willst du von hier aus hosten, öffne Quizify auf diesem Gerät über die Home-Assistant-Seitenleiste, angemeldet als Home-Assistant-Administrator. Diese Seite übernimmt dann von selbst als Host.",
+    "checking": "Anmeldung bei Home Assistant wird geprüft…",
+    "retry": "Erneut versuchen",
+    "reasonNotSignedIn": "Auf diesem Gerät nicht bei Home Assistant angemeldet.",
+    "reasonNotAdmin": "Du bist bei Home Assistant angemeldet, aber nicht als Administrator.",
+    "reasonExpired": "Deine Anmeldung ist abgelaufen, öffne Quizify erneut über die Seitenleiste.",
+    "reasonNoAnswer": "Home Assistant hat nicht geantwortet."
   },
   "page": {
     "titleAdmin": "Quizify — Host",

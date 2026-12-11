@@ -86,7 +86,20 @@ DESIGN_EN = {
         "signed in as a Home Assistant administrator. This page then takes "
         "over as host on its own."
     ),
+    # #1443 (approved 2026-12-11): the checking state and the reason line.
+    "checking": "Checking your Home Assistant sign-in…",
+    "retry": "Try again",
+    "reasonNotSignedIn": "Not signed in to Home Assistant on this device.",
+    "reasonNotAdmin": (
+        "You're signed in to Home Assistant, but not as an administrator."
+    ),
+    "reasonExpired": "Your sign-in has expired, open it from the sidebar again.",
+    "reasonNoAnswer": "Home Assistant didn't answer.",
 }
+
+#: Ids of the #1443 pairing-state elements. admin/not-host.js drives them (and
+#: only them); every other id in the view stays untouched by the script.
+PAIRING_IDS = {"not-host-checking", "not-host-hero", "not-host-reason", "not-host-retry"}
 
 
 # ---------------------------------------------------------------------------
@@ -297,6 +310,10 @@ console.log(JSON.stringify(OUT));
 """
 
 
+#: The pairing-state panel (#1443) is its own module; load the real one.
+_NOT_HOST_MODULE = (_WWW / "js" / "admin" / "not-host.js").read_text("utf-8") + "\n"
+
+
 def _run_page(steps: list[dict], prelude: str = "") -> list[dict]:
     """Feed frame batches / send attempts to the real page code.
 
@@ -368,7 +385,9 @@ def _run_page(steps: list[dict], prelude: str = "") -> list[dict]:
         "classes": json.dumps(_shipped_classes()),
         "view_ids": json.dumps(VIEW_IDS),
         "prelude": prelude,
-        "admin": NODE_PRELUDE + "\n\n".join(p for p in parts if p),
+        "admin": NODE_PRELUDE
+        + _NOT_HOST_MODULE
+        + "\n\n".join(p for p in parts if p),
         "steps": "\n".join(js_steps),
     }
     out = subprocess.run(
@@ -670,13 +689,18 @@ def test_the_view_holds_no_control_only_two_plain_links() -> None:
         assert attrs.get("role") != "button"
 
     links = [attrs for tag, attrs in view.tags if tag == "a"]
-    assert [a.get("href") for a in links] == ["/quizify/player", "/quizify/dashboard"]
+    # #1443: plus the "Try again" link (a link, not a button).
+    assert [a.get("href") for a in links] == [
+        "/quizify/player",
+        "/quizify/dashboard",
+        "#",
+    ]
 
     # And nothing in the page script reaches into the view to give those
     # links, or anything else in it, a behaviour.
     source = _ADMIN_JS.read_text("utf-8")
     for _tag, attrs in view.tags:
-        if attrs.get("id"):
+        if attrs.get("id") and attrs["id"] not in PAIRING_IDS:
             assert attrs["id"] not in source, f"admin.js wires #{attrs['id']}"
 
 

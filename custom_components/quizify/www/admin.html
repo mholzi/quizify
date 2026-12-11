@@ -813,7 +813,13 @@
              plain links to the two pages anyone on the network may open
              anyway. tests/test_not_host_page_1053.py holds it to that. -->
         <div id="not-host-screen" class="view">
-            <div class="setup-hero not-host">
+            <!-- #1443: while the first Home Assistant pairing is in flight the
+                 page does not give a verdict yet. -->
+            <p id="not-host-checking" class="not-host-checking" role="status" hidden>
+                <span class="not-host-spin" aria-hidden="true"></span>
+                <span data-i18n="notHost.checking">Checking your Home Assistant sign-in…</span>
+            </p>
+            <div id="not-host-hero" class="setup-hero not-host">
                 <span class="qz-icon qz-icon--sun not-host-icon" data-ui-icon="lock" aria-hidden="true"></span>
                 <h2 class="setup-hero-headline" data-i18n-lines="notHost.title"><span>This device</span><br><span class="accent">isn't the host.</span></h2>
                 <p class="not-host-lead" data-i18n="notHost.body">The game is run from another device. You can still play along.</p>
@@ -824,6 +830,15 @@
                 <div class="card not-host-card">
                     <h3 class="not-host-card-title" data-i18n="notHost.hostTitle">Are you the host?</h3>
                     <p class="not-host-card-body" data-i18n="notHost.hostHint">Open this page on the device you started on. To host from here instead, open Quizify from the Home Assistant sidebar on this device, signed in as a Home Assistant administrator. This page then takes over as host on its own.</p>
+                    <!-- #1443: one line saying why pairing came back empty, shown by
+                         the page once a pairing attempt has failed. -->
+                    <p id="not-host-reason" class="not-host-reason" role="status" hidden>
+                        <span data-reason="not_signed_in" data-i18n="notHost.reasonNotSignedIn" hidden>Not signed in to Home Assistant on this device.</span>
+                        <span data-reason="not_admin" data-i18n="notHost.reasonNotAdmin" hidden>You're signed in to Home Assistant, but not as an administrator.</span>
+                        <span data-reason="expired" data-i18n="notHost.reasonExpired" hidden>Your sign-in has expired, open it from the sidebar again.</span>
+                        <span data-reason="no_answer" data-i18n="notHost.reasonNoAnswer" hidden>Home Assistant didn't answer.</span>
+                        <a id="not-host-retry" href="#" data-i18n="notHost.retry">Try again</a>
+                    </p>
                 </div>
             </div>
         </div>

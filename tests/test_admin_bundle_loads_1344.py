@@ -37,6 +37,7 @@ import build_bundle  # noqa: E402
 #: Panel module -> the namespace it publishes. Add a row with each new panel.
 PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
+    "admin/not-host.js": "QuizifyAdminNotHost",
     "admin/setup.js": "QuizifyAdminSetup",
     "admin/house.js": "QuizifyAdminHouse",
     "admin/live-control.js": "QuizifyAdminLiveControl",
@@ -91,7 +92,8 @@ def test_every_panel_that_takes_the_core_exposes_bind_and_its_run_steps() -> Non
     api = _load()["api"]
     core = (_JS / "admin.js").read_text("utf-8")
     for ns in PANELS.values():
-        if ns == "QuizifyAdminPackNews":  # standalone: it takes nothing from the core
+        # standalone: they take nothing from the core
+        if ns in ("QuizifyAdminPackNews", "QuizifyAdminNotHost"):
             continue
         assert api[ns].get("bind") == "function", f"window.{ns}.bind missing"
         runs = re.findall(rf"window\.{ns}\.(run\d+)\(\);", core)
