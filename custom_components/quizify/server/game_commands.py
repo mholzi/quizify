@@ -902,3 +902,26 @@ async def send_scoring_notices(
         }
         for sock in dashboards:
             await handler.conn.send(sock, frame)
+
+
+async def handle_guest_reset(
+    handler: GameCommandPort,
+    ws: web.WebSocketResponse,  # noqa: ARG001
+    game_state: QuizifyGameState,
+) -> None:
+    """A guest's reset after the host has been gone for good (#1417).
+
+    The #207 hatch let any phone send ``reset_game`` while no host was
+    connected, and ran the host's full wipe: every seat, token and socket
+    gone. ``host_identity.may`` now opens it only after
+    ``GUEST_RESET_AFTER_HOST_GONE``, and this is what it does: the room goes
+    back to the lobby the way ``handle_back_to_lobby`` takes it there from
+    the finale (#1326). Seats, tokens, teams and away seats stay, scores are
+    zeroed, so a host who does come back re-pairs and starts the next game
+    with everyone still seated.
+    """
+    handler.cancel_round_tasks()
+    game_state.reset_to_lobby()
+    state = handler.snapshot(game_state)
+    state["type"] = "game_state"
+    await handler.conn.broadcast(state)

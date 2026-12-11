@@ -5853,7 +5853,7 @@
         }
     }
 
-    var RESET_AFFORDANCE_DELAY_MS = 60000;
+    var RESET_AFFORDANCE_DELAY_MS = 305000;
     var _resetAffordanceTimers = {};
 
     function armResetAffordance(btnId, wrapperId) {

@@ -31,6 +31,7 @@ from custom_components.quizify.game.state import (  # noqa: E402
     GamePhase,
     QuizifyGameState,
 )
+from custom_components.quizify.server import host_identity  # noqa: E402
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
 from custom_components.quizify.server.serializers import (  # noqa: E402
     serialize_state_snapshot,
@@ -197,6 +198,12 @@ async def test_reset_during_active_game_delivers_to_all_players(
 # ---------------------------------------------------------------------------
 
 
+def _host_gone_past_the_window(handler, game) -> None:  # noqa: ANN001
+    """Start the host-gone clock and wind it past the guest window (#1417)."""
+    assert handler.host_connected(game) is False
+    handler.host_absence._gone_since -= host_identity.GUEST_RESET_AFTER_HOST_GONE + 1
+
+
 def _auth_handler(game: QuizifyGameState, tmp_path: Path) -> QuizifyWebSocketHandler:
     """Handler whose broadcast is a no-op recorder — we only assert on
     server-side STATE changes here, driving the real ``_handle_message``
@@ -248,20 +255,51 @@ async def test_legit_admin_reset_authorized_and_clears(
 
 
 @pytest.mark.asyncio
+async def test_guest_reset_refused_during_a_short_host_absence(
+    game: QuizifyGameState, tmp_path: Path
+) -> None:
+    """#1417: the host's only socket just dropped (wifi blip, locked phone).
+
+    Before, ``reset_game`` opened to every guest the moment no host was
+    connected and wiped the running game. Now a guest must wait until the
+    host has been gone for ``GUEST_RESET_AFTER_HOST_GONE`` seconds."""
+    h = _auth_handler(game, tmp_path)
+    guest_ws = _ws()
+    h._conn.add_connection(guest_ws, is_admin=False, is_dashboard=False)
+    game.add_player("Guest", h._conn.connection_id(guest_ws))
+    game.add_player("Bob")
+    game.start_game(language="de", num_rounds=3, difficulty="easy")
+    game.start_next_question()
+    assert game.get_admin() is None  # nobody is hosting right now
+
+    await h._handle_message(guest_ws, {"type": "reset_game"}, is_admin=False)
+
+    sent = h._sent  # type: ignore[attr-defined]
+    errs = [m for m in sent.get(id(guest_ws), []) if m.get("type") == "error"]
+    assert errs, "a guest wiped the game during a short host absence (#1417)"
+    assert game.phase == GamePhase.QUESTION_ACTIVE
+    assert {p.name for p in game.get_players()} == {"Guest", "Bob"}
+
+
+@pytest.mark.asyncio
 async def test_orphaned_crown_host_reset_authorized(
     game: QuizifyGameState, tmp_path: Path
 ) -> None:
     """The reopened #207 scenario: the legitimate host is on a player WS
     (post /admin → /player redirect) with is_admin False, and NO connected
-    admin holds the crown. Reset MUST still be authorized (escape hatch) so
-    the host can recover — previously it was silently rejected."""
+    admin holds the crown. Once nobody has hosted for the guest window
+    (#1417) the reset is authorized, and it is the guest's kind: back to the
+    lobby with every seat kept, not the host's wipe."""
     h = _auth_handler(game, tmp_path)
     host_ws = _ws()  # player-role WS, NOT a WS-level admin
     h._conn.add_connection(host_ws, is_admin=False, is_dashboard=False)
     # "Host 2" is the disambiguated, non-admin slot.
     game.add_player("Host 2", h._conn.connection_id(host_ws))
     game.add_player("Bob")
+    game.start_game(language="de", num_rounds=3, difficulty="easy")
+    game.start_next_question()
     assert game.get_admin() is None  # crown is orphaned
+    _host_gone_past_the_window(h, game)
 
     await h._handle_message(host_ws, {"type": "reset_game"}, is_admin=False)
 
@@ -269,7 +307,8 @@ async def test_orphaned_crown_host_reset_authorized(
     errs = [m for m in sent.get(id(host_ws), []) if m.get("type") == "error"]
     assert errs == [], "orphaned-crown host was wrongly rejected (#207)"
     assert game.phase == GamePhase.LOBBY
-    assert game.get_players() == []
+    assert {p.name for p in game.get_players()} == {"Host 2", "Bob"}
+    assert all(p.score == 0 for p in game.get_players())
 
 
 @pytest.mark.asyncio

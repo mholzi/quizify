@@ -205,7 +205,7 @@ def test_the_room_is_told_about_the_way_out_after_a_minute() -> None:
     # Not on the first second: a host ten seconds from being back should not
     # find the room has been invited to reset the game.
     assert result["waiting"]["escapeHidden"] is True
-    assert result["waiting"]["armed"] == [60000]
+    assert result["waiting"]["armed"] == [305000]
 
     assert result["after"]["escapeHidden"] is False
     assert result["after"]["escape"] == "Any phone in the room can reset the game now"
@@ -224,7 +224,7 @@ def test_a_repeated_paused_snapshot_does_not_restart_the_wait() -> None:
         "out.after = card();"
     )
 
-    assert result["armed"] == [60000]
+    assert result["armed"] == [305000]
     assert result["after"]["escapeHidden"] is False
 
 

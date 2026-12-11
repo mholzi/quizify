@@ -27,7 +27,18 @@ and are unchanged.
 from __future__ import annotations
 
 import enum
+import time
 from typing import TYPE_CHECKING
+
+#: Seconds the room must have had no host before a guest may send
+#: ``reset_game`` (#1417). Well past every reconnect window: the admin session
+#: grace (120 s), the player grace (60 s) and a phone waking from its lock
+#: screen. Since #1339/#1404 the admin token always wins the crown back, so a
+#: host who is merely away recovers on their own; the hatch is only for a host
+#: who is not coming back. The phones arm their reset buttons and the TV line
+#: on the same clock (``RESET_AFFORDANCE_DELAY_MS`` in player-core.js,
+#: ``PAUSED_ESCAPE_DELAY_MS`` in dashboard.js).
+GUEST_RESET_AFTER_HOST_GONE = 300.0
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
     from aiohttp import web
@@ -60,15 +71,43 @@ class HostCapability(enum.Enum):
     #: never meant to unlock (#724). ``admin_connect`` too: it hands out the
     #: admin session token.
     ADMIN_TAB = "admin_tab"
-    #: The host, or anyone while nobody is hosting (``reset_game``, #207).
-    #: Reset only returns the game to its initial state, so opening it in
-    #: the host-less case cannot escalate control.
+    #: The host, or anyone once nobody has hosted for
+    #: ``GUEST_RESET_AFTER_HOST_GONE`` seconds (``reset_game``, #207, #1417).
+    #: A guest's reset only returns the room to the lobby with every seat
+    #: kept, so opening it in the long host-less case cannot escalate control.
     HOST_OR_ORPHANED = "host_or_orphaned"
 
     @property
     def needs_host(self) -> bool:
         """True for every capability a plain guest cannot normally use."""
         return self is not HostCapability.ANYONE
+
+
+class HostAbsenceClock:
+    """How long the room has had no host (#1417).
+
+    ``observe`` is fed every reading of ``_host_connected``. The clock starts
+    on the first reading that finds no host and stops on the first that finds
+    one. Every departure is read at once: the presence announcement (#848)
+    runs on each disconnect, and every snapshot reads the flag too.
+    """
+
+    def __init__(self) -> None:
+        self._gone_since: float | None = None
+
+    def observe(self, connected: bool) -> bool:
+        """Record one reading of the host flag and return it unchanged."""
+        if connected:
+            self._gone_since = None
+        elif self._gone_since is None:
+            self._gone_since = time.monotonic()
+        return connected
+
+    def gone_for(self, connected: bool) -> float:
+        """Seconds without a host, 0.0 while one is connected."""
+        if connected or self._gone_since is None:
+            return 0.0
+        return time.monotonic() - self._gone_since
 
 
 def host_role(
@@ -108,8 +147,10 @@ def may(
     if role >= HostRole.CROWNED_PLAYER:
         return True
     if capability is HostCapability.HOST_OR_ORPHANED:
-        # ``_host_connected`` is also what the ``host_presence`` frame
-        # broadcasts (#842), so the flag the phones read and the rule
-        # enforced here cannot drift.
-        return not handler.host_connected(game_state)
+        # ``host_gone_for`` is measured from the moment ``_host_connected`` --
+        # the flag the ``host_presence`` frame broadcasts (#842) -- turned
+        # false, so the phones' clock and this rule start together. #1417: a
+        # wifi blip or a locked phone no longer opens it; only a host gone
+        # for good does.
+        return handler.host_gone_for(game_state) >= GUEST_RESET_AFTER_HOST_GONE
     return False

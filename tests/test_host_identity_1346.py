@@ -107,6 +107,11 @@ def _fake_handler(player, host_connected: bool) -> MagicMock:  # noqa: ANN001
     h = MagicMock()
     h.player_for_ws = lambda gs, ws: player
     h.host_connected = lambda gs: host_connected
+    # #1417: "no host" here means gone past the guest window, so the old
+    # rule's ``not host_connected`` still describes the hatch.
+    h.host_gone_for = lambda gs: (
+        0.0 if host_connected else host_identity.GUEST_RESET_AFTER_HOST_GONE
+    )
     return h
 
 
@@ -184,6 +189,16 @@ def test_the_partition_is_the_old_one() -> None:
         "admin_connect": HostCapability.ADMIN_TAB,
         "reset_game": HostCapability.HOST_OR_ORPHANED,
     }
+
+
+@pytest.mark.parametrize("seat", ["no-seat", "guest"])
+def test_a_short_host_absence_keeps_reset_shut(seat: str) -> None:
+    """#1417: a wifi blip or a locked host phone does not open the hatch."""
+    h = _fake_handler(_PLAYERS[seat], False)
+    h.host_gone_for = lambda gs: host_identity.GUEST_RESET_AFTER_HOST_GONE - 1
+    assert not host_identity.may(
+        h, object(), False, None, HostCapability.HOST_OR_ORPHANED
+    )
 
 
 def test_role_ladder() -> None:

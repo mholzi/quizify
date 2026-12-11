@@ -289,11 +289,12 @@
         renderLobbyPlayers(players);
     }
 
-    // #892: ~60s — the server's #207 grace window, after which it
+    // #892/#1417: the server's GUEST_RESET_AFTER_HOST_GONE (300 s) plus 5 s,
+    // the phones' RESET_AFFORDANCE_DELAY_MS; after the server's window it
     // authorizes a reset_game from ANY client. The phones arm the same
     // clock (player-core.js armResetAffordance), so the television and the
     // sofa reach the way out in the same second.
-    var PAUSED_ESCAPE_DELAY_MS = 60000;
+    var PAUSED_ESCAPE_DELAY_MS = 305000;
     var pausedEscapeTimer = null;
 
     // Both lines of the scrim, re-keyed. The element carries data-i18n, so

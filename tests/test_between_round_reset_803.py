@@ -476,13 +476,35 @@ def test_the_server_would_have_accepted_the_reset_all_along() -> None:
     decision = (_CC / "server" / "host_identity.py").read_text("utf-8")
     decision = decision.split("def may(", 1)[1]
     decision = decision.split("\ndef ", 1)[0]
-    assert "return not handler.host_connected(game_state)" in decision
+    # #1417: the same flag, held for GUEST_RESET_AFTER_HOST_GONE seconds.
+    assert (
+        "return handler.host_gone_for(game_state) >= GUEST_RESET_AFTER_HOST_GONE"
+        in decision
+    )
 
     source = (_CC / "server" / "websocket.py").read_text("utf-8")
 
     body = source.split("def _host_connected(", 1)[1]
     body = body.split("\n    def ", 1)[0]
-    assert "return admin is not None and admin.connected" in body
+    assert "hosted = admin is not None and admin.connected" in body
+
+
+def test_the_phones_and_the_tv_wait_out_the_servers_window() -> None:
+    """#1417: the buttons and the TV line appear only once the server would
+    take the reset, so their delay is the server's window plus a margin."""
+    import re
+
+    from custom_components.quizify.server.host_identity import (
+        GUEST_RESET_AFTER_HOST_GONE,
+    )
+
+    core = (_CC / "www" / "js" / "player-core.js").read_text("utf-8")
+    tv = (_CC / "www" / "js" / "dashboard.js").read_text("utf-8")
+    phone_ms = int(re.search(r"RESET_AFFORDANCE_DELAY_MS = (\d+);", core).group(1))
+    tv_ms = int(re.search(r"PAUSED_ESCAPE_DELAY_MS = (\d+);", tv).group(1))
+    assert phone_ms == tv_ms
+    assert phone_ms > GUEST_RESET_AFTER_HOST_GONE * 1000
+    assert phone_ms - GUEST_RESET_AFTER_HOST_GONE * 1000 <= 10_000
 
 
 def test_nothing_else_can_leave_these_two_phases() -> None:

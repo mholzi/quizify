@@ -209,7 +209,7 @@
     "paused": "Partie en pause",
     "pausedHint": "La partie reprendra au retour de l’animateur",
     "pausedResetHint": "Tout téléphone présent peut maintenant réinitialiser la partie",
-    "resetGuestWarning": "Tous les points et les joueurs seront effacés, et chaque téléphone revient à l’écran pour rejoindre.",
+    "resetGuestWarning": "Tous les points seront effacés et chacun revient au salon, sans perdre sa place.",
     "stoleFromYou": "{name} t’a volé {points} points !",
     "stoleFromOpponent": "Volé : +{points} pts à {name} !",
     "frozen": "Tu as été gelé pendant 5 s !",

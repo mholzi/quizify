@@ -9,9 +9,11 @@ only the wiring that lets ``QuizifyWebSocketHandler`` satisfy it.
 from __future__ import annotations
 
 import importlib
-from functools import partial, wraps
+from functools import cached_property, partial, wraps
 from inspect import signature
 from typing import Any
+
+from custom_components.quizify.server.host_identity import HostAbsenceClock
 
 
 class _Forward:
@@ -101,6 +103,16 @@ def _slot(name: str) -> Any:
 class PortForwardingMixin:
     """The handler's public surface for ``server/ports.py``."""
 
+    # #1417: the one piece of state here, kept off websocket.py (#1344). How
+    # long the room has had no host; ``_host_connected`` feeds every reading.
+    @cached_property
+    def host_absence(self) -> HostAbsenceClock:
+        return HostAbsenceClock()
+
+    def host_gone_for(self, game_state: Any) -> float:
+        """Seconds since the room last had a host, 0.0 while one is here."""
+        return self.host_absence.gone_for(self.host_connected(game_state))
+
     # Typed contract: ports.py. These only forward.
     runtime = _fwd("_runtime")
     round_messages = _fwd("_round_messages")
@@ -176,6 +188,7 @@ class PortForwardingMixin:
     handle_back_to_lobby = _bound("game_commands", "handle_back_to_lobby")
     handle_set_lobby_settings = _bound("game_commands", "handle_set_lobby_settings")
     handle_reset_game = _bound("game_commands", "handle_reset_game")
+    handle_guest_reset = _bound("game_commands", "handle_guest_reset")
     handle_kick_player = _bound("game_commands", "handle_kick_player")
     handle_set_scoring = _bound("game_commands", "handle_set_scoring")
     send_scoring_status = _bound("game_commands", "send_scoring_status")

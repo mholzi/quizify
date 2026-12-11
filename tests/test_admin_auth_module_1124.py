@@ -31,6 +31,9 @@ sys.path.insert(0, str(_REPO_ROOT))
 from custom_components.quizify.game.state import GamePhase  # noqa: E402
 from custom_components.quizify.server import admin_auth  # noqa: E402
 from custom_components.quizify.server.connection import ConnectionManager  # noqa: E402
+from custom_components.quizify.server.host_identity import (  # noqa: E402
+    GUEST_RESET_AFTER_HOST_GONE,
+)
 from custom_components.quizify.server.websocket import (  # noqa: E402
     QuizifyWebSocketHandler,
 )
@@ -218,8 +221,11 @@ def test_reset_refused_for_a_guest_while_a_host_is_connected(handler) -> None:
 
 
 def test_reset_allowed_for_a_guest_when_nobody_hosts(handler) -> None:
+    """Only once the host has been gone past the guest window (#1417)."""
     handler._player_for_ws = lambda gs, ws: _Player(is_admin=False)
     gs = _GameState(admin=_Player(is_admin=True, connected=False))
+    assert handler.is_reset_authorized(object(), False, gs) is False
+    handler.host_absence._gone_since -= GUEST_RESET_AFTER_HOST_GONE + 1
     assert handler.is_reset_authorized(object(), False, gs) is True
 
 
