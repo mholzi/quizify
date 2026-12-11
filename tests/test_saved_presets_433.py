@@ -20,15 +20,16 @@ import json
 import re
 import sys
 from pathlib import Path
-from tests.admin_sources import ADMIN_SOURCES
 
 import pytest
+
+from tests.admin_sources import ADMIN_SOURCES
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 from custom_components.quizify.server.preset_store import (  # noqa: E402
-    MAX_NAME_LENGTH,
+    MAX_PRESET_NAME_LENGTH,
     MAX_PRESETS,
     PresetStore,
     PresetValidationError,
@@ -123,7 +124,7 @@ def test_caps_are_enforced(tmp_path: Path) -> None:
             await store.save(dict(FAMILY, name="one too many"))
 
         with pytest.raises(PresetValidationError):
-            await store.save(dict(FAMILY, name="x" * (MAX_NAME_LENGTH + 1)))
+            await store.save(dict(FAMILY, name="x" * (MAX_PRESET_NAME_LENGTH + 1)))
         with pytest.raises(PresetValidationError):
             await store.save(dict(FAMILY, name="   "))
 

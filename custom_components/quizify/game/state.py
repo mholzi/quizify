@@ -54,6 +54,7 @@ from .questions import (
 )
 from .round_close_controller import RoundCloseController
 from .scoring_engine import ScoreComputation, ScoringEngine
+from .start_error import StartGameError
 from .team import ANSWER_CHANGE_LOCK_SECONDS, Team, TeamRegistry
 from .team_roster import TeamRosterController
 from .team_settlement import TeamSettlementController
@@ -668,7 +669,7 @@ class QuizifyGameState:
         Raises ValueError on invalid state.
         """
         if self.phase != GamePhase.LOBBY:
-            raise ValueError(ERR_GAME_ALREADY_STARTED)
+            raise StartGameError(ERR_GAME_ALREADY_STARTED)
 
         # Build the pool and check it BEFORE touching any state (#1313): a
         # failed start (empty pack) must leave game_id, settings and
@@ -689,12 +690,10 @@ class QuizifyGameState:
             language=language or "de",
         )
 
-        # Verify questions are available. Raise with the dedicated
-        # ERR_NO_QUESTIONS_REMAINING code (#308) so the handler can surface the
-        # right error — an empty pack is NOT "game already started". The human
-        # message stays as the exception detail for logs.
+        # Verify questions are available. The typed ERR_NO_QUESTIONS_REMAINING
+        # code (#308) tells the handler an empty pack is NOT "already started".
         if not self._question_bank._queue:
-            raise ValueError(ERR_NO_QUESTIONS_REMAINING)
+            raise StartGameError(ERR_NO_QUESTIONS_REMAINING)
 
         self.game_id = secrets.token_urlsafe(8)
         self.category = category

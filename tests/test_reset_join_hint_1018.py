@@ -69,6 +69,7 @@ global.location = window.location =
     {{ protocol: 'http:', host: 'ha:8123', search: '' }};
 global.QuizifyUtils = window.QuizifyUtils = {{
     MAX_NAME_LENGTH: 20,
+    validateName: function (n) {{ return {{ valid: true, name: n }}; }},
     readAdminToken: function () {{ return null; }},
     formatPoints: function (n) {{ return String(n); }},
     formatTime: function (n) {{ return String(n); }},

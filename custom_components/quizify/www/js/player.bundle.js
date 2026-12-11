@@ -28,7 +28,6 @@
 
     var MAX_RECONNECT_DELAY_MS = 30000;
     var LONG_OUTAGE_MS = 30000;
-    var MAX_NAME_LENGTH = (window.QuizifyUtils && window.QuizifyUtils.MAX_NAME_LENGTH) || 20;
 
     function _tt(key) {
         var fn = window.QuizifyI18n && window.QuizifyI18n.t;
@@ -506,17 +505,7 @@
     }
 
     function validateName(name) {
-        if (utils && utils.validateName) {
-            return utils.validateName(name);
-        }
-        var trimmed = (name || '').trim();
-        if (!trimmed) {
-            return { valid: false, error: 'Please enter a name' };
-        }
-        if (trimmed.length > MAX_NAME_LENGTH) {
-            return { valid: false, error: 'Name too long (max ' + MAX_NAME_LENGTH + ' characters)' };
-        }
-        return { valid: true, name: trimmed };
+        return utils.validateName(name);
     }
 
     function renderMedalStandings(target, rows, opts) {
@@ -860,9 +849,7 @@
     }
 
     function _escape(s) {
-        return String(s == null ? '' : s)
-            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        return pu.escapeHtml(s);
     }
     function _hexWithAlpha(hex, alpha) {
         if (typeof hex !== 'string' || !hex.startsWith('#') || hex.length !== 7) return hex;
@@ -1200,9 +1187,7 @@
     function $(id) { return document.getElementById(id); }
 
     function esc(s) {
-        return String(s == null ? '' : s)
-            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+        return pu.escapeHtml(s);
     }
 
     var TEAM_COLORS = {

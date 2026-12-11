@@ -161,6 +161,7 @@ global.location = {{ protocol: 'http:', host: 'homeassistant.local:8123', search
 window.location = global.location;
 global.QuizifyUtils = window.QuizifyUtils = {{
     MAX_NAME_LENGTH: 20,
+    validateName: function (n) {{ return {{ valid: true, name: n }}; }},
     readAdminToken: function () {{ return 'admin-token'; }},
     formatPoints: function (n) {{ return String(n); }},
     formatTime: function (n) {{ return String(n); }},
