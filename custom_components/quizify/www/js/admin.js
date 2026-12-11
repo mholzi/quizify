@@ -8,7 +8,7 @@
     // Panels split out of this file (#1344): see js/admin/.
     const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     // ---- State ----
@@ -1128,9 +1128,9 @@
     // picks packs (card + chips) and then taps "Start Game". Proxies to the
     // World Cup category chip so all existing selection logic runs unchanged.
     on(els.heroFeatureCard, 'click', function () {
-        // #335: resolve the World Cup pack for the active language from the
-        // data-driven grid rather than a hardcoded slug map.
-        var target = _worldCupChipForLang();
+        // #335/#1415: the hero pack (in-season or featured) for the active
+        // language, resolved from the data-driven grid.
+        var target = _heroFeatureChipForLang();
         if (target) target.click();
         syncHeroFeatureCardState();
         syncHeroPackChips();

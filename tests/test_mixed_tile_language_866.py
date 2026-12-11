@@ -170,6 +170,9 @@ var _CATEGORY_TINT = {{}};
 var _FEATURED_PACK_THEME = 'worldcup';
 function _categoryIconSvg() {{ return ''; }}
 function syncHeroFeatureCardState() {{}}
+function _isHeroPack(c) {{ return c.dataset.theme === _FEATURED_PACK_THEME; }}
+function _heroSeasonLabel() {{ return ''; }}
+function _applySeasonalBadge() {{}}
 function updateCategorySummary() {{}}
 // Overridden by the real helper below when admin.js has one. Declared here so
 // that a checkout WITHOUT the fix still runs the page's own code path and

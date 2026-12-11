@@ -232,6 +232,24 @@
 
     var _FEATURED_PACK_THEME = 'worldcup';
 
+    var _heroPick = {};
+    var _seasonLabels = {};
+
+    function _heroPackSlug() {
+        var pick = _heroPick[_c.selectedLanguage];
+        return (pick && pick.value) || '';
+    }
+
+    function _heroSeasonLabel(slug) {
+        return _seasonLabels[slug] || '';
+    }
+
+    function _isHeroPack(chip) {
+        var slug = _heroPackSlug();
+        if (slug) return chip.dataset.value === slug;
+        return chip.dataset.theme === _FEATURED_PACK_THEME;
+    }
+
     var _CATEGORY_TINT = window.QuizifyIcons.CATEGORY_TINT;
 
     function _categoryIconSvg(theme) {
@@ -242,7 +260,7 @@
         if (!els.categoryChips) return [];
         var out = [];
         els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (c) {
-            if (c.dataset.theme === _FEATURED_PACK_THEME) return;
+            if (_isHeroPack(c)) return;
             if (c.dataset.lang === _c.selectedLanguage) out.push(c);
         });
         return out;
@@ -258,9 +276,11 @@
         if (!els.heroPackChips || !els.categoryChips) return;
         els.heroPackChips.innerHTML = '';
         var singlePack = _gridPackChipsForLang().length === 1;
+        var seasonTiles = [];
+        var otherTiles = [];
         els.categoryChips.querySelectorAll('.chip').forEach(function (cat) {
             var value = cat.dataset.value;
-            if (cat.dataset.theme === _FEATURED_PACK_THEME) return;
+            if (_isHeroPack(cat)) return;
             if (value === 'mixed' && singlePack) return;
             var lang = cat.dataset.lang;
             if (lang && lang !== _c.selectedLanguage) return;
@@ -285,12 +305,17 @@
             tileCount.textContent = count;
             _carryI18nKey(nameEl, tileName);
             _carryI18nKey(countEl, tileCount);
+            var seasonLabel = _heroSeasonLabel(value);
+            if (seasonLabel) _applySeasonalBadge(tile, seasonLabel);
             tile.addEventListener('click', function () {
                 var target = els.categoryChips.querySelector('.chip[data-value="' + value + '"]');
                 if (target) target.click();
                 syncHeroPackChips();
                 syncHeroFeatureCardState();
             });
+            (seasonLabel ? seasonTiles : otherTiles).push(tile);
+        });
+        seasonTiles.concat(otherTiles).forEach(function (tile) {
             els.heroPackChips.appendChild(tile);
         });
         if (singlePack && selectedCategory === 'mixed') {
@@ -329,15 +354,55 @@
         return null;
     }
 
+    function _heroFeatureChipForLang() {
+        if (!els.categoryChips) return null;
+        var slug = _heroPackSlug();
+        if (!slug) return _worldCupChipForLang();
+        var chip = els.categoryChips.querySelector('.chip[data-value="' + slug + '"]');
+        return (chip && chip.dataset.lang === _c.selectedLanguage) ? chip : null;
+    }
+
+    function _paintHeroFeatureCard(chip, label) {
+        var card = els.heroFeatureCard;
+        var nameEl = chip.querySelector('.pack-card-name');
+        var countEl = chip.querySelector('.pack-card-count');
+        var titleEl = card.querySelector('.hero-feature-title');
+        var descEl = card.querySelector('.hero-feature-desc');
+        var eyebrow = card.querySelector('.hero-feature-eyebrow');
+        var badge = card.querySelector('.hero-feature-badge');
+        card.dataset.feature = chip.dataset.value;
+        if (titleEl) {
+            titleEl.removeAttribute('data-i18n');
+            titleEl.textContent = nameEl ? nameEl.textContent : chip.dataset.value;
+        }
+        if (descEl) {
+            descEl.removeAttribute('data-i18n');
+            descEl.textContent = countEl ? countEl.textContent : '';
+        }
+        if (eyebrow && eyebrow.children.length > 1) {
+            var tag = eyebrow.children[1];
+            var sep = tag.previousSibling;
+            tag.removeAttribute('data-i18n');
+            tag.textContent = label;
+            tag.classList.toggle('hidden', !label);
+            if (sep && sep.nodeType === 3) sep.nodeValue = label ? ' \u00b7 ' : '';
+        }
+        if (badge && window.QuizifyIcons) {
+            badge.innerHTML = window.QuizifyIcons.icon(chip.dataset.theme || 'mixed');
+        }
+    }
+
     function syncHeroFeatureCardState() {
         if (!els.heroFeatureCard || !els.categoryChips) return;
-        var cat = _worldCupChipForLang();
-        if (!cat) {
+        var cat = _heroFeatureChipForLang();
+        var pick = _heroPick[_c.selectedLanguage];
+        if (!cat || !pick || !pick.value) {
             els.heroFeatureCard.classList.add('hidden');
             els.heroFeatureCard.classList.remove('active');
             els.heroFeatureCard.setAttribute('aria-pressed', 'false');
             return;
         }
+        _paintHeroFeatureCard(cat, pick.label || '');
         els.heroFeatureCard.classList.remove('hidden');
         var active = cat.classList.contains('active');
         els.heroFeatureCard.classList.toggle('active', active);
@@ -360,13 +425,17 @@
             .then(function (resp) { return resp.ok ? resp.json() : null; })
             .then(function (packs) {
                 if (!packs) return;
+                var labels = {};
                 Object.keys(packs).forEach(function (slug) {
                     var meta = packs[slug];
                     if (!meta || !meta.is_seasonal || !meta.season_label) return;
+                    labels[slug] = meta.season_label;
                     var chip = els.categoryChips.querySelector(
                         '.chip[data-value="' + slug + '"]');
                     _applySeasonalBadge(chip, meta.season_label);
                 });
+                _seasonLabels = labels;
+                buildHeroPackChips();
             })
             .catch(function (e) {
                 console.warn('[quizify] applySeasonalBadges failed:', e);
@@ -418,6 +487,11 @@
                 if (data && data.value && data.title) {
                     _featuredCache[lang] = data;
                     _paintFeatured(lang, data);
+                    _heroPick[lang] = {
+                        value: data.value,
+                        label: (data.is_seasonal && data.season_label) ? data.season_label : ''
+                    };
+                    buildHeroPackChips();
                 } else {
                     if (!els.featuredSpotlight ||
                         !els.featuredSpotlight.dataset.value) {
@@ -1583,6 +1657,7 @@
         _renderNextGameCard: _renderNextGameCard,
         _packsEditedByHost: _packsEditedByHost,
         _worldCupChipForLang: _worldCupChipForLang,
+        _heroFeatureChipForLang: _heroFeatureChipForLang,
         syncHeroFeatureCardState: syncHeroFeatureCardState,
         syncHeroPackChips: syncHeroPackChips,
         doStartGameNoJoin: doStartGameNoJoin,
@@ -3214,7 +3289,7 @@
     'use strict';
     const { _pushTtsConfig, _pushHouseConfig, _readTtsConfig, _populateEntitySelect, _setRoomChannel, _loadTtsEntities, _populateHouseEntities, _readHouseConfig, _loadHouseEntities } = window.QuizifyAdminHouse;
     const { _rosterHasName, handleGameState, handleWagerProgress, handleQuestionStarted, handleRoundSummary, handleFinale, handleGameReset, handleAdminLightningSplash, handleAdminLightningQuestion, handleAdminLightningRecap, handleScoringStatus, handlePowerUpApplied, showAdminReaction, handleReactionBonus, handleHotSeatAuction, handleHotSeatBidCount, handleHotSeatNoBids, handleHotSeatAwarded, handleHotSeatQuestion, handleHotSeatTick, handleHotSeatResult, handleAnswerProgress, handleEveningTally, handleHeadToHead, _dismissStarCard, _answerInstallOffer } = window.QuizifyAdminLiveControl;
-    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
+    const { _applyCustomPreset, updatePackUIScaling, buildHeroPackChips, updateSettingsSummary, updateCategorySummary, setupChips, closeAdminJoinModal, renderLobbyPlayers, setLobbyTeams, _loadCustomPresets, _renderNextGameCard, _packsEditedByHost, _worldCupChipForLang, _heroFeatureChipForLang, syncHeroFeatureCardState, syncHeroPackChips, doStartGameNoJoin, generateQR, setupAdminJoinModal, applySeasonalBadges } = window.QuizifyAdminSetup;
 
 
     let ws = null;
@@ -3957,7 +4032,7 @@
     });
 
     on(els.heroFeatureCard, 'click', function () {
-        var target = _worldCupChipForLang();
+        var target = _heroFeatureChipForLang();
         if (target) target.click();
         syncHeroFeatureCardState();
         syncHeroPackChips();
