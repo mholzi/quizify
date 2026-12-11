@@ -360,6 +360,8 @@ async def handle_reconnect(
         # Per-player PROJECTED — same mechanism as the manual-resume
         # fix (#286) so answer buttons keep the right shuffle order.
         await handler.broadcast_state_projected(game_state)
+        # #1422: same re-check as admin_action_resume.
+        handler.maybe_evaluate_after_dropout(game_state)
         _LOGGER.info("Auto-resumed after admin reconnect")
 
     # Generate a fresh token and revoke old one

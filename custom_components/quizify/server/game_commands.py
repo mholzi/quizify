@@ -540,6 +540,9 @@ async def admin_action_resume(
     await handler.broadcast_state_projected(game_state)
     # Restart the per-player tick loop.
     handler.start_timer_tick(game_state)
+    # #1422: a guest who dropped during the pause must not make the room wait
+    # out the clock when everyone still here has answered.
+    handler.maybe_evaluate_after_dropout(game_state)
     return True
 
 
