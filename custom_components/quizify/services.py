@@ -154,6 +154,18 @@ def async_register_services(hass: HomeAssistant) -> None:
         handler = getattr(ctx, "ws_handler", None)
         if handler:
             await handler.conn.async_reset_admin_session()
+            # #1416: the crown on a player slot was granted under the old
+            # token too. Leaving it would keep a second set of host controls
+            # alive (host_identity reads the crown off the slot, reconnects
+            # re-seat it), so the revocation covers both host roles.
+            game = getattr(ctx, "game", None)
+            if game is not None:
+                demoted = False
+                while (crowned := game.get_admin()) is not None:
+                    crowned.is_admin = False
+                    demoted = True
+                if demoted:
+                    await handler.broadcast_state_projected(game)
             _LOGGER.warning(
                 "Quizify admin session token RESET via HA service. Every "
                 "paired device is signed out; open Quizify from the Home "
