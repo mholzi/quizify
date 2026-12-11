@@ -3498,12 +3498,6 @@ footer {
     font-size: var(--fs-3);
 }
 
-.resbtn-row {
-    display: flex;
-    gap: 9px;
-    width: 100%;
-}
-
 .resbtn--secondary {
     height: 44px;
     flex: 1;
@@ -3512,6 +3506,41 @@ footer {
 .resbtn:disabled {
     opacity: 0.6;
     cursor: default;
+}
+
+.end-admin-controls > .resbtn--secondary {
+    flex: none;
+    width: 100%;
+}
+
+.resbtn--stacked {
+    flex-direction: column;
+    gap: var(--space-xs);
+    height: auto;
+    min-height: 48px;
+    padding-block: var(--space-sm);
+}
+
+.resbtn-sub {
+    font-size: var(--fs-1);
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.resbtn--link {
+    align-self: center;
+    background: transparent;
+    border: 0;
+    color: var(--color-text-secondary);
+    font: inherit;
+    font-size: var(--fs-2);
+    min-height: 44px;
+    padding: 0 var(--space-sm);
+    text-decoration: underline;
+}
+
+.resbtn--link:hover:not(:disabled) {
+    color: var(--color-text-primary);
 }
 
 .mstand-row {
@@ -5220,7 +5249,7 @@ footer {
     width: 36px;
     height: 36px;
     min-width: 36px;
-    min-height: 36px;
+    min-height: 44px;
     max-width: 36px;
     max-height: 36px;
     border-radius: 50%;
@@ -5757,7 +5786,7 @@ body.is-admin .reaction-bar {
     cursor: pointer;
     padding: var(--space-xs);
     min-width: 36px;
-    min-height: 36px;
+    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -5857,7 +5886,7 @@ body.is-admin .reaction-bar {
     cursor: pointer;
     padding: var(--space-xs);
     min-width: 36px;
-    min-height: 36px;
+    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: center;

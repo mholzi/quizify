@@ -404,15 +404,36 @@
     /**
      * Wire up the finale CTAs.
      *
-     * Two buttons:
+     * Three actions:
+     *   - Next game (#1442): back_to_lobby, everyone stays in, packs can change.
      *   - Wieder spielen (same settings): single-tap rematch. Server keeps
      *     players + scores zeroed, reuses the cached settings. The admin
      *     stays on /quizify/player and just waits for the next round.
      *   - Neues Spiel: full reset — back to /quizify/admin setup screen.
      */
     function setupNewGameButton() {
+        var nextGameBtn = document.getElementById('next-game-btn');
         var playAgainBtn = document.getElementById('play-again-same-btn');
         var newGameBtn = document.getElementById('new-game-btn');
+
+        if (nextGameBtn) {
+            // #1442: the finale's main action for the host who plays on the
+            // phone — the same back_to_lobby the host page sends (#1326):
+            // every guest keeps their seat and the lobby opens so the packs
+            // can change. Re-armed per finale like Play again (#877).
+            nextGameBtn.disabled = false;
+            nextGameBtn.onclick = function () {
+                var ws = state.ws;
+                if (!ws || ws.readyState !== WebSocket.OPEN) {
+                    // Fall back to full reset if our WS is gone.
+                    if (newGameBtn) newGameBtn.click();
+                    return;
+                }
+                nextGameBtn.disabled = true;
+                try { ws.send(JSON.stringify({ type: 'back_to_lobby' })); } catch (e) { /* ignore */ }
+                // The server broadcasts LOBBY; the phase router switches views.
+            };
+        }
 
         if (playAgainBtn) {
             // #877: re-arm the button on every finale, not only the first.

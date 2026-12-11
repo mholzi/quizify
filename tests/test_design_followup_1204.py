@@ -131,10 +131,11 @@ def test_host_and_tv_rows_are_the_shared_rank_row() -> None:
 
 # id or class in the markup -> the variant it carries now
 VARIANTS = [
-    ("player.html", 'id="play-again-same-btn"', "btn-primary"),
+    ("player.html", 'id="next-game-btn"', "btn-primary"),
+    ("player.html", 'id="play-again-same-btn"', "btn-secondary"),
     ("player.html", 'id="end-share-btn"', "btn-primary"),
     ("player.html", 'id="lightning-recap-continue-btn"', "btn-primary"),
-    ("player.html", 'id="new-game-btn"', "btn-secondary"),
+    ("player.html", 'id="new-game-btn"', "resbtn--link"),  # #1442: a text link
     ("player.html", 'id="next-round-btn"', "btn-primary"),
     ("player.html", 'id="end-game-from-reveal-btn"', "btn-ghost"),
     ("player.html", 'id="team-leave-btn"', "btn-ghost"),
