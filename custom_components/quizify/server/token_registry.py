@@ -225,7 +225,7 @@ class TokenRegistry:
     def live_tokens_for(self, player_name: str) -> list[str]:
         """The live (non-alias) tokens issued to *player_name*.
 
-        Read-only view for tests and diagnostics; it does not check the TTL.
+        Test seam (#1431): read-only view for tests; it does not check the TTL.
         """
         return [t for t, (n, _ts) in self._session_tokens.items() if n == player_name]
 

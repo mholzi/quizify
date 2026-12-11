@@ -110,7 +110,7 @@ def test_the_estimate_path_keeps_the_same_floor(tmp_path: Path) -> None:
 
     carrier = game.get_player("Anna")
     carrier.round_score = -500  # a loss bigger than the team's bank
-    game._apply_estimate_results_to_teams(  # noqa: SLF001
+    game._estimate_controller.apply_results_to_teams(  # noqa: SLF001
         {team.team_id: "Anna"},
         {"Anna": {"exact": False, "points": -500, "distance": 1.0, "rank": 2}},
     )

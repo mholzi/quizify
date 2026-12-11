@@ -233,7 +233,8 @@ def spoken_number(language: str | None, value: object) -> str:
 
     Quizify does not ship ``num2words`` as a dependency (not in the manifest),
     so this is a plain digit rendering — neural TTS engines read Quizify's
-    small round/total counts fine as digits. Kept as a function so a future
+    small round/total counts fine as digits. Test seam (#1431), kept as a
+    function so a future
     num2words upgrade has a single seam to plug into.
     """
     if value is None:

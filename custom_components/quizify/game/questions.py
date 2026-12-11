@@ -954,7 +954,10 @@ class QuestionBank:
         return loaded
 
     def get_categories(self) -> list[str]:
-        """Return list of loaded category slugs."""
+        """Return list of loaded category slugs.
+
+        Test seam (#1431): no production caller; tests assert pack loading through it.
+        """
         return list(self._categories.keys())
 
     def get_pack_versions(self) -> dict[str, dict]:
@@ -1215,6 +1218,8 @@ class QuestionBank:
 
         The shown-this-game list is cleared synchronously (cheap, in-memory)
         and only the file write is offloaded to a thread (issue #222).
+
+        Test seam: no production caller (#1431); kept for the executor test.
         """
         self._shown_this_game = []
         await self.save_history_async(runtime)

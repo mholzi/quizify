@@ -85,7 +85,7 @@ def test_confirming_the_standing_answer_is_never_refused() -> None:
     team.set_answer(1, "Anna", now=100.0)
 
     assert team.set_answer(1, "Jan", now=100.2) is True
-    assert team.change_count == 0
+    assert team.current_answer == 1
 
 
 def test_speed_keys_on_the_last_change() -> None:

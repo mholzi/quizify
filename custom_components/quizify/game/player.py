@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import time
 import uuid
 from dataclasses import dataclass, field
 
@@ -36,14 +35,11 @@ class PlayerSession:
     # MID_QUESTION_PHASES). NOT "joined after the lobby": a join between
     # rounds leaves this False so the next round waits for them (#727).
     joined_late: bool = False
-    joined_at: float = field(default_factory=time.time)
     submitted: bool = False
     current_answer: int | None = None
     # Estimate-question guess (#275). Holds the player's clamped numeric guess
     # for the current estimate round, or None for MC rounds / no guess.
     current_guess: float | None = None
-    submission_time: float | None = None
-    # cached at submit_answer time, read in _do_evaluate_round
     last_answer_correct: bool = False
     # Elapsed seconds between round start and this player's submission.
     # Captured in submit_answer so per-question stats can record honest
@@ -101,7 +97,6 @@ class PlayerSession:
     # Streak milestone bookkeeping. Cumulative bonus this game + count of
     # discrete milestone hits (3, 5, 10, ...). Surfaced on the finale stats
     # panel and rolled into all-time stats; reset in reset_for_new_game.
-    streak_milestone_bonus_total: int = 0
     streak_milestones_hit: int = 0
     # This round's milestone, remembered at the tap so the settlement results
     # built at the reveal can carry it to the TV chip (#1335). Cleared per round.
@@ -148,14 +143,12 @@ class PlayerSession:
         """Record an answer submission."""
         self.submitted = True
         self.current_answer = answer_index
-        self.submission_time = timestamp
 
     def reset_round(self) -> None:
         """Reset round-specific state for new round."""
         self.submitted = False
         self.current_answer = None
         self.current_guess = None
-        self.submission_time = None
         self.last_answer_correct = False
         self.round_score = 0
         self.round_score_breakdown = {}
@@ -210,7 +203,6 @@ class PlayerSession:
         self.hard_score = 0
         self.rounds_played = 0
         self.rounds_missed = 0
-        self.streak_milestone_bonus_total = 0
         self.streak_milestones_hit = 0
         self.wager = None
         self.reaction_bonuses_given = set()

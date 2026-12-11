@@ -35,10 +35,7 @@ from .end_game_controller import EndGameController
 from .estimate_controller import EstimateController
 from .hot_seat_controller import HotSeatController
 from .lightning_controller import LightningController
-from .out_of_scoring import (  # noqa: F401 - TV_LEADERBOARD_ROWS re-exported
-    TV_LEADERBOARD_ROWS,
-    OutOfScoringController,
-)
+from .out_of_scoring import OutOfScoringController
 from .participant import Participant
 from .phase_controller import GamePhase, PhaseController, TickResolution
 from .player import PlayerSession
@@ -1272,7 +1269,6 @@ class QuizifyGameState:
         if milestone_bonus:
             player.round_milestone_bonus = milestone_bonus
             player.round_milestone_streak = player.streak
-            player.streak_milestone_bonus_total += milestone_bonus
             player.streak_milestones_hit += 1
 
         # #450: accumulate, don't assign. A STEAL (or reaction bonus) can land
@@ -1384,7 +1380,6 @@ class QuizifyGameState:
         elapsed = timer.get_elapsed() if timer else 0.0
         player.current_guess = clamped
         player.submitted = True
-        player.submission_time = time.time()
         player.last_elapsed = elapsed
 
         # `state.all_submitted()`, not the registry directly (#602): the public
@@ -1405,12 +1400,6 @@ class QuizifyGameState:
         if self._round_summary is not None:
             return self._round_summary
         return self._do_evaluate_round()
-
-    def _pick_team_carrier(
-        self, team: Team, setter: str | None
-    ) -> PlayerSession | None:
-        """Delegate: see :meth:`TeamSettlementController.pick_carrier`."""
-        return self._team_settlement.pick_carrier(team, setter)
 
     def _record_team_timeout(self, team: Team) -> None:
         """Delegate: see :meth:`TeamSettlementController.record_timeout`."""
@@ -1480,12 +1469,6 @@ class QuizifyGameState:
     def _settle_team_guesses(self) -> dict[str, str]:
         """Delegate: see :meth:`TeamSettlementController.settle_guesses`."""
         return self._team_settlement.settle_guesses()
-
-    def _apply_estimate_results_to_teams(
-        self, carriers: dict[str, str], scores: dict[str, dict]
-    ) -> None:
-        """Delegate: see :meth:`EstimateController.apply_results_to_teams`."""
-        self._estimate_controller.apply_results_to_teams(carriers, scores)
 
     def _collect_team_powerup_stats(self) -> None:
         """Roll each team's members' power-up usage up to the team (#365).

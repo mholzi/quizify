@@ -248,7 +248,6 @@ class PortForwardingMixin:
     _reaction_buffer = _slot("reaction_buffer")
     _reaction_flush_task = _slot("reaction_flush_task")
     _roster_dirty = _slot("roster_dirty")
-    _roster_last_type = _slot("roster_last_type")
     _roster_flush_task = _slot("roster_flush_task")
     _progress_dirty = _slot("progress_dirty")
     _progress_flush_task = _slot("progress_flush_task")

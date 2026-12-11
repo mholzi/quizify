@@ -18,7 +18,6 @@ calls it too, and the two paths sharing one function is the point of #748.
 
 from __future__ import annotations
 
-import time
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
@@ -170,7 +169,6 @@ class TeamSettlementController:
                 continue
             player.current_guess = team.current_guess
             player.submitted = True
-            player.submission_time = time.time()
             player.last_elapsed = max(
                 0.0, (team.guessed_at or round_started) - round_started
             )

@@ -20,8 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent / "custom_components/quizify"
 # live-control panel moved to www/js/admin/live-control.js, 3487 before the setup
 # panel moved to www/js/admin/setup.js.)
 MAX_LINES = {
-    "server/websocket.py": 1474,
-    "game/state.py": 2286,
+    "server/websocket.py": 1473,
+    "game/state.py": 2269,
     "www/js/admin.js": 1726,
 }
 

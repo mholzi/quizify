@@ -213,7 +213,7 @@ class TestLightningToggleWiring:
 
 
 def test_coerce_toggle_forms() -> None:
-    from custom_components.quizify.server.websocket import _coerce_toggle
+    from custom_components.quizify.server.start_settings import _coerce_toggle
 
     assert _coerce_toggle(None, default=True) is True
     assert _coerce_toggle(None, default=False) is False

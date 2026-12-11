@@ -31,6 +31,7 @@ from custom_components.quizify.const import (  # noqa: E402
     SUBMIT_STATUS_DECLINED,
     SUBMIT_STATUS_PENDING,
 )
+from custom_components.quizify.server.context import APP_CTX_KEY  # noqa: E402
 from custom_components.quizify.server.pack_submission import (  # noqa: E402
     PackSubmissionStore,
     _issue_to_status,
@@ -308,7 +309,7 @@ class TestSubmitConfigView:
         from custom_components.quizify.server import pack_submission as ps
 
         class _Req:
-            app = {ps.APP_CTX_KEY: _FakeCtx(tmp_path, submit_url=None)}
+            app = {APP_CTX_KEY: _FakeCtx(tmp_path, submit_url=None)}
 
         resp = asyncio.run(ps.submit_config_view(_Req()))
         body = json.loads(resp.text)
@@ -320,7 +321,7 @@ class TestSubmitConfigView:
 
         class _Req:
             app = {
-                ps.APP_CTX_KEY: _FakeCtx(
+                APP_CTX_KEY: _FakeCtx(
                     tmp_path, submit_url="https://worker.example/quizify"
                 )
             }
@@ -338,7 +339,7 @@ def test_enabled_trims_whitespace(tmp_path: Path, url: str, expected: bool) -> N
     from custom_components.quizify.server import pack_submission as ps
 
     class _Req:
-        app = {ps.APP_CTX_KEY: _FakeCtx(tmp_path, submit_url=url)}
+        app = {APP_CTX_KEY: _FakeCtx(tmp_path, submit_url=url)}
 
     resp = asyncio.run(ps.submit_config_view(_Req()))
     assert json.loads(resp.text)["enabled"] is expected

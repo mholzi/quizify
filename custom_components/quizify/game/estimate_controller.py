@@ -112,7 +112,7 @@ class EstimateController:
                 }
                 # Participant's total, not the carrier's (#923) — the twin
                 # of the guard in ``submit_answer``. The team is credited from
-                # ``round_score`` in ``_apply_estimate_results_to_teams``, so
+                # ``round_score`` in ``apply_results_to_teams``, so
                 # the running total here would be a second ledger.
                 if game._keeps_own_score(player.name):
                     player.score += points
