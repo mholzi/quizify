@@ -250,10 +250,7 @@ class HotSeatController:
         restores the round counter so the next advance lands on the
         originally-scheduled round.
         """
-        if (
-            self._game.phase != GamePhase.HOT_SEAT_REVEAL
-            or not self.in_hot_seat_detour
-        ):
+        if self._game.phase != GamePhase.HOT_SEAT_REVEAL or not self.in_hot_seat_detour:
             return False
         self._game.round = self._round_to_resume
         self._round_to_resume = 0

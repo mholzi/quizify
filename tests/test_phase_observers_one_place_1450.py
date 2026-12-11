@@ -63,7 +63,9 @@ def test_remaining_manual_notifies_are_not_phase_changes() -> None:
     """Only the splash dismissal and the unchanged-phase abort still call it."""
     count = 0
     for module in (lightning_controller, hot_seat_controller):
-        count += Path(module.__file__).read_text(encoding="utf-8").count(
-            "_notify_state_callbacks()"
+        count += (
+            Path(module.__file__)
+            .read_text(encoding="utf-8")
+            .count("_notify_state_callbacks()")
         )
     assert count == 2
