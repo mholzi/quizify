@@ -375,7 +375,10 @@
                     state.sessionToken = msg.session_token;
                     pu.saveSession(msg.session_token, state.playerName);
                 }
-                if (msg.is_admin) state.isAdmin = true;
+                // #1445: the server's word is the truth. ?admin=true only asks
+                // for the crown; a denied claim (no valid admin token) must
+                // drop the host controls instead of leaving them on the page.
+                state.isAdmin = !!msg.is_admin;
                 // #1193: seated; from here on the tab's own token leads.
                 state.ignoreStoredSession = false;
                 state.staleConfirmed = false;
@@ -2127,6 +2130,12 @@
             userMsg = t('errors.UNKNOWN');
         }
         pu.showToast(userMsg);
+
+        // #1445: a refused host command; the Start button is still on
+        // "Starting..." from the tap, so give it back.
+        if (code === 'ADMIN_REQUIRED' && lobby && lobby.rearmStartButton) {
+            lobby.rearmStartButton();
+        }
 
         // #750: an estimate guess that was refused must give the slider back.
         // Only for the codes where a second try can actually succeed —

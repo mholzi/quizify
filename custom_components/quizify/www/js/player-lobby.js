@@ -523,6 +523,20 @@
         }
     }
 
+    // The Start button's markup from before the click swapped it for
+    // "Starting..." (#1445), so a refused start can put it back.
+    var _startBtnHtml = null;
+
+    // #1445: the server refused the host's command (ADMIN_REQUIRED); nothing is
+    // starting, so give the button back instead of leaving it on "Starting...".
+    function rearmStartButton() {
+        var startBtn = document.getElementById('start-game-btn');
+        if (!startBtn || _startBtnHtml === null) return;
+        startBtn.innerHTML = _startBtnHtml;
+        startBtn.disabled = false;
+        _startBtnHtml = null;
+    }
+
     function setupAdminControls(sendFn) {
         var startBtn = document.getElementById('start-game-btn');
         if (startBtn) {
@@ -542,6 +556,7 @@
                     return;
                 }
 
+                _startBtnHtml = startBtn.innerHTML;
                 startBtn.disabled = true;
                 startBtn.innerHTML = '<span class="btn-icon" aria-hidden="true">🎉</span><span>'
                     + t('admin.starting') + '</span>';
@@ -574,6 +589,7 @@
         handlePlayerLeft: handlePlayerLeft,
         setupInviteSection: setupInviteSection,
         updateAdminControls: updateAdminControls,
+        rearmStartButton: rearmStartButton,
         closeInviteModal: closeInviteModal
     };
 

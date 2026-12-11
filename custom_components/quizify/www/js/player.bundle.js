@@ -1140,6 +1140,16 @@
         }
     }
 
+    var _startBtnHtml = null;
+
+    function rearmStartButton() {
+        var startBtn = document.getElementById('start-game-btn');
+        if (!startBtn || _startBtnHtml === null) return;
+        startBtn.innerHTML = _startBtnHtml;
+        startBtn.disabled = false;
+        _startBtnHtml = null;
+    }
+
     function setupAdminControls(sendFn) {
         var startBtn = document.getElementById('start-game-btn');
         if (startBtn) {
@@ -1154,6 +1164,7 @@
                     return;
                 }
 
+                _startBtnHtml = startBtn.innerHTML;
                 startBtn.disabled = true;
                 startBtn.innerHTML = '<span class="btn-icon" aria-hidden="true">🎉</span><span>'
                     + t('admin.starting') + '</span>';
@@ -1178,6 +1189,7 @@
         handlePlayerLeft: handlePlayerLeft,
         setupInviteSection: setupInviteSection,
         updateAdminControls: updateAdminControls,
+        rearmStartButton: rearmStartButton,
         closeInviteModal: closeInviteModal
     };
 
@@ -5174,7 +5186,7 @@
                     state.sessionToken = msg.session_token;
                     pu.saveSession(msg.session_token, state.playerName);
                 }
-                if (msg.is_admin) state.isAdmin = true;
+                state.isAdmin = !!msg.is_admin;
                 state.ignoreStoredSession = false;
                 state.staleConfirmed = false;
                 armBackGuard();
@@ -6245,6 +6257,10 @@
             userMsg = t('errors.UNKNOWN');
         }
         pu.showToast(userMsg);
+
+        if (code === 'ADMIN_REQUIRED' && lobby && lobby.rearmStartButton) {
+            lobby.rearmStartButton();
+        }
 
         if (game && game.releaseGuess) game.releaseGuess(msg.code);
 
