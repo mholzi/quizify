@@ -21,7 +21,11 @@ import asyncio
 import secrets
 from typing import TYPE_CHECKING, Any
 
-from ..const import coerce_auto_advance
+from ..const import (
+    MAX_TIMER_DURATION,
+    MIN_TIMER_DURATION,
+    coerce_auto_advance,
+)
 from ..storage import JsonFile
 
 if TYPE_CHECKING:
@@ -46,8 +50,8 @@ _STR_FIELDS = ("difficulty", "category", "language")
 #: Per-question timer bounds in seconds (#1328) — the same 5..300 the game
 #: accepts at start, so a saved preset can never hold a value the start path
 #: would silently drop.
-MIN_TIMER = 5
-MAX_TIMER = 300
+MIN_TIMER = MIN_TIMER_DURATION
+MAX_TIMER = MAX_TIMER_DURATION
 
 SCHEMA_VERSION = 1
 

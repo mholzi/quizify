@@ -4,6 +4,13 @@ DOMAIN = "quizify"
 
 # Game configuration
 MAX_PLAYERS = 20
+# Host-settable limits for a game's length (#1426). One source for the WS
+# commands, the quizify.start_game service schema and the preset store.
+MIN_NUM_ROUNDS = 1
+MAX_NUM_ROUNDS = 50
+DEFAULT_NUM_ROUNDS = 10
+MIN_TIMER_DURATION = 5  # seconds per question
+MAX_TIMER_DURATION = 300
 # Solo play is allowed: a single player can run a full game (great for practice
 # / a quick round on the couch with one phone), so there is no minimum player
 # count. Comparative end-of-game awards gate on MIN_PLAYERS_FOR_AWARDS below.

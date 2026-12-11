@@ -12,7 +12,14 @@ from __future__ import annotations
 
 from typing import Any
 
-from custom_components.quizify.const import coerce_auto_advance
+from custom_components.quizify.const import (
+    DEFAULT_NUM_ROUNDS,
+    MAX_NUM_ROUNDS,
+    MAX_TIMER_DURATION,
+    MIN_NUM_ROUNDS,
+    MIN_TIMER_DURATION,
+    coerce_auto_advance,
+)
 
 
 def _coerce_toggle(value: Any, *, default: bool) -> bool:
@@ -153,3 +160,63 @@ def _overrides_to_start_settings(overrides: dict[str, Any]) -> dict[str, Any]:
         if overrides.get(key) is not None:
             settings[key] = overrides[key]
     return settings
+
+
+_TOGGLE_KEYS = (
+    "lightning_enabled",
+    "hot_seat_enabled",
+    "powerups_enabled",
+    "wager_enabled",
+)
+
+
+def coerce_num_rounds(value: Any) -> int:
+    """Clamp a wire round count to the supported range (#303, #1426).
+
+    ``total_rounds`` drives ``round >= total_rounds``: a non-int would wedge the
+    game, so anything unparseable falls back to the default.
+    """
+    try:
+        rounds = int(value)
+    except (TypeError, ValueError):
+        rounds = DEFAULT_NUM_ROUNDS
+    return max(MIN_NUM_ROUNDS, min(MAX_NUM_ROUNDS, rounds))
+
+
+def coerce_timer_duration(value: Any) -> int | None:
+    """A per-question timer in range, else ``None`` (difficulty default)."""
+    try:
+        timer = int(value)
+    except (TypeError, ValueError):
+        return None
+    return timer if MIN_TIMER_DURATION <= timer <= MAX_TIMER_DURATION else None
+
+
+def coerce_start_fields(data: dict[str, Any]) -> dict[str, Any]:
+    """Coerce the host-settable start fields of a wire payload (#1426).
+
+    The one place ``start_game`` and ``set_lobby_settings`` share. Only the keys
+    ``data`` carries appear in the result, so a caller decides what an absent
+    key means (a start applies defaults, a lobby push leaves it untouched).
+    """
+    out: dict[str, Any] = {}
+    if "category" in data:
+        raw = data["category"]
+        if isinstance(raw, list):
+            out["category"] = None
+            out["categories"] = [str(c) for c in raw] or None
+        else:
+            out["category"] = raw or None
+            out["categories"] = None
+    if "difficulty" in data:
+        out["difficulty"] = data["difficulty"] or None
+    if "num_rounds" in data:
+        out["num_rounds"] = coerce_num_rounds(data["num_rounds"])
+    if "timer_duration" in data:
+        out["timer_duration"] = coerce_timer_duration(data["timer_duration"])
+    for key in _TOGGLE_KEYS:
+        if key in data:
+            out[key] = _coerce_toggle(data[key], default=True)
+    if "auto_advance" in data:
+        out["auto_advance"] = coerce_auto_advance(data["auto_advance"])
+    return out

@@ -22,7 +22,13 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.service import async_register_admin_service
 
-from .const import DOMAIN
+from .const import (
+    DOMAIN,
+    MAX_NUM_ROUNDS,
+    MAX_TIMER_DURATION,
+    MIN_NUM_ROUNDS,
+    MIN_TIMER_DURATION,
+)
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant, ServiceCall
@@ -54,10 +60,12 @@ START_GAME_SCHEMA = vol.Schema(
         # the pack selection. The admin UI sends exactly these three shapes.
         vol.Optional("category"): vol.Any(cv.string, [cv.string]),
         vol.Optional("difficulty"): cv.string,
-        vol.Optional("num_rounds"): vol.All(vol.Coerce(int), vol.Range(min=1, max=50)),
+        vol.Optional("num_rounds"): vol.All(
+            vol.Coerce(int), vol.Range(min=MIN_NUM_ROUNDS, max=MAX_NUM_ROUNDS)
+        ),
         vol.Optional("language"): cv.string,
         vol.Optional("timer_duration"): vol.All(
-            vol.Coerce(int), vol.Range(min=5, max=300)
+            vol.Coerce(int), vol.Range(min=MIN_TIMER_DURATION, max=MAX_TIMER_DURATION)
         ),
     }
 )
