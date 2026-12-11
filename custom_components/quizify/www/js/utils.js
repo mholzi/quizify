@@ -228,6 +228,61 @@
         });
     }
 
+    // ---- Screen wake lock ------------------------------------------------
+    //
+    // One helper for the phone, the host page and the TV (#1428). A request is
+    // async, so two quick acquire() calls must not issue two requests (the
+    // second would find nothing held yet) and a release() that arrives while
+    // request() is in flight must be honoured when it resolves; otherwise the
+    // lock stays held for the rest of the screen and drains the battery.
+    function createWakeLock() {
+        var lock = null;
+        var pending = false;
+        var wanted = false;
+
+        async function acquire() {
+            wanted = true;
+            if (!('wakeLock' in navigator)) return;  // unsupported browser
+            if (lock || pending) return;  // held or on its way
+            if (document.visibilityState !== 'visible') return;  // would reject
+            pending = true;
+            try {
+                var granted = await navigator.wakeLock.request('screen');
+                pending = false;
+                if (!wanted) {
+                    // Released while the request was in flight.
+                    try { granted.release(); } catch (e) { /* ignore */ }
+                    return;
+                }
+                lock = granted;
+                granted.addEventListener('release', function () {
+                    // OS released it (tab hidden, low battery, etc.) - clear
+                    // so the visibilitychange handler re-acquires.
+                    if (lock === granted) lock = null;
+                });
+            } catch (e) {
+                // NotAllowedError (permissions policy, battery saver) - silent.
+                pending = false;
+                lock = null;
+            }
+        }
+
+        function release() {
+            wanted = false;
+            if (lock) {
+                var held = lock;
+                lock = null;
+                try { held.release(); } catch (e) { /* ignore */ }
+            }
+        }
+
+        return {
+            acquire: acquire,
+            release: release,
+            isHeld: function () { return !!lock; },
+        };
+    }
+
     window.QuizifyUtils = {
         escapeHtml: escapeHtml,
         safeImageUrl: safeImageUrl,
@@ -239,5 +294,6 @@
         getHaAccessToken: getHaAccessToken,
         pairAdmin: pairAdmin,
         watchAdminPairing: watchAdminPairing,
+        createWakeLock: createWakeLock,
     };
 })();

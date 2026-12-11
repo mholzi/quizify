@@ -3920,47 +3920,13 @@
         HOT_SEAT: true,
         HOT_SEAT_REVEAL: true
     };
-    var _wakeLock = null;
-    var _wakeLockPending = false;
-    var _wakeLockWanted = false;
-
-    async function _acquireWakeLock() {
-        _wakeLockWanted = true;
-        if (!('wakeLock' in navigator)) return;
-        if (_wakeLock || _wakeLockPending) return;
-        if (document.visibilityState !== 'visible') return;
-        _wakeLockPending = true;
-        try {
-            var lock = await navigator.wakeLock.request('screen');
-            _wakeLockPending = false;
-            if (!_wakeLockWanted) {
-                try { lock.release(); } catch (e) { }
-                return;
-            }
-            _wakeLock = lock;
-            lock.addEventListener('release', function () {
-                if (_wakeLock === lock) _wakeLock = null;
-            });
-        } catch (e) {
-            _wakeLockPending = false;
-            _wakeLock = null;
-        }
-    }
-
-    function _releaseWakeLock() {
-        _wakeLockWanted = false;
-        if (_wakeLock) {
-            var lock = _wakeLock;
-            _wakeLock = null;
-            try { lock.release(); } catch (e) { }
-        }
-    }
+    var _wakeLock = window.QuizifyUtils.createWakeLock();
 
     function _syncWakeLock() {
         if (WAKE_LOCK_PHASES[currentPhase]) {
-            _acquireWakeLock();
+            _wakeLock.acquire();
         } else {
-            _releaseWakeLock();
+            _wakeLock.release();
         }
     }
 
