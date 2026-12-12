@@ -6,8 +6,8 @@ import hmac
 import json
 import logging
 import uuid
-from collections.abc import Awaitable, Callable
-from typing import TYPE_CHECKING
+from collections.abc import Callable, Coroutine
+from typing import TYPE_CHECKING, Any
 
 from aiohttp import WSCloseCode, web
 
@@ -264,7 +264,7 @@ class ConnectionManager:
             self._admin_session_token = str(uuid.uuid4())
             # Fire-and-forget persist; missing the write isn't fatal, the
             # token just won't survive the next restart.
-            _persist = asyncio.ensure_future(self._async_save_admin_token())
+            _persist = self._runtime.create_task(self._async_save_admin_token())
             _persist.add_done_callback(_log_task_exception)
         return self._admin_session_token
 
@@ -407,7 +407,9 @@ class ConnectionManager:
                 "it deliberately)"
             )
 
-        self._admin_disconnect_task = asyncio.ensure_future(admin_timeout())
+        self._admin_disconnect_task = self._runtime.create_background_task(
+            admin_timeout(), "quizify_admin_disconnect"
+        )
         self._admin_disconnect_task.add_done_callback(_log_task_exception)
 
     # ------------------------------------------------------------------
@@ -418,7 +420,7 @@ class ConnectionManager:
         self,
         name: str,
         timeout: float,
-        remove_fn: Callable[[str, float], Awaitable[None]],
+        remove_fn: Callable[[str, float], Coroutine[Any, Any, None]],
     ) -> None:
         """Schedule *remove_fn(name, timeout)* and track the task.
 
@@ -433,7 +435,9 @@ class ConnectionManager:
         existing = self._pending_removals.get(name)
         if existing is not None and not existing.done():
             existing.cancel()
-        task = asyncio.ensure_future(remove_fn(name, timeout))
+        task = self._runtime.create_background_task(
+            remove_fn(name, timeout), "quizify_pending_removal"
+        )
         self._pending_removals[name] = task
 
         def _cleanup(t: asyncio.Task) -> None:

@@ -39,8 +39,17 @@ class Runtime(Protocol):
         Files live directly under this directory (no extra ``quizify/`` prefix).
         """
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
-        """Schedule *coro* on the running event loop, fire-and-forget."""
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
+        """Schedule short one-shot *coro* (a save, a record write), tracked."""
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
+        """Schedule a long-running or sleeping loop/timer *coro*.
+
+        Unlike :meth:`create_task` the host must not wait for it on startup,
+        stop or ``async_block_till_done``; it is still cancelled on unload.
+        """
 
     async def run_in_executor(self, func, *args) -> Any:
         """Run a blocking *func* in an executor thread and return its result."""
@@ -53,6 +62,30 @@ class Runtime(Protocol):
         fresh TCP/TLS connection pool per request (#456). Callers MUST NOT close
         the returned session — its lifetime is owned by the runtime.
         """
+
+
+def spawn_task(
+    runtime: Runtime | None, coro: Coroutine[Any, Any, Any]
+) -> asyncio.Task[Any]:
+    """Schedule *coro* through *runtime*, the single entry point for background work.
+
+    The runtime tracks the task and cancels it on unload (#1502). Without a
+    runtime (bare game states in unit tests) the coroutine is scheduled on the
+    running loop directly. This helper and :meth:`StandaloneRuntime.create_task`
+    are the only places that call asyncio's task factories.
+    """
+    if runtime is None:
+        return asyncio.ensure_future(coro)
+    return runtime.create_task(coro)
+
+
+def spawn_background_task(
+    runtime: Runtime | None, coro: Coroutine[Any, Any, Any], name: str
+) -> asyncio.Task[Any]:
+    """:func:`spawn_task` for long-running loops and timers (untracked by HA)."""
+    if runtime is None:
+        return asyncio.ensure_future(coro)
+    return runtime.create_background_task(coro, name)
 
 
 class HARuntime:
@@ -71,8 +104,13 @@ class HARuntime:
         """Underlying HA instance, for code paths that genuinely need it."""
         return self._hass
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
         return self._hass.async_create_task(coro)
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
+        return self._hass.async_create_background_task(coro, name)
 
     async def run_in_executor(self, func, *args) -> Any:
         return await self._hass.async_add_executor_job(func, *args)
@@ -105,7 +143,12 @@ class StandaloneRuntime:
     def data_dir(self) -> Path:
         return self._data_dir
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
+        return asyncio.ensure_future(coro)
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
         return asyncio.ensure_future(coro)
 
     async def run_in_executor(self, func, *args) -> Any:

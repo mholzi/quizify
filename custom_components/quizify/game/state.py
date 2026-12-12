@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import asyncio
 import contextlib
 import logging
 import random
@@ -1911,9 +1910,8 @@ class QuizifyGameState:
         # snapshot itself when it actually needs one.
         payload = {"event": event}
         coro = self._broadcast_callback(payload)
-        if self._runtime is not None:
-            self._runtime.create_task(coro)
-        else:
-            asyncio.ensure_future(coro)
+        from ..runtime import spawn_task  # noqa: PLC0415
+
+        spawn_task(self._runtime, coro)
 
 

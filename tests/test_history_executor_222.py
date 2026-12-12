@@ -51,6 +51,9 @@ class _ExecutorRuntime:
         # to completion deterministically (instead of racing on sleep(0)).
         self.tasks: list[asyncio.Future] = []
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):
         task = asyncio.ensure_future(coro)
         self.tasks.append(task)

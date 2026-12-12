@@ -225,6 +225,9 @@ def test_real_estimate_round_with_scoring_guess_is_a_hit_on_the_card_1084(
         async def run_in_executor(self, func, *args):
             return func(*args)
 
+        def create_background_task(self, coro, name):
+            return self.create_task(coro)
+
         def create_task(self, coro):
             return asyncio.ensure_future(coro)
 

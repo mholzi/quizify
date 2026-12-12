@@ -27,6 +27,7 @@ or a milestone list of its own again, which is how the drift started.
 from __future__ import annotations
 
 import ast
+import asyncio
 import json
 import re
 import shutil
@@ -157,6 +158,8 @@ def test_the_guard_above_actually_sees_the_rows() -> None:
 def handler() -> QuizifyWebSocketHandler:
     hass = MagicMock()
     hass.data = {}
+    # The handler schedules its flush timers through the runtime (#1502).
+    hass.create_background_task = lambda coro, name: asyncio.ensure_future(coro)
     h = QuizifyWebSocketHandler(hass, QuizifyGameState())
     h._conn = MagicMock(spec=ConnectionManager)
     h._conn.send = AsyncMock()

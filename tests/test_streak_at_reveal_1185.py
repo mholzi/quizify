@@ -50,6 +50,14 @@ _JS = _REPO_ROOT / "custom_components" / "quizify" / "www" / "js"
 
 
 class _FakeRuntime:
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
+    def create_task(self, coro):
+        import asyncio
+
+        return asyncio.ensure_future(coro)
+
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path
 

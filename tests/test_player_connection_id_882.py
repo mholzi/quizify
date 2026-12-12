@@ -53,6 +53,9 @@ class _FakeRuntime:
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # noqa: ANN001, ANN202
         import asyncio  # noqa: PLC0415
 

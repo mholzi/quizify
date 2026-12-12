@@ -18,6 +18,7 @@ import logging
 import time
 from typing import TYPE_CHECKING, Any
 
+from ..runtime import spawn_task
 from .highlights import compute_superlatives
 from .phase_controller import GamePhase
 from .scoring import calculate_podium
@@ -105,10 +106,7 @@ class EndGameController:
                 except Exception:  # noqa: BLE001
                     _LOGGER.exception("Failed to save question stats")
 
-            if g._runtime is not None:
-                g._runtime.create_task(_save_qs())
-            else:
-                asyncio.ensure_future(_save_qs())
+            spawn_task(g._runtime, _save_qs())
 
         _LOGGER.info("Game ended after %d rounds", g.round)
         g._fire_broadcast("game_ended")
@@ -238,7 +236,4 @@ class EndGameController:
             # tab simply never receives it, which is the correct outcome.
             g._fire_broadcast("analytics_recorded")
 
-        if g._runtime is not None:
-            g._runtime.create_task(_do_record())
-        else:
-            asyncio.ensure_future(_do_record())
+        spawn_task(g._runtime, _do_record())

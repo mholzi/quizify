@@ -26,6 +26,9 @@ class _Runtime:
     async def run_in_executor(self, func, *args):  # noqa: ANN001, ANN002
         return func(*args)
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # noqa: ANN001
         import asyncio
 
