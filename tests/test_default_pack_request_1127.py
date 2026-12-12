@@ -149,6 +149,7 @@ QZ.el('pack-submit-section').scrollIntoView = function () {{ scrolled = true; }}
 // the only thing it can put on the grid is what the #1127 hook adds.
 var els = {{ categoryChips: QZ.el('category-chips'), heroPackChips: QZ.el('hero-pack-chips') }};
 var selectedLanguage = 'de';
+var _c = {{ els: els, get selectedLanguage() {{ return selectedLanguage; }} }};
 var selectedCategory = 'mixed';
 var selectedCategories = [];
 var _CATEGORY_TINT = {{}};

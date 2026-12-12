@@ -7,22 +7,29 @@
     'use strict';
 
     // Wired by admin.js through bind(): the core owns this and hands it over.
-    var _c = null;
-    var els;
-    var _t;
-    var _adminFetch;
-    var _applyLanguage;
-    var openConfirmModal;
-    var closeConfirmModal;
-    var showErrorToast;
-    var _pushDifficulty;
-    var _sendLobbyPush;
-    var on;
-    var openKickModal;
-    var _readTtsConfig;
-    var _readHouseConfig;
-    var send;
-    var redirectToPlayer;
+    // Wired by admin.js through bind(): the core owns this and hands it over.
+    // One context object, checked once in bind(); until then every read of a
+    // collaborator throws a clear error instead of a TypeError deep inside.
+    var REQUIRED = [
+        'els', '_t', '_adminFetch', '_applyLanguage',
+        'openConfirmModal', 'closeConfirmModal', 'showErrorToast',
+        '_pushDifficulty', '_sendLobbyPush', 'on', 'openKickModal',
+        'house', 'send', 'redirectToPlayer'
+    ];
+    var _c = new Proxy({}, {
+        get: function (target, prop) { throw _notBound(String(prop)); },
+        set: function (target, prop) { throw _notBound(String(prop)); }
+    });
+    var _bound = false;
+    function _notBound(what) {
+        return new Error('QuizifyAdminSetup: bind(ctx) has not run yet (read "' + what + '")');
+    }
+    function _guarded(fn) {
+        return function () {
+            if (!_bound) throw new Error('QuizifyAdminSetup: ' + (fn.name || 'function') + '() called before bind(ctx)');
+            return fn.apply(this, arguments);
+        };
+    }
 
 
 
@@ -160,9 +167,9 @@
     // "Mixed" is degenerate (it equals that single pack) so we hide the Mixed
     // tile and auto-select the lone pack instead.
     function _gridPackChipsForLang() {
-        if (!els.categoryChips) return [];
+        if (!_c.els.categoryChips) return [];
         var out = [];
-        els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (c) {
+        _c.els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (c) {
             if (_isHeroPack(c)) return;
             if (c.dataset.lang === _c.selectedLanguage) out.push(c);
         });
@@ -180,13 +187,13 @@
     }
 
     function buildHeroPackChips() {
-        if (!els.heroPackChips || !els.categoryChips) return;
-        els.heroPackChips.innerHTML = '';
+        if (!_c.els.heroPackChips || !_c.els.categoryChips) return;
+        _c.els.heroPackChips.innerHTML = '';
         var singlePack = _gridPackChipsForLang().length === 1;
         // #1415: in-season packs lead the grid (stable: the rest keep their order).
         var seasonTiles = [];
         var otherTiles = [];
-        els.categoryChips.querySelectorAll('.chip').forEach(function (cat) {
+        _c.els.categoryChips.querySelectorAll('.chip').forEach(function (cat) {
             var value = cat.dataset.value;
             // The hero pack lives on the hero feature card, not the grid.
             if (_isHeroPack(cat)) return;
@@ -233,7 +240,7 @@
             tile.addEventListener('click', function () {
                 // Proxy to the real category chip so all existing selection
                 // logic (mixed/single/multi + summary) runs unchanged.
-                var target = els.categoryChips.querySelector('.chip[data-value="' + value + '"]');
+                var target = _c.els.categoryChips.querySelector('.chip[data-value="' + value + '"]');
                 if (target) target.click();
                 syncHeroPackChips();
                 syncHeroFeatureCardState();
@@ -241,7 +248,7 @@
             (seasonLabel ? seasonTiles : otherTiles).push(tile);
         });
         seasonTiles.concat(otherTiles).forEach(function (tile) {
-            els.heroPackChips.appendChild(tile);
+            _c.els.heroPackChips.appendChild(tile);
         });
         // AC2: when the language has a single pack and Mixed is still the
         // active selection, auto-select the lone pack so the (now hidden) Mixed
@@ -250,7 +257,7 @@
         if (singlePack && selectedCategory === 'mixed') {
             var lone = _gridPackChipsForLang()[0];
             if (lone) {
-                els.categoryChips.querySelectorAll('.chip').forEach(function (c) {
+                _c.els.categoryChips.querySelectorAll('.chip').forEach(function (c) {
                     c.classList.remove('active');
                 });
                 lone.classList.add('active');
@@ -264,15 +271,15 @@
         // pack-submit.js owns it and adds it only while pack requests are
         // enabled; it is re-added here because the grid was just emptied.
         if (window.QuizifyPackSubmit && typeof window.QuizifyPackSubmit.appendWishTile === 'function') {
-            window.QuizifyPackSubmit.appendWishTile(els.heroPackChips);
+            window.QuizifyPackSubmit.appendWishTile(_c.els.heroPackChips);
         }
         syncHeroFeatureCardState();
     }
 
     function syncHeroPackChips() {
-        if (!els.heroPackChips || !els.categoryChips) return;
-        els.heroPackChips.querySelectorAll('.hero-cat-tile').forEach(function (tile) {
-            var cat = els.categoryChips.querySelector('.chip[data-value="' + tile.dataset.value + '"]');
+        if (!_c.els.heroPackChips || !_c.els.categoryChips) return;
+        _c.els.heroPackChips.querySelectorAll('.hero-cat-tile').forEach(function (tile) {
+            var cat = _c.els.categoryChips.querySelector('.chip[data-value="' + tile.dataset.value + '"]');
             tile.classList.toggle('active', !!(cat && cat.classList.contains('active')));
         });
     }
@@ -283,8 +290,8 @@
     // Returns null when the active language has no World Cup pack (e.g. es), so
     // callers can hide the static hero feature card cleanly.
     function _worldCupChipForLang() {
-        if (!els.categoryChips) return null;
-        var chips = els.categoryChips.querySelectorAll('.chip[data-theme="worldcup"]');
+        if (!_c.els.categoryChips) return null;
+        var chips = _c.els.categoryChips.querySelectorAll('.chip[data-theme="worldcup"]');
         for (var i = 0; i < chips.length; i++) {
             if (chips[i].dataset.lang === _c.selectedLanguage) return chips[i];
         }
@@ -294,10 +301,10 @@
     // #1415: the pack chip behind the hero card for the active language: the
     // featured-pack answer once it is in, the World Cup chip before that.
     function _heroFeatureChipForLang() {
-        if (!els.categoryChips) return null;
+        if (!_c.els.categoryChips) return null;
         var slug = _heroPackSlug();
         if (!slug) return _worldCupChipForLang();
-        var chip = els.categoryChips.querySelector('.chip[data-value="' + slug + '"]');
+        var chip = _c.els.categoryChips.querySelector('.chip[data-value="' + slug + '"]');
         return (chip && chip.dataset.lang === _c.selectedLanguage) ? chip : null;
     }
 
@@ -306,7 +313,7 @@
     // season the tag and its separator are dropped. The i18n keys come off
     // the texts so a language sweep cannot put World Cup back.
     function _paintHeroFeatureCard(chip, label) {
-        var card = els.heroFeatureCard;
+        var card = _c.els.heroFeatureCard;
         var nameEl = chip.querySelector('.pack-card-name');
         var countEl = chip.querySelector('.pack-card-count');
         var titleEl = card.querySelector('.hero-feature-title');
@@ -341,20 +348,20 @@
     // a language like Spanish never shows a non-functional tile and no
     // out-of-season pack is recommended while the answer is in flight.
     function syncHeroFeatureCardState() {
-        if (!els.heroFeatureCard || !els.categoryChips) return;
+        if (!_c.els.heroFeatureCard || !_c.els.categoryChips) return;
         var cat = _heroFeatureChipForLang();
         var pick = _heroPick[_c.selectedLanguage];
         if (!cat || !pick || !pick.value) {
-            els.heroFeatureCard.classList.add('hidden');
-            els.heroFeatureCard.classList.remove('active');
-            els.heroFeatureCard.setAttribute('aria-pressed', 'false');
+            _c.els.heroFeatureCard.classList.add('hidden');
+            _c.els.heroFeatureCard.classList.remove('active');
+            _c.els.heroFeatureCard.setAttribute('aria-pressed', 'false');
             return;
         }
         _paintHeroFeatureCard(cat, pick.label || '');
-        els.heroFeatureCard.classList.remove('hidden');
+        _c.els.heroFeatureCard.classList.remove('hidden');
         var active = cat.classList.contains('active');
-        els.heroFeatureCard.classList.toggle('active', active);
-        els.heroFeatureCard.setAttribute('aria-pressed', active ? 'true' : 'false');
+        _c.els.heroFeatureCard.classList.toggle('active', active);
+        _c.els.heroFeatureCard.setAttribute('aria-pressed', active ? 'true' : 'false');
     }
 
     // ---- Seasonal pack badges (#276) ----
@@ -376,7 +383,7 @@
     }
 
     function applySeasonalBadges() {
-        if (!els.categoryChips) return;
+        if (!_c.els.categoryChips) return;
         fetch('/api/quizify/packs')
             .then(function (resp) { return resp.ok ? resp.json() : null; })
             .then(function (packs) {
@@ -386,7 +393,7 @@
                     var meta = packs[slug];
                     if (!meta || !meta.is_seasonal || !meta.season_label) return;
                     labels[slug] = meta.season_label;
-                    var chip = els.categoryChips.querySelector(
+                    var chip = _c.els.categoryChips.querySelector(
                         '.chip[data-value="' + slug + '"]');
                     _applySeasonalBadge(chip, meta.season_label);
                     // #1435: the Holidays & more tab lists these first.
@@ -427,8 +434,8 @@
         var base = FEATURED_PACK[lang];
         if (!base) return null;
         var meta = base.sub;
-        if (els.categoryChips) {
-            var chip = els.categoryChips.querySelector('.chip[data-value="' + base.value + '"]');
+        if (_c.els.categoryChips) {
+            var chip = _c.els.categoryChips.querySelector('.chip[data-value="' + base.value + '"]');
             var count = chip ? parseInt(chip.dataset.count || '0', 10) : 0;
             if (count > 0) meta = count + ' ' + base.unit + ' · ' + base.sub;
         }
@@ -445,19 +452,19 @@
     // wrong-language content. _hideSpotlight collapses it out of layout; any
     // valid paint re-shows it.
     function _hideSpotlight() {
-        if (!els.featuredSpotlight) return;
-        els.featuredSpotlight.classList.add('hidden');
-        els.featuredSpotlight.dataset.value = '';
+        if (!_c.els.featuredSpotlight) return;
+        _c.els.featuredSpotlight.classList.add('hidden');
+        _c.els.featuredSpotlight.dataset.value = '';
     }
 
     function _paintFeatured(lang, data) {
-        if (!els.featuredSpotlight) return;
+        if (!_c.els.featuredSpotlight) return;
         if (!data || !data.value || !data.title) { _hideSpotlight(); return; }
-        els.featuredSpotlight.classList.remove('hidden');
-        if (els.spotlightTitle) els.spotlightTitle.textContent = data.title;
-        if (els.spotlightMeta)  els.spotlightMeta.textContent  = data.meta || '';
+        _c.els.featuredSpotlight.classList.remove('hidden');
+        if (_c.els.spotlightTitle) _c.els.spotlightTitle.textContent = data.title;
+        if (_c.els.spotlightMeta)  _c.els.spotlightMeta.textContent  = data.meta || '';
         // Remember selection for the spotlight-click handler.
-        els.featuredSpotlight.dataset.value = data.value;
+        _c.els.featuredSpotlight.dataset.value = data.value;
     }
 
     function _fetchFeatured(lang) {
@@ -481,8 +488,8 @@
                     // Backend has nothing to feature for this language — only
                     // hide if the synchronous fallback didn't already paint a
                     // valid spotlight (i.e. dataset.value is empty).
-                    if (!els.featuredSpotlight ||
-                        !els.featuredSpotlight.dataset.value) {
+                    if (!_c.els.featuredSpotlight ||
+                        !_c.els.featuredSpotlight.dataset.value) {
                         _hideSpotlight();
                     }
                 }
@@ -497,7 +504,7 @@
         // content never lingers while the live fetch is in flight — the fetch
         // either re-shows it with a real pack or leaves it hidden.
         var fallback = _featuredFallback(lang);
-        if (els.featuredSpotlight) {
+        if (_c.els.featuredSpotlight) {
             if (fallback) {
                 _paintFeatured(lang, fallback);
             } else if (!_featuredCache[lang]) {
@@ -512,9 +519,9 @@
     }
 
     function applyThemeFilter(theme) {
-        if (!els.categoryChips) return;
-        if (els.themeTabs) {
-            els.themeTabs.querySelectorAll('.theme-tab').forEach(function (t) {
+        if (!_c.els.categoryChips) return;
+        if (_c.els.themeTabs) {
+            _c.els.themeTabs.querySelectorAll('.theme-tab').forEach(function (t) {
                 var isActive = t.dataset.theme === theme;
                 t.classList.toggle('active', isActive);
                 // #463: these filter buttons expose aria-pressed (role="group",
@@ -523,16 +530,16 @@
             });
         }
         // #1435: CSS lists in-season packs first inside the Holidays & more tab.
-        els.categoryChips.dataset.themeFilter = theme;
-        els.categoryChips.querySelectorAll('.chip[data-theme]').forEach(function (chip) {
+        _c.els.categoryChips.dataset.themeFilter = theme;
+        _c.els.categoryChips.querySelectorAll('.chip[data-theme]').forEach(function (chip) {
             var matches = (theme === 'all') || (chip.dataset.theme === theme);
             chip.classList.toggle('hidden-by-theme', !matches);
         });
     }
 
     function setupThemeTabs() {
-        if (!els.themeTabs) return;
-        els.themeTabs.addEventListener('click', function (e) {
+        if (!_c.els.themeTabs) return;
+        _c.els.themeTabs.addEventListener('click', function (e) {
             var tab = e.target.closest('.theme-tab');
             if (!tab) return;
             applyThemeFilter(tab.dataset.theme || 'all');
@@ -549,8 +556,8 @@
         var Icons = window.QuizifyIcons;
         if (!Icons) return;
         // Theme filter tabs: each themed tab has an empty .qz-icon span.
-        if (els.themeTabs) {
-            els.themeTabs.querySelectorAll('.theme-tab[data-theme]').forEach(function (tab) {
+        if (_c.els.themeTabs) {
+            _c.els.themeTabs.querySelectorAll('.theme-tab[data-theme]').forEach(function (tab) {
                 var theme = tab.dataset.theme;
                 if (!theme || theme === 'all') return;
                 var slot = tab.querySelector('.qz-icon');
@@ -560,8 +567,8 @@
         // Detail-view pack cards: swap emoji for the themed SVG. Mixed (no
         // data-theme) falls back to the mixed glyph. The duotone backing
         // disc + tint come from CSS keyed off the qz-icon--<tint> class.
-        if (els.categoryChips) {
-            els.categoryChips.querySelectorAll('.pack-card-icon').forEach(function (slot) {
+        if (_c.els.categoryChips) {
+            _c.els.categoryChips.querySelectorAll('.pack-card-icon').forEach(function (slot) {
                 var chip = slot.closest('.chip');
                 var theme = _packIconKey(chip);
                 slot.classList.add('qz-icon', 'qz-icon--' + Icons.tint(theme));
@@ -585,21 +592,21 @@
     }
 
     function setupFeaturedSpotlight() {
-        if (!els.featuredSpotlight || !els.categoryChips) return;
-        els.featuredSpotlight.addEventListener('click', function () {
+        if (!_c.els.featuredSpotlight || !_c.els.categoryChips) return;
+        _c.els.featuredSpotlight.addEventListener('click', function () {
             var lang = (typeof _c.selectedLanguage === 'string') ? _c.selectedLanguage : 'de';
             // Prefer the dynamically resolved spotlight pack (data-value
             // set by _paintFeatured); fall back to the static map if the
             // fetch hadn't landed yet.
-            var packValue = els.featuredSpotlight.dataset.value
+            var packValue = _c.els.featuredSpotlight.dataset.value
                 || (FEATURED_PACK[lang] && FEATURED_PACK[lang].value);
             if (!packValue) return;
             // Featured click = pick exactly this pack. Clears Mixed + any
             // multi-select from prior interactions.
-            els.categoryChips.querySelectorAll('.chip').forEach(function (c) {
+            _c.els.categoryChips.querySelectorAll('.chip').forEach(function (c) {
                 c.classList.remove('active');
             });
-            var target = els.categoryChips.querySelector('.chip[data-value="' + packValue + '"]');
+            var target = _c.els.categoryChips.querySelector('.chip[data-value="' + packValue + '"]');
             if (target) {
                 target.classList.add('active');
                 selectedCategory = packValue;
@@ -624,21 +631,21 @@
             if (countEl) {
                 var total = 0;
                 selectedCategories.forEach(function (val) {
-                    var chip = els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
+                    var chip = _c.els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
                     if (chip) total += parseInt(chip.dataset.count || '0', 10);
                 });
-                countEl.textContent = _t('admin.packsAndQuestions', {
+                countEl.textContent = _c._t('admin.packsAndQuestions', {
                     packs: selectedCategories.length,
                     questions: total,
                 });
                 countEl.classList.remove('hidden');
             }
         } else {
-            var activeChip = els.categoryChips.querySelector('.chip.active');
+            var activeChip = _c.els.categoryChips.querySelector('.chip.active');
             if (countEl) {
                 var count = activeChip ? parseInt(activeChip.dataset.count || '0', 10) : 0;
                 if (count > 0) {
-                    countEl.textContent = _t('admin.questionsOnly', {
+                    countEl.textContent = _c._t('admin.questionsOnly', {
                         questions: count,
                     });
                     countEl.classList.remove('hidden');
@@ -661,9 +668,9 @@
         var heroEl = document.getElementById('setup-summary');
         if (!heroEl) return;
         var preset = _matchingPreset();
-        var diffLabel = (els.difficultyChips && els.difficultyChips.querySelector('.chip.active'))
-            ? els.difficultyChips.querySelector('.chip.active').textContent.trim()
-            : _t('difficulties.medium');
+        var diffLabel = (_c.els.difficultyChips && _c.els.difficultyChips.querySelector('.chip.active'))
+            ? _c.els.difficultyChips.querySelector('.chip.active').textContent.trim()
+            : _c._t('difficulties.medium');
         // Map, not a ternary (#625): "English or else German" flew a German
         // flag over every Spanish game. An unknown code falls back to the
         // globe rather than to some language's flag — wrong-but-plausible is
@@ -674,7 +681,7 @@
         if (preset) parts.push(preset.label);
         // #1177: "10 questions", one key with a plural, lower case mid-line
         // (the old unit key was a capitalised heading word: "10 Rondas").
-        parts.push(_t('game.questionsCount', { count: selectedRounds }));
+        parts.push(_c._t('game.questionsCount', { count: selectedRounds }));
         parts.push(diffLabel);
         parts.push(selectedTimer + '\u00a0s');
         // The flag never wraps onto a line of its own.
@@ -699,13 +706,13 @@
     // Display names of the manually-selected topic packs, read from the
     // pack cards in the DOM. Returns [] for the 'mixed' (all-packs) case.
     function _selectedCategoryNames(slugs) {
-        if (selectedCategory === 'mixed' && !slugs || !els.categoryChips) return [];
+        if (selectedCategory === 'mixed' && !slugs || !_c.els.categoryChips) return [];
         var values = slugs || (selectedCategory === 'multi'
             ? selectedCategories
             : [selectedCategory]);
         var names = [];
         values.forEach(function (val) {
-            var chip = els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
+            var chip = _c.els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
             if (!chip) return;
             var nameEl = chip.querySelector('.pack-card-name');
             names.push(nameEl ? nameEl.textContent.trim() : val);
@@ -725,12 +732,12 @@
         if (!on) { delete card.dataset.packsEdited; return; }
         // #1395: last_settings win for a start; the snapshot's packs beat the form.
         var names = _selectedCategoryNames(JSON.parse(card.dataset.packs || 'null'));
-        var packs = names.length ? names.join(' · ') : _t('admin.mixedAllPacks');
+        var packs = names.length ? names.join(' · ') : _c._t('admin.mixedAllPacks');
         var textEl = document.getElementById('lobby-next-game-text');
         if (textEl) {
             var params = { packs: packs };
             textEl.setAttribute('data-i18n-params', JSON.stringify(params));
-            textEl.textContent = _t('lobby.nextGame', params);
+            textEl.textContent = _c._t('lobby.nextGame', params);
         }
     }
 
@@ -765,7 +772,7 @@
     // packs, or — for "Mixed" — every pack of the active language, which is the
     // set the language filter leaves visible.
     function _selectedPackChips() {
-        if (!els.categoryChips) return [];
+        if (!_c.els.categoryChips) return [];
         var values = null;
         if (selectedCategory !== 'mixed') {
             values = (selectedCategory === 'multi')
@@ -773,7 +780,7 @@
                 : [selectedCategory];
         }
         var out = [];
-        els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (chip) {
+        _c.els.categoryChips.querySelectorAll('.chip[data-lang]').forEach(function (chip) {
             if (values === null) {
                 if (chip.dataset.lang === _c.selectedLanguage) out.push(chip);
             } else if (values.indexOf(chip.dataset.value) !== -1) {
@@ -890,7 +897,7 @@
         if (selectedCategory === 'mixed') {
             for (var i = 0; i < _PRESETS.length; i++) {
                 var p = _PRESETS[i];
-                if (_sameBundle(p)) return { id: p.id, label: _t(p.labelKey) };
+                if (_sameBundle(p)) return { id: p.id, label: _c._t(p.labelKey) };
             }
         }
         // #433: saved presets CAN express a pack choice, so they are matched
@@ -926,7 +933,7 @@
 
     function _presetFetch(opts) {
         var init = opts || {};
-        return _adminFetch('/api/quizify/presets' + (init._q || ''), init);
+        return _c._adminFetch('/api/quizify/presets' + (init._q || ''), init);
     }
 
     function _loadCustomPresets() {
@@ -962,7 +969,7 @@
             del.type = 'button';
             del.className = 'preset-chip-remove';
             del.textContent = '×';
-            del.setAttribute('aria-label', _t('setup.deletePreset') + ' ' + p.name);
+            del.setAttribute('aria-label', _c._t('setup.deletePreset') + ' ' + p.name);
             del.addEventListener('click', function (ev) {
                 ev.stopPropagation();   // deleting must never also select
                 _deleteCustomPreset(p, del);
@@ -976,7 +983,7 @@
         var add = document.createElement('button');
         add.type = 'button';
         add.className = 'preset-chip preset-chip--add';
-        add.textContent = '+ ' + _t('setup.savePreset');
+        add.textContent = '+ ' + _c._t('setup.savePreset');
         // Pass the button, not the event: addEventListener hands the handler an
         // Event, and openConfirmModal stores its argument to restore focus on
         // close (#479). An Event there has no .focus() and the restore silently
@@ -1012,7 +1019,7 @@
         // the very packs the preset just chose. A preset saved before the
         // store carried the field has no language: leave the room's current
         // one alone rather than guessing one for it.
-        if (p.language) _applyLanguage(String(p.language));
+        if (p.language) _c._applyLanguage(String(p.language));
         _applyPacks(p.packs || []);
         // markActivePreset repaints the chips too, so no separate call here.
         markActivePreset();
@@ -1042,7 +1049,7 @@
         var errorEl = document.getElementById('save-preset-error');
         if (!modal || !input) {
             // Markup drift must not cost the host the feature entirely.
-            var fallbackName = window.prompt(_t('setup.savePresetPrompt'));
+            var fallbackName = window.prompt(_c._t('setup.savePresetPrompt'));
             if (fallbackName === null) return;
             fallbackName = fallbackName.trim();
             if (fallbackName) _postPreset(fallbackName, null, null);
@@ -1078,7 +1085,7 @@
             });
         }
 
-        openConfirmModal('save-preset-modal', 'save-preset-cancel-btn', triggerEl);
+        _c.openConfirmModal('save-preset-modal', 'save-preset-cancel-btn', triggerEl);
         setTimeout(function () { input.focus(); }, 0);
     }
 
@@ -1101,7 +1108,7 @@
     function _presetErrorText(code) {
         var key = (code && Object.prototype.hasOwnProperty.call(_PRESET_ERROR_KEYS, code))
             ? _PRESET_ERROR_KEYS[code] : 'setup.preset.errGeneric';
-        return _t(key);
+        return _c._t(key);
     }
 
     function _postPreset(name, errorEl, modalId) {
@@ -1142,7 +1149,7 @@
                 });
             })
             .then(function (body) {
-                if (modalId) closeConfirmModal(modalId);
+                if (modalId) _c.closeConfirmModal(modalId);
                 return body;
             })
             .then(_loadCustomPresets)
@@ -1156,7 +1163,7 @@
                     errorEl.textContent = text;
                     errorEl.classList.remove('hidden');
                 } else {
-                    showErrorToast(text);
+                    _c.showErrorToast(text);
                 }
             });
     }
@@ -1178,23 +1185,23 @@
         if (!modal || !confirmBtn) {
             // #1177: one sentence that names the preset, not a prefix
             // glued to hard-coded German quotes.
-            if (window.confirm(_t('setup.deletePresetBody', { name: p.name }))) {
+            if (window.confirm(_c._t('setup.deletePresetBody', { name: p.name }))) {
                 doDelete();
             }
             return;
         }
 
         if (textEl) {
-            var tmpl = _t('setup.deletePresetBody') || '"{name}" will be removed for good.';
+            var tmpl = _c._t('setup.deletePresetBody') || '"{name}" will be removed for good.';
             textEl.textContent = tmpl.replace('{name}', p.name);
         }
         // Re-wired per open: the closure carries THIS preset, and a stale
         // listener from a previous open would delete the wrong one.
         confirmBtn.onclick = function () {
-            closeConfirmModal('delete-preset-modal');
+            _c.closeConfirmModal('delete-preset-modal');
             doDelete();
         };
-        openConfirmModal('delete-preset-modal', 'delete-preset-cancel-btn', triggerEl);
+        _c.openConfirmModal('delete-preset-modal', 'delete-preset-cancel-btn', triggerEl);
     }
 
     // Apply preset: write to the active-chip state AND to the typed vars
@@ -1205,7 +1212,7 @@
         }
         if (difficulty != null) {
             selectedDifficulty = difficulty;
-            _activateChip(els.difficultyChips, difficulty);
+            _activateChip(_c.els.difficultyChips, difficulty);
         }
         if (timer != null) {
             _setTimer(timer);
@@ -1243,7 +1250,7 @@
         // #851: a preset is the other way the difficulty changes, and the one
         // the live test used — "Schnellrunde" sets easy without the chip
         // handler ever running.
-        _pushDifficulty();
+        _c._pushDifficulty();
         updateSettingsSummary();
     }
 
@@ -1302,10 +1309,10 @@
     // anything else (or an explicit Custom pick) lights Custom + the field.
     function _setRounds(v, forceCustom) {
         selectedRounds = _clampRounds(v, selectedRounds);
-        var chip = els.roundsChips
-            ? els.roundsChips.querySelector('.chip[data-value="' + selectedRounds + '"]') : null;
+        var chip = _c.els.roundsChips
+            ? _c.els.roundsChips.querySelector('.chip[data-value="' + selectedRounds + '"]') : null;
         var custom = !!forceCustom || !chip;
-        _activateChip(els.roundsChips, custom ? 'custom' : String(selectedRounds));
+        _activateChip(_c.els.roundsChips, custom ? 'custom' : String(selectedRounds));
         var row = document.getElementById('rounds-custom-row');
         var input = document.getElementById('rounds-custom-input');
         if (row) row.hidden = !custom;
@@ -1317,10 +1324,10 @@
     // anything else (or an explicit Custom pick) lights Custom + the field.
     function _setTimer(v, forceCustom) {
         selectedTimer = _clampTimer(v, selectedTimer);
-        var chip = els.timerChips
-            ? els.timerChips.querySelector('.chip[data-value="' + selectedTimer + '"]') : null;
+        var chip = _c.els.timerChips
+            ? _c.els.timerChips.querySelector('.chip[data-value="' + selectedTimer + '"]') : null;
         var custom = !!forceCustom || !chip;
-        _activateChip(els.timerChips, custom ? 'custom' : String(selectedTimer));
+        _activateChip(_c.els.timerChips, custom ? 'custom' : String(selectedTimer));
         var row = document.getElementById('timer-custom-row');
         var input = document.getElementById('timer-custom-input');
         if (row) row.hidden = !custom;
@@ -1394,18 +1401,18 @@
         var payload = _buildStartGamePayload();
         delete payload.tts;
         delete payload.house;
-        _sendLobbyPush('set_lobby_settings', payload);
+        _c._sendLobbyPush('set_lobby_settings', payload);
     }
 
     function run1() {
-        on(els.startGameBtn, 'click', _pushLobbySettings);
-        on(els.setupLobbyReturnBtn, 'click', _pushLobbySettings);
+        _c.on(_c.els.startGameBtn, 'click', _pushLobbySettings);
+        _c.on(_c.els.setupLobbyReturnBtn, 'click', _pushLobbySettings);
         _wireSetupHeroAndPresets();
         // Initial hero summary paint
         updateHeroSummary();
         markActivePreset();
 
-        setupCategoryChips(els.categoryChips);
+        setupCategoryChips(_c.els.categoryChips);
         setupThemeTabs();
         paintP1Icons();
         paintUiIcons();
@@ -1416,15 +1423,15 @@
         buildHeroPackChips();
         // #890: first paint — the restored selection may already be estimate-only.
         applyEstimateOnlyModeGate();
-        setupChips(els.difficultyChips, function (v) {
+        setupChips(_c.els.difficultyChips, function (v) {
             selectedDifficulty = v;
             // Carry the pick to the game right away so the lobby the guests are
             // sitting in re-renders, instead of showing the last game's until
             // start_game (#851).
-            _pushDifficulty();
+            _c._pushDifficulty();
             updateSettingsSummary();
         });
-        setupChips(els.roundsChips, function (v) {
+        setupChips(_c.els.roundsChips, function (v) {
             if (v === 'custom') {
                 var roundsInput = document.getElementById('rounds-custom-input');
                 _setRounds(_clampRounds(roundsInput && roundsInput.value, selectedRounds), true);
@@ -1434,7 +1441,7 @@
             }
         });
         if (roundsCustomInput) {
-            on(roundsCustomInput, 'input', function () {
+            _c.on(roundsCustomInput, 'input', function () {
                 var n = parseInt(roundsCustomInput.value, 10);
                 _flagRoundsRange(roundsCustomInput);
                 if (n >= ROUNDS_MIN && n <= ROUNDS_MAX) {
@@ -1442,14 +1449,14 @@
                     updateSettingsSummary();
                 }
             });
-            on(roundsCustomInput, 'change', function () {
+            _c.on(roundsCustomInput, 'change', function () {
                 _setRounds(_clampRounds(roundsCustomInput.value, selectedRounds), true);
                 _flagRoundsRange(roundsCustomInput);
             });
         }
         // #1328: the Custom chip reveals a number field; presets and a lobby
         // restore go through _setTimer so a value without a chip lights Custom.
-        setupChips(els.timerChips, function (v) {
+        setupChips(_c.els.timerChips, function (v) {
             if (v === 'custom') {
                 var customInput = document.getElementById('timer-custom-input');
                 _setTimer(_clampTimer(customInput && customInput.value, selectedTimer), true);
@@ -1459,7 +1466,7 @@
             }
         });
         if (timerCustomInput) {
-            on(timerCustomInput, 'input', function () {
+            _c.on(timerCustomInput, 'input', function () {
                 var n = parseInt(timerCustomInput.value, 10);
                 _flagTimerRange(timerCustomInput);
                 if (n >= TIMER_MIN && n <= TIMER_MAX) {
@@ -1467,14 +1474,14 @@
                     updateSettingsSummary();
                 }
             });
-            on(timerCustomInput, 'change', function () {
+            _c.on(timerCustomInput, 'change', function () {
                 _setTimer(_clampTimer(timerCustomInput.value, selectedTimer), true);
                 _flagTimerRange(timerCustomInput);
             });
         }
         if (lightningToggle) {
             selectedLightning = !!lightningToggle.checked;
-            on(lightningToggle, 'change', function () {
+            _c.on(lightningToggle, 'change', function () {
                 selectedLightning = !!lightningToggle.checked;
                 // #513: Lightning is part of a preset bundle now, so flipping it
                 // by hand has to re-run the match — otherwise a kids run with
@@ -1484,34 +1491,34 @@
         }
         if (hotSeatToggle) {
             selectedHotSeat = !!hotSeatToggle.checked;
-            on(hotSeatToggle, 'change', function () {
+            _c.on(hotSeatToggle, 'change', function () {
                 selectedHotSeat = !!hotSeatToggle.checked;
                 updateSettingsSummary();
             });
         }
         if (powerupsToggle) {
             selectedPowerups = !!powerupsToggle.checked;
-            on(powerupsToggle, 'change', function () {
+            _c.on(powerupsToggle, 'change', function () {
                 selectedPowerups = !!powerupsToggle.checked;
                 updateSettingsSummary();
             });
         }
         if (wagerToggle) {
             selectedWager = !!wagerToggle.checked;
-            on(wagerToggle, 'change', function () {
+            _c.on(wagerToggle, 'change', function () {
                 selectedWager = !!wagerToggle.checked;
                 updateSettingsSummary();
             });
         }
         if (autoAdvanceToggle) {
-            on(autoAdvanceToggle, 'change', function () {
+            _c.on(autoAdvanceToggle, 'change', function () {
                 _setAutoAdvance(autoAdvanceToggle.checked ? _autoAdvanceChoice : 0);
                 updateSettingsSummary();
             });
         }
         if (autoAdvanceChips) {
             autoAdvanceChips.querySelectorAll('.chip').forEach(function (chip) {
-                on(chip, 'click', function () {
+                _c.on(chip, 'click', function () {
                     _setAutoAdvance(_coerceAutoAdvance(chip.dataset.value));
                     updateSettingsSummary();
                 });
@@ -1587,19 +1594,19 @@
     // forgets the lobby view, not the lobby) shows it from the first frame.
     function _renderSetupLobbyOpen() {
         var open = _c.currentPhase === 'LOBBY' && playerCount > 0;
-        els.setupLobbyOpen.classList.toggle('hidden', !open);
-        if (els.setupLobbyOpenText) {
+        _c.els.setupLobbyOpen.classList.toggle('hidden', !open);
+        if (_c.els.setupLobbyOpenText) {
             // The params ride on the element so a language switch re-renders it.
             var params = { count: playerCount };
-            els.setupLobbyOpenText.setAttribute('data-i18n-params', JSON.stringify(params));
-            els.setupLobbyOpenText.textContent = _t('setup.lobbyStillOpen', params);
+            _c.els.setupLobbyOpenText.setAttribute('data-i18n-params', JSON.stringify(params));
+            _c.els.setupLobbyOpenText.textContent = _c._t('setup.lobbyStillOpen', params);
         }
     }
 
     function renderLobbyPlayers(players) {
         var list = window.QuizifyRenderShared.rosterList(players);
         // #1182 L8: the first roster replaces the skeleton (innerHTML below).
-        if (els.lobbyPlayerChips) els.lobbyPlayerChips.removeAttribute('aria-busy');
+        if (_c.els.lobbyPlayerChips) _c.els.lobbyPlayerChips.removeAttribute('aria-busy');
         _lastLobbyPlayers = list;
         playerCount = list.length;
 
@@ -1608,7 +1615,7 @@
         // Marquee text — "Waiting…" until min reached, then "About to start…"
         var marqueeEl = document.getElementById('lobby-marquee');
         if (marqueeEl) {
-            marqueeEl.textContent = _t(isReady ? 'lobby.marqueeReady' : 'lobby.marqueeWaiting');
+            marqueeEl.textContent = _c._t(isReady ? 'lobby.marqueeReady' : 'lobby.marqueeWaiting');
         }
 
         // Countdown line under the QR row. Once we're at threshold we
@@ -1622,7 +1629,7 @@
             // ride on the element so a language switch re-renders it.
             var missingParams = { count: Math.max(0, LOBBY_MIN_PLAYERS - playerCount) };
             missingEl.setAttribute('data-i18n-params', JSON.stringify(missingParams));
-            missingEl.textContent = _t('lobby.missingPlayers', missingParams);
+            missingEl.textContent = _c._t('lobby.missingPlayers', missingParams);
         }
         if (countdownEl) {
             countdownEl.classList.toggle('is-ready', isReady);
@@ -1635,9 +1642,9 @@
             countdownEl.classList.toggle('hidden', !worthShowing);
         }
 
-        if (els.startGameplayBtn) {
+        if (_c.els.startGameplayBtn) {
             // Gated on min-players: shows as soon as we can run a round.
-            els.startGameplayBtn.classList.toggle('hidden', !isReady);
+            _c.els.startGameplayBtn.classList.toggle('hidden', !isReady);
         }
 
         // Once the admin has joined as a player, swap the "Als Spieler
@@ -1646,33 +1653,33 @@
         // different name. We don't strictly need the server state here —
         // _adminJoinedAs is set the moment we send the join message — but
         // we double-check the roster so the chip survives a reload.
-        if (els.participateBtn && _c._adminJoinedAs) {
+        if (_c.els.participateBtn && _c._adminJoinedAs) {
             // #244: disable the "Join as Player" control the moment the admin
             // has claimed a player slot — don't wait for the roster broadcast
             // to round-trip, otherwise there's a window where a second tap
             // creates a duplicate player. The confirmation chip ("Joined as
             // …") still requires roster confirmation so it survives a reload.
-            els.participateBtn.disabled = true;
+            _c.els.participateBtn.disabled = true;
             var rosterHasMe = list.some(function (p) {
                 var n = typeof p === 'string' ? p : (p && p.name);
                 return n === _c._adminJoinedAs;
             });
             if (rosterHasMe) {
-                els.participateBtn.classList.add('is-joined');
-                els.participateBtn.innerHTML =
+                _c.els.participateBtn.classList.add('is-joined');
+                _c.els.participateBtn.innerHTML =
                     '<span class="btn-icon" aria-hidden="true">✓</span>' +
-                    '<span>' + QuizifyUtils.escapeHtml(_t('admin.joinedAs', { name: _c._adminJoinedAs })) + '</span>';
+                    '<span>' + QuizifyUtils.escapeHtml(_c._t('admin.joinedAs', { name: _c._adminJoinedAs })) + '</span>';
             }
         }
-        if (els.setupLobbyOpen) _renderSetupLobbyOpen();
-        if (els.lobbyPlayersEmpty) {
-            els.lobbyPlayersEmpty.classList.toggle('hidden', playerCount > 0);
+        if (_c.els.setupLobbyOpen) _renderSetupLobbyOpen();
+        if (_c.els.lobbyPlayersEmpty) {
+            _c.els.lobbyPlayersEmpty.classList.toggle('hidden', playerCount > 0);
         }
-        if (els.lobbyPlayerChips) {
+        if (_c.els.lobbyPlayerChips) {
             var hostBadge = '<span class="host-badge" title="'
-                + QuizifyUtils.escapeHtml(_t('admin.hostBadge') || 'Host')
+                + QuizifyUtils.escapeHtml(_c._t('admin.hostBadge') || 'Host')
                 + '" aria-label="'
-                + QuizifyUtils.escapeHtml(_t('admin.hostBadge') || 'Host')
+                + QuizifyUtils.escapeHtml(_c._t('admin.hostBadge') || 'Host')
                 + '">👑</span>';
             var card = function (p, idx) {
                     var name = typeof p === 'string' ? p : (p.name || p);
@@ -1693,9 +1700,9 @@
                         : '<button type="button" class="player-chip-kick" data-kick-name="'
                             + QuizifyUtils.escapeHtml(name)
                             + '" aria-label="'
-                            + QuizifyUtils.escapeHtml(_t('admin.kickPlayer') || ('Remove ' + name))
+                            + QuizifyUtils.escapeHtml(_c._t('admin.kickPlayer') || ('Remove ' + name))
                             + '" title="'
-                            + QuizifyUtils.escapeHtml(_t('admin.kickPlayer') || ('Remove ' + name))
+                            + QuizifyUtils.escapeHtml(_c._t('admin.kickPlayer') || ('Remove ' + name))
                             + '">&times;</button>';
                     return '<div class="lobby-e-row-card' + (isAdmin ? ' is-host' : '') + '">'
                         + '<span class="dot" style="background:' + color + '">' + QuizifyUtils.escapeHtml(initial) + '</span>'
@@ -1706,13 +1713,13 @@
             };
 
             if (!isTeamMode()) {
-                els.lobbyPlayerChips.innerHTML = list.map(card).join('');
+                _c.els.lobbyPlayerChips.innerHTML = list.map(card).join('');
             } else {
                 // Same grouping the television has used since #365 — which is
                 // what the comment here used to say instead of sharing it.
                 // #787 moved it to render-shared.js; the card, the palette
                 // index and the #312 colour validation stay this page's.
-                els.lobbyPlayerChips.innerHTML =
+                _c.els.lobbyPlayerChips.innerHTML =
                     window.QuizifyRenderShared.teamGroupedRosterHtml(list, _lobbyTeams, {
                         entry: card,
                         groupClass: 'lobby-e-team',
@@ -1722,13 +1729,13 @@
             }
             // Single delegated click handler — re-attaching per render is fine
             // because innerHTML wipes the previous listeners with the nodes.
-            els.lobbyPlayerChips.querySelectorAll('.player-chip-kick').forEach(function (btn) {
+            _c.els.lobbyPlayerChips.querySelectorAll('.player-chip-kick').forEach(function (btn) {
                 btn.addEventListener('click', function (ev) {
                     ev.stopPropagation();
                     var name = btn.getAttribute('data-kick-name');
                     if (!name) return;
                     // #480: themed confirm modal instead of window.confirm().
-                    openKickModal(name, btn);
+                    _c.openKickModal(name, btn);
                 });
             });
         }
@@ -1791,28 +1798,28 @@
         var titleEl = document.getElementById('admin-join-modal-title');
         var subtitleEl = document.getElementById('admin-join-modal-subtitle');
         var btnLabelEl = document.getElementById('admin-join-btn-label');
-        if (titleEl) titleEl.textContent = _t('admin.joinModalTitleJoin');
-        if (subtitleEl) subtitleEl.textContent = _t('admin.joinModalSubtitleJoin');
-        if (btnLabelEl) btnLabelEl.textContent = _t('admin.joinModalBtnJoin');
-        if (els.adminJoinModal) els.adminJoinModal.classList.remove('hidden');
-        if (els.adminNameInput) {
-            els.adminNameInput.value = '';
-            setTimeout(function() { els.adminNameInput.focus(); }, 100);
+        if (titleEl) titleEl.textContent = _c._t('admin.joinModalTitleJoin');
+        if (subtitleEl) subtitleEl.textContent = _c._t('admin.joinModalSubtitleJoin');
+        if (btnLabelEl) btnLabelEl.textContent = _c._t('admin.joinModalBtnJoin');
+        if (_c.els.adminJoinModal) _c.els.adminJoinModal.classList.remove('hidden');
+        if (_c.els.adminNameInput) {
+            _c.els.adminNameInput.value = '';
+            setTimeout(function() { _c.els.adminNameInput.focus(); }, 100);
         }
-        if (els.adminJoinBtn) els.adminJoinBtn.disabled = true;
+        if (_c.els.adminJoinBtn) _c.els.adminJoinBtn.disabled = true;
     }
 
     function closeAdminJoinModal() {
-        if (els.adminJoinModal) els.adminJoinModal.classList.add('hidden');
+        if (_c.els.adminJoinModal) _c.els.adminJoinModal.classList.add('hidden');
     }
 
 
     function _readName() {
-        var name = els.adminNameInput ? els.adminNameInput.value.trim() : '';
+        var name = _c.els.adminNameInput ? _c.els.adminNameInput.value.trim() : '';
         if (!name) {
-            if (els.adminNameInput) {
-                els.adminNameInput.style.border = '2px solid var(--color-error)';
-                setTimeout(function() { els.adminNameInput.style.border = ''; }, 1500);
+            if (_c.els.adminNameInput) {
+                _c.els.adminNameInput.style.border = '2px solid var(--color-error)';
+                setTimeout(function() { _c.els.adminNameInput.style.border = ''; }, 1500);
             }
             return null;
         }
@@ -1852,9 +1859,9 @@
             wager_enabled: wagerEnabled,
             auto_advance: autoAdvance,
             // TTS narration toggles (#281), read live from the inputs.
-            tts: _readTtsConfig(),
+            tts: _c.house._readTtsConfig(),
             // House Plays Along config (#494), read live from the inputs.
-            house: _readHouseConfig(),
+            house: _c.house._readHouseConfig(),
         };
     }
 
@@ -1872,10 +1879,10 @@
         var name = _readName();
         if (!name) return;
 
-        if (els.adminJoinBtn) {
-            els.adminJoinBtn.disabled = true;
+        if (_c.els.adminJoinBtn) {
+            _c.els.adminJoinBtn.disabled = true;
             var btnLabelEl = document.getElementById('admin-join-btn-label');
-            if (btnLabelEl) btnLabelEl.textContent = _t('admin.starting');
+            if (btnLabelEl) btnLabelEl.textContent = _c._t('admin.starting');
         }
 
         // Mark that the admin claims this name as their player slot;
@@ -1887,14 +1894,14 @@
         // #244: disable the trigger immediately so a fast second tap (before
         // the server's roster broadcast re-renders the lobby) can't open the
         // modal again and create a duplicate self-join.
-        if (els.participateBtn) els.participateBtn.disabled = true;
+        if (_c.els.participateBtn) _c.els.participateBtn.disabled = true;
         // #358: carry the admin session token so the server can authorise a
         // crown transfer from a stale (disconnected) admin slot — without it a
         // LAN client could seize the crown during a host reload.
         var _joinMsg = { name: name, is_admin: true };
         var _adminTok = QuizifyUtils.readAdminToken();
         if (_adminTok) _joinMsg.admin_token = _adminTok;
-        send('join', _joinMsg);
+        _c.send('join', _joinMsg);
         closeAdminJoinModal();
     }
 
@@ -1903,7 +1910,7 @@
         // Server starts the game with whichever players are in the
         // lobby; admin stays on /quizify/admin as the pure TV host
         // view. No leaderboard entry for admin.
-        send('start_game', _buildStartGamePayload());
+        _c.send('start_game', _buildStartGamePayload());
     }
 
     function _submitAdminModal() {
@@ -1913,24 +1920,24 @@
     function setupAdminJoinModal() {
         // Participate button — opens the modal in "join" mode (game
         // is in lobby, admin choosing to play along, no fresh start).
-        on(els.participateBtn, 'click', function () {
+        _c.on(_c.els.participateBtn, 'click', function () {
             // #244: once the admin has self-joined as a player, re-tapping
             // must be a no-op — never open the modal again, otherwise the
             // host can create a duplicate/ghost player from one admin session.
             if (_c._adminJoinedAs) return;
             openAdminJoinModal();
         });
-        on(els.adminCancelBtn, 'click', closeAdminJoinModal);
+        _c.on(_c.els.adminCancelBtn, 'click', closeAdminJoinModal);
 
-        var backdrop = els.adminJoinModal ? els.adminJoinModal.querySelector('.modal-backdrop') : null;
+        var backdrop = _c.els.adminJoinModal ? _c.els.adminJoinModal.querySelector('.modal-backdrop') : null;
         if (backdrop) backdrop.addEventListener('click', closeAdminJoinModal);
 
-        on(els.adminNameInput, 'input', function () {
+        _c.on(_c.els.adminNameInput, 'input', function () {
             // Use the shared validator (utils.js) so the admin self-join
             // modal enforces the exact same name rule + limit as the player
             // join flow — no second hardcoded `length > 20` to drift.
             var result = window.QuizifyUtils.validateName(this.value);
-            if (els.adminJoinBtn) els.adminJoinBtn.disabled = !result.valid;
+            if (_c.els.adminJoinBtn) _c.els.adminJoinBtn.disabled = !result.valid;
             // Surface the (now localised) error in the dedicated slot —
             // only when the field is non-empty but invalid (i.e. too long);
             // an empty field just disables the button without nagging.
@@ -1946,37 +1953,30 @@
             }
         });
 
-        on(els.adminNameInput, 'keydown', function (e) {
-            if (e.key === 'Enter' && els.adminJoinBtn && !els.adminJoinBtn.disabled) {
+        _c.on(_c.els.adminNameInput, 'keydown', function (e) {
+            if (e.key === 'Enter' && _c.els.adminJoinBtn && !_c.els.adminJoinBtn.disabled) {
                 _submitAdminModal();
             }
         });
 
-        on(els.adminJoinBtn, 'click', _submitAdminModal);
+        _c.on(_c.els.adminJoinBtn, 'click', _submitAdminModal);
     }
 
-    function bind(core) {
-        _c = core;
-        els = core.els;
-        _t = core._t;
-        _adminFetch = core._adminFetch;
-        _applyLanguage = core._applyLanguage;
-        openConfirmModal = core.openConfirmModal;
-        closeConfirmModal = core.closeConfirmModal;
-        showErrorToast = core.showErrorToast;
-        _pushDifficulty = core._pushDifficulty;
-        _sendLobbyPush = core._sendLobbyPush;
-        on = core.on;
-        openKickModal = core.openKickModal;
-        _readTtsConfig = window.QuizifyAdminHouse._readTtsConfig;
-        _readHouseConfig = window.QuizifyAdminHouse._readHouseConfig;
-        send = core.send;
-        redirectToPlayer = core.redirectToPlayer;
+    function bind(ctx) {
+        if (!ctx || typeof ctx !== 'object') {
+            throw new Error('QuizifyAdminSetup.bind(ctx): a context object is required');
+        }
+        var missing = REQUIRED.filter(function (k) { return ctx[k] === undefined || ctx[k] === null; });
+        if (missing.length) {
+            throw new Error('QuizifyAdminSetup.bind(ctx): missing collaborator(s): ' + missing.join(', '));
+        }
+        _c = ctx;
+        _bound = true;
     }
 
     window.QuizifyAdminSetup = {
         bind: bind,
-        run1: run1,
+        run1: _guarded(run1),
         get selectedRounds() { return selectedRounds; },
         set selectedRounds(v) { selectedRounds = v; },
         get selectedDifficulty() { return selectedDifficulty; },
@@ -1995,31 +1995,31 @@
         set selectedAutoAdvance(v) { selectedAutoAdvance = v; },
         get selectedCategories() { return selectedCategories; },
         set selectedCategories(v) { selectedCategories = v; },
-        _applyCustomPreset: _applyCustomPreset,
+        _applyCustomPreset: _guarded(_applyCustomPreset),
         get selectedCategory() { return selectedCategory; },
         set selectedCategory(v) { selectedCategory = v; },
-        updatePackUIScaling: updatePackUIScaling,
-        buildHeroPackChips: buildHeroPackChips,
-        updateSettingsSummary: updateSettingsSummary,
-        updateCategorySummary: updateCategorySummary,
-        setupChips: setupChips,
-        closeAdminJoinModal: closeAdminJoinModal,
+        updatePackUIScaling: _guarded(updatePackUIScaling),
+        buildHeroPackChips: _guarded(buildHeroPackChips),
+        updateSettingsSummary: _guarded(updateSettingsSummary),
+        updateCategorySummary: _guarded(updateCategorySummary),
+        setupChips: _guarded(setupChips),
+        closeAdminJoinModal: _guarded(closeAdminJoinModal),
         get _lobbyTeams() { return _lobbyTeams; },
         set _lobbyTeams(v) { _lobbyTeams = v; },
-        renderLobbyPlayers: renderLobbyPlayers,
-        setLobbyTeams: setLobbyTeams,
+        renderLobbyPlayers: _guarded(renderLobbyPlayers),
+        setLobbyTeams: _guarded(setLobbyTeams),
         get _presetsLoaded() { return _presetsLoaded; },
         set _presetsLoaded(v) { _presetsLoaded = v; },
-        _loadCustomPresets: _loadCustomPresets,
-        _renderNextGameCard: _renderNextGameCard,
-        _packsEditedByHost: _packsEditedByHost,
-        _worldCupChipForLang: _worldCupChipForLang,
-        _heroFeatureChipForLang: _heroFeatureChipForLang,
-        syncHeroFeatureCardState: syncHeroFeatureCardState,
-        syncHeroPackChips: syncHeroPackChips,
-        doStartGameNoJoin: doStartGameNoJoin,
-        generateQR: generateQR,
-        setupAdminJoinModal: setupAdminJoinModal,
-        applySeasonalBadges: applySeasonalBadges,
+        _loadCustomPresets: _guarded(_loadCustomPresets),
+        _renderNextGameCard: _guarded(_renderNextGameCard),
+        _packsEditedByHost: _guarded(_packsEditedByHost),
+        _worldCupChipForLang: _guarded(_worldCupChipForLang),
+        _heroFeatureChipForLang: _guarded(_heroFeatureChipForLang),
+        syncHeroFeatureCardState: _guarded(syncHeroFeatureCardState),
+        syncHeroPackChips: _guarded(syncHeroPackChips),
+        doStartGameNoJoin: _guarded(doStartGameNoJoin),
+        generateQR: _guarded(generateQR),
+        setupAdminJoinModal: _guarded(setupAdminJoinModal),
+        applySeasonalBadges: _guarded(applySeasonalBadges),
     };
 })();

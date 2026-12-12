@@ -303,6 +303,7 @@
         get _adminJoinedAs() { return _adminJoinedAs; },
         set _adminJoinedAs(v) { _adminJoinedAs = v; },
         openKickModal: openKickModal,
+        house: window.QuizifyAdminHouse,
         send: send,
         get _redirecting() { return _redirecting; },
         redirectToPlayer: redirectToPlayer,
