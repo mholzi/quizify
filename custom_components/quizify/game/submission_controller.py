@@ -41,6 +41,18 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
 _LOGGER = logging.getLogger(__name__.rsplit(".", 1)[0] + ".state")
 
 
+def keeps_own_score(game: QuizifyGameState, player_name: str) -> bool:
+    """Whether this player's points land in a row of their own (#923).
+
+    The inverse question of ``get_ranked_participants``: True for everybody in
+    solo mode and for the guest who joined no team; False for a team member,
+    whose points belong to the team.
+    """
+    if not game.team_mode:
+        return True
+    return game.team_registry.get_by_member(player_name) is None
+
+
 class SubmissionController:
     """Owns the answer/guess submit path."""
 
@@ -102,7 +114,7 @@ class SubmissionController:
         player.last_elapsed = elapsed
 
         # Score immediately
-        question = g._current_question
+        question = g.get_current_question()
         if question is None:
             return ERR_GAME_NOT_STARTED
 
@@ -133,7 +145,7 @@ class SubmissionController:
         # loop. Measured consequence: a team scored twice for one round and
         # its history grew three entries. The settlement caller evaluates the
         # round itself; it never needs this path.
-        if not _settling_team and g._player_registry.all_submitted():
+        if not _settling_team and g.player_registry.all_submitted():
             g.evaluate_round()
 
         return result
@@ -151,14 +163,14 @@ class SubmissionController:
         if not settling_team and g.phase != GamePhase.QUESTION_ACTIVE:
             return ERR_GAME_NOT_STARTED
 
-        player = g._player_registry.get_player(player_id)
+        player = g.player_registry.get_player(player_id)
         if player is None:
             return ERR_NOT_IN_GAME
 
         if player.submitted:
             return ERR_ALREADY_SUBMITTED
 
-        timer = g._timers.get(player_id)
+        timer = g.get_player_timer(player_id)
         if not settling_team and timer and timer.is_expired():
             return ERR_ROUND_EXPIRED
 
@@ -191,12 +203,12 @@ class SubmissionController:
         )
 
         g = self._game
-        team = g._team_registry.get_by_member(player.name)
+        team = g.team_registry.get_by_member(player.name)
         if team is None:
             return None
         if not team.set_answer(answer_index, player.name):
             return ERR_TEAM_LOCKED
-        g._notify_state_callbacks()
+        g.notify_state_changed()
         return TeamAnswerAck(
             team_id=team.team_id,
             answer_index=answer_index,
@@ -209,7 +221,7 @@ class SubmissionController:
     ) -> bool:
         """Whether DOUBLE_POINTS applies to this submission."""
         g = self._game
-        double_active = g._powerup_manager.is_double_points_active(player_id)
+        double_active = g.powerup_manager.is_double_points_active(player_id)
         if settling_team and not double_active:
             # Team mode (#704): the carrier is whoever's tap stands at the
             # buzzer, which is rarely the member who spent DOUBLE_POINTS. The
@@ -217,10 +229,10 @@ class SubmissionController:
             # no effect. The team answers as one, so it scores as one: the
             # multiplier applies when ANY member of the carrier's team has it
             # active this round.
-            carrier_team = g._team_registry.get_by_member(player.name)
+            carrier_team = g.team_registry.get_by_member(player.name)
             if carrier_team is not None:
                 double_active = any(
-                    g._powerup_manager.is_double_points_active(member)
+                    g.powerup_manager.is_double_points_active(member)
                     for member in carrier_team.members
                 )
         return double_active
@@ -239,7 +251,7 @@ class SubmissionController:
     ) -> tuple[bool, Difficulty, ScoreComputation]:
         """Judge the answer, advance the streak and compute the points."""
         g = self._game
-        correct = g._question_bank.validate_answer(question, answer_index)
+        correct = g.question_bank.validate_answer(question, answer_index)
         # Cache the result so _do_evaluate_round doesn't need to re-validate
         # (#145 in code-review issues — also closes the `current_answer or -1`
         # bug that misclassified players who picked answer index 0).
@@ -267,10 +279,10 @@ class SubmissionController:
         # keeps ownership of applying the result to the player. `player.streak`
         # was already updated above, and `player.score` is still the pre-round
         # total here — exactly the inputs the wager bets against.
-        computation = g._scoring_engine.score_submission(
+        computation = g.scoring_engine.score_submission(
             correct=correct,
             elapsed=elapsed,
-            round_duration=g._round_duration,
+            round_duration=g.round_duration,
             difficulty=diff_enum,
             streak=player.streak,
             double_points_active=double_active,
@@ -329,7 +341,7 @@ class SubmissionController:
         # ``_credit_team_round``, and the reveal reports it as this round's
         # points. Solo mode and the player who joined no team are unaffected —
         # they are their own participant.
-        if g._keeps_own_score(player.name):
+        if keeps_own_score(g, player.name):
             player.score += points
             if player.score < 0:
                 player.score = 0
@@ -371,20 +383,20 @@ class SubmissionController:
         if g.phase != GamePhase.QUESTION_ACTIVE:
             return ERR_GAME_NOT_STARTED
 
-        player = g._player_registry.get_player(player_id)
+        player = g.player_registry.get_player(player_id)
         if player is None:
             return ERR_NOT_IN_GAME
 
         if player.submitted:
             return ERR_ALREADY_SUBMITTED
 
-        timer = g._timers.get(player_id)
+        timer = g.get_player_timer(player_id)
         if timer and timer.is_expired():
             return ERR_ROUND_EXPIRED
         if timer and timer.is_frozen():
             return ERR_FROZEN
 
-        question = g._current_question
+        question = g.get_current_question()
         if question is None:
             return ERR_GAME_NOT_STARTED
         if not question.is_estimate:
@@ -405,11 +417,11 @@ class SubmissionController:
         # `_settle_team_guesses`. Before this, estimate rounds ignored teams
         # completely: the points landed on the member's individual score,
         # which is invisible in team mode, and the team finished on zero.
-        team = g._team_registry.get_by_member(player.name)
+        team = g.team_registry.get_by_member(player.name)
         if team is not None:
             if not team.set_guess(clamped, player.name):
                 return ERR_TEAM_LOCKED
-            g._notify_state_callbacks()
+            g.notify_state_changed()
             return None
 
         elapsed = timer.get_elapsed() if timer else 0.0

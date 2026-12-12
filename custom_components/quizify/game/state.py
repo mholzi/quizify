@@ -427,16 +427,27 @@ class QuizifyGameState:
 
     @property
     def question_bank(self) -> QuestionBank:
-        """The game's QuestionBank.
-
-        Public accessor so HTTP handlers (views.py) don't reach into the
-        private ``_question_bank`` attribute (issue #312).
-        """
+        """The game's QuestionBank (public accessor, issue #312)."""
         return self._question_bank
 
     # ------------------------------------------------------------------
     # Teams (#365)
     # ------------------------------------------------------------------
+
+    @property
+    def player_registry(self) -> PlayerRegistry:
+        """Read-only handle for collaborators."""
+        return self._player_registry
+
+    @property
+    def powerup_manager(self) -> PowerUpManager:
+        """Read-only handle for collaborators."""
+        return self._powerup_manager
+
+    @property
+    def scoring_engine(self) -> ScoringEngine:
+        """Read-only handle for collaborators."""
+        return self._scoring_engine
 
     @property
     def team_registry(self) -> TeamRegistry:
@@ -513,6 +524,10 @@ class QuizifyGameState:
         """Unsubscribe a previously-registered observer."""
         with contextlib.suppress(ValueError):
             self._state_callbacks.remove(cb)
+
+    def notify_state_changed(self) -> None:
+        """Fire the state observers (public entry for collaborators)."""
+        self._notify_state_callbacks()
 
     def _notify_state_callbacks(self) -> None:
         """Fire all registered state observers. Keeps the broadcast pipeline
@@ -1756,21 +1771,6 @@ class QuizifyGameState:
     def _apply_out_of_scoring(self, *, announce: bool) -> None:
         """Delegate: see :meth:`OutOfScoringController.apply_out_of_scoring`."""
         self._out_of_scoring.apply_out_of_scoring(announce=announce)
-
-    def _keeps_own_score(self, player_name: str) -> bool:
-        """Whether this player's points land in a row of their own (#923).
-
-        The inverse question of ``get_ranked_participants``: that method says
-        who the ranking is about, this one says whose ``score`` field is part
-        of it. True for everybody in solo mode, and for the guest who joined no
-        team in team mode — they keep their own row, so their own total is the
-        room's truth about them. False for a team member: their points belong
-        to the team, and a second copy on ``PlayerSession.score`` is a ledger
-        nothing renders.
-        """
-        if not self.team_mode:
-            return True
-        return self._team_registry.get_by_member(player_name) is None
 
     def _entrant_key(self, participant: Participant) -> str:
         """Delegate: see :meth:`OutOfScoringController.entrant_key`."""
