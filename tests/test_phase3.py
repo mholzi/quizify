@@ -109,7 +109,7 @@ class TestPartyLightsPhaseMapping:
         pl.attach()
         # Force a phase that the recipe maps to QUESTION_ACTIVE.
         game.phase = GamePhase.QUESTION_ACTIVE
-        game._notify_state_callbacks()
+        game.notify_state_changed()
         # Allow the create_task coroutine to run.
         await asyncio.sleep(0)
         assert len(hass.calls) == 1
@@ -125,9 +125,9 @@ class TestPartyLightsPhaseMapping:
         pl = QuizifyPartyLights(hass=hass, entity_ids=["light.x"], game_state=game)
         pl.attach()
         game.phase = GamePhase.ANSWER_REVEAL
-        game._notify_state_callbacks()
+        game.notify_state_changed()
         await asyncio.sleep(0)
-        game._notify_state_callbacks()  # same phase again
+        game.notify_state_changed()  # same phase again
         await asyncio.sleep(0)
         assert len(hass.calls) == 1
 
@@ -137,7 +137,7 @@ class TestPartyLightsPhaseMapping:
         pl = QuizifyPartyLights(hass=hass, entity_ids=["light.x"], game_state=game)
         pl.attach()
         game.phase = GamePhase.PAUSED
-        game._notify_state_callbacks()
+        game.notify_state_changed()
         await asyncio.sleep(0)
         # PAUSED maps to None — leave the room alone.
         assert hass.calls == []
@@ -267,7 +267,7 @@ class TestTTSPhaseAnnouncements:
         # Simulate "game started, round 1 active".
         game.round = 1
         game.phase = GamePhase.QUESTION_ACTIVE
-        game._notify_state_callbacks()
+        game.notify_state_changed()
         # The opener leads the first question's utterance (#1091).
         t.announce_question(MagicMock(question="Frage?"), 1, 10)
         await asyncio.sleep(0)
@@ -297,7 +297,7 @@ class TestTTSPhaseAnnouncements:
         t._last_spoken_at = None
         # Simulate transition into FINALE.
         game.phase = GamePhase.FINALE
-        game._notify_state_callbacks()
+        game.notify_state_changed()
         await asyncio.sleep(0)
         winner_msgs = [c for c in hass.calls if "Alice" in c[2].get("message", "")]
         assert len(winner_msgs) == 1

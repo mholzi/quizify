@@ -31,6 +31,7 @@ from .lightning_controller import LightningController
 from .out_of_scoring import OutOfScoringController
 from .participant import Participant
 from .phase_controller import GamePhase, PhaseController, TickResolution
+from .phase_transition import announce_phase
 from .player import PlayerSession
 from .player_registry import PlayerRegistry
 from .powerup_controller import PowerUpController
@@ -526,14 +527,11 @@ class QuizifyGameState:
             self._state_callbacks.remove(cb)
 
     def notify_state_changed(self) -> None:
-        """Fire the state observers (public entry for collaborators)."""
-        self._notify_state_callbacks()
+        """Fire all state observers; phase changes use ``phase_transition``.
 
-    def _notify_state_callbacks(self) -> None:
-        """Fire all registered state observers. Keeps the broadcast pipeline
-        alive if one observer raises, but logs the full traceback so a
-        programmer error in a callback surfaces loudly instead of being
-        reduced to a one-line message."""
+        Keeps the broadcast pipeline alive if one observer raises, but logs
+        the full traceback so a programmer error in a callback surfaces loudly.
+        """
         for cb in list(self._state_callbacks):
             try:
                 cb()
@@ -568,7 +566,7 @@ class QuizifyGameState:
         if success:
             self._player_returned(name)
             self._phase_controller.add_late_joiner_timer(name)
-            self._notify_state_callbacks()
+            self.notify_state_changed()
         return result
 
     def remove_player(self, name: str) -> None:
@@ -584,7 +582,7 @@ class QuizifyGameState:
         if self.phase == GamePhase.LOBBY:
             self._team_registry.remove_player(name)
         self._phase_controller.drop_timer(name)
-        self._notify_state_callbacks()
+        self.notify_state_changed()
 
     def clear_all_players(self) -> None:
         """Drop every player from the registry.
@@ -598,7 +596,7 @@ class QuizifyGameState:
         self._team_registry.reset()
         self._clear_out_of_scoring()
         self._phase_controller.clear_timers()
-        self._notify_state_callbacks()
+        self.notify_state_changed()
 
     def get_player(self, name: str) -> PlayerSession | None:
         """Get player by name."""
@@ -764,7 +762,7 @@ class QuizifyGameState:
             num_rounds,
         )
 
-        self._notify_state_callbacks()
+        announce_phase(self)
         return {
             "game_id": self.game_id,
             "total_rounds": self.total_rounds,
@@ -842,7 +840,7 @@ class QuizifyGameState:
             question.id,
             self._round_duration,
         )
-        self._notify_state_callbacks()
+        announce_phase(self)
         return question
 
     def _configure_difficulty_calibrator(self, difficulty: str | None) -> str | None:
@@ -1192,7 +1190,7 @@ class QuizifyGameState:
         """Pause the game. Returns True if pause happened, False if no-op."""
         if not self._phase_controller.pause(reason):
             return False
-        self._notify_state_callbacks()
+        announce_phase(self)
         return True
 
     def resume(self) -> bool:
@@ -1207,7 +1205,7 @@ class QuizifyGameState:
             delta = time.monotonic() - paused_at
             for team in self._team_registry.all_teams():
                 team.shift_response_times(delta)
-        self._notify_state_callbacks()
+        announce_phase(self)
         return True
 
     def get_pause_reason(self) -> str | None:
@@ -1271,7 +1269,7 @@ class QuizifyGameState:
         # team now, and a team nobody is left in is dissolved.
         self._drop_departed_team_members()
 
-        self._notify_state_callbacks()
+        announce_phase(self)
 
     def _drop_departed_team_members(self) -> None:
         """Detach team members who are no longer in the roster (#936).
@@ -1596,7 +1594,7 @@ class QuizifyGameState:
             return False
         self._phase_controller.begin_round(self._phase_controller.round_duration)
         self._phase_controller.enter_question_active()
-        self._notify_state_callbacks()
+        announce_phase(self)
         return True
 
     def wager_window_remaining(self) -> float:
@@ -1901,7 +1899,7 @@ class QuizifyGameState:
         """Fire a broadcast event via the callback if set."""
         # Push sensor updates first — synchronous, cheap, and means HA
         # entities reflect the new state even if the WS broadcast races.
-        self._notify_state_callbacks()
+        self.notify_state_changed()
         if self._broadcast_callback is None:
             return
         # Named events (round_evaluated / game_ended) route to dedicated

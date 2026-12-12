@@ -131,12 +131,12 @@ async def test_state_callback_writes_ha_state() -> None:
 
     await sensor.async_added_to_hass()
     # Driving the game state's callbacks should propagate to the sensor.
-    state._notify_state_callbacks()  # type: ignore[attr-defined]
+    state.notify_state_changed()  # type: ignore[attr-defined]
     assert sensor.async_write_ha_state.called
 
     sensor.async_write_ha_state.reset_mock()
     await sensor.async_will_remove_from_hass()
-    state._notify_state_callbacks()  # type: ignore[attr-defined]
+    state.notify_state_changed()  # type: ignore[attr-defined]
     assert not sensor.async_write_ha_state.called
 
 
