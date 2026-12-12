@@ -459,7 +459,7 @@ def test_the_admin_pushes_the_difficulty_on_connect() -> None:
 
 def test_the_admin_pushes_the_difficulty_when_the_chip_changes() -> None:
     source = _without_comments(_ADMIN.read_text("utf-8"))
-    callback = source.split("setupChips(els.difficultyChips", 1)[1][:600]
+    callback = source.split("setupChips(_c.els.difficultyChips", 1)[1][:600]
 
     assert "selectedDifficulty = v" in callback
     assert "_pushDifficulty()" in callback

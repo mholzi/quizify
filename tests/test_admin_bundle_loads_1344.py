@@ -173,3 +173,33 @@ def test_service_worker_precaches_the_bundle_the_page_loads() -> None:
     sw = (_WWW / "sw.js").read_text("utf-8")
     assert "js/admin.bundle.js?v={{ASSET_VER}}" in sw
     assert "js/admin.js?" not in sw
+
+
+@_NEEDS_NODE
+def test_setup_bind_checks_its_context_and_guards_calls_before_bind() -> None:
+    """#1503: setup.js takes one context object. A missing collaborator is named
+    at bind() time, and a public function called before bind() fails with a
+    clear error rather than a TypeError deep inside."""
+    script = f"""
+require({json.dumps(str(Path(__file__).parent / "fixtures" / "dom_stub.js"))});
+QZ.load({json.dumps(str(_JS / "icons.js"))});
+QZ.load({json.dumps(str(_JS / "utils.js"))});
+QZ.load({json.dumps(str(_JS / "admin" / "setup.js"))});
+var S = window.QuizifyAdminSetup, out = {{}};
+function msg(fn) {{ try {{ fn(); return null; }} catch (e) {{ return String(e.message); }} }}
+out.before = msg(function () {{ S.run1(); }});
+out.empty = msg(function () {{ S.bind({{}}); }});
+var ctx = {{}};
+['els','_t','_adminFetch','_applyLanguage','openConfirmModal','closeConfirmModal',
+ 'showErrorToast','_pushDifficulty','_sendLobbyPush','on','openKickModal','house',
+ 'send','redirectToPlayer'].forEach(function (k) {{ ctx[k] = function () {{}}; }});
+delete ctx.openKickModal;
+out.partial = msg(function () {{ S.bind(ctx); }});
+console.log(JSON.stringify(out));
+"""
+    res = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=False)
+    assert res.returncode == 0, res.stderr
+    out = json.loads(res.stdout.strip().splitlines()[-1])
+    assert "before bind" in out["before"]
+    assert "els" in out["empty"] and "redirectToPlayer" in out["empty"]
+    assert "openKickModal" in out["partial"] and "els" not in out["partial"]
