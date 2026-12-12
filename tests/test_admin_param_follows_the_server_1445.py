@@ -147,6 +147,11 @@ def test_rearm_puts_the_start_button_back() -> None:
 
 
 class _FakeRuntime:
+    def create_task(self, coro):
+        import asyncio
+
+        return asyncio.ensure_future(coro)
+
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path
 

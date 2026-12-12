@@ -160,6 +160,9 @@ class BroadcastPort(ConnectionPort, Protocol):
     host_presence_sent: bool | None
     host_presence_task: asyncio.Task | None
 
+    @property
+    def runtime(self) -> Runtime: ...
+
     def get_game_state(self) -> QuizifyGameState | None: ...
 
     def host_connected(self, game_state: QuizifyGameState) -> bool: ...
@@ -219,6 +222,9 @@ class BatchPort(ConnectionPort, Protocol):
 
 class RoundFlowPort(ConnectionPort, Protocol):
     """What ``round_flow`` needs (question delivery, timers, detour loops)."""
+
+    @property
+    def runtime(self) -> Runtime: ...
 
     house_beats: HouseBeats
     ADMIN_REDIRECT_GRACE: float

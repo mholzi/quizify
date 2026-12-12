@@ -51,6 +51,11 @@ _WWW = _REPO_ROOT / "custom_components" / "quizify" / "www"
 
 
 class _FakeRuntime:
+    def create_task(self, coro):
+        import asyncio
+
+        return asyncio.ensure_future(coro)
+
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path
 
@@ -124,6 +129,7 @@ def _handler():
     handler = QuizifyWebSocketHandler.__new__(QuizifyWebSocketHandler)
     conn = _Conn()
     handler._conn = conn
+    handler._runtime = _FakeRuntime(Path("."))
     handler._round_messages = RoundMessageBuilder()
     handler._wager_window_task = None
     handler._timer_tick_task = None

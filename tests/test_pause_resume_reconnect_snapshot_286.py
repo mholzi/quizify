@@ -57,6 +57,11 @@ from tests.ws_helpers import bind, socket_of  # noqa: E402
 
 
 class _FakeRuntime:
+    def create_task(self, coro):
+        import asyncio
+
+        return asyncio.ensure_future(coro)
+
     def __init__(self, tmp_path: Path) -> None:
         self.data_dir = tmp_path
 

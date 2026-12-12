@@ -247,7 +247,7 @@ class QuizifyAnalytics:
 
     def schedule_save(self) -> None:
         """Schedule non-blocking save."""
-        task = asyncio.create_task(self._save())
+        task = self._runtime.create_task(self._save())
         task.add_done_callback(self._handle_save_error)
 
     def _handle_save_error(self, task: asyncio.Task) -> None:

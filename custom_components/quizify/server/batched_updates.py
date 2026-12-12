@@ -171,7 +171,7 @@ def ensure_roster_flush(handler: BatchPort) -> None:
     if flush is None or flush.done():
         # Stored on self (no GC risk), matching the timer-tick / lightning /
         # admin-pause fire-and-forget pattern in this handler.
-        handler.tasks.roster_flush_task = asyncio.ensure_future(
+        handler.tasks.roster_flush_task = handler.runtime.create_task(
             handler.flush_roster_after_window()
         )
         handler.tasks.roster_flush_task.add_done_callback(handler.log_task_exception)
@@ -214,7 +214,7 @@ async def flush_roster_after_window(handler: BatchPort) -> None:
     # again; _ensure_roster_flush won't start a new task while this one is
     # running, so re-arm here to drain the tail (mirrors #354).
     if handler.tasks.roster_dirty:
-        handler.tasks.roster_flush_task = asyncio.ensure_future(
+        handler.tasks.roster_flush_task = handler.runtime.create_task(
             handler.flush_roster_after_window()
         )
         handler.tasks.roster_flush_task.add_done_callback(handler.log_task_exception)
@@ -225,7 +225,7 @@ def mark_progress_dirty(handler: BatchPort) -> None:
     handler.tasks.progress_dirty = True
     flush = handler.tasks.progress_flush_task
     if flush is None or flush.done():
-        handler.tasks.progress_flush_task = asyncio.ensure_future(
+        handler.tasks.progress_flush_task = handler.runtime.create_task(
             handler.flush_progress_after_window()
         )
         handler.tasks.progress_flush_task.add_done_callback(handler.log_task_exception)
@@ -265,7 +265,7 @@ async def flush_progress_after_window(handler: BatchPort) -> None:
         )
 
     if handler.tasks.progress_dirty:
-        handler.tasks.progress_flush_task = asyncio.ensure_future(
+        handler.tasks.progress_flush_task = handler.runtime.create_task(
             handler.flush_progress_after_window()
         )
         handler.tasks.progress_flush_task.add_done_callback(handler.log_task_exception)

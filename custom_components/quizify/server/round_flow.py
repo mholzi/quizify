@@ -125,8 +125,9 @@ def start_lightning_loop(
         milestones=handler.house_beats,
         splash_grace=handler.LIGHTNING_SPLASH_GRACE,
         splash_hold=handler.AUTO_LIGHTNING_SPLASH_HOLD,
+        runtime=handler.runtime,
     )
-    handler.tasks.lightning_task = asyncio.ensure_future(
+    handler.tasks.lightning_task = handler.runtime.create_task(
         driver.run(game_state, auto_dismiss_splash=auto_dismiss_splash)
     )
     handler.tasks.lightning_task.add_done_callback(handler.log_task_exception)
@@ -188,7 +189,7 @@ def start_hot_seat_loop(
         milestones=handler.house_beats,
         reveal_hold=handler.HOT_SEAT_REVEAL_HOLD,
     )
-    handler.tasks.hot_seat_task = asyncio.ensure_future(driver.run(game_state))
+    handler.tasks.hot_seat_task = handler.runtime.create_task(driver.run(game_state))
     handler.tasks.hot_seat_task.add_done_callback(handler.log_task_exception)
 
 
@@ -339,7 +340,9 @@ def start_wager_window(
         duration=WAGER_WINDOW_DURATION,
         milestones=handler.house_beats,
     )
-    handler.tasks.wager_window_task = asyncio.create_task(driver.run(game_state))
+    handler.tasks.wager_window_task = handler.runtime.create_task(
+        driver.run(game_state)
+    )
 
 
 def cancel_wager_window(handler: RoundFlowPort) -> None:
@@ -498,7 +501,7 @@ def start_timer_tick(
     driver = NormalRoundDriver(
         handler.round_out, milestones=handler.house_beats, tick_interval=TICK_INTERVAL
     )
-    handler.tasks.timer_tick_task = asyncio.ensure_future(driver.run(game_state))
+    handler.tasks.timer_tick_task = handler.runtime.create_task(driver.run(game_state))
     handler.tasks.timer_tick_task.add_done_callback(handler.log_task_exception)
 
 
@@ -621,7 +624,7 @@ def schedule_admin_pause(handler: RoundFlowPort, admin_name: str) -> None:
             # Normal path: admin reconnected in time. Don't log.
             pass
 
-    handler.tasks.admin_pause_task = asyncio.ensure_future(pause_after_grace())
+    handler.tasks.admin_pause_task = handler.runtime.create_task(pause_after_grace())
     # Surface a crash in the deferred-pause loop (#362/#307) instead of
     # letting "Task exception was never retrieved" leak at GC time.
     handler.tasks.admin_pause_task.add_done_callback(handler.log_task_exception)
@@ -673,7 +676,7 @@ def schedule_auto_advance(
         _LOGGER.info("Auto-advance after round %d", round_num)
         await handler.advance_round(game_state)
 
-    handler.tasks.auto_advance_task = asyncio.ensure_future(advance_after_pause())
+    handler.tasks.auto_advance_task = handler.runtime.create_task(advance_after_pause())
     handler.tasks.auto_advance_task.add_done_callback(handler.log_task_exception)
 
 

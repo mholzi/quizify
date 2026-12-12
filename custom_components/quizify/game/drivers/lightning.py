@@ -23,10 +23,12 @@ import math
 import time
 from typing import TYPE_CHECKING, Any
 
+from ...runtime import spawn_task
 from ..state import GamePhase
 from .protocols import LightningBroadcaster, MilestoneSink, fire_milestone
 
 if TYPE_CHECKING:
+    from ...runtime import Runtime
     from ..lightning import LightningRound
     from ..state import QuizifyGameState
 
@@ -52,7 +54,9 @@ class LightningDriver:
         milestones: MilestoneSink | None = None,
         splash_grace: float = 1.0,
         splash_hold: float = 3.0,
+        runtime: Runtime | None = None,
     ) -> None:
+        self._runtime = runtime
         self._out = broadcaster
         self._milestones = milestones
         self._splash_grace = splash_grace
@@ -75,7 +79,7 @@ class LightningDriver:
         self._touch()
         main = asyncio.current_task()
         watchdog = (
-            asyncio.ensure_future(self._watchdog(game_state, main))
+            spawn_task(self._runtime, self._watchdog(game_state, main))
             if main is not None
             else None
         )

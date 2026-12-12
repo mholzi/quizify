@@ -39,7 +39,7 @@ class Runtime(Protocol):
         Files live directly under this directory (no extra ``quizify/`` prefix).
         """
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
         """Schedule *coro* on the running event loop, fire-and-forget."""
 
     async def run_in_executor(self, func, *args) -> Any:
@@ -53,6 +53,21 @@ class Runtime(Protocol):
         fresh TCP/TLS connection pool per request (#456). Callers MUST NOT close
         the returned session — its lifetime is owned by the runtime.
         """
+
+
+def spawn_task(
+    runtime: Runtime | None, coro: Coroutine[Any, Any, Any]
+) -> asyncio.Task[Any]:
+    """Schedule *coro* through *runtime*, the single entry point for background work.
+
+    The runtime tracks the task and cancels it on unload (#1502). Without a
+    runtime (bare game states in unit tests) the coroutine is scheduled on the
+    running loop directly. This helper and :meth:`StandaloneRuntime.create_task`
+    are the only places that call asyncio's task factories.
+    """
+    if runtime is None:
+        return asyncio.ensure_future(coro)
+    return runtime.create_task(coro)
 
 
 class HARuntime:
@@ -71,7 +86,7 @@ class HARuntime:
         """Underlying HA instance, for code paths that genuinely need it."""
         return self._hass
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
         return self._hass.async_create_task(coro)
 
     async def run_in_executor(self, func, *args) -> Any:
@@ -105,7 +120,7 @@ class StandaloneRuntime:
     def data_dir(self) -> Path:
         return self._data_dir
 
-    def create_task(self, coro: Coroutine[Any, Any, Any]) -> Any:
+    def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
         return asyncio.ensure_future(coro)
 
     async def run_in_executor(self, func, *args) -> Any:
