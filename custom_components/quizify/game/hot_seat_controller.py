@@ -270,4 +270,4 @@ class HotSeatController:
             return
         # Phase unchanged: the round counter and detour state still moved, so
         # observers still hear about it.
-        self._game._notify_state_callbacks()
+        self._game.notify_state_changed()

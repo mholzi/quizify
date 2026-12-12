@@ -288,6 +288,6 @@ async def test_a_started_game_writes_the_marker_through_the_state_observer(
     await marker.load()
     marker.watch(game)
     game.phase = GamePhase.QUESTION_ACTIVE
-    game._notify_state_callbacks()
+    game.notify_state_changed()
     await asyncio.sleep(0.05)
     assert (tmp_path / "game_running.json").is_file()

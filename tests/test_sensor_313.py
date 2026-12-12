@@ -254,12 +254,12 @@ async def test_state_callback_writes_ha_state() -> None:
     sensor.async_write_ha_state = MagicMock()
 
     await sensor.async_added_to_hass()
-    state._notify_state_callbacks()
+    state.notify_state_changed()
     assert sensor.async_write_ha_state.called
 
     sensor.async_write_ha_state.reset_mock()
     await sensor.async_will_remove_from_hass()
-    state._notify_state_callbacks()
+    state.notify_state_changed()
     assert not sensor.async_write_ha_state.called
 
 

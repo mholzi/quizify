@@ -212,7 +212,7 @@ class LightningController:
         if self._game.phase != GamePhase.LIGHTNING or not self._splash_pending:
             return False
         self._splash_pending = False
-        self._game._notify_state_callbacks()
+        self._game.notify_state_changed()
         return True
 
     @property

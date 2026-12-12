@@ -60,12 +60,11 @@ def test_detour_controllers_do_not_set_the_phase_by_hand() -> None:
 
 
 def test_remaining_manual_notifies_are_not_phase_changes() -> None:
-    """Only the splash dismissal and the unchanged-phase abort still call it."""
+    """Only the splash dismissal and the unchanged-phase abort still notify,
+    through the public ``notify_state_changed`` (#1501)."""
     count = 0
     for module in (lightning_controller, hot_seat_controller):
         count += (
-            Path(module.__file__)
-            .read_text(encoding="utf-8")
-            .count("_notify_state_callbacks()")
+            Path(module.__file__).read_text(encoding="utf-8").count("notify_state_changed()")
         )
     assert count == 2
