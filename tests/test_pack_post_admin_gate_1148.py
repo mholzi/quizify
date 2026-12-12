@@ -98,6 +98,9 @@ class _Runtime:
         self.data_dir = data_dir
         self._worker = worker
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # noqa: ANN001, ANN202
         return asyncio.ensure_future(coro)
 

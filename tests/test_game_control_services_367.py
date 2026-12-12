@@ -56,6 +56,9 @@ class _Runtime:
     async def run_in_executor(self, func, *args):  # noqa: ANN001, ANN002
         return func(*args)
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # noqa: ANN001
         import asyncio
 
@@ -285,9 +288,6 @@ async def test_start_game_service_transitions_and_broadcasts(
     ws_handler._conn.broadcast = spy
 
     await hass.services.async_call(DOMAIN, "start_game", {}, blocking=True)
-    # The tick loop is now tracked by hass (Runtime.create_task, #1502), so
-    # block_till_done would wait out the whole round: stop it first.
-    domain_view(hass)["ws_handler"].cancel_timer_tick()
     await hass.async_block_till_done()
 
     assert game.phase == GamePhase.QUESTION_ACTIVE
@@ -315,9 +315,6 @@ async def test_pause_then_resume_roundtrip(http_hass: HomeAssistant) -> None:
     assert game.phase == GamePhase.PAUSED
 
     await hass.services.async_call(DOMAIN, "resume", {}, blocking=True)
-    # The tick loop is now tracked by hass (Runtime.create_task, #1502), so
-    # block_till_done would wait out the whole round: stop it first.
-    domain_view(hass)["ws_handler"].cancel_timer_tick()
     await hass.async_block_till_done()
     assert game.phase == GamePhase.QUESTION_ACTIVE
     domain_view(hass)["ws_handler"].cancel_timer_tick()
@@ -353,9 +350,6 @@ async def test_next_round_advances_and_end_game_ends(
     assert game.round == 1
 
     await hass.services.async_call(DOMAIN, "next_round", {}, blocking=True)
-    # The tick loop is now tracked by hass (Runtime.create_task, #1502), so
-    # block_till_done would wait out the whole round: stop it first.
-    domain_view(hass)["ws_handler"].cancel_timer_tick()
     await hass.async_block_till_done()
     assert game.round == 2
     assert game.phase == GamePhase.QUESTION_ACTIVE

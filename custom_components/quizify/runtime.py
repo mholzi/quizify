@@ -40,7 +40,16 @@ class Runtime(Protocol):
         """
 
     def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
-        """Schedule *coro* on the running event loop, fire-and-forget."""
+        """Schedule short one-shot *coro* (a save, a record write), tracked."""
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
+        """Schedule a long-running or sleeping loop/timer *coro*.
+
+        Unlike :meth:`create_task` the host must not wait for it on startup,
+        stop or ``async_block_till_done``; it is still cancelled on unload.
+        """
 
     async def run_in_executor(self, func, *args) -> Any:
         """Run a blocking *func* in an executor thread and return its result."""
@@ -70,6 +79,15 @@ def spawn_task(
     return runtime.create_task(coro)
 
 
+def spawn_background_task(
+    runtime: Runtime | None, coro: Coroutine[Any, Any, Any], name: str
+) -> asyncio.Task[Any]:
+    """:func:`spawn_task` for long-running loops and timers (untracked by HA)."""
+    if runtime is None:
+        return asyncio.ensure_future(coro)
+    return runtime.create_background_task(coro, name)
+
+
 class HARuntime:
     """Runtime backed by a Home Assistant instance."""
 
@@ -88,6 +106,11 @@ class HARuntime:
 
     def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
         return self._hass.async_create_task(coro)
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
+        return self._hass.async_create_background_task(coro, name)
 
     async def run_in_executor(self, func, *args) -> Any:
         return await self._hass.async_add_executor_job(func, *args)
@@ -121,6 +144,11 @@ class StandaloneRuntime:
         return self._data_dir
 
     def create_task(self, coro: Coroutine[Any, Any, Any]) -> asyncio.Task[Any]:
+        return asyncio.ensure_future(coro)
+
+    def create_background_task(
+        self, coro: Coroutine[Any, Any, Any], name: str
+    ) -> asyncio.Task[Any]:
         return asyncio.ensure_future(coro)
 
     async def run_in_executor(self, func, *args) -> Any:

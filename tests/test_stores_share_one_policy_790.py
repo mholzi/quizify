@@ -50,6 +50,9 @@ class _Runtime:
     def __init__(self, data_dir: Path) -> None:
         self.data_dir = data_dir
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # noqa: ANN001
         return asyncio.ensure_future(coro)
 

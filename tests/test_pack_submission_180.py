@@ -182,6 +182,9 @@ class _FakeRuntime:
         loop = asyncio.get_running_loop()
         return await loop.run_in_executor(None, func, *args)
 
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):  # pragma: no cover — unused here
         return asyncio.ensure_future(coro)
 

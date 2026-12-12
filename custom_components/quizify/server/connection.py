@@ -407,7 +407,9 @@ class ConnectionManager:
                 "it deliberately)"
             )
 
-        self._admin_disconnect_task = self._runtime.create_task(admin_timeout())
+        self._admin_disconnect_task = self._runtime.create_background_task(
+            admin_timeout(), "quizify_admin_disconnect"
+        )
         self._admin_disconnect_task.add_done_callback(_log_task_exception)
 
     # ------------------------------------------------------------------
@@ -433,7 +435,9 @@ class ConnectionManager:
         existing = self._pending_removals.get(name)
         if existing is not None and not existing.done():
             existing.cancel()
-        task = self._runtime.create_task(remove_fn(name, timeout))
+        task = self._runtime.create_background_task(
+            remove_fn(name, timeout), "quizify_pending_removal"
+        )
         self._pending_removals[name] = task
 
         def _cleanup(t: asyncio.Task) -> None:

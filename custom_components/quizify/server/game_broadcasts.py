@@ -97,8 +97,8 @@ def announce_host_presence_soon(handler: BroadcastPort) -> None:
     ``_host_connected`` when it runs, so a host who came back in the
     meantime is never announced gone.
     """
-    handler.host_presence_task = handler.runtime.create_task(
-        handler.announce_host_presence()
+    handler.host_presence_task = handler.runtime.create_background_task(
+        handler.announce_host_presence(), "quizify_host_presence"
     )
     handler.host_presence_task.add_done_callback(handler.log_task_exception)
 

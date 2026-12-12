@@ -34,6 +34,9 @@ from custom_components.quizify.tts import QuizifyTTSAnnouncer  # noqa: E402
 
 
 class _FakeRuntime:
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):
         import asyncio
 

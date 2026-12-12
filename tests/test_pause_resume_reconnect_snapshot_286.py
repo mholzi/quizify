@@ -57,6 +57,9 @@ from tests.ws_helpers import bind, socket_of  # noqa: E402
 
 
 class _FakeRuntime:
+    def create_background_task(self, coro, name):
+        return self.create_task(coro)
+
     def create_task(self, coro):
         import asyncio
 

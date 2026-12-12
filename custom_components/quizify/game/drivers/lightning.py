@@ -23,7 +23,7 @@ import math
 import time
 from typing import TYPE_CHECKING, Any
 
-from ...runtime import spawn_task
+from ...runtime import spawn_background_task
 from ..state import GamePhase
 from .protocols import LightningBroadcaster, MilestoneSink, fire_milestone
 
@@ -79,7 +79,11 @@ class LightningDriver:
         self._touch()
         main = asyncio.current_task()
         watchdog = (
-            spawn_task(self._runtime, self._watchdog(game_state, main))
+            spawn_background_task(
+                self._runtime,
+                self._watchdog(game_state, main),
+                "quizify_lightning_watchdog",
+            )
             if main is not None
             else None
         )
