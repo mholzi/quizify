@@ -22,6 +22,7 @@ from typing import TYPE_CHECKING, Any
 
 from .questions import Answer, Question
 from .scoring import calculate_estimate_scores, estimate_within_calibration_band
+from .submission_controller import keeps_own_score
 from .types import Difficulty
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
@@ -114,7 +115,7 @@ class EstimateController:
                 # of the guard in ``submit_answer``. The team is credited from
                 # ``round_score`` in ``apply_results_to_teams``, so
                 # the running total here would be a second ledger.
-                if game._keeps_own_score(player.name):
+                if keeps_own_score(game, player.name):
                     player.score += points
                     if player.score < 0:
                         player.score = 0
