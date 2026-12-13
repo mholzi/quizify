@@ -356,6 +356,11 @@ class QuizifyPartyLights:
         self._light_streak = bool(light_streak)
         self._light_winner = bool(light_winner)
         self._winner_scene = bool(winner_scene)
+        if not self._settings.master_enabled:
+            # House off (#1509): an accent started while it was on must not
+            # keep walking its steps after the reset.
+            self._cancel_pulse()
+            self._restore_snapshot = None
         self._entity_ids_override = _clean_entity_ids(light_entities) or None
         self._finale_scene_override = clean_str(winner_scene_entity)
         # Idempotent; a no-op when already attached or still unconfigured.
@@ -745,6 +750,8 @@ class QuizifyPartyLights:
             wait = offset - (time.monotonic() - started)
             if wait > 0:
                 await asyncio.sleep(wait)
+            if not self._settings.master_enabled:
+                return
             await self._run_pulse(steps)
 
         self._pulse_task = hass.async_create_task(_after())
@@ -766,6 +773,9 @@ class QuizifyPartyLights:
         try:
             self._take_snapshot()
             for command, hold in steps:
+                if not self._settings.master_enabled:
+                    # House switched off mid-accent (#1509): stop, leave the room.
+                    break
                 if command == _BASELINE:
                     self._apply_phase_baseline()
                 elif isinstance(command, dict):

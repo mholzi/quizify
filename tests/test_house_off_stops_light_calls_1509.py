@@ -1,0 +1,120 @@
+"""House off must silence a light accent that was already running (#1509).
+
+The live test turns the house on, plays a game, then resets the panel (the admin
+page reconnects and pushes ``enabled: False``). The winner sweep is a multi-step
+background pulse; it was started while the house was on and used to keep walking
+its steps, firing ``light.turn_on`` after the reset. Turning the master off must
+cancel the running accent, and no queued step may call a light once it is off.
+"""
+
+from __future__ import annotations
+
+import asyncio
+
+import pytest
+
+from custom_components.quizify import lights as lights_mod
+from custom_components.quizify.game.state import GamePhase
+from custom_components.quizify.game_events import EVENT_WINNER_DECIDED
+from custom_components.quizify.lights import QuizifyPartyLights
+
+_REAL_SLEEP = asyncio.sleep
+
+
+class _Bus:
+    def __init__(self) -> None:
+        self.listeners: dict[str, list] = {}
+
+    def async_listen(self, event_type, cb):  # noqa: ANN001
+        self.listeners.setdefault(event_type, []).append(cb)
+        return lambda: self.listeners[event_type].remove(cb)
+
+    def dispatch(self, event_type, data):  # noqa: ANN001
+        class _Event:
+            pass
+
+        event = _Event()
+        event.data = data
+        for cb in list(self.listeners.get(event_type, [])):
+            cb(event)
+
+
+class _Hass:
+    def __init__(self) -> None:
+        self.bus = _Bus()
+
+    def async_create_task(self, coro):  # noqa: ANN001
+        return asyncio.ensure_future(coro)
+
+
+class _Game:
+    phase = GamePhase.FINALE
+    round = 3
+    game_id = "g"
+
+    def register_state_callback(self, cb):  # noqa: ANN001
+        pass
+
+    def unregister_state_callback(self, cb):  # noqa: ANN001
+        pass
+
+
+def _setup(monkeypatch):
+    calls: list[tuple[str, str]] = []
+    monkeypatch.setattr(
+        lights_mod,
+        "fire_and_forget_service",
+        lambda _h, domain, service, _d, _c: calls.append((domain, service)),
+    )
+    gate = asyncio.Event()
+
+    async def _sleep(_delay):
+        # Each hold waits for the test to let one step through.
+        await gate.wait()
+        gate.clear()
+        await _REAL_SLEEP(0)
+
+    monkeypatch.setattr(asyncio, "sleep", _sleep)
+    hass = _Hass()
+    lights = QuizifyPartyLights(
+        hass=hass, entity_ids=["light.party"], game_state=_Game()
+    )
+    lights._last_phase = GamePhase.FINALE
+    lights.configure(enabled=True, light_entities=["light.party"])
+    return hass, lights, calls, gate
+
+
+@pytest.mark.asyncio
+async def test_house_off_cancels_running_winner_sweep(monkeypatch):
+    hass, lights, calls, gate = _setup(monkeypatch)
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    assert len(calls) == 1  # first beat of the sweep fired while the house was on
+
+    lights.configure(enabled=False)  # the reset: admin pushes enabled=False
+    before = len(calls)
+    for _ in range(10):
+        gate.set()
+        await _yield()
+    assert len(calls) == before  # nothing after the reset
+    assert lights._pulse_task is None
+
+
+@pytest.mark.asyncio
+async def test_pulse_step_does_not_call_a_light_once_master_is_off(monkeypatch):
+    """Belt and braces: even a pulse that survived (not cancelled) stays quiet."""
+    hass, lights, calls, gate = _setup(monkeypatch)
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    task = lights._pulse_task
+    lights._settings.enabled_override = False  # master off without configure()
+    for _ in range(10):
+        gate.set()
+        await _yield()
+    assert len(calls) == 1
+    assert task is not None and task.done()
+
+
+async def _yield() -> None:
+    for _ in range(5):
+        await _REAL_SLEEP(0)
