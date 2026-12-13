@@ -5,6 +5,38 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.31.0-RC4] — 2026-12-13
+
+**Holiday Rematch**
+
+Since 1.30.0, rematches, hosting and holiday play have all improved.
+
+### 🔁 Same seats again
+
+Start another game from the host's phone or card, with locked phones staying seated.
+
+### 🎄 December ready
+
+Setup spotlights in-season packs like Christmas, and Mixed games skip out-of-season ones.
+
+### 🎛️ Finer setup
+
+Pick up to 50 rounds, browse a theme tab, and catch invalid timers instantly.
+
+### 🔑 Safer hosting
+
+Guests must wait five minutes to reset a hostless game, keeping all seats. Failed pairing explains why.
+
+### ⚡ Fair play
+
+Lightning answers arrive shuffled, and resumed questions reveal once everyone has answered.
+
+### 💡 Off means off
+
+Switching House off now halts running light effects.
+
+Also: French consistently uses tu, matching team names are told apart, heavy pictures are slimmer, stalled host cards recover, and lobby round counts are correct.
+
 ## [1.31.0-RC3] — 2026-12-13
 
 **Holiday Rematch**
