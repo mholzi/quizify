@@ -158,6 +158,8 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     # Karneval (German only for now): spring seasonal pack.
     EstimateSet(theme="karneval-de", packs=("karneval-de",)),
+    # Carnaval (Spanish only for now): spring seasonal pack.
+    EstimateSet(theme="carnaval-es", packs=("carnaval-es",)),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
