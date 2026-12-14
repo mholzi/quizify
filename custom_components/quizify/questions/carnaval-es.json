@@ -1,0 +1,3329 @@
+{
+  "name": "Carnaval",
+  "language": "es",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "fireworks",
+  "season": {
+    "start": "01-29",
+    "end": "03-10",
+    "label": "🎭 Carnaval"
+  },
+  "questions": [
+    {
+      "id": "carnaval_es_001",
+      "question": "¿Qué nombre recibe el Carnaval en Cataluña?",
+      "answers": [
+        {
+          "text": "Carnestoltes",
+          "correct": true
+        },
+        {
+          "text": "Antroxu",
+          "correct": false
+        },
+        {
+          "text": "Entroido",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El rey Carnestoltes preside la fiesta y muere al final.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_002",
+      "question": "¿Qué dulce asturiano acompaña al Antroxu?",
+      "answers": [
+        {
+          "text": "Los frisuelos",
+          "correct": true
+        },
+        {
+          "text": "Los pestiños",
+          "correct": false
+        },
+        {
+          "text": "Los churros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los frisuelos, o frixuelos, son tortitas dulces típicas del Antroxu.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_003",
+      "question": "¿En qué ciudad colombiana se celebra el Carnaval de Negros y Blancos?",
+      "answers": [
+        {
+          "text": "Pasto",
+          "correct": true
+        },
+        {
+          "text": "Medellín",
+          "correct": false
+        },
+        {
+          "text": "Cali",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tiene lugar a comienzos de enero, no en febrero.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_004",
+      "question": "¿Qué figura, un muñeco de nieve con gorro rojo y faja, es la mascota de un famoso Carnaval de Invierno en Canadá?",
+      "answers": [
+        {
+          "text": "Bonhomme Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Frosty",
+          "correct": false
+        },
+        {
+          "text": "Olaf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bonhomme recibió las llaves de la ciudad en su primera aparición pública, en 1955.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_005",
+      "question": "¿Cuándo termina el Carnaval y empieza la Cuaresma?",
+      "answers": [
+        {
+          "text": "El Miércoles de Ceniza",
+          "correct": true
+        },
+        {
+          "text": "El Domingo de Ramos",
+          "correct": false
+        },
+        {
+          "text": "El Jueves Santo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tras el Miércoles de Ceniza empiezan cuarenta días de preparación para la Pascua.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_006",
+      "question": "¿Qué colores definen el Mardi Gras de Nueva Orleans?",
+      "answers": [
+        {
+          "text": "Morado, verde y dorado",
+          "correct": true
+        },
+        {
+          "text": "Rojo, blanco y azul",
+          "correct": false
+        },
+        {
+          "text": "Negro, rojo y amarillo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Representan justicia, fe y poder.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_007",
+      "question": "¿Qué personajes de Laza hacen su aparición en Entroido?",
+      "answers": [
+        {
+          "text": "Los peliqueiros",
+          "correct": true
+        },
+        {
+          "text": "Los cigarrones",
+          "correct": false
+        },
+        {
+          "text": "Los mamuthones",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los peliqueiros llevan caretas con animales, chocas en el cinto y una zamarra, una especie de látigo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_008",
+      "question": "¿Qué compositor francés escribió El carnaval de los animales?",
+      "answers": [
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Maurice Ravel",
+          "correct": false
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La pieza más famosa es El cisne.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_009",
+      "question": "¿Qué dictador gobernaba España cuando se prohibió el Carnaval tras la Guerra Civil?",
+      "answers": [
+        {
+          "text": "Francisco Franco",
+          "correct": true
+        },
+        {
+          "text": "Miguel Primo de Rivera",
+          "correct": false
+        },
+        {
+          "text": "Alfonso XIII",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En Badajoz la prohibición hizo desaparecer disfraces y sátira pública, y la fiesta no volvió hasta 1980.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_010",
+      "question": "¿En qué comunidad autónoma está Badajoz, cuyo Carnaval es Fiesta de Interés Turístico Internacional?",
+      "answers": [
+        {
+          "text": "Extremadura",
+          "correct": true
+        },
+        {
+          "text": "Andalucía",
+          "correct": false
+        },
+        {
+          "text": "Castilla-La Mancha",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su Carnaval tiene un museo propio en la ciudad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_011",
+      "question": "¿Qué ciudad celebra Mardi Gras con desfiles y collares de cuentas?",
+      "answers": [
+        {
+          "text": "Nueva Orleans",
+          "correct": true
+        },
+        {
+          "text": "Miami",
+          "correct": false
+        },
+        {
+          "text": "Chicago",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mardi Gras significa martes graso en francés.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_012",
+      "question": "¿Cómo se llama la pieza con estribillo humorístico que es la parte más valorada en la chirigota gaditana?",
+      "answers": [
+        {
+          "text": "El cuplé",
+          "correct": true
+        },
+        {
+          "text": "La soleá",
+          "correct": false
+        },
+        {
+          "text": "La sardana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los cuplés van engarzados y cierran con un estribillo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_013",
+      "question": "¿A qué virgen rinde homenaje el Carnaval de Oruro?",
+      "answers": [
+        {
+          "text": "A la Virgen del Socavón",
+          "correct": true
+        },
+        {
+          "text": "A la Virgen del Pilar",
+          "correct": false
+        },
+        {
+          "text": "A la Virgen de Guadalupe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, la diablada nació como homenaje de los mineros a la Virgen del Socavón.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_014",
+      "question": "¿Qué agrupación gaditana canta acompañada de guitarras, bandurrias y laúdes?",
+      "answers": [
+        {
+          "text": "El coro",
+          "correct": true
+        },
+        {
+          "text": "El cuarteto",
+          "correct": false
+        },
+        {
+          "text": "La chirigota",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Solo los coros cantan tangos, y las bandurrias y los laúdes son propios de esta modalidad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_015",
+      "question": "¿Qué ciudad francesa celebra una Batalla de Flores durante su Carnaval?",
+      "answers": [
+        {
+          "text": "Niza",
+          "correct": true
+        },
+        {
+          "text": "Lyon",
+          "correct": false
+        },
+        {
+          "text": "Marsella",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La batalla de flores se celebra desde finales del siglo XIX.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_016",
+      "question": "¿Qué comida típica del Reino Unido se prepara el Shrove Tuesday, el último martes antes de la Cuaresma?",
+      "answers": [
+        {
+          "text": "Tortitas (pancakes)",
+          "correct": true
+        },
+        {
+          "text": "Tarta de manzana",
+          "correct": false
+        },
+        {
+          "text": "Pudin de Navidad",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Antes del ayuno de Cuaresma se gastaban los huevos, la mantequilla y la grasa, y las tortitas eran la forma más fácil de hacerlo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_017",
+      "question": "¿Qué significa Mardi Gras?",
+      "answers": [
+        {
+          "text": "Martes graso",
+          "correct": true
+        },
+        {
+          "text": "Martes de ceniza",
+          "correct": false
+        },
+        {
+          "text": "Domingo de Carnaval",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Es el último día antes de la Cuaresma.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_018",
+      "question": "¿Cómo se llama el personaje de la tradición española que se enfrenta a Doña Cuaresma?",
+      "answers": [
+        {
+          "text": "Don Carnal",
+          "correct": true
+        },
+        {
+          "text": "Don Quijote",
+          "correct": false
+        },
+        {
+          "text": "Don Juan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su batalla alegórica aparece en el Libro de buen amor del Arcipreste de Hita y aún se representa en fiestas como el Carnaval de Águilas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_019",
+      "question": "¿Qué género musical, nacido en Nueva Orleans, suena en sus desfiles de Mardi Gras?",
+      "answers": [
+        {
+          "text": "Jazz",
+          "correct": true
+        },
+        {
+          "text": "Tango",
+          "correct": false
+        },
+        {
+          "text": "Bossa nova",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El jazz surgió a finales del siglo XIX entre comunidades afroamericanas de Nueva Orleans.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_020",
+      "question": "¿Cómo se llama la plataforma decorada y con ruedas que desfila en los carnavales?",
+      "answers": [
+        {
+          "text": "Carroza",
+          "correct": true
+        },
+        {
+          "text": "Pancarta",
+          "correct": false
+        },
+        {
+          "text": "Andamio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El término designa también los carros decorados de desfiles y cabalgatas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_021",
+      "question": "¿Qué ciudad panameña es famosa por la rivalidad entre Calle Arriba y Calle Abajo?",
+      "answers": [
+        {
+          "text": "Las Tablas",
+          "correct": true
+        },
+        {
+          "text": "Colón",
+          "correct": false
+        },
+        {
+          "text": "David",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cada calle elige su reina y compite con carrozas y música.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_022",
+      "question": "¿Qué baile con un personaje que lucha con la muerte forma parte del Carnaval de Barranquilla?",
+      "answers": [
+        {
+          "text": "El garabato",
+          "correct": true
+        },
+        {
+          "text": "El mapalé",
+          "correct": false
+        },
+        {
+          "text": "La cumbia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El garabato representa el duelo entre la vida y la muerte.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_023",
+      "question": "¿Qué se lanzan unos a otros los participantes de Los Indianos, en Santa Cruz de La Palma?",
+      "answers": [
+        {
+          "text": "Polvos de talco",
+          "correct": true
+        },
+        {
+          "text": "Confeti",
+          "correct": false
+        },
+        {
+          "text": "Espuma",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fiesta parodia a los emigrantes canarios que volvían de Cuba y América presumiendo de riqueza.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_024",
+      "question": "¿Qué ciudad belga es famosa por sus gilles con sombreros de plumas de avestruz?",
+      "answers": [
+        {
+          "text": "Binche",
+          "correct": true
+        },
+        {
+          "text": "Brujas",
+          "correct": false
+        },
+        {
+          "text": "Lieja",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los gilles lanzan naranjas al público.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_025",
+      "question": "¿Qué se quema tradicionalmente para obtener las cenizas del Miércoles de Ceniza?",
+      "answers": [
+        {
+          "text": "Los ramos bendecidos el Domingo de Ramos anterior",
+          "correct": true
+        },
+        {
+          "text": "Los disfraces usados en Carnaval",
+          "correct": false
+        },
+        {
+          "text": "Las velas de Navidad",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La costumbre de obtener la ceniza de los ramos de olivo o palma del año anterior se remonta al siglo XII.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_026",
+      "question": "¿Cuántos días hay entre el Miércoles de Ceniza y el Domingo de Resurrección, contando todos los días?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 0,
+      "max": 100,
+      "unit": "días",
+      "difficulty": "medium",
+      "fun_fact": "Son 46 días: cuarenta de ayuno más seis domingos que no se cuentan como ayuno.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_027",
+      "question": "¿Qué ciudad grancanaria celebra la gala drag queen en su Carnaval?",
+      "answers": [
+        {
+          "text": "Las Palmas de Gran Canaria",
+          "correct": true
+        },
+        {
+          "text": "Agüimes",
+          "correct": false
+        },
+        {
+          "text": "Telde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La gala se ha convertido en uno de los actos más seguidos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_028",
+      "question": "¿Cómo se llama el gran concurso de agrupaciones del Carnaval de Cádiz?",
+      "answers": [
+        {
+          "text": "COAC",
+          "correct": true
+        },
+        {
+          "text": "Gran Premio Falla",
+          "correct": false
+        },
+        {
+          "text": "Festival de Chirigotas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las siglas significan Concurso Oficial de Agrupaciones Carnavalescas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_029",
+      "question": "¿Qué máscara veneciana tiene un largo pico de ave y se asocia a los antiguos médicos?",
+      "answers": [
+        {
+          "text": "El médico de la peste",
+          "correct": true
+        },
+        {
+          "text": "La Bauta",
+          "correct": false
+        },
+        {
+          "text": "La Colombina",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En el pico se ponían hierbas aromáticas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_030",
+      "question": "¿Qué son las serpentinas?",
+      "answers": [
+        {
+          "text": "Tiras de papel enrollado que se lanzan",
+          "correct": true
+        },
+        {
+          "text": "Una danza",
+          "correct": false
+        },
+        {
+          "text": "Una canción",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Al lanzarlas se desenrollan en el aire y forman figuras de serpiente.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_031",
+      "question": "¿Qué personaje muere el martes de Carnaval en Barranquilla y es despedido con un entierro simbólico?",
+      "answers": [
+        {
+          "text": "Joselito Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Rey Momo",
+          "correct": false
+        },
+        {
+          "text": "La Marimonda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su entierro marca el final de los cuatro días grandes de la fiesta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_032",
+      "question": "¿En qué avenida de Santa Cruz de Tenerife se quema la sardina el Miércoles de Ceniza?",
+      "answers": [
+        {
+          "text": "Avenida Marítima",
+          "correct": true
+        },
+        {
+          "text": "Calle del Castillo",
+          "correct": false
+        },
+        {
+          "text": "Rambla de Santa Cruz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El Entierro de la Sardina santacrucero lo fundó Enrique González, llamado el padre de las murgas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_033",
+      "question": "¿Qué pieza original es la más valorada en las comparsas gaditanas?",
+      "answers": [
+        {
+          "text": "El pasodoble",
+          "correct": true
+        },
+        {
+          "text": "El cuplé",
+          "correct": false
+        },
+        {
+          "text": "El popurrí",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chirigotas y comparsas lo cantan, pero en las comparsas es la pieza reina.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_034",
+      "question": "¿Qué dos carnavales españoles fueron declarados Fiesta de Interés Turístico Internacional en 1980?",
+      "answers": [
+        {
+          "text": "Cádiz y Santa Cruz de Tenerife",
+          "correct": true
+        },
+        {
+          "text": "Cádiz y Águilas",
+          "correct": false
+        },
+        {
+          "text": "Badajoz y Sitges",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Badajoz lo logró mucho después, en 2022, como cuarto carnaval de España.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_035",
+      "question": "¿Cuál es el grito carnavalesco típico de la ciudad alemana de Colonia?",
+      "answers": [
+        {
+          "text": "Alaaf",
+          "correct": true
+        },
+        {
+          "text": "Helau",
+          "correct": false
+        },
+        {
+          "text": "Olé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En otras ciudades alemanas, como Düsseldorf y Maguncia, se grita «Helau» en su lugar.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_036",
+      "question": "¿De qué animal procede el lacón que se come en el Entroido gallego?",
+      "answers": [
+        {
+          "text": "Del cerdo",
+          "correct": true
+        },
+        {
+          "text": "De la ternera",
+          "correct": false
+        },
+        {
+          "text": "Del cordero",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se acompaña de chorizo, cachucha y grelos, y las filloas y las orejas ponen el toque dulce.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_037",
+      "question": "¿En qué día de Carnaval se celebra Los Indianos?",
+      "answers": [
+        {
+          "text": "Lunes de Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Martes de Carnaval",
+          "correct": false
+        },
+        {
+          "text": "Sábado de Carnaval",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ya en el siglo XVII hay documentos que mencionan empolvarse el Lunes de Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_038",
+      "question": "¿Qué pintor belga es célebre por sus cuadros de máscaras?",
+      "answers": [
+        {
+          "text": "James Ensor",
+          "correct": true
+        },
+        {
+          "text": "Johannes Vermeer",
+          "correct": false
+        },
+        {
+          "text": "Peter Paul Rubens",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su obra más conocida es La entrada de Cristo en Bruselas en 1889.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_039",
+      "question": "¿Qué pez se quema en la playa de La Malagueta para cerrar el Carnaval de Málaga?",
+      "answers": [
+        {
+          "text": "El boquerón",
+          "correct": true
+        },
+        {
+          "text": "La sardina",
+          "correct": false
+        },
+        {
+          "text": "El atún",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El cortejo fúnebre parte del centro de la ciudad con un enorme muñeco del pez.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_040",
+      "question": "¿Qué dos instrumentos de percusión acompañan a chirigotas y comparsas gaditanas?",
+      "answers": [
+        {
+          "text": "La caja y el bombo",
+          "correct": true
+        },
+        {
+          "text": "Los timbales y el xilófono",
+          "correct": false
+        },
+        {
+          "text": "Las castañuelas y el pandero",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Las agrupaciones suelen sumar guitarras y pitos de caña.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_041",
+      "question": "¿Qué ciudad italiana celebra un Carnaval con máscaras y góndolas?",
+      "answers": [
+        {
+          "text": "Venecia",
+          "correct": true
+        },
+        {
+          "text": "Florencia",
+          "correct": false
+        },
+        {
+          "text": "Roma",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Carnaval de Venecia es célebre por sus bailes de disfraces.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_042",
+      "question": "¿Qué ciudad colombiana celebra un Carnaval famoso con una Batalla de Flores?",
+      "answers": [
+        {
+          "text": "Barranquilla",
+          "correct": true
+        },
+        {
+          "text": "Bogotá",
+          "correct": false
+        },
+        {
+          "text": "Cartagena",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Batalla de Flores abre el sábado grande del Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_043",
+      "question": "¿Qué ciudad andaluza es famosa por sus chirigotas, comparsas y coros?",
+      "answers": [
+        {
+          "text": "Cádiz",
+          "correct": true
+        },
+        {
+          "text": "Granada",
+          "correct": false
+        },
+        {
+          "text": "Almería",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Carnaval gaditano se canta, más que se desfila: la letra manda.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_044",
+      "question": "¿Qué tres tambores forman el candombe uruguayo?",
+      "answers": [
+        {
+          "text": "Chico, repique y piano",
+          "correct": true
+        },
+        {
+          "text": "Timbal, bongó y güiro",
+          "correct": false
+        },
+        {
+          "text": "Djembé, conga y cajón",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El candombe de Montevideo fue inscrito por la UNESCO en 2009 como Patrimonio Cultural Inmaterial.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_045",
+      "question": "¿Qué personaje femenino de la comedia del arte, una criada ingeniosa que suele actuar sin máscara, se llama «palomita» en italiano?",
+      "answers": [
+        {
+          "text": "Colombina",
+          "correct": true
+        },
+        {
+          "text": "Isabela",
+          "correct": false
+        },
+        {
+          "text": "Dulcinea",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Habla con acento toscano y suele vestir como campesina.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_046",
+      "question": "¿Qué personaje es la figura central del Carnaval de Guaranda, en Ecuador?",
+      "answers": [
+        {
+          "text": "Taita Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Rey Momo",
+          "correct": false
+        },
+        {
+          "text": "Joselito Carnaval",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La palabra «taita» significa «padre» y el personaje se proclama días antes de la fiesta y se entierra el Miércoles de Ceniza.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_047",
+      "question": "¿Quién recibe las llaves de la ciudad de Río al comenzar el Carnaval?",
+      "answers": [
+        {
+          "text": "El Rey Momo",
+          "correct": true
+        },
+        {
+          "text": "El obispo",
+          "correct": false
+        },
+        {
+          "text": "El presidente",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El Rey Momo es el monarca festivo del Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_048",
+      "question": "¿En qué provincia argentina se celebra el Carnaval del País, en Gualeguaychú?",
+      "answers": [
+        {
+          "text": "Entre Ríos",
+          "correct": true
+        },
+        {
+          "text": "Salta",
+          "correct": false
+        },
+        {
+          "text": "Mendoza",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su corsódromo, inaugurado en 1997, reúne a unos 30.000 espectadores por noche.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_049",
+      "question": "¿Cómo se llama el disfraz tradicional con una trompa y orejas de elefante en Barranquilla?",
+      "answers": [
+        {
+          "text": "La marimonda",
+          "correct": true
+        },
+        {
+          "text": "El garabato",
+          "correct": false
+        },
+        {
+          "text": "El congo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La marimonda es uno de los símbolos del Carnaval barranquillero.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_050",
+      "question": "¿Cómo se llama el discurso que abre oficialmente el Carnaval?",
+      "answers": [
+        {
+          "text": "El pregón",
+          "correct": true
+        },
+        {
+          "text": "La misa",
+          "correct": false
+        },
+        {
+          "text": "El brindis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El pregón es el acto público con el que se inicia una fiesta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_051",
+      "question": "¿Cómo se llaman las asociaciones que organizan los desfiles del Mardi Gras?",
+      "answers": [
+        {
+          "text": "Krewes",
+          "correct": true
+        },
+        {
+          "text": "Hermandades",
+          "correct": false
+        },
+        {
+          "text": "Gremios",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El krewe Comus, con su primer carnaval organizado en 1857, se considera el más antiguo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_052",
+      "question": "¿En qué año proclamó la UNESCO el Carnaval de Oruro Obra Maestra del Patrimonio Oral e Intangible de la Humanidad?",
+      "type": "estimate",
+      "answer": 2001,
+      "min": 1980,
+      "max": 2030,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "Fue una de las primeras fiestas del mundo en recibir ese título.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_053",
+      "question": "¿Qué ciudad argentina es famosa por su carnaval con comparsas en el corsódromo?",
+      "answers": [
+        {
+          "text": "Gualeguaychú",
+          "correct": true
+        },
+        {
+          "text": "Rosario",
+          "correct": false
+        },
+        {
+          "text": "Tucumán",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En Gualeguaychú, las comparsas compiten con carrozas y bailarines.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_054",
+      "question": "¿Cómo se llama la bruja que se quema en Cádiz el Domingo de Piñata?",
+      "answers": [
+        {
+          "text": "La Bruja Piti",
+          "correct": true
+        },
+        {
+          "text": "La Bruja Pelona",
+          "correct": false
+        },
+        {
+          "text": "La Bruja Avería",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ese día hay carrusel de coros y coplas por las calles de la ciudad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_055",
+      "question": "¿En qué región española se celebra el Carnaval de Águilas?",
+      "answers": [
+        {
+          "text": "Región de Murcia",
+          "correct": true
+        },
+        {
+          "text": "Comunidad Valenciana",
+          "correct": false
+        },
+        {
+          "text": "Andalucía",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fue declarado Fiesta de Interés Turístico Internacional en 2015.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_056",
+      "question": "¿Qué pintor catalán pintó «El carnaval de Arlequín», obra clave de su etapa surrealista?",
+      "answers": [
+        {
+          "text": "Joan Miró",
+          "correct": true
+        },
+        {
+          "text": "Salvador Dalí",
+          "correct": false
+        },
+        {
+          "text": "Pablo Picasso",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lo pintó entre 1924 y 1925 y se conserva en la Albright-Knox Art Gallery de Buffalo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_057",
+      "question": "¿En qué teatro de Cádiz se celebra el concurso de agrupaciones?",
+      "answers": [
+        {
+          "text": "Gran Teatro Falla",
+          "correct": true
+        },
+        {
+          "text": "Teatro Real",
+          "correct": false
+        },
+        {
+          "text": "Teatro Lope de Vega",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lleva el nombre del compositor gaditano Manuel de Falla.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_058",
+      "question": "¿En qué plaza veneciana se concentra buena parte de los actos del Carnaval de Venecia?",
+      "answers": [
+        {
+          "text": "Plaza de San Marcos",
+          "correct": true
+        },
+        {
+          "text": "Plaza Mayor",
+          "correct": false
+        },
+        {
+          "text": "Plaza de San Pedro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Allí termina el Vuelo del Ángel, en el que un artista se desliza por un cable desde el campanario hasta el centro de la plaza.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_059",
+      "question": "¿En qué quebrada del noroeste argentino el Carnaval empieza con un desentierro?",
+      "answers": [
+        {
+          "text": "La Quebrada de Humahuaca",
+          "correct": true
+        },
+        {
+          "text": "El Valle de Uco",
+          "correct": false
+        },
+        {
+          "text": "El Cañón del Atuel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El desentierro marca el inicio de la fiesta y el entierro su fin.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_060",
+      "question": "¿Cómo se llama la sección de percusión de una escuela de samba?",
+      "answers": [
+        {
+          "text": "La batería",
+          "correct": true
+        },
+        {
+          "text": "La orquesta",
+          "correct": false
+        },
+        {
+          "text": "La charanga",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Puede reunir a cientos de percusionistas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_061",
+      "question": "¿Qué ritual cierra el Carnaval de Barranquilla con un entierro simbólico?",
+      "answers": [
+        {
+          "text": "La muerte de Joselito Carnaval",
+          "correct": true
+        },
+        {
+          "text": "La quema del muñeco",
+          "correct": false
+        },
+        {
+          "text": "El rezo del rosario",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Joselito Carnaval muere el martes y la ciudad se viste de luto alegre.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_062",
+      "question": "¿Cómo se llama el trío de príncipe, campesino y doncella que representa el Carnaval de Colonia?",
+      "answers": [
+        {
+          "text": "Dreigestirn",
+          "correct": true
+        },
+        {
+          "text": "Festkomitee",
+          "correct": false
+        },
+        {
+          "text": "Stunksitzung",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El comité Festkomitee Kölner Karneval, fundado en 1823, es quien nombra a este trío cada año.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_063",
+      "question": "¿Qué traje típico panameño suelen lucir las reinas del Carnaval en sus desfiles?",
+      "answers": [
+        {
+          "text": "La pollera",
+          "correct": true
+        },
+        {
+          "text": "La mantilla",
+          "correct": false
+        },
+        {
+          "text": "El huipil",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La pollera es un traje tradicional con falda amplia, enaguas y camisa, cosido casi todo a mano.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_064",
+      "question": "¿Qué espectáculo del Carnaval de Venecia consiste en deslizarse por un cable desde el campanario de San Marcos hasta la plaza?",
+      "answers": [
+        {
+          "text": "El Vuelo del Ángel",
+          "correct": true
+        },
+        {
+          "text": "La Regata de las Brujas",
+          "correct": false
+        },
+        {
+          "text": "El Baile de las Máscaras Blancas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El «ángel» es un artista que se desliza sobre un cable de acero hasta el centro de la plaza; en italiano se llama Volo dell'Angelo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_065",
+      "question": "¿Qué tipo de agrupación del Carnaval de Cádiz canta con humor y disfraz conjunto?",
+      "answers": [
+        {
+          "text": "La chirigota",
+          "correct": true
+        },
+        {
+          "text": "El coro",
+          "correct": false
+        },
+        {
+          "text": "La comparsa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El cuplé es la pieza más valorada de la chirigota, siempre con mucha sorna.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_066",
+      "question": "¿Qué es un entierro de la sardina?",
+      "answers": [
+        {
+          "text": "Una procesión burlesca que despide el Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Una comida típica de verano",
+          "correct": false
+        },
+        {
+          "text": "Un concurso de pesca",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se quema o se entierra una sardina de cartón.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_067",
+      "question": "¿Qué país celebra el 11 del 11 a las 11:11 el inicio de su temporada de Carnaval?",
+      "answers": [
+        {
+          "text": "Alemania",
+          "correct": true
+        },
+        {
+          "text": "Francia",
+          "correct": false
+        },
+        {
+          "text": "Italia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Colonia, Düsseldorf y Maguncia son sus capitales del Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_068",
+      "question": "¿Qué arquitecto diseñó el Sambódromo de Río?",
+      "answers": [
+        {
+          "text": "Oscar Niemeyer",
+          "correct": true
+        },
+        {
+          "text": "Antoni Gaudí",
+          "correct": false
+        },
+        {
+          "text": "Lúcio Costa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El Sambódromo se inauguró en 1984.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_069",
+      "question": "¿Qué país celebra el Carnaval de Basilea tras el Miércoles de Ceniza?",
+      "answers": [
+        {
+          "text": "Suiza",
+          "correct": true
+        },
+        {
+          "text": "Austria",
+          "correct": false
+        },
+        {
+          "text": "Alemania",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Empieza el lunes siguiente al Miércoles de Ceniza, a las cuatro de la madrugada.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_070",
+      "question": "¿A quiénes parodia la fiesta de Los Indianos?",
+      "answers": [
+        {
+          "text": "A los emigrantes que regresaban de América",
+          "correct": true
+        },
+        {
+          "text": "A los piratas del Caribe",
+          "correct": false
+        },
+        {
+          "text": "A los toreros andaluces",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los barcos que llegaban de Cuba y Latinoamérica en el siglo XIX inspiraron la tradición.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_071",
+      "question": "¿Cómo se llama la pareja que desfila con el pabellón de una escuela de samba?",
+      "answers": [
+        {
+          "text": "Mestre-sala y porta-bandeira",
+          "correct": true
+        },
+        {
+          "text": "Rey y reina Momo",
+          "correct": false
+        },
+        {
+          "text": "Capataz y costalero",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El nombre porta-bandeira viene de porta-estandarte, el antiguo portador de los estandartes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_072",
+      "question": "¿Qué agrupación gaditana canta en tono serio y lírico, con letras muy trabajadas?",
+      "answers": [
+        {
+          "text": "La comparsa",
+          "correct": true
+        },
+        {
+          "text": "La chirigota",
+          "correct": false
+        },
+        {
+          "text": "El cuarteto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El pasodoble es la pieza más valorada de la comparsa, con estribillos sentimentales y musicalmente refinados.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_073",
+      "question": "¿Qué ciudad brasileña celebra un carnaval callejero con trios elétricos?",
+      "answers": [
+        {
+          "text": "Salvador de Bahía",
+          "correct": true
+        },
+        {
+          "text": "Brasilia",
+          "correct": false
+        },
+        {
+          "text": "Manaos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los trios elétricos son camiones con escenario y gran sonido.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_074",
+      "question": "¿Cómo se llaman los papelitos de colores que se lanzan en Carnaval, palabra que viene de unos dulces italianos?",
+      "answers": [
+        {
+          "text": "Confeti",
+          "correct": true
+        },
+        {
+          "text": "Serpentina",
+          "correct": false
+        },
+        {
+          "text": "Antifaz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Viene del italiano confetti, que significa dulces, y en los carnavales italianos se lanzaban bolitas de yeso o de cal.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_075",
+      "question": "¿Cuál de estas frituras dulces es típica del Carnaval en Galicia y León?",
+      "answers": [
+        {
+          "text": "Las orejas",
+          "correct": true
+        },
+        {
+          "text": "Los polvorones",
+          "correct": false
+        },
+        {
+          "text": "Las magdalenas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son láminas finas de masa fritas; en Galicia también se llaman orellas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_076",
+      "question": "¿En qué ciudad canadiense se celebra un famoso Carnaval de Invierno con Palacio de Hielo?",
+      "answers": [
+        {
+          "text": "Quebec",
+          "correct": true
+        },
+        {
+          "text": "Montreal",
+          "correct": false
+        },
+        {
+          "text": "Ottawa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se celebra cada año desde 1955 y su mascota, un muñeco de nieve, es el embajador oficial de la fiesta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_077",
+      "question": "¿Qué ciudad catalana es famosa por su Rua de la Disbauxa?",
+      "answers": [
+        {
+          "text": "Sitges",
+          "correct": true
+        },
+        {
+          "text": "Girona",
+          "correct": false
+        },
+        {
+          "text": "Tarragona",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se celebra el domingo de Carnaval; el martes la sigue la Rua de l'Extermini.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_078",
+      "question": "¿En qué año se inauguró el Sambódromo de Río de Janeiro?",
+      "type": "estimate",
+      "answer": 1984,
+      "min": 1900,
+      "max": 2030,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "Oscar Niemeyer lo diseñó en tiempo récord para el Carnaval de ese año.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_079",
+      "question": "¿En qué país europeo se libra la Batalla de las Naranjas del Carnaval de Ivrea?",
+      "answers": [
+        {
+          "text": "Italia",
+          "correct": true
+        },
+        {
+          "text": "España",
+          "correct": false
+        },
+        {
+          "text": "Portugal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nueve equipos de lanzadores a pie se enfrentan a más de cincuenta carros tirados por caballos desde los que también se lanzan naranjas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_080",
+      "question": "¿Qué personaje preside la fiesta del Carnaval de Cajamarca?",
+      "answers": [
+        {
+          "text": "Ño Carnavalón",
+          "correct": true
+        },
+        {
+          "text": "Joselito Carnaval",
+          "correct": false
+        },
+        {
+          "text": "La Marimonda",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es un muñeco venerado: se le vela el martes de Carnaval y se le entierra el Miércoles de Ceniza en los Baños del Inca.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_081",
+      "question": "¿Qué género musical de letras satíricas y comentario social va unido al Carnaval de Trinidad y Tobago?",
+      "answers": [
+        {
+          "text": "Calypso",
+          "correct": true
+        },
+        {
+          "text": "Merengue",
+          "correct": false
+        },
+        {
+          "text": "Bolero",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los calipsonianos improvisan canciones sobre cualquier tema y compiten en el Carnaval desde los años cincuenta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_082",
+      "question": "¿Qué antigua fiesta romana de finales de año, con inversión temporal de roles entre amos y esclavos, suele citarse como antecedente del Carnaval?",
+      "answers": [
+        {
+          "text": "Las Saturnales",
+          "correct": true
+        },
+        {
+          "text": "Las Vestalias",
+          "correct": false
+        },
+        {
+          "text": "Los Juegos Seculares",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los esclavos recibían libertad temporal de sus obligaciones y, en algunos casos, intercambiaban su papel con sus amos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_083",
+      "question": "¿Cómo se llama el tema musical de una escuela de samba?",
+      "answers": [
+        {
+          "text": "Samba-enredo",
+          "correct": true
+        },
+        {
+          "text": "Bossa nova",
+          "correct": false
+        },
+        {
+          "text": "Choro",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cuenta una historia distinta cada año.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_084",
+      "question": "¿Qué danza, emblema del Carnaval de Oruro, enfrenta al arcángel San Miguel con Lucifer y su corte?",
+      "answers": [
+        {
+          "text": "La Diablada",
+          "correct": true
+        },
+        {
+          "text": "La Morenada",
+          "correct": false
+        },
+        {
+          "text": "El Tinku",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La representación termina con el triunfo del arcángel Miguel sobre el Demonio.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_085",
+      "question": "¿Con qué material se construyen tradicionalmente los gigantescos carros alegóricos del Carnaval de Viareggio, en Italia?",
+      "answers": [
+        {
+          "text": "Papel maché",
+          "correct": true
+        },
+        {
+          "text": "Hielo",
+          "correct": false
+        },
+        {
+          "text": "Mármol",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los carros se fabrican en laboratorios de la Ciudadela del Carnaval, donde existe incluso una escuela de papel maché.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_086",
+      "question": "¿Qué ciudad brasileña es el centro del Carnaval más famoso del mundo?",
+      "answers": [
+        {
+          "text": "Río de Janeiro",
+          "correct": true
+        },
+        {
+          "text": "Brasilia",
+          "correct": false
+        },
+        {
+          "text": "Curitiba",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El desfile de las escuelas de samba es el gran espectáculo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_087",
+      "question": "¿Qué estilo musical, surgido en los años ochenta en Salvador de Bahía, se asocia a su Carnaval callejero?",
+      "answers": [
+        {
+          "text": "Axé",
+          "correct": true
+        },
+        {
+          "text": "Bossa nova",
+          "correct": false
+        },
+        {
+          "text": "Forró",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El disco «Magia», de Luiz Caldas, publicado en 1985, se suele considerar su punto de partida.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_088",
+      "question": "¿Qué palo flamenco alegre se asocia al Carnaval de Cádiz?",
+      "answers": [
+        {
+          "text": "El tanguillo",
+          "correct": true
+        },
+        {
+          "text": "La seguiriya",
+          "correct": false
+        },
+        {
+          "text": "La soleá",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El tanguillo gaditano es un palo de carácter alegre y a menudo satírico.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_089",
+      "question": "¿Con qué se marca la frente de los fieles el día que empieza la Cuaresma?",
+      "answers": [
+        {
+          "text": "Ceniza",
+          "correct": true
+        },
+        {
+          "text": "Aceite",
+          "correct": false
+        },
+        {
+          "text": "Agua bendita",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ceniza procede de los ramos del año anterior.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_090",
+      "question": "¿Qué dulce asturiano, fino como una crepe, protagoniza el Antroxu junto a las casadielles?",
+      "answers": [
+        {
+          "text": "Los frixuelos",
+          "correct": true
+        },
+        {
+          "text": "Los carbayones",
+          "correct": false
+        },
+        {
+          "text": "Los sobaos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "También se sirven en Gijón durante el Carnaval junto al pote asturiano.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_091",
+      "question": "¿Qué elige Santa Cruz de Tenerife para presidir su Carnaval?",
+      "answers": [
+        {
+          "text": "La Reina del Carnaval",
+          "correct": true
+        },
+        {
+          "text": "El Rey Momo",
+          "correct": false
+        },
+        {
+          "text": "La Diosa del Sol",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Gala de la Reina es uno de los actos más vistos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_092",
+      "question": "¿Cómo se llaman las mujeres de trajes multicolores y turbantes que abren el Carnaval de El Callao, en Venezuela?",
+      "answers": [
+        {
+          "text": "Las Madamas",
+          "correct": true
+        },
+        {
+          "text": "Las Caporalas",
+          "correct": false
+        },
+        {
+          "text": "Las Pollerudas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El Carnaval de El Callao fue inscrito por la UNESCO en 2016 como Patrimonio Inmaterial.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_093",
+      "question": "¿En qué institución madrileña se conserva El entierro de la sardina de Goya?",
+      "answers": [
+        {
+          "text": "En la Real Academia de Bellas Artes de San Fernando",
+          "correct": true
+        },
+        {
+          "text": "En el Museo del Prado",
+          "correct": false
+        },
+        {
+          "text": "En el Museo Reina Sofía",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es una pequeña pintura sobre tabla de hacia 1814 a 1819 que retrata el final del Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_094",
+      "question": "¿Qué se lanzan miles de participantes en Les Comparses de Vilanova i la Geltrú?",
+      "answers": [
+        {
+          "text": "Caramelos",
+          "correct": true
+        },
+        {
+          "text": "Tomates",
+          "correct": false
+        },
+        {
+          "text": "Huevos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cada año se lanzan unas 100 toneladas de caramelos en estas guerras.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_095",
+      "question": "¿Qué nombre lleva la calle de Río de Janeiro cuyo tramo ocupa el Sambódromo?",
+      "answers": [
+        {
+          "text": "Rua Marquês de Sapucaí",
+          "correct": true
+        },
+        {
+          "text": "Avenida Atlântica",
+          "correct": false
+        },
+        {
+          "text": "Rua Ipanema",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre oficial es Passarela Professor Darcy Ribeiro; Oscar Niemeyer lo diseñó y se inauguró en 1984.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_096",
+      "question": "¿En qué estado de Estados Unidos está Nueva Orleans, famosa por su Mardi Gras?",
+      "answers": [
+        {
+          "text": "Luisiana",
+          "correct": true
+        },
+        {
+          "text": "Misisipi",
+          "correct": false
+        },
+        {
+          "text": "Texas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Mardi Gras de Nueva Orleans se vincula a su herencia francesa y su nombre significa «martes graso».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_097",
+      "question": "¿Qué estilo musical define el Carnaval de Río?",
+      "answers": [
+        {
+          "text": "Samba",
+          "correct": true
+        },
+        {
+          "text": "Cumbia",
+          "correct": false
+        },
+        {
+          "text": "Salsa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Las escuelas de samba preparan sus desfiles durante meses.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_098",
+      "question": "¿Qué figura enmascarada es típica del Carnaval de Ponce, en Puerto Rico?",
+      "answers": [
+        {
+          "text": "El vejigante",
+          "correct": true
+        },
+        {
+          "text": "El moko jumbie",
+          "correct": false
+        },
+        {
+          "text": "La marimonda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sus máscaras llevan cuernos y colores brillantes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_099",
+      "question": "¿Qué fruto seco se usa tradicionalmente para rellenar las casadielles asturianas?",
+      "answers": [
+        {
+          "text": "La nuez",
+          "correct": true
+        },
+        {
+          "text": "El piñón",
+          "correct": false
+        },
+        {
+          "text": "El pistacho",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El relleno suele llevar además azúcar y anís.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_100",
+      "question": "¿Qué isla canaria celebra Los Indianos, con polvos de talco?",
+      "answers": [
+        {
+          "text": "La Palma",
+          "correct": true
+        },
+        {
+          "text": "Fuerteventura",
+          "correct": false
+        },
+        {
+          "text": "El Hierro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los participantes se disfrazan de emigrantes que regresan de Cuba.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_101",
+      "question": "¿Cómo se llama el desfile de comparsas de candombe en Montevideo?",
+      "answers": [
+        {
+          "text": "Las Llamadas",
+          "correct": true
+        },
+        {
+          "text": "La Retirada",
+          "correct": false
+        },
+        {
+          "text": "Las Parodistas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los tambores del candombe recorren el barrio Sur y Palermo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_102",
+      "question": "¿Qué compositor romántico alemán escribió una obra para piano titulada «Carnaval», Op. 9, con personajes de la comedia del arte?",
+      "answers": [
+        {
+          "text": "Robert Schumann",
+          "correct": true
+        },
+        {
+          "text": "Frédéric Chopin",
+          "correct": false
+        },
+        {
+          "text": "Johannes Brahms",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se basa en el motivo musical A-S-C-H y retrata a Arlequín, Pierrot y Colombina.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_103",
+      "question": "¿Cómo se llama el gran desfile del martes de Carnaval en Santa Cruz de Tenerife?",
+      "answers": [
+        {
+          "text": "Coso Apoteosis",
+          "correct": true
+        },
+        {
+          "text": "Cabalgata del Pregón",
+          "correct": false
+        },
+        {
+          "text": "Gran Parada de Gala",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se celebra el martes de Carnaval con carrozas y comparsas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_104",
+      "question": "¿Cuántos días dura el núcleo del Carnaval de Barranquilla, del sábado al martes?",
+      "type": "estimate",
+      "answer": 4,
+      "min": 0,
+      "max": 30,
+      "unit": "días",
+      "difficulty": "easy",
+      "fun_fact": "Los cuatro días grandes van desde la Batalla de Flores hasta el entierro de Joselito.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_105",
+      "question": "¿Qué embutido se come en Cataluña el Dijous Gras, al comenzar el Carnaval?",
+      "answers": [
+        {
+          "text": "La butifarra d'ou",
+          "correct": true
+        },
+        {
+          "text": "La sobrasada",
+          "correct": false
+        },
+        {
+          "text": "El fuet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un refrán dice que por Dijous Gras comerás butifarra.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_106",
+      "question": "¿Qué desfile tradicional se celebra en Barranquilla el sábado de Carnaval?",
+      "answers": [
+        {
+          "text": "La Batalla de Flores",
+          "correct": true
+        },
+        {
+          "text": "La Gran Parada",
+          "correct": false
+        },
+        {
+          "text": "El Festival de Orquestas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Batalla de Flores se celebra desde 1903.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_107",
+      "question": "¿Qué cubre un antifaz?",
+      "answers": [
+        {
+          "text": "Los ojos",
+          "correct": true
+        },
+        {
+          "text": "La boca",
+          "correct": false
+        },
+        {
+          "text": "La frente",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Es la máscara más sencilla: cubre solo la zona de los ojos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_108",
+      "question": "¿Qué se oculta dentro de un king cake de Nueva Orleans?",
+      "answers": [
+        {
+          "text": "Una pequeña figura de bebé",
+          "correct": true
+        },
+        {
+          "text": "Una moneda de oro",
+          "correct": false
+        },
+        {
+          "text": "Una avellana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Quien la encuentra debe comprar el siguiente pastel u organizar la próxima fiesta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_109",
+      "question": "¿Cómo se llama el disfraz colectivo de una agrupación gaditana?",
+      "answers": [
+        {
+          "text": "El tipo",
+          "correct": true
+        },
+        {
+          "text": "La careta",
+          "correct": false
+        },
+        {
+          "text": "El antifaz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El tipo es el personaje que encarna cada agrupación en su repertorio, más que un simple disfraz.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_110",
+      "question": "¿Qué música caribeña da voz al Carnaval de El Callao, en Venezuela?",
+      "answers": [
+        {
+          "text": "El calipso",
+          "correct": true
+        },
+        {
+          "text": "El joropo",
+          "correct": false
+        },
+        {
+          "text": "La bachata",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Llegó con trabajadores antillanos a las minas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_111",
+      "question": "¿Cómo se llaman las agrupaciones gaditanas que cantan fuera del concurso, por la calle?",
+      "answers": [
+        {
+          "text": "Ilegales",
+          "correct": true
+        },
+        {
+          "text": "Piratas",
+          "correct": false
+        },
+        {
+          "text": "Callejeras oficiales",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son las agrupaciones que deciden no entrar en el COAC; popularmente también se las llama callejeras.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_112",
+      "question": "¿Qué película de 1959 recrea el mito de Orfeo durante el Carnaval de Río?",
+      "answers": [
+        {
+          "text": "Orfeo negro",
+          "correct": true
+        },
+        {
+          "text": "Casablanca",
+          "correct": false
+        },
+        {
+          "text": "Río",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La banda sonora de bossa nova la hizo famosa.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_113",
+      "question": "¿Qué teatro al aire libre de Montevideo acoge el concurso oficial del Carnaval uruguayo?",
+      "answers": [
+        {
+          "text": "El Teatro de Verano",
+          "correct": true
+        },
+        {
+          "text": "El Teatro Solís",
+          "correct": false
+        },
+        {
+          "text": "El Teatro Colón",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El concurso reúne a murgas, parodistas y comparsas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_114",
+      "question": "¿Cómo se llama el tambor grave que marca el pulso en la batería de una escuela de samba?",
+      "answers": [
+        {
+          "text": "Surdo",
+          "correct": true
+        },
+        {
+          "text": "Tamborim",
+          "correct": false
+        },
+        {
+          "text": "Cuíca",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En las baterías de Río hay surdos de primera, segunda y tercera.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_115",
+      "question": "¿Qué personaje de la comedia del arte viste un traje de rombos de colores?",
+      "answers": [
+        {
+          "text": "Arlequín",
+          "correct": true
+        },
+        {
+          "text": "Pierrot",
+          "correct": false
+        },
+        {
+          "text": "Pantalone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Arlequín es astuto y travieso, y suele llevar un antifaz negro.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_116",
+      "question": "¿Qué compositora brasileña escribió «Ó abre alas», a menudo considerada la primera marcha de Carnaval de Brasil?",
+      "answers": [
+        {
+          "text": "Chiquinha Gonzaga",
+          "correct": true
+        },
+        {
+          "text": "Carmen Miranda",
+          "correct": false
+        },
+        {
+          "text": "Clara Nunes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Compuesta en 1899, Chiquinha Gonzaga fue además la primera mujer en dirigir una orquesta en Brasil.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_117",
+      "question": "¿Qué lanzan al público los participantes de los desfiles de Nueva Orleans?",
+      "answers": [
+        {
+          "text": "Collares de cuentas",
+          "correct": true
+        },
+        {
+          "text": "Naranjas",
+          "correct": false
+        },
+        {
+          "text": "Paraguas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los collares son de colores morado, verde y dorado.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_118",
+      "question": "¿Cómo se llama en Alemania el lunes más importante del Carnaval, con grandes desfiles?",
+      "answers": [
+        {
+          "text": "Rosenmontag",
+          "correct": true
+        },
+        {
+          "text": "Aschermittwoch",
+          "correct": false
+        },
+        {
+          "text": "Weiberfastnacht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su nombre significa «lunes de las rosas» y es el día cumbre del Carnaval de Colonia, con decenas de desfiles por las calles.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_119",
+      "question": "¿Qué baile con una pequeña sombrilla de colores es típico de Recife y Olinda?",
+      "answers": [
+        {
+          "text": "El frevo",
+          "correct": true
+        },
+        {
+          "text": "El forró",
+          "correct": false
+        },
+        {
+          "text": "El maxixe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El frevo nació en las calles de Recife a finales del siglo XIX.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_120",
+      "question": "¿Qué ciudad española celebra un Entierro de la Sardina muy popular con un desfile fastuoso?",
+      "answers": [
+        {
+          "text": "Murcia",
+          "correct": true
+        },
+        {
+          "text": "Burgos",
+          "correct": false
+        },
+        {
+          "text": "Pamplona",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Es una de las fiestas más grandes de la primavera murciana.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_121",
+      "question": "¿De qué color visten principalmente los participantes de Los Indianos?",
+      "answers": [
+        {
+          "text": "Blanco",
+          "correct": true
+        },
+        {
+          "text": "Negro",
+          "correct": false
+        },
+        {
+          "text": "Rojo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Muchos llevan guayabera, traje de lino, sombrero panameño y maletas de cuero de época.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_122",
+      "question": "¿Qué pintor flamenco pintó 'El combate entre Carnaval y Cuaresma'?",
+      "answers": [
+        {
+          "text": "Pieter Brueghel el Viejo",
+          "correct": true
+        },
+        {
+          "text": "Rembrandt",
+          "correct": false
+        },
+        {
+          "text": "Rubens",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El cuadro enfrenta a un gordo con un barril y a una flaca con pescado.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_123",
+      "question": "¿Qué modalidad gaditana tiene un concurso propio aparte del COAC durante la semana de Carnaval?",
+      "answers": [
+        {
+          "text": "El romancero",
+          "correct": true
+        },
+        {
+          "text": "El coro",
+          "correct": false
+        },
+        {
+          "text": "La chirigota",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Es una modalidad aparte de las cuatro que compiten en el concurso oficial.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_124",
+      "question": "¿Cómo se llama la fiesta peruana en la que se baila alrededor de un árbol con regalos?",
+      "answers": [
+        {
+          "text": "La yunza",
+          "correct": true
+        },
+        {
+          "text": "El inti raymi",
+          "correct": false
+        },
+        {
+          "text": "La diablada",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El árbol se derriba a hachazos y quien lo tumba patrocina la yunza del año siguiente.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_125",
+      "question": "¿Cómo se llaman los escenarios populares del Carnaval montevideano?",
+      "answers": [
+        {
+          "text": "Tablados",
+          "correct": true
+        },
+        {
+          "text": "Corsódromos",
+          "correct": false
+        },
+        {
+          "text": "Plazas de toros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los tablados se montan en muchos sitios de la ciudad y del área metropolitana.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_126",
+      "question": "¿En qué mes se celebra el Carnaval de Santiago de Cuba, a diferencia de casi todos los demás?",
+      "answers": [
+        {
+          "text": "En julio",
+          "correct": true
+        },
+        {
+          "text": "En febrero",
+          "correct": false
+        },
+        {
+          "text": "En diciembre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los santiagueros lo celebran en pleno verano y a ritmo de conga.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_127",
+      "question": "¿Qué dos colores identifican a la escuela de samba Estação Primeira de Mangueira?",
+      "answers": [
+        {
+          "text": "Verde y rosa",
+          "correct": true
+        },
+        {
+          "text": "Azul y blanco",
+          "correct": false
+        },
+        {
+          "text": "Rojo y negro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según el hijo de Cartola, su padre quería verde y granate, pero el granate no se encontraba en las tiendas de tela y se eligió el rosa.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_128",
+      "question": "¿Qué animal es protagonista del Carnaval de Ciudad Rodrigo?",
+      "answers": [
+        {
+          "text": "El toro",
+          "correct": true
+        },
+        {
+          "text": "El caballo",
+          "correct": false
+        },
+        {
+          "text": "El burro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hay encierros y capeas en plena Plaza Mayor.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_129",
+      "question": "¿Con qué ciudad brasileña está hermanada Santa Cruz de Tenerife?",
+      "answers": [
+        {
+          "text": "Río de Janeiro",
+          "correct": true
+        },
+        {
+          "text": "São Paulo",
+          "correct": false
+        },
+        {
+          "text": "Salvador de Bahía",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su Carnaval fue el primero de Canarias declarado de Interés Turístico Internacional.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_130",
+      "question": "¿En qué año proclamó la UNESCO el Carnaval de Barranquilla Obra Maestra del Patrimonio Oral e Intangible de la Humanidad?",
+      "type": "estimate",
+      "answer": 2003,
+      "min": 1980,
+      "max": 2030,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "Más tarde se inscribió también en la lista representativa del patrimonio inmaterial.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_131",
+      "question": "¿Qué isla caribeña celebra un carnaval famoso con la steelpan y la soca?",
+      "answers": [
+        {
+          "text": "Trinidad",
+          "correct": true
+        },
+        {
+          "text": "Cuba",
+          "correct": false
+        },
+        {
+          "text": "Jamaica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La steelpan nació allí a partir de bidones de petróleo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_132",
+      "question": "¿Qué nombre recibe el género teatral y musical típico del Carnaval de Montevideo?",
+      "answers": [
+        {
+          "text": "La murga",
+          "correct": true
+        },
+        {
+          "text": "La zarzuela",
+          "correct": false
+        },
+        {
+          "text": "El tango",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las murgas uruguayas hacen crítica política y social sobre los hechos del año.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_133",
+      "question": "¿Qué ciudad boliviana celebra un Carnaval famoso con la Diablada?",
+      "answers": [
+        {
+          "text": "Oruro",
+          "correct": true
+        },
+        {
+          "text": "La Paz",
+          "correct": false
+        },
+        {
+          "text": "Sucre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Diablada rinde homenaje a la Virgen del Socavón.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_134",
+      "question": "¿Qué se entierra simbólicamente para despedir el Carnaval en muchos lugares de España?",
+      "answers": [
+        {
+          "text": "Una sardina",
+          "correct": true
+        },
+        {
+          "text": "Un sombrero",
+          "correct": false
+        },
+        {
+          "text": "Una máscara",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Entierro de la Sardina marca el Miércoles de Ceniza.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_135",
+      "question": "¿Qué ritual abre el Carnaval de Veracruz, en México?",
+      "answers": [
+        {
+          "text": "La Quema del Mal Humor",
+          "correct": true
+        },
+        {
+          "text": "El Entierro de Juan Carnaval",
+          "correct": false
+        },
+        {
+          "text": "El Grito de Carnaval",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se quema un muñeco que representa el mal humor para dar paso a la fiesta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_136",
+      "question": "¿Qué fruta lanzan al público los gilles de Binche durante el desfile?",
+      "answers": [
+        {
+          "text": "Naranjas",
+          "correct": true
+        },
+        {
+          "text": "Manzanas",
+          "correct": false
+        },
+        {
+          "text": "Tomates",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Las naranjas se consideran un regalo y devolverlas trae mala suerte; el Carnaval de Binche es Patrimonio de la Humanidad de la UNESCO.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_137",
+      "question": "¿En qué país se celebra el famoso Carnaval de Niza, en la Costa Azul?",
+      "answers": [
+        {
+          "text": "Francia",
+          "correct": true
+        },
+        {
+          "text": "Italia",
+          "correct": false
+        },
+        {
+          "text": "Mónaco",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Entre sus actos hay desfiles de carrozas monumentales y las Batallas de Flores, en las que se lanzan flores frescas al público.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_138",
+      "question": "¿Qué bloco afro de Salvador de Bahía, con sede en el Pelourinho, es célebre por sus percusiones?",
+      "answers": [
+        {
+          "text": "Olodum",
+          "correct": true
+        },
+        {
+          "text": "Portela",
+          "correct": false
+        },
+        {
+          "text": "Beija-Flor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nació en 1979 en el barrio Maciel-Pelourinho y desarrolló el samba-reggae.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_139",
+      "question": "¿Qué personaje del Carnaval de La Vega, en la República Dominicana, lleva máscara con cuernos?",
+      "answers": [
+        {
+          "text": "El diablo cojuelo",
+          "correct": true
+        },
+        {
+          "text": "La marimonda",
+          "correct": false
+        },
+        {
+          "text": "El moko jumbie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es una figura de máscara con colores vivos y cuernos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_140",
+      "question": "¿Qué música tradicional colombiana acompaña a muchas comparsas del Carnaval de Barranquilla?",
+      "answers": [
+        {
+          "text": "La cumbia",
+          "correct": true
+        },
+        {
+          "text": "El joropo",
+          "correct": false
+        },
+        {
+          "text": "El bolero",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La cumbia nació de la mezcla entre tradiciones indígenas, africanas y europeas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_141",
+      "question": "¿Qué nombre recibe el Carnaval en Asturias?",
+      "answers": [
+        {
+          "text": "Antroxu",
+          "correct": true
+        },
+        {
+          "text": "Entroido",
+          "correct": false
+        },
+        {
+          "text": "Carnestoltes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se celebra con desfiles de disfraces y dulces típicos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_142",
+      "question": "¿Qué nombre reciben los grupos satíricos de letras humorísticas típicos del Carnaval de Santa Cruz de Tenerife?",
+      "answers": [
+        {
+          "text": "Las murgas",
+          "correct": true
+        },
+        {
+          "text": "Las charangas",
+          "correct": false
+        },
+        {
+          "text": "Las tunas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Afilarmónica NiFú-NiFá es considerada la madre de las del archipiélago.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_143",
+      "question": "¿Cómo se llama el domingo que sigue al Miércoles de Ceniza en algunos lugares de España?",
+      "answers": [
+        {
+          "text": "Domingo de Piñata",
+          "correct": true
+        },
+        {
+          "text": "Domingo de Pascua",
+          "correct": false
+        },
+        {
+          "text": "Domingo de Ramos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es el primer domingo de Cuaresma y despide el Carnaval con desfiles y la quema de la piñata.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_144",
+      "question": "¿Cómo llamó el régimen franquista a los Carnavales de Cádiz para esquivar la prohibición?",
+      "answers": [
+        {
+          "text": "Fiestas Típicas Gaditanas",
+          "correct": true
+        },
+        {
+          "text": "Fiestas del Mar",
+          "correct": false
+        },
+        {
+          "text": "Feria de la Primavera",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Las letras pasaban por la censura y en 1977 la fiesta recuperó su nombre y su fecha de febrero.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_145",
+      "question": "¿Qué plato gallego se come tradicionalmente en Entroido?",
+      "answers": [
+        {
+          "text": "Lacón con grelos",
+          "correct": true
+        },
+        {
+          "text": "Pulpo a la gallega",
+          "correct": false
+        },
+        {
+          "text": "Empanada de zamburiñas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los grelos son las hojas del nabo, típicas de invierno.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_146",
+      "question": "¿Qué nombre usó el Carnaval de Santa Cruz de Tenerife para esquivar la prohibición durante las dictaduras?",
+      "answers": [
+        {
+          "text": "Fiestas de Invierno",
+          "correct": true
+        },
+        {
+          "text": "Fiestas del Atlántico",
+          "correct": false
+        },
+        {
+          "text": "Fiestas de Primavera",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El nombre de Carnaval no volvió oficialmente hasta 1976.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_147",
+      "question": "¿Cómo se llaman los vehículos motorizados que recrean chiringuitos, aviones o submarinos en el Carnaval de Badajoz?",
+      "answers": [
+        {
+          "text": "Artefactos",
+          "correct": true
+        },
+        {
+          "text": "Carrozas romanas",
+          "correct": false
+        },
+        {
+          "text": "Cabezudos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Desfilan el domingo y en el sábado dedicado a ellos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_148",
+      "question": "¿Cómo se llama el jueves anterior al fin de semana de Carnaval en muchos lugares de España?",
+      "answers": [
+        {
+          "text": "Jueves Lardero",
+          "correct": true
+        },
+        {
+          "text": "Jueves Santo",
+          "correct": false
+        },
+        {
+          "text": "Jueves de Corpus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lardero viene de lardo, la grasa o el tocino de cerdo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_149",
+      "question": "¿Qué ciudad celebra el Carnaval más famoso de las islas Canarias, junto a Las Palmas?",
+      "answers": [
+        {
+          "text": "Santa Cruz de Tenerife",
+          "correct": true
+        },
+        {
+          "text": "Puerto del Rosario",
+          "correct": false
+        },
+        {
+          "text": "Arrecife",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su Carnaval llena las calles de música y comparsas.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_150",
+      "question": "¿Qué barrio de Londres celebra un carnaval caribeño cada agosto?",
+      "answers": [
+        {
+          "text": "Notting Hill",
+          "correct": true
+        },
+        {
+          "text": "Camden",
+          "correct": false
+        },
+        {
+          "text": "Brixton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sus raíces están en las celebraciones caribeñas de Londres de finales de los años cincuenta.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_151",
+      "question": "¿Qué personaje de la comedia del arte, de traje blanco holgado y rostro empolvado, es melancólico y soñador?",
+      "answers": [
+        {
+          "text": "Pierrot",
+          "correct": true
+        },
+        {
+          "text": "Pantalone",
+          "correct": false
+        },
+        {
+          "text": "Brighella",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Deriva del personaje italiano Pedrolino y fue retratado por Watteau.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_152",
+      "question": "¿Qué nombre recibe el Carnaval en Galicia?",
+      "answers": [
+        {
+          "text": "Entroido",
+          "correct": true
+        },
+        {
+          "text": "Antroxu",
+          "correct": false
+        },
+        {
+          "text": "Carnestoltes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La palabra procede del latín introitus, que significa entrada.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_153",
+      "question": "¿Cuántos días dura tradicionalmente la Cuaresma, sin contar los domingos?",
+      "answers": [
+        {
+          "text": "Cuarenta",
+          "correct": true
+        },
+        {
+          "text": "Treinta",
+          "correct": false
+        },
+        {
+          "text": "Cincuenta",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Recuerda los cuarenta días de ayuno de Jesús en el desierto.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_154",
+      "question": "¿Qué pueblo de Ourense es famoso por sus cigarrones?",
+      "answers": [
+        {
+          "text": "Verín",
+          "correct": true
+        },
+        {
+          "text": "Celanova",
+          "correct": false
+        },
+        {
+          "text": "Xinzo de Limia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El cigarrón recorre las calles con máscara de madera, chocas y una zamarra, una especie de látigo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_155",
+      "question": "¿Qué fruto pintado a mano es el regalo más codiciado del krewe Zulu en el Mardi Gras de Nueva Orleans?",
+      "answers": [
+        {
+          "text": "Coco",
+          "correct": true
+        },
+        {
+          "text": "Piña",
+          "correct": false
+        },
+        {
+          "text": "Mango",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El club adoptó los cocos porque eran baratos y originales frente a los collares de cuentas de otros krewes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_156",
+      "question": "¿Qué dulce gallego de masa fina se prepara en Entroido?",
+      "answers": [
+        {
+          "text": "Las filloas",
+          "correct": true
+        },
+        {
+          "text": "Las torrijas",
+          "correct": false
+        },
+        {
+          "text": "Los polvorones",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se hacen con harina, huevos y leche, a veces con sangre de cerdo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_157",
+      "question": "¿Qué pintor español retrató el Entierro de la Sardina?",
+      "answers": [
+        {
+          "text": "Francisco de Goya",
+          "correct": true
+        },
+        {
+          "text": "Diego Velázquez",
+          "correct": false
+        },
+        {
+          "text": "Joaquín Sorolla",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El cuadro de Goya muestra una escena de máscaras en Madrid.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_158",
+      "question": "¿Qué pequeño instrumento de viento acompaña a la caja, el bombo y la guitarra en las agrupaciones gaditanas?",
+      "answers": [
+        {
+          "text": "El pito de caña",
+          "correct": true
+        },
+        {
+          "text": "La gaita",
+          "correct": false
+        },
+        {
+          "text": "La dulzaina",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Es uno de los instrumentos típicos del Carnaval de Cádiz.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_159",
+      "question": "¿Qué instrumentos acompañan a la murga uruguaya?",
+      "answers": [
+        {
+          "text": "Bombo, platillos y redoblante",
+          "correct": true
+        },
+        {
+          "text": "Guitarra y acordeón",
+          "correct": false
+        },
+        {
+          "text": "Violín y piano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El bombo, los platillos y el redoblante marcan el ritmo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_es_160",
+      "question": "¿Cómo se llama el festival de baños de pintura al amanecer en Trinidad al empezar el Carnaval?",
+      "answers": [
+        {
+          "text": "J'ouvert",
+          "correct": true
+        },
+        {
+          "text": "Soca Monarch",
+          "correct": false
+        },
+        {
+          "text": "Dimanche Gras",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "J'ouvert viene del francés, jour ouvert.",
+      "category": "Carnaval"
+    }
+  ]
+}
