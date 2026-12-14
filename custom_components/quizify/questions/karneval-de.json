@@ -1,0 +1,3182 @@
+{
+  "name": "Karneval",
+  "language": "de",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "fireworks",
+  "season": {
+    "start": "01-29",
+    "end": "03-10",
+    "label": "🎭 Karneval & Fasching"
+  },
+  "questions": [
+    {
+      "id": "karneval_de_001",
+      "question": "Was ist eine 'Sambaschule' in Rio?",
+      "answers": [
+        {
+          "text": "Ein Verein, der einen Umzugsbeitrag mit Musik und Tanz aufführt",
+          "correct": true
+        },
+        {
+          "text": "Eine Tanzschule für Touristen",
+          "correct": false
+        },
+        {
+          "text": "Eine Musikhochschule",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie wetteifern in Wertungen, einmal im Jahr.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_002",
+      "question": "Welche Figur gilt als typisch für die alemannische Fasnet?",
+      "answers": [
+        {
+          "text": "Die Hexe",
+          "correct": true
+        },
+        {
+          "text": "Der Cowboy",
+          "correct": false
+        },
+        {
+          "text": "Der Pirat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hexenmasken aus Holz sind in vielen Narrenzünften verbreitet.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_003",
+      "question": "Welche Basler Figur karikiert einen elsässischen Bauern?",
+      "answers": [
+        {
+          "text": "Der Waggis",
+          "correct": true
+        },
+        {
+          "text": "Der Ueli",
+          "correct": false
+        },
+        {
+          "text": "Der Dorfschulze",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Waggis trägt eine große Nase und eine blaue Bluse.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_004",
+      "question": "Wie nennt man in Bayern und Österreich oft den Faschingsumzug?",
+      "answers": [
+        {
+          "text": "Gaudiwurm",
+          "correct": true
+        },
+        {
+          "text": "Narrenschlange",
+          "correct": false
+        },
+        {
+          "text": "Schunkelzug",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Gaudiwurm zieht an den Faschingstagen durch Städte und Dörfer.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_005",
+      "question": "Wie heißt die große Fastnachtssitzung des SWR?",
+      "answers": [
+        {
+          "text": "Mainz bleibt Mainz, wie es singt und lacht",
+          "correct": true
+        },
+        {
+          "text": "Mainz macht Spaß",
+          "correct": false
+        },
+        {
+          "text": "Mainzer Narren unter sich",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Fernsehsitzung läuft seit den 1950er-Jahren.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_006",
+      "question": "Was ist ein 'Bützje' im Kölsch?",
+      "answers": [
+        {
+          "text": "Ein Küsschen",
+          "correct": true
+        },
+        {
+          "text": "Ein Bonbon",
+          "correct": false
+        },
+        {
+          "text": "Ein Bierdeckel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ein Bützje wird zum Karneval gern an Fremde verteilt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_007",
+      "question": "Wie heißt der Berliner in Berlin selbst?",
+      "answers": [
+        {
+          "text": "Pfannkuchen",
+          "correct": true
+        },
+        {
+          "text": "Krapfen",
+          "correct": false
+        },
+        {
+          "text": "Kreppel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Berliner nennt man das Gebäck dort nicht, es heißt Pfannkuchen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_008",
+      "question": "Wie nennt man den Dienstag vor Aschermittwoch in Bayern?",
+      "answers": [
+        {
+          "text": "Faschingsdienstag",
+          "correct": true
+        },
+        {
+          "text": "Fettmittwoch",
+          "correct": false
+        },
+        {
+          "text": "Narrensonntag",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Am Faschingsdienstag endet der Fasching mit Kehraus und Umzügen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_009",
+      "question": "Welcher Fluss fließt durch die Karnevalshochburgen Köln, Düsseldorf und Mainz?",
+      "answers": [
+        {
+          "text": "Der Rhein",
+          "correct": true
+        },
+        {
+          "text": "Die Elbe",
+          "correct": false
+        },
+        {
+          "text": "Die Donau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alle drei Städte liegen am Rhein.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_010",
+      "question": "Wie heißt der Faschingsdienstag im Rheinland auch?",
+      "answers": [
+        {
+          "text": "Veilchendienstag",
+          "correct": true
+        },
+        {
+          "text": "Rosendienstag",
+          "correct": false
+        },
+        {
+          "text": "Lilienmittwoch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im Rheinland ziehen an diesem Tag oft noch einmal Kneipenumzüge los.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_011",
+      "question": "Wo findet das Schemenlaufen von Imst statt?",
+      "answers": [
+        {
+          "text": "In Tirol",
+          "correct": true
+        },
+        {
+          "text": "In Salzburg",
+          "correct": false
+        },
+        {
+          "text": "In Vorarlberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Imster Schemenlaufen gehört zum immateriellen Kulturerbe Österreichs.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_012",
+      "question": "Was war der Zweck vieler alter Fastnachtsmasken?",
+      "answers": [
+        {
+          "text": "Winterdämonen vertreiben",
+          "correct": true
+        },
+        {
+          "text": "Vor Kälte schützen",
+          "correct": false
+        },
+        {
+          "text": "Prinzen verstecken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dahinter stehen alte Vorstellungen vom Winteraustreiben.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_013",
+      "question": "Welche Kölner Band singt 'Superjeilezick'?",
+      "answers": [
+        {
+          "text": "Brings",
+          "correct": true
+        },
+        {
+          "text": "Höhner",
+          "correct": false
+        },
+        {
+          "text": "Bläck Fööss",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der kölsche Titel steht für eine tolle Zeit.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_014",
+      "question": "Wer komponierte 'Der Karneval der Tiere'?",
+      "answers": [
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Maurice Ravel",
+          "correct": false
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das berühmteste Stück daraus ist Der Schwan.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_015",
+      "question": "Wie heißt die Tänzerin im Gardekostüm, die Beinwurf und Spagat zeigt?",
+      "answers": [
+        {
+          "text": "Tanzmariechen",
+          "correct": true
+        },
+        {
+          "text": "Narrenmädchen",
+          "correct": false
+        },
+        {
+          "text": "Pierrette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Funkenmariechen in Köln ist der berühmteste Typ dieser Tänzerin.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_016",
+      "question": "Wovon hängt das Datum des Aschermittwochs ab?",
+      "answers": [
+        {
+          "text": "Vom Ostertermin",
+          "correct": true
+        },
+        {
+          "text": "Vom 11.11.",
+          "correct": false
+        },
+        {
+          "text": "Vom Frühlingsanfang allein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Aschermittwoch liegt 46 Tage vor Ostersonntag.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_017",
+      "question": "Was gibt es in München statt des Kölner Dreigestirns?",
+      "answers": [
+        {
+          "text": "Ein Prinzenpaar",
+          "correct": true
+        },
+        {
+          "text": "Einen Karnevalskönig",
+          "correct": false
+        },
+        {
+          "text": "Ein Vierergestirn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Münchner Prinzenpaar regiert die Faschingssaison.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_018",
+      "question": "Wo findet am Faschingsdienstag der berühmte Tanz der Marktfrauen statt?",
+      "answers": [
+        {
+          "text": "Auf dem Viktualienmarkt",
+          "correct": true
+        },
+        {
+          "text": "Auf dem Odeonsplatz",
+          "correct": false
+        },
+        {
+          "text": "Auf dem Marienplatz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Tanz der Marktweiber ist ein Münchner Faschingsklassiker.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_019",
+      "question": "Welche Kölner Band singt 'Drink doch eine met'?",
+      "answers": [
+        {
+          "text": "Bläck Fööss",
+          "correct": true
+        },
+        {
+          "text": "Brings",
+          "correct": false
+        },
+        {
+          "text": "Paveier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Titel ist ein kölscher Aufruf, mit anzustoßen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_020",
+      "question": "Wer schrieb 1494 'Das Narrenschiff'?",
+      "answers": [
+        {
+          "text": "Sebastian Brant",
+          "correct": true
+        },
+        {
+          "text": "Till Eulenspiegel",
+          "correct": false
+        },
+        {
+          "text": "Martin Luther",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Buch war ein Bestseller der Frühen Neuzeit.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_021",
+      "question": "Welches kurze Orchestersignal folgt in der Büttenrede auf die Pointe?",
+      "answers": [
+        {
+          "text": "Der Tusch",
+          "correct": true
+        },
+        {
+          "text": "Die Ouvertüre",
+          "correct": false
+        },
+        {
+          "text": "Das Intermezzo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Tusch kommt vom Schlagzeug und von den Blechbläsern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_022",
+      "question": "Was wird an Weiberfastnacht beim Rathaussturm überreicht?",
+      "answers": [
+        {
+          "text": "Der Stadtschlüssel",
+          "correct": true
+        },
+        {
+          "text": "Die Stadtkasse",
+          "correct": false
+        },
+        {
+          "text": "Das Wappen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Närrinnen übernehmen symbolisch die Macht im Rathaus.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_023",
+      "question": "Welche Straße in Köln gilt als Hotspot für Studentenfeiern?",
+      "answers": [
+        {
+          "text": "Zülpicher Straße",
+          "correct": true
+        },
+        {
+          "text": "Hohe Straße",
+          "correct": false
+        },
+        {
+          "text": "Schildergasse",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "An Weiberfastnacht ist dort viel los.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_024",
+      "question": "Wie heißt der Donnerstag vor Rosenmontag?",
+      "answers": [
+        {
+          "text": "Weiberfastnacht",
+          "correct": true
+        },
+        {
+          "text": "Gründonnerstag",
+          "correct": false
+        },
+        {
+          "text": "Kehraus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Im Rheinland heißt er auch Wieverfastelovend, in Süddeutschland Schmotziger Donnerstag.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_025",
+      "question": "Wie viele Tage dauert die Fastenzeit zwischen Aschermittwoch und Ostern, wenn man die Sonntage nicht mitzählt?",
+      "type": "estimate",
+      "answer": 40,
+      "min": 0,
+      "max": 100,
+      "unit": "Tage",
+      "difficulty": "easy",
+      "fun_fact": "Vierzig Tage, denn 46 Kalendertage zwischen Aschermittwoch und Ostersonntag enthalten sechs Sonntage.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_026",
+      "question": "Wofür steht 'Weck, Worscht und Woi' in Mainz?",
+      "answers": [
+        {
+          "text": "Brötchen, Wurst und Wein",
+          "correct": true
+        },
+        {
+          "text": "Wecker, Wurst und Wasser",
+          "correct": false
+        },
+        {
+          "text": "Weck, Wurst und Wiegen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Dreiklang beschreibt in Mainz typische Fastnachtsstärkung.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_027",
+      "question": "Welches Instrument stammt aus Trinidad und prägt dort den Karneval?",
+      "answers": [
+        {
+          "text": "Die Steelpan",
+          "correct": true
+        },
+        {
+          "text": "Die Panflöte",
+          "correct": false
+        },
+        {
+          "text": "Die Marimba",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Steelpan entstand aus gebrauchten Ölfässern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_028",
+      "question": "In welchem Land schlagen Kinder zu Fastelavn auf ein Fass?",
+      "answers": [
+        {
+          "text": "In Dänemark",
+          "correct": true
+        },
+        {
+          "text": "In Norwegen",
+          "correct": false
+        },
+        {
+          "text": "In Irland",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Früher war in dem Fass angeblich eine Katze, heute sind Süßigkeiten drin.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_029",
+      "question": "Welche Frucht fliegt beim Karneval von Ivrea?",
+      "answers": [
+        {
+          "text": "Orangen",
+          "correct": true
+        },
+        {
+          "text": "Tomaten",
+          "correct": false
+        },
+        {
+          "text": "Äpfel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Schlacht der Orangen erinnert an einen Aufstand gegen einen Tyrannen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_030",
+      "question": "Woher stammt das Wort 'Karneval' vermutlich?",
+      "answers": [
+        {
+          "text": "Aus dem Italienischen, etwa 'Fleisch, lebe wohl'",
+          "correct": true
+        },
+        {
+          "text": "Aus dem Altgriechischen für 'Maske'",
+          "correct": false
+        },
+        {
+          "text": "Aus dem Arabischen für 'Fest'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Herleitung aus carne vale beziehungsweise carnem levare ist verbreitet, aber unter Sprachforschern nicht unumstritten.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_031",
+      "question": "Woran erinnert die vierzigtägige Fastenzeit?",
+      "answers": [
+        {
+          "text": "An Jesu Fasten in der Wüste",
+          "correct": true
+        },
+        {
+          "text": "An die Sintflut",
+          "correct": false
+        },
+        {
+          "text": "An den Auszug aus Ägypten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie reicht vom Aschermittwoch bis Ostern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_032",
+      "question": "Wann beginnt die Karnevalssession traditionell?",
+      "answers": [
+        {
+          "text": "Am 11.11. um 11:11 Uhr",
+          "correct": true
+        },
+        {
+          "text": "Am 1.1. um 0:00 Uhr",
+          "correct": false
+        },
+        {
+          "text": "Am 6.1. um 12:00 Uhr",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Elf gilt als Narrenzahl, und der 11.11. um 11:11 Uhr ist der Auftakt in Köln, Düsseldorf und Mainz.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_033",
+      "question": "Welche Theatertradition liefert die Figur des Harlekins?",
+      "answers": [
+        {
+          "text": "Die Commedia dell'arte",
+          "correct": true
+        },
+        {
+          "text": "Das Kabuki",
+          "correct": false
+        },
+        {
+          "text": "Das Kasperltheater",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Harlekin stammt aus Bergamo.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_034",
+      "question": "Welche Hauptfiguren spielen im Kölner Hänneschen-Theater mit?",
+      "answers": [
+        {
+          "text": "Tünnes und Schäl",
+          "correct": true
+        },
+        {
+          "text": "Max und Moritz",
+          "correct": false
+        },
+        {
+          "text": "Hänsel und Gretel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Hänneschen-Theater ist ein Puppentheater.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_035",
+      "question": "In welchem Bundesland liegt Mainz?",
+      "answers": [
+        {
+          "text": "Rheinland-Pfalz",
+          "correct": true
+        },
+        {
+          "text": "Nordrhein-Westfalen",
+          "correct": false
+        },
+        {
+          "text": "Baden-Württemberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mainz ist die Landeshauptstadt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_036",
+      "question": "Was sind 'Luftschlangen'?",
+      "answers": [
+        {
+          "text": "Papierrollen zum Werfen",
+          "correct": true
+        },
+        {
+          "text": "Seile zum Binden",
+          "correct": false
+        },
+        {
+          "text": "Spielzeugschlangen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sie flattern zum Karneval auf Straßen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_037",
+      "question": "Was bedeutet 'schunkeln'?",
+      "answers": [
+        {
+          "text": "Sich eingehakt hin und her wiegen",
+          "correct": true
+        },
+        {
+          "text": "Im Kreis tanzen",
+          "correct": false
+        },
+        {
+          "text": "Mit Konfetti werfen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Geschunkelt wird auf Sitzungen und in Kneipen zu Mitsingliedern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_038",
+      "question": "Welcher Tag beendet die Karnevalszeit und leitet die Fastenzeit ein?",
+      "answers": [
+        {
+          "text": "Aschermittwoch",
+          "correct": true
+        },
+        {
+          "text": "Rosenmontag",
+          "correct": false
+        },
+        {
+          "text": "Ostermontag",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mit dem Aschermittwoch ist alles vorbei, und die vierzigtägige Fastenzeit vor Ostern beginnt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_039",
+      "question": "Wann beginnt die Basler Fasnacht?",
+      "answers": [
+        {
+          "text": "Am Montag nach Aschermittwoch",
+          "correct": true
+        },
+        {
+          "text": "Am Donnerstag vor Aschermittwoch",
+          "correct": false
+        },
+        {
+          "text": "Schon am 11.11.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Während im Rheinland die Fastenzeit beginnt, startet in Basel erst jetzt die Fasnacht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_040",
+      "question": "Welcher Wiener Ball findet traditionell in der Faschingszeit statt?",
+      "answers": [
+        {
+          "text": "Der Opernball",
+          "correct": true
+        },
+        {
+          "text": "Das Neujahrskonzert",
+          "correct": false
+        },
+        {
+          "text": "Der Mozartball im Advent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Opernball ist der Höhepunkt der Wiener Ballsaison.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_041",
+      "question": "Wie heißt das Paar, das in Rio die Fahne einer Sambaschule präsentiert?",
+      "answers": [
+        {
+          "text": "Mestre-sala und Porta-bandeira",
+          "correct": true
+        },
+        {
+          "text": "Capoeirista und Bateria",
+          "correct": false
+        },
+        {
+          "text": "Rei Momo und Rainha",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Paar wird in der Wertung besonders streng beurteilt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_042",
+      "question": "Welches Getränk ist in Mainz typisch?",
+      "answers": [
+        {
+          "text": "Wein",
+          "correct": true
+        },
+        {
+          "text": "Kölsch",
+          "correct": false
+        },
+        {
+          "text": "Altbier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mainz liegt in Rheinhessen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_043",
+      "question": "Wann findet der Karneval der Kulturen in Berlin statt?",
+      "answers": [
+        {
+          "text": "An Pfingsten",
+          "correct": true
+        },
+        {
+          "text": "Im November",
+          "correct": false
+        },
+        {
+          "text": "An Silvester",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er wird seit 1996 in Kreuzberg gefeiert.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_044",
+      "question": "Welche Füllung hat der klassische Wiener Faschingskrapfen?",
+      "answers": [
+        {
+          "text": "Marillenmarmelade",
+          "correct": true
+        },
+        {
+          "text": "Vanillecreme",
+          "correct": false
+        },
+        {
+          "text": "Schokolade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marillen sind Aprikosen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_045",
+      "question": "Welcher Heilige hat am 11.11. Gedenktag?",
+      "answers": [
+        {
+          "text": "Martin",
+          "correct": true
+        },
+        {
+          "text": "Nikolaus",
+          "correct": false
+        },
+        {
+          "text": "Georg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zum Martinstag gibt es auch Laternenumzüge.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_046",
+      "question": "Was wird in Spanien am Aschermittwoch symbolisch begraben?",
+      "answers": [
+        {
+          "text": "Eine Sardine",
+          "correct": true
+        },
+        {
+          "text": "Ein Esel",
+          "correct": false
+        },
+        {
+          "text": "Ein Fisch aus Holz mit Hut",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Entierro de la sardina beendet den Karneval.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_047",
+      "question": "Was symbolisiert die Schellenkappe?",
+      "answers": [
+        {
+          "text": "Den Narren",
+          "correct": true
+        },
+        {
+          "text": "Den Prinzen",
+          "correct": false
+        },
+        {
+          "text": "Den Bauern",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Schellen sollen die Narren auffällig machen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_048",
+      "question": "Wie heißt die frühmorgendliche Straßenparty mit Farbe und Schlamm zu Beginn des Karnevals in Trinidad?",
+      "answers": [
+        {
+          "text": "J'ouvert",
+          "correct": true
+        },
+        {
+          "text": "Soca-Fest",
+          "correct": false
+        },
+        {
+          "text": "Jump-up",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "J'ouvert kommt vom französischen jour ouvert, Tagesanbruch.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_049",
+      "question": "Wie heißt Konfetti in Basel?",
+      "answers": [
+        {
+          "text": "Räppli",
+          "correct": true
+        },
+        {
+          "text": "Schnitzel",
+          "correct": false
+        },
+        {
+          "text": "Bölle",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Räppli liegen nach der Fasnacht noch wochenlang in den Gassen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_050",
+      "question": "In welchem Jahr zog der erste organisierte Kölner Rosenmontagszug durch die Stadt?",
+      "type": "estimate",
+      "answer": 1823,
+      "min": 1700,
+      "max": 1900,
+      "unit": "Jahr",
+      "difficulty": "medium",
+      "fun_fact": "1823 gründete sich das Festordnende Comité und gab dem Kölner Karneval eine feste Form.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_051",
+      "question": "Welcher Artikel des Kölschen Grundgesetzes lautet 'Et hätt noch emmer jot jejange'?",
+      "answers": [
+        {
+          "text": "Artikel 3",
+          "correct": true
+        },
+        {
+          "text": "Artikel 1",
+          "correct": false
+        },
+        {
+          "text": "Artikel 11",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sinngemäß: Es ist bisher immer gut gegangen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_052",
+      "question": "Welche Zahl gilt als Narrenzahl?",
+      "answers": [
+        {
+          "text": "Elf",
+          "correct": true
+        },
+        {
+          "text": "Sieben",
+          "correct": false
+        },
+        {
+          "text": "Dreizehn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Elf steht außerhalb der Ordnung der Zehn Gebote und der Zwölf Apostel.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_053",
+      "question": "Wie heißt die alternative, freche Kölner Karnevalssitzung?",
+      "answers": [
+        {
+          "text": "Stunksitzung",
+          "correct": true
+        },
+        {
+          "text": "Kappensitzung",
+          "correct": false
+        },
+        {
+          "text": "Närrische Matinee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Stunksitzung nimmt Politik und Karneval selbst aufs Korn.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_054",
+      "question": "Wie nennt man in Köln Stadtteilumzüge?",
+      "answers": [
+        {
+          "text": "Veedelszöch",
+          "correct": true
+        },
+        {
+          "text": "Rheinzüge",
+          "correct": false
+        },
+        {
+          "text": "Dombummel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Veedel bedeutet Viertel.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_055",
+      "question": "Welche Tradition gehört in München zur Fastenzeit?",
+      "answers": [
+        {
+          "text": "Der Starkbieranstich",
+          "correct": true
+        },
+        {
+          "text": "Der Weißbieranstich",
+          "correct": false
+        },
+        {
+          "text": "Das Oktoberfest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Starkbier wurde einst von Mönchen gebraut, um das Fasten zu erleichtern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_056",
+      "question": "Wer baut die berühmten Mottowagen des Düsseldorfer Rosenmontagszugs?",
+      "answers": [
+        {
+          "text": "Jacques Tilly",
+          "correct": true
+        },
+        {
+          "text": "Christo",
+          "correct": false
+        },
+        {
+          "text": "Tomi Ungerer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seine Wagen nehmen oft Politik und Weltgeschehen satirisch aufs Korn.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_057",
+      "question": "Welcher Ruf gehört zum Kölner Karneval?",
+      "answers": [
+        {
+          "text": "Alaaf",
+          "correct": true
+        },
+        {
+          "text": "Helau",
+          "correct": false
+        },
+        {
+          "text": "Narri-Narro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alaaf wird vor allem in Köln, Bonn und Aachen gerufen und bedeutet sinngemäß Köln über alles.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_058",
+      "question": "Wie heißt der Auftakt der Basler Fasnacht um vier Uhr morgens?",
+      "answers": [
+        {
+          "text": "Morgestraich",
+          "correct": true
+        },
+        {
+          "text": "Cortège",
+          "correct": false
+        },
+        {
+          "text": "Schnitzelbank",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dabei gehen alle Lichter aus, nur die großen Laternen leuchten.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_059",
+      "question": "Was passiert an Weiberfastnacht traditionell mit Krawatten?",
+      "answers": [
+        {
+          "text": "Frauen schneiden sie ab",
+          "correct": true
+        },
+        {
+          "text": "Männer tauschen sie untereinander",
+          "correct": false
+        },
+        {
+          "text": "Sie werden versteigert",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Als Ersatz gibt es meist ein Bützje, ein Küsschen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_060",
+      "question": "Was ist eine Mutzenmandel?",
+      "answers": [
+        {
+          "text": "Ein Schmalzgebäck in Mandelform",
+          "correct": true
+        },
+        {
+          "text": "Ein Lebkuchen",
+          "correct": false
+        },
+        {
+          "text": "Eine Praline",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie wird im Rheinland zu Karneval gebacken.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_061",
+      "question": "Wem übergibt der Bürgermeister von Rio den Stadtschlüssel zum Karnevalsauftakt?",
+      "answers": [
+        {
+          "text": "Dem Rei Momo",
+          "correct": true
+        },
+        {
+          "text": "Dem Bischof",
+          "correct": false
+        },
+        {
+          "text": "Dem Präsidenten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der König Momo regiert den Karneval.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_062",
+      "question": "Welche halbe Venezianische Maske ist oft mit Federn und Glitzer verziert?",
+      "answers": [
+        {
+          "text": "Die Colombina",
+          "correct": true
+        },
+        {
+          "text": "Der Pestdoktor",
+          "correct": false
+        },
+        {
+          "text": "Die Moretta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie lässt Mund und Kinn frei.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_063",
+      "question": "Wie heißen die Pappköpfe der Mainzer Fastnacht?",
+      "answers": [
+        {
+          "text": "Schwellköpp",
+          "correct": true
+        },
+        {
+          "text": "Gummiköpp",
+          "correct": false
+        },
+        {
+          "text": "Narrenköpp",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Schwellköpp sind große Pappmaché-Masken.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_064",
+      "question": "Wie heißen die glitzernd behängten Faschingsgestalten im Ausseerland?",
+      "answers": [
+        {
+          "text": "Flinserl",
+          "correct": true
+        },
+        {
+          "text": "Schemen",
+          "correct": false
+        },
+        {
+          "text": "Schiachperchten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Flinserl tragen Kostüme mit Hunderten Flitterplättchen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_065",
+      "question": "Wie nennt man Blasmusikgruppen, die absichtlich schräg und laut spielen?",
+      "answers": [
+        {
+          "text": "Guggenmusik",
+          "correct": true
+        },
+        {
+          "text": "Fanfarenzug",
+          "correct": false
+        },
+        {
+          "text": "Spielmannszug",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Guggenmusiken sind vor allem in der Schweiz und in Süddeutschland zu Hause.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_066",
+      "question": "Was erhalten Gläubige am Aschermittwoch in der Kirche?",
+      "answers": [
+        {
+          "text": "Ein Aschenkreuz auf die Stirn",
+          "correct": true
+        },
+        {
+          "text": "Geweihte Palmzweige",
+          "correct": false
+        },
+        {
+          "text": "Eine Kerze",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Asche wird aus den verbrannten Palmzweigen des Vorjahres gewonnen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_067",
+      "question": "Welches Getränk trinkt man in Köln zum Karneval typischerweise?",
+      "answers": [
+        {
+          "text": "Kölsch",
+          "correct": true
+        },
+        {
+          "text": "Pils",
+          "correct": false
+        },
+        {
+          "text": "Weißbier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Kölsch wird in schmalen Stangen serviert.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_068",
+      "question": "Welche Schweizer Stadt feiert die Fasnacht mit 'Bruder Fritschi'?",
+      "answers": [
+        {
+          "text": "Luzern",
+          "correct": true
+        },
+        {
+          "text": "Zürich",
+          "correct": false
+        },
+        {
+          "text": "Bern",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Luzerner Fasnacht beginnt am Schmutzigen Donnerstag.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_069",
+      "question": "Wie nennt man die Karnevalsvereine in New Orleans?",
+      "answers": [
+        {
+          "text": "Krewes",
+          "correct": true
+        },
+        {
+          "text": "Zünfte",
+          "correct": false
+        },
+        {
+          "text": "Gilden",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jede Krewe organisiert ihre eigene Parade und ihren Ball.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_070",
+      "question": "Wie heißt der traditionelle Umzug der schwäbisch-alemannischen Narrenzünfte?",
+      "answers": [
+        {
+          "text": "Narrensprung",
+          "correct": true
+        },
+        {
+          "text": "Narrenfahrt",
+          "correct": false
+        },
+        {
+          "text": "Hexenlauf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Rottweiler Narrensprung am Fasnetsmontag gehört zu den bekanntesten.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_071",
+      "question": "Wann kann Aschermittwoch liegen?",
+      "answers": [
+        {
+          "text": "Zwischen Anfang Februar und Anfang März",
+          "correct": true
+        },
+        {
+          "text": "Zwischen Mitte Januar und Mitte Februar",
+          "correct": false
+        },
+        {
+          "text": "Immer im April",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deshalb ist Karneval mal früh im Jahr, mal spät.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_072",
+      "question": "Welche Instrumente prägen die Basler Fasnacht?",
+      "answers": [
+        {
+          "text": "Piccolo und Trommel",
+          "correct": true
+        },
+        {
+          "text": "Akkordeon und Tuba",
+          "correct": false
+        },
+        {
+          "text": "Dudelsack und Laute",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Cliquen marschieren in Pfeifer- und Tambourengruppen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_073",
+      "question": "Welcher Film von 1959 spielt im Karneval von Rio?",
+      "answers": [
+        {
+          "text": "Orfeu Negro",
+          "correct": true
+        },
+        {
+          "text": "Casablanca",
+          "correct": false
+        },
+        {
+          "text": "Rio",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Film erzählt die Orpheus-Sage in Rio neu.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_074",
+      "question": "Wie heißt der Orden des Aachener Karnevalsvereins?",
+      "answers": [
+        {
+          "text": "Orden wider den tierischen Ernst",
+          "correct": true
+        },
+        {
+          "text": "Orden des Goldenen Narren",
+          "correct": false
+        },
+        {
+          "text": "Orden der närrischen Zunft",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er wird für Humor in der Politik verliehen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_075",
+      "question": "Wie viele Stunden dauert die Basler Fasnacht von Montagmorgen bis Donnerstagmorgen?",
+      "type": "estimate",
+      "answer": 72,
+      "min": 0,
+      "max": 200,
+      "unit": "Stunden",
+      "difficulty": "medium",
+      "fun_fact": "Die drey scheenschte Dääg beginnen mit dem Morgestraich um vier Uhr und enden genau 72 Stunden später.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_076",
+      "question": "Welche Fahrzeuge prägen den Karneval in Salvador da Bahia?",
+      "answers": [
+        {
+          "text": "Trios elétricos",
+          "correct": true
+        },
+        {
+          "text": "Pferdekutschen",
+          "correct": false
+        },
+        {
+          "text": "Boote",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie sind Lastwagen mit Bühne und Lautsprechern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_077",
+      "question": "Was bezeichnet der Kehraus?",
+      "answers": [
+        {
+          "text": "Das Ende der Faschingszeit mit letztem Tanz",
+          "correct": true
+        },
+        {
+          "text": "Der Beginn der Session",
+          "correct": false
+        },
+        {
+          "text": "Der Rosenmontagszug",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mit dem Kehraus wird symbolisch die Narrenzeit hinausgefegt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_078",
+      "question": "Welche Aufgabe hat der Elferrat?",
+      "answers": [
+        {
+          "text": "Er leitet die Karnevalssitzung",
+          "correct": true
+        },
+        {
+          "text": "Er plant die Zugroute",
+          "correct": false
+        },
+        {
+          "text": "Er wählt den Karnevalsprinzen aus der Stadt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Mitglieder sitzen mit Narrenkappe auf der Bühne und führen durch das Programm.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_079",
+      "question": "Wie heißt die Schlagwerkgruppe einer Sambaschule?",
+      "answers": [
+        {
+          "text": "Bateria",
+          "correct": true
+        },
+        {
+          "text": "Orquestra",
+          "correct": false
+        },
+        {
+          "text": "Fanfarra",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Bateria besteht aus Hunderten Trommlern.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_080",
+      "question": "Wie nennt man das Thema-Lied einer Sambaschule?",
+      "answers": [
+        {
+          "text": "Samba-enredo",
+          "correct": true
+        },
+        {
+          "text": "Bossa Nova",
+          "correct": false
+        },
+        {
+          "text": "Choro",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es erzählt jedes Jahr eine neue Geschichte.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_081",
+      "question": "Wie heißt das Maskottchen des Québecer Winterkarnevals?",
+      "answers": [
+        {
+          "text": "Bonhomme",
+          "correct": true
+        },
+        {
+          "text": "Pierrot",
+          "correct": false
+        },
+        {
+          "text": "Coco",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Schneemann trägt eine rote Mütze.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_082",
+      "question": "Was symbolisiert im Kölner Dreigestirn der Bauer?",
+      "answers": [
+        {
+          "text": "Die Wehrhaftigkeit der Stadt",
+          "correct": true
+        },
+        {
+          "text": "Den Reichtum des Handels",
+          "correct": false
+        },
+        {
+          "text": "Die Landwirtschaft der Eifel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er gilt als Hüter der Kölner Stadtmauer.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_083",
+      "question": "Was sind 'Schnitzelbängg' in Basel?",
+      "answers": [
+        {
+          "text": "Satirische Verse zu Bildtafeln",
+          "correct": true
+        },
+        {
+          "text": "Schulbänke aus Holz",
+          "correct": false
+        },
+        {
+          "text": "Leckere Backwaren",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Bänkelsänger tragen ihre Verse in Wirtshäusern vor.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_084",
+      "question": "Welches Gebäck gehört in Schwaben zur Fasnet?",
+      "answers": [
+        {
+          "text": "Fasnetsküchle",
+          "correct": true
+        },
+        {
+          "text": "Lebkuchen",
+          "correct": false
+        },
+        {
+          "text": "Osterzopf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Küchle werden in Schmalz ausgebacken.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_085",
+      "question": "Wie heißt der Stab des Narren mit einem Narrenkopf?",
+      "answers": [
+        {
+          "text": "Marotte",
+          "correct": true
+        },
+        {
+          "text": "Zepter",
+          "correct": false
+        },
+        {
+          "text": "Fahne",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Marotte war auch Attribut der Hofnarren.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_086",
+      "question": "Was bedeutet 'Kölle Alaaf' sinngemäß?",
+      "answers": [
+        {
+          "text": "Köln über alles",
+          "correct": true
+        },
+        {
+          "text": "Köln am Rhein",
+          "correct": false
+        },
+        {
+          "text": "Köln, wach auf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Ruf wird auch als Gruß an die Stadt verstanden.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_087",
+      "question": "Was wird am Funkensonntag in alemannischen Regionen entzündet?",
+      "answers": [
+        {
+          "text": "Ein großes Feuer",
+          "correct": true
+        },
+        {
+          "text": "Ein Feuerwerk",
+          "correct": false
+        },
+        {
+          "text": "Eine Fackelkette",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Funkensonntag liegt eine Woche nach dem Aschermittwoch, oft brennt eine Strohhexe mit.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_088",
+      "question": "Wie heißt das dünne, frittierte Fasnachtsgebäck in der Deutschschweiz?",
+      "answers": [
+        {
+          "text": "Fasnachtschüechli",
+          "correct": true
+        },
+        {
+          "text": "Basler Läckerli",
+          "correct": false
+        },
+        {
+          "text": "Zuger Kirschtorte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es ist hauchdünn und mit Puderzucker bestäubt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_089",
+      "question": "Welcher italienische Karneval ist für Masken und Kanäle berühmt?",
+      "answers": [
+        {
+          "text": "Venedig",
+          "correct": true
+        },
+        {
+          "text": "Mailand",
+          "correct": false
+        },
+        {
+          "text": "Palermo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Stadt lockt zum Karneval Gäste in Kostümen und Masken.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_090",
+      "question": "Welches Kunststück gilt als Symbol Düsseldorfs?",
+      "answers": [
+        {
+          "text": "Das Radschlagen",
+          "correct": true
+        },
+        {
+          "text": "Der Handstand",
+          "correct": false
+        },
+        {
+          "text": "Das Jonglieren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Düsseldorfer Radschläger sind Kinder, die auf der Straße Rad schlagen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_091",
+      "question": "Was bedeutet 'Jeck' im Kölner Dialekt?",
+      "answers": [
+        {
+          "text": "Narr",
+          "correct": true
+        },
+        {
+          "text": "Gast",
+          "correct": false
+        },
+        {
+          "text": "Wirt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kölner Jecken pflegen den Spruch Jede Jeck is anders.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_092",
+      "question": "Welche Gemeinschaft hat den Notting Hill Carnival in London geprägt?",
+      "answers": [
+        {
+          "text": "Karibische Einwanderer",
+          "correct": true
+        },
+        {
+          "text": "Italienische Händler",
+          "correct": false
+        },
+        {
+          "text": "Indische Studenten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Karneval findet immer am Wochenende im August statt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_093",
+      "question": "Welcher Nürnberger Meistersinger schrieb zahlreiche Fastnachtsspiele?",
+      "answers": [
+        {
+          "text": "Hans Sachs",
+          "correct": true
+        },
+        {
+          "text": "Albrecht Dürer",
+          "correct": false
+        },
+        {
+          "text": "Peter Henlein",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hans Sachs lebte im 16. Jahrhundert in Nürnberg.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_094",
+      "question": "In welchem Jahrzehnt wurde der Karneval in Venedig nach langem Verbot wiederbelebt?",
+      "answers": [
+        {
+          "text": "In den 1970ern",
+          "correct": true
+        },
+        {
+          "text": "In den 1950ern",
+          "correct": false
+        },
+        {
+          "text": "In den 1990ern",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er war über Jahrhunderte verboten gewesen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_095",
+      "question": "Was versteht man unter 'Kamelle'?",
+      "answers": [
+        {
+          "text": "Süßigkeiten, die vom Wagen geworfen werden",
+          "correct": true
+        },
+        {
+          "text": "Ein Kostüm der Garde",
+          "correct": false
+        },
+        {
+          "text": "Ein Karnevalslied",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zu Kamelle kommen Strüßjer, kleine Blumensträuße, und Bützje.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_096",
+      "question": "Woher kommt das Wort 'Konfetti'?",
+      "answers": [
+        {
+          "text": "Aus dem Italienischen, es meint Zuckermandeln",
+          "correct": true
+        },
+        {
+          "text": "Aus dem Französischen für Papier",
+          "correct": false
+        },
+        {
+          "text": "Aus dem Spanischen für Bunt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ursprünglich wurden in Italien kleine Süßigkeiten geworfen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_097",
+      "question": "Welche weiße Maske mit vorspringendem Kinn trägt man in Venedig traditionell?",
+      "answers": [
+        {
+          "text": "Die Bauta",
+          "correct": true
+        },
+        {
+          "text": "Die Colombina",
+          "correct": false
+        },
+        {
+          "text": "Der Pestdoktor",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Bauta wurde zusammen mit einem Dreispitz und Umhang getragen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_098",
+      "question": "Wie heißt der weite Umhang, der in Venedig zur Bauta gehört?",
+      "answers": [
+        {
+          "text": "Tabarro",
+          "correct": true
+        },
+        {
+          "text": "Kaftan",
+          "correct": false
+        },
+        {
+          "text": "Poncho",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dazu trug man einen Dreispitz.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_099",
+      "question": "Was nennt man in Basel die Maske?",
+      "answers": [
+        {
+          "text": "Larve",
+          "correct": true
+        },
+        {
+          "text": "Kappe",
+          "correct": false
+        },
+        {
+          "text": "Visage",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Auch in schwäbisch-alemannischen Zünften sagt man Larve.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_100",
+      "question": "Wie viele Tage liegen zwischen Weiberfastnacht und Aschermittwoch?",
+      "type": "estimate",
+      "answer": 6,
+      "min": 0,
+      "max": 30,
+      "unit": "Tage",
+      "difficulty": "easy",
+      "fun_fact": "Von Donnerstag bis Mittwoch der Folgewoche vergehen sechs Tage.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_101",
+      "question": "In welchem Schweizer Tal ziehen die Tschäggättä in Fell und Holzmaske durch die Nacht?",
+      "answers": [
+        {
+          "text": "Im Lötschental",
+          "correct": true
+        },
+        {
+          "text": "Im Engadin",
+          "correct": false
+        },
+        {
+          "text": "Im Prättigau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Masken sind furchteinflößend und oft über hundert Jahre alt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_102",
+      "question": "Was steckt im King Cake von New Orleans?",
+      "answers": [
+        {
+          "text": "Eine kleine Babyfigur",
+          "correct": true
+        },
+        {
+          "text": "Eine Mandel",
+          "correct": false
+        },
+        {
+          "text": "Ein Wunschzettel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wer das Stück mit der Figur erwischt, richtet den nächsten Kuchen aus.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_103",
+      "question": "Welcher Gruß passt zum Karneval in Aachen?",
+      "answers": [
+        {
+          "text": "Oche Alaaf",
+          "correct": true
+        },
+        {
+          "text": "Hamburg Ahoi",
+          "correct": false
+        },
+        {
+          "text": "Servus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oche ist die Aachener Mundartform von Aachen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_104",
+      "question": "Welche Figur steht in Bonn neben dem Karnevalsprinzen?",
+      "answers": [
+        {
+          "text": "Die Bonna",
+          "correct": true
+        },
+        {
+          "text": "Die Venetia",
+          "correct": false
+        },
+        {
+          "text": "Die Jungfrau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In Köln besteht die Spitze aus einem Dreigestirn, in Bonn aus Prinz und Bonna.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_105",
+      "question": "Wie heißt die Fastnacht in Bayern und Österreich meist?",
+      "answers": [
+        {
+          "text": "Fasching",
+          "correct": true
+        },
+        {
+          "text": "Fasnet",
+          "correct": false
+        },
+        {
+          "text": "Fastelovend",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fasnet ist schwäbisch-alemannisch, Fastelovend kölsch.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_106",
+      "question": "In welchem Ort findet 'Fastnacht in Franken' statt?",
+      "answers": [
+        {
+          "text": "Veitshöchheim",
+          "correct": true
+        },
+        {
+          "text": "Rosenheim",
+          "correct": false
+        },
+        {
+          "text": "Coburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Sendung kommt vom Bayerischen Rundfunk.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_107",
+      "question": "Was bedeutet 'Narrenfreiheit' ursprünglich?",
+      "answers": [
+        {
+          "text": "Der Hofnarr durfte ungestraft Kritik üben",
+          "correct": true
+        },
+        {
+          "text": "Narren hatten frei vom Steuerzahlen",
+          "correct": false
+        },
+        {
+          "text": "Narren durften die Stadt nicht betreten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Begriff wird heute für Freiheiten ohne Folgen gebraucht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_108",
+      "question": "Welches Getränk passt in Düsseldorf zum Karneval?",
+      "answers": [
+        {
+          "text": "Altbier",
+          "correct": true
+        },
+        {
+          "text": "Kölsch",
+          "correct": false
+        },
+        {
+          "text": "Weißbier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Düsseldorf und Köln verbindet eine freundliche Rivalität.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_109",
+      "question": "Welcher Gruß passt zur alemannischen Fasnet?",
+      "answers": [
+        {
+          "text": "Narri-Narro",
+          "correct": true
+        },
+        {
+          "text": "Alaaf",
+          "correct": false
+        },
+        {
+          "text": "Helau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Antwort ist meist ein kräftiges Narri-Narro.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_110",
+      "question": "Was geschieht in der Fastnacht nach alter Vorstellung mit der Ordnung?",
+      "answers": [
+        {
+          "text": "Sie wird auf den Kopf gestellt",
+          "correct": true
+        },
+        {
+          "text": "Sie wird verschärft",
+          "correct": false
+        },
+        {
+          "text": "Sie wird abgeschafft für immer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Prinzip der verkehrten Welt erlaubte den Spott auf Obrigkeit.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_111",
+      "question": "Welche toskanische Küstenstadt ist für riesige Pappmaché-Wagen im Karneval bekannt?",
+      "answers": [
+        {
+          "text": "Viareggio",
+          "correct": true
+        },
+        {
+          "text": "Livorno",
+          "correct": false
+        },
+        {
+          "text": "Pisa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Figuren sind oft politische Satire.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_112",
+      "question": "Welche Maske mit langem Schnabel erinnert an Ärzte zur Pestzeit?",
+      "answers": [
+        {
+          "text": "Der Pestdoktor",
+          "correct": true
+        },
+        {
+          "text": "Die Bauta",
+          "correct": false
+        },
+        {
+          "text": "Die Colombina",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im Schnabel steckten Kräuter, die vor Ansteckung schützen sollten.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_113",
+      "question": "Welche schwarze Samtmaske hielt man in Venedig mit einem Knopf zwischen den Zähnen?",
+      "answers": [
+        {
+          "text": "Die Moretta",
+          "correct": true
+        },
+        {
+          "text": "Die Bauta",
+          "correct": false
+        },
+        {
+          "text": "Die Colombina",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dadurch konnte die Trägerin nicht sprechen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_114",
+      "question": "Wie heißt Karneval im niederländischen Limburg?",
+      "answers": [
+        {
+          "text": "Vastelaovend",
+          "correct": true
+        },
+        {
+          "text": "Fasching",
+          "correct": false
+        },
+        {
+          "text": "Fastnacht",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Besonders in Maastricht und Venlo wird Vastelaovend gefeiert.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_115",
+      "question": "Wie nennt man das Kostüm eines Fasnet-Narren in Baden-Württemberg?",
+      "answers": [
+        {
+          "text": "Häs",
+          "correct": true
+        },
+        {
+          "text": "Gwand",
+          "correct": false
+        },
+        {
+          "text": "Kluft",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Träger heißen Hästräger, die Masken dazu Larven.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_116",
+      "question": "Wie heißt eine Sitzung, bei der alle Gäste Narrenkappen tragen?",
+      "answers": [
+        {
+          "text": "Kappensitzung",
+          "correct": true
+        },
+        {
+          "text": "Mützenabend",
+          "correct": false
+        },
+        {
+          "text": "Hutball",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dort wird geschunkelt und gelacht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_117",
+      "question": "Was ist die 'fünfte Jahreszeit'?",
+      "answers": [
+        {
+          "text": "Der Karneval",
+          "correct": true
+        },
+        {
+          "text": "Der Spätsommer",
+          "correct": false
+        },
+        {
+          "text": "Die Erntezeit",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sie beginnt am 11.11.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_118",
+      "question": "Wie heißt der Auftakt des Venezianischen Karnevals, bei dem jemand am Seil herabgleitet?",
+      "answers": [
+        {
+          "text": "Flug des Engels",
+          "correct": true
+        },
+        {
+          "text": "Gondelsprung",
+          "correct": false
+        },
+        {
+          "text": "Brückenlauf",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Engel schwebt vom Campanile auf den Markusplatz.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_119",
+      "question": "In welcher Stadt ruft man zum Karneval 'Helau'?",
+      "answers": [
+        {
+          "text": "Düsseldorf",
+          "correct": true
+        },
+        {
+          "text": "Köln",
+          "correct": false
+        },
+        {
+          "text": "Bonn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Auch in Mainz ist Helau zu hören, in Köln und Bonn dagegen ausdrücklich nicht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_120",
+      "question": "Was isst man in Großbritannien traditionell am Shrove Tuesday?",
+      "answers": [
+        {
+          "text": "Pfannkuchen",
+          "correct": true
+        },
+        {
+          "text": "Fish and Chips",
+          "correct": false
+        },
+        {
+          "text": "Plumpudding",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Tag heißt deshalb auch Pancake Day.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_121",
+      "question": "Aus welchen Figuren besteht das Kölner Dreigestirn?",
+      "answers": [
+        {
+          "text": "Prinz, Bauer und Jungfrau",
+          "correct": true
+        },
+        {
+          "text": "König, Königin und Narr",
+          "correct": false
+        },
+        {
+          "text": "Prinz, Hofnarr und Garde",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Dreigestirn repräsentiert die Karnevalisten der Stadt in der Session.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_122",
+      "question": "Welcher Karneval in Belgien ist für seine Gilles mit Federhüten berühmt?",
+      "answers": [
+        {
+          "text": "Der von Binche",
+          "correct": true
+        },
+        {
+          "text": "Der von Gent",
+          "correct": false
+        },
+        {
+          "text": "Der von Ostende",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Gilles werfen traditionell Orangen unter die Zuschauer.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_123",
+      "question": "Welche spanische Hafenstadt am Atlantik ist für Chirigotas bekannt?",
+      "answers": [
+        {
+          "text": "Cádiz",
+          "correct": true
+        },
+        {
+          "text": "Valencia",
+          "correct": false
+        },
+        {
+          "text": "Bilbao",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Chirigotas sind Gruppen, die Spottlieder singen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_124",
+      "question": "Welcher Musikstil prägt den Karneval in Rio de Janeiro?",
+      "answers": [
+        {
+          "text": "Samba",
+          "correct": true
+        },
+        {
+          "text": "Tango",
+          "correct": false
+        },
+        {
+          "text": "Reggae",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Sambaschulen treten im Sambódromo gegeneinander an.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_125",
+      "question": "In welchem Jahr wurde die Basler Fasnacht in die UNESCO-Liste des immateriellen Kulturerbes aufgenommen?",
+      "type": "estimate",
+      "answer": 2017,
+      "min": 1990,
+      "max": 2030,
+      "unit": "Jahr",
+      "difficulty": "hard",
+      "fun_fact": "Sie ist eines der größten Volksfeste der Schweiz.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_126",
+      "question": "Wer verkörpert im Kölner Dreigestirn traditionell die Jungfrau?",
+      "answers": [
+        {
+          "text": "Ein Mann",
+          "correct": true
+        },
+        {
+          "text": "Eine junge Frau",
+          "correct": false
+        },
+        {
+          "text": "Ein Kind",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Jungfrau wird bis heute von einem Mann in Frauenkleidern gespielt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_127",
+      "question": "Was isst man in Polen am Fetten Donnerstag?",
+      "answers": [
+        {
+          "text": "Pączki",
+          "correct": true
+        },
+        {
+          "text": "Piroggen",
+          "correct": false
+        },
+        {
+          "text": "Bigos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pączki sind gefüllte Krapfen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_128",
+      "question": "Wer entwarf das Sambódromo in Rio?",
+      "answers": [
+        {
+          "text": "Oscar Niemeyer",
+          "correct": true
+        },
+        {
+          "text": "Le Corbusier",
+          "correct": false
+        },
+        {
+          "text": "Frank Gehry",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der brasilianische Architekt eröffnete es 1984.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_129",
+      "question": "Was werfen Teilnehmer von Mardi-Gras-Paraden in New Orleans in die Menge?",
+      "answers": [
+        {
+          "text": "Perlenketten",
+          "correct": true
+        },
+        {
+          "text": "Orangen",
+          "correct": false
+        },
+        {
+          "text": "Blumen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wer eine Kette fangen will, ruft meist Throw me something.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_130",
+      "question": "Welche Farben haben Mardi Gras in New Orleans?",
+      "answers": [
+        {
+          "text": "Lila, Grün und Gold",
+          "correct": true
+        },
+        {
+          "text": "Rot, Weiß und Blau",
+          "correct": false
+        },
+        {
+          "text": "Schwarz, Rot und Gold",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie stehen für Gerechtigkeit, Glaube und Macht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_131",
+      "question": "Wie heißt das Schmalzgebäck in Hessen?",
+      "answers": [
+        {
+          "text": "Kreppel",
+          "correct": true
+        },
+        {
+          "text": "Mutzen",
+          "correct": false
+        },
+        {
+          "text": "Quarkbällchen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Bayern und Österreich sagt man Krapfen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_132",
+      "question": "Wie heißt die weiß geschminkte Figur mit weitem Kostüm und Halskrause?",
+      "answers": [
+        {
+          "text": "Pierrot",
+          "correct": true
+        },
+        {
+          "text": "Pantalone",
+          "correct": false
+        },
+        {
+          "text": "Harlekin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Pierrot stammt aus dem französischen Theater und wirkt oft melancholisch.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_133",
+      "question": "Wie nennt man in Wien ein ausgelassenes Kostümfest?",
+      "answers": [
+        {
+          "text": "Gschnas",
+          "correct": true
+        },
+        {
+          "text": "Heuriger",
+          "correct": false
+        },
+        {
+          "text": "Kirtag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Gschnasfest geht auf Künstlerfeste im 19. Jahrhundert zurück.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_134",
+      "question": "Wie sagt man in Mainz zur Fastnacht?",
+      "answers": [
+        {
+          "text": "Fassenacht",
+          "correct": true
+        },
+        {
+          "text": "Fastelovend",
+          "correct": false
+        },
+        {
+          "text": "Fasnet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Mainzer Fassenacht wird vom SWR live im Fernsehen übertragen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_135",
+      "question": "Was ist ein 'Zeedel' in Basel?",
+      "answers": [
+        {
+          "text": "Ein Flugblatt mit Versen",
+          "correct": true
+        },
+        {
+          "text": "Ein Kostümteil",
+          "correct": false
+        },
+        {
+          "text": "Eine Trommel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Zeedel erklärt das Sujet der Clique.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_136",
+      "question": "Was geschieht mit dem Nubbel in Köln?",
+      "answers": [
+        {
+          "text": "Er wird verbrannt",
+          "correct": true
+        },
+        {
+          "text": "Er wird versteigert",
+          "correct": false
+        },
+        {
+          "text": "Er wird begraben",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Strohpuppe aus der Kneipe trägt symbolisch alle Sünden der Session.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_137",
+      "question": "Wo hat der Rathaussturm an Weiberfastnacht seinen Ursprung?",
+      "answers": [
+        {
+          "text": "In Beuel bei Bonn",
+          "correct": true
+        },
+        {
+          "text": "In Mainz",
+          "correct": false
+        },
+        {
+          "text": "In München",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Beueler Wäscherinnen sollen ihn im 19. Jahrhundert eingeführt haben.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_138",
+      "question": "Wie nennt man einen humorvollen Vortrag auf der Karnevalssitzung?",
+      "answers": [
+        {
+          "text": "Büttenrede",
+          "correct": true
+        },
+        {
+          "text": "Fastenpredigt",
+          "correct": false
+        },
+        {
+          "text": "Kanzelrede",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Fastenpredigt gehört dagegen zur Starkbierzeit in München.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_139",
+      "question": "Was ist das 'Sujet' in der Basler Fasnacht?",
+      "answers": [
+        {
+          "text": "Das Motto einer Clique",
+          "correct": true
+        },
+        {
+          "text": "Eine Süßspeise",
+          "correct": false
+        },
+        {
+          "text": "Ein Instrument",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Auf Laternen und Zeedeln wird das Sujet ironisch aufgegriffen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_140",
+      "question": "Welcher Narr ist durch Streiche berühmt?",
+      "answers": [
+        {
+          "text": "Till Eulenspiegel",
+          "correct": true
+        },
+        {
+          "text": "Rumpelstilzchen",
+          "correct": false
+        },
+        {
+          "text": "Hans im Glück",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er soll im 14. Jahrhundert gelebt haben.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_141",
+      "question": "Was kommt am Aschermittwoch traditionell auf den Tisch?",
+      "answers": [
+        {
+          "text": "Fisch, etwa Hering",
+          "correct": true
+        },
+        {
+          "text": "Schweinebraten",
+          "correct": false
+        },
+        {
+          "text": "Bratwurst",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Heringsessen soll nach den Festtagen den Magen beruhigen.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_142",
+      "question": "Was ist der Höhepunkt am Rosenmontag?",
+      "answers": [
+        {
+          "text": "Der große Karnevalsumzug",
+          "correct": true
+        },
+        {
+          "text": "Die Prinzenproklamation",
+          "correct": false
+        },
+        {
+          "text": "Das Fischessen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Rosenmontagszug ist vor allem in Köln, Düsseldorf und Mainz Fernsehereignis.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_143",
+      "question": "Was ist 'Mardi Gras' wörtlich übersetzt?",
+      "answers": [
+        {
+          "text": "Fetter Dienstag",
+          "correct": true
+        },
+        {
+          "text": "Rosenmontag",
+          "correct": false
+        },
+        {
+          "text": "Letzter Tag",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Name steht für den Dienstag vor Aschermittwoch.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_144",
+      "question": "Wie heißt der traditionelle Reifentanz der Fassmacher in München?",
+      "answers": [
+        {
+          "text": "Schäfflertanz",
+          "correct": true
+        },
+        {
+          "text": "Rautanz",
+          "correct": false
+        },
+        {
+          "text": "Fassreigen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er wird nur alle paar Jahre aufgeführt.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_145",
+      "question": "Welche Bezeichnung passt zur schwäbisch-alemannischen Tradition?",
+      "answers": [
+        {
+          "text": "Fasnet",
+          "correct": true
+        },
+        {
+          "text": "Fassenacht",
+          "correct": false
+        },
+        {
+          "text": "Fasching",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Auch Fasnacht ist in Baden-Württemberg und der Schweiz üblich.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_146",
+      "question": "Welche Band singt 'Viva Colonia'?",
+      "answers": [
+        {
+          "text": "Die Höhner",
+          "correct": true
+        },
+        {
+          "text": "Die Toten Hosen",
+          "correct": false
+        },
+        {
+          "text": "Die Prinzen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Viva Colonia ist ein Mitsingklassiker im Karneval.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_147",
+      "question": "Was geschieht in Düsseldorf am Aschermittwoch mit dem Hoppeditz?",
+      "answers": [
+        {
+          "text": "Er wird symbolisch beerdigt",
+          "correct": true
+        },
+        {
+          "text": "Er wird feierlich gekrönt",
+          "correct": false
+        },
+        {
+          "text": "Er wird verbrannt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mit dem Hoppeditz-Erwachen am 11.11. beginnt die Session, mit seiner Beerdigung endet sie.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_148",
+      "question": "In welchem Bundesland liegen Köln, Düsseldorf und Aachen?",
+      "answers": [
+        {
+          "text": "Nordrhein-Westfalen",
+          "correct": true
+        },
+        {
+          "text": "Rheinland-Pfalz",
+          "correct": false
+        },
+        {
+          "text": "Hessen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alle drei sind rheinische Karnevalsstädte.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_149",
+      "question": "Was ist eine 'Bütt'?",
+      "answers": [
+        {
+          "text": "Ein fassförmiges Rednerpult",
+          "correct": true
+        },
+        {
+          "text": "Ein Narrenhut",
+          "correct": false
+        },
+        {
+          "text": "Ein Wagenanhänger",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Redner steigen traditionell in ein Fass, aus dem sie ihre Reden halten.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_150",
+      "question": "Warum wird vor Aschermittwoch so ausgelassen gefeiert?",
+      "answers": [
+        {
+          "text": "Danach beginnt die vierzigtägige Fastenzeit",
+          "correct": true
+        },
+        {
+          "text": "Danach beginnt die Weinlese",
+          "correct": false
+        },
+        {
+          "text": "Danach beginnt die Adventszeit",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fleisch, Fett und Eier wurden vor der Fastenzeit noch einmal aufgebraucht.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_151",
+      "question": "Was sind Narrenzünfte?",
+      "answers": [
+        {
+          "text": "Vereine, die die Fasnet pflegen",
+          "correct": true
+        },
+        {
+          "text": "Handwerkerverbände",
+          "correct": false
+        },
+        {
+          "text": "Bäckerinnungen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie bewahren Masken, Kostüme und Bräuche.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_152",
+      "question": "Was meint 'Schmotziger Donnerstag'?",
+      "answers": [
+        {
+          "text": "Den Donnerstag vor Rosenmontag",
+          "correct": true
+        },
+        {
+          "text": "Den Gründonnerstag",
+          "correct": false
+        },
+        {
+          "text": "Den letzten Donnerstag im Jahr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Schmotzig kommt von Schmalz, denn an diesem Tag wurde Fettes gebacken.",
+      "category": "Karneval"
+    },
+    {
+      "id": "karneval_de_153",
+      "question": "Was wird bei der Battaglia dei Fiori in Nizza geworfen?",
+      "answers": [
+        {
+          "text": "Blumen",
+          "correct": true
+        },
+        {
+          "text": "Konfetti",
+          "correct": false
+        },
+        {
+          "text": "Orangen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Auf Französisch heißt sie Bataille de fleurs.",
+      "category": "Karneval"
+    }
+  ]
+}
