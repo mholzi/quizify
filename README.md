@@ -52,7 +52,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-Three Themes, Four Languages** — 11,928 questions across 83 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval) in German, English and Spanish, plus twenty French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day). Mix them, filter them, swap mid-session.
+**Twenty-Three Themes, Four Languages** — 11,935 questions across 83 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval) in German, English and Spanish, plus twenty French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -341,7 +341,7 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **11,928 questions across 83 themed packs in 23 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween and Valentine's Day packs.
+Quizify ships with **11,935 questions across 83 themed packs in 23 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween and Valentine's Day packs.
 
 | Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français |
 |-------|-------------|-------------|-------------|-------------|
@@ -366,7 +366,7 @@ Quizify ships with **11,928 questions across 83 themed packs in 23 themes**, in 
 | 🎃 **Halloween** | 101 | 101 | 101 | 101 |
 | 💘 **Valentinstag / Valentine's Day / San Valentín / Saint-Valentin** | 160 | 160 | 160 | 160 |
 | 🏮 **Sankt Martin** | 54 | – | – | – |
-| 🎭 **Karneval** | 153 | – | – | – |
+| 🎭 **Karneval** | 160 | – | – | – |
 | 🦃 **Thanksgiving** | – | 100 | – | – |
 
 Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed in 1.10.0 — every row in the table above ships in all three languages, World Cup, Estimation, Picture Round and the two holiday packs included. The Estimation packs hold slider questions rather than multiple choice — see [How to Play](#the-experience); every themed pack now carries five slider questions of its own (#566) on top of its written ones.
