@@ -21,7 +21,7 @@ from __future__ import annotations
 
 import logging
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -40,6 +40,49 @@ class Season:
     start: tuple[int, int]
     end: tuple[int, int]
     label: str
+    # Optional movable-feast priority window, as day offsets from Easter Sunday
+    # ``(first_day, last_day)``, both inclusive. While today is inside it the
+    # season outranks every season without an active priority window, however
+    # soon the others end. ``None`` = no priority (default).
+    priority_easter: tuple[int, int] | None = None
+
+
+def easter_sunday(year: int) -> date:
+    """Western (Gregorian) Easter Sunday, anonymous Gregorian algorithm."""
+    a = year % 19
+    b, c = divmod(year, 100)
+    d, e = divmod(b, 4)
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    ell = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * ell) // 451
+    month, day = divmod(h + ell - 7 * m + 114, 31)
+    return date(year, month, day + 1)
+
+
+def _parse_priority_easter(raw: object) -> tuple[int, int] | None:
+    """Parse ``[first, last]`` Easter offsets; ``None`` if absent or malformed."""
+    if (
+        isinstance(raw, (list, tuple))
+        and len(raw) == 2
+        and all(isinstance(v, int) and not isinstance(v, bool) for v in raw)
+        and -120 <= raw[0] <= raw[1] <= 120
+    ):
+        return (raw[0], raw[1])
+    if raw is not None:
+        _LOGGER.warning("Ignoring 'priority_easter': expected [first, last] offsets")
+    return None
+
+
+def has_priority(season: Season, today: date) -> bool:
+    """True if ``today`` is inside the season's Easter-anchored priority window."""
+    if season.priority_easter is None:
+        return False
+    easter = easter_sunday(today.year)
+    first, last = season.priority_easter
+    return easter + timedelta(days=first) <= today <= easter + timedelta(days=last)
 
 
 def _parse_md(raw: object) -> tuple[int, int] | None:
@@ -105,7 +148,12 @@ def parse_season(raw: object) -> Season | None:
         label = "Seasonal"
     label = label[:_MAX_LABEL_LEN]
 
-    return Season(start=start, end=end, label=label)
+    return Season(
+        start=start,
+        end=end,
+        label=label,
+        priority_easter=_parse_priority_easter(raw.get("priority_easter")),
+    )
 
 
 def is_in_season(season: Season | None, today: date) -> bool:
@@ -160,8 +208,10 @@ def pick_active_season(
 
     Returns the slug of the in-season pack to feature, or ``None`` if none are
     active. When multiple windows overlap, selection is deterministic:
-    soonest-ending first (so a tight holiday window beats a broad one), then by
-    slug as a final stable tie-breaker.
+    seasons inside their Easter-anchored priority window (``priority_easter``,
+    e.g. carnival from Weiberfastnacht to Ash Wednesday) come first, then
+    soonest-ending (so a tight holiday window beats a broad one), then by slug
+    as a final stable tie-breaker.
     """
     active = [
         (slug, season)
@@ -170,5 +220,11 @@ def pick_active_season(
     ]
     if not active:
         return None
-    active.sort(key=lambda item: (_days_until_end(item[1], today), item[0]))
+    active.sort(
+        key=lambda item: (
+            not has_priority(item[1], today),
+            _days_until_end(item[1], today),
+            item[0],
+        )
+    )
     return active[0][0]
