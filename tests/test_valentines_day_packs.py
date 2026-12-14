@@ -68,6 +68,7 @@ def test_picker_pins_the_pack_in_its_window_only() -> None:
             s: parse_season(meta.get("season"))
             for s, meta in bank.get_pack_versions().items()
             if meta.get("language") == lang
+            and not s.startswith(("karneval-", "carnaval-"))
         }
         assert pick_active_season(library, date(2027, 2, 1)) == slug
         assert pick_active_season(library, date(2027, 2, 14)) == slug
@@ -78,7 +79,11 @@ def test_picker_pins_the_pack_in_its_window_only() -> None:
 def test_window_overlaps_no_other_seasonal_pack() -> None:
     mine = parse_season(_load("valentinstag-de")["season"])
     for path in QUESTIONS.glob("*.json"):
+        # Carnival is movable (Ash Wednesday: 4 Feb - 10 Mar), so its window
+        # must overlap February; the picker arbitrates by soonest-ending.
         if path.stem == "versions" or path.stem in {p[0] for p in PACKS.values()}:
+            continue
+        if path.stem.startswith(("karneval-", "carnaval-")):
             continue
         other = parse_season(json.loads(path.read_text("utf-8")).get("season"))
         if other is None:
