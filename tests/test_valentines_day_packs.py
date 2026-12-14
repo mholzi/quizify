@@ -93,7 +93,10 @@ def test_easter_sunday_known_dates() -> None:
 
 @pytest.mark.parametrize(
     ("lang", "valentine", "carnival"),
-    [("de", "valentinstag-de", "karneval-de"), ("es", "san-valentin-es", "carnaval-es")],
+    [
+        ("de", "valentinstag-de", "karneval-de"),
+        ("es", "san-valentin-es", "carnaval-es"),
+    ],
 )
 def test_carnival_beats_valentines_from_weiberfastnacht_to_ash_wednesday(
     lang: str, valentine: str, carnival: str
