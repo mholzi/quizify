@@ -16,6 +16,7 @@ import pytest
 
 from custom_components.quizify.game.questions import QuestionBank
 from custom_components.quizify.game.seasons import (
+    easter_sunday,
     is_in_season,
     parse_season,
     pick_active_season,
@@ -74,6 +75,61 @@ def test_picker_pins_the_pack_in_its_window_only() -> None:
         assert pick_active_season(library, date(2027, 2, 14)) == slug
         assert pick_active_season(library, date(2027, 1, 31)) is None
         assert pick_active_season(library, date(2027, 2, 15)) is None
+
+
+def _full_library(lang: str) -> dict:
+    return {
+        s: parse_season(meta.get("season"))
+        for s, meta in _bank().get_pack_versions().items()
+        if meta.get("language") == lang
+    }
+
+
+def test_easter_sunday_known_dates() -> None:
+    assert easter_sunday(2027) == date(2027, 3, 28)
+    assert easter_sunday(2026) == date(2026, 4, 5)
+    assert easter_sunday(2028) == date(2028, 4, 16)
+
+
+@pytest.mark.parametrize(
+    ("lang", "valentine", "carnival"),
+    [
+        ("de", "valentinstag-de", "karneval-de"),
+        ("es", "san-valentin-es", "carnaval-es"),
+    ],
+)
+def test_carnival_beats_valentines_from_weiberfastnacht_to_ash_wednesday(
+    lang: str, valentine: str, carnival: str
+) -> None:
+    library = _full_library(lang)
+    # 2027: Easter 28 Mar -> Weiberfastnacht 4 Feb (-52), Ash Wednesday 10 Feb (-46).
+    assert pick_active_season(library, date(2027, 2, 1)) == valentine
+    assert pick_active_season(library, date(2027, 2, 3)) == valentine
+    for day in (4, 7, 9, 10):
+        assert pick_active_season(library, date(2027, 2, day)) == carnival
+    # Valentine's keeps the rest of its window, carnival the tail after.
+    assert pick_active_season(library, date(2027, 2, 11)) == valentine
+    assert pick_active_season(library, date(2027, 2, 14)) == valentine
+    assert pick_active_season(library, date(2027, 2, 15)) == carnival
+    # Late Easter 2038 (25 Apr): carnival priority is 5-11 Mar, no Valentine overlap.
+    assert pick_active_season(library, date(2038, 3, 8)) == carnival
+    assert pick_active_season(library, date(2038, 2, 10)) == valentine
+
+
+def test_priority_is_data_driven_and_optional() -> None:
+    assert parse_season(_load("valentinstag-de")["season"]).priority_easter is None
+    assert parse_season(_load("karneval-de")["season"]).priority_easter == (-52, -46)
+    bad = {"start": "01-29", "end": "03-10", "label": "x", "priority_easter": "no"}
+    assert parse_season(bad).priority_easter is None
+
+
+def test_priority_survives_pack_metadata_and_mixed_filter() -> None:
+    bank = _bank()
+    meta = bank.get_pack_versions()["karneval-de"]["season"]
+    assert meta["priority_easter"] == [-52, -46]
+    # Mixed mode (#1433) filters on window membership only: unchanged.
+    assert bank._pack_in_season("karneval-de", date(2027, 2, 5))
+    assert bank._pack_in_season("valentinstag-de", date(2027, 2, 5))
 
 
 def test_window_overlaps_no_other_seasonal_pack() -> None:

@@ -12,7 +12,7 @@ import time
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 from ..const import ANSWERS_PER_QUESTION, DEFAULT_AVOID_RECENT_REPEATS
 from ..storage import read_json, write_json
@@ -288,11 +288,14 @@ def _normalize_season(raw: object) -> dict | None:
     season = parse_season(raw)
     if season is None:
         return None
-    return {
+    meta: dict[str, Any] = {
         "start": f"{season.start[0]:02d}-{season.start[1]:02d}",
         "end": f"{season.end[0]:02d}-{season.end[1]:02d}",
         "label": season.label,
     }
+    if season.priority_easter is not None:
+        meta["priority_easter"] = list(season.priority_easter)
+    return meta
 
 
 def _parse_estimate_question(data: dict, category_name: str) -> Question | None:
