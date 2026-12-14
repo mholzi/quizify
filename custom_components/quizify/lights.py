@@ -360,6 +360,8 @@ class QuizifyPartyLights:
             # House off (#1509): an accent started while it was on must not
             # keep walking its steps after the reset.
             self._cancel_pulse()
+            # One reset to the pre-accent look (#1515); no further accents.
+            self._restore_snapshot_state()
             self._restore_snapshot = None
         self._entity_ids_override = _clean_entity_ids(light_entities) or None
         self._finale_scene_override = clean_str(winner_scene_entity)
@@ -774,7 +776,9 @@ class QuizifyPartyLights:
             self._take_snapshot()
             for command, hold in steps:
                 if not self._settings.master_enabled:
-                    # House switched off mid-accent (#1509): stop, leave the room.
+                    # House switched off mid-accent (#1509): stop and put the
+                    # room back once (#1515), no further accent steps.
+                    self._restore_snapshot_state()
                     break
                 if command == _BASELINE:
                     self._apply_phase_baseline()

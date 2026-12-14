@@ -118,3 +118,65 @@ async def test_pulse_step_does_not_call_a_light_once_master_is_off(monkeypatch):
 async def _yield() -> None:
     for _ in range(5):
         await _REAL_SLEEP(0)
+
+
+class _State:
+    def __init__(self, state, attributes):  # noqa: ANN001
+        self.state = state
+        self.attributes = attributes
+
+
+def _snapshot_setup(monkeypatch):
+    """House on, lights follow OFF (no phase baseline), a running accent."""
+    calls: list[tuple[str, str, dict]] = []
+    monkeypatch.setattr(
+        lights_mod,
+        "fire_and_forget_service",
+        lambda _h, domain, service, data, _c: calls.append((domain, service, data)),
+    )
+    gate = asyncio.Event()
+
+    async def _sleep(_delay):
+        await gate.wait()
+        gate.clear()
+        await _REAL_SLEEP(0)
+
+    monkeypatch.setattr(asyncio, "sleep", _sleep)
+    hass = _Hass()
+    hass.states = type(
+        "S",
+        (),
+        {
+            "get": staticmethod(
+                lambda _e: _State(
+                    "on", {"brightness": 255, "rgb_color": [10, 20, 30]}
+                )
+            )
+        },
+    )()
+    lights = QuizifyPartyLights(
+        hass=hass, entity_ids=["light.party"], game_state=_Game()
+    )
+    lights._last_phase = None
+    lights.configure(enabled=True, lights_follow=False, light_entities=["light.party"])
+    return hass, lights, calls, gate
+
+
+@pytest.mark.asyncio
+async def test_house_off_mid_accent_restores_snapshot_once_1515(monkeypatch):
+    hass, lights, calls, gate = _snapshot_setup(monkeypatch)
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    assert lights._restore_snapshot  # snapshot taken before the accent
+    before = len(calls)
+
+    lights.configure(enabled=False, lights_follow=False)
+    restores = [c for c in calls[before:] if c[2].get("rgb_color") == [10, 20, 30]]
+    assert len(restores) == 1
+    assert restores[0][1] == "turn_on"
+    assert lights._restore_snapshot is None
+    after = len(calls)
+    for _ in range(10):
+        gate.set()
+        await _yield()
+    assert len(calls) == after  # no further accent steps

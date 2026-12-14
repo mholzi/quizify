@@ -48,7 +48,8 @@ class Runtime(Protocol):
         """Schedule a long-running or sleeping loop/timer *coro*.
 
         Unlike :meth:`create_task` the host must not wait for it on startup,
-        stop or ``async_block_till_done``; it is still cancelled on unload.
+        stop or ``async_block_till_done``. Home Assistant cancels it only on
+        stop, not on config-entry unload, so the owner must cancel it itself.
         """
 
     async def run_in_executor(self, func, *args) -> Any:
