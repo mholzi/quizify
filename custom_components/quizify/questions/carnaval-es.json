@@ -1,9 +1,9 @@
 {
   "name": "Carnaval",
   "language": "es",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "trivia",
-  "icon": "fireworks",
+  "icon": "mask",
   "season": {
     "start": "01-29",
     "end": "03-10",

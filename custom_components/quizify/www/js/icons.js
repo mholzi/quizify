@@ -40,6 +40,10 @@
         estimate: '<rect x="3" y="9" width="18" height="6" rx="1.5"/><path d="M7 9v3M11 9v2M15 9v3M19 9v2"/>',
         christmas: '<path d="M12 3l5 6h-3l4 5H6l4-5H7z"/><path d="M12 14v7M9 21h6"/>',
         fireworks: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/><circle class="d" cx="12" cy="12" r="1.2"/>',
+        // Carnival packs (#1517): a Venetian eye mask on a stick, so Karneval no
+        // longer wears the New Year's Eve fireworks. Design option 2, chosen by
+        // Markus on the issue.
+        mask: '<path d="M3.83 3.68c2.58-1.38 5.59-1.38 8.17.52 2.58-1.89 5.59-1.89 8.17-.52 0 5.16-2.06 8.17-4.82 8.17-1.89 0-2.84-1.38-3.35-2.41-.52 1.03-1.46 2.41-3.35 2.41C5.89 11.85 3.83 8.84 3.83 3.68z"/><path d="M6.67 6.78c.95-1.12 2.75-1.12 3.7 0-.95 1.12-2.75 1.12-3.7 0zM13.63 6.78c.95-1.12 2.75-1.12 3.7 0-.95 1.12-2.75 1.12-3.7 0z"/><path d="M17.6 13.4L20 21.5"/>',
         pumpkin: '<path d="M12 6c-5 0-8 3-8 7s3 6 8 6 8-2 8-6-3-7-8-7z"/><path d="M12 6V3"/><path d="M9 12l1 1M15 12l-1 1M9 16h6"/>',
         kid: '<circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/>',
         palette: '<path d="M12 3a9 9 0 100 18c1 0 2-1 1.5-2s0-2 1.5-2h2a4 4 0 004-4c0-5-4-10-9-10z"/><circle class="d" cx="8" cy="10" r="1"/><circle class="d" cx="12" cy="7" r="1"/><circle class="d" cx="16" cy="10" r="1"/>',
@@ -101,7 +105,7 @@
         sport: 'sun', music: 'coral', science: 'sage', history: 'sky',
         food: 'sun', tech: 'coral', worldcup: 'sun', trivia: 'sage',
         picture: 'sage', estimate: 'sun', christmas: 'sage', fireworks: 'sun',
-        pumpkin: 'coral', kid: 'sky', palette: 'coral', gamepad: 'sky'
+        mask: 'sky', pumpkin: 'coral', kid: 'sky', palette: 'coral', gamepad: 'sky'
     };
 
     // Is there a glyph for this key? (A pack's own icon key may be unknown to

@@ -563,6 +563,7 @@ _THEME_ICONS = {
 _PACK_ICONS = {
     "christmas": "🎄",
     "fireworks": "🎆",
+    "mask": "🎭",
     "pumpkin": "🎃",
     "kid": "🧒",
     "palette": "🎨",
