@@ -5,6 +5,38 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.31.0-RC5] — 2026-12-15
+
+**Carnival Rematch**
+
+Since 1.30.0 the library grew to 12,095 questions in 84 packs.
+
+### 🎭 Carnival season
+
+New German Karneval and Spanish Carnaval packs add 160 questions each and outrank Valentine's in setup around carnival days.
+
+### 🔁 Instant rematch
+
+The host's phone or card starts the next game with everyone still seated.
+
+### 🎄 Smarter setup
+
+Setup highlights in-season packs, Mixed skips out-of-season ones, rounds reach 50, and a theme tab aids browsing.
+
+### 🔑 Safer hosting
+
+A guest can reset a game only after five hostless minutes, without losing seats.
+
+### ⚡ Fair play
+
+The TV shuffles Lightning answers, and resumed questions reveal once everyone has answered.
+
+### 💡 Lights follow off
+
+Turning House off mid-effect now restores your room's previous lighting.
+
+Also: French uses tu throughout, identical team names are told apart, pairing failures explain why, stalled host cards recover, and invalid timers are flagged.
+
 ## [1.31.0-RC4] — 2026-12-13
 
 **Holiday Rematch**
