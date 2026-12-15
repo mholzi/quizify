@@ -180,3 +180,54 @@ async def test_house_off_mid_accent_restores_snapshot_once_1515(monkeypatch):
         gate.set()
         await _yield()
     assert len(calls) == after  # no further accent steps
+
+
+@pytest.mark.asyncio
+async def test_house_off_in_flight_and_queued_accent_one_restore_then_silence_1522(
+    monkeypatch,
+):
+    """Accent in flight + queued accent, then House off: one restore, no more."""
+    hass, lights, calls, gate = _snapshot_setup(monkeypatch)
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    lights._queue_pulse(lights_mod._ACCENT_STREAK, 5.0)  # queued behind it
+    await _yield()
+    before = len(calls)
+
+    lights.configure(enabled=False, lights_follow=False)
+    restores = [c for c in calls[before:] if c[2].get("rgb_color") == [10, 20, 30]]
+    assert len(restores) == 1
+    after = len(calls)
+    for _ in range(20):
+        gate.set()
+        await _yield()
+    assert len(calls) == after  # zero light calls after the single restore
+    assert lights._restore_snapshot is None
+
+
+@pytest.mark.asyncio
+async def test_surviving_pulse_never_restores_a_second_time_1522(monkeypatch):
+    """A pulse not cancelled by configure() must not write on its way out."""
+    hass, lights, calls, gate = _snapshot_setup(monkeypatch)
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    lights._settings.enabled_override = False  # master off, no configure()
+    before = len(calls)
+    for _ in range(20):
+        gate.set()
+        await _yield()
+    assert len(calls) == before
+
+
+@pytest.mark.asyncio
+async def test_off_master_blocks_every_light_write_1522(monkeypatch):
+    """Winner scene, probe and a direct accent are silent while House is off."""
+    hass, lights, calls, _gate = _snapshot_setup(monkeypatch)
+    lights.configure(enabled=False, lights_follow=False)
+    before = len(calls)
+    lights._call("light", "turn_on", {"entity_id": ["light.party"]})
+    lights._call("scene", "turn_on", {"entity_id": "scene.x"})
+    lights.probe_reveal()
+    hass.bus.dispatch(EVENT_WINNER_DECIDED, {})
+    await _yield()
+    assert len(calls) == before

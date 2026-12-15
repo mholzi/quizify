@@ -286,6 +286,8 @@ class QuizifyPartyLights:
         # Pre-accent state of each light, kept while no phase baseline applies
         # (#1220) so the settle step can put the room back as the host had it.
         self._restore_snapshot: dict[str, dict[str, object]] | None = None
+        # True only while configure() does the single House-off restore (#1522).
+        self._allow_off_write = False
 
         # --- "House Plays Along" runtime config (#494 Phase 4) ---------------
         # The master switch for the EVENT-DRIVEN ACCENTS lives on the shared
@@ -360,8 +362,9 @@ class QuizifyPartyLights:
             # House off (#1509): an accent started while it was on must not
             # keep walking its steps after the reset.
             self._cancel_pulse()
-            # One reset to the pre-accent look (#1515); no further accents.
-            self._restore_snapshot_state()
+            # The ONE reset to the pre-accent look (#1515, #1522); nothing else
+            # writes to the lights until the master is switched on again.
+            self._restore_snapshot_state(allow_off=True)
             self._restore_snapshot = None
         self._entity_ids_override = _clean_entity_ids(light_entities) or None
         self._finale_scene_override = clean_str(winner_scene_entity)
@@ -517,6 +520,10 @@ class QuizifyPartyLights:
         self._call("light", "turn_on", data)
 
     def _call(self, domain: str, service: str, data: dict[str, object]) -> None:
+        if not (self._settings.master_enabled or self._allow_off_write):
+            # Off means off (#1152/#1185/#1522): the one House-off restore in
+            # configure() is the only write allowed while the master is off.
+            return
         ceiling = self._settings.max_brightness_pct
         level = data.get("brightness_pct")
         if ceiling is not None and isinstance(level, (int, float)):
@@ -694,7 +701,7 @@ class QuizifyPartyLights:
             snapshot[entity_id] = entry
         self._restore_snapshot = snapshot
 
-    def _restore_snapshot_state(self) -> None:
+    def _restore_snapshot_state(self, *, allow_off: bool = False) -> None:
         """Put the lights back as snapshotted (#1220); the ceiling still caps.
 
         The snapshot is kept: a multi-beat accent (streak double pulse) settles
@@ -704,12 +711,16 @@ class QuizifyPartyLights:
         snapshot = self._restore_snapshot
         if not snapshot:
             return
-        for entity_id, entry in snapshot.items():
-            if not entry.get("on"):
-                self._call_for(entity_id, "turn_off", {"transition": 0.4})
-                continue
-            data = {k: v for k, v in entry.items() if k != "on"}
-            self._call_for(entity_id, "turn_on", {**data, "transition": 0.4})
+        self._allow_off_write = allow_off
+        try:
+            for entity_id, entry in snapshot.items():
+                if not entry.get("on"):
+                    self._call_for(entity_id, "turn_off", {"transition": 0.4})
+                    continue
+                data = {k: v for k, v in entry.items() if k != "on"}
+                self._call_for(entity_id, "turn_on", {**data, "transition": 0.4})
+        finally:
+            self._allow_off_write = False
 
     def _call_for(self, entity_id: str, service: str, data: dict[str, object]) -> None:
         self._call("light", service, {"entity_id": [entity_id], **data})
@@ -748,6 +759,8 @@ class QuizifyPartyLights:
             try:
                 await previous
             except asyncio.CancelledError:
+                # Cancelling this task must not leave ``previous`` running (#1522).
+                previous.cancel()
                 return
             wait = offset - (time.monotonic() - started)
             if wait > 0:
@@ -776,9 +789,9 @@ class QuizifyPartyLights:
             self._take_snapshot()
             for command, hold in steps:
                 if not self._settings.master_enabled:
-                    # House switched off mid-accent (#1509): stop and put the
-                    # room back once (#1515), no further accent steps.
-                    self._restore_snapshot_state()
+                    # House switched off mid-accent (#1509): just stop. The one
+                    # restore is configure()'s (#1515); a second one here wrote
+                    # to the lights after the reset (#1522).
                     break
                 if command == _BASELINE:
                     self._apply_phase_baseline()
