@@ -14,6 +14,8 @@ Turn any gathering into a trivia battle. Players scan, questions fly, everyone c
 
 [**Website**](https://quizify-ha.web.app) • [**Get Started**](#setup-in-home-assistant) • [**How to Play**](#the-experience) • [**Question Packs**](#question-packs) • [**See It In Action**](#the-experience)
 
+⭐ Quizify is a one-person hobby project. If it made your quiz night, hit **Star** at the top of this page: it's how other Home Assistant users find it.
+
 ---
 
 </div>
