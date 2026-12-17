@@ -106,7 +106,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Das Video erinnert an einen Western. Die Sängerin kam ursprünglich aus der Girlgroup Wonder Girls.",
+      "fun_fact": "Ein Markenzeichen der Choreografie ist die Fingerpistole. Die Sängerin kam ursprünglich aus der Girlgroup Wonder Girls.",
       "category": "K-Pop"
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "id": "k_pop_de_019",
-      "question": "Wie viele Mitglieder hat die Boyband BTS?",
+      "question": "Mit wie vielen Mitgliedern debütierte die Boyband BTS?",
       "answers": [
         {
           "text": "7",
@@ -400,12 +400,12 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Die Besetzung ist seit dem Debüt dieselbe.",
+      "fun_fact": "Drei von ihnen rappen, vier singen.",
       "category": "K-Pop"
     },
     {
       "id": "k_pop_de_020",
-      "question": "In welchem Monat startete „KPop Demon Hunters“ bei Netflix?",
+      "question": "In welchem Monat des Jahres 2025 startete „KPop Demon Hunters“ bei Netflix?",
       "answers": [
         {
           "text": "Juni",
@@ -1110,14 +1110,14 @@
     },
     {
       "id": "k_pop_de_054",
-      "question": "Wie viele Mitglieder hat die Girlgroup TWICE?",
+      "question": "Mit wie vielen Mitgliedern debütierte die Girlgroup TWICE?",
       "type": "estimate",
       "answer": 9,
       "min": 2,
       "max": 30,
       "unit": "Mitglieder",
       "difficulty": "medium",
-      "fun_fact": "Sie wurden in der Castingshow „Sixteen“ ausgewählt und sind seit dem Debüt in derselben Besetzung.",
+      "fun_fact": "Sie wurden 2015 in der Castingshow „Sixteen“ ausgewählt.",
       "category": "K-Pop"
     },
     {
@@ -1684,12 +1684,12 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Fans nennen den Stab spaßhaft „Hammer Bong“. Die Form soll auf einen Gag aus einer Varietéshow zurückgehen.",
+      "fun_fact": "Er sieht aus wie ein Spielzeughammer mit zwei Herzen am Kopf.",
       "category": "K-Pop"
     },
     {
       "id": "k_pop_de_082",
-      "question": "Wie viele Mitglieder hat BLACKPINK?",
+      "question": "Mit wie vielen Mitgliedern debütierte BLACKPINK?",
       "answers": [
         {
           "text": "4",
@@ -1705,7 +1705,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Seit dem Debüt 2016 ist die Besetzung unverändert.",
+      "fun_fact": "Das Debüt folgte 2016 mit den Songs „Boombayah“ und „Whistle“.",
       "category": "K-Pop"
     },
     {
