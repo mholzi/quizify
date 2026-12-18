@@ -610,6 +610,10 @@ Yes. The QR code uses whatever URL the admin's browser sees, so opening <code>/q
 
 The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes for each release are on the [GitHub releases page](https://github.com/mholzi/quizify/releases).
 
+### v1.31.0 — Masks On, Next Round 🎭
+- **Karneval and Carnaval packs** in German and Spanish, 160 questions each, shown first around carnival days, plus a German K-Pop pack (#1516, #1517, #1527)
+- Hosts start the next game from the phone or the host card and locked phones keep their seats, setup puts in-season packs first, and switching House off mid-effect restores your lights (#1436, #1442, #1421, #1433, #1515)
+
 ### v1.30.0 — One More Round 🔁
 - **Next game, same crowd**: the finale's Next game button returns everyone to the lobby with seats and teams intact, and the lobby names the packs that will run (#1326, #1395, #1402)
 - Valentine's Day packs in four languages, first-time host pairing through a Home Assistant admin sign-in, and a custom timer from 5 to 300 seconds (#1374, #1404, #1328)
