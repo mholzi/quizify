@@ -5,6 +5,38 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.31.0] — 2026-12-18
+
+**Masks On, Next Round**
+
+Since 1.30.0 Quizify has grown to 12,254 questions across 85 packs.
+
+### 🎭 Alaaf and olé
+
+German Karneval and Spanish Carnaval packs add 160 questions each and outrank Valentine's around carnival. German K-Pop joins them.
+
+### 🔁 Everyone stays
+
+Hosts can start the next game from phone or host card, and locked phones keep their seats.
+
+### 🎄 Seasonal setup
+
+Setup features in-season packs, Mixed skips off-season ones, and rounds reach 50.
+
+### 🛡️ Steadier hosting
+
+Guests must wait five hostless minutes to reset, and seats survive.
+
+### ⚡ Fairer rounds
+
+The TV shuffles Lightning answers, and resumed questions reveal once everyone answers.
+
+### 💡 Off means off
+
+Switching House off mid-effect restores your previous lighting.
+
+Also: French says tu throughout, duplicate team names get suffixes, pairing failures explain why, and frozen host cards recover. Enjoying Quizify? A star on GitHub helps others find it.
+
 ## [1.31.0-RC6] — 2026-12-15
 
 **Masks On, Next Round**
