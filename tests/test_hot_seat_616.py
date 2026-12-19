@@ -30,14 +30,9 @@ class _Bank:
         self.shown: list[str] = []
         self.dropped: set[str] = set()
 
-    def load_all_categories(self) -> None:
-        pass
-
-    def build_pool(self, **_kwargs) -> list[Question]:
-        return list(self._questions)
-
-    def shown_this_game_ids(self) -> set[str]:
-        return set()
+    def detour_pool(self, **_kwargs) -> list[Question]:
+        # Like the real one: estimate questions never reach a detour.
+        return [q for q in self._questions if not q.is_estimate]
 
     def remaining_queue_ids(self) -> set[str]:
         return set(self._queued)

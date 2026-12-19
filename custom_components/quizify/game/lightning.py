@@ -203,43 +203,16 @@ class LightningRound:
 
         Returns False if no questions are available (caller should abort).
         """
-        # Build a PRIVATE question pool for the lightning round (#350).
-        #
-        # This used to call ``self._bank.reset(...)`` + ``get_next_question()``,
-        # which rebuilt and consumed the *shared* game queue mid-game. Two
-        # bugs fell out of that: (1) it destroyed the main game's queue
-        # position/ordering, risking re-shown questions on resume, and (2)
-        # when the host picked "auto" difficulty, ``reset`` filtered on
-        # ``q.difficulty == "auto"`` — a difficulty no question carries — so
-        # the queue came back EMPTY and the fallback ended the game right at
-        # the auto-lightning round. We now pull from a private pool and never
-        # touch the bank's ``_queue``/``_queue_index``.
-        #
-        # Cache hit — the bank is preloaded off-loop at setup (#258).
-        self._bank.load_all_categories()
-
-        # "auto" is a group-adaptive *mode*, not a per-question difficulty;
-        # no question has difficulty=="auto". Map it to None so the pool spans
-        # all difficulties instead of coming back empty.
-        difficulty = None if self.difficulty in (None, "auto") else self.difficulty
-
-        # Prefer questions the main game hasn't shown this session — the
-        # history-aware ordering (never-shown first) already does this, but
-        # excluding the shown-this-game set keeps a repeat out of the pool
-        # entirely even in small packs.
-        pool = self._bank.build_pool(
+        # A PRIVATE question pool (#350): resetting and consuming the shared
+        # game queue here destroyed the main game's order mid-game, and the
+        # "auto" difficulty emptied it. ``detour_pool`` handles both (#1534).
+        pool = self._bank.detour_pool(
             category=self.category,
             categories=self.categories,
-            difficulty=difficulty,
+            difficulty=self.difficulty,
             language=self.language,
-            exclude_ids=self._bank.shown_this_game_ids(),
         )
 
-        # Lightning is fast tap-an-answer (3 options, 15s each). Estimate
-        # questions (#275) have no answer grid and the lightning view has no
-        # slider, so an estimate question would render as an empty card —
-        # skip them. Iterating a finite pool can't spin, so no attempt bound
-        # is needed (an all-estimate pool simply yields no questions).
         # How much of the main game's pending queue may be spent here (#544).
         # Questions outside that queue are free — they were never promised to
         # a later round. ``spare`` is computed once, before anything is taken,
@@ -251,8 +224,6 @@ class LightningRound:
         for q in pool:
             if len(self._questions) >= self.num_questions:
                 break
-            if getattr(q, "is_estimate", False):
-                continue
             if q.id in queued_ids:
                 if claimed_from_queue >= spare:
                     # The main game needs this one for a later round.
