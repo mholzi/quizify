@@ -112,6 +112,15 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
         ),
     ),
     EstimateSet(
+        theme="mythology-legends",
+        packs=(
+            "mythologie-sagen-de",
+            "mythology-legends-en",
+            "mitologia-leyendas-es",
+            "mythologie-legendes-fr",
+        ),
+    ),
+    EstimateSet(
         theme="video-games",
         packs=("videospiele-de", "video-games-en", "videojuegos-es", "jeux-video-fr"),
     ),

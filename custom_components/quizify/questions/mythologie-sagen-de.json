@@ -1,0 +1,3323 @@
+{
+  "name": "Mythologie & Sagen",
+  "language": "de",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "myth_de_001",
+      "question": "Welcher römische Gott hat zwei Gesichter, die in verschiedene Richtungen blicken?",
+      "answers": [
+        {
+          "text": "Janus",
+          "correct": true
+        },
+        {
+          "text": "Vulcanus",
+          "correct": false
+        },
+        {
+          "text": "Saturn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er war der Gott der Tore und Übergänge, sein Name steckt im ersten Monat des Jahres.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_002",
+      "question": "Was suchten Jason und die Argonauten?",
+      "answers": [
+        {
+          "text": "Das Goldene Vlies",
+          "correct": true
+        },
+        {
+          "text": "Den Heiligen Gral",
+          "correct": false
+        },
+        {
+          "text": "Den Apfel der Zwietracht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Vlies hing in Kolchis, und ein Drache bewachte es.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_003",
+      "question": "Welche Göttin ist die Zwillingsschwester des Apollon?",
+      "answers": [
+        {
+          "text": "Artemis",
+          "correct": true
+        },
+        {
+          "text": "Athene",
+          "correct": false
+        },
+        {
+          "text": "Hestia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie ist die Göttin der Jagd, bei den Römern heißt sie Diana.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_004",
+      "question": "Welcher König ist der Held des ältesten bekannten Epos der Menschheit aus Mesopotamien?",
+      "answers": [
+        {
+          "text": "Gilgamesch",
+          "correct": true
+        },
+        {
+          "text": "Hammurabi",
+          "correct": false
+        },
+        {
+          "text": "Nebukadnezar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Epos wurde in Keilschrift auf Tontafeln festgehalten.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_005",
+      "question": "Wer ist in der griechischen Mythologie der Göttervater?",
+      "answers": [
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Poseidon",
+          "correct": false
+        },
+        {
+          "text": "Hades",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seine Waffe ist der Blitz, und sein Sitz liegt auf einem Berggipfel in Nordgriechenland.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_006",
+      "question": "Wie heißt die Regenbogenbrücke zwischen der Welt der Menschen und der Welt der Götter?",
+      "answers": [
+        {
+          "text": "Bifröst",
+          "correct": true
+        },
+        {
+          "text": "Gjallar",
+          "correct": false
+        },
+        {
+          "text": "Naglfar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im Marvel-Universum taucht sie als „Bifrost“ wieder auf.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_007",
+      "question": "In wen verliebte sich der schöne Narziss laut Ovid?",
+      "answers": [
+        {
+          "text": "In sein eigenes Spiegelbild",
+          "correct": true
+        },
+        {
+          "text": "In die Nymphe Echo",
+          "correct": false
+        },
+        {
+          "text": "In eine Statue",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Blume Narzisse trägt seinen Namen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_008",
+      "question": "Welches Tier schickten die Urner der Sage nach als erste Seele über die Teufelsbrücke?",
+      "answers": [
+        {
+          "text": "Einen Ziegenbock",
+          "correct": true
+        },
+        {
+          "text": "Einen Hahn",
+          "correct": false
+        },
+        {
+          "text": "Ein Schwein",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Brücke führt durch die Schöllenenschlucht am Weg zum Gotthardpass.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_009",
+      "question": "Welche Stadt in Kärnten hat einen Lindwurm als Wahrzeichen?",
+      "answers": [
+        {
+          "text": "Klagenfurt",
+          "correct": true
+        },
+        {
+          "text": "Villach",
+          "correct": false
+        },
+        {
+          "text": "Graz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Als Vorbild für den Kopf des Lindwurmbrunnens soll der Schädel eines Wollnashorns gedient haben, der dort gefunden wurde.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_010",
+      "question": "Welcher Sagenheld kommt in einem von einem Schwan gezogenen Boot und darf nicht nach seinem Namen gefragt werden?",
+      "answers": [
+        {
+          "text": "Lohengrin",
+          "correct": true
+        },
+        {
+          "text": "Parzival",
+          "correct": false
+        },
+        {
+          "text": "Tannhäuser",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Richard Wagners Oper wurde 1850 in Weimar uraufgeführt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_011",
+      "question": "Wohin kommen die in der Schlacht gefallenen Krieger nach nordischem Glauben?",
+      "answers": [
+        {
+          "text": "Nach Walhall",
+          "correct": true
+        },
+        {
+          "text": "Nach Helheim",
+          "correct": false
+        },
+        {
+          "text": "Nach Midgard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dort sollen sie sich bis zum Weltuntergang im Kampf üben und feiern.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_012",
+      "question": "Welches Fabelwesen soll in den Alpen als katzenköpfiger Wurm leben?",
+      "answers": [
+        {
+          "text": "Der Tatzelwurm",
+          "correct": true
+        },
+        {
+          "text": "Der Wolpertinger",
+          "correct": false
+        },
+        {
+          "text": "Der Lindwurm",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Angebliche Sichtungen gab es in Bayern, Österreich und der Schweiz.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_013",
+      "question": "Wie heißt die Ehefrau von Zeus?",
+      "answers": [
+        {
+          "text": "Hera",
+          "correct": true
+        },
+        {
+          "text": "Demeter",
+          "correct": false
+        },
+        {
+          "text": "Leto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bei den Römern trägt sie den Namen Juno.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_014",
+      "question": "Wer hatte laut der Sage die List mit dem hölzernen Pferd vor Troja?",
+      "answers": [
+        {
+          "text": "Odysseus",
+          "correct": true
+        },
+        {
+          "text": "Achilles",
+          "correct": false
+        },
+        {
+          "text": "Agamemnon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Ausdruck „Trojanisches Pferd“ steht heute auch für Schadsoftware, die sich harmlos tarnt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_015",
+      "question": "Was ist der Klabautermann in der Seemannssage?",
+      "answers": [
+        {
+          "text": "Ein Schiffskobold",
+          "correct": true
+        },
+        {
+          "text": "Ein Meeresgott",
+          "correct": false
+        },
+        {
+          "text": "Ein Piratenkapitän",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er soll heimlich das Schiff ausbessern, doch wer ihn sieht, muss mit einem Untergang rechnen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_016",
+      "question": "Wie heißt der Zauberer, der in der Artussage König Artus berät?",
+      "answers": [
+        {
+          "text": "Merlin",
+          "correct": true
+        },
+        {
+          "text": "Gandalf",
+          "correct": false
+        },
+        {
+          "text": "Morgan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bekannt gemacht hat die Geschichte im Hochmittelalter der Geistliche Geoffrey von Monmouth.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_017",
+      "question": "Wie heißt der Weltenbaum der nordischen Mythologie?",
+      "answers": [
+        {
+          "text": "Yggdrasil",
+          "correct": true
+        },
+        {
+          "text": "Bifröst",
+          "correct": false
+        },
+        {
+          "text": "Gjallarhorn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In den alten Quellen wird er als riesige Esche beschrieben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_018",
+      "question": "Welcher hartherzige Mainzer Erzbischof wird in der Sage im Mäuseturm von Mäusen verfolgt?",
+      "answers": [
+        {
+          "text": "Hatto",
+          "correct": true
+        },
+        {
+          "text": "Willigis",
+          "correct": false
+        },
+        {
+          "text": "Siegfried",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tatsächlich diente der Turm im Mittelalter als Zoll- und Wachturm.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_019",
+      "question": "Welcher ägyptische Gott hat einen Krokodilkopf?",
+      "answers": [
+        {
+          "text": "Sobek",
+          "correct": true
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        },
+        {
+          "text": "Chons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Griechen nannten eine ihm geweihte Stadt Krokodilopolis.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_020",
+      "question": "Welche mesopotamische Göttin der Liebe und des Krieges gab einem berühmten Stadttor in Babylon den Namen?",
+      "answers": [
+        {
+          "text": "Ischtar",
+          "correct": true
+        },
+        {
+          "text": "Ereschkigal",
+          "correct": false
+        },
+        {
+          "text": "Tiamat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Ischtar-Tor wurde im Berliner Pergamonmuseum wiederaufgebaut.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_021",
+      "question": "Welches Ungeheuer soll am Ende der Welt den Göttervater Odin verschlingen?",
+      "answers": [
+        {
+          "text": "Der Fenriswolf",
+          "correct": true
+        },
+        {
+          "text": "Die Midgardschlange",
+          "correct": false
+        },
+        {
+          "text": "Der Drache Nidhöggr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Götter fesselten ihn zuvor mit dem Band Gleipnir, gemacht aus unmöglichen Dingen wie dem Atem der Fische.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_022",
+      "question": "Wer ist der größte Held der Trojaner in der Ilias und wird von Achilles besiegt?",
+      "answers": [
+        {
+          "text": "Hektor",
+          "correct": true
+        },
+        {
+          "text": "Paris",
+          "correct": false
+        },
+        {
+          "text": "Aeneas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er ist ein Sohn des Königs Priamos.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_023",
+      "question": "Welcher Seeräuber gilt als Held norddeutscher Sagen und soll um 1400 mit den Vitalienbrüdern die Meere unsicher gemacht haben?",
+      "answers": [
+        {
+          "text": "Klaus Störtebeker",
+          "correct": true
+        },
+        {
+          "text": "Käpt'n Blaubär",
+          "correct": false
+        },
+        {
+          "text": "Blackbeard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sein Name wird gern als „Stürz den Becher“ gedeutet, weil er einen Humpen in einem Zug geleert haben soll.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_024",
+      "question": "Wann ziehen in den Alpen traditionell die Perchten durch die Dörfer?",
+      "answers": [
+        {
+          "text": "In den Rauhnächten",
+          "correct": true
+        },
+        {
+          "text": "Zur Sommersonnenwende",
+          "correct": false
+        },
+        {
+          "text": "An Pfingsten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Man unterscheidet die „schiachen“ (hässlichen) von den „schönen“ Perchten.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_025",
+      "question": "Welcher Planet trägt den Namen des römischen Götterboten?",
+      "answers": [
+        {
+          "text": "Merkur",
+          "correct": true
+        },
+        {
+          "text": "Venus",
+          "correct": false
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er umrundet die Sonne in nur 88 Tagen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_026",
+      "question": "Wie heißen die Kriegerinnen, die Gefallene nach Walhall geleiten?",
+      "answers": [
+        {
+          "text": "Die Walküren",
+          "correct": true
+        },
+        {
+          "text": "Die Nornen",
+          "correct": false
+        },
+        {
+          "text": "Die Disen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Richard Wagner machte ihren „Ritt“ weltberühmt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_027",
+      "question": "Welcher Gott regiert bei den Griechen das Meer?",
+      "answers": [
+        {
+          "text": "Poseidon",
+          "correct": true
+        },
+        {
+          "text": "Hephaistos",
+          "correct": false
+        },
+        {
+          "text": "Apollon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sein Zeichen ist der Dreizack, und er galt auch als Verursacher von Erdbeben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_028",
+      "question": "Welcher Gott gilt in der nordischen Sage als Trickser und Unruhestifter?",
+      "answers": [
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "Baldur",
+          "correct": false
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er ist der Vater mehrerer Ungeheuer, und seine Streiche enden meist in Verwicklungen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_029",
+      "question": "Was muss Sisyphos in der Unterwelt für immer tun?",
+      "answers": [
+        {
+          "text": "Einen Felsblock einen Berg hinaufrollen",
+          "correct": true
+        },
+        {
+          "text": "Ein Fass ohne Boden füllen",
+          "correct": false
+        },
+        {
+          "text": "Ein Tuch weben, das nie fertig wird",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Von ihm stammt der Begriff „Sisyphusarbeit“ für eine mühsame, endlose Plackerei.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_030",
+      "question": "Welche Tiere ziehen den Wagen des Donnergottes Thor?",
+      "answers": [
+        {
+          "text": "Zwei Ziegenböcke",
+          "correct": true
+        },
+        {
+          "text": "Zwei Wölfe",
+          "correct": false
+        },
+        {
+          "text": "Zwei Eber",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er kann sie abends verspeisen und mit seinem Hammer am Morgen wieder zum Leben erwecken.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_031",
+      "question": "Welches Fabelwesen soll der Sage nach in einem Brunnen in Wien gehaust haben?",
+      "answers": [
+        {
+          "text": "Ein Basilisk",
+          "correct": true
+        },
+        {
+          "text": "Ein Lindwurm",
+          "correct": false
+        },
+        {
+          "text": "Ein Greif",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Basiliskenhaus steht in der Schönlaterngasse.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_032",
+      "question": "Wie viele Aufgaben musste Herakles (Herkules) laut der klassischen Überlieferung erfüllen?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 3,
+      "max": 30,
+      "unit": "Aufgaben",
+      "difficulty": "easy",
+      "fun_fact": "Er musste sie im Dienst von König Eurystheus erledigen, um eine Schuld zu sühnen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_033",
+      "question": "Wie heißt das Geisterschiff, das ewig über die Meere segeln muss?",
+      "answers": [
+        {
+          "text": "Der Fliegende Holländer",
+          "correct": true
+        },
+        {
+          "text": "Die Black Pearl",
+          "correct": false
+        },
+        {
+          "text": "Das Narrenschiff",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Richard Wagner machte den Stoff 1843 zur Oper.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_034",
+      "question": "In welcher Stadt spielt der erste Teil des Nibelungenlieds am Königshof der Burgunder?",
+      "answers": [
+        {
+          "text": "In Worms",
+          "correct": true
+        },
+        {
+          "text": "In Köln",
+          "correct": false
+        },
+        {
+          "text": "In Mainz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dort gibt es jedes Jahr Nibelungen-Festspiele vor dem Dom.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_035",
+      "question": "Welche Göttin soll der hawaiischen Sage nach im Vulkan Kīlauea wohnen?",
+      "answers": [
+        {
+          "text": "Pele",
+          "correct": true
+        },
+        {
+          "text": "Hina",
+          "correct": false
+        },
+        {
+          "text": "Laka",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die dünnen Glasfäden aus Lava heißen bis heute „Peles Haar“.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_036",
+      "question": "Welcher ägyptische Gott herrscht über das Totenreich?",
+      "answers": [
+        {
+          "text": "Osiris",
+          "correct": true
+        },
+        {
+          "text": "Set",
+          "correct": false
+        },
+        {
+          "text": "Re",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seine Haut wird oft grün dargestellt, der Farbe des neuen Wachstums.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_037",
+      "question": "Wie heißen die weiblichen Wassergeister in deutschen Sagen?",
+      "answers": [
+        {
+          "text": "Nixen",
+          "correct": true
+        },
+        {
+          "text": "Elfen",
+          "correct": false
+        },
+        {
+          "text": "Zwerginnen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die männliche Form heißt Nix oder Wassermann.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_038",
+      "question": "Wie heißt der habsburgische Landvogt, der Tell zum Schuss zwingt?",
+      "answers": [
+        {
+          "text": "Gessler",
+          "correct": true
+        },
+        {
+          "text": "Attinghausen",
+          "correct": false
+        },
+        {
+          "text": "Rudenz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er ließ einen Hut auf eine Stange stecken, vor dem sich alle verbeugen sollten.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_039",
+      "question": "Womit wird im ägyptischen Totengericht das Herz eines Toten aufgewogen?",
+      "answers": [
+        {
+          "text": "Mit einer Feder",
+          "correct": true
+        },
+        {
+          "text": "Mit einem Goldbarren",
+          "correct": false
+        },
+        {
+          "text": "Mit einem Skarabäus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Feder gehört der Göttin Maat, die für Wahrheit und Weltordnung steht.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_040",
+      "question": "Welcher Berg im Siebengebirge gilt als Schauplatz eines berühmten Kampfes von Siegfried?",
+      "answers": [
+        {
+          "text": "Der Drachenfels",
+          "correct": true
+        },
+        {
+          "text": "Der Petersberg",
+          "correct": false
+        },
+        {
+          "text": "Der Ölberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Auf ihn fährt die älteste noch betriebene Zahnradbahn Deutschlands.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_041",
+      "question": "Wie heißt der Hammer des Donnergottes Thor?",
+      "answers": [
+        {
+          "text": "Mjölnir",
+          "correct": true
+        },
+        {
+          "text": "Gungnir",
+          "correct": false
+        },
+        {
+          "text": "Gram",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nach nordischer Überlieferung stammt er aus der Werkstatt der Brüder Sindri und Brokkr.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_042",
+      "question": "Wie schützt sich der Held in der Odyssee vor dem Gesang der Sirenen?",
+      "answers": [
+        {
+          "text": "Er lässt sich an den Mast binden",
+          "correct": true
+        },
+        {
+          "text": "Er springt ins Meer",
+          "correct": false
+        },
+        {
+          "text": "Er verbindet sich die Augen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Wort „Sirene“ für Warnsignale geht auf diese Wesen zurück.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_043",
+      "question": "Wie heißt Zeus bei den Römern?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Saturn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der größte Planet unseres Sonnensystems trägt seinen Namen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_044",
+      "question": "Welches Meerestier lieferte im Mittelalter die „Einhorn-Hörner“, die auf Märkten verkauft wurden?",
+      "answers": [
+        {
+          "text": "Der Narwal",
+          "correct": true
+        },
+        {
+          "text": "Der Schwertfisch",
+          "correct": false
+        },
+        {
+          "text": "Das Walross",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Stoßzahn des Narwals kann mehr als zwei Meter lang werden.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_045",
+      "question": "Welcher Planet ist nach dem römischen Gott des Meeres benannt?",
+      "answers": [
+        {
+          "text": "Neptun",
+          "correct": true
+        },
+        {
+          "text": "Merkur",
+          "correct": false
+        },
+        {
+          "text": "Saturn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er wurde 1846 entdeckt, nachdem man seine Position zuvor berechnet hatte.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_046",
+      "question": "Bei welchem Himmelsereignis verwandelt sich ein Werwolf der Sage nach?",
+      "answers": [
+        {
+          "text": "Bei Vollmond",
+          "correct": true
+        },
+        {
+          "text": "Bei Neumond",
+          "correct": false
+        },
+        {
+          "text": "Bei einer Sonnenfinsternis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Wort „Lykanthropie“ geht auf den König Lykaon zurück, der der Sage nach in einen Wolf verwandelt wurde.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_047",
+      "question": "Wer verwandelt in der Odyssee die Gefährten des Helden in Schweine?",
+      "answers": [
+        {
+          "text": "Kirke",
+          "correct": true
+        },
+        {
+          "text": "Kalypso",
+          "correct": false
+        },
+        {
+          "text": "Medea",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ein Kraut namens Moly schützte den Helden vor ihrem Zauber.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_048",
+      "question": "Welche riesige Schlange bedroht in der ägyptischen Sage jede Nacht die Sonnenbarke?",
+      "answers": [
+        {
+          "text": "Apophis",
+          "correct": true
+        },
+        {
+          "text": "Uräus",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Ägypter sahen in ihm das Chaos, das immer wieder besiegt werden muss.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_049",
+      "question": "Welche Mischwesen haben den Oberkörper eines Menschen und den Körper eines Pferdes?",
+      "answers": [
+        {
+          "text": "Zentauren",
+          "correct": true
+        },
+        {
+          "text": "Satyrn",
+          "correct": false
+        },
+        {
+          "text": "Sirenen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Zentaur Chiron galt als weiser Lehrer vieler Helden, etwa des Achilles.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_050",
+      "question": "Welches mittelalterliche Werk aus Island überliefert die nordische Götter- und Heldensage?",
+      "answers": [
+        {
+          "text": "Die Edda",
+          "correct": true
+        },
+        {
+          "text": "Das Nibelungenlied",
+          "correct": false
+        },
+        {
+          "text": "Das Kalevala",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Prosa-Edda wurde von dem Isländer Snorri Sturluson verfasst.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_051",
+      "question": "Was passiert der Sage nach, wenn Frau Holle ihre Betten ausschüttelt?",
+      "answers": [
+        {
+          "text": "Es schneit",
+          "correct": true
+        },
+        {
+          "text": "Es donnert",
+          "correct": false
+        },
+        {
+          "text": "Es wird neblig",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Hessen heißt es bis heute, Frau Holle mache ihr Bett, wenn es schneit.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_052",
+      "question": "Welche drei Tiere vereint die Chimäre der griechischen Sage in einem Wesen?",
+      "answers": [
+        {
+          "text": "Löwe, Ziege und Schlange",
+          "correct": true
+        },
+        {
+          "text": "Wolf, Adler und Schlange",
+          "correct": false
+        },
+        {
+          "text": "Löwe, Bär und Drache",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Wort „Chimäre“ steht heute auch für ein Trugbild.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_053",
+      "question": "Worauf reitet der Lügenbaron Münchhausen durch die Luft?",
+      "answers": [
+        {
+          "text": "Auf einer Kanonenkugel",
+          "correct": true
+        },
+        {
+          "text": "Auf einem Adler",
+          "correct": false
+        },
+        {
+          "text": "Auf einem Besen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hieronymus von Münchhausen war eine echte Person und stammte aus Bodenwerder an der Weser.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_054",
+      "question": "Welchen Tierkopf trägt der ägyptische Totengott Anubis?",
+      "answers": [
+        {
+          "text": "Einen Schakalkopf",
+          "correct": true
+        },
+        {
+          "text": "Einen Falkenkopf",
+          "correct": false
+        },
+        {
+          "text": "Einen Ibiskopf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er galt als Beschützer der Einbalsamierer.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_055",
+      "question": "Der Name welches Sportartikelherstellers geht auf die griechische Siegesgöttin zurück?",
+      "answers": [
+        {
+          "text": "Nike",
+          "correct": true
+        },
+        {
+          "text": "Adidas",
+          "correct": false
+        },
+        {
+          "text": "Puma",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Firma hieß anfangs Blue Ribbon Sports.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_056",
+      "question": "Welcher Held besiegte die Medusa, deren Blick Menschen zu Stein machte?",
+      "answers": [
+        {
+          "text": "Perseus",
+          "correct": true
+        },
+        {
+          "text": "Theseus",
+          "correct": false
+        },
+        {
+          "text": "Jason",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er soll dabei einen blank polierten Schild als Spiegel benutzt haben, um ihr nicht direkt in die Augen zu sehen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_057",
+      "question": "Welches Tier ist der ägyptischen Göttin Bastet heilig?",
+      "answers": [
+        {
+          "text": "Die Katze",
+          "correct": true
+        },
+        {
+          "text": "Das Krokodil",
+          "correct": false
+        },
+        {
+          "text": "Der Ibis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bei Bubastis fand man Tausende Katzenmumien.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_058",
+      "question": "Wie lautet die Lösung des Rätsels der Sphinx von Theben: Was geht morgens auf vier, mittags auf zwei und abends auf drei Beinen?",
+      "answers": [
+        {
+          "text": "Der Mensch",
+          "correct": true
+        },
+        {
+          "text": "Die Zeit",
+          "correct": false
+        },
+        {
+          "text": "Ein Hund",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ödipus löste das Rätsel, woraufhin sich die Sphinx der Sage nach in den Abgrund stürzte.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_059",
+      "question": "Welcher Dichter schrieb „Ich weiß nicht, was soll es bedeuten“ über die Loreley?",
+      "answers": [
+        {
+          "text": "Heinrich Heine",
+          "correct": true
+        },
+        {
+          "text": "Johann Wolfgang von Goethe",
+          "correct": false
+        },
+        {
+          "text": "Joseph von Eichendorff",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Figur der Loreley hat sich um 1800 der Dichter Clemens Brentano ausgedacht, die bekannte Melodie stammt von Friedrich Silcher.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_060",
+      "question": "Welche zwei Ungeheuer lauern in der Odyssee an einer engen Meeresstraße?",
+      "answers": [
+        {
+          "text": "Skylla und Charybdis",
+          "correct": true
+        },
+        {
+          "text": "Hydra und Kerberos",
+          "correct": false
+        },
+        {
+          "text": "Kraken und Medusa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Man setzt die Meerenge oft mit der Straße von Messina gleich.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_061",
+      "question": "Wie heißt das finnische Nationalepos, das auf alte Volkslieder zurückgeht?",
+      "answers": [
+        {
+          "text": "Das Kalevala",
+          "correct": true
+        },
+        {
+          "text": "Die Edda",
+          "correct": false
+        },
+        {
+          "text": "Der Beowulf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elias Lönnrot stellte es im 19. Jahrhundert aus gesammelten Liedern zusammen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_062",
+      "question": "Welche Göttin wölbt sich in der ägyptischen Mythologie als Himmel über die Erde?",
+      "answers": [
+        {
+          "text": "Nut",
+          "correct": true
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        },
+        {
+          "text": "Nephthys",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ihr Gatte Geb ist der Gott der Erde.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_063",
+      "question": "Wie heißt das heilige Buch der K'iche'-Maya, das die Schöpfungsgeschichte erzählt?",
+      "answers": [
+        {
+          "text": "Popol Vuh",
+          "correct": true
+        },
+        {
+          "text": "Codex Mendoza",
+          "correct": false
+        },
+        {
+          "text": "Chilam Balam",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der überlieferte Text wurde im 16. Jahrhundert in lateinischer Schrift aufgeschrieben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_064",
+      "question": "Wie viele Musen gibt es in der griechischen Mythologie nach Hesiod?",
+      "type": "estimate",
+      "answer": 9,
+      "min": 2,
+      "max": 25,
+      "unit": "Musen",
+      "difficulty": "medium",
+      "fun_fact": "Ihre Mutter ist die Titanin Mnemosyne, die Göttin der Erinnerung.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_065",
+      "question": "Welches Wesen mit Stierkopf lebte im Labyrinth auf Kreta?",
+      "answers": [
+        {
+          "text": "Der Minotaurus",
+          "correct": true
+        },
+        {
+          "text": "Der Zyklop",
+          "correct": false
+        },
+        {
+          "text": "Der Zentaur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Labyrinth soll der Baumeister Dädalus für König Minos entworfen haben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_066",
+      "question": "Wie heißt die Erscheinung, bei der sich der eigene Schatten riesig auf Nebelwolken abzeichnet und die nach einem Harzberg benannt ist?",
+      "answers": [
+        {
+          "text": "Brockengespenst",
+          "correct": true
+        },
+        {
+          "text": "Fata Morgana",
+          "correct": false
+        },
+        {
+          "text": "Irrlicht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Berg ist mit gut 1.140 Metern der höchste im Harz.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_067",
+      "question": "Was bewirkt Siegfrieds Tarnkappe im Nibelungenlied?",
+      "answers": [
+        {
+          "text": "Sie macht ihn unsichtbar",
+          "correct": true
+        },
+        {
+          "text": "Sie lässt ihn fliegen",
+          "correct": false
+        },
+        {
+          "text": "Sie verwandelt ihn in ein Tier",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eigentlich ist sie ein Umhang: Das mittelhochdeutsche Wort „kappe“ meinte einen Mantel mit Kapuze.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_068",
+      "question": "Wie heißt die römische Göttin der Weisheit?",
+      "answers": [
+        {
+          "text": "Minerva",
+          "correct": true
+        },
+        {
+          "text": "Venus",
+          "correct": false
+        },
+        {
+          "text": "Juno",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihr heiliges Tier war die Eule.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_069",
+      "question": "Was für ein Mischwesen ist der bayerische Wolpertinger?",
+      "answers": [
+        {
+          "text": "Ein Hase mit Geweih und Flügeln",
+          "correct": true
+        },
+        {
+          "text": "Ein Fisch mit Vogelkopf",
+          "correct": false
+        },
+        {
+          "text": "Eine Ente mit Bärenkopf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Präparierte Exemplare sind im Deutschen Jagd- und Fischereimuseum in München zu sehen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_070",
+      "question": "Wen versucht der Erlkönig in Goethes Ballade zu locken?",
+      "answers": [
+        {
+          "text": "Ein Kind",
+          "correct": true
+        },
+        {
+          "text": "Einen Soldaten",
+          "correct": false
+        },
+        {
+          "text": "Eine Prinzessin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Name geht vermutlich auf eine Fehlübersetzung des dänischen „Elfenkönigs“ durch Herder zurück.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_071",
+      "question": "Mit welchem Instrument lockt der Rattenfänger von Hameln die Ratten und später die Kinder aus der Stadt?",
+      "answers": [
+        {
+          "text": "Mit einer Flöte",
+          "correct": true
+        },
+        {
+          "text": "Mit einem Dudelsack",
+          "correct": false
+        },
+        {
+          "text": "Mit einer Trommel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Als Datum der Sage nennt die Überlieferung den 26. Juni 1284.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_072",
+      "question": "Wer fand mithilfe eines Fadens wieder aus dem kretischen Labyrinth heraus?",
+      "answers": [
+        {
+          "text": "Theseus",
+          "correct": true
+        },
+        {
+          "text": "Perseus",
+          "correct": false
+        },
+        {
+          "text": "Odysseus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Den Faden hatte ihm die Königstochter Ariadne zugesteckt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_073",
+      "question": "An welchem Fluss ragt der Loreley-Felsen empor?",
+      "answers": [
+        {
+          "text": "Am Rhein",
+          "correct": true
+        },
+        {
+          "text": "An der Mosel",
+          "correct": false
+        },
+        {
+          "text": "Am Neckar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Fels bei St. Goarshausen ragt mehr als 130 Meter über den Fluss.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_074",
+      "question": "Wie heißen die beiden Raben, die Odin die Neuigkeiten der Welt zutragen?",
+      "answers": [
+        {
+          "text": "Hugin und Munin",
+          "correct": true
+        },
+        {
+          "text": "Geri und Freki",
+          "correct": false
+        },
+        {
+          "text": "Ratatöskr und Nidhöggr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ihre Namen bedeuten ungefähr „Gedanke“ und „Erinnerung“.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_075",
+      "question": "Welches Tier musste Herakles in seiner ersten Aufgabe bezwingen?",
+      "answers": [
+        {
+          "text": "Den Nemeischen Löwen",
+          "correct": true
+        },
+        {
+          "text": "Die Chimäre",
+          "correct": false
+        },
+        {
+          "text": "Den Minotaurus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Fell des Löwen war unverwundbar, danach trug Herakles es als Umhang.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_076",
+      "question": "Welche Lehmfigur soll Rabbi Löw der Prager Sage nach zum Leben erweckt haben?",
+      "answers": [
+        {
+          "text": "Der Golem",
+          "correct": true
+        },
+        {
+          "text": "Der Homunculus",
+          "correct": false
+        },
+        {
+          "text": "Der Wichtel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er soll auf dem Dachboden der Altneuschul liegen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_077",
+      "question": "Was blieb in der Sage von Pandora am Ende im Gefäß zurück?",
+      "answers": [
+        {
+          "text": "Die Hoffnung",
+          "correct": true
+        },
+        {
+          "text": "Die Angst",
+          "correct": false
+        },
+        {
+          "text": "Der Reichtum",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Aus dem Krug (griechisch pithos) wurde erst in der Renaissance die „Büchse“ der Pandora.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_078",
+      "question": "Wie heißt das ägyptische Henkelkreuz, das für das Leben steht?",
+      "answers": [
+        {
+          "text": "Anch",
+          "correct": true
+        },
+        {
+          "text": "Djed",
+          "correct": false
+        },
+        {
+          "text": "Uas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Bildern reichen Götter es oft dem Pharao.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_079",
+      "question": "Wie heißen die Schriftzeichen, die Odin der Sage nach entdeckte?",
+      "answers": [
+        {
+          "text": "Runen",
+          "correct": true
+        },
+        {
+          "text": "Hieroglyphen",
+          "correct": false
+        },
+        {
+          "text": "Keilschrift",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das älteste Runenalphabet heißt nach seinen ersten sechs Zeichen „Futhark“.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_080",
+      "question": "Welche ägyptische Göttin wird mit Kuhohren oder Kuhhörnern dargestellt?",
+      "answers": [
+        {
+          "text": "Hathor",
+          "correct": true
+        },
+        {
+          "text": "Bastet",
+          "correct": false
+        },
+        {
+          "text": "Sachmet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie war die Göttin der Liebe, der Musik und des Tanzes.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_081",
+      "question": "Aus was steigt der Vogel Phönix der Legende nach neu empor?",
+      "answers": [
+        {
+          "text": "Aus der Asche",
+          "correct": true
+        },
+        {
+          "text": "Aus dem Wasser",
+          "correct": false
+        },
+        {
+          "text": "Aus einem Vulkan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ein Sternbild am Südhimmel trägt seinen Namen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_082",
+      "question": "In welchem Gebirge ist der Berggeist Rübezahl zu Hause?",
+      "answers": [
+        {
+          "text": "Im Riesengebirge",
+          "correct": true
+        },
+        {
+          "text": "Im Harz",
+          "correct": false
+        },
+        {
+          "text": "Im Schwarzwald",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Riesengebirge liegt heute an der Grenze zwischen Polen und Tschechien.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_083",
+      "question": "Welchem antiken Dichter wird die Ilias zugeschrieben?",
+      "answers": [
+        {
+          "text": "Homer",
+          "correct": true
+        },
+        {
+          "text": "Hesiod",
+          "correct": false
+        },
+        {
+          "text": "Vergil",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ob es Homer wirklich gab, ist unter Fachleuten bis heute umstritten.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_084",
+      "question": "Welcher japanische Wasserdämon trägt eine Wasserschale auf dem Kopf?",
+      "answers": [
+        {
+          "text": "Der Kappa",
+          "correct": true
+        },
+        {
+          "text": "Der Tengu",
+          "correct": false
+        },
+        {
+          "text": "Der Oni",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nach ihm ist eine Sushi-Rolle mit Gurke benannt, denn Gurken sollen seine Leibspeise sein.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_085",
+      "question": "Wie heißt der römische Gott der Liebe, der mit Pfeil und Bogen dargestellt wird?",
+      "answers": [
+        {
+          "text": "Amor",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Merkur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sein griechisches Gegenstück heißt Eros.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_086",
+      "question": "Wie hieß der Donnergott der alten Slawen?",
+      "answers": [
+        {
+          "text": "Perun",
+          "correct": true
+        },
+        {
+          "text": "Veles",
+          "correct": false
+        },
+        {
+          "text": "Svarog",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Eiche war ihm heilig.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_087",
+      "question": "Wer ist die Ehefrau von Odin?",
+      "answers": [
+        {
+          "text": "Frigg",
+          "correct": true
+        },
+        {
+          "text": "Freya",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sif, die Frau Thors, soll goldenes Haar haben, das ihr einmal abgeschnitten und durch neues aus Gold ersetzt wurde.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_088",
+      "question": "Wie heißt der Teufel, mit dem Doktor Faust in Goethes Drama einen Pakt schließt?",
+      "answers": [
+        {
+          "text": "Mephisto",
+          "correct": true
+        },
+        {
+          "text": "Luzifer",
+          "correct": false
+        },
+        {
+          "text": "Beelzebub",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Sage geht vermutlich auf einen Wanderarzt und Wahrsager namens Faust zurück, der um 1540 starb.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_089",
+      "question": "Welcher ägyptische Gott wird mit Falkenkopf dargestellt?",
+      "answers": [
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Thot",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Horusauge war ein beliebtes Schutzsymbol.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_090",
+      "question": "Nach welcher Göttin ist die Stadt Athen benannt?",
+      "answers": [
+        {
+          "text": "Athene",
+          "correct": true
+        },
+        {
+          "text": "Hera",
+          "correct": false
+        },
+        {
+          "text": "Artemis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Auf der Akropolis steht der Parthenon, der ihr als Tempel diente.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_091",
+      "question": "Welcher Riese soll der irischen Sage nach den Giant's Causeway gebaut haben?",
+      "answers": [
+        {
+          "text": "Fionn mac Cumhaill",
+          "correct": true
+        },
+        {
+          "text": "Cú Chulainn",
+          "correct": false
+        },
+        {
+          "text": "Brian Boru",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Damm besteht aus rund 40.000 Basaltsäulen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_092",
+      "question": "Auf welcher Wiese am Vierwaldstättersee schworen die Eidgenossen der Sage nach ihren Bund?",
+      "answers": [
+        {
+          "text": "Auf dem Rütli",
+          "correct": true
+        },
+        {
+          "text": "Auf dem Mythenstein",
+          "correct": false
+        },
+        {
+          "text": "Auf der Rigi",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Schweiz feiert ihren Nationalfeiertag am 1. August.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_093",
+      "question": "Welcher ägyptische Gott gilt als Herr der Wüste, der Stürme und des Chaos?",
+      "answers": [
+        {
+          "text": "Set",
+          "correct": true
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Welches Tier sein Kopf darstellen soll, ist bis heute nicht geklärt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_094",
+      "question": "Welche gehörnten Dämonen mit Eisenkeule vertreibt man in Japan beim Setsubun-Fest mit Bohnen?",
+      "answers": [
+        {
+          "text": "Die Oni",
+          "correct": true
+        },
+        {
+          "text": "Die Kappa",
+          "correct": false
+        },
+        {
+          "text": "Die Tanuki",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dabei ruft man: „Dämonen raus, Glück herein!“",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_095",
+      "question": "Welches Seeungeheuer der nordischen Seemannssagen soll mit riesigen Armen ganze Schiffe in die Tiefe ziehen?",
+      "answers": [
+        {
+          "text": "Der Kraken",
+          "correct": true
+        },
+        {
+          "text": "Der Leviathan",
+          "correct": false
+        },
+        {
+          "text": "Die Hydra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Vorbild könnten Riesenkalmare gewesen sein.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_096",
+      "question": "Wie viele Jahre brauchte Odysseus nach dem Ende des Trojanischen Krieges, um nach Ithaka heimzukehren?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 40,
+      "unit": "Jahre",
+      "difficulty": "medium",
+      "fun_fact": "Allein bei der Nymphe Kalypso hielt es ihn sieben Jahre fest.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_097",
+      "question": "Wer bringt die Toten in der griechischen Sage über den Fluss in die Unterwelt?",
+      "answers": [
+        {
+          "text": "Der Fährmann Charon",
+          "correct": true
+        },
+        {
+          "text": "Der Götterbote Hermes",
+          "correct": false
+        },
+        {
+          "text": "Der Hirte Pan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Den Toten legte man eine Münze unter die Zunge, damit sie den Fährlohn zahlen konnten.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_098",
+      "question": "Nach welchem germanischen Gott ist der Donnerstag benannt?",
+      "answers": [
+        {
+          "text": "Donar (Thor)",
+          "correct": true
+        },
+        {
+          "text": "Wodan (Odin)",
+          "correct": false
+        },
+        {
+          "text": "Baldur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im Englischen verrät es der Name noch deutlicher: Thursday.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_099",
+      "question": "Welche ägyptische Göttin gilt als große Mutter und Meisterin der Magie?",
+      "answers": [
+        {
+          "text": "Isis",
+          "correct": true
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        },
+        {
+          "text": "Nut",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihr Kult verbreitete sich später bis ins Römische Reich.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_100",
+      "question": "Womit wird der Lichtgott Baldur in der nordischen Sage getötet?",
+      "answers": [
+        {
+          "text": "Mit einem Mistelzweig",
+          "correct": true
+        },
+        {
+          "text": "Mit einem Eibenpfeil",
+          "correct": false
+        },
+        {
+          "text": "Mit einem Feuerstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Alle Dinge hatten geschworen, ihm nicht zu schaden, nur die Mistel hatte man übersehen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_101",
+      "question": "Wie heißt das geflügelte Pferd der griechischen Sage?",
+      "answers": [
+        {
+          "text": "Pegasus",
+          "correct": true
+        },
+        {
+          "text": "Sleipnir",
+          "correct": false
+        },
+        {
+          "text": "Bukephalos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Sternbild Pegasus am Herbsthimmel trägt seinen Namen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_102",
+      "question": "In welchem Gebirge soll der Yeti leben?",
+      "answers": [
+        {
+          "text": "Im Himalaya",
+          "correct": true
+        },
+        {
+          "text": "In den Anden",
+          "correct": false
+        },
+        {
+          "text": "In den Alpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Wort stammt aus der Sprache der Sherpa.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_103",
+      "question": "Wer schmiedet in der nordischen Sage die Schätze der Götter?",
+      "answers": [
+        {
+          "text": "Die Zwerge",
+          "correct": true
+        },
+        {
+          "text": "Die Elfen",
+          "correct": false
+        },
+        {
+          "text": "Die Trolle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sie leben in einer Welt namens Nidavellir tief unter der Erde.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_104",
+      "question": "Welcher ägyptische Gott mit Ibiskopf galt als Schreiber der Götter?",
+      "answers": [
+        {
+          "text": "Thot",
+          "correct": true
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        },
+        {
+          "text": "Chnum",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Als Gott der Weisheit galt er auch als Erfinder der Schrift.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_105",
+      "question": "Wie heißt die Götterburg der Asen in der nordischen Mythologie?",
+      "answers": [
+        {
+          "text": "Asgard",
+          "correct": true
+        },
+        {
+          "text": "Midgard",
+          "correct": false
+        },
+        {
+          "text": "Utgard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Midgard, die Welt der Menschen, liegt der Sage nach in der Mitte.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_106",
+      "question": "Mit welchem Instrument bezauberte Orpheus sogar die Herrscher der Unterwelt?",
+      "answers": [
+        {
+          "text": "Mit der Leier",
+          "correct": true
+        },
+        {
+          "text": "Mit der Panflöte",
+          "correct": false
+        },
+        {
+          "text": "Mit der Trommel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er wollte seine Frau Eurydike zurückholen und sah sich auf dem Rückweg zu früh nach ihr um.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_107",
+      "question": "In welchem Berg schläft Kaiser Barbarossa der Sage nach?",
+      "answers": [
+        {
+          "text": "Im Kyffhäuser",
+          "correct": true
+        },
+        {
+          "text": "Im Hesselberg",
+          "correct": false
+        },
+        {
+          "text": "Im Feldberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sein roter Bart soll schon durch den steinernen Tisch gewachsen sein, an dem er sitzt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_108",
+      "question": "Welche Körperstelle machte den Helden Achilles verwundbar?",
+      "answers": [
+        {
+          "text": "Die Ferse",
+          "correct": true
+        },
+        {
+          "text": "Das Knie",
+          "correct": false
+        },
+        {
+          "text": "Die Schulter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nach einer späteren Überlieferung hatte seine Mutter ihn als Baby in den Fluss Styx getaucht, nur die Ferse blieb trocken.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_109",
+      "question": "Wen heiratet Siegfried im Nibelungenlied?",
+      "answers": [
+        {
+          "text": "Kriemhild",
+          "correct": true
+        },
+        {
+          "text": "Brünhild",
+          "correct": false
+        },
+        {
+          "text": "Ute",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie rächt sich später furchtbar für den Tod ihres Mannes.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_110",
+      "question": "Welcher trojanische Prinz brachte Helena nach Troja und löste damit den Krieg aus?",
+      "answers": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Hektor",
+          "correct": false
+        },
+        {
+          "text": "Aeneas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er hatte zuvor in einem Streit von drei Göttinnen den Preis für die Schönste vergeben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_111",
+      "question": "Was ist Till Eulenspiegel in den alten Geschichten aus Norddeutschland?",
+      "answers": [
+        {
+          "text": "Ein Schelm",
+          "correct": true
+        },
+        {
+          "text": "Ein Raubritter",
+          "correct": false
+        },
+        {
+          "text": "Ein Ratsherr",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Mölln in Schleswig-Holstein zeigt man bis heute einen Grabstein von ihm.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_112",
+      "question": "Wie heißt die Herrscherin über das Totenreich in der nordischen Sage?",
+      "answers": [
+        {
+          "text": "Hel",
+          "correct": true
+        },
+        {
+          "text": "Freya",
+          "correct": false
+        },
+        {
+          "text": "Skadi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das deutsche Wort „Hölle“ ist sprachlich mit ihrem Namen verwandt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_113",
+      "question": "Welche Hexe der slawischen Märchen lebt in einem Haus auf Hühnerbeinen?",
+      "answers": [
+        {
+          "text": "Baba Jaga",
+          "correct": true
+        },
+        {
+          "text": "Rusalka",
+          "correct": false
+        },
+        {
+          "text": "Koschtschei",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie fliegt der Sage nach in einem Mörser durch die Luft.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_114",
+      "question": "Wer ist in der nordischen Mythologie der oberste Gott?",
+      "answers": [
+        {
+          "text": "Odin",
+          "correct": true
+        },
+        {
+          "text": "Thor",
+          "correct": false
+        },
+        {
+          "text": "Loki",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sein eines Auge soll er für einen Trunk aus Mimirs Weisheitsbrunnen geopfert haben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_115",
+      "question": "Welches Raumfahrtprogramm brachte Menschen zum Mond und trägt den Namen eines griechischen Gottes?",
+      "answers": [
+        {
+          "text": "Apollo",
+          "correct": true
+        },
+        {
+          "text": "Skylab",
+          "correct": false
+        },
+        {
+          "text": "Voyager",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Gott Apollon steht in der Mythologie für Licht, Musik und Weissagung.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_116",
+      "question": "Auf welchem Berg in Hessen soll Frau Holle der Sage nach wohnen?",
+      "answers": [
+        {
+          "text": "Auf dem Hohen Meißner",
+          "correct": true
+        },
+        {
+          "text": "Auf dem Feldberg",
+          "correct": false
+        },
+        {
+          "text": "Auf der Wasserkuppe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dort liegt der Frau-Holle-Teich, in dem der Sage nach der Eingang zu ihrem Reich war.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_117",
+      "question": "Welcher Käfer galt den alten Ägyptern als Sinnbild der aufgehenden Sonne?",
+      "answers": [
+        {
+          "text": "Der Skarabäus",
+          "correct": true
+        },
+        {
+          "text": "Der Marienkäfer",
+          "correct": false
+        },
+        {
+          "text": "Der Hirschkäfer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Mistkäfer rollt eine Kugel vor sich her, ein Bild für die Sonne, die über den Himmel wandert.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_118",
+      "question": "Welches Ungeheuer erschlägt Siegfried der Sage nach?",
+      "answers": [
+        {
+          "text": "Einen Drachen",
+          "correct": true
+        },
+        {
+          "text": "Einen Riesen",
+          "correct": false
+        },
+        {
+          "text": "Einen Basilisken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Im Drachenblut gebadet, wurde er laut Sage fast unverwundbar.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_119",
+      "question": "Wer ist der griechische Gott des Weines und des Rausches?",
+      "answers": [
+        {
+          "text": "Dionysos",
+          "correct": true
+        },
+        {
+          "text": "Hephaistos",
+          "correct": false
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Römer nannten ihn Bacchus.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_120",
+      "question": "Nach welchem griechischen Hirtengott ist das Wort „Panik“ benannt?",
+      "answers": [
+        {
+          "text": "Pan",
+          "correct": true
+        },
+        {
+          "text": "Hermes",
+          "correct": false
+        },
+        {
+          "text": "Dionysos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sein plötzlicher Schrei in der Wildnis soll Wanderer in Angst versetzt haben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_121",
+      "question": "Was schießt Wilhelm Tell seinem Sohn vom Kopf?",
+      "answers": [
+        {
+          "text": "Einen Apfel",
+          "correct": true
+        },
+        {
+          "text": "Eine Birne",
+          "correct": false
+        },
+        {
+          "text": "Eine Nuss",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Friedrich Schiller machte die Sage 1804 mit seinem Drama weltberühmt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_122",
+      "question": "Womit wollten die Schildbürger Sonnenlicht in ihr fensterloses Rathaus tragen?",
+      "answers": [
+        {
+          "text": "Mit Säcken und Eimern",
+          "correct": true
+        },
+        {
+          "text": "Mit Spiegeln",
+          "correct": false
+        },
+        {
+          "text": "Mit Laternen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Volksbuch über die Schildbürger erschien im späten 16. Jahrhundert.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_123",
+      "question": "Welche Göttin hütet die Äpfel der ewigen Jugend?",
+      "answers": [
+        {
+          "text": "Idun",
+          "correct": true
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Als sie einmal an Riesen ausgeliefert wurde, begannen die Götter zu altern.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_124",
+      "question": "Wie heißt der Vater von Zeus, den er der Sage nach entthront?",
+      "answers": [
+        {
+          "text": "Kronos",
+          "correct": true
+        },
+        {
+          "text": "Uranos",
+          "correct": false
+        },
+        {
+          "text": "Hades",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Kronos soll seine Kinder aus Angst vor einer Weissagung verschluckt haben, doch eines von ihnen entkam.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_125",
+      "question": "Wer tötet Siegfried im Nibelungenlied hinterrücks?",
+      "answers": [
+        {
+          "text": "Hagen von Tronje",
+          "correct": true
+        },
+        {
+          "text": "König Gunther",
+          "correct": false
+        },
+        {
+          "text": "König Etzel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er gilt als der treueste und härteste Gefolgsmann des Burgunderkönigs.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_126",
+      "question": "Welches Tier steckt hinter dem japanischen Yōkai Kitsune?",
+      "answers": [
+        {
+          "text": "Der Fuchs",
+          "correct": true
+        },
+        {
+          "text": "Der Dachs",
+          "correct": false
+        },
+        {
+          "text": "Die Katze",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je mehr Schwänze er hat, desto mächtiger gilt der Fuchsgeist.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_127",
+      "question": "Wie viele Beine hat Odins Pferd Sleipnir?",
+      "answers": [
+        {
+          "text": "Acht",
+          "correct": true
+        },
+        {
+          "text": "Sechs",
+          "correct": false
+        },
+        {
+          "text": "Zwölf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nach den alten Quellen wurde es von einer Stute geboren, die in Wahrheit ein verwandelter Gott war.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_128",
+      "question": "Wie viele Augen hatte der Riese Argos Panoptes in der gängigen Erzählung?",
+      "type": "estimate",
+      "answer": 100,
+      "min": 10,
+      "max": 400,
+      "unit": "Augen",
+      "difficulty": "hard",
+      "fun_fact": "Nach seinem Tod sollen seine Augen laut Ovid den Schwanz des Pfaus geschmückt haben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_129",
+      "question": "Wer schlug 1930 den Namen Pluto für den neu entdeckten Himmelskörper vor?",
+      "answers": [
+        {
+          "text": "Ein elfjähriges Mädchen",
+          "correct": true
+        },
+        {
+          "text": "Ein Science-Fiction-Autor",
+          "correct": false
+        },
+        {
+          "text": "Der Entdecker selbst",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Venetia Burney aus Oxford interessierte sich für Sagen und fand den Herrscher der Unterwelt passend für die dunkle, ferne Welt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_130",
+      "question": "Welcher Gott bewacht die Götterbrücke und hat ein besonders scharfes Gehör?",
+      "answers": [
+        {
+          "text": "Heimdall",
+          "correct": true
+        },
+        {
+          "text": "Tyr",
+          "correct": false
+        },
+        {
+          "text": "Baldur",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sein Horn soll alle Götter alarmieren, wenn der Weltuntergang beginnt.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_131",
+      "question": "Auf welchem Berg wohnen die griechischen Götter?",
+      "answers": [
+        {
+          "text": "Auf dem Olymp",
+          "correct": true
+        },
+        {
+          "text": "Auf dem Parnass",
+          "correct": false
+        },
+        {
+          "text": "Auf dem Ätna",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Olymp ist mit knapp 2.920 Metern der höchste Berg Griechenlands.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_132",
+      "question": "Welche Tochter der Demeter muss einen Teil des Jahres in der Unterwelt verbringen?",
+      "answers": [
+        {
+          "text": "Persephone",
+          "correct": true
+        },
+        {
+          "text": "Hera",
+          "correct": false
+        },
+        {
+          "text": "Athene",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Schuld daran ist der Sage nach ein Granatapfel, von dem sie dort gegessen hat.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_133",
+      "question": "Wer herrscht in der griechischen Mythologie über die Unterwelt?",
+      "answers": [
+        {
+          "text": "Hades",
+          "correct": true
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        },
+        {
+          "text": "Hermes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Den Eingang soll der Hund Kerberos bewachen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_134",
+      "question": "Wie heißt die riesige Schlange, die in der nordischen Sage die Welt der Menschen umschlingt?",
+      "answers": [
+        {
+          "text": "Jörmungandr",
+          "correct": true
+        },
+        {
+          "text": "Fafnir",
+          "correct": false
+        },
+        {
+          "text": "Nidhöggr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Thor soll einmal versucht haben, sie mit einem Ochsenkopf als Köder zu angeln.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_135",
+      "question": "Welches Wesen kündigt in der irischen Sage mit Klagelauten einen Todesfall an?",
+      "answers": [
+        {
+          "text": "Die Banshee",
+          "correct": true
+        },
+        {
+          "text": "Der Leprechaun",
+          "correct": false
+        },
+        {
+          "text": "Der Pooka",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ihr Name bedeutet „Frau aus dem Feenhügel“.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_136",
+      "question": "Was hütet der irische Kobold Leprechaun der Sage nach am Ende des Regenbogens?",
+      "answers": [
+        {
+          "text": "Einen Topf voll Gold",
+          "correct": true
+        },
+        {
+          "text": "Eine Schatzkarte",
+          "correct": false
+        },
+        {
+          "text": "Einen Zauberstab",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In der Folklore wird er oft als Schuhmacher beschrieben.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_137",
+      "question": "Wie heißt die gefiederte Schlange der aztekischen Mythologie?",
+      "answers": [
+        {
+          "text": "Quetzalcoatl",
+          "correct": true
+        },
+        {
+          "text": "Huitzilopochtli",
+          "correct": false
+        },
+        {
+          "text": "Tlaloc",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bei den Maya hieß sie Kukulkan, ihr zu Ehren steht eine Pyramide in Chichén Itzá.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_138",
+      "question": "Welche nordische Göttin steht für Liebe, Schönheit und Fruchtbarkeit?",
+      "answers": [
+        {
+          "text": "Freya",
+          "correct": true
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Hel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihren Wagen sollen zwei Katzen ziehen, und ihr gehört das kostbare Halsband Brisingamen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_139",
+      "question": "Wie hält Penelope in der Odyssee ihre Freier hin?",
+      "answers": [
+        {
+          "text": "Sie webt ein Tuch und trennt es nachts wieder auf",
+          "correct": true
+        },
+        {
+          "text": "Sie verlangt von jedem ein Rätsel",
+          "correct": false
+        },
+        {
+          "text": "Sie behauptet, mit einem Gott verheiratet zu sein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihr Sohn heißt Telemachos.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_140",
+      "question": "Nach welchem römischen Kriegsgott ist der Monat März benannt?",
+      "answers": [
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Janus",
+          "correct": false
+        },
+        {
+          "text": "Neptun",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mars gilt in der römischen Sage auch als Vater von Romulus und Remus.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_141",
+      "question": "Welcher Zwergenkönig soll der Sage nach den Rosengarten in den Dolomiten besitzen?",
+      "answers": [
+        {
+          "text": "Laurin",
+          "correct": true
+        },
+        {
+          "text": "Alberich",
+          "correct": false
+        },
+        {
+          "text": "Oberon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das abendliche Alpenglühen erklärt die Sage damit, dass Laurin seine Rosen verzauberte.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_142",
+      "question": "Was passiert in der Sage mit allem, was König Midas berührt?",
+      "answers": [
+        {
+          "text": "Es verwandelt sich in Gold",
+          "correct": true
+        },
+        {
+          "text": "Es verwandelt sich in Stein",
+          "correct": false
+        },
+        {
+          "text": "Es wird unsichtbar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nach Ovid befreite er sich von der Gabe, indem er im Fluss Paktolos badete.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_143",
+      "question": "Wie heißen die Schicksalsgöttinnen, die am Brunnen unter dem Weltenbaum wohnen?",
+      "answers": [
+        {
+          "text": "Die Nornen",
+          "correct": true
+        },
+        {
+          "text": "Die Walküren",
+          "correct": false
+        },
+        {
+          "text": "Die Rheintöchter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie heißen Urd, Verdandi und Skuld und stehen für Vergangenes, Gegenwärtiges und Künftiges.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_144",
+      "question": "Welches Tier zog Romulus und Remus der Sage nach als Babys auf?",
+      "answers": [
+        {
+          "text": "Eine Wölfin",
+          "correct": true
+        },
+        {
+          "text": "Eine Bärin",
+          "correct": false
+        },
+        {
+          "text": "Eine Ziege",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Romulus gründete später Rom und wurde sein erster König.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_145",
+      "question": "Wer hütet in Wagners „Rheingold“ das Gold im Fluss?",
+      "answers": [
+        {
+          "text": "Die Rheintöchter",
+          "correct": true
+        },
+        {
+          "text": "Die Walküren",
+          "correct": false
+        },
+        {
+          "text": "Die Nornen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Zwerg Alberich raubt es und schmiedet daraus einen Ring.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_146",
+      "question": "Wie heißt der Sonnengott der alten Ägypter?",
+      "answers": [
+        {
+          "text": "Re",
+          "correct": true
+        },
+        {
+          "text": "Osiris",
+          "correct": false
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er fuhr der Sage nach täglich in einer Barke über den Himmel.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_147",
+      "question": "Was brachte der Titan Prometheus den Menschen?",
+      "answers": [
+        {
+          "text": "Das Feuer",
+          "correct": true
+        },
+        {
+          "text": "Den Weizen",
+          "correct": false
+        },
+        {
+          "text": "Die Schrift",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zur Strafe soll er an einen Felsen im Kaukasus gekettet worden sein.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_148",
+      "question": "Wie heißt die griechische Göttin der Liebe und Schönheit?",
+      "answers": [
+        {
+          "text": "Aphrodite",
+          "correct": true
+        },
+        {
+          "text": "Athene",
+          "correct": false
+        },
+        {
+          "text": "Artemis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ihr römisches Gegenstück ist Venus.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_149",
+      "question": "Wie heißt in der nordischen Mythologie der Untergang der Götterwelt?",
+      "answers": [
+        {
+          "text": "Ragnarök",
+          "correct": true
+        },
+        {
+          "text": "Walhall",
+          "correct": false
+        },
+        {
+          "text": "Asgard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Richard Wagner nannte den vierten Teil seines „Rings“ „Götterdämmerung“, eine Übersetzung dieses Begriffs.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_150",
+      "question": "Welches Fabelwesen ist das Nationaltier Schottlands?",
+      "answers": [
+        {
+          "text": "Das Einhorn",
+          "correct": true
+        },
+        {
+          "text": "Der Drache",
+          "correct": false
+        },
+        {
+          "text": "Der Greif",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im königlichen Wappen trägt es eine goldene Kette, denn es galt als unbezähmbar.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_151",
+      "question": "Welcher Gott ist in der griechischen Sage der Schmied der Götter?",
+      "answers": [
+        {
+          "text": "Hephaistos",
+          "correct": true
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        },
+        {
+          "text": "Apollon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Laut Ilias schmiedet er für Achilles eine neue Rüstung samt Schild.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_152",
+      "question": "Welcher Dichter machte die Faust-Sage mit seinem Drama weltberühmt?",
+      "answers": [
+        {
+          "text": "Johann Wolfgang von Goethe",
+          "correct": true
+        },
+        {
+          "text": "Friedrich Schiller",
+          "correct": false
+        },
+        {
+          "text": "Gotthold Ephraim Lessing",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Goethe arbeitete mehr als ein halbes Jahrhundert an dem Stoff.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_153",
+      "question": "Woraus waren die Flügel gebaut, mit denen Ikarus der Sonne zu nahe kam?",
+      "answers": [
+        {
+          "text": "Aus Federn und Wachs",
+          "correct": true
+        },
+        {
+          "text": "Aus Leder und Harz",
+          "correct": false
+        },
+        {
+          "text": "Aus Stoff und Leim",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Meer, in das er stürzte, heißt seither Ikarisches Meer.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_154",
+      "question": "Welcher Halbgott fischte der polynesischen Sage nach mit einem Angelhaken Inseln aus dem Meer?",
+      "answers": [
+        {
+          "text": "Maui",
+          "correct": true
+        },
+        {
+          "text": "Tangaroa",
+          "correct": false
+        },
+        {
+          "text": "Pele",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eine Insel von Hawaii trägt seinen Namen.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_155",
+      "question": "Welcher trojanische Held flieht aus der brennenden Stadt und gilt in Vergils Epos als Ahnherr der Römer?",
+      "answers": [
+        {
+          "text": "Aeneas",
+          "correct": true
+        },
+        {
+          "text": "Hektor",
+          "correct": false
+        },
+        {
+          "text": "Priamos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vergil schrieb die Aeneis zur Zeit des Kaisers Augustus.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_156",
+      "question": "Welcher griechische Gott ist der Bote der Götter und trägt Flügelschuhe?",
+      "answers": [
+        {
+          "text": "Hermes",
+          "correct": true
+        },
+        {
+          "text": "Apollon",
+          "correct": false
+        },
+        {
+          "text": "Dionysos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seine Flügelschuhe und sein Stab mit zwei Schlangen sind bis heute bekannte Symbole.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_157",
+      "question": "Wie heißt in germanischen Sagen das Geisterheer, das in Sturmnächten über den Himmel jagt?",
+      "answers": [
+        {
+          "text": "Die Wilde Jagd",
+          "correct": true
+        },
+        {
+          "text": "Der Totentanz",
+          "correct": false
+        },
+        {
+          "text": "Der Hexensabbat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Als Anführer gilt je nach Region Wodan, Frau Holle oder ein Edelmann.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_158",
+      "question": "Welcher Titan muss der Sage nach das Himmelsgewölbe tragen?",
+      "answers": [
+        {
+          "text": "Atlas",
+          "correct": true
+        },
+        {
+          "text": "Kronos",
+          "correct": false
+        },
+        {
+          "text": "Helios",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ein Buch mit Landkarten heißt bis heute nach ihm.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_159",
+      "question": "In welcher Stadt erledigten die Heinzelmännchen der Sage nach nachts die Arbeit der Handwerker?",
+      "answers": [
+        {
+          "text": "In Köln",
+          "correct": true
+        },
+        {
+          "text": "In Hamburg",
+          "correct": false
+        },
+        {
+          "text": "In Nürnberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sie verschwanden, als die neugierige Frau eines Schneiders Erbsen auf die Treppe streute.",
+      "category": "Mythologie & Sagen"
+    },
+    {
+      "id": "myth_de_160",
+      "question": "In welchem Jahr erschien das berühmte „Foto des Chirurgen“ vom Ungeheuer von Loch Ness?",
+      "type": "estimate",
+      "answer": 1934,
+      "min": 1850,
+      "max": 2000,
+      "unit": "Jahr",
+      "difficulty": "hard",
+      "fun_fact": "Jahrzehnte später kam heraus, dass es ein Spielzeug-U-Boot mit angeklebtem Kopf zeigte.",
+      "category": "Mythologie & Sagen"
+    }
+  ]
+}

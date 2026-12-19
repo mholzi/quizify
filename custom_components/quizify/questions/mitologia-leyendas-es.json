@@ -1,0 +1,3323 @@
+{
+  "name": "Mitología y Leyendas",
+  "language": "es",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "myth_es_001",
+      "question": "¿Qué titán fue condenado a sostener la bóveda del cielo sobre sus hombros?",
+      "answers": [
+        {
+          "text": "Atlas",
+          "correct": true
+        },
+        {
+          "text": "Hiperión",
+          "correct": false
+        },
+        {
+          "text": "Océano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una cordillera del norte de África y un océano llevan nombres relacionados con él.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_002",
+      "question": "¿Cómo se llamaba el cíclope al que Odiseo dejó ciego?",
+      "answers": [
+        {
+          "text": "Polifemo",
+          "correct": true
+        },
+        {
+          "text": "Talos",
+          "correct": false
+        },
+        {
+          "text": "Gerión",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dijo llamarse 'Nadie', y por eso nadie acudió en su ayuda.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_003",
+      "question": "¿Qué le ocurría a quien miraba directamente a los ojos de Medusa?",
+      "answers": [
+        {
+          "text": "Se convertía en piedra",
+          "correct": true
+        },
+        {
+          "text": "Se quedaba dormido",
+          "correct": false
+        },
+        {
+          "text": "Perdía la memoria",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según el mito, incluso su cabeza cortada conservaba el poder de petrificar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_004",
+      "question": "¿Qué diosa mesopotámica del amor y la guerra descendió al inframundo, según un mito sumerio?",
+      "answers": [
+        {
+          "text": "Inanna",
+          "correct": true
+        },
+        {
+          "text": "Ereshkigal",
+          "correct": false
+        },
+        {
+          "text": "Tiamat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su equivalente acadio era Ishtar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_005",
+      "question": "¿Cómo se llama el rey de los dioses del Olimpo en la mitología griega?",
+      "answers": [
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Poseidón",
+          "correct": false
+        },
+        {
+          "text": "Apolo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su arma era el rayo, y los romanos lo veneraban con el nombre de Júpiter.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_006",
+      "question": "¿Qué es Yggdrasil en la mitología nórdica?",
+      "answers": [
+        {
+          "text": "El enorme fresno que une los mundos",
+          "correct": true
+        },
+        {
+          "text": "Un gran puente de arcoíris",
+          "correct": false
+        },
+        {
+          "text": "El gran salón de los guerreros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un águila vive en su copa, y una ardilla corre por su tronco llevando mensajes.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_007",
+      "question": "¿Qué buscaban Jasón y los argonautas en la Cólquida?",
+      "answers": [
+        {
+          "text": "El vellocino de oro",
+          "correct": true
+        },
+        {
+          "text": "Las manzanas de oro",
+          "correct": false
+        },
+        {
+          "text": "El cáliz sagrado",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Navegaron en una nave llamada Argo, de donde viene la palabra 'argonautas'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_008",
+      "question": "¿Qué ser peludo de los bosques vascos protege los rebaños y, según algunas leyendas, enseñó la agricultura?",
+      "answers": [
+        {
+          "text": "El Basajaun",
+          "correct": true
+        },
+        {
+          "text": "Olentzero",
+          "correct": false
+        },
+        {
+          "text": "Tartalo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre significa 'señor del bosque'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_009",
+      "question": "¿Qué flor, según la leyenda catalana de Sant Jordi, brotó de la sangre del dragón?",
+      "answers": [
+        {
+          "text": "Una rosa",
+          "correct": true
+        },
+        {
+          "text": "Un clavel",
+          "correct": false
+        },
+        {
+          "text": "Un tulipán",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El 23 de abril, día de su fiesta, coincide con el Día del Libro.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_010",
+      "question": "¿Qué dios egipcio del sol navegaba cada día por el cielo en una barca?",
+      "answers": [
+        {
+          "text": "Ra",
+          "correct": true
+        },
+        {
+          "text": "Osiris",
+          "correct": false
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Por la noche, según el mito, su barca atravesaba el mundo subterráneo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_011",
+      "question": "¿Cómo se llama el reino de los dioses (los ases) en la mitología nórdica?",
+      "answers": [
+        {
+          "text": "Asgard",
+          "correct": true
+        },
+        {
+          "text": "Jotunheim",
+          "correct": false
+        },
+        {
+          "text": "Helheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Al reino se llegaba cruzando un puente de colores.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_012",
+      "question": "¿Qué espectro femenino de las leyendas venezolanas castiga a los hombres infieles?",
+      "answers": [
+        {
+          "text": "La Sayona",
+          "correct": true
+        },
+        {
+          "text": "La Tunda",
+          "correct": false
+        },
+        {
+          "text": "La Patasola",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se la describe con un vestido blanco largo y una larga cabellera.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_013",
+      "question": "¿Qué héroe troyano huyó de Troya y fue ancestro de los romanos, según Virgilio?",
+      "answers": [
+        {
+          "text": "Eneas",
+          "correct": true
+        },
+        {
+          "text": "Héctor",
+          "correct": false
+        },
+        {
+          "text": "Paris",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Virgilio cuenta sus viajes en la Eneida.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_014",
+      "question": "¿A quién se atribuye la idea del caballo de madera con el que los griegos entraron en Troya?",
+      "answers": [
+        {
+          "text": "A Odiseo",
+          "correct": true
+        },
+        {
+          "text": "A Aquiles",
+          "correct": false
+        },
+        {
+          "text": "A Paris",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los troyanos metieron el caballo en la ciudad creyendo que era una ofrenda.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_015",
+      "question": "¿En qué isla del Caribe surgieron en 1995 las primeras noticias del chupacabras?",
+      "answers": [
+        {
+          "text": "En Puerto Rico",
+          "correct": true
+        },
+        {
+          "text": "En Cuba",
+          "correct": false
+        },
+        {
+          "text": "En la República Dominicana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre viene de los ataques que se atribuían a este ser contra el ganado, sobre todo las cabras.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_016",
+      "question": "¿Qué duende del folclore irlandés guarda una olla de monedas de oro al final del arcoíris?",
+      "answers": [
+        {
+          "text": "El leprechaun",
+          "correct": true
+        },
+        {
+          "text": "La banshee",
+          "correct": false
+        },
+        {
+          "text": "El kelpie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se le suele representar con traje verde y sombrero.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_017",
+      "question": "¿Cómo se llama el mundo de los humanos en la mitología nórdica?",
+      "answers": [
+        {
+          "text": "Midgard",
+          "correct": true
+        },
+        {
+          "text": "Asgard",
+          "correct": false
+        },
+        {
+          "text": "Muspelheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre significa 'cercado del medio'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_018",
+      "question": "¿Qué duende travieso asturiano vive en las casas y mueve objetos?",
+      "answers": [
+        {
+          "text": "El trasgu",
+          "correct": true
+        },
+        {
+          "text": "El cuélebre",
+          "correct": false
+        },
+        {
+          "text": "El nuberu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Suele describirse como un ser pequeño, con ropa y gorro rojos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_019",
+      "question": "¿Qué insecto simbolizaba el sol naciente en el antiguo Egipto?",
+      "answers": [
+        {
+          "text": "El escarabajo",
+          "correct": true
+        },
+        {
+          "text": "La mariposa",
+          "correct": false
+        },
+        {
+          "text": "La libélula",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los egipcios se fijaban en cómo empuja una bola de estiércol y la comparaban con el sol.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_020",
+      "question": "¿Qué rey legendario sacó una espada de una piedra, según la leyenda artúrica?",
+      "answers": [
+        {
+          "text": "Arturo",
+          "correct": true
+        },
+        {
+          "text": "Merlín",
+          "correct": false
+        },
+        {
+          "text": "Lancelot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su corte se encontraba en el castillo de Camelot.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_021",
+      "question": "¿Qué lobo gigante fue atado por los dioses con una cinta mágica?",
+      "answers": [
+        {
+          "text": "Fenrir",
+          "correct": true
+        },
+        {
+          "text": "Garm",
+          "correct": false
+        },
+        {
+          "text": "Sköll",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El mito afirma que se soltará el día del fin del mundo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_022",
+      "question": "¿Cómo se llama el monte donde vivían los dioses griegos?",
+      "answers": [
+        {
+          "text": "Olimpo",
+          "correct": true
+        },
+        {
+          "text": "Parnaso",
+          "correct": false
+        },
+        {
+          "text": "Atos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Es la montaña más alta de Grecia, con unos 2.900 metros.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_023",
+      "question": "¿Qué hada de las fuentes y ríos asturianos peina sus cabellos con un peine de oro?",
+      "answers": [
+        {
+          "text": "La xana",
+          "correct": true
+        },
+        {
+          "text": "La meiga",
+          "correct": false
+        },
+        {
+          "text": "La anjana",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, guardan tesoros y pueden ayudar o castigar a los humanos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_024",
+      "question": "¿Qué grito lanza por las noches La Llorona, según la leyenda de México y otros países?",
+      "answers": [
+        {
+          "text": "¡Ay, mis hijos!",
+          "correct": true
+        },
+        {
+          "text": "¡Ay, mi amor!",
+          "correct": false
+        },
+        {
+          "text": "¡Ay, mi casa!",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Códice Florentino, del siglo XVI, ya recoge el presagio de una mujer que lloraba de noche por sus hijos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_025",
+      "question": "¿Qué planeta lleva el nombre del dios romano de la guerra?",
+      "answers": [
+        {
+          "text": "Marte",
+          "correct": true
+        },
+        {
+          "text": "Venus",
+          "correct": false
+        },
+        {
+          "text": "Neptuno",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sus dos lunas, Fobos y Deimos, se llaman como los hijos del dios griego equivalente.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_026",
+      "question": "¿Qué diosa nórdica del amor y la fertilidad viajaba en un carro tirado por gatos?",
+      "answers": [
+        {
+          "text": "Freya",
+          "correct": true
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Hel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Era hermana del dios Freyr y poseía un collar muy valioso, el Brísingamen.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_027",
+      "question": "¿Qué diosa griega de la sabiduría nació, según el mito, de la cabeza de Zeus?",
+      "answers": [
+        {
+          "text": "Atenea",
+          "correct": true
+        },
+        {
+          "text": "Afrodita",
+          "correct": false
+        },
+        {
+          "text": "Deméter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según el mito, ganó el patronazgo de la ciudad que lleva su nombre tras una competición con otro dios.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_028",
+      "question": "¿Cómo se llama el gran salón de Odín al que van los guerreros caídos en batalla?",
+      "answers": [
+        {
+          "text": "Valhalla",
+          "correct": true
+        },
+        {
+          "text": "Midgard",
+          "correct": false
+        },
+        {
+          "text": "Niflheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su nombre significa 'salón de los caídos'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_029",
+      "question": "¿Qué hermosa mujer fue raptada por Paris y desató la guerra de Troya?",
+      "answers": [
+        {
+          "text": "Helena",
+          "correct": true
+        },
+        {
+          "text": "Casandra",
+          "correct": false
+        },
+        {
+          "text": "Andrómaca",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Era esposa del rey Menelao de Esparta.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_030",
+      "question": "¿Qué animales tiraban del carro del dios Thor?",
+      "answers": [
+        {
+          "text": "Dos machos cabríos",
+          "correct": true
+        },
+        {
+          "text": "Dos lobos",
+          "correct": false
+        },
+        {
+          "text": "Dos ciervos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se cuenta que podía comerse a los animales y revivirlos al día siguiente.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_031",
+      "question": "¿Qué ser marino de Chiloé baila en la orilla para anunciar si habrá pesca abundante?",
+      "answers": [
+        {
+          "text": "La Pincoya",
+          "correct": true
+        },
+        {
+          "text": "El Camahueto",
+          "correct": false
+        },
+        {
+          "text": "El Invunche",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se la describe como una joven de gran belleza que sale del mar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_032",
+      "question": "¿Cuántos trabajos tuvo que cumplir Heracles (Hércules) según la lista canónica?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 3,
+      "max": 30,
+      "unit": "trabajos",
+      "difficulty": "easy",
+      "fun_fact": "Se los encargó el rey Euristeo como penitencia.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_033",
+      "question": "¿Cerca de qué ciudad argentina está el lago donde dicen que vive el monstruo Nahuelito?",
+      "answers": [
+        {
+          "text": "Bariloche",
+          "correct": true
+        },
+        {
+          "text": "Ushuaia",
+          "correct": false
+        },
+        {
+          "text": "Mendoza",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su nombre viene del lago Nahuel Huapi, y muchos lo imaginan con cuello largo, como un plesiosaurio.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_034",
+      "question": "¿Qué criatura de Centroamérica, un perro negro o blanco, aparece a los viajeros de noche?",
+      "answers": [
+        {
+          "text": "El Cadejo",
+          "correct": true
+        },
+        {
+          "text": "El Sombrerón",
+          "correct": false
+        },
+        {
+          "text": "El Cipitío",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El blanco protege a los caminantes y el negro los asusta, según la leyenda.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_035",
+      "question": "¿Qué monstruo de la leyenda china del Año Nuevo se ahuyenta con ruido y color rojo?",
+      "answers": [
+        {
+          "text": "Nian",
+          "correct": true
+        },
+        {
+          "text": "Qilin",
+          "correct": false
+        },
+        {
+          "text": "Fenghuang",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Esta leyenda explica los petardos y el rojo en las fiestas.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_036",
+      "question": "¿Qué dios egipcio del caos, el desierto y las tormentas tenía un hocico largo y orejas rectas?",
+      "answers": [
+        {
+          "text": "Set",
+          "correct": true
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los egiptólogos llaman 'animal de Set' a la criatura con que se le representaba, aún sin identificar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_037",
+      "question": "¿Qué ser imaginario se usaba en España y Latinoamérica para asustar a los niños que no querían dormir?",
+      "answers": [
+        {
+          "text": "El Coco",
+          "correct": true
+        },
+        {
+          "text": "El Ratoncito Pérez",
+          "correct": false
+        },
+        {
+          "text": "El Hada Madrina",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Goya lo retrató en un grabado de sus Caprichos titulado 'Que viene el Coco'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_038",
+      "question": "¿Cómo se llaman los amantes de la leyenda de Teruel?",
+      "answers": [
+        {
+          "text": "Diego e Isabel",
+          "correct": true
+        },
+        {
+          "text": "Calisto y Melibea",
+          "correct": false
+        },
+        {
+          "text": "Don Juan y Doña Inés",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sus supuestas momias se exhiben en un mausoleo junto a la iglesia de San Pedro.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_039",
+      "question": "¿Qué diosa egipcia del amor, la música y la danza solía representarse como vaca?",
+      "answers": [
+        {
+          "text": "Hathor",
+          "correct": true
+        },
+        {
+          "text": "Neftis",
+          "correct": false
+        },
+        {
+          "text": "Maat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En su templo de Dendera se conserva un famoso zodiaco.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_040",
+      "question": "¿Qué duende guaraní del monte, protegido con ofrendas de tabaco y caña, es temido en Paraguay?",
+      "answers": [
+        {
+          "text": "El Pombero",
+          "correct": true
+        },
+        {
+          "text": "El Luisón",
+          "correct": false
+        },
+        {
+          "text": "El Yasy Yateré",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se cree que protege a los pájaros y a la naturaleza.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_041",
+      "question": "¿Qué dios nórdico es famoso por su ingenio y sus travesuras?",
+      "answers": [
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "Baldr",
+          "correct": false
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Era hijo del gigante Fárbauti, pese a vivir entre los dioses.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_042",
+      "question": "¿Qué fruta dorada provocó la disputa entre Hera, Atenea y Afrodita?",
+      "answers": [
+        {
+          "text": "Una manzana",
+          "correct": true
+        },
+        {
+          "text": "Una granada",
+          "correct": false
+        },
+        {
+          "text": "Un higo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La arrojó Eris, la diosa de la discordia, en una boda de dioses.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_043",
+      "question": "¿Qué dios griego gobernaba los mares y, según el mito, provocaba los terremotos?",
+      "answers": [
+        {
+          "text": "Poseidón",
+          "correct": true
+        },
+        {
+          "text": "Hades",
+          "correct": false
+        },
+        {
+          "text": "Dioniso",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su símbolo era el tridente, y para los romanos era Neptuno.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_044",
+      "question": "¿Cómo se llama el legendario monstruo marino de tentáculos de las leyendas escandinavas?",
+      "answers": [
+        {
+          "text": "El Kraken",
+          "correct": true
+        },
+        {
+          "text": "La Hidra",
+          "correct": false
+        },
+        {
+          "text": "Nessie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Marineros noruegos lo describían como una isla viva que se hundía.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_045",
+      "question": "¿Qué animal marino con un colmillo en espiral se vendió en la Edad Media como 'cuerno de unicornio'?",
+      "answers": [
+        {
+          "text": "El narval",
+          "correct": true
+        },
+        {
+          "text": "La beluga",
+          "correct": false
+        },
+        {
+          "text": "El delfín",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El antiguo trono de coronación de Dinamarca se adornó con colmillos de este animal.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_046",
+      "question": "¿En qué país está el lago donde se dice que vive el monstruo Nessie?",
+      "answers": [
+        {
+          "text": "Escocia",
+          "correct": true
+        },
+        {
+          "text": "Irlanda",
+          "correct": false
+        },
+        {
+          "text": "Gales",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El lago tiene unas aguas muy oscuras por la turba.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_047",
+      "question": "¿Qué pueblo de mujeres guerreras del mito griego dio nombre al río más caudaloso del mundo?",
+      "answers": [
+        {
+          "text": "Las amazonas",
+          "correct": true
+        },
+        {
+          "text": "Las vestales",
+          "correct": false
+        },
+        {
+          "text": "Las ménades",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El explorador Orellana lo bautizó así tras un enfrentamiento con indígenas, según la crónica de Carvajal.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_048",
+      "question": "¿Qué dios egipcio de cabeza de carnero modelaba a los humanos en un torno de alfarero?",
+      "answers": [
+        {
+          "text": "Khnum",
+          "correct": true
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        },
+        {
+          "text": "Thot",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se le veneraba cerca de las cataratas del Nilo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_049",
+      "question": "¿Qué princesa troyana tenía el don de profetizar, pero nadie creía sus palabras?",
+      "answers": [
+        {
+          "text": "Casandra",
+          "correct": true
+        },
+        {
+          "text": "Helena",
+          "correct": false
+        },
+        {
+          "text": "Andrómaca",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su maldición la dio Apolo, según el mito.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_050",
+      "question": "En el poema anglosajón 'Beowulf', ¿qué monstruo ataca el salón de Heorot?",
+      "answers": [
+        {
+          "text": "Grendel",
+          "correct": true
+        },
+        {
+          "text": "Fenrir",
+          "correct": false
+        },
+        {
+          "text": "Jörmungandr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El poema se conserva en un único manuscrito de hacia el año 1000.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_051",
+      "question": "¿Cómo se llama la 'Madre Tierra' de los pueblos andinos?",
+      "answers": [
+        {
+          "text": "Pachamama",
+          "correct": true
+        },
+        {
+          "text": "Mama Quilla",
+          "correct": false
+        },
+        {
+          "text": "Mama Ocllo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Todavía hoy, en agosto se le hacen ofrendas en muchas comunidades andinas.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_052",
+      "question": "¿En qué animal fue transformada la tejedora que se atrevió a retar a Atenea?",
+      "answers": [
+        {
+          "text": "En una araña",
+          "correct": true
+        },
+        {
+          "text": "En una golondrina",
+          "correct": false
+        },
+        {
+          "text": "En una serpiente",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ella toma su nombre el miedo a estos animales, la aracnofobia.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_053",
+      "question": "¿Cómo se llama el barco fantasma de la mitología de Chiloé?",
+      "answers": [
+        {
+          "text": "El Caleuche",
+          "correct": true
+        },
+        {
+          "text": "El Holandés Errante",
+          "correct": false
+        },
+        {
+          "text": "El Mary Celeste",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la leyenda, aparece de noche entre la niebla y con música y luces.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_054",
+      "question": "¿Qué dios egipcio, asesinado por su hermano, gobernó después el reino de los muertos?",
+      "answers": [
+        {
+          "text": "Osiris",
+          "correct": true
+        },
+        {
+          "text": "Ra",
+          "correct": false
+        },
+        {
+          "text": "Thot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se le representaba con piel verde o negra, símbolo de la renovación.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_055",
+      "question": "¿Qué planeta de los anillos recibe el nombre del dios romano de la agricultura y la cosecha?",
+      "answers": [
+        {
+          "text": "Saturno",
+          "correct": true
+        },
+        {
+          "text": "Júpiter",
+          "correct": false
+        },
+        {
+          "text": "Urano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los romanos celebraban en su honor las Saturnales, con fiestas y regalos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_056",
+      "question": "¿Qué héroe griego decapitó a Medusa?",
+      "answers": [
+        {
+          "text": "Perseo",
+          "correct": true
+        },
+        {
+          "text": "Teseo",
+          "correct": false
+        },
+        {
+          "text": "Aquiles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según las versiones habituales, usó un escudo pulido como espejo para no mirarla de frente.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_057",
+      "question": "En el juicio de los muertos egipcio, ¿qué se pesaba contra el corazón del difunto?",
+      "answers": [
+        {
+          "text": "Una pluma",
+          "correct": true
+        },
+        {
+          "text": "Una moneda",
+          "correct": false
+        },
+        {
+          "text": "Un escarabajo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Si el corazón pesaba más, no se alcanzaba el paraíso.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_058",
+      "question": "¿Qué ninfa fue condenada a repetir solo las últimas palabras que oía?",
+      "answers": [
+        {
+          "text": "Eco",
+          "correct": true
+        },
+        {
+          "text": "Dafne",
+          "correct": false
+        },
+        {
+          "text": "Calipso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El fenómeno acústico del eco lleva su nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_059",
+      "question": "¿Qué deidad maya, representada como serpiente emplumada, se asocia a la pirámide de Chichén Itzá?",
+      "answers": [
+        {
+          "text": "Kukulkán",
+          "correct": true
+        },
+        {
+          "text": "Itzamná",
+          "correct": false
+        },
+        {
+          "text": "Chaac",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En los equinoccios, la luz dibuja en la escalinata de El Castillo una sombra en forma de serpiente.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_060",
+      "question": "¿Qué fruta comió Perséfone en el inframundo y la obligó a regresar allí cada año?",
+      "answers": [
+        {
+          "text": "Una granada",
+          "correct": true
+        },
+        {
+          "text": "Una manzana",
+          "correct": false
+        },
+        {
+          "text": "Un higo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El mito explicaba el cambio de estaciones, con su madre Deméter triste durante su ausencia.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_061",
+      "question": "¿Qué filósofo griego describió la isla de la Atlántida en sus diálogos?",
+      "answers": [
+        {
+          "text": "Platón",
+          "correct": true
+        },
+        {
+          "text": "Aristóteles",
+          "correct": false
+        },
+        {
+          "text": "Homero",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según Platón, la isla desapareció bajo el mar en un solo día y una noche.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_062",
+      "question": "¿De qué faraón se dice que su tumba, abierta en 1922, estaba protegida por una 'maldición'?",
+      "answers": [
+        {
+          "text": "Tutankamón",
+          "correct": true
+        },
+        {
+          "text": "Ramsés II",
+          "correct": false
+        },
+        {
+          "text": "Keops",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lord Carnarvon, que financió la excavación, murió en 1923 de una infección.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_063",
+      "question": "¿Qué héroe polinesio pescó islas con un anzuelo y ralentizó el sol, según los mitos del Pacífico?",
+      "answers": [
+        {
+          "text": "Maui",
+          "correct": true
+        },
+        {
+          "text": "Rangi",
+          "correct": false
+        },
+        {
+          "text": "Tane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Es protagonista de una película de Disney, 'Moana'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_064",
+      "question": "¿Cuántas musas había en la mitología griega según Hesíodo?",
+      "type": "estimate",
+      "answer": 9,
+      "min": 2,
+      "max": 25,
+      "unit": "musas",
+      "difficulty": "medium",
+      "fun_fact": "De la palabra 'musa' procede 'museo', el templo dedicado a ellas.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_065",
+      "question": "¿Qué monstruo mitad hombre y mitad toro vivía en un laberinto de la isla de Creta?",
+      "answers": [
+        {
+          "text": "El Minotauro",
+          "correct": true
+        },
+        {
+          "text": "El Cíclope",
+          "correct": false
+        },
+        {
+          "text": "La Quimera",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El laberinto lo habría construido un famoso artesano ateniense.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_066",
+      "question": "¿Cómo se llama la procesión de almas en pena que, según la tradición gallega, recorre de noche los caminos?",
+      "answers": [
+        {
+          "text": "La Santa Compaña",
+          "correct": true
+        },
+        {
+          "text": "La Santa Hermandad",
+          "correct": false
+        },
+        {
+          "text": "La Cabalgata Negra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la creencia, quien se cruza con ella debe hacer un círculo y tumbarse boca abajo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_067",
+      "question": "¿En qué laguna colombiana, según la leyenda de El Dorado, un cacique se cubría de polvo de oro?",
+      "answers": [
+        {
+          "text": "En Guatavita",
+          "correct": true
+        },
+        {
+          "text": "En Titicaca",
+          "correct": false
+        },
+        {
+          "text": "En Maracaibo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La laguna se encuentra en la cordillera Oriental de Colombia.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_068",
+      "question": "¿Qué mar lleva el nombre del joven que cayó al volar demasiado cerca del sol con alas de cera?",
+      "answers": [
+        {
+          "text": "El mar de Icaria",
+          "correct": true
+        },
+        {
+          "text": "El mar de Mármara",
+          "correct": false
+        },
+        {
+          "text": "El mar Jónico",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El nombre se aplica a una parte del mar Egeo, cerca de la isla de Icaria.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_069",
+      "question": "¿Cómo se llama el caballo del Cid Campeador?",
+      "answers": [
+        {
+          "text": "Babieca",
+          "correct": true
+        },
+        {
+          "text": "Rocinante",
+          "correct": false
+        },
+        {
+          "text": "Clavileño",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El Cantar de mio Cid es el cantar de gesta castellano más antiguo conservado casi completo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_070",
+      "question": "¿Qué serpiente o dragón de Asturias y Cantabria guarda tesoros en cuevas?",
+      "answers": [
+        {
+          "text": "El cuélebre",
+          "correct": true
+        },
+        {
+          "text": "La tarasca",
+          "correct": false
+        },
+        {
+          "text": "El basilisco",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, nace de una serpiente que se hace vieja y desarrolla alas.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_071",
+      "question": "¿Qué diosa maya de la luna y la fertilidad se asocia con la isla Mujeres?",
+      "answers": [
+        {
+          "text": "Ixchel",
+          "correct": true
+        },
+        {
+          "text": "Coatlicue",
+          "correct": false
+        },
+        {
+          "text": "Pachamama",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los mayas peregrinaban a su santuario en la isla de Cozumel.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_072",
+      "question": "¿Qué héroe ateniense venció al Minotauro?",
+      "answers": [
+        {
+          "text": "Teseo",
+          "correct": true
+        },
+        {
+          "text": "Jasón",
+          "correct": false
+        },
+        {
+          "text": "Belerofonte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Después se convirtió en rey de Atenas, según la tradición ateniense.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_073",
+      "question": "¿Qué libro sagrado de los mayas k'iche' narra la creación del mundo y las aventuras de dos gemelos?",
+      "answers": [
+        {
+          "text": "El Popol Vuh",
+          "correct": true
+        },
+        {
+          "text": "El Chilam Balam",
+          "correct": false
+        },
+        {
+          "text": "El Códice Dresde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un fraile dominico, Francisco Ximénez, copió y tradujo el texto en el siglo XVIII.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_074",
+      "question": "¿Qué dos aves acompañaban a Odín y le traían noticias de todo el mundo?",
+      "answers": [
+        {
+          "text": "Dos cuervos",
+          "correct": true
+        },
+        {
+          "text": "Dos águilas",
+          "correct": false
+        },
+        {
+          "text": "Dos halcones",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se llamaban Huginn y Muninn, y sus nombres se relacionan con el pensamiento y la memoria.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_075",
+      "question": "En la Odisea, ¿qué hacía Penélope para retrasar su boda con los pretendientes?",
+      "answers": [
+        {
+          "text": "Tejía y deshacía una tela",
+          "correct": true
+        },
+        {
+          "text": "Fingía estar enferma ante ellos",
+          "correct": false
+        },
+        {
+          "text": "Les pedía regalos cada día",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Engañó a los pretendientes con esa treta durante años.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_076",
+      "question": "¿Qué ser de arcilla cobra vida en una leyenda del folclore judío de Praga?",
+      "answers": [
+        {
+          "text": "El golem",
+          "correct": true
+        },
+        {
+          "text": "El dybbuk",
+          "correct": false
+        },
+        {
+          "text": "El homúnculo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una versión lo vincula al rabino Loew.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_077",
+      "question": "¿Cómo evitó Odiseo que su tripulación sucumbiera al canto de las sirenas?",
+      "answers": [
+        {
+          "text": "Les tapó los oídos con cera",
+          "correct": true
+        },
+        {
+          "text": "Les vendó los ojos",
+          "correct": false
+        },
+        {
+          "text": "Los hizo remar más rápido",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El propio héroe se hizo atar al mástil para poder escucharlas sin peligro.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_078",
+      "question": "¿Qué rey de Uruk es el protagonista de la epopeya más antigua conocida, escrita en escritura cuneiforme?",
+      "answers": [
+        {
+          "text": "Gilgamesh",
+          "correct": true
+        },
+        {
+          "text": "Hammurabi",
+          "correct": false
+        },
+        {
+          "text": "Marduk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El poema se conserva en tablillas de arcilla de la biblioteca de Asurbanipal.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_079",
+      "question": "¿Qué héroe nórdico mató al dragón Fafnir?",
+      "answers": [
+        {
+          "text": "Sigurd",
+          "correct": true
+        },
+        {
+          "text": "Beowulf",
+          "correct": false
+        },
+        {
+          "text": "Ragnar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En la versión alemana de la leyenda se le conoce como Sigfrido.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_080",
+      "question": "¿Qué serpiente gigante amenazaba cada noche la barca solar del dios Ra?",
+      "answers": [
+        {
+          "text": "Apep",
+          "correct": true
+        },
+        {
+          "text": "Ammit",
+          "correct": false
+        },
+        {
+          "text": "Uadyet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los egipcios hacían rituales para ayudar a vencerla cada noche.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_081",
+      "question": "¿Qué ave mítica renace de sus propias cenizas?",
+      "answers": [
+        {
+          "text": "El fénix",
+          "correct": true
+        },
+        {
+          "text": "El grifo",
+          "correct": false
+        },
+        {
+          "text": "El roc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ciudad estadounidense de Phoenix lleva su nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_082",
+      "question": "¿Cómo se llaman los héroes gemelos del Popol Vuh que vencen a los señores del inframundo?",
+      "answers": [
+        {
+          "text": "Hunahpú e Ixbalanqué",
+          "correct": true
+        },
+        {
+          "text": "Itzamná e Ixchel",
+          "correct": false
+        },
+        {
+          "text": "Kinich Ahau y Chaac",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tras sus hazañas se convirtieron en el Sol y la Luna, según el relato.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_083",
+      "question": "¿Qué dios romano de las puertas y los comienzos tenía dos caras?",
+      "answers": [
+        {
+          "text": "Jano",
+          "correct": true
+        },
+        {
+          "text": "Marte",
+          "correct": false
+        },
+        {
+          "text": "Vulcano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El primer mes del año lleva su nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_084",
+      "question": "¿Qué yōkai japonés vive en el agua, lleva un plato de agua en la cabeza y adora los pepinos?",
+      "answers": [
+        {
+          "text": "El kappa",
+          "correct": true
+        },
+        {
+          "text": "El tengu",
+          "correct": false
+        },
+        {
+          "text": "El oni",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hay rollos de sushi con pepino que se llaman 'kappamaki' por él.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_085",
+      "question": "¿Quién construyó el laberinto de Creta y las alas con las que huyó volando?",
+      "answers": [
+        {
+          "text": "Dédalo",
+          "correct": true
+        },
+        {
+          "text": "Hefesto",
+          "correct": false
+        },
+        {
+          "text": "Prometeo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su hijo no hizo caso de sus advertencias y cayó al mar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_086",
+      "question": "¿Qué bruja de los cuentos eslavos vive en una casa con patas de gallina?",
+      "answers": [
+        {
+          "text": "Baba Yagá",
+          "correct": true
+        },
+        {
+          "text": "Rusalka",
+          "correct": false
+        },
+        {
+          "text": "Morena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según los cuentos, vuela en un mortero.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_087",
+      "question": "¿Qué dios nórdico perdió una mano para que los dioses pudieran atar a un lobo gigante?",
+      "answers": [
+        {
+          "text": "Tyr",
+          "correct": true
+        },
+        {
+          "text": "Thor",
+          "correct": false
+        },
+        {
+          "text": "Baldr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Era el dios nórdico de la justicia y de los juramentos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_088",
+      "question": "Completa el refrán gallego: «Yo no creo en las meigas, pero...»",
+      "answers": [
+        {
+          "text": "...haberlas, haylas",
+          "correct": true
+        },
+        {
+          "text": "...me dan miedo",
+          "correct": false
+        },
+        {
+          "text": "...las he visto",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En gallego, 'meiga' es una mujer con poderes mágicos, para bien o para mal.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_089",
+      "question": "¿Qué diosa egipcia, esposa de Osiris, era famosa por su magia?",
+      "answers": [
+        {
+          "text": "Isis",
+          "correct": true
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        },
+        {
+          "text": "Nut",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su culto se extendió después por todo el Imperio romano.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_090",
+      "question": "¿Quién transportaba en su barca las almas de los muertos al otro lado del río del inframundo?",
+      "answers": [
+        {
+          "text": "Caronte",
+          "correct": true
+        },
+        {
+          "text": "Morfeo",
+          "correct": false
+        },
+        {
+          "text": "Hipnos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se solía enterrar a los muertos con una moneda para pagarle el pasaje.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_091",
+      "question": "¿En qué cordillera se dice que habita el yeti?",
+      "answers": [
+        {
+          "text": "En el Himalaya",
+          "correct": true
+        },
+        {
+          "text": "En los Alpes",
+          "correct": false
+        },
+        {
+          "text": "En los Andes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A menudo se le llama 'abominable hombre de las nieves'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_092",
+      "question": "¿Cómo se llama la diosa madre de la mitología vasca, que vive en cuevas de montaña?",
+      "answers": [
+        {
+          "text": "Mari",
+          "correct": true
+        },
+        {
+          "text": "Lamia",
+          "correct": false
+        },
+        {
+          "text": "Basandere",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una de sus moradas más famosas es la montaña de Anboto.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_093",
+      "question": "¿Qué diosa egipcia se representaba con cabeza de gata?",
+      "answers": [
+        {
+          "text": "Bastet",
+          "correct": true
+        },
+        {
+          "text": "Nut",
+          "correct": false
+        },
+        {
+          "text": "Neftis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los egipcios veneraban a los gatos y los momificaban.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_094",
+      "question": "¿Qué ogro con cuernos del folclore japonés se ahuyenta en Setsubun lanzando soja?",
+      "answers": [
+        {
+          "text": "El oni",
+          "correct": true
+        },
+        {
+          "text": "El kitsune",
+          "correct": false
+        },
+        {
+          "text": "El tanuki",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Setsubun se celebra en febrero, la víspera de la primavera según el calendario antiguo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_095",
+      "question": "¿Qué serpiente mítica podía matar con la mirada, según los bestiarios medievales?",
+      "answers": [
+        {
+          "text": "El basilisco",
+          "correct": true
+        },
+        {
+          "text": "La hidra",
+          "correct": false
+        },
+        {
+          "text": "La tarasca",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En 'Harry Potter y la cámara secreta' aparece una serpiente gigante con ese nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_096",
+      "question": "¿Cuántos años tardó Odiseo en volver a casa tras el final de la guerra de Troya?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 40,
+      "unit": "años",
+      "difficulty": "medium",
+      "fun_fact": "Al llegar a Ítaca, tuvo que disfrazarse de mendigo para recuperar su palacio.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_097",
+      "question": "¿Cómo se llama el dios supremo de la mitología nórdica, que sacrificó un ojo por la sabiduría?",
+      "answers": [
+        {
+          "text": "Odín",
+          "correct": true
+        },
+        {
+          "text": "Thor",
+          "correct": false
+        },
+        {
+          "text": "Loki",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Era tuerto, y se le suele representar con un sombrero ancho y una lanza.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_098",
+      "question": "¿Cómo se llaman las guerreras que elegían qué héroes caídos irían al Valhalla?",
+      "answers": [
+        {
+          "text": "Valquirias",
+          "correct": true
+        },
+        {
+          "text": "Nornas",
+          "correct": false
+        },
+        {
+          "text": "Dísir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Una famosa ópera de Wagner lleva su nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_099",
+      "question": "¿Qué dios egipcio con cabeza de halcón protegía a los faraones?",
+      "answers": [
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        },
+        {
+          "text": "Khnum",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su ojo era un amuleto de protección muy popular.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_100",
+      "question": "¿Cómo se llaman los seres que tejían el destino de dioses y humanos en la mitología nórdica?",
+      "answers": [
+        {
+          "text": "Las nornas",
+          "correct": true
+        },
+        {
+          "text": "Las valquirias",
+          "correct": false
+        },
+        {
+          "text": "Las sirenas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vivían junto a una fuente al pie del árbol del mundo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_101",
+      "question": "¿Qué hacía eternamente Sísifo como castigo en el inframundo?",
+      "answers": [
+        {
+          "text": "Empujar una roca cuesta arriba",
+          "correct": true
+        },
+        {
+          "text": "Llenar un cántaro sin fondo",
+          "correct": false
+        },
+        {
+          "text": "Sostener el cielo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se habla de una 'tarea sisífica' para referirse a un trabajo interminable.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_102",
+      "question": "¿Qué criatura mítica con cuerpo de león y cabeza y alas de águila aparece en muchos escudos?",
+      "answers": [
+        {
+          "text": "El grifo",
+          "correct": true
+        },
+        {
+          "text": "El fénix",
+          "correct": false
+        },
+        {
+          "text": "La quimera",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se le asociaba con la vigilancia y la fuerza.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_103",
+      "question": "¿Qué diosa nórdica gobierna el reino de los muertos?",
+      "answers": [
+        {
+          "text": "Hel",
+          "correct": true
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        },
+        {
+          "text": "Freya",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se la describe con medio cuerpo vivo y medio muerto.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_104",
+      "question": "¿Qué dios egipcio con cabeza de ibis protegía la escritura y el saber?",
+      "answers": [
+        {
+          "text": "Thot",
+          "correct": true
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se le consideraba inventor de la escritura jeroglífica.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_105",
+      "question": "¿Cómo se llamaba el gigante primigenio del que, según la Edda en prosa, los dioses crearon el mundo?",
+      "answers": [
+        {
+          "text": "Ymir",
+          "correct": true
+        },
+        {
+          "text": "Surt",
+          "correct": false
+        },
+        {
+          "text": "Thrym",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su nombre aparece en la Edda de Snorri Sturluson.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_106",
+      "question": "¿Qué hechicera de la Cólquida ayudó a Jasón?",
+      "answers": [
+        {
+          "text": "Medea",
+          "correct": true
+        },
+        {
+          "text": "Circe",
+          "correct": false
+        },
+        {
+          "text": "Calipso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según el mito, era nieta del dios Helios.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_107",
+      "question": "¿Qué dios inca del Sol da nombre a una fiesta que se celebra cada año en Cusco?",
+      "answers": [
+        {
+          "text": "Inti",
+          "correct": true
+        },
+        {
+          "text": "Viracocha",
+          "correct": false
+        },
+        {
+          "text": "Mama Quilla",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fiesta del Inti Raymi se celebra el 24 de junio.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_108",
+      "question": "Según la leyenda, ¿en qué parte del cuerpo era vulnerable el héroe Aquiles?",
+      "answers": [
+        {
+          "text": "En el talón",
+          "correct": true
+        },
+        {
+          "text": "En la rodilla",
+          "correct": false
+        },
+        {
+          "text": "En el hombro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su madre, la nereida Tetis, lo habría sumergido en el río Éstige sujetándolo por ahí.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_109",
+      "question": "¿Qué dios azteca estaba relacionado con la lluvia y los rayos?",
+      "answers": [
+        {
+          "text": "Tláloc",
+          "correct": true
+        },
+        {
+          "text": "Mictlantecuhtli",
+          "correct": false
+        },
+        {
+          "text": "Xochipilli",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su figura con ojos redondos aparece en el Templo Mayor de Tenochtitlan.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_110",
+      "question": "¿Qué animal de tres cabezas guardaba la entrada del inframundo griego?",
+      "answers": [
+        {
+          "text": "Cerbero",
+          "correct": true
+        },
+        {
+          "text": "Pegaso",
+          "correct": false
+        },
+        {
+          "text": "Argos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Capturarlo fue una de las tareas más difíciles de Heracles.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_111",
+      "question": "¿Qué personaje vasco, un carbonero, trae regalos en Nochebuena?",
+      "answers": [
+        {
+          "text": "Olentzero",
+          "correct": true
+        },
+        {
+          "text": "Basajaun",
+          "correct": false
+        },
+        {
+          "text": "Gaueko",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se le suele representar con boina, pipa y una cesta con regalos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_112",
+      "question": "¿Qué dios azteca, la 'serpiente emplumada', era el dios del viento y la sabiduría?",
+      "answers": [
+        {
+          "text": "Quetzalcóatl",
+          "correct": true
+        },
+        {
+          "text": "Huitzilopochtli",
+          "correct": false
+        },
+        {
+          "text": "Tláloc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Una de sus formas se asociaba con el planeta Venus como estrella de la mañana.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_113",
+      "question": "¿Qué ser de los mitos escoceses e irlandeses es una foca que se quita la piel y vive como persona?",
+      "answers": [
+        {
+          "text": "La selkie",
+          "correct": true
+        },
+        {
+          "text": "El kelpie",
+          "correct": false
+        },
+        {
+          "text": "La banshee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sus historias suelen contar que alguien le esconde la piel.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_114",
+      "question": "¿Cómo se llama el martillo del dios nórdico Thor?",
+      "answers": [
+        {
+          "text": "Mjölnir",
+          "correct": true
+        },
+        {
+          "text": "Gungnir",
+          "correct": false
+        },
+        {
+          "text": "Gram",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Según el mito, el martillo siempre regresaba a la mano de su dueño tras lanzarlo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_115",
+      "question": "¿Qué planeta del sistema solar toma su nombre de una deidad griega del cielo y no de una romana?",
+      "answers": [
+        {
+          "text": "Urano",
+          "correct": true
+        },
+        {
+          "text": "Júpiter",
+          "correct": false
+        },
+        {
+          "text": "Neptuno",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Fue el primer planeta descubierto con telescopio, en 1781.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_116",
+      "question": "¿Qué dios creador de la tradición inca surgió del lago Titicaca y dio forma al mundo?",
+      "answers": [
+        {
+          "text": "Viracocha",
+          "correct": true
+        },
+        {
+          "text": "Pachacámac",
+          "correct": false
+        },
+        {
+          "text": "Supay",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Según algunos relatos, hizo primero una humanidad de piedra.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_117",
+      "question": "¿Cómo se llamaba la criatura con cabeza de cocodrilo, cuerpo de león y patas de hipopótamo que devoraba los corazones impuros?",
+      "answers": [
+        {
+          "text": "Ammit",
+          "correct": true
+        },
+        {
+          "text": "Apep",
+          "correct": false
+        },
+        {
+          "text": "Sejmet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Era la 'devoradora de muertos' y esperaba junto a la balanza.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_118",
+      "question": "Según el Popol Vuh, ¿de qué hicieron finalmente los dioses a los seres humanos, tras varios intentos fallidos?",
+      "answers": [
+        {
+          "text": "De maíz",
+          "correct": true
+        },
+        {
+          "text": "De barro",
+          "correct": false
+        },
+        {
+          "text": "De madera",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Los hombres de barro se deshacían con el agua, y los de madera no tenían alma ni memoria.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_119",
+      "question": "¿En qué se convertía todo lo que tocaba el rey Midas?",
+      "answers": [
+        {
+          "text": "En oro",
+          "correct": true
+        },
+        {
+          "text": "En piedra",
+          "correct": false
+        },
+        {
+          "text": "En cristal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fue un regalo del dios Dioniso, que luego tuvo que ayudarle a deshacerlo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_120",
+      "question": "¿Qué marca deportiva toma su nombre de la diosa griega de la victoria?",
+      "answers": [
+        {
+          "text": "Nike",
+          "correct": true
+        },
+        {
+          "text": "Puma",
+          "correct": false
+        },
+        {
+          "text": "Adidas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su logotipo, el 'swoosh', recuerda un ala de la diosa.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_121",
+      "question": "¿Cómo se llama la espada que, según el cantar, el Cid ganó al rey Yúcef de Marruecos?",
+      "answers": [
+        {
+          "text": "Tizona",
+          "correct": true
+        },
+        {
+          "text": "Durandarte",
+          "correct": false
+        },
+        {
+          "text": "Excalibur",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En el cantar, su otra gran espada se llama Colada.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_122",
+      "question": "En el mito mapuche del diluvio, ¿qué serpiente marina desató la inundación?",
+      "answers": [
+        {
+          "text": "Kai Kai",
+          "correct": true
+        },
+        {
+          "text": "Tren Tren",
+          "correct": false
+        },
+        {
+          "text": "Pillán",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La otra serpiente, que vivía en la montaña, hizo subir las tierras para salvar a la gente.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_123",
+      "question": "¿Qué dios guió a los mexicas en su migración hasta fundar Tenochtitlan?",
+      "answers": [
+        {
+          "text": "Huitzilopochtli",
+          "correct": true
+        },
+        {
+          "text": "Tezcatlipoca",
+          "correct": false
+        },
+        {
+          "text": "Xipe Tótec",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su templo se levantaba en lo alto del Templo Mayor, junto al de la lluvia.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_124",
+      "question": "¿Qué dio Ariadna a Teseo para que pudiera salir del laberinto?",
+      "answers": [
+        {
+          "text": "Un ovillo de hilo",
+          "correct": true
+        },
+        {
+          "text": "Una espada mágica",
+          "correct": false
+        },
+        {
+          "text": "Una antorcha",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ahí viene la expresión 'el hilo de Ariadna'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_125",
+      "question": "Según la leyenda de la fundación de Tenochtitlan, ¿qué señal debían encontrar los mexicas para asentarse?",
+      "answers": [
+        {
+          "text": "Un águila sobre un nopal",
+          "correct": true
+        },
+        {
+          "text": "Un jaguar en una cueva",
+          "correct": false
+        },
+        {
+          "text": "Un colibrí sobre una flor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hoy ese símbolo aparece en la bandera de México.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_126",
+      "question": "¿Qué animal es el kitsune, espíritu astuto del folclore japonés?",
+      "answers": [
+        {
+          "text": "Un zorro",
+          "correct": true
+        },
+        {
+          "text": "Un gato",
+          "correct": false
+        },
+        {
+          "text": "Una serpiente",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la creencia, cuantas más colas tiene, más poderes y edad posee.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_127",
+      "question": "¿Qué diosa nórdica guardaba las manzanas que daban juventud eterna a los dioses?",
+      "answers": [
+        {
+          "text": "Iðunn",
+          "correct": true
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sin sus manzanas, según el mito, los dioses empezaban a envejecer.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_128",
+      "question": "¿Cuántos ojos tenía el gigante Argos Panoptes en el relato más conocido?",
+      "type": "estimate",
+      "answer": 100,
+      "min": 10,
+      "max": 400,
+      "unit": "ojos",
+      "difficulty": "hard",
+      "fun_fact": "Su sobrenombre significa 'el que lo ve todo' y de él procede la palabra 'panóptico'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_129",
+      "question": "¿Qué personaje de la mitología griega aparece en el logotipo de la marca de moda Versace?",
+      "answers": [
+        {
+          "text": "Medusa",
+          "correct": true
+        },
+        {
+          "text": "Afrodita",
+          "correct": false
+        },
+        {
+          "text": "Apolo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los griegos ya ponían su cabeza en escudos y edificios como amuleto protector.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_130",
+      "question": "¿Cómo se llama en la mitología nórdica la batalla final en que mueren los dioses y el mundo se renueva?",
+      "answers": [
+        {
+          "text": "Ragnarök",
+          "correct": true
+        },
+        {
+          "text": "Bifröst",
+          "correct": false
+        },
+        {
+          "text": "Fimbulvetr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los poemas islandeses cuentan que después surgirá un mundo nuevo y verde.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_131",
+      "question": "¿A qué diosa romana servían las vestales, encargadas de mantener un fuego sagrado?",
+      "answers": [
+        {
+          "text": "A Vesta",
+          "correct": true
+        },
+        {
+          "text": "A Juno",
+          "correct": false
+        },
+        {
+          "text": "A Minerva",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Si el fuego se apagaba, se consideraba un mal presagio para Roma.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_132",
+      "question": "¿Qué animal amamantó a los gemelos Rómulo y Remo, según la leyenda de Roma?",
+      "answers": [
+        {
+          "text": "Una loba",
+          "correct": true
+        },
+        {
+          "text": "Una osa",
+          "correct": false
+        },
+        {
+          "text": "Una cabra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La estatua de la loba capitolina es uno de los símbolos de la ciudad.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_133",
+      "question": "¿A quién intentó rescatar Orfeo del reino de los muertos con el poder de su música?",
+      "answers": [
+        {
+          "text": "A Eurídice",
+          "correct": true
+        },
+        {
+          "text": "A Penélope",
+          "correct": false
+        },
+        {
+          "text": "A Ariadna",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Perdió a su esposa porque no cumplió la condición de no mirar atrás.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_134",
+      "question": "¿Qué serpiente marina, enemiga de Thor, rodea Midgard con su cuerpo?",
+      "answers": [
+        {
+          "text": "Jörmungandr",
+          "correct": true
+        },
+        {
+          "text": "Fafnir",
+          "correct": false
+        },
+        {
+          "text": "Níðhöggr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Según la Edda en prosa, los dioses la arrojaron al mar, donde creció hasta rodear el mundo.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_135",
+      "question": "¿De qué dios griego de los pastores procede la palabra 'pánico'?",
+      "answers": [
+        {
+          "text": "Pan",
+          "correct": true
+        },
+        {
+          "text": "Dioniso",
+          "correct": false
+        },
+        {
+          "text": "Apolo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La flauta de Pan, o siringa, debe su nombre a una ninfa.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_136",
+      "question": "¿De qué diosa romana de la agricultura viene la palabra 'cereal'?",
+      "answers": [
+        {
+          "text": "Ceres",
+          "correct": true
+        },
+        {
+          "text": "Juno",
+          "correct": false
+        },
+        {
+          "text": "Flora",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Los romanos le dedicaban fiestas en primavera.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_137",
+      "question": "¿Qué yōkai japonés de nariz muy larga y alas habita en las montañas?",
+      "answers": [
+        {
+          "text": "El tengu",
+          "correct": true
+        },
+        {
+          "text": "El kappa",
+          "correct": false
+        },
+        {
+          "text": "El kitsune",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Se le asocia con los bosques y se le representa a veces con ropa de monje.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_138",
+      "question": "¿Cómo se llama el caballo de Odín con ocho patas?",
+      "answers": [
+        {
+          "text": "Sleipnir",
+          "correct": true
+        },
+        {
+          "text": "Grani",
+          "correct": false
+        },
+        {
+          "text": "Svadilfari",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Según un poema de la Edda poética, es el mejor de todos los caballos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_139",
+      "question": "¿Qué titán devoraba a sus propios hijos por miedo a ser destronado?",
+      "answers": [
+        {
+          "text": "Cronos",
+          "correct": true
+        },
+        {
+          "text": "Urano",
+          "correct": false
+        },
+        {
+          "text": "Océano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Goya lo pintó en una de sus Pinturas negras, hoy en el Prado.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_140",
+      "question": "¿Qué titán robó el fuego a los dioses para dárselo a los humanos?",
+      "answers": [
+        {
+          "text": "Prometeo",
+          "correct": true
+        },
+        {
+          "text": "Atlas",
+          "correct": false
+        },
+        {
+          "text": "Cronos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fue castigado y atado a una roca del Cáucaso.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_141",
+      "question": "¿Qué volcán mexicano es, según la leyenda, un guerrero que vela el sueño de su amada?",
+      "answers": [
+        {
+          "text": "Popocatépetl",
+          "correct": true
+        },
+        {
+          "text": "Citlaltépetl",
+          "correct": false
+        },
+        {
+          "text": "Paricutín",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "El volcán vecino, Iztaccíhuatl, tiene forma de mujer dormida.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_142",
+      "question": "¿Qué monstruo de Lerna, al que le crecían nuevas cabezas, tuvo que vencer Heracles?",
+      "answers": [
+        {
+          "text": "La Hidra",
+          "correct": true
+        },
+        {
+          "text": "La Quimera",
+          "correct": false
+        },
+        {
+          "text": "Escila",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lo ayudó su sobrino Yolao, que quemaba cada herida para que no volviera a crecer.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_143",
+      "question": "¿Qué planta provocó la muerte del dios Baldr, según el mito nórdico?",
+      "answers": [
+        {
+          "text": "El muérdago",
+          "correct": true
+        },
+        {
+          "text": "El acebo",
+          "correct": false
+        },
+        {
+          "text": "La hiedra",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Su hermano Höðr, que era ciego, lanzó la rama sin saber lo que hacía.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_144",
+      "question": "Según el mito de Pandora, ¿qué quedó en el fondo de la vasija cuando se escaparon todos los males?",
+      "answers": [
+        {
+          "text": "La esperanza",
+          "correct": true
+        },
+        {
+          "text": "El miedo",
+          "correct": false
+        },
+        {
+          "text": "La sabiduría",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La versión más antigua es de Hesíodo, que habla de una gran jarra y no de una caja.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_145",
+      "question": "¿Qué héroe mítico clásico fundó Cádiz según la leyenda?",
+      "answers": [
+        {
+          "text": "Hércules",
+          "correct": true
+        },
+        {
+          "text": "Teseo",
+          "correct": false
+        },
+        {
+          "text": "Aquiles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Las 'columnas de Hércules' designaban el estrecho de Gibraltar.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_146",
+      "question": "¿Qué dios egipcio con cabeza de chacal se relacionaba con la momificación?",
+      "answers": [
+        {
+          "text": "Anubis",
+          "correct": true
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        },
+        {
+          "text": "Set",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Se le representaba guiando a los difuntos al juicio.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_147",
+      "question": "¿Qué héroe resolvió el enigma de la Esfinge ante las puertas de Tebas?",
+      "answers": [
+        {
+          "text": "Edipo",
+          "correct": true
+        },
+        {
+          "text": "Heracles",
+          "correct": false
+        },
+        {
+          "text": "Belerofonte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "El enigma preguntaba por un ser que cambia de patas a lo largo de su vida.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_148",
+      "question": "¿Cómo se llama el dios griego del inframundo?",
+      "answers": [
+        {
+          "text": "Hades",
+          "correct": true
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        },
+        {
+          "text": "Hefesto",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su casco le hacía invisible, y su nombre también designaba el reino de los muertos.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_149",
+      "question": "¿Cómo se llama el puente en forma de arcoíris que une el mundo de los humanos con el de los dioses?",
+      "answers": [
+        {
+          "text": "Bifröst",
+          "correct": true
+        },
+        {
+          "text": "Gjallar",
+          "correct": false
+        },
+        {
+          "text": "Gungnir",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lo vigila el dios Heimdall, que dispone de un cuerno para dar la alarma.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_150",
+      "question": "¿Qué espíritu irlandés anuncia con sus lamentos la muerte de un miembro de una familia?",
+      "answers": [
+        {
+          "text": "La banshee",
+          "correct": true
+        },
+        {
+          "text": "La selkie",
+          "correct": false
+        },
+        {
+          "text": "El púca",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su nombre significa 'mujer del montículo' en irlandés.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_151",
+      "question": "¿De quién se enamoró el joven Narciso al verlo en el agua de una fuente?",
+      "answers": [
+        {
+          "text": "De su propio reflejo",
+          "correct": true
+        },
+        {
+          "text": "De una ninfa del bosque",
+          "correct": false
+        },
+        {
+          "text": "De una diosa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La flor del narciso lleva su nombre, y de él procede la palabra 'narcisista'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_152",
+      "question": "¿Qué bebida gallega con orujo se flamea mientras se recita un conjuro?",
+      "answers": [
+        {
+          "text": "La queimada",
+          "correct": true
+        },
+        {
+          "text": "La sidra",
+          "correct": false
+        },
+        {
+          "text": "El vermú",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se prepara en un recipiente de barro y se remueve mientras arde.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_153",
+      "question": "¿De qué animal era la piel con que se suele representar vestido a Heracles?",
+      "answers": [
+        {
+          "text": "De un león",
+          "correct": true
+        },
+        {
+          "text": "De un oso",
+          "correct": false
+        },
+        {
+          "text": "De un lobo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según el mito, la piel del león de Nemea era invulnerable a las armas.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_154",
+      "question": "¿Qué diosa hawaiana del fuego y los volcanes se asocia con el Kilauea?",
+      "answers": [
+        {
+          "text": "Pele",
+          "correct": true
+        },
+        {
+          "text": "Hina",
+          "correct": false
+        },
+        {
+          "text": "Laka",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la tradición, vive en el cráter Halemaʻumaʻu, en la cima del volcán.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_155",
+      "question": "¿En qué lugar de Grecia consultaban los antiguos a la pitia para conocer su futuro?",
+      "answers": [
+        {
+          "text": "En Delfos",
+          "correct": true
+        },
+        {
+          "text": "En Olimpia",
+          "correct": false
+        },
+        {
+          "text": "En Epidauro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Una inscripción famosa de ese santuario aconsejaba: 'Conócete a ti mismo'.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_156",
+      "question": "¿Cómo se llama el caballo alado de la mitología griega?",
+      "answers": [
+        {
+          "text": "Pegaso",
+          "correct": true
+        },
+        {
+          "text": "Bucéfalo",
+          "correct": false
+        },
+        {
+          "text": "Rocinante",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Una constelación del hemisferio norte lleva su nombre.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_157",
+      "question": "¿Qué espectro de los llanos de Venezuela y Colombia recorre la noche cargando un saco de huesos?",
+      "answers": [
+        {
+          "text": "El Silbón",
+          "correct": true
+        },
+        {
+          "text": "El Mohán",
+          "correct": false
+        },
+        {
+          "text": "La Sayona",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su leyenda se hizo famosa en canciones y cuentos llaneros.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_158",
+      "question": "¿Cómo se llama el dios romano del amor, hijo de Venus, que dispara flechas?",
+      "answers": [
+        {
+          "text": "Cupido",
+          "correct": true
+        },
+        {
+          "text": "Mercurio",
+          "correct": false
+        },
+        {
+          "text": "Vulcano",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su equivalente griego es Eros.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_159",
+      "question": "¿Qué pareja mítica, hijos del Sol, fundó la ciudad de Cusco según la leyenda inca?",
+      "answers": [
+        {
+          "text": "Manco Cápac y Mama Ocllo",
+          "correct": true
+        },
+        {
+          "text": "Inti y Mama Quilla",
+          "correct": false
+        },
+        {
+          "text": "Pachacámac y Pachamama",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según una versión, debían fundar la ciudad donde se hundiera su bastón en la tierra.",
+      "category": "Mitología y Leyendas"
+    },
+    {
+      "id": "myth_es_160",
+      "question": "¿En qué año se publicó la famosa 'foto del cirujano' del monstruo del lago Ness?",
+      "type": "estimate",
+      "answer": 1934,
+      "min": 1850,
+      "max": 2000,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "Décadas más tarde se supo que era un montaje con un submarino de juguete.",
+      "category": "Mitología y Leyendas"
+    }
+  ]
+}

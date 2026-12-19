@@ -1,0 +1,3323 @@
+{
+  "name": "Mythology & Legends",
+  "language": "en",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "myth_en_001",
+      "question": "In Homer's Odyssey, what did Odysseus do so he could hear the Sirens' song and survive?",
+      "answers": [
+        {
+          "text": "Had himself tied to the ship's mast",
+          "correct": true
+        },
+        {
+          "text": "Plugged his own ears with wax",
+          "correct": false
+        },
+        {
+          "text": "Sailed past at night",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He ordered his crew to plug their ears with beeswax so they could not hear a thing.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_002",
+      "question": "According to legend, which of twin brothers founded the city of Rome?",
+      "answers": [
+        {
+          "text": "Romulus",
+          "correct": true
+        },
+        {
+          "text": "Remus",
+          "correct": false
+        },
+        {
+          "text": "Numa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rome's traditional founding date, 753 BC, was fixed by the scholar Varro.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_003",
+      "question": "Which goddess of discord threw a golden apple 'to the fairest' into a wedding feast?",
+      "answers": [
+        {
+          "text": "Eris",
+          "correct": true
+        },
+        {
+          "text": "Nike",
+          "correct": false
+        },
+        {
+          "text": "Nemesis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "She had not been invited to the wedding of Peleus and Thetis.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_004",
+      "question": "Which medieval Welsh collection of tales, with stories of Pwyll and Branwen, is a key source of Celtic myth?",
+      "answers": [
+        {
+          "text": "The Mabinogion",
+          "correct": true
+        },
+        {
+          "text": "The Kalevala",
+          "correct": false
+        },
+        {
+          "text": "The Poetic Edda",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lady Charlotte Guest translated it into English in the 1840s and popularised the title.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_005",
+      "question": "Who was the king of the Greek gods?",
+      "answers": [
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Poseidon",
+          "correct": false
+        },
+        {
+          "text": "Hades",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Romans knew him as Jupiter and built his main temple on the Capitoline Hill.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_006",
+      "question": "What is special about the Norse horse Sleipnir?",
+      "answers": [
+        {
+          "text": "He has eight legs",
+          "correct": true
+        },
+        {
+          "text": "He has three heads",
+          "correct": false
+        },
+        {
+          "text": "He never sleeps",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He is described as the best of all horses and able to gallop over sea and sky.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_007",
+      "question": "Which Greek god was the smith who forged weapons and tools for the gods?",
+      "answers": [
+        {
+          "text": "Hephaestus",
+          "correct": true
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        },
+        {
+          "text": "Apollo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Romans called him Vulcan, and the word 'volcano' comes from that name.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_008",
+      "question": "In Irish and British folklore, what is a changeling?",
+      "answers": [
+        {
+          "text": "A fairy child swapped for a human baby",
+          "correct": true
+        },
+        {
+          "text": "A ghost that lives in a mirror",
+          "correct": false
+        },
+        {
+          "text": "A witch who turns into a hare",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Iron objects near the cradle, such as an open pair of scissors, were believed to keep the fairies away.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_009",
+      "question": "Which cowboy of American folklore was said to ride a tornado and use a rattlesnake as a whip?",
+      "answers": [
+        {
+          "text": "Pecos Bill",
+          "correct": true
+        },
+        {
+          "text": "Paul Bunyan",
+          "correct": false
+        },
+        {
+          "text": "Davy Crockett",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The tales were popularised in magazines and books in the early twentieth century.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_010",
+      "question": "Who was the ancient Egyptian god of the sun?",
+      "answers": [
+        {
+          "text": "Ra",
+          "correct": true
+        },
+        {
+          "text": "Osiris",
+          "correct": false
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He was said to sail across the sky each day in a boat.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_011",
+      "question": "In Norse myth, which giant wolf is fated to devour the chief of the gods in the final battle?",
+      "answers": [
+        {
+          "text": "Fenrir",
+          "correct": true
+        },
+        {
+          "text": "Garm",
+          "correct": false
+        },
+        {
+          "text": "Skoll",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The gods bound him with a magical ribbon that looked as thin as silk.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_012",
+      "question": "The Mothman legend began in which US state?",
+      "answers": [
+        {
+          "text": "West Virginia",
+          "correct": true
+        },
+        {
+          "text": "Ohio",
+          "correct": false
+        },
+        {
+          "text": "Kentucky",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The first reports came from Point Pleasant in 1966 and 1967.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_013",
+      "question": "Which fire-breathing monster had a lion's head, a goat's body and a serpent's tail?",
+      "answers": [
+        {
+          "text": "The Chimera",
+          "correct": true
+        },
+        {
+          "text": "The Hydra",
+          "correct": false
+        },
+        {
+          "text": "The Manticore",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In biology, a 'chimera' now means an organism made of cells from two different individuals.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_014",
+      "question": "Who was the Greek goddess of love and beauty?",
+      "answers": [
+        {
+          "text": "Aphrodite",
+          "correct": true
+        },
+        {
+          "text": "Athena",
+          "correct": false
+        },
+        {
+          "text": "Hera",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "One ancient tradition has her rising from the sea foam. The Romans called her Venus.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_015",
+      "question": "Which giant of Irish legend is said to have built the Giant's Causeway?",
+      "answers": [
+        {
+          "text": "Finn McCool",
+          "correct": true
+        },
+        {
+          "text": "Cú Chulainn",
+          "correct": false
+        },
+        {
+          "text": "Brian Boru",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The legend says he built it to reach a rival giant in Scotland. His Irish name is Fionn mac Cumhaill.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_016",
+      "question": "Which Mayan text tells the creation story and the adventures of the Hero Twins?",
+      "answers": [
+        {
+          "text": "The Popol Vuh",
+          "correct": true
+        },
+        {
+          "text": "The Dresden Codex",
+          "correct": false
+        },
+        {
+          "text": "The Chilam Balam",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It was recorded in the sixteenth century in the Quiché language.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_017",
+      "question": "Which sea serpent, so big it circles the world, is a foe of Thor?",
+      "answers": [
+        {
+          "text": "Jormungandr",
+          "correct": true
+        },
+        {
+          "text": "Nidhogg",
+          "correct": false
+        },
+        {
+          "text": "Fafnir",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In one tale Thor hooks him while fishing, but the line snaps.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_018",
+      "question": "Which saint of English folk legend is said to have killed a dragon?",
+      "answers": [
+        {
+          "text": "Saint George",
+          "correct": true
+        },
+        {
+          "text": "Saint Patrick",
+          "correct": false
+        },
+        {
+          "text": "Saint David",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He is the patron saint of England and is also honoured in Georgia, Portugal and elsewhere.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_019",
+      "question": "Which giant serpent threatened Ra's sun boat every night?",
+      "answers": [
+        {
+          "text": "Apep",
+          "correct": true
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        },
+        {
+          "text": "Ammit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Priests performed rituals to help keep him at bay.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_020",
+      "question": "Which feathered-serpent god of the Aztecs was called Kukulkan by the Maya?",
+      "answers": [
+        {
+          "text": "Quetzalcoatl",
+          "correct": true
+        },
+        {
+          "text": "Huitzilopochtli",
+          "correct": false
+        },
+        {
+          "text": "Tlaloc",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "His name combines the Nahuatl words for a bird, the quetzal, and for serpent.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_021",
+      "question": "Which Norse god was killed by a dart of mistletoe?",
+      "answers": [
+        {
+          "text": "Baldr",
+          "correct": true
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        },
+        {
+          "text": "Njord",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He was the god of light, and his death was among the worst blows to the gods.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_022",
+      "question": "Who was the Greek goddess of the harvest and mother of Persephone?",
+      "answers": [
+        {
+          "text": "Demeter",
+          "correct": true
+        },
+        {
+          "text": "Hera",
+          "correct": false
+        },
+        {
+          "text": "Rhea",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Her grief at losing Persephone was the Greeks' explanation for winter.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_023",
+      "question": "Which antlered ghostly hunter is said to haunt Windsor Great Park?",
+      "answers": [
+        {
+          "text": "Herne the Hunter",
+          "correct": true
+        },
+        {
+          "text": "Robin Goodfellow",
+          "correct": false
+        },
+        {
+          "text": "The Green Man",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He appears in Shakespeare's 'The Merry Wives of Windsor', where a fake Herne is staged under an oak.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_024",
+      "question": "What is the nickname of the creature said to live in Loch Ness?",
+      "answers": [
+        {
+          "text": "Nessie",
+          "correct": true
+        },
+        {
+          "text": "Champ",
+          "correct": false
+        },
+        {
+          "text": "Morgawr",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Its scientific-sounding name 'Nessiteras rhombopteryx' was coined in 1975 by naturalists who supported its existence.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_025",
+      "question": "Which planet is named after the Roman messenger of the gods?",
+      "answers": [
+        {
+          "text": "Mercury",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Neptune",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It is the smallest planet and the closest to the sun.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_026",
+      "question": "Which two ravens bring news from across the world to the Norse All-Father?",
+      "answers": [
+        {
+          "text": "Huginn and Muninn",
+          "correct": true
+        },
+        {
+          "text": "Geri and Freki",
+          "correct": false
+        },
+        {
+          "text": "Hati and Skoll",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Their names mean roughly 'thought' and 'memory'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_027",
+      "question": "Whose gaze could turn people to stone?",
+      "answers": [
+        {
+          "text": "Medusa",
+          "correct": true
+        },
+        {
+          "text": "Circe",
+          "correct": false
+        },
+        {
+          "text": "Scylla",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Of the three Gorgon sisters, she was the only one who was mortal.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_028",
+      "question": "What is Yggdrasil in Norse myth?",
+      "answers": [
+        {
+          "text": "A giant ash tree connecting the worlds",
+          "correct": true
+        },
+        {
+          "text": "Odin's war ship",
+          "correct": false
+        },
+        {
+          "text": "A mountain at the world's edge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Four stags graze on its branches, and a dragon gnaws at its roots.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_029",
+      "question": "What melted when Icarus flew too close to the sun?",
+      "answers": [
+        {
+          "text": "The wax holding his wings together",
+          "correct": true
+        },
+        {
+          "text": "His feathers",
+          "correct": false
+        },
+        {
+          "text": "The leather straps on his arms",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "His father Daedalus had built the wings and warned him not to fly too high.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_030",
+      "question": "Which three beings in Norse myth spin the fate of gods and humans?",
+      "answers": [
+        {
+          "text": "The Norns",
+          "correct": true
+        },
+        {
+          "text": "The Valkyries",
+          "correct": false
+        },
+        {
+          "text": "The Disir",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "They live by a well at the foot of the world tree.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_031",
+      "question": "What creature appears on the flag of Wales?",
+      "answers": [
+        {
+          "text": "A red dragon",
+          "correct": true
+        },
+        {
+          "text": "A white horse",
+          "correct": false
+        },
+        {
+          "text": "A gold lion",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In legend, the red dragon fought and defeated a white one, standing for the Britons and the Saxons.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_032",
+      "question": "In the classic list, how many labours did Heracles have to perform?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 3,
+      "max": 30,
+      "unit": "labours",
+      "difficulty": "easy",
+      "fun_fact": "King Eurystheus set them as penance after Hera drove Heracles mad.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_033",
+      "question": "The Jersey Devil is said to haunt which region?",
+      "answers": [
+        {
+          "text": "The Pine Barrens",
+          "correct": true
+        },
+        {
+          "text": "The Everglades",
+          "correct": false
+        },
+        {
+          "text": "The Catskills",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The New Jersey Devils ice hockey team is named after the creature.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_034",
+      "question": "In Washington Irving's tale, how long does Rip Van Winkle sleep?",
+      "answers": [
+        {
+          "text": "Twenty years",
+          "correct": true
+        },
+        {
+          "text": "Five years",
+          "correct": false
+        },
+        {
+          "text": "A single night",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He wakes up to find America independent and himself an old man.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_035",
+      "question": "In Mesopotamian myth, which sea goddess of chaos was killed by Marduk in the Babylonian creation story?",
+      "answers": [
+        {
+          "text": "Tiamat",
+          "correct": true
+        },
+        {
+          "text": "Ishtar",
+          "correct": false
+        },
+        {
+          "text": "Ereshkigal",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In the Enuma Elish, Marduk splits her body to form the sky and the earth.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_036",
+      "question": "Which Egyptian god of storms, deserts and chaos is shown with a strange, unidentified animal head?",
+      "answers": [
+        {
+          "text": "Seth",
+          "correct": true
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        },
+        {
+          "text": "Geb",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Egyptologists still cannot say which animal it is meant to be, and often call it the 'Set animal'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_037",
+      "question": "Which American folk hero, born John Chapman, planted trees across the Midwest?",
+      "answers": [
+        {
+          "text": "Johnny Appleseed",
+          "correct": true
+        },
+        {
+          "text": "Paul Bunyan",
+          "correct": false
+        },
+        {
+          "text": "Daniel Boone",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many of his apples were small and sour and ended up as cider rather than being eaten fresh.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_038",
+      "question": "What do leprechauns guard in Irish folklore?",
+      "answers": [
+        {
+          "text": "A pot of gold",
+          "correct": true
+        },
+        {
+          "text": "A magic harp",
+          "correct": false
+        },
+        {
+          "text": "A silver sword",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the folk tales, if you catch one he must grant you three wishes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_039",
+      "question": "In Egyptian myth, what was a dead person's heart weighed against?",
+      "answers": [
+        {
+          "text": "A feather",
+          "correct": true
+        },
+        {
+          "text": "A golden scale",
+          "correct": false
+        },
+        {
+          "text": "A stone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The feather belonged to Ma'at, goddess of truth and order.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_040",
+      "question": "Which American folk hero raced a steam drill and won?",
+      "answers": [
+        {
+          "text": "John Henry",
+          "correct": true
+        },
+        {
+          "text": "Casey Jones",
+          "correct": false
+        },
+        {
+          "text": "Paul Bunyan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He is the subject of one of the best-known American folk ballads.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_041",
+      "question": "In Norse myth, what is Valhalla?",
+      "answers": [
+        {
+          "text": "A hall where fallen warriors feast",
+          "correct": true
+        },
+        {
+          "text": "A frozen wasteland of the dead",
+          "correct": false
+        },
+        {
+          "text": "A bridge between worlds",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It is described as having a roof made of shields in the Prose Edda.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_042",
+      "question": "Which king was punished with food and drink always just out of reach?",
+      "answers": [
+        {
+          "text": "Tantalus",
+          "correct": true
+        },
+        {
+          "text": "Sisyphus",
+          "correct": false
+        },
+        {
+          "text": "Oedipus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The English verb 'tantalise' comes from his name.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_043",
+      "question": "Which hero killed the Minotaur in the Labyrinth on Crete?",
+      "answers": [
+        {
+          "text": "Theseus",
+          "correct": true
+        },
+        {
+          "text": "Perseus",
+          "correct": false
+        },
+        {
+          "text": "Jason",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Princess Ariadne gave him a ball of thread so he could find his way back out.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_044",
+      "question": "Which mythical bird rises from its own ashes?",
+      "answers": [
+        {
+          "text": "The Phoenix",
+          "correct": true
+        },
+        {
+          "text": "The Firebird",
+          "correct": false
+        },
+        {
+          "text": "The Roc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Some scholars link it to the Egyptian bennu bird.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_045",
+      "question": "In European folklore, which undead creatures are said to feed on blood?",
+      "answers": [
+        {
+          "text": "Vampires",
+          "correct": true
+        },
+        {
+          "text": "Werewolves",
+          "correct": false
+        },
+        {
+          "text": "Ghouls",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bram Stoker's 'Dracula' of 1897 shaped the modern image.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_046",
+      "question": "Which sea monster of Scandinavian legend was said to drag whole ships under?",
+      "answers": [
+        {
+          "text": "The Kraken",
+          "correct": true
+        },
+        {
+          "text": "Leviathan",
+          "correct": false
+        },
+        {
+          "text": "The Hydra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The legend may come from sightings of giant squid.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_047",
+      "question": "What is the name of Thor's hammer?",
+      "answers": [
+        {
+          "text": "Mjolnir",
+          "correct": true
+        },
+        {
+          "text": "Gungnir",
+          "correct": false
+        },
+        {
+          "text": "Excalibur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the myths, it always returns to his hand after being thrown.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_048",
+      "question": "Which cow goddess was linked with love, music and joy?",
+      "answers": [
+        {
+          "text": "Hathor",
+          "correct": true
+        },
+        {
+          "text": "Nut",
+          "correct": false
+        },
+        {
+          "text": "Taweret",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Her temple at Dendera is one of the best-preserved in Egypt.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_049",
+      "question": "Which king was condemned to roll a boulder up a hill, only to see it roll back down?",
+      "answers": [
+        {
+          "text": "Sisyphus",
+          "correct": true
+        },
+        {
+          "text": "Tantalus",
+          "correct": false
+        },
+        {
+          "text": "Midas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The adjective 'Sisyphean' describes any endless, futile task.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_050",
+      "question": "In the Norse Völsunga saga, which hero slays the dragon Fafnir?",
+      "answers": [
+        {
+          "text": "Sigurd",
+          "correct": true
+        },
+        {
+          "text": "Beowulf",
+          "correct": false
+        },
+        {
+          "text": "Roland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the German Nibelungenlied he is called Siegfried, and a linden leaf leaves one spot on his back unprotected when he bathes in dragon's blood.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_051",
+      "question": "Who is Robin Hood's main enemy in the legends?",
+      "answers": [
+        {
+          "text": "The Sheriff of Nottingham",
+          "correct": true
+        },
+        {
+          "text": "The Baron of Locksley",
+          "correct": false
+        },
+        {
+          "text": "The Bishop of York",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the earliest ballads the sheriff is the key villain, long before film versions added Prince John.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_052",
+      "question": "How did Perseus avoid being turned to stone while slaying the Gorgon?",
+      "answers": [
+        {
+          "text": "He looked only at her reflection in a polished shield",
+          "correct": true
+        },
+        {
+          "text": "He wore a blindfold woven by Athena",
+          "correct": false
+        },
+        {
+          "text": "He threw sand in her eyes before he struck",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The shield and a curved blade were gifts from the gods who helped him.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_053",
+      "question": "Who is the nervous schoolteacher chased in 'The Legend of Sleepy Hollow'?",
+      "answers": [
+        {
+          "text": "Ichabod Crane",
+          "correct": true
+        },
+        {
+          "text": "Rip Van Winkle",
+          "correct": false
+        },
+        {
+          "text": "Brom Bones",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "His rival Brom Bones is suspected of playing the ghost.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_054",
+      "question": "Which Egyptian god was king of the dead and judged souls?",
+      "answers": [
+        {
+          "text": "Osiris",
+          "correct": true
+        },
+        {
+          "text": "Seth",
+          "correct": false
+        },
+        {
+          "text": "Ra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He was usually shown as a mummy-like figure with green skin, the colour of rebirth.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_055",
+      "question": "Which sportswear brand is named after the Greek goddess of victory?",
+      "answers": [
+        {
+          "text": "Nike",
+          "correct": true
+        },
+        {
+          "text": "Puma",
+          "correct": false
+        },
+        {
+          "text": "Adidas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The logo, the 'Swoosh', is said to represent her wing.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_056",
+      "question": "Which winged horse sprang from the blood of a slain Gorgon?",
+      "answers": [
+        {
+          "text": "Pegasus",
+          "correct": true
+        },
+        {
+          "text": "Arion",
+          "correct": false
+        },
+        {
+          "text": "Bucephalus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "His hoof was said to have struck the spring Hippocrene, a source of poetic inspiration.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_057",
+      "question": "What is the ankh, the cross with a loop on top, a symbol of in ancient Egypt?",
+      "answers": [
+        {
+          "text": "Life",
+          "correct": true
+        },
+        {
+          "text": "Death",
+          "correct": false
+        },
+        {
+          "text": "War",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Egyptian gods are often shown holding one.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_058",
+      "question": "Which Roman god of love shot arrows that made people fall for each other?",
+      "answers": [
+        {
+          "text": "Cupid",
+          "correct": true
+        },
+        {
+          "text": "Mercury",
+          "correct": false
+        },
+        {
+          "text": "Bacchus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "His Greek counterpart is Eros.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_059",
+      "question": "Which knight, famed for his purity, was the only one who could safely sit in the Round Table's 'Siege Perilous'?",
+      "answers": [
+        {
+          "text": "Galahad",
+          "correct": true
+        },
+        {
+          "text": "Percival",
+          "correct": false
+        },
+        {
+          "text": "Tristan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sir Thomas Malory's 'Morte d'Arthur' made his story famous in English.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_060",
+      "question": "In the Greek myth, what remained inside Pandora's jar after all the evils had escaped?",
+      "answers": [
+        {
+          "text": "Hope",
+          "correct": true
+        },
+        {
+          "text": "Fear",
+          "correct": false
+        },
+        {
+          "text": "Gold",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The 'box' is a later mistake: Renaissance scholar Erasmus rendered the Greek 'pithos', a storage jar, as 'pyxis', a box.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_061",
+      "question": "Which Sumerian goddess descends to the underworld in an ancient poem?",
+      "answers": [
+        {
+          "text": "Inanna",
+          "correct": true
+        },
+        {
+          "text": "Tiamat",
+          "correct": false
+        },
+        {
+          "text": "Ninhursag",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "She passed through seven gates and gave up a piece of clothing or jewellery at each. The Babylonians called her Ishtar.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_062",
+      "question": "The scarab beetle, rolling its dung ball, was linked to which god of the rising sun?",
+      "answers": [
+        {
+          "text": "Khepri",
+          "correct": true
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The beetle's habit of rolling dung looked to the Egyptians like pushing the sun across the sky.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_063",
+      "question": "Which antlered god of the Celts is shown seated with animals?",
+      "answers": [
+        {
+          "text": "Cernunnos",
+          "correct": true
+        },
+        {
+          "text": "Dagda",
+          "correct": false
+        },
+        {
+          "text": "Lugh",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "His name survives on a stone pillar that was found beneath Notre-Dame cathedral in the early eighteenth century.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_064",
+      "question": "How many Muses are there in Greek myth?",
+      "type": "estimate",
+      "answer": 9,
+      "min": 2,
+      "max": 25,
+      "unit": "Muses",
+      "difficulty": "medium",
+      "fun_fact": "Calliope, the muse of epic poetry, is traditionally the chief of them.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_065",
+      "question": "According to the story, how did the Greeks finally get soldiers inside the walls of Troy?",
+      "answers": [
+        {
+          "text": "Hidden inside a huge wooden horse",
+          "correct": true
+        },
+        {
+          "text": "Dressed as merchants at the gate",
+          "correct": false
+        },
+        {
+          "text": "Through a secret tunnel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The horse is not in Homer's Iliad. It appears in the Odyssey and in a later Roman epic.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_066",
+      "question": "What is the name of the monster Beowulf fights first in the Old English poem?",
+      "answers": [
+        {
+          "text": "Grendel",
+          "correct": true
+        },
+        {
+          "text": "Fafnir",
+          "correct": false
+        },
+        {
+          "text": "Smaug",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The poem survives in a single manuscript, damaged by a fire in 1731.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_067",
+      "question": "Which tall companion of Robin Hood has a name that contradicts his size?",
+      "answers": [
+        {
+          "text": "Little John",
+          "correct": true
+        },
+        {
+          "text": "Friar Tuck",
+          "correct": false
+        },
+        {
+          "text": "Will Scarlet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the ballads he and Robin first meet in a quarterstaff fight on a bridge.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_068",
+      "question": "Which Trojan princess was cursed to tell the truth but never be believed?",
+      "answers": [
+        {
+          "text": "Cassandra",
+          "correct": true
+        },
+        {
+          "text": "Andromache",
+          "correct": false
+        },
+        {
+          "text": "Hecuba",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Apollo gave her the gift of prophecy, then cursed it when she refused him.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_069",
+      "question": "In Irish legend, a young hero gained his wisdom by tasting which magical fish?",
+      "answers": [
+        {
+          "text": "The Salmon of Knowledge",
+          "correct": true
+        },
+        {
+          "text": "The Golden Trout",
+          "correct": false
+        },
+        {
+          "text": "The Silver Pike",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He burned his thumb on the cooking fish, and sucking it gave him the gift of foresight.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_070",
+      "question": "Which giant lumberjack of American folklore is accompanied by a blue ox?",
+      "answers": [
+        {
+          "text": "Paul Bunyan",
+          "correct": true
+        },
+        {
+          "text": "John Henry",
+          "correct": false
+        },
+        {
+          "text": "Pecos Bill",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "His ox is called Babe, and one tall tale says the Great Lakes were dug as his watering holes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_071",
+      "question": "Which knight, Arthur's treacherous son or nephew, fights him in the final battle?",
+      "answers": [
+        {
+          "text": "Mordred",
+          "correct": true
+        },
+        {
+          "text": "Lancelot",
+          "correct": false
+        },
+        {
+          "text": "Kay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The earliest mention, in the Welsh Annals, says only that he and Arthur fell at the battle of Camlann.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_072",
+      "question": "Which Greek hero's one weak spot was said to be his heel?",
+      "answers": [
+        {
+          "text": "Achilles",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": false
+        },
+        {
+          "text": "Ajax",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The detail is absent from Homer. It comes from later writers such as Statius.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_073",
+      "question": "What was the sacred object the Knights of the Round Table sought?",
+      "answers": [
+        {
+          "text": "The Holy Grail",
+          "correct": true
+        },
+        {
+          "text": "The Spear of Destiny",
+          "correct": false
+        },
+        {
+          "text": "The Ark",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chrétien de Troyes wrote the first Grail story, but he left it unfinished.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_074",
+      "question": "Which Norse god of war and justice sacrificed his right hand to bind a great wolf?",
+      "answers": [
+        {
+          "text": "Tyr",
+          "correct": true
+        },
+        {
+          "text": "Vidar",
+          "correct": false
+        },
+        {
+          "text": "Ullr",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He is the god after whom Tuesday is named in English.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_075",
+      "question": "Which Roman god corresponds to the Greek god Ares?",
+      "answers": [
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Vulcan",
+          "correct": false
+        },
+        {
+          "text": "Neptune",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The month of March is named after him.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_076",
+      "question": "Which two monsters guarded a narrow strait in the Odyssey, so that sailors had to choose between two dangers?",
+      "answers": [
+        {
+          "text": "Scylla and Charybdis",
+          "correct": true
+        },
+        {
+          "text": "Circe and Calypso",
+          "correct": false
+        },
+        {
+          "text": "The Sirens and the Cyclops",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Greeks placed them in the Strait of Messina between Italy and Sicily.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_077",
+      "question": "Which Trojan prince carried off Helen, sparking the Trojan War?",
+      "answers": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": false
+        },
+        {
+          "text": "Priam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He had earlier been asked to judge a divine beauty contest, and his choice set the war in motion.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_078",
+      "question": "Which ancient Mesopotamian epic follows a king and his wild friend Enkidu?",
+      "answers": [
+        {
+          "text": "The Epic of Gilgamesh",
+          "correct": true
+        },
+        {
+          "text": "The Iliad",
+          "correct": false
+        },
+        {
+          "text": "The Kalevala",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It is among the oldest surviving works of literature, written on clay tablets.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_079",
+      "question": "In Norse myth, what is the name of the world of humans?",
+      "answers": [
+        {
+          "text": "Midgard",
+          "correct": true
+        },
+        {
+          "text": "Asgard",
+          "correct": false
+        },
+        {
+          "text": "Niflheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Tolkien's Middle-earth, the name echoes the same old word.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_080",
+      "question": "Which sky goddess was pictured stretched across the heavens?",
+      "answers": [
+        {
+          "text": "Nut",
+          "correct": true
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        },
+        {
+          "text": "Isis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Egyptians said she swallowed the sun each evening and gave birth to it each morning.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_081",
+      "question": "Which mythical animal is the national animal of Scotland?",
+      "answers": [
+        {
+          "text": "The unicorn",
+          "correct": true
+        },
+        {
+          "text": "The dragon",
+          "correct": false
+        },
+        {
+          "text": "The griffin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Scottish kings used unicorns on their royal arms from the fifteenth century.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_082",
+      "question": "In Arthurian legend, where is Arthur carried after his last battle?",
+      "answers": [
+        {
+          "text": "Avalon",
+          "correct": true
+        },
+        {
+          "text": "Camelot",
+          "correct": false
+        },
+        {
+          "text": "Lyonesse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Geoffrey of Monmouth first named it in the twelfth century, and Glastonbury later claimed to be the place.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_083",
+      "question": "What happened when someone cut off one of the Lernaean Hydra's heads?",
+      "answers": [
+        {
+          "text": "Two more grew in its place",
+          "correct": true
+        },
+        {
+          "text": "It turned to stone",
+          "correct": false
+        },
+        {
+          "text": "It burst into flame",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Heracles' nephew Iolaus helped him by burning each stump.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_084",
+      "question": "In Japanese folklore, which fox spirit gains more tails as it grows older and wiser?",
+      "answers": [
+        {
+          "text": "Kitsune",
+          "correct": true
+        },
+        {
+          "text": "Tanuki",
+          "correct": false
+        },
+        {
+          "text": "Oni",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In many tales it disguises itself as a beautiful woman to trick people.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_085",
+      "question": "Which Greek god of the wild had goat legs and played panpipes?",
+      "answers": [
+        {
+          "text": "Pan",
+          "correct": true
+        },
+        {
+          "text": "Hephaestus",
+          "correct": false
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The word 'panic' comes from the sudden fear he was said to inspire.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_086",
+      "question": "In Russian fairy tales, which glowing bird is a prized, hard-to-catch treasure?",
+      "answers": [
+        {
+          "text": "The Firebird",
+          "correct": true
+        },
+        {
+          "text": "The Phoenix",
+          "correct": false
+        },
+        {
+          "text": "The Thunderbird",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Stravinsky's ballet 'The Firebird' of 1910 made it famous in the West.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_087",
+      "question": "Which composer wrote the four-opera cycle 'The Ring of the Nibelung'?",
+      "answers": [
+        {
+          "text": "Richard Wagner",
+          "correct": true
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "correct": false
+        },
+        {
+          "text": "Johannes Brahms",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wagner needed about a quarter of a century to finish the full cycle.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_088",
+      "question": "Which legendary water horse, said to drown its riders, appears in Scottish folklore?",
+      "answers": [
+        {
+          "text": "The kelpie",
+          "correct": true
+        },
+        {
+          "text": "The nuckelavee",
+          "correct": false
+        },
+        {
+          "text": "The banshee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kelpies were said to appear as beautiful horses beside lakes and rivers.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_089",
+      "question": "Which Egyptian goddess of magic and motherhood was worshipped across the Roman Empire?",
+      "answers": [
+        {
+          "text": "Isis",
+          "correct": true
+        },
+        {
+          "text": "Bastet",
+          "correct": false
+        },
+        {
+          "text": "Nut",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Her name is written with a throne-shaped hieroglyph, and she often wears it on her head.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_090",
+      "question": "Which Titan was condemned to hold up the sky?",
+      "answers": [
+        {
+          "text": "Atlas",
+          "correct": true
+        },
+        {
+          "text": "Helios",
+          "correct": false
+        },
+        {
+          "text": "Epimetheus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was his punishment after the Titans lost their long war against the younger gods.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_091",
+      "question": "Which legendary creature of the Himalayas is also called the 'Abominable Snowman'?",
+      "answers": [
+        {
+          "text": "The Yeti",
+          "correct": true
+        },
+        {
+          "text": "The Sasquatch",
+          "correct": false
+        },
+        {
+          "text": "The Thunderbird",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Reports of its footprints led to several expeditions in the twentieth century.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_092",
+      "question": "What is the traditional trade of a leprechaun?",
+      "answers": [
+        {
+          "text": "Shoemaker",
+          "correct": true
+        },
+        {
+          "text": "Blacksmith",
+          "correct": false
+        },
+        {
+          "text": "Fisherman",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The name probably goes back to the Old Irish 'luchorpán', meaning 'small body'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_093",
+      "question": "Which ibis-headed god was the scribe of the gods and patron of writing?",
+      "answers": [
+        {
+          "text": "Thoth",
+          "correct": true
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        },
+        {
+          "text": "Khonsu",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Egyptians believed he invented hieroglyphs.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_094",
+      "question": "In Japanese folklore, which water creature has a dish of water on its head and loves cucumbers?",
+      "answers": [
+        {
+          "text": "A kappa",
+          "correct": true
+        },
+        {
+          "text": "A tengu",
+          "correct": false
+        },
+        {
+          "text": "A tanuki",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bowing politely to one is said to make it bow back and spill the water, weakening it.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_095",
+      "question": "The word 'cereal' comes from the name of which Roman goddess?",
+      "answers": [
+        {
+          "text": "Ceres",
+          "correct": true
+        },
+        {
+          "text": "Vesta",
+          "correct": false
+        },
+        {
+          "text": "Flora",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "She was the Roman goddess of grain and the harvest.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_096",
+      "question": "How many years did Odysseus need to get home after the Trojan War ended?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 40,
+      "unit": "years",
+      "difficulty": "medium",
+      "fun_fact": "He spent seven of those years on the island of the nymph Calypso.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_097",
+      "question": "Which Norse god gave up an eye in exchange for wisdom?",
+      "answers": [
+        {
+          "text": "Odin",
+          "correct": true
+        },
+        {
+          "text": "Thor",
+          "correct": false
+        },
+        {
+          "text": "Tyr",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He paid at the well of the giant Mimir.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_098",
+      "question": "Which day of the week is named after the Norse god Thor?",
+      "answers": [
+        {
+          "text": "Thursday",
+          "correct": true
+        },
+        {
+          "text": "Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Saturday",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Romans' day of Jupiter became the day of the thunder god in Germanic languages.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_099",
+      "question": "Which Egyptian god, usually shown with a falcon's head, was linked with kingship?",
+      "answers": [
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Thoth",
+          "correct": false
+        },
+        {
+          "text": "Khnum",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The 'Eye of Horus' became a protective charm.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_100",
+      "question": "Which Norse goddess rode in a chariot pulled by two cats?",
+      "answers": [
+        {
+          "text": "Freya",
+          "correct": true
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "She was said to receive half of the warriors who die in battle.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_101",
+      "question": "Who ferried the souls of the dead across the river to the underworld?",
+      "answers": [
+        {
+          "text": "Charon",
+          "correct": true
+        },
+        {
+          "text": "Thanatos",
+          "correct": false
+        },
+        {
+          "text": "Hypnos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Greeks sometimes placed a coin with the dead to pay his fare.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_102",
+      "question": "What are centaurs in Greek myth?",
+      "answers": [
+        {
+          "text": "Half human, half horse",
+          "correct": true
+        },
+        {
+          "text": "Half human, half goat",
+          "correct": false
+        },
+        {
+          "text": "Half lion, half eagle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The centaur Chiron was famous as a teacher of heroes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_103",
+      "question": "Who is the Norse goddess of death who rules the realm named after her?",
+      "answers": [
+        {
+          "text": "Hel",
+          "correct": true
+        },
+        {
+          "text": "Freya",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The English word 'hell' is related to her name, and the Prose Edda describes her face as half pale and half dark.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_104",
+      "question": "Which Egyptian goddess is shown as a cat or a woman with a cat's head?",
+      "answers": [
+        {
+          "text": "Bastet",
+          "correct": true
+        },
+        {
+          "text": "Sekhmet",
+          "correct": false
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cats were so revered that harming one could be punished severely.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_105",
+      "question": "Which Norse goddess kept the golden apples that gave the gods eternal youth?",
+      "answers": [
+        {
+          "text": "Idun",
+          "correct": true
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "When a giant kidnapped her, the gods began to grow old.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_106",
+      "question": "What happened to everything King Midas touched?",
+      "answers": [
+        {
+          "text": "It turned to gold",
+          "correct": true
+        },
+        {
+          "text": "It turned to stone",
+          "correct": false
+        },
+        {
+          "text": "It came to life",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the story he rid himself of the gift by washing in the river Pactolus.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_107",
+      "question": "In which forest did Robin Hood and his Merry Men live?",
+      "answers": [
+        {
+          "text": "Sherwood Forest",
+          "correct": true
+        },
+        {
+          "text": "Epping Forest",
+          "correct": false
+        },
+        {
+          "text": "The New Forest",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sherwood is in Nottinghamshire, and the Major Oak there is said to be centuries old.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_108",
+      "question": "Who ruled the underworld in Greek myth?",
+      "answers": [
+        {
+          "text": "Hades",
+          "correct": true
+        },
+        {
+          "text": "Ares",
+          "correct": false
+        },
+        {
+          "text": "Hermes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Greeks often avoided his name and called him Plouton, 'the wealthy one'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_109",
+      "question": "What is the name of King Arthur's legendary court?",
+      "answers": [
+        {
+          "text": "Camelot",
+          "correct": true
+        },
+        {
+          "text": "Avalon",
+          "correct": false
+        },
+        {
+          "text": "Tintagel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It first appears in the writings of the French poet Chrétien de Troyes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_110",
+      "question": "Which monstrous three-headed dog guarded the gates of the underworld?",
+      "answers": [
+        {
+          "text": "Cerberus",
+          "correct": true
+        },
+        {
+          "text": "Fenrir",
+          "correct": false
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dragging him up to the surface was one of Heracles' labours.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_111",
+      "question": "In Scottish and Irish folklore, what are selkies?",
+      "answers": [
+        {
+          "text": "Seals that can take human form",
+          "correct": true
+        },
+        {
+          "text": "Water horses",
+          "correct": false
+        },
+        {
+          "text": "Spirits of the wind",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the stories, a selkie woman is trapped on land when a man steals her sealskin.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_112",
+      "question": "What is the name of King Arthur's legendary sword?",
+      "answers": [
+        {
+          "text": "Excalibur",
+          "correct": true
+        },
+        {
+          "text": "Durendal",
+          "correct": false
+        },
+        {
+          "text": "Joyeuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In some versions it is pulled from a stone, in others given by the Lady of the Lake.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_113",
+      "question": "In Slavic folklore, what does the witch Baba Yaga fly around in?",
+      "answers": [
+        {
+          "text": "A giant mortar",
+          "correct": true
+        },
+        {
+          "text": "A wooden sleigh",
+          "correct": false
+        },
+        {
+          "text": "An iron cauldron",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "She steers with the pestle and sweeps away her tracks with a broom.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_114",
+      "question": "Which Norse god is known as a trickster who shapes himself into other forms?",
+      "answers": [
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "Baldr",
+          "correct": false
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In one tale he takes the form of a mare and later gives birth to a horse.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_115",
+      "question": "Which fashion house has a golden logo showing a snake-haired Gorgon's head?",
+      "answers": [
+        {
+          "text": "Versace",
+          "correct": true
+        },
+        {
+          "text": "Gucci",
+          "correct": false
+        },
+        {
+          "text": "Prada",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The house was founded in 1978.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_116",
+      "question": "What is Robin Hood most famously said to do?",
+      "answers": [
+        {
+          "text": "Rob from the rich and give to the poor",
+          "correct": true
+        },
+        {
+          "text": "Guard the king's treasure",
+          "correct": false
+        },
+        {
+          "text": "Hunt for the king's pleasure",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The earliest surviving ballads date from the fifteenth century.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_117",
+      "question": "Which lion-headed goddess was the fierce 'Eye of Ra'?",
+      "answers": [
+        {
+          "text": "Sekhmet",
+          "correct": true
+        },
+        {
+          "text": "Isis",
+          "correct": false
+        },
+        {
+          "text": "Neith",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "A myth tells how she nearly destroyed humankind and was stopped by being tricked into drinking beer dyed red.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_118",
+      "question": "Which knight of the Round Table fell in love with Queen Guinevere?",
+      "answers": [
+        {
+          "text": "Lancelot",
+          "correct": true
+        },
+        {
+          "text": "Gawain",
+          "correct": false
+        },
+        {
+          "text": "Galahad",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The French romances added him to the legend, and Lancelot does not appear in the earliest Welsh tales.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_119",
+      "question": "On which island was Odysseus king?",
+      "answers": [
+        {
+          "text": "Ithaca",
+          "correct": true
+        },
+        {
+          "text": "Crete",
+          "correct": false
+        },
+        {
+          "text": "Delos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Which modern island matches Homer's Ithaca is still debated by scholars.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_120",
+      "question": "The Starbucks logo shows which mythical creature?",
+      "answers": [
+        {
+          "text": "A twin-tailed siren",
+          "correct": true
+        },
+        {
+          "text": "A water nymph",
+          "correct": false
+        },
+        {
+          "text": "A sea serpent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The company took its name from the first mate in Herman Melville's whaling novel 'Moby-Dick'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_121",
+      "question": "Which warrior hero of Ulster was known as the 'Hound of Ulster'?",
+      "answers": [
+        {
+          "text": "Cú Chulainn",
+          "correct": true
+        },
+        {
+          "text": "Fionn mac Cumhaill",
+          "correct": false
+        },
+        {
+          "text": "Oisín",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He earned the name after killing a fierce guard dog and offering to take its place.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_122",
+      "question": "What is missing from the ghostly rider in 'The Legend of Sleepy Hollow'?",
+      "answers": [
+        {
+          "text": "His head",
+          "correct": true
+        },
+        {
+          "text": "His shadow",
+          "correct": false
+        },
+        {
+          "text": "His horse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The story is set in a real village on the Hudson River in New York.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_123",
+      "question": "Which wizard advised King Arthur?",
+      "answers": [
+        {
+          "text": "Merlin",
+          "correct": true
+        },
+        {
+          "text": "Gandalf",
+          "correct": false
+        },
+        {
+          "text": "Prospero",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He appears in Geoffrey of Monmouth's twelfth-century 'History of the Kings of Britain'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_124",
+      "question": "Which river in the underworld made the dead forget their lives?",
+      "answers": [
+        {
+          "text": "Lethe",
+          "correct": true
+        },
+        {
+          "text": "Acheron",
+          "correct": false
+        },
+        {
+          "text": "Alpheus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Its name is the Greek word for 'forgetfulness'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_125",
+      "question": "Why did King Arthur's knights meet at a round table?",
+      "answers": [
+        {
+          "text": "So that no knight sat above another",
+          "correct": true
+        },
+        {
+          "text": "To plan battles on a map",
+          "correct": false
+        },
+        {
+          "text": "Because the hall was circular",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the legends, it was a wedding gift from Guinevere's father.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_126",
+      "question": "Which Slavic villain keeps his life hidden in an egg inside a duck inside a hare, in a chest?",
+      "answers": [
+        {
+          "text": "Koschei",
+          "correct": true
+        },
+        {
+          "text": "Perun",
+          "correct": false
+        },
+        {
+          "text": "Veles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He can be killed only by breaking the needle in the egg.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_127",
+      "question": "Which famous wizard in Tolkien's books takes his name from a list of dwarves in the Old Norse poem Völuspá?",
+      "answers": [
+        {
+          "text": "Gandalf",
+          "correct": true
+        },
+        {
+          "text": "Saruman",
+          "correct": false
+        },
+        {
+          "text": "Radagast",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The poem's list of dwarf names also includes Thorin.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_128",
+      "question": "How many eyes did the giant Argus Panoptes have in the usual telling?",
+      "type": "estimate",
+      "answer": 100,
+      "min": 10,
+      "max": 400,
+      "unit": "eyes",
+      "difficulty": "hard",
+      "fun_fact": "In one classical telling, Hera set his eyes in the tail of the peacock.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_129",
+      "question": "Which continent shares its name with a princess whom Zeus, disguised as a bull, carried off to Crete?",
+      "answers": [
+        {
+          "text": "Europe",
+          "correct": true
+        },
+        {
+          "text": "Asia",
+          "correct": false
+        },
+        {
+          "text": "Africa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the myth she became the mother of King Minos. The scene appears on the Greek two-euro coin.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_130",
+      "question": "Which female warriors choose which fallen soldiers go to Valhalla?",
+      "answers": [
+        {
+          "text": "Valkyries",
+          "correct": true
+        },
+        {
+          "text": "Norns",
+          "correct": false
+        },
+        {
+          "text": "Dísir",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Their name means 'choosers of the slain'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_131",
+      "question": "Which Titan swallowed his own children because of a prophecy?",
+      "answers": [
+        {
+          "text": "Cronus",
+          "correct": true
+        },
+        {
+          "text": "Uranus",
+          "correct": false
+        },
+        {
+          "text": "Oceanus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Romans identified him with Saturn, and the festival of Saturnalia honoured him.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_132",
+      "question": "Which hero solved the riddle of the Sphinx at Thebes?",
+      "answers": [
+        {
+          "text": "Oedipus",
+          "correct": true
+        },
+        {
+          "text": "Perseus",
+          "correct": false
+        },
+        {
+          "text": "Cadmus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sophocles dramatised his story in the tragedy Oedipus Rex.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_133",
+      "question": "Who led the Argonauts on their quest for the Golden Fleece?",
+      "answers": [
+        {
+          "text": "Jason",
+          "correct": true
+        },
+        {
+          "text": "Odysseus",
+          "correct": false
+        },
+        {
+          "text": "Theseus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Their ship, the Argo, was said to carry a speaking beam of oak from Dodona.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_134",
+      "question": "Which god guards the rainbow bridge Bifrost?",
+      "answers": [
+        {
+          "text": "Heimdall",
+          "correct": true
+        },
+        {
+          "text": "Tyr",
+          "correct": false
+        },
+        {
+          "text": "Vidar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He was said to hear grass grow and to need less sleep than a bird.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_135",
+      "question": "The month of January is named after which Roman god?",
+      "answers": [
+        {
+          "text": "Janus",
+          "correct": true
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Juno",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Romans began their year with the month of the god of beginnings.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_136",
+      "question": "NASA's Apollo programme was named after the Greek god of what, among other things?",
+      "answers": [
+        {
+          "text": "The sun, music and healing",
+          "correct": true
+        },
+        {
+          "text": "War and thunder",
+          "correct": false
+        },
+        {
+          "text": "The sea and earthquakes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Apollo is one of the few Greek gods the Romans adopted under the same name.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_137",
+      "question": "Which long-nosed mountain spirit of Japanese folklore is a master of martial arts?",
+      "answers": [
+        {
+          "text": "A tengu",
+          "correct": true
+        },
+        {
+          "text": "A kappa",
+          "correct": false
+        },
+        {
+          "text": "An oni",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Over time its image shifted from a bird-like demon to the long-nosed figure seen in masks.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_138",
+      "question": "What is the name of the home of the Norse gods?",
+      "answers": [
+        {
+          "text": "Asgard",
+          "correct": true
+        },
+        {
+          "text": "Midgard",
+          "correct": false
+        },
+        {
+          "text": "Jotunheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A rainbow bridge links it to the world of humans.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_139",
+      "question": "Which mortal weaver was turned into a spider after boasting she was better than the goddess of crafts?",
+      "answers": [
+        {
+          "text": "Arachne",
+          "correct": true
+        },
+        {
+          "text": "Daphne",
+          "correct": false
+        },
+        {
+          "text": "Niobe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Greek word 'arachne' means spider, and gives us the word 'arachnid'.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_140",
+      "question": "Which one-eyed giant did Odysseus trick by telling him his name was 'Nobody'?",
+      "answers": [
+        {
+          "text": "Polyphemus",
+          "correct": true
+        },
+        {
+          "text": "Talos",
+          "correct": false
+        },
+        {
+          "text": "Antaeus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He was a son of Poseidon, which is why the sea god pursued Odysseus afterwards.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_141",
+      "question": "The Wendigo, a spirit of winter and hunger, comes from the folklore of which peoples?",
+      "answers": [
+        {
+          "text": "Algonquian peoples",
+          "correct": true
+        },
+        {
+          "text": "Inuit peoples",
+          "correct": false
+        },
+        {
+          "text": "Pueblo peoples",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It is often shown as a gaunt, ice-hearted figure and has become a popular horror character.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_142",
+      "question": "Which Roman poet wrote the Aeneid?",
+      "answers": [
+        {
+          "text": "Virgil",
+          "correct": true
+        },
+        {
+          "text": "Ovid",
+          "correct": false
+        },
+        {
+          "text": "Horace",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dante chose Virgil as his guide through hell in the Divine Comedy.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_143",
+      "question": "Which Icelandic scholar wrote the Prose Edda?",
+      "answers": [
+        {
+          "text": "Snorri Sturluson",
+          "correct": true
+        },
+        {
+          "text": "Saxo Grammaticus",
+          "correct": false
+        },
+        {
+          "text": "Leif Erikson",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He lived in the thirteenth century and also wrote a saga history of Norwegian kings.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_144",
+      "question": "Which Greek god, with winged sandals, served as messenger of the gods?",
+      "answers": [
+        {
+          "text": "Hermes",
+          "correct": true
+        },
+        {
+          "text": "Apollo",
+          "correct": false
+        },
+        {
+          "text": "Dionysus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He also guided souls to the underworld, and his staff, the caduceus, was entwined with two snakes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_145",
+      "question": "In legends of the Pacific Northwest coast, which bird is the trickster who brought light to the world?",
+      "answers": [
+        {
+          "text": "The raven",
+          "correct": true
+        },
+        {
+          "text": "The eagle",
+          "correct": false
+        },
+        {
+          "text": "The owl",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In a well-known telling he steals the light from a chief who kept it locked away in a set of nested boxes.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_146",
+      "question": "Which Egyptian god, with the head of a jackal, guided the dead and oversaw embalming?",
+      "answers": [
+        {
+          "text": "Anubis",
+          "correct": true
+        },
+        {
+          "text": "Thoth",
+          "correct": false
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He is often painted black, the colour of fertile soil and rebirth.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_147",
+      "question": "Which Trojan hero escaped the burning city and became the legendary ancestor of the Romans?",
+      "answers": [
+        {
+          "text": "Aeneas",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": false
+        },
+        {
+          "text": "Priam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Roman legend he carries his elderly father out of the flames on his back.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_148",
+      "question": "Which Titan stole fire from the gods and gave it to humans?",
+      "answers": [
+        {
+          "text": "Prometheus",
+          "correct": true
+        },
+        {
+          "text": "Atlas",
+          "correct": false
+        },
+        {
+          "text": "Cronus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "As punishment, he was chained to a rock in the Caucasus while an eagle came to torment him.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_149",
+      "question": "What name is given to the final battle and doom of the gods in Norse myth?",
+      "answers": [
+        {
+          "text": "Ragnarok",
+          "correct": true
+        },
+        {
+          "text": "Asgard",
+          "correct": false
+        },
+        {
+          "text": "Midgard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Some tellings end with the world reborn and a new generation of gods.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_150",
+      "question": "In Polynesian legend, who pulled islands up from the sea with a magic fishhook?",
+      "answers": [
+        {
+          "text": "Maui",
+          "correct": true
+        },
+        {
+          "text": "Tangaroa",
+          "correct": false
+        },
+        {
+          "text": "Pele",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The animated film 'Moana' features him as a demigod.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_151",
+      "question": "Who was Odysseus's faithful wife, who put off her suitors for years?",
+      "answers": [
+        {
+          "text": "Penelope",
+          "correct": true
+        },
+        {
+          "text": "Andromache",
+          "correct": false
+        },
+        {
+          "text": "Helen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "She promised to choose a husband once she finished weaving a shroud, then secretly unpicked it each night.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_152",
+      "question": "Lady Godiva, in legend, rode through which English city to protest the heavy taxes?",
+      "answers": [
+        {
+          "text": "Coventry",
+          "correct": true
+        },
+        {
+          "text": "Lincoln",
+          "correct": false
+        },
+        {
+          "text": "York",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The 'Peeping Tom' who spied on her did not appear in the story until centuries later.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_153",
+      "question": "Which Roman poet wrote the Metamorphoses, a long poem of transformation myths?",
+      "answers": [
+        {
+          "text": "Ovid",
+          "correct": true
+        },
+        {
+          "text": "Cicero",
+          "correct": false
+        },
+        {
+          "text": "Livy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Emperor Augustus banished him to a town on the Black Sea coast.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_154",
+      "question": "Which Irish goddess of war is said to appear as a crow?",
+      "answers": [
+        {
+          "text": "The Morrígan",
+          "correct": true
+        },
+        {
+          "text": "Brigid",
+          "correct": false
+        },
+        {
+          "text": "Danu",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "She is often shown as a trio of sisters.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_155",
+      "question": "Which goddess of wisdom was said to have sprung fully armed from her father's head?",
+      "answers": [
+        {
+          "text": "Athena",
+          "correct": true
+        },
+        {
+          "text": "Artemis",
+          "correct": false
+        },
+        {
+          "text": "Demeter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The city of Athens was named in her honour after she won a contest with Poseidon.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_156",
+      "question": "Which sorceress, daughter of the king of Colchis, helped the hero win the Golden Fleece?",
+      "answers": [
+        {
+          "text": "Medea",
+          "correct": true
+        },
+        {
+          "text": "Circe",
+          "correct": false
+        },
+        {
+          "text": "Calypso",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Her father Aeetes was a son of the sun god Helios.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_157",
+      "question": "Which part of North America is Bigfoot, or Sasquatch, most associated with?",
+      "answers": [
+        {
+          "text": "The Pacific Northwest",
+          "correct": true
+        },
+        {
+          "text": "The Great Lakes",
+          "correct": false
+        },
+        {
+          "text": "The Gulf Coast",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "'Sasquatch' derives from a word of the Halkomelem language used by First Nations of British Columbia.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_158",
+      "question": "Which Titaness was the mother of Apollo and Artemis?",
+      "answers": [
+        {
+          "text": "Leto",
+          "correct": true
+        },
+        {
+          "text": "Maia",
+          "correct": false
+        },
+        {
+          "text": "Metis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hera forbade any land to give her shelter, so she gave birth on the floating island of Delos.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_159",
+      "question": "Who is Robin Hood's love interest in the legends?",
+      "answers": [
+        {
+          "text": "Maid Marian",
+          "correct": true
+        },
+        {
+          "text": "Lady Guinevere",
+          "correct": false
+        },
+        {
+          "text": "Queen Eleanor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "She does not appear in the oldest ballads and was added later through May Day plays.",
+      "category": "Mythology & Legends"
+    },
+    {
+      "id": "myth_en_160",
+      "question": "In which year was the famous 'surgeon's photograph' of the Loch Ness Monster published?",
+      "type": "estimate",
+      "answer": 1934,
+      "min": 1850,
+      "max": 2000,
+      "unit": "year",
+      "difficulty": "hard",
+      "fun_fact": "It was exposed as a hoax in 1994, when a toy submarine with a model head was named as the real subject.",
+      "category": "Mythology & Legends"
+    }
+  ]
+}
