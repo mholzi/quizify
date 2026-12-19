@@ -1,0 +1,3323 @@
+{
+  "name": "Mythologie et Légendes",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "questions": [
+    {
+      "id": "myth_fr_001",
+      "question": "Quelle déesse égyptienne à tête de chat protège le foyer ?",
+      "answers": [
+        {
+          "text": "Sekhmet",
+          "correct": false
+        },
+        {
+          "text": "Bastet",
+          "correct": true
+        },
+        {
+          "text": "Nephthys",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa ville, Bubastis, accueillait de grandes fêtes annuelles, décrites par Hérodote.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_002",
+      "question": "Comment s'appelle la grande salle d'Odin où festoient les guerriers morts au combat ?",
+      "answers": [
+        {
+          "text": "Folkvangr",
+          "correct": false
+        },
+        {
+          "text": "Valhalla",
+          "correct": true
+        },
+        {
+          "text": "Bilskirnir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaque soir, ils se régalent du sanglier Sæhrímnir, qui renaît toujours.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_003",
+      "question": "Quel dieu romain a deux visages, l'un tourné vers l'avant, l'autre vers l'arrière ?",
+      "answers": [
+        {
+          "text": "Janus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Saturne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À Rome, les portes de son temple restaient ouvertes en temps de guerre et fermées en temps de paix.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_004",
+      "question": "Qui imagine, dans la tradition de l'Odyssée, le stratagème du grand cheval de bois pour entrer dans Troie ?",
+      "answers": [
+        {
+          "text": "Agamemnon",
+          "correct": false
+        },
+        {
+          "text": "Ulysse",
+          "correct": true
+        },
+        {
+          "text": "Ajax",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le charpentier Épéios le construit, avec l'aide d'une divinité, selon l'Odyssée.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_005",
+      "question": "Quel demi-dieu polynésien aurait pêché des îles avec un hameçon géant ?",
+      "answers": [
+        {
+          "text": "Kane",
+          "correct": false
+        },
+        {
+          "text": "Tiki",
+          "correct": false
+        },
+        {
+          "text": "Maui",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film d'animation « Vaiana » (2016) l'a fait connaître d'un très large public.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_006",
+      "question": "Comment s'appelle la déesse qui règne sur le royaume des morts dans la mythologie nordique ?",
+      "answers": [
+        {
+          "text": "Skadi",
+          "correct": false
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        },
+        {
+          "text": "Hel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans l'Edda en prose, elle est décrite mi-claire, mi-sombre.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_007",
+      "question": "Quel animal imaginaire des montagnes aurait, dit-on, les pattes d'un côté plus courtes que de l'autre ?",
+      "answers": [
+        {
+          "text": "Le dahu",
+          "correct": true
+        },
+        {
+          "text": "Le yéti",
+          "correct": false
+        },
+        {
+          "text": "Le sasquatch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La « chasse au dahu » est une farce : on abandonne un novice la nuit avec un sac, pour attraper la bête.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_008",
+      "question": "Quel dieu égyptien à tête de crocodile était vénéré à Kom Ombo et dans le Fayoum ?",
+      "answers": [
+        {
+          "text": "Khnoum",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": true
+        },
+        {
+          "text": "Anubis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le temple de Kom Ombo, sur le Nil, est partagé avec un dieu à tête de faucon.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_009",
+      "question": "Quelle créature aquatique du folklore japonais porte une cuvette d'eau sur la tête ?",
+      "answers": [
+        {
+          "text": "L'oni",
+          "correct": false
+        },
+        {
+          "text": "Le tengu",
+          "correct": false
+        },
+        {
+          "text": "Le kappa",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le dit friand de concombres, d'où le nom des rouleaux de sushi « kappa-maki ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_010",
+      "question": "Dans la tradition alsacienne, quel oiseau apporte les bébés aux familles ?",
+      "answers": [
+        {
+          "text": "La cigogne",
+          "correct": true
+        },
+        {
+          "text": "Le cygne",
+          "correct": false
+        },
+        {
+          "text": "La chouette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Menacé de disparition en Alsace dans les années 1970, cet oiseau y est de nouveau très présent grâce à des programmes de réintroduction.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_011",
+      "question": "Quel livre des Mayas K'iche' rassemble leurs mythes de la création ?",
+      "answers": [
+        {
+          "text": "Le Codex de Dresde",
+          "correct": false
+        },
+        {
+          "text": "Le Chilam Balam",
+          "correct": false
+        },
+        {
+          "text": "Le Popol Vuh",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le manuscrit a été recopié et traduit au début du XVIIIe siècle par le dominicain Francisco Ximénez.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_012",
+      "question": "Que se passe-t-il quand le roi Midas touche un objet, selon la légende ?",
+      "answers": [
+        {
+          "text": "Il devient de glace",
+          "correct": false
+        },
+        {
+          "text": "Il se change en or",
+          "correct": true
+        },
+        {
+          "text": "Il prend vie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pour se défaire de ce don, il se baigne dans le Pactole, dont le sable devient aurifère.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_013",
+      "question": "Quel compositeur français a écrit l'opéra-comique « La Dame blanche », d'après Walter Scott ?",
+      "answers": [
+        {
+          "text": "Georges Bizet",
+          "correct": false
+        },
+        {
+          "text": "Jacques Offenbach",
+          "correct": false
+        },
+        {
+          "text": "François-Adrien Boieldieu",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Créée à l'Opéra-Comique en 1825, l'œuvre fut un immense succès du XIXe siècle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_014",
+      "question": "Quelle reine de Sparte, enlevée par un prince troyen, déclenche selon la légende la guerre de Troie ?",
+      "answers": [
+        {
+          "text": "Pénélope",
+          "correct": false
+        },
+        {
+          "text": "Andromaque",
+          "correct": false
+        },
+        {
+          "text": "Hélène",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son mari, Ménélas, est le frère du chef des Grecs, Agamemnon.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_015",
+      "question": "Dans quelle région de France raconte-t-on les histoires de korrigans, ces petits lutins qui dansent près des mégalithes ?",
+      "answers": [
+        {
+          "text": "La Provence",
+          "correct": false
+        },
+        {
+          "text": "L'Alsace",
+          "correct": false
+        },
+        {
+          "text": "La Bretagne",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leur nom viendrait du breton korr, « nain ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_016",
+      "question": "Quelle planète naine porte le nom du dieu romain des Enfers ?",
+      "answers": [
+        {
+          "text": "Cérès",
+          "correct": false
+        },
+        {
+          "text": "Pluton",
+          "correct": true
+        },
+        {
+          "text": "Éris",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est une fillette britannique de onze ans, Venetia Burney, qui a proposé ce nom en 1930.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_017",
+      "question": "Quel dieu grec règne sur tous les autres dieux et brandit la foudre ?",
+      "answers": [
+        {
+          "text": "Zeus",
+          "correct": true
+        },
+        {
+          "text": "Hadès",
+          "correct": false
+        },
+        {
+          "text": "Poséidon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son sanctuaire le plus célèbre se trouvait à Olympie, où l'on organisait des jeux en son honneur.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_018",
+      "question": "Quel chevalier mystérieux, fils de Parzival, arrive sur une nacelle tirée par un cygne ?",
+      "answers": [
+        {
+          "text": "Lohengrin",
+          "correct": true
+        },
+        {
+          "text": "Tristan",
+          "correct": false
+        },
+        {
+          "text": "Galaad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il ne doit jamais révéler son nom ni d'où il vient, sous peine de devoir repartir.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_019",
+      "question": "Quelle déesse égyptienne, souvent figurée avec des cornes de vache, préside à l'amour et à la musique ?",
+      "answers": [
+        {
+          "text": "Hathor",
+          "correct": true
+        },
+        {
+          "text": "Bastet",
+          "correct": false
+        },
+        {
+          "text": "Nout",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son grand temple se dresse à Dendérah.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_020",
+      "question": "Que devient un troll surpris par les rayons du soleil, selon le folklore scandinave ?",
+      "answers": [
+        {
+          "text": "Il se change en pierre",
+          "correct": true
+        },
+        {
+          "text": "Il s'enflamme",
+          "correct": false
+        },
+        {
+          "text": "Il fond comme neige",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le conte « Les Trois Boucs bourrus » met en scène un troll caché sous un pont.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_021",
+      "question": "Quelle ville du Nord de la France défile chaque été avec le géant Gayant et sa famille ?",
+      "answers": [
+        {
+          "text": "Douai",
+          "correct": true
+        },
+        {
+          "text": "Arras",
+          "correct": false
+        },
+        {
+          "text": "Lille",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le cortège existe depuis le XVIe siècle et figure au patrimoine immatériel de l'UNESCO.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_022",
+      "question": "Qu'est-ce qui déclenche la transformation du loup-garou dans les légendes ?",
+      "answers": [
+        {
+          "text": "Un orage",
+          "correct": false
+        },
+        {
+          "text": "Le premier rayon du soleil",
+          "correct": false
+        },
+        {
+          "text": "La pleine lune",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot « garou » vient d'un ancien mot germanique signifiant « homme ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_023",
+      "question": "Quel serpent ailé du folklore franc-comtois porte, dit-on, une escarboucle brillante sur le front ?",
+      "answers": [
+        {
+          "text": "La Tarasque",
+          "correct": false
+        },
+        {
+          "text": "La Gargouille",
+          "correct": false
+        },
+        {
+          "text": "La Vouivre",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Marcel Aymé en a fait le titre d'un roman paru en 1943.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_024",
+      "question": "Quelle déesse grecque, née tout armée de la tête de son père, incarne la sagesse et la stratégie ?",
+      "answers": [
+        {
+          "text": "Artémis",
+          "correct": false
+        },
+        {
+          "text": "Athéna",
+          "correct": true
+        },
+        {
+          "text": "Héra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chouette, son oiseau, figurait sur les pièces d'argent d'Athènes dans l'Antiquité.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_025",
+      "question": "Quel nom Ulysse donne-t-il au cyclope Polyphème avant de l'aveugler ?",
+      "answers": [
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Personne",
+          "correct": true
+        },
+        {
+          "text": "Nestor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Euripide a tiré de cet épisode « Le Cyclope », le seul drame satyrique grec conservé en entier.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_026",
+      "question": "Quel nom donne-t-on à l'« abominable homme des neiges » de l'Himalaya ?",
+      "answers": [
+        {
+          "text": "Le sasquatch",
+          "correct": false
+        },
+        {
+          "text": "Le yéti",
+          "correct": true
+        },
+        {
+          "text": "Le bigfoot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une analyse ADN de 2017 a rattaché des poils attribués au yéti à des ours.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_027",
+      "question": "Comment s'appelle l'épée de Roland dans la « Chanson de Roland » ?",
+      "answers": [
+        {
+          "text": "Excalibur",
+          "correct": false
+        },
+        {
+          "text": "Joyeuse",
+          "correct": false
+        },
+        {
+          "text": "Durandal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Brèche de Roland, dans les Pyrénées, serait la trace de l'un de ses coups.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_028",
+      "question": "Quel petit lutin irlandais cache, dit-on, un pot d'or au pied de l'arc-en-ciel ?",
+      "answers": [
+        {
+          "text": "Le gnome",
+          "correct": false
+        },
+        {
+          "text": "Le leprechaun",
+          "correct": true
+        },
+        {
+          "text": "Le farfadet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans la tradition, c'est un lutin cordonnier, habillé de vert dans l'imagerie moderne.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_029",
+      "question": "Quel ogre à cornes chasse-t-on en lançant des haricots lors de la fête japonaise de Setsubun ?",
+      "answers": [
+        {
+          "text": "Le kappa",
+          "correct": false
+        },
+        {
+          "text": "Le tengu",
+          "correct": false
+        },
+        {
+          "text": "L'oni",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On crie alors « Oni wa soto, fuku wa uchi ! », c'est-à-dire « Dehors les démons, entrez le bonheur ! ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_030",
+      "question": "Quel héros du « Chant des Nibelungen » devient presque invulnérable après s'être baigné dans le sang d'un dragon ?",
+      "answers": [
+        {
+          "text": "Beowulf",
+          "correct": false
+        },
+        {
+          "text": "Roland",
+          "correct": false
+        },
+        {
+          "text": "Siegfried",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Une feuille de tilleul tombée entre ses omoplates lui laisse un point faible.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_031",
+      "question": "De quelle génération de dieux géants grecs le paquebot Titanic tire-t-il son nom ?",
+      "answers": [
+        {
+          "text": "Les Cyclopes",
+          "correct": false
+        },
+        {
+          "text": "Les Olympiens",
+          "correct": false
+        },
+        {
+          "text": "Les Titans",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son navire jumeau s'appelait l'Olympic.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_032",
+      "question": "Combien de travaux Héraclès (Hercule) doit-il accomplir dans la liste classique ?",
+      "type": "estimate",
+      "answer": 12,
+      "min": 3,
+      "max": 30,
+      "unit": "travaux",
+      "difficulty": "easy",
+      "fun_fact": "Eurysthée, roi de Mycènes, lui impose ces épreuves en expiation d'une faute terrible.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_033",
+      "question": "Quel poète champenois du XIIe siècle a inventé Lancelot dans « Le Chevalier de la charrette » ?",
+      "answers": [
+        {
+          "text": "Chrétien de Troyes",
+          "correct": true
+        },
+        {
+          "text": "Marie de France",
+          "correct": false
+        },
+        {
+          "text": "Wace",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a laissé cinq romans en vers et se disait au service de Marie de Champagne.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_034",
+      "question": "Quel dieu grec règne sur le royaume des morts ?",
+      "answers": [
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Dionysos",
+          "correct": false
+        },
+        {
+          "text": "Hadès",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chez les Grecs, son nom désigne aussi le royaume des morts lui-même.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_035",
+      "question": "Quelle plante sacrée les druides gaulois coupaient-ils avec une serpe d'or, selon Pline l'Ancien ?",
+      "answers": [
+        {
+          "text": "Le gui",
+          "correct": true
+        },
+        {
+          "text": "Le houx",
+          "correct": false
+        },
+        {
+          "text": "Le laurier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon Pline, la cueillette avait lieu au sixième jour de la lune, sur un chêne.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_036",
+      "question": "Comment s'appelle le serpent géant qui entoure la Terre dans la mythologie nordique ?",
+      "answers": [
+        {
+          "text": "Fafnir",
+          "correct": false
+        },
+        {
+          "text": "Nidhögg",
+          "correct": false
+        },
+        {
+          "text": "Jörmungand",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans l'Edda en prose, Thor part le pêcher en prenant une tête de bœuf comme appât.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_037",
+      "question": "Quel Titan, père de Zeus, est détrôné par son propre fils ?",
+      "answers": [
+        {
+          "text": "Hypérion",
+          "correct": false
+        },
+        {
+          "text": "Cronos",
+          "correct": true
+        },
+        {
+          "text": "Ouranos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa sœur et épouse Rhéa le trompe en lui faisant avaler une pierre emmaillotée.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_038",
+      "question": "Quelle ville belge fait défiler un cheval géant, le Ros Beiaard, lors de son Ommegang ?",
+      "answers": [
+        {
+          "text": "Bruges",
+          "correct": false
+        },
+        {
+          "text": "Ath",
+          "correct": false
+        },
+        {
+          "text": "Termonde",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce cortège fait partie des géants et dragons processionnels inscrits par l'UNESCO au patrimoine immatériel.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_039",
+      "question": "Quel monstre de Lerne voit repousser ses têtes à mesure qu'on les coupe ?",
+      "answers": [
+        {
+          "text": "L'Hydre",
+          "correct": true
+        },
+        {
+          "text": "La Chimère",
+          "correct": false
+        },
+        {
+          "text": "Scylla",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Héraclès est aidé par son neveu Iolaos, qui brûle les plaies pour empêcher la repousse.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_040",
+      "question": "Quel monstre marin géant, venu des légendes scandinaves, aurait englouti des navires entiers ?",
+      "answers": [
+        {
+          "text": "Le kraken",
+          "correct": true
+        },
+        {
+          "text": "Le bunyip",
+          "correct": false
+        },
+        {
+          "text": "Le léviathan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le calmar géant, qui l'a peut-être inspiré, a été filmé vivant en 2012.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_041",
+      "question": "Quel loup géant, enchaîné par les dieux, doit se libérer à la fin des temps ?",
+      "answers": [
+        {
+          "text": "Fenrir",
+          "correct": true
+        },
+        {
+          "text": "Sköll",
+          "correct": false
+        },
+        {
+          "text": "Garm",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les dieux le lient avec Gleipnir, un ruban fait de choses impossibles, comme la barbe d'une femme.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_042",
+      "question": "Quelle est l'apparence d'un centaure ?",
+      "answers": [
+        {
+          "text": "Un buste d'homme sur un corps de bouc",
+          "correct": false
+        },
+        {
+          "text": "Un buste d'homme sur un corps de cheval",
+          "correct": true
+        },
+        {
+          "text": "Un buste de femme sur un corps d'oiseau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le sage Chiron, le plus célèbre des centaures, éduque plusieurs héros, dont Achille et Jason.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_043",
+      "question": "Quel géant irlandais est censé avoir construit la Chaussée des Géants pour rejoindre l'Écosse ?",
+      "answers": [
+        {
+          "text": "Brian Boru",
+          "correct": false
+        },
+        {
+          "text": "Finn McCool",
+          "correct": true
+        },
+        {
+          "text": "Oisín",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Chaussée des Géants, en Irlande du Nord, est inscrite au patrimoine mondial de l'UNESCO.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_044",
+      "question": "Quel dieu égyptien à tête de chacal veille sur l'embaumement et les nécropoles ?",
+      "answers": [
+        {
+          "text": "Sobek",
+          "correct": false
+        },
+        {
+          "text": "Horus",
+          "correct": false
+        },
+        {
+          "text": "Anubis",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Anubis » est la forme grecque de son nom égyptien, Inpou.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_045",
+      "question": "Sous quel roi de France la Bête du Gévaudan sème-t-elle la terreur, de 1764 à 1767 ?",
+      "answers": [
+        {
+          "text": "Louis XV",
+          "correct": true
+        },
+        {
+          "text": "Louis XIV",
+          "correct": false
+        },
+        {
+          "text": "Louis XVI",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le roi envoie son porte-arquebuse, François Antoine, qui abat un grand loup en 1765.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_046",
+      "question": "Quelle ville allemande le joueur de flûte débarrasse-t-il de ses rats avant d'emmener les enfants ?",
+      "answers": [
+        {
+          "text": "Brême",
+          "correct": false
+        },
+        {
+          "text": "Lübeck",
+          "correct": false
+        },
+        {
+          "text": "Hamelin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les frères Grimm ont recueilli ce récit dans leurs « Légendes allemandes ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_047",
+      "question": "Quelle figure du folklore québécois effraie les enfants qui ne sont pas couchés à l'heure ?",
+      "answers": [
+        {
+          "text": "Le Bonhomme Carnaval",
+          "correct": false
+        },
+        {
+          "text": "Le père Fouettard",
+          "correct": false
+        },
+        {
+          "text": "Le Bonhomme Sept Heures",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce croque-mitaine de la tradition orale canadienne-française est souvent dit armé d'un grand sac.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_048",
+      "question": "Quel dieu égyptien à tête d'ibis est le maître de l'écriture et le scribe des dieux ?",
+      "answers": [
+        {
+          "text": "Thot",
+          "correct": true
+        },
+        {
+          "text": "Khnoum",
+          "correct": false
+        },
+        {
+          "text": "Amon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le babouin est un autre animal qui lui est associé.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_049",
+      "question": "Quel taureau sacré, choisi d'après des marques précises, était vénéré à Memphis ?",
+      "answers": [
+        {
+          "text": "Apis",
+          "correct": true
+        },
+        {
+          "text": "Mnévis",
+          "correct": false
+        },
+        {
+          "text": "Boukhis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Apis momifiés reposaient au Sérapéum de Saqqarah, redécouvert par Auguste Mariette en 1851.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_050",
+      "question": "À quelle déesse Pâris offre-t-il la pomme d'or du concours de beauté ?",
+      "answers": [
+        {
+          "text": "Athéna",
+          "correct": false
+        },
+        {
+          "text": "Héra",
+          "correct": false
+        },
+        {
+          "text": "Aphrodite",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce jugement de Pâris a inspiré de nombreux peintres, dont Rubens et Cranach.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_051",
+      "question": "Selon la légende suisse du pont du Diable, quel animal les habitants envoyèrent-ils au diable à la place d'une âme humaine ?",
+      "answers": [
+        {
+          "text": "Un bouc",
+          "correct": true
+        },
+        {
+          "text": "Un coq",
+          "correct": false
+        },
+        {
+          "text": "Un cochon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le pont franchit les gorges des Schöllenen, sur la route du col du Gothard.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_052",
+      "question": "Quels fruits d'Iðunn donnent aux dieux nordiques leur jeunesse éternelle ?",
+      "answers": [
+        {
+          "text": "Des dattes",
+          "correct": false
+        },
+        {
+          "text": "Des figues",
+          "correct": false
+        },
+        {
+          "text": "Des pommes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Quand elle est enlevée par un géant, les dieux se mettent à vieillir.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_053",
+      "question": "Comment s'appelle le monde des humains dans la mythologie nordique ?",
+      "answers": [
+        {
+          "text": "Asgard",
+          "correct": false
+        },
+        {
+          "text": "Midgard",
+          "correct": true
+        },
+        {
+          "text": "Jotunheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Terre du Milieu de Tolkien est un écho direct de ce nom.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_054",
+      "question": "Quel dieu grec est celui du vin et des fêtes ?",
+      "answers": [
+        {
+          "text": "Héphaïstos",
+          "correct": false
+        },
+        {
+          "text": "Apollon",
+          "correct": false
+        },
+        {
+          "text": "Dionysos",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le théâtre grec est né lors des fêtes données en son honneur à Athènes.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_055",
+      "question": "Quel nom porte l'épée magique du roi Arthur ?",
+      "answers": [
+        {
+          "text": "Durandal",
+          "correct": false
+        },
+        {
+          "text": "Joyeuse",
+          "correct": false
+        },
+        {
+          "text": "Excalibur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son nom vient du gallois Caledfwlch, par l'intermédiaire de Geoffroy de Monmouth.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_056",
+      "question": "Quelles figures tissent le destin des dieux et des hommes dans la mythologie nordique ?",
+      "answers": [
+        {
+          "text": "Les Dises",
+          "correct": false
+        },
+        {
+          "text": "Les Valkyries",
+          "correct": false
+        },
+        {
+          "text": "Les Nornes",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elles vivent près d'une source au pied de l'arbre du monde.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_057",
+      "question": "Quel compositeur allemand a tiré des légendes germaniques et nordiques le cycle d'opéras « L'Anneau du Nibelung » ?",
+      "answers": [
+        {
+          "text": "Richard Wagner",
+          "correct": true
+        },
+        {
+          "text": "Carl Maria von Weber",
+          "correct": false
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a fait construire à Bayreuth un théâtre pour les représenter, inauguré en 1876.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_058",
+      "question": "Quel enchanteur conseille le jeune roi Arthur ?",
+      "answers": [
+        {
+          "text": "Panoramix",
+          "correct": false
+        },
+        {
+          "text": "Mordred",
+          "correct": false
+        },
+        {
+          "text": "Merlin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le personnage naît sous la plume de Geoffroy de Monmouth, au XIIe siècle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_059",
+      "question": "Comment s'appelle le cheval magique des quatre fils Aymon ?",
+      "answers": [
+        {
+          "text": "Bucéphale",
+          "correct": false
+        },
+        {
+          "text": "Rossinante",
+          "correct": false
+        },
+        {
+          "text": "Bayard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À Dinant, en Belgique, le rocher Bayard serait né d'un coup de sabot du cheval.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_060",
+      "question": "Quel dieu-serpent à plumes était vénéré par les Aztèques ?",
+      "answers": [
+        {
+          "text": "Tlaloc",
+          "correct": false
+        },
+        {
+          "text": "Quetzalcóatl",
+          "correct": true
+        },
+        {
+          "text": "Huitzilopochtli",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Mayas l'appelaient Kukulcan, et sa pyramide domine le site de Chichén Itzá.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_061",
+      "question": "Quel animal recueille et nourrit les jumeaux Romulus et Rémus, selon la légende ?",
+      "answers": [
+        {
+          "text": "Une louve",
+          "correct": true
+        },
+        {
+          "text": "Une chèvre",
+          "correct": false
+        },
+        {
+          "text": "Une ourse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon la tradition, Romulus fonde Rome en 753 avant notre ère.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_062",
+      "question": "Quelle marque de sport porte le nom de la déesse grecque de la victoire ?",
+      "answers": [
+        {
+          "text": "Nike",
+          "correct": true
+        },
+        {
+          "text": "Adidas",
+          "correct": false
+        },
+        {
+          "text": "Puma",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le logo en virgule, dessiné par l'étudiante Carolyn Davidson en 1971, lui a été payé 35 dollars.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_063",
+      "question": "Quel roi d'Uruk est le héros de la plus ancienne grande épopée connue, écrite en Mésopotamie ?",
+      "answers": [
+        {
+          "text": "Gilgamesh",
+          "correct": true
+        },
+        {
+          "text": "Sargon",
+          "correct": false
+        },
+        {
+          "text": "Hammurabi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des tablettes de cette épopée ont été retrouvées dans la bibliothèque d'Assurbanipal, à Ninive.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_064",
+      "question": "Selon Hésiode, combien de Muses y a-t-il ?",
+      "type": "estimate",
+      "answer": 9,
+      "min": 2,
+      "max": 25,
+      "unit": "Muses",
+      "difficulty": "medium",
+      "fun_fact": "Dans la Théogonie, Hésiode les nomme et les dit filles de Mnémosyne, la déesse de la mémoire.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_065",
+      "question": "Quel monstre le héros Beowulf affronte-t-il dans la salle de Heorot ?",
+      "answers": [
+        {
+          "text": "Fafnir",
+          "correct": false
+        },
+        {
+          "text": "Smaug",
+          "correct": false
+        },
+        {
+          "text": "Grendel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le seul manuscrit médiéval du poème est conservé à la British Library, à Londres.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_066",
+      "question": "Quelle créature du folklore irlandais annonce une mort prochaine par ses cris ?",
+      "answers": [
+        {
+          "text": "La pooka",
+          "correct": false
+        },
+        {
+          "text": "La banshee",
+          "correct": true
+        },
+        {
+          "text": "La selkie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot vient de l'irlandais « bean sí », « femme des fées ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_067",
+      "question": "Comment appelle-t-on la bataille finale et la fin du monde dans la mythologie nordique ?",
+      "answers": [
+        {
+          "text": "Le Fimbulvetr",
+          "correct": false
+        },
+        {
+          "text": "Le Niflheim",
+          "correct": false
+        },
+        {
+          "text": "Le Ragnarök",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon la Völuspá, un monde nouveau et verdoyant renaît ensuite.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_068",
+      "question": "Quel compositeur russe a écrit le ballet « L'Oiseau de feu » pour les Ballets russes, en 1910 ?",
+      "answers": [
+        {
+          "text": "Igor Stravinsky",
+          "correct": true
+        },
+        {
+          "text": "Piotr Ilitch Tchaïkovski",
+          "correct": false
+        },
+        {
+          "text": "Sergueï Prokofiev",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été créé à l'Opéra de Paris, sur une chorégraphie de Michel Fokine.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_069",
+      "question": "Comment s'appelle le chien monstrueux qui garde l'entrée des Enfers ?",
+      "answers": [
+        {
+          "text": "Orthros",
+          "correct": false
+        },
+        {
+          "text": "Garm",
+          "correct": false
+        },
+        {
+          "text": "Cerbère",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chez Hésiode, il possède cinquante têtes, bien plus que les trois de la tradition populaire.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_070",
+      "question": "Selon une croyance bretonne, qui devient l'Ankou de la paroisse l'année suivante ?",
+      "answers": [
+        {
+          "text": "Le dernier mort de l'année",
+          "correct": true
+        },
+        {
+          "text": "Le plus vieil habitant",
+          "correct": false
+        },
+        {
+          "text": "Le fossoyeur",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On le représente en squelette armé d'une faux dans de nombreux enclos paroissiaux du Finistère.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_071",
+      "question": "Quel musée parisien conserve la célèbre tenture médiévale de « La Dame à la licorne » ?",
+      "answers": [
+        {
+          "text": "Le musée du Louvre",
+          "correct": false
+        },
+        {
+          "text": "Le musée de Cluny",
+          "correct": true
+        },
+        {
+          "text": "Le musée d'Orsay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La tenture compte six panneaux, dont cinq évoquent les sens.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_072",
+      "question": "Quel trésor Jason et les Argonautes partent-ils chercher en Colchide ?",
+      "answers": [
+        {
+          "text": "Les pommes d'or du jardin des Hespérides",
+          "correct": false
+        },
+        {
+          "text": "Le trident de Poséidon",
+          "correct": false
+        },
+        {
+          "text": "La Toison d'or",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leur navire, l'Argo, a donné son nom aux Argonautes.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_073",
+      "question": "Quel personnage de l'Odyssée, précepteur du jeune Télémaque, est devenu le nom commun d'un guide expérimenté ?",
+      "answers": [
+        {
+          "text": "Eumée",
+          "correct": false
+        },
+        {
+          "text": "Antinoos",
+          "correct": false
+        },
+        {
+          "text": "Mentor",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le sens moderne doit beaucoup au roman « Les Aventures de Télémaque » de Fénelon, paru en 1699.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_074",
+      "question": "Quelle déesse égyptienne de la magie, souvent figurée avec des ailes protectrices, vit son culte se répandre dans tout l'Empire romain ?",
+      "answers": [
+        {
+          "text": "Maât",
+          "correct": false
+        },
+        {
+          "text": "Isis",
+          "correct": true
+        },
+        {
+          "text": "Hathor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un temple qui lui était consacré existait jusqu'à Pompéi.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_075",
+      "question": "Comment appelle-t-on les petites flammes mystérieuses qui dansent la nuit sur les marais ?",
+      "answers": [
+        {
+          "text": "Les feux de Bengale",
+          "correct": false
+        },
+        {
+          "text": "Les feux follets",
+          "correct": true
+        },
+        {
+          "text": "Les feux de la Saint-Jean",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Certains scientifiques les expliquent par des gaz de marais qui s'enflamment.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_076",
+      "question": "Dans quel pays se trouve le loch Ness, célèbre pour son monstre légendaire ?",
+      "answers": [
+        {
+          "text": "Le pays de Galles",
+          "correct": false
+        },
+        {
+          "text": "L'Écosse",
+          "correct": true
+        },
+        {
+          "text": "L'Irlande",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La plus ancienne mention d'une bête dans ces eaux se trouve dans une vie de saint Colomba, écrite vers l'an 700.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_077",
+      "question": "Quelle déesse celtique, protectrice des chevaux, fut même honorée par la cavalerie romaine ?",
+      "answers": [
+        {
+          "text": "Brigid",
+          "correct": false
+        },
+        {
+          "text": "Épona",
+          "correct": true
+        },
+        {
+          "text": "Morrigan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la représente souvent assise entre deux chevaux, ou montée en amazone.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_078",
+      "question": "En quel arbre la nymphe Daphné est-elle changée pour échapper à Apollon ?",
+      "answers": [
+        {
+          "text": "En laurier",
+          "correct": true
+        },
+        {
+          "text": "En olivier",
+          "correct": false
+        },
+        {
+          "text": "En cyprès",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le Bernin a sculpté l'instant de la métamorphose, un marbre exposé à la galerie Borghèse de Rome.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_079",
+      "question": "Quel jeune chevalier gallois découvre le Graal chez le Roi pêcheur ?",
+      "answers": [
+        {
+          "text": "Gauvain",
+          "correct": false
+        },
+        {
+          "text": "Perceval",
+          "correct": true
+        },
+        {
+          "text": "Yvain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans le récit qui l'a rendu célèbre, il oublie de poser la question qui aurait guéri son hôte.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_080",
+      "question": "En quels animaux la magicienne Circé transforme-t-elle les compagnons d'Ulysse ?",
+      "answers": [
+        {
+          "text": "En porcs",
+          "correct": true
+        },
+        {
+          "text": "En chèvres",
+          "correct": false
+        },
+        {
+          "text": "En corbeaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle vit sur l'île d'Aiaié, où le héros et ses hommes restent un an.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_081",
+      "question": "Quel dieu égyptien du désert, du chaos et des orages est souvent figuré avec une tête d'animal indéterminé ?",
+      "answers": [
+        {
+          "text": "Ptah",
+          "correct": false
+        },
+        {
+          "text": "Seth",
+          "correct": true
+        },
+        {
+          "text": "Khnoum",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son nom est à l'origine de celui du pharaon Setnakht, fondateur de la XXe dynastie.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_082",
+      "question": "Que devient celui qui croise le regard de Méduse ?",
+      "answers": [
+        {
+          "text": "Il est changé en pierre",
+          "correct": true
+        },
+        {
+          "text": "Il devient aveugle",
+          "correct": false
+        },
+        {
+          "text": "Il perd la voix",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Méduse est l'une des trois Gorgones, mais la seule qui soit mortelle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_083",
+      "question": "Comment s'appelle le passeur qui fait traverser les morts vers les Enfers ?",
+      "answers": [
+        {
+          "text": "Hypnos",
+          "correct": false
+        },
+        {
+          "text": "Thanatos",
+          "correct": false
+        },
+        {
+          "text": "Charon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les Grecs plaçaient une pièce dans la bouche du défunt pour payer son passage.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_084",
+      "question": "Quelle planète porte le nom du messager des dieux romains ?",
+      "answers": [
+        {
+          "text": "Uranus",
+          "correct": false
+        },
+        {
+          "text": "Mercure",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle fait le tour du Soleil en environ 88 jours.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_085",
+      "question": "Avec quoi compare-t-on le cœur du défunt lors du jugement des morts égyptien ?",
+      "answers": [
+        {
+          "text": "Une plume",
+          "correct": true
+        },
+        {
+          "text": "Une pièce d'or",
+          "correct": false
+        },
+        {
+          "text": "Une coupe d'eau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette plume est celle de la déesse Maât, symbole de l'ordre et de la justice.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_086",
+      "question": "Quel dieu nordique, rusé et changeur de forme, est le grand fauteur de troubles des dieux ?",
+      "answers": [
+        {
+          "text": "Loki",
+          "correct": true
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        },
+        {
+          "text": "Baldr",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans le poème « Lokasenna », il insulte tour à tour tous les dieux lors d'un banquet.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_087",
+      "question": "Comment Ulysse écoute-t-il le chant des sirènes sans y succomber ?",
+      "answers": [
+        {
+          "text": "Il s'enferme dans la cale",
+          "correct": false
+        },
+        {
+          "text": "Il se bande les yeux",
+          "correct": false
+        },
+        {
+          "text": "Il se fait attacher au mât de son navire",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans l'Antiquité, on les représentait plutôt mi-femmes mi-oiseaux ; la queue de poisson est plus tardive.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_088",
+      "question": "Quel archer légendaire suisse doit transpercer une pomme posée sur la tête de son fils ?",
+      "answers": [
+        {
+          "text": "Till l'Espiègle",
+          "correct": false
+        },
+        {
+          "text": "Guillaume Tell",
+          "correct": true
+        },
+        {
+          "text": "Robin des Bois",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rossini en a fait un opéra, créé à Paris en 1829.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_089",
+      "question": "Quel chevalier, beau-père de Roland, trahit l'arrière-garde de Charlemagne dans la « Chanson de Roland » ?",
+      "answers": [
+        {
+          "text": "Turpin",
+          "correct": false
+        },
+        {
+          "text": "Olivier",
+          "correct": false
+        },
+        {
+          "text": "Ganelon",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dante le range parmi les traîtres, dans l'Enfer de « La Divine Comédie ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_090",
+      "question": "Quel dieu égyptien, qui traverse le ciel chaque jour dans une barque, incarne le soleil ?",
+      "answers": [
+        {
+          "text": "Râ",
+          "correct": true
+        },
+        {
+          "text": "Seth",
+          "correct": false
+        },
+        {
+          "text": "Thot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les pharaons de la Ve dynastie se disaient « fils de Râ ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_091",
+      "question": "Quelle planète porte le nom du dieu romain de la mer ?",
+      "answers": [
+        {
+          "text": "Saturne",
+          "correct": false
+        },
+        {
+          "text": "Uranus",
+          "correct": false
+        },
+        {
+          "text": "Neptune",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Français Urbain Le Verrier l'a prédite par le calcul, avant qu'on ne la repère au télescope en 1846.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_092",
+      "question": "Quel oiseau, perché sur un cactus, a guidé les Aztèques vers l'emplacement de leur capitale, selon la légende ?",
+      "answers": [
+        {
+          "text": "Un colibri",
+          "correct": false
+        },
+        {
+          "text": "Un condor",
+          "correct": false
+        },
+        {
+          "text": "Un aigle",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mexico s'est élevée sur l'ancienne Tenochtitlan, bâtie sur une île du lac Texcoco.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_093",
+      "question": "Quel insecte symbolise le soleil levant et la renaissance en Égypte ancienne ?",
+      "answers": [
+        {
+          "text": "Le scarabée",
+          "correct": true
+        },
+        {
+          "text": "L'abeille",
+          "correct": false
+        },
+        {
+          "text": "La libellule",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De petits scarabées gravés servaient d'amulettes et de sceaux.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_094",
+      "question": "Quel dieu celte à bois de cerf apparaît sur le « pilier des nautes », trouvé à Paris ?",
+      "answers": [
+        {
+          "text": "Esus",
+          "correct": false
+        },
+        {
+          "text": "Belenos",
+          "correct": false
+        },
+        {
+          "text": "Cernunnos",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ce pilier de l'époque de l'empereur Tibère a été découvert au début du XVIIIe siècle sous le chœur de Notre-Dame.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_095",
+      "question": "Quelle fête celtique du 1er novembre, début de l'hiver, passe pour l'ancêtre d'Halloween ?",
+      "answers": [
+        {
+          "text": "Samain",
+          "correct": true
+        },
+        {
+          "text": "Beltane",
+          "correct": false
+        },
+        {
+          "text": "Imbolc",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pour les Irlandais, elle marquait aussi la fin des récoltes et des pâturages d'été.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_096",
+      "question": "Combien d'années Ulysse met-il pour rentrer chez lui après la fin de la guerre de Troie ?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 1,
+      "max": 40,
+      "unit": "ans",
+      "difficulty": "medium",
+      "fun_fact": "Il passe sept de ces années chez la nymphe Calypso, qui le retient sur son île.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_097",
+      "question": "Comment s'appelle le monstre que l'on dit habiter le lac Memphrémagog, au Québec ?",
+      "answers": [
+        {
+          "text": "Ogopogo",
+          "correct": false
+        },
+        {
+          "text": "Memphré",
+          "correct": true
+        },
+        {
+          "text": "Champ",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le lac s'étend de part et d'autre de la frontière avec l'État américain du Vermont.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_098",
+      "question": "De quoi Narcisse tombe-t-il amoureux dans le mythe ?",
+      "answers": [
+        {
+          "text": "De son propre reflet dans l'eau",
+          "correct": true
+        },
+        {
+          "text": "D'une statue de marbre",
+          "correct": false
+        },
+        {
+          "text": "De la nymphe Écho",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon Ovide, une fleur pousse à l'endroit de sa disparition : le narcisse.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_099",
+      "question": "Quel géant du folklore français, repris par Rabelais, aurait semé dolmens et rochers un peu partout ?",
+      "answers": [
+        {
+          "text": "Pantagruel",
+          "correct": false
+        },
+        {
+          "text": "Gargantua",
+          "correct": true
+        },
+        {
+          "text": "Goliath",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un petit livre populaire de 1532 racontait déjà ses exploits, avant le roman de Rabelais.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_100",
+      "question": "Quel dieu égyptien, au corps de momie, règne sur le royaume des morts ?",
+      "answers": [
+        {
+          "text": "Amon",
+          "correct": false
+        },
+        {
+          "text": "Ptah",
+          "correct": false
+        },
+        {
+          "text": "Osiris",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son culte principal se tenait à Abydos, lieu de pèlerinage pour les Égyptiens.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_101",
+      "question": "Quel oiseau légendaire renaît de ses cendres ?",
+      "answers": [
+        {
+          "text": "Le griffon",
+          "correct": false
+        },
+        {
+          "text": "La harpie",
+          "correct": false
+        },
+        {
+          "text": "Le phénix",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'historien grec Hérodote évoque déjà un oiseau sacré d'Héliopolis qui lui ressemble.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_102",
+      "question": "Quel compositeur français a écrit l'opéra « Le Roi d'Ys » en 1888, d'après la légende de la ville engloutie ?",
+      "answers": [
+        {
+          "text": "Jules Massenet",
+          "correct": false
+        },
+        {
+          "text": "Édouard Lalo",
+          "correct": true
+        },
+        {
+          "text": "Charles Gounod",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est aussi l'auteur de la « Symphonie espagnole », pour violon et orchestre.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_103",
+      "question": "Quel dieu grec est associé à la lumière, à la musique et à l'oracle de Delphes ?",
+      "answers": [
+        {
+          "text": "Apollon",
+          "correct": true
+        },
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Dionysos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À Delphes, la prêtresse qui rendait les oracles s'appelait la Pythie.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_104",
+      "question": "Quelle fée, souvent appelée la Dame du Lac, enchante Merlin dans les romans arthuriens français ?",
+      "answers": [
+        {
+          "text": "Morgane",
+          "correct": false
+        },
+        {
+          "text": "Viviane",
+          "correct": true
+        },
+        {
+          "text": "Mélusine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans d'autres versions, elle s'appelle Nimue ou Niniane.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_105",
+      "question": "Comment s'appelle le marteau du dieu Thor ?",
+      "answers": [
+        {
+          "text": "Mjöllnir",
+          "correct": true
+        },
+        {
+          "text": "Gungnir",
+          "correct": false
+        },
+        {
+          "text": "Gram",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Thor se déplace sur un char tiré par deux boucs.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_106",
+      "question": "Quel instrument Roland sonne-t-il à Roncevaux pour appeler Charlemagne à l'aide ?",
+      "answers": [
+        {
+          "text": "La cornemuse",
+          "correct": false
+        },
+        {
+          "text": "La buccine",
+          "correct": false
+        },
+        {
+          "text": "L'olifant",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot « olifant » vient de l'ancien français pour « éléphant », car ces cors étaient taillés dans l'ivoire.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_107",
+      "question": "Quel compagnon de Roland, réputé sage et réfléchi, lui conseille d'appeler à l'aide plus tôt ?",
+      "answers": [
+        {
+          "text": "Olivier",
+          "correct": true
+        },
+        {
+          "text": "Turpin",
+          "correct": false
+        },
+        {
+          "text": "Ganelon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa sœur, la belle Aude, est la fiancée de Roland.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_108",
+      "question": "Quel prince troyen fuit Troie en flammes et devient, chez Virgile, l'ancêtre des Romains ?",
+      "answers": [
+        {
+          "text": "Pâris",
+          "correct": false
+        },
+        {
+          "text": "Énée",
+          "correct": true
+        },
+        {
+          "text": "Hector",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Virgile raconte ses errances dans l'Énéide, écrite sous le règne d'Auguste.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_109",
+      "question": "Quelle princesse crétoise de la mythologie a donné son nom à la fusée européenne lancée depuis Kourou ?",
+      "answers": [
+        {
+          "text": "Phèdre",
+          "correct": false
+        },
+        {
+          "text": "Pasiphaé",
+          "correct": false
+        },
+        {
+          "text": "Ariane",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le premier vol d'Ariane 1 a eu lieu en 1979, depuis la Guyane.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_110",
+      "question": "Quel héros utilise un bouclier poli comme un miroir pour vaincre Méduse ?",
+      "answers": [
+        {
+          "text": "Jason",
+          "correct": false
+        },
+        {
+          "text": "Persée",
+          "correct": true
+        },
+        {
+          "text": "Thésée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il sauve ensuite la princesse Andromède, enchaînée à un rocher face à un monstre marin.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_111",
+      "question": "Comment s'appelle la croix à boucle, symbole de vie, que tiennent les dieux égyptiens ?",
+      "answers": [
+        {
+          "text": "Le sistre",
+          "correct": false
+        },
+        {
+          "text": "Le djed",
+          "correct": false
+        },
+        {
+          "text": "L'ankh",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sur les fresques, un dieu la tend vers le nez du pharaon pour lui donner le souffle de vie.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_112",
+      "question": "Quelle partie du corps rend le héros Achille vulnérable ?",
+      "answers": [
+        {
+          "text": "L'épaule",
+          "correct": false
+        },
+        {
+          "text": "Le genou",
+          "correct": false
+        },
+        {
+          "text": "Le talon",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dans l'Iliade, Achille n'est pas invulnérable : l'histoire du talon apparaît plus tard dans la tradition antique.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_113",
+      "question": "Quelle déesse nordique de l'amour et de la guerre se déplace sur un char tiré par des chats ?",
+      "answers": [
+        {
+          "text": "Hel",
+          "correct": false
+        },
+        {
+          "text": "Frigg",
+          "correct": false
+        },
+        {
+          "text": "Freyja",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle accueille dans sa salle la moitié des guerriers tombés au combat.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_114",
+      "question": "Comment s'appelle le cheval à huit pattes d'Odin ?",
+      "answers": [
+        {
+          "text": "Sleipnir",
+          "correct": true
+        },
+        {
+          "text": "Grani",
+          "correct": false
+        },
+        {
+          "text": "Gullfaxi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il apparaît notamment sur des pierres sculptées de l'île suédoise de Gotland.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_115",
+      "question": "Quel dieu gaulois les héros d'Astérix invoquent-ils sans cesse dans leurs exclamations ?",
+      "answers": [
+        {
+          "text": "Toutatis",
+          "correct": true
+        },
+        {
+          "text": "Épona",
+          "correct": false
+        },
+        {
+          "text": "Cernunnos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce dieu est connu par le poète latin Lucain, au Ier siècle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_116",
+      "question": "Quel monstre mi-homme mi-taureau est enfermé dans un labyrinthe en Crète ?",
+      "answers": [
+        {
+          "text": "Le Satyre",
+          "correct": false
+        },
+        {
+          "text": "Le Cyclope",
+          "correct": false
+        },
+        {
+          "text": "Le Minotaure",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est le fils de la reine Pasiphaé, épouse du roi Minos.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_117",
+      "question": "Dans la légende québécoise de Rose Latulipe, qui est le mystérieux danseur d'un bal de mardi gras ?",
+      "answers": [
+        {
+          "text": "Un loup-garou",
+          "correct": false
+        },
+        {
+          "text": "Le diable",
+          "correct": true
+        },
+        {
+          "text": "Un fantôme",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le récit a été mis par écrit en 1837 par Philippe Aubert de Gaspé fils, dans « Le Chercheur de trésors ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_118",
+      "question": "Sur quelle montagne grecque les grands dieux sont-ils censés résider ?",
+      "answers": [
+        {
+          "text": "Le mont Parnasse",
+          "correct": false
+        },
+        {
+          "text": "Le mont Olympe",
+          "correct": true
+        },
+        {
+          "text": "Le mont Athos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle culmine à environ 2 900 mètres, ce qui en fait le plus haut sommet de Grèce.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_119",
+      "question": "Quel objet mystérieux les chevaliers de la Table ronde partent-ils chercher ?",
+      "answers": [
+        {
+          "text": "La pierre de Scone",
+          "correct": false
+        },
+        {
+          "text": "Le Graal",
+          "correct": true
+        },
+        {
+          "text": "L'anneau de Gygès",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chez Robert de Boron, vers 1200, le Graal devient la coupe du dernier repas du Christ.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_120",
+      "question": "Quel fruit Perséphone goûte-t-elle aux Enfers, ce qui l'oblige à y revenir ?",
+      "answers": [
+        {
+          "text": "La pomme",
+          "correct": false
+        },
+        {
+          "text": "La grenade",
+          "correct": true
+        },
+        {
+          "text": "La figue",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce mythe expliquait, chez les Grecs, l'alternance des saisons.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_121",
+      "question": "Quelle sorcière du folklore russe vit dans une maison montée sur des pattes de poulet ?",
+      "answers": [
+        {
+          "text": "Raiponce",
+          "correct": false
+        },
+        {
+          "text": "Cendrillon",
+          "correct": false
+        },
+        {
+          "text": "Baba Yaga",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Moussorgski lui a consacré un mouvement de ses « Tableaux d'une exposition ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_122",
+      "question": "Quel dieu nordique, borgne, est le chef des Ases ?",
+      "answers": [
+        {
+          "text": "Tyr",
+          "correct": false
+        },
+        {
+          "text": "Odin",
+          "correct": true
+        },
+        {
+          "text": "Thor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il aurait sacrifié un œil pour boire à la source de la sagesse, gardée par le géant Mimir.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_123",
+      "question": "Quel héros grec, à dos de cheval ailé, abat la Chimère, monstre mêlant lion, chèvre et serpent ?",
+      "answers": [
+        {
+          "text": "Thésée",
+          "correct": false
+        },
+        {
+          "text": "Bellérophon",
+          "correct": true
+        },
+        {
+          "text": "Persée",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dans l'Iliade, il est le grand-père du guerrier lycien Glaucos.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_124",
+      "question": "Comment s'appelle l'immense frêne qui relie les mondes dans la cosmologie nordique ?",
+      "answers": [
+        {
+          "text": "Yggdrasil",
+          "correct": true
+        },
+        {
+          "text": "Irminsul",
+          "correct": false
+        },
+        {
+          "text": "Niflheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans l'Edda, l'écureuil Ratatosk court sans cesse de la cime aux racines de l'arbre.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_125",
+      "question": "Comment s'appelle le cheval ailé de la mythologie grecque ?",
+      "answers": [
+        {
+          "text": "Bucéphale",
+          "correct": false
+        },
+        {
+          "text": "Pégase",
+          "correct": true
+        },
+        {
+          "text": "Sleipnir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une constellation de l'hémisphère nord porte son nom, avec son célèbre grand carré d'étoiles.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_126",
+      "question": "Quel animal Héraclès affronte-t-il lors de son premier travail ?",
+      "answers": [
+        {
+          "text": "Le lion de Némée",
+          "correct": true
+        },
+        {
+          "text": "Le taureau de Marathon",
+          "correct": false
+        },
+        {
+          "text": "Le sanglier de Calydon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa peau, impossible à percer par les armes, devient le manteau du héros.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_127",
+      "question": "Quel philosophe grec décrit le premier l'île d'Atlantide, engloutie par les flots ?",
+      "answers": [
+        {
+          "text": "Aristote",
+          "correct": false
+        },
+        {
+          "text": "Platon",
+          "correct": true
+        },
+        {
+          "text": "Homère",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il en parle dans deux dialogues, le « Timée » et le « Critias ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_128",
+      "question": "Combien d'yeux possède le géant Argus (Argos Panoptes) dans la version la plus courante du mythe ?",
+      "type": "estimate",
+      "answer": 100,
+      "min": 10,
+      "max": 400,
+      "unit": "yeux",
+      "difficulty": "hard",
+      "fun_fact": "Après sa mort, Héra place ses yeux sur la queue du paon, selon Ovide.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_129",
+      "question": "Selon la légende, quel saint a changé en pierres les soldats qui le poursuivaient, créant les alignements de Carnac ?",
+      "answers": [
+        {
+          "text": "Saint Yves",
+          "correct": false
+        },
+        {
+          "text": "Saint Malo",
+          "correct": false
+        },
+        {
+          "text": "Saint Cornély",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il est invoqué comme protecteur des bêtes à cornes.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_130",
+      "question": "Quelle déesse égyptienne, au corps arqué et étoilé au-dessus de la Terre, représente la voûte céleste ?",
+      "answers": [
+        {
+          "text": "Sekhmet",
+          "correct": false
+        },
+        {
+          "text": "Maât",
+          "correct": false
+        },
+        {
+          "text": "Nout",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chaque soir, elle avale le soleil, qui renaît à l'aube.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_131",
+      "question": "Selon Hésiode, que reste-t-il au fond de la jarre de Pandore une fois les maux envolés ?",
+      "answers": [
+        {
+          "text": "Le feu",
+          "correct": false
+        },
+        {
+          "text": "La sagesse",
+          "correct": false
+        },
+        {
+          "text": "L'espérance",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chez Hésiode, c'est une jarre ; l'image de la « boîte » vient d'une traduction du XVIe siècle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_132",
+      "question": "Quelle déesse romaine de l'amour et de la beauté est née de l'écume de la mer ?",
+      "answers": [
+        {
+          "text": "Vénus",
+          "correct": true
+        },
+        {
+          "text": "Junon",
+          "correct": false
+        },
+        {
+          "text": "Cérès",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La Vénus de Milo, statue grecque, a été découverte en 1820 sur l'île de Milos.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_133",
+      "question": "Quel animal du folklore japonais gagne des queues et des pouvoirs en vieillissant ?",
+      "answers": [
+        {
+          "text": "Le renard",
+          "correct": true
+        },
+        {
+          "text": "La grue",
+          "correct": false
+        },
+        {
+          "text": "Le singe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les contes disent qu'il peut prendre l'apparence d'une belle femme pour tromper les voyageurs.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_134",
+      "question": "Selon la légende, qu'aurait éteint à sa manière le petit garçon qui a inspiré Manneken-Pis, à Bruxelles ?",
+      "answers": [
+        {
+          "text": "Une mèche allumée",
+          "correct": true
+        },
+        {
+          "text": "Un feu de forge",
+          "correct": false
+        },
+        {
+          "text": "Un bûcher de la Saint-Jean",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La statue possède plus de mille costumes, dont une partie est exposée dans un musée voisin.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_135",
+      "question": "Quelle créature d'argile, animée par un rabbin de Prague selon la légende, protège le ghetto ?",
+      "answers": [
+        {
+          "text": "Le troll",
+          "correct": false
+        },
+        {
+          "text": "Le golem",
+          "correct": true
+        },
+        {
+          "text": "Le gnome",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le rabbin Loew a réellement existé, au XVIe siècle, à Prague.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_136",
+      "question": "Quel petit dieu romain de l'amour est armé d'un arc et de flèches ?",
+      "answers": [
+        {
+          "text": "Vulcain",
+          "correct": false
+        },
+        {
+          "text": "Cupidon",
+          "correct": true
+        },
+        {
+          "text": "Bacchus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son histoire avec Psyché nous est parvenue par le roman d'Apulée, écrit au IIe siècle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_137",
+      "question": "Quel dieu grec des mers et des séismes porte un trident ?",
+      "answers": [
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Poséidon",
+          "correct": true
+        },
+        {
+          "text": "Arès",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Selon certains récits, c'est lui qui a fait surgir le premier cheval de la terre.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_138",
+      "question": "Quel écrivain a mis par écrit le roman de « Mélusine » en 1393, pour le duc Jean de Berry ?",
+      "answers": [
+        {
+          "text": "François Villon",
+          "correct": false
+        },
+        {
+          "text": "Jean Froissart",
+          "correct": false
+        },
+        {
+          "text": "Jean d'Arras",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La légende de Mélusine est aussi racontée au Luxembourg, où elle serait l'épouse du comte Sigefroi.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_139",
+      "question": "À quel dieu à tête de faucon est lié l'œil protecteur appelé oudjat ?",
+      "answers": [
+        {
+          "text": "Horus",
+          "correct": true
+        },
+        {
+          "text": "Thot",
+          "correct": false
+        },
+        {
+          "text": "Sobek",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le pharaon vivant était considéré comme l'incarnation de ce dieu.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_140",
+      "question": "Comment s'appelle le pont arc-en-ciel qui relie le monde des dieux à celui des hommes ?",
+      "answers": [
+        {
+          "text": "Gjallarbrú",
+          "correct": false
+        },
+        {
+          "text": "Hindarfjall",
+          "correct": false
+        },
+        {
+          "text": "Bifröst",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le dieu Heimdall veille sur ce pont, avec son cor, le Gjallarhorn.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_141",
+      "question": "Quel dieu gaulois du ciel et du tonnerre est souvent représenté avec une roue ?",
+      "answers": [
+        {
+          "text": "Toutatis",
+          "correct": false
+        },
+        {
+          "text": "Cernunnos",
+          "correct": false
+        },
+        {
+          "text": "Taranis",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En gallois moderne, le mot « taran » signifie encore « tonnerre ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_142",
+      "question": "Comment s'appellent les guerrières d'Odin qui choisissent les héros tombés au combat ?",
+      "answers": [
+        {
+          "text": "Les Valkyries",
+          "correct": true
+        },
+        {
+          "text": "Les Elfes",
+          "correct": false
+        },
+        {
+          "text": "Les Nornes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur nom signifie en vieux norrois « celles qui choisissent les tués ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_143",
+      "question": "Quel mirage célèbre, aux « châteaux » flottants sur la mer, doit son nom à une fée de la légende d'Arthur ?",
+      "answers": [
+        {
+          "text": "L'arc-en-ciel",
+          "correct": false
+        },
+        {
+          "text": "La fata morgana",
+          "correct": true
+        },
+        {
+          "text": "Le rayon vert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le décrit surtout dans le détroit de Messine, en Italie.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_144",
+      "question": "Quel jeune héros irlandais devient le champion de l'Ulster après avoir vaincu le chien de garde du forgeron Culann ?",
+      "answers": [
+        {
+          "text": "Cúchulainn",
+          "correct": true
+        },
+        {
+          "text": "Oisín",
+          "correct": false
+        },
+        {
+          "text": "Fionn",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il affronte seul l'armée de la reine Medb dans le « Táin Bó Cúailnge ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_145",
+      "question": "Comment s'appellent les deux corbeaux d'Odin, nommés d'après la pensée et la mémoire ?",
+      "answers": [
+        {
+          "text": "Huginn et Muninn",
+          "correct": true
+        },
+        {
+          "text": "Geri et Freki",
+          "correct": false
+        },
+        {
+          "text": "Ratatosk et Nidhögg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chaque jour, ils survolent le monde et rapportent à leur maître ce qu'ils ont vu.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_146",
+      "question": "Quelle déesse est l'épouse d'Odin ?",
+      "answers": [
+        {
+          "text": "Frigg",
+          "correct": true
+        },
+        {
+          "text": "Sif",
+          "correct": false
+        },
+        {
+          "text": "Skadi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la Lokasenna, elle connaît le destin de chacun mais le garde pour elle.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_147",
+      "question": "Quel dieu grec porte des sandales ailées et sert de messager aux dieux ?",
+      "answers": [
+        {
+          "text": "Apollon",
+          "correct": false
+        },
+        {
+          "text": "Arès",
+          "correct": false
+        },
+        {
+          "text": "Hermès",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il guide aussi les âmes vers l'au-delà et protège les voyageurs et les marchands.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_148",
+      "question": "Qu'est-ce qui fond sous la chaleur du soleil et fait chuter Icare ?",
+      "answers": [
+        {
+          "text": "Le métal de ses ailes",
+          "correct": false
+        },
+        {
+          "text": "La cire de ses ailes",
+          "correct": true
+        },
+        {
+          "text": "Le goudron de ses ailes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La mer où il serait tombé, près de l'île de Samos, a pris le nom de mer d'Icarie.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_149",
+      "question": "Quel héros athénien part en Crète pour affronter le monstre du labyrinthe ?",
+      "answers": [
+        {
+          "text": "Thésée",
+          "correct": true
+        },
+        {
+          "text": "Jason",
+          "correct": false
+        },
+        {
+          "text": "Ulysse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est le fils du roi Égée, dont la légende fait le parrain de la mer Égée.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_150",
+      "question": "Quel breuvage Tristan et Iseut boivent-ils par erreur, ce qui scelle leur amour ?",
+      "answers": [
+        {
+          "text": "Une potion d'oubli",
+          "correct": false
+        },
+        {
+          "text": "Une eau de jouvence",
+          "correct": false
+        },
+        {
+          "text": "Un philtre d'amour",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Joseph Bédier en a donné une version moderne célèbre en 1900.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_151",
+      "question": "Que fait Pénélope la nuit pour repousser ses prétendants pendant l'absence d'Ulysse ?",
+      "answers": [
+        {
+          "text": "Elle défait ce qu'elle a tissé le jour",
+          "correct": true
+        },
+        {
+          "text": "Elle brûle leurs offrandes",
+          "correct": false
+        },
+        {
+          "text": "Elle cache l'arc de son mari",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle prétend tisser un linceul pour son beau-père Laërte avant de choisir un époux.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_152",
+      "question": "Quel héros-araignée rusé des contes de l'Afrique de l'Ouest est célèbre pour ses tours ?",
+      "answers": [
+        {
+          "text": "Anansi",
+          "correct": true
+        },
+        {
+          "text": "Till l'Espiègle",
+          "correct": false
+        },
+        {
+          "text": "Renart",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ses histoires ont voyagé jusqu'aux Caraïbes, où on les raconte encore en Jamaïque.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_153",
+      "question": "Quel dieu grec boiteux est le forgeron des dieux ?",
+      "answers": [
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Héphaïstos",
+          "correct": true
+        },
+        {
+          "text": "Arès",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dans l'Iliade, il forge le bouclier d'Achille.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_154",
+      "question": "Quel héros grec résout l'énigme du Sphinx ?",
+      "answers": [
+        {
+          "text": "Jason",
+          "correct": false
+        },
+        {
+          "text": "Œdipe",
+          "correct": true
+        },
+        {
+          "text": "Ulysse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le Sphinx grec, ailé, a un corps de lion et une tête de femme, à ne pas confondre avec les sphinx égyptiens.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_155",
+      "question": "Quel dieu nordique, le plus aimé de tous, meurt à la suite d'un coup monté de Loki ?",
+      "answers": [
+        {
+          "text": "Tyr",
+          "correct": false
+        },
+        {
+          "text": "Baldr",
+          "correct": true
+        },
+        {
+          "text": "Heimdall",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est son frère aveugle, Höd, qui lance sans le savoir le trait fatal.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_156",
+      "question": "Quel rocher du Rhin est associé à une sirène dont le chant égare les bateliers ?",
+      "answers": [
+        {
+          "text": "La Lorelei",
+          "correct": true
+        },
+        {
+          "text": "Le Drachenfels",
+          "correct": false
+        },
+        {
+          "text": "Le Brocken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le poème de Heinrich Heine, mis en musique par Friedrich Silcher, est devenu un chant populaire.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_157",
+      "question": "Quel monstre hybride, à carapace de tortue et à tête de lion, la légende place-t-elle dans la vallée du Rhône ?",
+      "answers": [
+        {
+          "text": "La Gargouille",
+          "correct": false
+        },
+        {
+          "text": "L'Hydre",
+          "correct": false
+        },
+        {
+          "text": "La Tarasque",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque fin juin, la ville de Tarascon la promène lors de sa fête.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_158",
+      "question": "Quel inventeur construit le labyrinthe du roi Minos ?",
+      "answers": [
+        {
+          "text": "Dédale",
+          "correct": true
+        },
+        {
+          "text": "Prométhée",
+          "correct": false
+        },
+        {
+          "text": "Épiméthée",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les Grecs lui attribuaient aussi de nombreuses statues si réalistes qu'on les disait capables de bouger.",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_159",
+      "question": "Que dérobe Prométhée aux dieux pour le donner aux hommes ?",
+      "answers": [
+        {
+          "text": "Le blé",
+          "correct": false
+        },
+        {
+          "text": "La foudre",
+          "correct": false
+        },
+        {
+          "text": "Le feu",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le roman « Frankenstein » de Mary Shelley a pour sous-titre « Le Prométhée moderne ».",
+      "category": "Mythologie et Légendes"
+    },
+    {
+      "id": "myth_fr_160",
+      "question": "En quelle année la célèbre « photo du chirurgien » du monstre du Loch Ness a-t-elle été publiée dans la presse ?",
+      "type": "estimate",
+      "answer": 1934,
+      "min": 1850,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "La supercherie, un sous-marin jouet muni d'une tête sculptée, a été révélée au grand public soixante ans plus tard.",
+      "category": "Mythologie et Légendes"
+    }
+  ]
+}
