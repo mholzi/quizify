@@ -6,7 +6,7 @@ import hmac
 import json
 import logging
 import uuid
-from collections.abc import Callable, Coroutine
+from collections.abc import Awaitable, Callable, Coroutine
 from typing import TYPE_CHECKING, Any
 
 from aiohttp import WSCloseCode, web
@@ -602,17 +602,19 @@ class ConnectionManager:
                 str(message.get("type")), targets, results, skipped_closed
             )
 
-    async def send(self, ws: web.WebSocketResponse, message: dict) -> bool:
-        """Send *message* to *ws*, swallowing any send errors.
+    async def _guarded_send(
+        self, ws: web.WebSocketResponse, send: Callable[[], Awaitable[None]]
+    ) -> bool:
+        """Run one send to *ws*, capped (#307) and never raising (#1535).
 
-        The public single-socket send primitive. Errors are intentionally
-        swallowed (and logged) so one dead/slow client can't break a fan-out.
-        A per-send timeout (#307) bounds a half-dead client so the per-player
-        gather fan-outs (timer ticks, question sends) can't stall room-wide.
-        Returns whether the send went through (#1035).
+        The shared error handling of :meth:`send` and :meth:`_safe_send_str`.
+        *send* is a callable rather than an awaitable so an error raised while
+        the send is being created is swallowed and logged as well. Returns
+        whether the send went through; a failure names the socket's role
+        (#1035).
         """
         try:
-            await asyncio.wait_for(ws.send_json(message), timeout=self._SEND_TIMEOUT)
+            await asyncio.wait_for(send(), timeout=self._SEND_TIMEOUT)
         except TimeoutError:
             _LOGGER.warning(
                 "Timed out sending to WebSocket (slow/dead client, role=%s)",
@@ -625,6 +627,17 @@ class ConnectionManager:
             )
             return False
         return True
+
+    async def send(self, ws: web.WebSocketResponse, message: dict) -> bool:
+        """Send *message* to *ws*, swallowing any send errors.
+
+        The public single-socket send primitive. Errors are intentionally
+        swallowed (and logged) so one dead/slow client can't break a fan-out.
+        A per-send timeout (#307) bounds a half-dead client so the per-player
+        gather fan-outs (timer ticks, question sends) can't stall room-wide.
+        Returns whether the send went through (#1035).
+        """
+        return await self._guarded_send(ws, lambda: ws.send_json(message))
 
     async def send_to_player(self, player: PlayerSession, message: dict) -> bool:
         """Send *message* to whatever socket *player* is bound to.
@@ -657,20 +670,7 @@ class ConnectionManager:
         one thing the #1035 log could not show, and "which client" is the
         first question such a line raises.
         """
-        try:
-            await asyncio.wait_for(ws.send_str(payload), timeout=self._SEND_TIMEOUT)
-        except TimeoutError:
-            _LOGGER.warning(
-                "Timed out sending to WebSocket (slow/dead client, role=%s)",
-                self._role_of(ws),
-            )
-            return False
-        except Exception as err:  # noqa: BLE001
-            _LOGGER.warning(
-                "Failed to send to WebSocket (role=%s): %s", self._role_of(ws), err
-            )
-            return False
-        return True
+        return await self._guarded_send(ws, lambda: ws.send_str(payload))
 
     async def send_error(
         self, ws: web.WebSocketResponse, code: str, message: str | None = None
