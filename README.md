@@ -371,6 +371,7 @@ Quizify ships with **12,254 questions across 85 themed packs in 24 themes**, in 
 | 🎭 **Karneval / Carnaval** | 160 | – | 160 | – |
 | 🎤 **K-Pop** | 159 | – | – | – |
 | 🦃 **Thanksgiving** | – | 100 | – | – |
+| 🏈 **Super Bowl** | – | 100 | – | – |
 
 Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed in 1.10.0 — every row in the table above ships in all three languages, World Cup, Estimation, Picture Round and the two holiday packs included. The Estimation packs hold slider questions rather than multiple choice — see [How to Play](#the-experience); every themed pack now carries five slider questions of its own (#566) on top of its written ones.
 

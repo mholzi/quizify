@@ -1,0 +1,2068 @@
+{
+  "name": "Super Bowl",
+  "language": "en",
+  "version": "1.0",
+  "theme": "trivia",
+  "season": {
+    "start": "01-31",
+    "end": "02-14",
+    "label": "🏈 Super Bowl season"
+  },
+  "questions": [
+    {
+      "id": "super_bowl_en_001",
+      "question": "The name \"Super Bowl\" is said to have been inspired by what?",
+      "answers": [
+        {
+          "text": "A famous rose-colored college stadium",
+          "correct": false
+        },
+        {
+          "text": "A radio announcer's nickname for the game",
+          "correct": false
+        },
+        {
+          "text": "A bouncy toy ball belonging to Lamar Hunt's children",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hunt, owner of the AFL's Kansas City Chiefs, floated the phrase during merger talks. NFL commissioner Pete Rozelle reportedly preferred a different name, but the press kept using it.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_002",
+      "question": "Which Super Bowl broke the Roman numeral tradition and used the Arabic number instead?",
+      "answers": [
+        {
+          "text": "Super Bowl 50",
+          "correct": true
+        },
+        {
+          "text": "Super Bowl 10",
+          "correct": false
+        },
+        {
+          "text": "Super Bowl 40",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Roman numerals returned the very next year with Super Bowl LI.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_003",
+      "question": "The Lombardi Trophy is made entirely of what material?",
+      "answers": [
+        {
+          "text": "Polished bronze",
+          "correct": false
+        },
+        {
+          "text": "Solid gold",
+          "correct": false
+        },
+        {
+          "text": "Sterling silver",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The trophy is 22 inches tall and weighs about 7 pounds. Jeweler Tiffany & Co. makes it, and the design was reportedly first sketched on a napkin during a 1966 lunch with commissioner Pete Rozelle.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_004",
+      "question": "The Super Bowl began as a result of what 1960s development?",
+      "answers": [
+        {
+          "text": "A Supreme Court ruling on TV rights",
+          "correct": false
+        },
+        {
+          "text": "An agreement to merge the NFL and the rival AFL",
+          "correct": true
+        },
+        {
+          "text": "A players' strike that created a new league",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The first game was played in January 1967 and was billed as a title game between the two leagues. The merger was not fully completed until 1970.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_005",
+      "question": "What was unusual about how the very first Super Bowl was shown on TV in 1967?",
+      "answers": [
+        {
+          "text": "Two rival networks, CBS and NBC, both broadcast it",
+          "correct": true
+        },
+        {
+          "text": "It aired on radio only in the host city",
+          "correct": false
+        },
+        {
+          "text": "It was shown only in movie theaters",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It remains the only Super Bowl simulcast by two of the major networks. Each network used its own announcers.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_006",
+      "question": "Vince Lombardi, the namesake of the Super Bowl trophy, coached which team to the first two Super Bowl wins?",
+      "answers": [
+        {
+          "text": "Chicago Bears",
+          "correct": false
+        },
+        {
+          "text": "Green Bay Packers",
+          "correct": true
+        },
+        {
+          "text": "New York Giants",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lombardi coached the Packers to wins in Super Bowl I and II. He died of cancer in September 1970.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_007",
+      "question": "What was strange about the crowd at the first Super Bowl in the Los Angeles Coliseum?",
+      "answers": [
+        {
+          "text": "It was almost entirely made up of children",
+          "correct": false
+        },
+        {
+          "text": "The stadium was filled well past its capacity",
+          "correct": false
+        },
+        {
+          "text": "Roughly a third of the seats were empty",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "About 62,000 fans turned up in a stadium that seats around 94,000. It is the only Super Bowl that did not sell out, partly because of a local TV blackout.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_008",
+      "question": "Which Super Bowl was the first ever played in February instead of January?",
+      "answers": [
+        {
+          "text": "Super Bowl XXX (1996)",
+          "correct": false
+        },
+        {
+          "text": "Super Bowl XL (2006)",
+          "correct": false
+        },
+        {
+          "text": "Super Bowl XXXVI (2002)",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The NFL pushed the schedule back a week after the September 11 attacks. February has been the normal month ever since.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_009",
+      "question": "Super Bowl XLVIII in 2014 was a first for what reason?",
+      "answers": [
+        {
+          "text": "First Super Bowl played in Canada",
+          "correct": false
+        },
+        {
+          "text": "First outdoor Super Bowl in a cold-weather city",
+          "correct": true
+        },
+        {
+          "text": "First Super Bowl played at night",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was held at MetLife Stadium in New Jersey, near New York City. The NFL had long preferred warm-weather or domed hosts for its title game.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_010",
+      "question": "The Patriots' rings for Super Bowl LI included 283 diamonds as a nod to what?",
+      "answers": [
+        {
+          "text": "The number of days in their season",
+          "correct": false
+        },
+        {
+          "text": "The total yards they gained in the game",
+          "correct": false
+        },
+        {
+          "text": "Their comeback from a 28-3 deficit",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Patriots trailed the Falcons 28-3 in the third quarter and won in overtime. The team had said only \"more than 280 diamonds\" until a spokesman confirmed the number.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_011",
+      "question": "What was the highest face value of a ticket to the first Super Bowl in January 1967?",
+      "answers": [
+        {
+          "text": "$75",
+          "correct": false
+        },
+        {
+          "text": "$250",
+          "correct": false
+        },
+        {
+          "text": "$12",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tickets cost $6, $10 or $12. Local newspapers grumbled that $12 was a steep price.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_012",
+      "question": "What was the official name of the first Super Bowl in 1967?",
+      "answers": [
+        {
+          "text": "The Lombardi Classic",
+          "correct": false
+        },
+        {
+          "text": "The Pro Football Bowl",
+          "correct": false
+        },
+        {
+          "text": "AFL-NFL World Championship Game",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Reporters were already calling it the Super Bowl, but the name only became official with Super Bowl III.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_013",
+      "question": "How is the designated home team of the Super Bowl decided?",
+      "answers": [
+        {
+          "text": "It alternates between the AFC and NFC each year",
+          "correct": true
+        },
+        {
+          "text": "A coin flip before the game",
+          "correct": false
+        },
+        {
+          "text": "The team with the better regular-season record",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The \"home\" team gets to choose its jersey color and locker room, even though the game is played at a neutral site. In Super Bowl LVI the Rams played in their own stadium as the designated visitors.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_014",
+      "question": "Which luxury brand's craftsmen produce the Lombardi Trophy?",
+      "answers": [
+        {
+          "text": "Tiffany & Co.",
+          "correct": true
+        },
+        {
+          "text": "Cartier",
+          "correct": false
+        },
+        {
+          "text": "Rolex",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Today the trophies are made at a Tiffany workshop in Cumberland, Rhode Island. A new one is made for each game.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_015",
+      "question": "What happened to the original TV recordings of the first Super Bowl?",
+      "answers": [
+        {
+          "text": "They were sealed in a vault and have never been shown",
+          "correct": false
+        },
+        {
+          "text": "The networks wiped them and no complete copy survived",
+          "correct": true
+        },
+        {
+          "text": "They were destroyed in a fire at NFL headquarters",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "A partial copy of the CBS broadcast later turned up in a Pennsylvania attic. It is missing the halftime show and most of the third quarter.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_016",
+      "question": "In Super Bowl I, which football arrangement was used?",
+      "answers": [
+        {
+          "text": "Both teams used a ball chosen by the host city",
+          "correct": false
+        },
+        {
+          "text": "A single ball made by a toy company",
+          "correct": false
+        },
+        {
+          "text": "Each team used its own league's ball when on offense",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Chiefs used the AFL's Spalding ball and the Packers used the NFL's Wilson \"Duke\". Wilson balls became standard afterward.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_017",
+      "question": "Roman numerals were first used for the number of which Super Bowl?",
+      "answers": [
+        {
+          "text": "Super Bowl X (January 1976)",
+          "correct": false
+        },
+        {
+          "text": "Super Bowl V (January 1971)",
+          "correct": true
+        },
+        {
+          "text": "Super Bowl I (January 1967)",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The first four games were numbered after the fact. Super Bowl V was also the first played after the leagues had merged.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_018",
+      "question": "What was written on the original Super Bowl trophy before it was renamed for Vince Lombardi?",
+      "answers": [
+        {
+          "text": "World Professional Football Championship",
+          "correct": true
+        },
+        {
+          "text": "NFL-AFL Unity Trophy",
+          "correct": false
+        },
+        {
+          "text": "Super Bowl Champions Cup",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It was renamed after Lombardi's death in September 1970. The Baltimore Colts were the first to receive it under the new name, after Super Bowl V.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_019",
+      "question": "Super Bowl LI (Feb 2017) saw New England erase a 28-3 deficit against Atlanta. What had never happened in a Super Bowl before?",
+      "answers": [
+        {
+          "text": "It was decided on a safety",
+          "correct": false
+        },
+        {
+          "text": "It was decided by a coin flip",
+          "correct": false
+        },
+        {
+          "text": "It was decided in overtime",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Patriots scored 25 unanswered points to tie it at 28-28 in regulation, then won the overtime coin toss and scored a touchdown on the opening drive to win 34-28.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_020",
+      "question": "In the 'Philly Special' in Super Bowl LII (Feb 2018), what did Eagles quarterback Nick Foles do?",
+      "answers": [
+        {
+          "text": "Kicked an extra point",
+          "correct": false
+        },
+        {
+          "text": "Threw a pass from the shotgun to himself",
+          "correct": false
+        },
+        {
+          "text": "Caught a touchdown pass",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Foles lined up at wide receiver and caught a touchdown pass thrown by tight end Trey Burton, just before halftime. He also threw three touchdown passes that night.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_021",
+      "question": "Scott Norwood's 'Wide Right' field goal miss in Super Bowl XXV (Jan 1991) would have won the game for Buffalo. By how many points did the Bills lose?",
+      "answers": [
+        {
+          "text": "Three points",
+          "correct": false
+        },
+        {
+          "text": "One point",
+          "correct": true
+        },
+        {
+          "text": "Seven points",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Giants won 20-19, and Norwood's 47-yard attempt came with 8 seconds left. Buffalo went on to lose four straight Super Bowls, XXV through XXVIII.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_022",
+      "question": "Super Bowl XLVIII (Feb 2014) began with a surprise score just 12 seconds in. What was it?",
+      "answers": [
+        {
+          "text": "A kickoff return touchdown",
+          "correct": false
+        },
+        {
+          "text": "A safety, after a snap sailed over Peyton Manning's head",
+          "correct": true
+        },
+        {
+          "text": "A field goal by Seattle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Denver center Manny Ramirez snapped the ball before Manning was ready, and it flew into the end zone. Seattle went on to win 43-8.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_023",
+      "question": "In Super Bowl XLVII (Feb 2013) in New Orleans, the game was stopped by a power outage in the stadium. About how long was the delay?",
+      "answers": [
+        {
+          "text": "About 8 minutes",
+          "correct": false
+        },
+        {
+          "text": "About 34 minutes",
+          "correct": true
+        },
+        {
+          "text": "About 2 hours",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Baltimore led 28-6 before the lights went out. San Francisco rallied to 31-29 after the delay, but the Ravens held on to win 34-31.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_024",
+      "question": "Why was Super Bowl XLVII (Feb 2013) nicknamed the 'Harbaugh Bowl'?",
+      "answers": [
+        {
+          "text": "The opposing head coaches were brothers",
+          "correct": true
+        },
+        {
+          "text": "The stadium was named after the Harbaugh family",
+          "correct": false
+        },
+        {
+          "text": "Both starting quarterbacks were named Harbaugh",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "John Harbaugh's Ravens beat Jim Harbaugh's 49ers. It was the first time brothers had faced each other as head coaches in a Super Bowl.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_025",
+      "question": "In Super Bowl XLII (Feb 2008), the underdog Giants beat New England and ruined what?",
+      "answers": [
+        {
+          "text": "The Patriots' bid for a perfect 19-0 season",
+          "correct": true
+        },
+        {
+          "text": "The Patriots' bid for a record 60-point win",
+          "correct": false
+        },
+        {
+          "text": "The Patriots' bid for a fourth straight title",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "New England arrived 18-0, and Eli Manning's escape and David Tyree's catch, with the ball pinned against his helmet, set up the winning touchdown in the 17-14 upset.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_026",
+      "question": "Before his goal-line interception in Super Bowl XLIX (Feb 2015), undrafted rookie Malcolm Butler had worked at which fast-food chain?",
+      "answers": [
+        {
+          "text": "Popeyes",
+          "correct": true
+        },
+        {
+          "text": "Chick-fil-A",
+          "correct": false
+        },
+        {
+          "text": "Burger King",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Butler was frying chicken in his hometown of Vicksburg, Mississippi, when the Patriots signed him in 2014. His pick came on Seattle's second-and-goal from the 1-yard line, when Seattle threw instead of handing to Marshawn Lynch.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_027",
+      "question": "Super Bowl LIII (Feb 2019) ended 13-3 for New England over the Rams. In which quarter was the game's only touchdown scored?",
+      "answers": [
+        {
+          "text": "The second quarter",
+          "correct": false
+        },
+        {
+          "text": "The third quarter",
+          "correct": false
+        },
+        {
+          "text": "The fourth quarter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sony Michel's 2-yard run gave New England a 10-3 lead with about 7 minutes left. The game was just 3-0 at halftime.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_028",
+      "question": "In Super Bowl VII (Jan 1973), kicker Garo Yepremian made a famous blunder after his field goal was blocked. What did he try to do?",
+      "answers": [
+        {
+          "text": "Kick the ball again",
+          "correct": false
+        },
+        {
+          "text": "Fall on the ball",
+          "correct": false
+        },
+        {
+          "text": "Throw a pass",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He picked up the ball, tried to pass it, and it slipped from his hand. Washington's Mike Bass caught it and ran it back for a touchdown, but Miami still won 14-7 to complete its 17-0 season.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_029",
+      "question": "At Super Bowl XXXVI (Feb 2002), the Patriots broke with tradition in pregame introductions. How did they choose to come out?",
+      "answers": [
+        {
+          "text": "Behind the team owner",
+          "correct": false
+        },
+        {
+          "text": "One starter at a time",
+          "correct": false
+        },
+        {
+          "text": "As a whole team",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Patriots, 14-point underdogs against the Rams, ran out together. They won 20-17 on an Adam Vinatieri field goal as time expired.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_030",
+      "question": "In Super Bowl V (Jan 1971), the MVP award went to a player with what unusual distinction?",
+      "answers": [
+        {
+          "text": "He was a rookie",
+          "correct": false
+        },
+        {
+          "text": "He was a kicker",
+          "correct": false
+        },
+        {
+          "text": "He played for the losing team",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cowboys linebacker Chuck Howley had two interceptions in the 16-13 loss to Baltimore. Through Super Bowl LIX, he remains the only MVP from a losing team.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_031",
+      "question": "Denver's win in Super Bowl XXXII (Jan 1998) ended a streak of how many straight Super Bowl wins by the NFC?",
+      "answers": [
+        {
+          "text": "7",
+          "correct": false
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The AFC had lost every Super Bowl since January 1985. Terrell Davis was named MVP despite missing much of the first half with a migraine.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_032",
+      "question": "In Super Bowl XXVII (Jan 1993), Cowboys lineman Leon Lett began celebrating just before the goal line on a fumble return. What happened?",
+      "answers": [
+        {
+          "text": "He stepped out of bounds at the 1-yard line",
+          "correct": false
+        },
+        {
+          "text": "Buffalo's Don Beebe knocked the ball out for a touchback",
+          "correct": true
+        },
+        {
+          "text": "He dropped the ball and the Bills recovered for a touchdown",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lett would have scored, but Beebe swatted the ball out of his hand and through the end zone. Dallas won 52-17 anyway.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_033",
+      "question": "In Super Bowl IX (Jan 1975), what was the score at halftime between Pittsburgh and Minnesota?",
+      "answers": [
+        {
+          "text": "Steelers 2, Vikings 0",
+          "correct": true
+        },
+        {
+          "text": "Steelers 0, Vikings 0",
+          "correct": false
+        },
+        {
+          "text": "Steelers 3, Vikings 0",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The only first-half points came on the first safety in Super Bowl history, when Dwight White tackled Fran Tarkenton in the end zone. Pittsburgh won 16-6.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_034",
+      "question": "At Super Bowl XIX (Jan 1985), held on Ronald Reagan's second inauguration day, how did the president take part in the game?",
+      "answers": [
+        {
+          "text": "He tossed the coin by live video from the White House",
+          "correct": true
+        },
+        {
+          "text": "He watched from the sideline at Stanford Stadium",
+          "correct": false
+        },
+        {
+          "text": "He sang the national anthem",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Inauguration Day fell on a Sunday, so Reagan took the oath privately and did the ceremonial coin toss via satellite link. It was the first time a sitting president took part in the toss.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_035",
+      "question": "In Super Bowl XLIV (Feb 2010), the Saints opened the second half with a surprise play code-named what?",
+      "answers": [
+        {
+          "text": "Surprise Party",
+          "correct": false
+        },
+        {
+          "text": "Sneak Attack",
+          "correct": false
+        },
+        {
+          "text": "Ambush",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It was an onside kick, recovered by New Orleans, and the Saints trailed 10-6 at the time. They scored a touchdown on the drive and won 31-17.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_036",
+      "question": "Trailing 10-0 after one quarter of Super Bowl XXII (Jan 1988), Washington scored how many points in the second quarter?",
+      "answers": [
+        {
+          "text": "28",
+          "correct": false
+        },
+        {
+          "text": "35",
+          "correct": true
+        },
+        {
+          "text": "21",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Doug Williams threw four touchdown passes in that quarter. Washington won 42-10 over Denver, and Williams became the first Black quarterback to start and win a Super Bowl.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_037",
+      "question": "What weather did Prince perform in during his 2007 Super Bowl halftime show in Miami?",
+      "answers": [
+        {
+          "text": "A heavy downpour",
+          "correct": true
+        },
+        {
+          "text": "A sudden hailstorm",
+          "correct": false
+        },
+        {
+          "text": "A thick fog",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The rain started during the set, and he closed with \"Purple Rain\" as the stage glowed purple. He also covered the Foo Fighters' \"Best of You\".",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_038",
+      "question": "Which snack brand's 2010 Super Bowl ad had Betty White getting tackled in a muddy football game?",
+      "answers": [
+        {
+          "text": "Snickers",
+          "correct": true
+        },
+        {
+          "text": "Pringles",
+          "correct": false
+        },
+        {
+          "text": "Doritos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The \"You're not you when you're hungry\" ad helped fuel a Facebook campaign that got Betty White to host Saturday Night Live in May 2010.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_039",
+      "question": "What event were Budweiser's Clydesdale horses first used to celebrate, back in 1933?",
+      "answers": [
+        {
+          "text": "A new brewery opening in Texas",
+          "correct": false
+        },
+        {
+          "text": "The end of Prohibition",
+          "correct": true
+        },
+        {
+          "text": "A presidential inauguration",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A hitch of Clydesdales was brought out to mark beer becoming legal again, and a case was sent to the White House. The horses later became a fixture of Super Bowl ads.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_040",
+      "question": "Super Bowl Sunday is often cited as the second-biggest day for food consumption in the U.S. Which holiday is said to beat it?",
+      "answers": [
+        {
+          "text": "The Fourth of July",
+          "correct": false
+        },
+        {
+          "text": "Christmas Day",
+          "correct": false
+        },
+        {
+          "text": "Thanksgiving",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The claim is commonly attributed to U.S. Department of Agriculture data. Chicken wings, chips and dips lead the snack table.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_041",
+      "question": "How much did a 30-second ad during the Super Bowl in February 2024 (Super Bowl LVIII) cost on CBS?",
+      "answers": [
+        {
+          "text": "About $2 million",
+          "correct": false
+        },
+        {
+          "text": "About $15 million",
+          "correct": false
+        },
+        {
+          "text": "About $7 million",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ads on Nickelodeon's kid-friendly simulcast of that game reportedly sold for around $300,000 per 30 seconds.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_042",
+      "question": "On which TV channel did the very first Puppy Bowl air in 2005?",
+      "answers": [
+        {
+          "text": "Nickelodeon",
+          "correct": false
+        },
+        {
+          "text": "ESPN",
+          "correct": false
+        },
+        {
+          "text": "Animal Planet",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It was designed as counterprogramming for people who do not care about football. Its winning team receives the \"Lombarky\" trophy.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_043",
+      "question": "Starting in 2006, Doritos' \"Crash the Super Bowl\" contest invited ordinary fans to do what?",
+      "answers": [
+        {
+          "text": "Choose the coin-toss captain",
+          "correct": false
+        },
+        {
+          "text": "Make their own commercial that could air during the game",
+          "correct": true
+        },
+        {
+          "text": "Pick the halftime show headliner",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fan-made spots were voted on and the winners ran during the big game, sometimes with prize money attached.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_044",
+      "question": "Who was booked as the halftime headliner for Super Bowl XXXIX in 2005, the year after the \"wardrobe malfunction\"?",
+      "answers": [
+        {
+          "text": "Elton John",
+          "correct": false
+        },
+        {
+          "text": "Paul McCartney",
+          "correct": true
+        },
+        {
+          "text": "Rod Stewart",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The NFL has since favored big, established stars. McCartney closed with \"Hey Jude\" in Jacksonville.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_045",
+      "question": "In 1992, which Fox show aired a live special against the Super Bowl halftime show and pulled millions of viewers away?",
+      "answers": [
+        {
+          "text": "Saturday Night Live",
+          "correct": false
+        },
+        {
+          "text": "In Living Color",
+          "correct": true
+        },
+        {
+          "text": "The Simpsons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The ratings hit pushed the NFL to book Michael Jackson for the 1993 halftime show, which began the era of pop superstar headliners.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_046",
+      "question": "Which famous film director made Apple's \"1984\" ad that introduced the Macintosh during the 1984 Super Bowl?",
+      "answers": [
+        {
+          "text": "Steven Spielberg",
+          "correct": false
+        },
+        {
+          "text": "George Lucas",
+          "correct": false
+        },
+        {
+          "text": "Ridley Scott",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Scott had just directed Blade Runner. The ad borrowed its dystopian look from George Orwell's novel 1984.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_047",
+      "question": "According to the National Chicken Council's projection for Super Bowl LVIII in February 2024, about how many chicken wings would Americans eat?",
+      "answers": [
+        {
+          "text": "About 3.6 billion",
+          "correct": false
+        },
+        {
+          "text": "About 450 million",
+          "correct": false
+        },
+        {
+          "text": "About 1.45 billion",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The council's projection for the year before was essentially the same, around 1.45 billion.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_048",
+      "question": "What appeared on a giant screen during U2's halftime show at Super Bowl XXXVI in February 2002?",
+      "answers": [
+        {
+          "text": "A countdown to the next Super Bowl",
+          "correct": false
+        },
+        {
+          "text": "The names of September 11 victims",
+          "correct": true
+        },
+        {
+          "text": "Messages from fans across the country",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "U2 was a late choice after Janet Jackson stepped aside, and the band closed with \"Where the Streets Have No Name\".",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_049",
+      "question": "After the 2004 halftime incident, what did U.S. broadcasters start routinely adding to many live telecasts?",
+      "answers": [
+        {
+          "text": "A short delay of a few seconds",
+          "correct": true
+        },
+        {
+          "text": "A mandatory age rating",
+          "correct": false
+        },
+        {
+          "text": "A pre-show content warning",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The delay lets producers cut away or bleep material before it reaches viewers, and it became standard for awards shows.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_050",
+      "question": "What did Katy Perry ride onto the field at her Super Bowl halftime show in 2015?",
+      "answers": [
+        {
+          "text": "A floating chariot",
+          "correct": false
+        },
+        {
+          "text": "A giant mechanical lion",
+          "correct": true
+        },
+        {
+          "text": "A giant golden shark",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The show also made \"Left Shark,\" a dancer in a shark costume, an overnight internet sensation.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_051",
+      "question": "To qualify for 1984's top advertising awards, where did Apple's \"1984\" ad secretly air once at the end of 1983?",
+      "answers": [
+        {
+          "text": "Bozeman, Montana",
+          "correct": false
+        },
+        {
+          "text": "Fargo, North Dakota",
+          "correct": false
+        },
+        {
+          "text": "Twin Falls, Idaho",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It ran on a small local station late on December 31, 1983, weeks before its national debut during Super Bowl XVIII.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_052",
+      "question": "What unusual format was the Super Bowl XXIII halftime show in 1989, hosted by Elvis impersonator-magician Elvis Presto, billed in?",
+      "answers": [
+        {
+          "text": "3-D",
+          "correct": true
+        },
+        {
+          "text": "Black and white",
+          "correct": false
+        },
+        {
+          "text": "Split screen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Called \"Be Bop Bamboozled in 3-D,\" it was billed as the first network 3-D broadcast. Critics were not kind to it.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_053",
+      "question": "What eventually happened to the $550,000 fine the FCC proposed against CBS over the 2004 halftime show?",
+      "answers": [
+        {
+          "text": "It was cut to a symbolic $1",
+          "correct": false
+        },
+        {
+          "text": "CBS paid it in full in 2005",
+          "correct": false
+        },
+        {
+          "text": "Federal courts threw it out",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In 2012 the Supreme Court declined to revive the fine, ending the case about eight years after the game.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_054",
+      "question": "What unusual thing flew above the field at the halftime show of the first Super Bowl in 1967?",
+      "answers": [
+        {
+          "text": "A stunt-biplane squadron",
+          "correct": false
+        },
+        {
+          "text": "A man wearing a rocket pack",
+          "correct": true
+        },
+        {
+          "text": "A hot-air balloon race",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bell Aerosystems pilots demonstrated a rocket belt at midfield. The first halftime also featured marching bands and trumpeter Al Hirt.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_055",
+      "question": "Today's NFL game ball is nicknamed the 'pigskin'. What is it actually made of?",
+      "answers": [
+        {
+          "text": "Vulcanized rubber",
+          "correct": false
+        },
+        {
+          "text": "Pig leather",
+          "correct": false
+        },
+        {
+          "text": "Cowhide leather",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Early footballs got the nickname because they used inflated pig bladders inside, which gave the ball its shape.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_056",
+      "question": "The football huddle is said to have been invented at a university for deaf students. What was it meant to stop?",
+      "answers": [
+        {
+          "text": "Crowd noise drowning out the play call",
+          "correct": false
+        },
+        {
+          "text": "Opponents reading the team's hand signals",
+          "correct": true
+        },
+        {
+          "text": "Wind carrying the play call to the other side",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The story goes back to the 1890s at Gallaudet University, where players signed to one another and needed to hide their signals from the other team.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_057",
+      "question": "Which U.S. president pressured college football into reform in 1905 by threatening to abolish the sport over injuries and deaths?",
+      "answers": [
+        {
+          "text": "William Howard Taft",
+          "correct": false
+        },
+        {
+          "text": "Theodore Roosevelt",
+          "correct": true
+        },
+        {
+          "text": "Woodrow Wilson",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The reforms that followed in 1906 legalized the forward pass, which opened up a game that had been dominated by mass pushing plays.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_058",
+      "question": "What does the 'pick' in a 'pick six' refer to?",
+      "answers": [
+        {
+          "text": "A blocked punt returned for a touchdown",
+          "correct": false
+        },
+        {
+          "text": "A fumble recovered for a touchdown",
+          "correct": false
+        },
+        {
+          "text": "An intercepted pass returned for a touchdown",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The first interception returned for a touchdown in a Super Bowl was Herb Adderley's 60-yard return for the Packers in Super Bowl II, played in January 1968.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_059",
+      "question": "How does the yellow first-down line on a TV broadcast get onto the field?",
+      "answers": [
+        {
+          "text": "It is painted on the turf during timeouts",
+          "correct": false
+        },
+        {
+          "text": "It is projected by lasers from the stadium roof",
+          "correct": false
+        },
+        {
+          "text": "Computers add it to the picture digitally",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The system was built by Sportvision and debuted on ESPN in 1998. It is drawn behind the players so they appear to stand on top of it.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_060",
+      "question": "Deflategate (2015) centered on air pressure. What range, in PSI, must NFL game balls be inflated to?",
+      "answers": [
+        {
+          "text": "10.5 to 11.5",
+          "correct": false
+        },
+        {
+          "text": "14.5 to 15.5",
+          "correct": false
+        },
+        {
+          "text": "12.5 to 13.5",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The scandal followed the Patriots' win over the Colts in the January 2015 AFC Championship Game. Tom Brady was ultimately suspended four games.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_061",
+      "question": "The football term 'blitz' comes from a German word meaning what?",
+      "answers": [
+        {
+          "text": "Storm",
+          "correct": false
+        },
+        {
+          "text": "Lightning",
+          "correct": true
+        },
+        {
+          "text": "Thunder",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It was borrowed from 'Blitzkrieg', the German for 'lightning war', and describes a sudden rush of extra defenders at the quarterback.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_062",
+      "question": "In early American football a player had to physically touch the ball to the ground behind the goal line to score. What does this explain?",
+      "answers": [
+        {
+          "text": "The name 'touchdown'",
+          "correct": true
+        },
+        {
+          "text": "The name 'end zone'",
+          "correct": false
+        },
+        {
+          "text": "The name 'field goal'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The name outlived the rule. A touchdown has been worth six points only since 1912, after being worth as little as two.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_063",
+      "question": "What was the original reason for the laces on a football?",
+      "answers": [
+        {
+          "text": "To give receivers extra grip in the rain",
+          "correct": false
+        },
+        {
+          "text": "To show kickers where to aim",
+          "correct": false
+        },
+        {
+          "text": "To close the opening used to insert and inflate the bladder",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The laces now help quarterbacks grip and spin the ball, and kickers typically turn them away from their foot.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_064",
+      "question": "Cowboys quarterback Roger Staubach said he closed his eyes and said a prayer on a 1975 playoff throw to Drew Pearson. What name stuck for such desperate heaves?",
+      "answers": [
+        {
+          "text": "Hail Mary",
+          "correct": true
+        },
+        {
+          "text": "Our Father",
+          "correct": false
+        },
+        {
+          "text": "Amen Pass",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Cowboys beat the Vikings 17-14 on that December 1975 play. Desperation deep throws had existed before, but that game made the name famous.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_065",
+      "question": "Which Rams Hall of Fame defensive end is credited with coining the term 'sack'?",
+      "answers": [
+        {
+          "text": "Lawrence Taylor",
+          "correct": false
+        },
+        {
+          "text": "Deacon Jones",
+          "correct": true
+        },
+        {
+          "text": "Reggie White",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The NFL did not officially record sacks as a statistic until 1982, so Jones's famous totals from the 1960s are unofficial.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_066",
+      "question": "After a safety, the ball is put back in play by a free kick. Who has to kick it?",
+      "answers": [
+        {
+          "text": "The team that just gave up the safety",
+          "correct": true
+        },
+        {
+          "text": "The team that wins a coin toss",
+          "correct": false
+        },
+        {
+          "text": "The team that just scored the safety",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The scoring team gets two points and then the ball. The first safety in Super Bowl history came in Super Bowl IX (1975), when the Steelers' Dwight White tackled Fran Tarkenton in the end zone.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_067",
+      "question": "The NFL's official game ball carries the nickname 'The Duke'. Who is the nickname a tribute to?",
+      "answers": [
+        {
+          "text": "Wilson founder Thomas Wilson",
+          "correct": false
+        },
+        {
+          "text": "Commissioner Bert Bell",
+          "correct": false
+        },
+        {
+          "text": "Giants owner Wellington Mara",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wilson balls have been the NFL's official ball since 1941. The name was dropped after the 1970 merger and returned in 2006 after Mara's death in 2005.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_068",
+      "question": "Why does the NFL have a two-minute warning at the end of each half?",
+      "answers": [
+        {
+          "text": "Referees needed time to measure the field",
+          "correct": false
+        },
+        {
+          "text": "Players needed a mandatory hydration break",
+          "correct": false
+        },
+        {
+          "text": "The stadium clock was once only unofficial",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the early NFL an official kept the game time, and the warning let teams know how much was left. It stayed because it is a handy TV commercial break.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_069",
+      "question": "Coach-to-quarterback helmet radios were allowed again in 1994 after a ban dating from 1956. At what point on the play clock does the signal cut off?",
+      "answers": [
+        {
+          "text": "15 seconds remaining",
+          "correct": true
+        },
+        {
+          "text": "30 seconds remaining",
+          "correct": false
+        },
+        {
+          "text": "5 seconds remaining",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Paul Brown's Browns tried the radio helmet in 1956, and the league banned it right away. The helmet receivers are one-way, so the player cannot talk back.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_070",
+      "question": "Before end zones were added in 1912, how long was the playing field between the goal lines?",
+      "answers": [
+        {
+          "text": "100 yards",
+          "correct": false
+        },
+        {
+          "text": "120 yards",
+          "correct": false
+        },
+        {
+          "text": "110 yards",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The field was shortened to 100 yards when 10-yard end zones were added, a change tied to the forward pass. Before that, a pass thrown across the goal line landed out of bounds.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_071",
+      "question": "Coach John Heisman, namesake of the Heisman Trophy, led Georgia Tech to the most lopsided college football win ever in 1916. What was the score?",
+      "answers": [
+        {
+          "text": "222-0",
+          "correct": true
+        },
+        {
+          "text": "152-0",
+          "correct": false
+        },
+        {
+          "text": "122-0",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Heisman was said to be avenging a 22-0 baseball loss to Cumberland, the same school, the year before. Cumberland had dropped football but was forced to show up to avoid a $3,000 penalty.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_072",
+      "question": "Tom Brady won seven Super Bowls. In which round of the 2000 NFL Draft was he picked?",
+      "answers": [
+        {
+          "text": "The sixth round (199th overall)",
+          "correct": true
+        },
+        {
+          "text": "The second round (45th overall)",
+          "correct": false
+        },
+        {
+          "text": "The third round (82nd overall)",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Six other quarterbacks were drafted ahead of him that year, and Brady has said he used the snub as fuel.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_073",
+      "question": "Before he became the MVP of Super Bowl XXXIV, what job did quarterback Kurt Warner famously have?",
+      "answers": [
+        {
+          "text": "Driving a school bus",
+          "correct": false
+        },
+        {
+          "text": "Delivering mail for the post office",
+          "correct": false
+        },
+        {
+          "text": "Stocking shelves at a grocery store",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Warner went undrafted, then played in the Arena Football League and NFL Europe before the St. Louis Rams gave him his chance.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_074",
+      "question": "The Buffalo Bills reached four straight Super Bowls from the 1990 to 1993 seasons. How many did they win?",
+      "answers": [
+        {
+          "text": "One, they won the first",
+          "correct": false
+        },
+        {
+          "text": "None, they lost all four",
+          "correct": true
+        },
+        {
+          "text": "Two, they split them",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "They lost to the Giants by a single point, then to Washington, and then to the Cowboys twice.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_075",
+      "question": "Before Super Bowl III, Joe Namath guaranteed a win for his underdog New York Jets. Who were their opponents?",
+      "answers": [
+        {
+          "text": "The Baltimore Colts",
+          "correct": true
+        },
+        {
+          "text": "The Green Bay Packers",
+          "correct": false
+        },
+        {
+          "text": "The Oakland Raiders",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Jets won 16-7, and Namath was named MVP without throwing a single touchdown pass.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_076",
+      "question": "Which family name belonged to the two brothers who coached against each other in Super Bowl XLVII in 2013?",
+      "answers": [
+        {
+          "text": "Gruden",
+          "correct": false
+        },
+        {
+          "text": "Harbaugh",
+          "correct": true
+        },
+        {
+          "text": "Ryan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "John's Ravens beat Jim's 49ers 34-31, so their parents guaranteed a Super Bowl winner and loser in the same family.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_077",
+      "question": "Patrick Mahomes' father, Pat Mahomes Sr., had his own pro sports career as what?",
+      "answers": [
+        {
+          "text": "A Major League Baseball pitcher",
+          "correct": true
+        },
+        {
+          "text": "An NBA power forward",
+          "correct": false
+        },
+        {
+          "text": "An NHL goaltender",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pat Sr. pitched in the majors for several teams including the Mets, and Patrick spent his childhood hanging around big-league clubhouses.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_078",
+      "question": "The very last player picked in the NFL Draft gets which nickname?",
+      "answers": [
+        {
+          "text": "Mr. Irrelevant",
+          "correct": true
+        },
+        {
+          "text": "Mr. Leftover",
+          "correct": false
+        },
+        {
+          "text": "Mr. Last Call",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 2022 Brock Purdy was the last pick, and just two years later he started for the 49ers in Super Bowl LVIII.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_079",
+      "question": "Vince Lombardi, namesake of the Super Bowl trophy, got his first NFL head coaching job with the Packers in 1959. About how old was he?",
+      "answers": [
+        {
+          "text": "45",
+          "correct": true
+        },
+        {
+          "text": "38",
+          "correct": false
+        },
+        {
+          "text": "52",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Green Bay had gone 1-10-1 the year before he arrived, and he led them to a winning record in his first season.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_080",
+      "question": "Bart Starr was the MVP of Super Bowls I and II. In which round of the NFL Draft was he picked?",
+      "answers": [
+        {
+          "text": "The 4th round",
+          "correct": false
+        },
+        {
+          "text": "The 9th round",
+          "correct": false
+        },
+        {
+          "text": "The 17th round",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The draft ran 30 rounds in 1956, and Starr went 200th overall.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_081",
+      "question": "Doug Williams, the first Black quarterback to win a Super Bowl, threw four touchdown passes in Super Bowl XXII. In which quarter did he throw all of them?",
+      "answers": [
+        {
+          "text": "The second quarter",
+          "correct": true
+        },
+        {
+          "text": "The fourth quarter",
+          "correct": false
+        },
+        {
+          "text": "The third quarter",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Washington trailed 10-0 after the first quarter, scored 35 points in the second, and won 42-10.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_082",
+      "question": "Eli Manning's New York Giants beat the same opponent in both of his Super Bowl wins. Which team was it?",
+      "answers": [
+        {
+          "text": "The Denver Broncos",
+          "correct": false
+        },
+        {
+          "text": "The New England Patriots",
+          "correct": true
+        },
+        {
+          "text": "The Pittsburgh Steelers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The first win, 17-14 in Super Bowl XLII, ended the Patriots' bid for a perfect 19-0 season.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_083",
+      "question": "Deion Sanders played in the World Series in 1992. Which team was he playing for?",
+      "answers": [
+        {
+          "text": "The Cincinnati Reds",
+          "correct": false
+        },
+        {
+          "text": "The New York Yankees",
+          "correct": false
+        },
+        {
+          "text": "The Atlanta Braves",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sanders won Super Bowls with the 49ers and the Cowboys, and as of Super Bowl LIX he is the only athlete to have played in both a World Series and a Super Bowl.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_084",
+      "question": "Counting his time as a defensive coordinator, how many Super Bowl rings does Bill Belichick have?",
+      "answers": [
+        {
+          "text": "Six",
+          "correct": false
+        },
+        {
+          "text": "Eight",
+          "correct": true
+        },
+        {
+          "text": "Seven",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Two came with the Giants in the 1980s and six with the Patriots; his Giants defense held the high-scoring Bills to 19 points in Super Bowl XXV.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_085",
+      "question": "Hall of Fame kicker Jan Stenerud, who kicked three field goals in Super Bowl IV, came to the US from Norway on a scholarship for which sport?",
+      "answers": [
+        {
+          "text": "Ice hockey",
+          "correct": false
+        },
+        {
+          "text": "Soccer",
+          "correct": false
+        },
+        {
+          "text": "Ski jumping",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In 1991 he became the first pure placekicker elected to the Pro Football Hall of Fame.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_086",
+      "question": "Hall of Fame quarterback Warren Moon never played in a Super Bowl, but in the CFL he won how many Grey Cups in a row with the Edmonton Eskimos?",
+      "answers": [
+        {
+          "text": "Two",
+          "correct": false
+        },
+        {
+          "text": "Five",
+          "correct": true
+        },
+        {
+          "text": "Three",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Moon went undrafted out of Washington in 1978, and he is in both the Canadian Football Hall of Fame and the Pro Football Hall of Fame.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_087",
+      "question": "Tom Brady was drafted in 1995 out of high school by which Major League Baseball team?",
+      "answers": [
+        {
+          "text": "The San Francisco Giants",
+          "correct": false
+        },
+        {
+          "text": "The Montreal Expos",
+          "correct": true
+        },
+        {
+          "text": "The Boston Red Sox",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He was picked as a catcher in the 18th round but chose to play football at Michigan.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_088",
+      "question": "Which NFL team is owned by fans who hold nonprofit shares instead of by a single billionaire owner?",
+      "answers": [
+        {
+          "text": "Buffalo Bills",
+          "correct": false
+        },
+        {
+          "text": "Pittsburgh Steelers",
+          "correct": false
+        },
+        {
+          "text": "Green Bay Packers",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The shares pay no dividends and can't be traded for profit, so owning one is more a souvenir and a vote than an investment.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_089",
+      "question": "Which team finished the 1972 season 17-0 by winning Super Bowl VII?",
+      "answers": [
+        {
+          "text": "Dallas Cowboys",
+          "correct": false
+        },
+        {
+          "text": "Pittsburgh Steelers",
+          "correct": false
+        },
+        {
+          "text": "Miami Dolphins",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In that game, kicker Garo Yepremian's botched pass attempt was picked off and returned for a touchdown, but Miami still won 14-7 over Washington.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_090",
+      "question": "Super Bowl XLVIII in 2014 was the first outdoor Super Bowl in a cold-weather city and was billed as a New York game. In which state was the stadium?",
+      "answers": [
+        {
+          "text": "Connecticut",
+          "correct": false
+        },
+        {
+          "text": "New York",
+          "correct": false
+        },
+        {
+          "text": "New Jersey",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The New York Giants and Jets both play their home games at that stadium in East Rutherford. The weather turned out mild, and Seattle beat Denver 43-8.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_091",
+      "question": "Which team became the first to play a Super Bowl in its own home stadium, in February 2021?",
+      "answers": [
+        {
+          "text": "Tampa Bay Buccaneers",
+          "correct": true
+        },
+        {
+          "text": "Miami Dolphins",
+          "correct": false
+        },
+        {
+          "text": "New Orleans Saints",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Super Bowl LV was played with a reduced crowd because of COVID-19, and the Buccaneers beat the Chiefs 31-9.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_092",
+      "question": "The Rams won Super Bowl XXXIV in January 2000 while based in which city?",
+      "answers": [
+        {
+          "text": "St. Louis",
+          "correct": true
+        },
+        {
+          "text": "Anaheim",
+          "correct": false
+        },
+        {
+          "text": "Los Angeles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The game ended when Tennessee's Kevin Dyson was tackled one yard short of the end zone. The Rams later won Super Bowl LVI at their own home stadium in Los Angeles.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_093",
+      "question": "What was surprising about the crowd at the very first Super Bowl in January 1967 in Los Angeles?",
+      "answers": [
+        {
+          "text": "Roughly a third of the seats were empty",
+          "correct": true
+        },
+        {
+          "text": "It was the first sellout in NFL history",
+          "correct": false
+        },
+        {
+          "text": "Fans were not allowed to wear team colors",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The game was broadcast by both CBS and NBC, and the Los Angeles Memorial Coliseum could hold far more fans than the 61,946 who showed up.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_094",
+      "question": "Which stadium set the Super Bowl attendance record of 103,985 in January 1980?",
+      "answers": [
+        {
+          "text": "Orange Bowl",
+          "correct": false
+        },
+        {
+          "text": "Rose Bowl",
+          "correct": true
+        },
+        {
+          "text": "Los Angeles Memorial Coliseum",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Super Bowl XIV in Pasadena saw the Steelers beat the Rams 31-19, with the Rams playing near their then-home in the Los Angeles area.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_095",
+      "question": "In January 1982, Super Bowl XVI became the first played in a cold-weather northern city. Which indoor stadium hosted it?",
+      "answers": [
+        {
+          "text": "Hoosier Dome",
+          "correct": false
+        },
+        {
+          "text": "Pontiac Silverdome",
+          "correct": true
+        },
+        {
+          "text": "Houston Astrodome",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The San Francisco 49ers beat the Cincinnati Bengals 26-21 in the Detroit suburb of Pontiac, winning their first championship.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_096",
+      "question": "In which year was the first Super Bowl, then called the AFL-NFL World Championship Game, played?",
+      "type": "estimate",
+      "answer": 1967,
+      "min": 1950,
+      "max": 2000,
+      "unit": "year",
+      "difficulty": "easy",
+      "fun_fact": "Green Bay beat Kansas City 35-10 in Los Angeles; the name Super Bowl was already in popular use.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_097",
+      "question": "How many total points were scored by both teams combined in Super Bowl LIII (Feb 2019), Patriots versus Rams?",
+      "type": "estimate",
+      "answer": 16,
+      "min": 0,
+      "max": 60,
+      "unit": "points",
+      "difficulty": "medium",
+      "fun_fact": "New England won 13-3, and the game had a single touchdown.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_098",
+      "question": "How tall is the Vince Lombardi Trophy, in inches?",
+      "type": "estimate",
+      "answer": 22,
+      "min": 10,
+      "max": 40,
+      "unit": "inches",
+      "difficulty": "medium",
+      "fun_fact": "The sterling silver trophy weighs about 7 pounds and is made by Tiffany & Co.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_099",
+      "question": "For how many minutes was Super Bowl XLVII (Feb 2013) halted by a power outage in the New Orleans stadium?",
+      "type": "estimate",
+      "answer": 34,
+      "min": 5,
+      "max": 90,
+      "unit": "minutes",
+      "difficulty": "hard",
+      "fun_fact": "Baltimore had led 28-6 before the outage, then San Francisco rallied before the Ravens held on 34-31.",
+      "category": "Super Bowl"
+    },
+    {
+      "id": "super_bowl_en_100",
+      "question": "How many yards did Jacoby Jones return the second-half kickoff for a touchdown in Super Bowl XLVII (Feb 2013)?",
+      "type": "estimate",
+      "answer": 108,
+      "min": 70,
+      "max": 130,
+      "unit": "yards",
+      "difficulty": "hard",
+      "fun_fact": "The return came right at the start of the second half and was the longest play in Super Bowl history at the time.",
+      "category": "Super Bowl"
+    }
+  ]
+}

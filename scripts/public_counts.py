@@ -90,6 +90,7 @@ THEMES: list[tuple[str, tuple[str, ...]]] = [
     ("K-Pop", ("k-pop-de", "", "")),
     # English only (#1109): an empty slot counts as zero and is not "missing".
     ("Thanksgiving", ("", "thanksgiving-en", "")),
+    ("Super Bowl", ("", "super-bowl-en", "")),
 ]
 
 
