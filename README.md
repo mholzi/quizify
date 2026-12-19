@@ -48,7 +48,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Zero Friction Entry** — Players scan a QR code. That's it. No apps. No accounts. No WiFi password drama. 10 seconds from scan to playing.
 
-**Runs Fully Local** — No cloud. No subscription. No data leaves your network. Free and open-source. Your trivia, your network, your business.
+**Runs Fully Local** — No cloud. No subscription. Gameplay never leaves your network. The only thing that does is a pack request or a custom pack you choose to submit; it is posted as a public GitHub issue. Free and open-source.
 
 **Solo or Squad** — Play alone for a couch session, or up to 20+ players for a full party. The host can self-join and play along, or just stay at the wheel.
 
@@ -500,7 +500,7 @@ That's it. No mDNS, no broadcast, no additional ports.
 ### How It Works
 - Native Home Assistant integration — no extra services
 - WebSocket-based real-time sync for admin, players, and TV dashboard
-- Local processing — no cloud required
+- Local processing — no cloud required to play (a pack request or custom pack you submit goes to GitHub)
 - Session token reconnect for mid-game drops
 - Up to 20 concurrent players (tested; WiFi is the practical limit)
 - PWA install on the admin page for a native-feeling launcher
@@ -596,6 +596,12 @@ German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) 
 <summary><strong>Do players need to install an app?</strong></summary>
 <br>
 No. Players use the URL in a browser. The host can install Quizify as a PWA (admin page) for a native-feeling launcher, but it's purely optional.
+</details>
+
+<details>
+<summary><strong>Does any data leave my network?</strong></summary>
+<br>
+Not for playing: questions, names, answers and scores stay on your Home Assistant. Two things go out, and only when you press the button: a pack request and a custom pack you submit from the admin page. Both are posted as a public GitHub issue on this repository, and Quizify then checks GitHub for that issue's status. If you turn on narration with a cloud text-to-speech engine, Home Assistant sends the spoken text to that provider.
 </details>
 
 <details>
@@ -876,8 +882,8 @@ It is MIT, and the upstream copyright and permission notice travel with it in
 **Bundled fonts.** Quizify ships DM Sans and JetBrains Mono in
 `custom_components/quizify/www/fonts/`, both under the SIL Open Font License 1.1, with
 the licence texts alongside them. They are served from your own Home Assistant — no page
-contacts Google Fonts or Fontshare, which is what makes "no data leaves your network"
-true for guests as well as for you. See [`www/fonts/README.md`](custom_components/quizify/www/fonts/README.md).
+contacts Google Fonts or Fontshare, which is what makes "gameplay never leaves your
+network" true for guests as well as for you. See [`www/fonts/README.md`](custom_components/quizify/www/fonts/README.md).
 
 **Bundled pack images.** MIT covers the code. It does not cover the pictures in
 `custom_components/quizify/www/img/packs/` — each one keeps the licence it came with, and
