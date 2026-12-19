@@ -87,7 +87,7 @@ def test_no_font_cdn_anywhere_under_www() -> None:
 
     assert not offenders, (
         "font CDN reference is back under www/ — this breaks the README's "
-        "'no data leaves your network' promise (#738) and blocks the first "
+        "'gameplay never leaves your network' promise (#738) and blocks the first "
         "paint on a slow or offline guest network (#737). Serve the face from "
         "www/fonts/ instead:\n  " + "\n  ".join(offenders)
     )

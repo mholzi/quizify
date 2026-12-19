@@ -3,7 +3,7 @@
 Quizify serves its type from here instead of from Google Fonts and Fontshare
 (#737, #738). Two reasons, one change:
 
-- **Privacy.** The README promises "No data leaves your network". Before this,
+- **Privacy.** The README promises "Gameplay never leaves your network". Before this,
   every guest phone, the admin page and the television handed their IP address
   and user agent to `fonts.gstatic.com` and `api.fontshare.com` on every load.
 - **First paint.** A `<link rel="stylesheet">` to a foreign host blocks
