@@ -14,7 +14,7 @@
       "question": "The name \"Super Bowl\" is said to have been inspired by what?",
       "answers": [
         {
-          "text": "A famous rose-colored college stadium",
+          "text": "The shape of the Los Angeles Coliseum",
           "correct": false
         },
         {
@@ -557,7 +557,7 @@
     },
     {
       "id": "super_bowl_en_027",
-      "question": "Super Bowl LIII (Feb 2019) ended 13-3 for New England over the Rams. In which quarter was the game's only touchdown scored?",
+      "question": "Super Bowl LIII (Feb 2019) between New England and the Rams had only one touchdown. In which quarter was it scored?",
       "answers": [
         {
           "text": "The second quarter",
@@ -573,7 +573,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Sony Michel's 2-yard run gave New England a 10-3 lead with about 7 minutes left. The game was just 3-0 at halftime.",
+      "fun_fact": "Sony Michel ran it in from 2 yards out with about 7 minutes left. Until then, the two teams had managed only a field goal each.",
       "category": "Super Bowl"
     },
     {
@@ -783,7 +783,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "The rain started during the set, and he closed with \"Purple Rain\" as the stage glowed purple. He also covered the Foo Fighters' \"Best of You\".",
+      "fun_fact": "It was the first Super Bowl played in the rain, and he closed with \"Purple Rain\" as the stage glowed purple. He also covered the Foo Fighters' \"Best of You\".",
       "category": "Super Bowl"
     },
     {
@@ -1140,7 +1140,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "A pilot flew a Bell rocket belt across the field. The first halftime also featured marching bands and trumpeter Al Hirt.",
+      "fun_fact": "The Bell Rocket Air Men showed off the Bell rocket belt, which could stay up for only about 20 seconds. The first halftime also featured marching bands and trumpeter Al Hirt.",
       "category": "Super Bowl"
     },
     {
@@ -1308,7 +1308,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Kelly Rowland and Michelle Williams joined her. The stadium lights went out in the third quarter, delaying the game for 34 minutes.",
+      "fun_fact": "Kelly Rowland and Michelle Williams joined her. The stadium lights went out early in the third quarter, not long after the show.",
       "category": "Super Bowl"
     },
     {
@@ -1413,7 +1413,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "The Eagles won 41-33 for their first Super Bowl title. Brady's 505 yards is still the single-game Super Bowl record.",
+      "fun_fact": "The Eagles won 41-33 for their first Super Bowl title. Through Super Bowl LX, Brady's 505 yards is the single-game Super Bowl record.",
       "category": "Super Bowl"
     },
     {
@@ -1455,7 +1455,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "He won four with the Patriots and one with the Buccaneers. Joe Montana and Patrick Mahomes have three each.",
+      "fun_fact": "He won four with the Patriots and one with the Buccaneers. Through Super Bowl LX, Joe Montana and Patrick Mahomes are next with three each.",
       "category": "Super Bowl"
     },
     {
@@ -1560,7 +1560,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "It was the longest play in Super Bowl history until Jacoby Jones's 108-yard kickoff return four years later. Pittsburgh won 27-23.",
+      "fun_fact": "It was the longest play in Super Bowl history until Jacoby Jones's kickoff return four years later. Pittsburgh won 27-23.",
       "category": "Super Bowl"
     },
     {
@@ -1623,7 +1623,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Bad Bunny and J Balvin appeared as guests, and Shakira closed with \"Hips Don't Lie\".",
+      "fun_fact": "Bad Bunny and J Balvin appeared as guests, and Shakira ended her solo part with \"Hips Don't Lie\".",
       "category": "Super Bowl"
     },
     {
@@ -1694,7 +1694,7 @@
       "question": "Which Ravens defender was MVP of Super Bowl XXXV in January 2001?",
       "answers": [
         {
-          "text": "Trent Dilfer",
+          "text": "Rod Woodson",
           "correct": false
         },
         {
@@ -1702,7 +1702,7 @@
           "correct": true
         },
         {
-          "text": "Jamal Lewis",
+          "text": "Peter Boulware",
           "correct": false
         }
       ],
@@ -1733,7 +1733,7 @@
     },
     {
       "id": "super_bowl_en_083",
-      "question": "Deion Sanders played in the World Series in 1992. Which team was he playing for?",
+      "question": "Deion Sanders played in both the Super Bowl and the World Series. Which baseball team was he with in the 1992 World Series?",
       "answers": [
         {
           "text": "The New York Yankees",
@@ -1770,7 +1770,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Two came with the Giants in the 1980s and six with the Patriots; his Giants defense held the high-scoring Bills to 19 points in Super Bowl XXV.",
+      "fun_fact": "Two came with the Giants (Super Bowls XXI and XXV) and six with the Patriots; his Giants defense held the high-scoring Bills to 19 points in Super Bowl XXV.",
       "category": "Super Bowl"
     },
     {
@@ -1854,7 +1854,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "New England beat the Rams 13-3 in the lowest-scoring Super Bowl ever.",
+      "fun_fact": "He caught 10 passes for 141 yards in the lowest-scoring Super Bowl through Super Bowl LX.",
       "category": "Super Bowl"
     },
     {
@@ -2006,14 +2006,14 @@
     },
     {
       "id": "super_bowl_en_096",
-      "question": "In which year was the first Super Bowl, then called the AFL-NFL World Championship Game, played?",
+      "question": "How many rushing yards did Washington rookie Timmy Smith gain in Super Bowl XXII (Jan 1988), still the record through Super Bowl LX?",
       "type": "estimate",
-      "answer": 1967,
-      "min": 1950,
-      "max": 2000,
-      "unit": "year",
-      "difficulty": "easy",
-      "fun_fact": "Green Bay beat Kansas City 35-10 in Los Angeles; the name Super Bowl was already in popular use.",
+      "answer": 204,
+      "min": 50,
+      "max": 300,
+      "unit": "yards",
+      "difficulty": "medium",
+      "fun_fact": "It was the first start of his NFL career. He had run for only 126 yards in the whole regular season.",
       "category": "Super Bowl"
     },
     {
@@ -2061,7 +2061,7 @@
       "max": 130,
       "unit": "yards",
       "difficulty": "hard",
-      "fun_fact": "The return came right at the start of the second half and is still the longest play in Super Bowl history.",
+      "fun_fact": "The return came right at the start of the second half and is the longest play in Super Bowl history through Super Bowl LX.",
       "category": "Super Bowl"
     }
   ]
