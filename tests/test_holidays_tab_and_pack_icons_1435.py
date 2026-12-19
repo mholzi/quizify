@@ -32,7 +32,7 @@ EXPECTED = {
     "christmas": {"christmas-en", "weihnachten-de", "navidad-es", "noel-fr"},
     "fireworks": {"new-years-eve-en", "silvester-de", "nochevieja-es", "nouvel-an-fr"},
     # Carnival got its own mask instead of borrowing the fireworks (#1517).
-    "mask": {"karneval-de", "carnaval-es"},
+    "mask": {"karneval-de", "mardi-gras-en", "carnaval-es", "carnaval-fr"},
     "trident": {
         "mythologie-sagen-de",
         "mythology-legends-en",

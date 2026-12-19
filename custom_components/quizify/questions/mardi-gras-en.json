@@ -1,0 +1,3333 @@
+{
+  "name": "Mardi Gras & Carnival",
+  "language": "en",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "mask",
+  "season": {
+    "start": "01-29",
+    "end": "03-10",
+    "label": "🎭 Mardi Gras & Carnival",
+    "priority_easter": [
+      -52,
+      -46
+    ]
+  },
+  "questions": [
+    {
+      "id": "mardi_gras_en_001",
+      "question": "What does the French name 'Mardi Gras' mean in English?",
+      "answers": [
+        {
+          "text": "Fat Tuesday",
+          "correct": true
+        },
+        {
+          "text": "Mask Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Merry Tuesday",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mardi means Tuesday and gras means fat, a nod to the rich foods eaten before the fast.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_002",
+      "question": "What do many Christians give up or cut back on during Lent?",
+      "answers": [
+        {
+          "text": "Favourite treats",
+          "correct": true
+        },
+        {
+          "text": "Regular sleep",
+          "correct": false
+        },
+        {
+          "text": "Daily walks",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carnival traditionally marks the last chance to indulge before then.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_003",
+      "question": "'Shrove Tuesday' takes its name from an old English verb meaning what?",
+      "answers": [
+        {
+          "text": "To feast on fatty food",
+          "correct": false
+        },
+        {
+          "text": "To confess sins and be forgiven",
+          "correct": true
+        },
+        {
+          "text": "To wear a disguise",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Medieval Christians went to confession before Lent began and were said to be 'shriven'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_004",
+      "question": "How is the date of Mardi Gras worked out each year?",
+      "answers": [
+        {
+          "text": "It is fixed on the last Tuesday of February",
+          "correct": false
+        },
+        {
+          "text": "It is counted back from Easter Sunday",
+          "correct": true
+        },
+        {
+          "text": "It follows the first full moon of the year",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "That is why it can land anywhere from early February to early March.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_005",
+      "question": "What do many carnivals do to everyday social rules for a few days?",
+      "answers": [
+        {
+          "text": "Postpone them until Easter",
+          "correct": false
+        },
+        {
+          "text": "Enforce them more strictly",
+          "correct": false
+        },
+        {
+          "text": "Turn them upside down",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mock kings, swapped roles and disguises are classic carnival ingredients.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_006",
+      "question": "Which court entertainer's costume, with a cap tipped with bells, is a carnival classic?",
+      "answers": [
+        {
+          "text": "The herald",
+          "correct": false
+        },
+        {
+          "text": "The jester",
+          "correct": true
+        },
+        {
+          "text": "The knight",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jesters were allowed to mock even kings, which suits a festival of upturned rules.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_007",
+      "question": "Which ancient Roman winter festival, with feasting and role reversals, is often cited as an ancestor of carnival customs?",
+      "answers": [
+        {
+          "text": "Saturnalia",
+          "correct": true
+        },
+        {
+          "text": "Vestalia",
+          "correct": false
+        },
+        {
+          "text": "Floralia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Historians debate how direct the link really is.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_008",
+      "question": "Which loose hooded cloak, worn with a half mask, is a classic masquerade costume?",
+      "answers": [
+        {
+          "text": "The toga",
+          "correct": false
+        },
+        {
+          "text": "The domino",
+          "correct": true
+        },
+        {
+          "text": "The poncho",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It let guests keep their identity hidden at masked balls.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_009",
+      "question": "On which date does the New Orleans Carnival season traditionally begin?",
+      "answers": [
+        {
+          "text": "On Candlemas, 2 February",
+          "correct": false
+        },
+        {
+          "text": "On Epiphany, 6 January",
+          "correct": true
+        },
+        {
+          "text": "On New Year's Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Twelve days after Christmas, king cakes start appearing in the bakeries.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_010",
+      "question": "What small figure is hidden inside a traditional New Orleans king cake?",
+      "answers": [
+        {
+          "text": "A tiny plastic baby",
+          "correct": true
+        },
+        {
+          "text": "A miniature mask",
+          "correct": false
+        },
+        {
+          "text": "A little silver crown",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The baby is often linked to the infant Jesus, which ties the cake to Epiphany.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_011",
+      "question": "What is the person who finds the baby in a king cake expected to do?",
+      "answers": [
+        {
+          "text": "Pay for everyone's dinner",
+          "correct": false
+        },
+        {
+          "text": "Sing a song for the group",
+          "correct": false
+        },
+        {
+          "text": "Bring the next king cake",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "That keeps the cake, and the fun, rolling through the whole season.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_012",
+      "question": "Which three colours decorate New Orleans Carnival, from floats to king cakes?",
+      "answers": [
+        {
+          "text": "Purple, green and gold",
+          "correct": true
+        },
+        {
+          "text": "Red, white and blue",
+          "correct": false
+        },
+        {
+          "text": "Black, orange and silver",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "A Tulane exhibit notes the scheme was first used by one krewe's parades and then adopted by all of Carnival.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_013",
+      "question": "In the traditional meaning of the Carnival colours, what does purple stand for?",
+      "answers": [
+        {
+          "text": "Power",
+          "correct": false
+        },
+        {
+          "text": "Justice",
+          "correct": true
+        },
+        {
+          "text": "Faith",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Green is said to stand for faith and gold for power.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_014",
+      "question": "Which krewe's king is hailed as the 'King of Carnival' and parades on Mardi Gras morning?",
+      "answers": [
+        {
+          "text": "Orpheus",
+          "correct": false
+        },
+        {
+          "text": "Endymion",
+          "correct": false
+        },
+        {
+          "text": "Rex",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The name is Latin for 'king'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_015",
+      "question": "What is 'Lundi Gras' in New Orleans?",
+      "answers": [
+        {
+          "text": "The last parade of the season",
+          "correct": false
+        },
+        {
+          "text": "The first day of Lent",
+          "correct": false
+        },
+        {
+          "text": "The Monday before Mardi Gras",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Riverfront events and royal arrivals fill the day before Mardi Gras.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_016",
+      "question": "Which krewe's hand-decorated shoes are among Carnival's most prized throws?",
+      "answers": [
+        {
+          "text": "Zulu",
+          "correct": false
+        },
+        {
+          "text": "Barkus",
+          "correct": false
+        },
+        {
+          "text": "Muses",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Each rider can carry dozens of the shoes on the float, and members decorate them by hand.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_017",
+      "question": "What are Mardi Gras doubloons?",
+      "answers": [
+        {
+          "text": "Masks sold on parade routes",
+          "correct": false
+        },
+        {
+          "text": "Painted eggs handed to children",
+          "correct": false
+        },
+        {
+          "text": "Coin-like tokens thrown from floats",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Krewe of Rex riders threw the first ones in 1960, made of lightweight aluminium.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_018",
+      "question": "Which krewe is credited with introducing torch-lit, themed float parades to New Orleans in the 1850s?",
+      "answers": [
+        {
+          "text": "The Krewe of Zulu",
+          "correct": false
+        },
+        {
+          "text": "The Mistick Krewe of Comus",
+          "correct": true
+        },
+        {
+          "text": "The Krewe of Endymion",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Its members are also credited with giving Carnival the archaic spelling 'krewe'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_019",
+      "question": "Which krewe started the 'superkrewe' trend, with a celebrity king beginning with Danny Kaye?",
+      "answers": [
+        {
+          "text": "Proteus",
+          "correct": false
+        },
+        {
+          "text": "Rex",
+          "correct": false
+        },
+        {
+          "text": "Bacchus",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Its celebrity monarchs broke with a long Carnival tradition of local kings.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_020",
+      "question": "Which New Orleans musician, after reigning as a celebrity king in 1993, went on to found the Krewe of Orpheus?",
+      "answers": [
+        {
+          "text": "Harry Connick Jr.",
+          "correct": true
+        },
+        {
+          "text": "Dr. John",
+          "correct": false
+        },
+        {
+          "text": "Wynton Marsalis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The krewe is named after the musician of Greek myth.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_021",
+      "question": "What safety gear must riders on New Orleans parade floats wear?",
+      "answers": [
+        {
+          "text": "A crash helmet",
+          "correct": false
+        },
+        {
+          "text": "A harness",
+          "correct": true
+        },
+        {
+          "text": "A life jacket",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It is clipped to the float, so nobody tumbles off while leaning out to throw.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_022",
+      "question": "Which krewe stages a parade of costumed dogs?",
+      "answers": [
+        {
+          "text": "Chewbacchus",
+          "correct": false
+        },
+        {
+          "text": "Barkus",
+          "correct": true
+        },
+        {
+          "text": "Tucks",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The route winds through the French Quarter.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_023",
+      "question": "Which New Orleans krewe parades with sci-fi and fantasy fans in homemade costumes?",
+      "answers": [
+        {
+          "text": "Chewbacchus",
+          "correct": true
+        },
+        {
+          "text": "Endymion",
+          "correct": false
+        },
+        {
+          "text": "Muses",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Members build their own costumes and march with homemade floats.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_024",
+      "question": "In which New Orleans square did enslaved and free people gather on their day off to drum and dance in the 1800s, often seen as a cradle of the city's music?",
+      "answers": [
+        {
+          "text": "Congo Square",
+          "correct": true
+        },
+        {
+          "text": "Jackson Square",
+          "correct": false
+        },
+        {
+          "text": "Lafayette Square",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It now sits inside a park beside the French Quarter.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_025",
+      "question": "In a New Orleans brass-band parade, who are the 'second line'?",
+      "answers": [
+        {
+          "text": "The trombone players at the back",
+          "correct": false
+        },
+        {
+          "text": "The crowd dancing behind the band",
+          "correct": true
+        },
+        {
+          "text": "The grand marshals leading the band",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Handkerchiefs and decorated umbrellas are part of the dancing.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_026",
+      "question": "How many yards long is the course of the Olney Pancake Race?",
+      "type": "estimate",
+      "answer": 415,
+      "min": 100,
+      "max": 1000,
+      "unit": "yards",
+      "difficulty": "hard",
+      "fun_fact": "Runners toss the pancake in their frying pan at the start and again at the finish.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_027",
+      "question": "Which pianist's 1959 recording 'Go to the Mardi Gras' became a Carnival standard?",
+      "answers": [
+        {
+          "text": "Fats Domino",
+          "correct": false
+        },
+        {
+          "text": "Dr. John",
+          "correct": false
+        },
+        {
+          "text": "Professor Longhair",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He had already recorded an earlier version of the song in 1949.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_028",
+      "question": "Which group's 'Mardi Gras Mambo' became the hit of Carnival in the mid-1950s?",
+      "answers": [
+        {
+          "text": "The Dixie Cups",
+          "correct": false
+        },
+        {
+          "text": "The Boswell Sisters",
+          "correct": false
+        },
+        {
+          "text": "The Hawketts",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "A teenager named Art Neville was in the band.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_029",
+      "question": "What does the Louisiana French phrase 'Laissez les bons temps rouler' mean?",
+      "answers": [
+        {
+          "text": "Leave the beads on the ground",
+          "correct": false
+        },
+        {
+          "text": "Let the good times roll",
+          "correct": true
+        },
+        {
+          "text": "Let the parade go first",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It is the unofficial motto of Carnival season in Louisiana.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_030",
+      "question": "Which French explorer named a spot near the mouth of the Mississippi 'Pointe du Mardi Gras' in 1699?",
+      "answers": [
+        {
+          "text": "René-Robert de La Salle",
+          "correct": false
+        },
+        {
+          "text": "Pierre Le Moyne d'Iberville",
+          "correct": true
+        },
+        {
+          "text": "Jacques Cartier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Accounts say he camped there on Mardi Gras, though his journals do not describe a celebration.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_031",
+      "question": "What does the 'Boeuf Gras' symbolise in New Orleans Carnival?",
+      "answers": [
+        {
+          "text": "The first meal after Easter",
+          "correct": false
+        },
+        {
+          "text": "The last meat eaten before Lent",
+          "correct": true
+        },
+        {
+          "text": "The richest krewe member",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The custom echoes a fattened ox once paraded through Paris during Carnival.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_032",
+      "question": "What is the 'Meeting of the Courts'?",
+      "answers": [
+        {
+          "text": "A parade of judges and lawyers on Lundi Gras",
+          "correct": false
+        },
+        {
+          "text": "Two krewes' royal courts meeting on Mardi Gras night",
+          "correct": true
+        },
+        {
+          "text": "A mock trial of the king in Jackson Square",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It traditionally takes place as the season ends.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_033",
+      "question": "Which sugar-dusted fried pastry is a New Orleans classic, often served with café au lait?",
+      "answers": [
+        {
+          "text": "The cannoli",
+          "correct": false
+        },
+        {
+          "text": "The churro",
+          "correct": false
+        },
+        {
+          "text": "The beignet",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The word is French for fritter.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_034",
+      "question": "Which 2009 Disney film puts a Mardi Gras party in New Orleans on screen?",
+      "answers": [
+        {
+          "text": "The Princess and the Frog",
+          "correct": true
+        },
+        {
+          "text": "Aladdin",
+          "correct": false
+        },
+        {
+          "text": "Beauty and the Beast",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The story is set in 1920s New Orleans.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_035",
+      "question": "Why do parents bring ladders with a seat on top to parade routes?",
+      "answers": [
+        {
+          "text": "To mark out reserved spots for the krewes",
+          "correct": false
+        },
+        {
+          "text": "To hang decorations from lamp posts",
+          "correct": false
+        },
+        {
+          "text": "So children can see and catch throws",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many are built with a bench seat and a safety rail.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_036",
+      "question": "Along which tree-lined avenue, home to a historic streetcar line, do the big uptown parades roll?",
+      "answers": [
+        {
+          "text": "Canal Street",
+          "correct": false
+        },
+        {
+          "text": "St. Charles Avenue",
+          "correct": true
+        },
+        {
+          "text": "Bourbon Street",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The streetcar line is a National Historic Landmark.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_037",
+      "question": "Which trumpet star rode in a Mardi Gras parade as a king in 1949 and was on the cover of Time that year?",
+      "answers": [
+        {
+          "text": "Louis Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Dizzy Gillespie",
+          "correct": false
+        },
+        {
+          "text": "Miles Davis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He told Time that being king was something he had dreamed of all his life.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_038",
+      "question": "In 2021, with parades cancelled, what did New Orleans residents turn into floats?",
+      "answers": [
+        {
+          "text": "Their boats",
+          "correct": false
+        },
+        {
+          "text": "Their houses",
+          "correct": true
+        },
+        {
+          "text": "Their cars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The decorated homes were nicknamed 'Yardi Gras'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_039",
+      "question": "Which spice flavours the dough of a classic New Orleans king cake?",
+      "answers": [
+        {
+          "text": "Cinnamon",
+          "correct": true
+        },
+        {
+          "text": "Cardamom",
+          "correct": false
+        },
+        {
+          "text": "Saffron",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Many bakeries also fill the cakes with cream cheese or praline.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_040",
+      "question": "What is a 'krewe' in New Orleans Carnival?",
+      "answers": [
+        {
+          "text": "A company that builds the floats",
+          "correct": false
+        },
+        {
+          "text": "A social club that stages parades and balls",
+          "correct": true
+        },
+        {
+          "text": "A union of brass-band musicians",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Some old-line krewes still keep their membership secret.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_041",
+      "question": "What is a 'throw' at a New Orleans parade?",
+      "answers": [
+        {
+          "text": "An item tossed from a float to the crowd",
+          "correct": true
+        },
+        {
+          "text": "A dance move done by marchers",
+          "correct": false
+        },
+        {
+          "text": "A penalty for blocking the route",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cups, plush toys and trinkets are typical.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_042",
+      "question": "Besides parades, what do many krewes hold during the season?",
+      "answers": [
+        {
+          "text": "Sailing regattas",
+          "correct": false
+        },
+        {
+          "text": "Cowboy rodeos",
+          "correct": false
+        },
+        {
+          "text": "Elaborate costume balls",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Some balls are public and others are invitation only.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_043",
+      "question": "What do parade-goers traditionally shout to catch a float rider's eye?",
+      "answers": [
+        {
+          "text": "'Slow down the parade, mister!'",
+          "correct": false
+        },
+        {
+          "text": "'Please pass the king cake!'",
+          "correct": false
+        },
+        {
+          "text": "'Throw me something, mister!'",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Riders toss their treasures back from the floats.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_044",
+      "question": "Which Alabama port city claims the oldest Mardi Gras celebrations in the USA?",
+      "answers": [
+        {
+          "text": "Mobile",
+          "correct": true
+        },
+        {
+          "text": "Huntsville",
+          "correct": false
+        },
+        {
+          "text": "Birmingham",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mobile was the capital of French Louisiana in the early 1700s, and historians still debate how early its first Carnival was.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_045",
+      "question": "On which day is Joe Cain Day, honouring a Carnival revivalist, held on Alabama's Gulf Coast?",
+      "answers": [
+        {
+          "text": "The Sunday before Mardi Gras",
+          "correct": true
+        },
+        {
+          "text": "On Mardi Gras morning",
+          "correct": false
+        },
+        {
+          "text": "The Friday after Ash Wednesday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He is credited with reviving parades after the Civil War.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_046",
+      "question": "Which marshmallow snack cake is famously thrown from Mardi Gras floats on Alabama's Gulf Coast?",
+      "answers": [
+        {
+          "text": "The Ding Dong",
+          "correct": false
+        },
+        {
+          "text": "The Pop-Tart",
+          "correct": false
+        },
+        {
+          "text": "The MoonPie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mobile also welcomes the New Year with a giant illuminated MoonPie.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_047",
+      "question": "What do the Carnival clubs of Alabama's Gulf Coast call themselves?",
+      "answers": [
+        {
+          "text": "Secret krewes",
+          "correct": false
+        },
+        {
+          "text": "Mystic societies",
+          "correct": true
+        },
+        {
+          "text": "Royal courts",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "They hold balls and parades much like New Orleans krewes.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_048",
+      "question": "What do riders chase in a traditional Cajun Courir de Mardi Gras?",
+      "answers": [
+        {
+          "text": "A painted egg",
+          "correct": false
+        },
+        {
+          "text": "A greased pig",
+          "correct": false
+        },
+        {
+          "text": "A live chicken",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Runners often have to cross creeks and climb fences to catch it.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_049",
+      "question": "What is the tall, cone-shaped hat of Cajun Mardi Gras riders called?",
+      "answers": [
+        {
+          "text": "A capuchon",
+          "correct": true
+        },
+        {
+          "text": "A chapeau",
+          "correct": false
+        },
+        {
+          "text": "A bonnet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It looks like a playful dunce's cap.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_050",
+      "question": "What do Courir de Mardi Gras riders collect at farms along the route?",
+      "answers": [
+        {
+          "text": "Ingredients for a communal gumbo",
+          "correct": true
+        },
+        {
+          "text": "Money for the church band",
+          "correct": false
+        },
+        {
+          "text": "Beads for the next parade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The captured chicken ends up in the pot too.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_051",
+      "question": "In which region of Louisiana is the rural Courir de Mardi Gras mainly held?",
+      "answers": [
+        {
+          "text": "Greater New Orleans",
+          "correct": false
+        },
+        {
+          "text": "The Florida Parishes",
+          "correct": false
+        },
+        {
+          "text": "Acadiana",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Towns such as Mamou and Eunice hold well-known runs.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_052",
+      "question": "In which year was Rio's Sambadrome inaugurated?",
+      "type": "estimate",
+      "answer": 1984,
+      "min": 1900,
+      "max": 2020,
+      "unit": "year",
+      "difficulty": "medium",
+      "fun_fact": "It was ready in time for that year's Carnival parades.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_053",
+      "question": "The Cajuns descend mainly from French colonists expelled in the 1700s from which region?",
+      "answers": [
+        {
+          "text": "Quebec City",
+          "correct": false
+        },
+        {
+          "text": "Newfoundland",
+          "correct": false
+        },
+        {
+          "text": "Acadia",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The name Cajun is a shortened form of 'Acadian'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_054",
+      "question": "Which two instruments typically drive the music at a Cajun Mardi Gras run?",
+      "answers": [
+        {
+          "text": "Fiddle and accordion",
+          "correct": true
+        },
+        {
+          "text": "Banjo and tuba",
+          "correct": false
+        },
+        {
+          "text": "Harp and flute",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The same music fuels Cajun two-steps and waltzes.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_055",
+      "question": "Who traditionally keeps order on a Cajun Mardi Gras run and asks each household for permission to visit?",
+      "answers": [
+        {
+          "text": "The mayor",
+          "correct": false
+        },
+        {
+          "text": "The capitaine",
+          "correct": true
+        },
+        {
+          "text": "The priest",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He rides at the head of the group, carrying a flag.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_056",
+      "question": "What is Shrove Tuesday popularly called in Britain?",
+      "answers": [
+        {
+          "text": "Pancake Day",
+          "correct": true
+        },
+        {
+          "text": "Toast Day",
+          "correct": false
+        },
+        {
+          "text": "Crumpet Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Schools and towns across the country hold pancake races.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_057",
+      "question": "Why are pancakes traditionally eaten on Shrove Tuesday?",
+      "answers": [
+        {
+          "text": "To honour a medieval baker's guild",
+          "correct": false
+        },
+        {
+          "text": "To mark the start of the spring planting",
+          "correct": false
+        },
+        {
+          "text": "To use up rich ingredients before the Lenten fast",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eggs, milk and fat were the main things to finish up.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_058",
+      "question": "Which Kansas town races an English pancake-race town across the Atlantic, comparing times?",
+      "answers": [
+        {
+          "text": "Liberal",
+          "correct": true
+        },
+        {
+          "text": "Wichita",
+          "correct": false
+        },
+        {
+          "text": "Topeka",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The first transatlantic race was held on Shrove Tuesday in 1950.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_059",
+      "question": "According to the Olney legend, what sent a housewife running to church with her frying pan in hand?",
+      "answers": [
+        {
+          "text": "A sudden thunderstorm over the fields",
+          "correct": false
+        },
+        {
+          "text": "The church bell calling people to be shriven",
+          "correct": true
+        },
+        {
+          "text": "A town crier's loud warning",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Runners still wear a headscarf, as church rules once required.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_060",
+      "question": "How far apart are the goals in Ashbourne's Royal Shrovetide Football?",
+      "answers": [
+        {
+          "text": "About ten miles",
+          "correct": false
+        },
+        {
+          "text": "About three miles",
+          "correct": true
+        },
+        {
+          "text": "About half a mile",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The goals are stone markers at the sites of old mills.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_061",
+      "question": "What are the two teams in Ashbourne's Shrovetide football game called?",
+      "answers": [
+        {
+          "text": "The Up'ards and the Down'ards",
+          "correct": true
+        },
+        {
+          "text": "The Reds and the Blues",
+          "correct": false
+        },
+        {
+          "text": "The Northerners and the Southerners",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Players are assigned by which side of a brook they were born.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_062",
+      "question": "Which Warwickshire town plays a Shrove Tuesday street ball game traditionally linked to the reign of King John?",
+      "answers": [
+        {
+          "text": "Rugby",
+          "correct": false
+        },
+        {
+          "text": "Stratford-upon-Avon",
+          "correct": false
+        },
+        {
+          "text": "Atherstone",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Local tradition says the ball has been chased through the streets for many centuries.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_063",
+      "question": "At Westminster School's Shrove Tuesday 'Greaze', who traditionally asks for a half-holiday afterwards?",
+      "answers": [
+        {
+          "text": "The Dean of Westminster",
+          "correct": true
+        },
+        {
+          "text": "The Prime Minister",
+          "correct": false
+        },
+        {
+          "text": "The Lord Mayor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pupils scramble for pieces of a pancake tossed over a high bar.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_064",
+      "question": "In Ireland, Shrove Tuesday is widely known as what?",
+      "answers": [
+        {
+          "text": "Bun Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Fat Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Pancake Tuesday",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many Irish families still make pancakes at home that evening.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_065",
+      "question": "Which squeeze of fruit is the classic partner to sugar on a pancake in Britain?",
+      "answers": [
+        {
+          "text": "Orange squash",
+          "correct": false
+        },
+        {
+          "text": "Lemon juice",
+          "correct": true
+        },
+        {
+          "text": "Vinegar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Golden syrup and chocolate spread are popular too.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_066",
+      "question": "How do traditional British Shrove Tuesday pancakes differ from American ones?",
+      "answers": [
+        {
+          "text": "They are thick and fluffy",
+          "correct": false
+        },
+        {
+          "text": "They are thin and crepe-like",
+          "correct": true
+        },
+        {
+          "text": "They are baked in the oven",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "They are made from a runny batter and tossed in a hot pan.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_067",
+      "question": "What name does Rio give the 'King' who receives the keys to the city at the start of Carnival?",
+      "answers": [
+        {
+          "text": "Rei Momo",
+          "correct": true
+        },
+        {
+          "text": "Rei Samba",
+          "correct": false
+        },
+        {
+          "text": "Rei Sol",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The jolly ruler is traditionally a large, cheerful man.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_068",
+      "question": "Which famous architect designed Rio's Sambadrome?",
+      "answers": [
+        {
+          "text": "Roberto Burle Marx",
+          "correct": false
+        },
+        {
+          "text": "Oscar Niemeyer",
+          "correct": true
+        },
+        {
+          "text": "Lúcio Costa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The same architect is known for the modernist buildings of Brasília.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_069",
+      "question": "What are the big competing groups in Rio's Carnival parades called?",
+      "answers": [
+        {
+          "text": "Dance academies",
+          "correct": false
+        },
+        {
+          "text": "Music conservatories",
+          "correct": false
+        },
+        {
+          "text": "Samba schools",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Most are neighbourhood community associations, not teaching institutions.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_070",
+      "question": "Which group, founded in Rio's Estácio neighbourhood in 1928, is often named as the first samba school?",
+      "answers": [
+        {
+          "text": "Mangueira",
+          "correct": false
+        },
+        {
+          "text": "Deixa Falar",
+          "correct": true
+        },
+        {
+          "text": "Portela",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Researchers have found the phrase 'school of samba' used even earlier.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_071",
+      "question": "What is the 'bateria' of a Rio samba school?",
+      "answers": [
+        {
+          "text": "Its percussion section",
+          "correct": true
+        },
+        {
+          "text": "Its group of singers",
+          "correct": false
+        },
+        {
+          "text": "Its team of float builders",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hundreds of drummers can play in time together.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_072",
+      "question": "What is the 'enredo' of a samba school's parade?",
+      "answers": [
+        {
+          "text": "Its opening dance",
+          "correct": false
+        },
+        {
+          "text": "Its theme or story",
+          "correct": true
+        },
+        {
+          "text": "Its judging panel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The samba song, costumes and floats all follow it.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_073",
+      "question": "What does the 'porta-bandeira' of a samba school do?",
+      "answers": [
+        {
+          "text": "Carries the school's flag and dances with a partner",
+          "correct": true
+        },
+        {
+          "text": "Leads the drum section",
+          "correct": false
+        },
+        {
+          "text": "Introduces the parade to the crowd",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Her dancing partner is known as the mestre-sala.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_074",
+      "question": "What is the 'abre-alas' of a samba school parade?",
+      "answers": [
+        {
+          "text": "The final dance",
+          "correct": false
+        },
+        {
+          "text": "The judges' stand",
+          "correct": false
+        },
+        {
+          "text": "The opening float",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The Portuguese name means roughly 'wings opener'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_075",
+      "question": "Which 1959 film set the Orpheus myth in Rio's Carnival?",
+      "answers": [
+        {
+          "text": "Rio Bravo",
+          "correct": false
+        },
+        {
+          "text": "Flying Down to Rio",
+          "correct": false
+        },
+        {
+          "text": "Black Orpheus",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It won the Palme d'Or at Cannes.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_076",
+      "question": "Which James Bond film, starring Roger Moore, features a chase through Rio's Carnival crowds?",
+      "answers": [
+        {
+          "text": "Moonraker",
+          "correct": true
+        },
+        {
+          "text": "Octopussy",
+          "correct": false
+        },
+        {
+          "text": "Live and Let Die",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Real Carnival footage was mixed with a staged carnival for the cameras.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_077",
+      "question": "Which Brazilian music and dance style, performed with small umbrellas, belongs to the Carnival of Recife?",
+      "answers": [
+        {
+          "text": "Forró",
+          "correct": false
+        },
+        {
+          "text": "Bossa nova",
+          "correct": false
+        },
+        {
+          "text": "Frevo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The music is fast and brassy, and the dancers use quick, acrobatic steps.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_078",
+      "question": "In which year did Louisiana make Mardi Gras a legal holiday?",
+      "type": "estimate",
+      "answer": 1875,
+      "min": 1800,
+      "max": 1950,
+      "unit": "year",
+      "difficulty": "hard",
+      "fun_fact": "Louisiana is usually described as the only US state with a legal holiday for the day.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_079",
+      "question": "What do Rio's informal street parties during Carnival go by?",
+      "answers": [
+        {
+          "text": "Feiras",
+          "correct": false
+        },
+        {
+          "text": "Quermesses",
+          "correct": false
+        },
+        {
+          "text": "Blocos",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Some blocos draw crowds into the streets without any stands or tickets.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_080",
+      "question": "Which Rio samba school is famous for its pink and green colours?",
+      "answers": [
+        {
+          "text": "Portela",
+          "correct": false
+        },
+        {
+          "text": "Beija-Flor",
+          "correct": false
+        },
+        {
+          "text": "Mangueira",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Portela is the one associated with blue and white.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_081",
+      "question": "Which instrument in a samba bateria produces a squeaky, almost laughing sound?",
+      "answers": [
+        {
+          "text": "The surdo",
+          "correct": false
+        },
+        {
+          "text": "The cuíca",
+          "correct": true
+        },
+        {
+          "text": "The pandeiro",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "A stick fixed inside the drum is rubbed with a damp cloth.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_082",
+      "question": "Which large drum sets the steady beat in a samba bateria?",
+      "answers": [
+        {
+          "text": "The surdo",
+          "correct": true
+        },
+        {
+          "text": "The tamborim",
+          "correct": false
+        },
+        {
+          "text": "The agogô",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Its deep thump is felt more than heard.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_083",
+      "question": "Which Brazilian city's Carnival is famous for 'trio elétrico' trucks carrying bands on top of giant speakers?",
+      "answers": [
+        {
+          "text": "Curitiba",
+          "correct": false
+        },
+        {
+          "text": "Salvador",
+          "correct": true
+        },
+        {
+          "text": "Brasília",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The idea began in the mid-twentieth century with two musicians on a modified car.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_084",
+      "question": "Which season is it in Rio when Carnival takes place?",
+      "answers": [
+        {
+          "text": "Spring",
+          "correct": false
+        },
+        {
+          "text": "Summer",
+          "correct": true
+        },
+        {
+          "text": "Winter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Brazil lies in the Southern Hemisphere, so February is hot and humid.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_085",
+      "question": "Which wing of a samba school, in wide white hooped skirts, honours the Bahian tradition?",
+      "answers": [
+        {
+          "text": "The ala das baianas",
+          "correct": true
+        },
+        {
+          "text": "The velha guarda",
+          "correct": false
+        },
+        {
+          "text": "The comissão de frente",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The dancers twirl slowly in huge skirts as they pass.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_086",
+      "question": "Which statue on Corcovado mountain looks over Rio during Carnival?",
+      "answers": [
+        {
+          "text": "Christ the Redeemer",
+          "correct": true
+        },
+        {
+          "text": "The Statue of Liberty",
+          "correct": false
+        },
+        {
+          "text": "The Little Mermaid",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It was completed in 1931.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_087",
+      "question": "Which hilltop Brazilian city is famed for its giant Carnival puppets?",
+      "answers": [
+        {
+          "text": "Brasília",
+          "correct": false
+        },
+        {
+          "text": "Olinda",
+          "correct": true
+        },
+        {
+          "text": "Manaus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Its colourful colonial centre sits on steep hills above the sea.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_088",
+      "question": "What are the 'carros alegóricos' in a Rio parade?",
+      "answers": [
+        {
+          "text": "Drummers' carts",
+          "correct": false
+        },
+        {
+          "text": "Tour buses",
+          "correct": false
+        },
+        {
+          "text": "Allegorical floats",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "They can tower above the dancers around them.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_089",
+      "question": "What does the name of Trinidad's pre-dawn street party J'ouvert mean?",
+      "answers": [
+        {
+          "text": "Night of fire",
+          "correct": false
+        },
+        {
+          "text": "Mask of mud",
+          "correct": false
+        },
+        {
+          "text": "Break of day",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Revellers cover themselves in mud, paint and oil.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_090",
+      "question": "Which instrument, made from oil drums, was invented in Trinidad and Tobago?",
+      "answers": [
+        {
+          "text": "The cuatro",
+          "correct": false
+        },
+        {
+          "text": "The marimba",
+          "correct": false
+        },
+        {
+          "text": "The steelpan",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Its beginnings date to the late 1930s and 1940s.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_091",
+      "question": "What is 'Panorama' in Trinidad's Carnival?",
+      "answers": [
+        {
+          "text": "A steelband competition",
+          "correct": true
+        },
+        {
+          "text": "A costume parade",
+          "correct": false
+        },
+        {
+          "text": "A poetry contest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It began as a competition in the early 1960s.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_092",
+      "question": "Which ritual, named from the French for 'burnt cane', is a forerunner of Trinidad's Carnival?",
+      "answers": [
+        {
+          "text": "Jouvay",
+          "correct": false
+        },
+        {
+          "text": "Jamboree",
+          "correct": false
+        },
+        {
+          "text": "Canboulay",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Colonial attempts to restrict it led to the Canboulay riots of 1881.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_093",
+      "question": "In which Port of Spain park are the Panorama steelband finals held?",
+      "answers": [
+        {
+          "text": "Woodford Square",
+          "correct": false
+        },
+        {
+          "text": "Fort George",
+          "correct": false
+        },
+        {
+          "text": "Queen's Park Savannah",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The finals fall on the Saturday night before the big parade days.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_094",
+      "question": "Which high-energy Trinidadian genre grew out of calypso in the 1970s?",
+      "answers": [
+        {
+          "text": "Soca",
+          "correct": true
+        },
+        {
+          "text": "Dancehall",
+          "correct": false
+        },
+        {
+          "text": "Merengue",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lord Shorty, often called its father, helped invent it.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_095",
+      "question": "Which towering Carnival figure walks on stilts?",
+      "answers": [
+        {
+          "text": "The Jab Jab",
+          "correct": false
+        },
+        {
+          "text": "The Moko Jumbie",
+          "correct": true
+        },
+        {
+          "text": "The Pierrot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The tradition is rooted in West African beliefs about protective spirits.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_096",
+      "question": "What does 'playing mas' mean in Trinidad?",
+      "answers": [
+        {
+          "text": "Taking part in a Carnival band",
+          "correct": true
+        },
+        {
+          "text": "Playing a steelpan",
+          "correct": false
+        },
+        {
+          "text": "Judging a costume contest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Mas' is short for masquerade.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_097",
+      "question": "On which two days is the main Carnival street parade in Trinidad held?",
+      "answers": [
+        {
+          "text": "Monday and Tuesday",
+          "correct": true
+        },
+        {
+          "text": "Saturday and Sunday",
+          "correct": false
+        },
+        {
+          "text": "Friday and Saturday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ash Wednesday follows immediately.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_098",
+      "question": "What is the 'Road March' in Trinidad's Carnival?",
+      "answers": [
+        {
+          "text": "The most-played song as bands cross the stages",
+          "correct": true
+        },
+        {
+          "text": "A prize for the best costume of the year",
+          "correct": false
+        },
+        {
+          "text": "The map of the main parade route",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lord Kitchener won the title eleven times between the 1960s and the 1970s.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_099",
+      "question": "Which Sunday-night show traditionally crowns the Calypso Monarch in Trinidad?",
+      "answers": [
+        {
+          "text": "Panorama",
+          "correct": false
+        },
+        {
+          "text": "Dimanche Gras",
+          "correct": true
+        },
+        {
+          "text": "Jamboree",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Its French name means 'Fat Sunday'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_100",
+      "question": "Which Trinidad Carnival character, in a wide-brimmed hat and cape, delivers boastful rhyming speeches?",
+      "answers": [
+        {
+          "text": "The Blue Devil",
+          "correct": false
+        },
+        {
+          "text": "The Moko Jumbie",
+          "correct": false
+        },
+        {
+          "text": "The Midnight Robber",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The speeches are a test of wit and showmanship.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_101",
+      "question": "On which weekend does Notting Hill Carnival take place in London?",
+      "answers": [
+        {
+          "text": "Easter weekend",
+          "correct": false
+        },
+        {
+          "text": "The weekend before Christmas",
+          "correct": false
+        },
+        {
+          "text": "The August bank holiday weekend",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It draws on traditions from Trinidad and other Caribbean islands.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_102",
+      "question": "Which Trinidad-born activist, called the 'mother' of Notting Hill Carnival, held an indoor Caribbean carnival in London in 1959?",
+      "answers": [
+        {
+          "text": "Claudia Jones",
+          "correct": true
+        },
+        {
+          "text": "Mary Seacole",
+          "correct": false
+        },
+        {
+          "text": "Olive Morris",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The event took place at St Pancras Town Hall and was televised by the BBC.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_103",
+      "question": "What turned a children's street party in Notting Hill into the area's first carnival procession?",
+      "answers": [
+        {
+          "text": "A visiting travelling circus troupe",
+          "correct": false
+        },
+        {
+          "text": "A steel band that went on a walkabout",
+          "correct": true
+        },
+        {
+          "text": "A passing military brass band",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The organiser, Rhaune Laslett, hoped the event would ease tensions in the neighbourhood.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_104",
+      "question": "In which year was the Carnival of Venice officially revived in its modern form?",
+      "type": "estimate",
+      "answer": 1979,
+      "min": 1900,
+      "max": 2020,
+      "unit": "year",
+      "difficulty": "hard",
+      "fun_fact": "Citizens' associations and the city council pushed the revival, partly to boost culture and tourism.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_105",
+      "question": "What do people call the giant stacks of speakers that DJs play from at Notting Hill Carnival?",
+      "answers": [
+        {
+          "text": "Sound systems",
+          "correct": true
+        },
+        {
+          "text": "Wall stages",
+          "correct": false
+        },
+        {
+          "text": "Boom towers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sound systems are rooted in Jamaican street culture.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_106",
+      "question": "Which day of Notting Hill Carnival weekend is traditionally Children's Day?",
+      "answers": [
+        {
+          "text": "Monday",
+          "correct": false
+        },
+        {
+          "text": "Sunday",
+          "correct": true
+        },
+        {
+          "text": "Saturday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The bigger adult parade follows on the bank holiday Monday.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_107",
+      "question": "Which Caribbean dish of spiced grilled meat is a big food favourite at Notting Hill?",
+      "answers": [
+        {
+          "text": "Jerk chicken",
+          "correct": true
+        },
+        {
+          "text": "Fish and chips",
+          "correct": false
+        },
+        {
+          "text": "Haggis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jerk cooking originated in Jamaica.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_108",
+      "question": "Which white Venetian mask with a prominent chin lets the wearer move about unrecognised?",
+      "answers": [
+        {
+          "text": "The bauta",
+          "correct": true
+        },
+        {
+          "text": "The colombina",
+          "correct": false
+        },
+        {
+          "text": "The moretta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was traditionally worn with a cloak and a tricorn hat.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_109",
+      "question": "Which Venetian mask, an oval black disc held in place by a button bitten by the wearer, silenced her?",
+      "answers": [
+        {
+          "text": "The moretta",
+          "correct": true
+        },
+        {
+          "text": "The volto",
+          "correct": false
+        },
+        {
+          "text": "The bauta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It was nicknamed the 'mute maid'.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_110",
+      "question": "Who wore the long-beaked 'plague doctor' mask?",
+      "answers": [
+        {
+          "text": "Priests at funerals",
+          "correct": false
+        },
+        {
+          "text": "Gondoliers on night shifts",
+          "correct": false
+        },
+        {
+          "text": "Doctors treating plague victims",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The beak was stuffed with herbs, since people believed disease spread through foul air.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_111",
+      "question": "What kicks off Venice Carnival when a performer glides down a cable from a bell tower?",
+      "answers": [
+        {
+          "text": "The Flight of the Angel",
+          "correct": true
+        },
+        {
+          "text": "The Flight of the Doves",
+          "correct": false
+        },
+        {
+          "text": "The Leap of the Lion",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The performer is chosen through a contest for young women called the Festa delle Marie.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_112",
+      "question": "Which costumed character from Italian masked comedy wears a patchwork of colourful diamonds?",
+      "answers": [
+        {
+          "text": "Pantalone",
+          "correct": false
+        },
+        {
+          "text": "Pulcinella",
+          "correct": false
+        },
+        {
+          "text": "Harlequin",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Harlequin is a cheeky servant, traditionally said to come from Bergamo.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_113",
+      "question": "Which material are traditional Venetian carnival masks usually made from?",
+      "answers": [
+        {
+          "text": "Wax",
+          "correct": false
+        },
+        {
+          "text": "Papier-mâché",
+          "correct": true
+        },
+        {
+          "text": "Marble",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many are painted and gilded by hand.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_114",
+      "question": "Which Italian form of masked, improvised theatre, born in the 1500s, supplied Carnival with many stock characters?",
+      "answers": [
+        {
+          "text": "Opera buffa",
+          "correct": false
+        },
+        {
+          "text": "Bel canto",
+          "correct": false
+        },
+        {
+          "text": "Commedia dell'arte",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pantalone, the greedy old merchant, is one of its characters.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_115",
+      "question": "Which Venetian carnival fritters are little balls of dough, often with raisins?",
+      "answers": [
+        {
+          "text": "Fritole",
+          "correct": true
+        },
+        {
+          "text": "Cannoli",
+          "correct": false
+        },
+        {
+          "text": "Panettone",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Crisp fried ribbons called galani are another carnival sweet.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_116",
+      "question": "At what moment is Cologne's carnival season traditionally declared open each year?",
+      "answers": [
+        {
+          "text": "At 12:00 on Epiphany",
+          "correct": false
+        },
+        {
+          "text": "At midnight on New Year's Eve",
+          "correct": false
+        },
+        {
+          "text": "At 11:11 on 11 November",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Alter Markt in the Old Town is the usual gathering spot.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_117",
+      "question": "On Weiberfastnacht in Germany's carnival regions, what do women traditionally snip off men?",
+      "answers": [
+        {
+          "text": "Their ties",
+          "correct": true
+        },
+        {
+          "text": "Their buttons",
+          "correct": false
+        },
+        {
+          "text": "Their scarves",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Women also symbolically take over town halls that day.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_118",
+      "question": "Which day of Cologne's carnival, two days before Ash Wednesday, hosts the biggest parade?",
+      "answers": [
+        {
+          "text": "Rosenmontag",
+          "correct": true
+        },
+        {
+          "text": "Ash Monday",
+          "correct": false
+        },
+        {
+          "text": "Violet Tuesday",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many floats lampoon politicians and public figures.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_119",
+      "question": "Which cheer do Cologne revellers shout?",
+      "answers": [
+        {
+          "text": "Hurra",
+          "correct": false
+        },
+        {
+          "text": "Helau",
+          "correct": false
+        },
+        {
+          "text": "Alaaf",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Düsseldorf and Mainz say 'Helau' instead.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_120",
+      "question": "Cologne's carnival trio consists of a Prince, a Farmer and which third figure?",
+      "answers": [
+        {
+          "text": "The Maiden",
+          "correct": true
+        },
+        {
+          "text": "The Mayor",
+          "correct": false
+        },
+        {
+          "text": "The Jester",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Maiden is traditionally played by a man.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_121",
+      "question": "What are the 'Kamelle' that Cologne parade floats toss to the crowd?",
+      "answers": [
+        {
+          "text": "Small flags",
+          "correct": false
+        },
+        {
+          "text": "Paper flowers",
+          "correct": false
+        },
+        {
+          "text": "Sweets",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Children go home from the parade with bags full of them.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_122",
+      "question": "What is carnival called in the Cologne dialect?",
+      "answers": [
+        {
+          "text": "Fasching",
+          "correct": false
+        },
+        {
+          "text": "Fastelovend",
+          "correct": true
+        },
+        {
+          "text": "Fasnacht",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "'Fasching' and 'Fasnacht' are used in other German-speaking regions.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_123",
+      "question": "What flies into the crowd during the famous 'battle' at the Nice Carnival?",
+      "answers": [
+        {
+          "text": "Flowers",
+          "correct": true
+        },
+        {
+          "text": "Tomatoes",
+          "correct": false
+        },
+        {
+          "text": "Snowballs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Battle of Flowers dates from the nineteenth century.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_124",
+      "question": "On which stretch of the French coast is the Nice Carnival held?",
+      "answers": [
+        {
+          "text": "The Channel coast",
+          "correct": false
+        },
+        {
+          "text": "The Atlantic coast",
+          "correct": false
+        },
+        {
+          "text": "The Côte d'Azur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nice is the main city of the French Riviera.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_125",
+      "question": "Roughly how long does the Nice Carnival run?",
+      "answers": [
+        {
+          "text": "About two months",
+          "correct": false
+        },
+        {
+          "text": "About two days",
+          "correct": false
+        },
+        {
+          "text": "About two weeks",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It spans three weekends.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_126",
+      "question": "Along which seafront promenade was the first of Nice's carnival 'battles' staged?",
+      "answers": [
+        {
+          "text": "The Promenade des Anglais",
+          "correct": true
+        },
+        {
+          "text": "The Croisette",
+          "correct": false
+        },
+        {
+          "text": "The Corniche d'Or",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The promenade is named after the English visitors who funded its first path.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_127",
+      "question": "What do the Gilles of Binche throw to the crowd during the parade?",
+      "answers": [
+        {
+          "text": "Oranges",
+          "correct": true
+        },
+        {
+          "text": "Lemons",
+          "correct": false
+        },
+        {
+          "text": "Walnuts",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Locals treat them as lucky gifts, and throwing one back is considered an insult.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_128",
+      "question": "In which country is the Carnival of Binche held?",
+      "answers": [
+        {
+          "text": "Luxembourg",
+          "correct": false
+        },
+        {
+          "text": "Netherlands",
+          "correct": false
+        },
+        {
+          "text": "Belgium",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The town lies in the province of Hainaut.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_129",
+      "question": "Which feathers top the tall hats of Binche's Gilles?",
+      "answers": [
+        {
+          "text": "Ostrich feathers",
+          "correct": true
+        },
+        {
+          "text": "Peacock feathers",
+          "correct": false
+        },
+        {
+          "text": "Swan feathers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Making one of the hats is a long and costly task.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_130",
+      "question": "How many days are there from Ash Wednesday to Easter Sunday?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 0,
+      "max": 100,
+      "unit": "days",
+      "difficulty": "medium",
+      "fun_fact": "That is forty days of fasting plus six Sundays, which are not counted as fasting days.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_131",
+      "question": "Which colours dominate the costumes of Binche's Gilles?",
+      "answers": [
+        {
+          "text": "Blue, white and silver",
+          "correct": false
+        },
+        {
+          "text": "Green, orange and brown",
+          "correct": false
+        },
+        {
+          "text": "Red, black and yellow",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "They are the colours of the Belgian flag.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_132",
+      "question": "Which snowman is the official mascot of the Québec Winter Carnival?",
+      "answers": [
+        {
+          "text": "Olaf the snowman",
+          "correct": false
+        },
+        {
+          "text": "Frosty the Snowman",
+          "correct": false
+        },
+        {
+          "text": "Bonhomme Carnaval",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "He wears a red cap and black buttons.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_133",
+      "question": "What is built anew every year as a centrepiece of the Québec Winter Carnival?",
+      "answers": [
+        {
+          "text": "A snow maze",
+          "correct": false
+        },
+        {
+          "text": "A wooden fort",
+          "correct": false
+        },
+        {
+          "text": "An ice palace",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It is the mascot's home during the carnival.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_134",
+      "question": "What is the woven sash worn by the Québec carnival's snowman called?",
+      "answers": [
+        {
+          "text": "An écharpe rouge",
+          "correct": false
+        },
+        {
+          "text": "A ceinture fléchée",
+          "correct": true
+        },
+        {
+          "text": "A ceinture noire",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "It reflects French-Canadian and Métis dress.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_135",
+      "question": "Which Polish treat, often filled with rose jam, is eaten on Fat Thursday?",
+      "answers": [
+        {
+          "text": "The placek",
+          "correct": false
+        },
+        {
+          "text": "The pierogi",
+          "correct": false
+        },
+        {
+          "text": "The pączek",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Many Polish-American communities also celebrate Paczki Day on the Tuesday before Lent.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_136",
+      "question": "What is a fastnacht, eaten by the Pennsylvania Dutch on the day before Ash Wednesday?",
+      "answers": [
+        {
+          "text": "A sausage roll",
+          "correct": false
+        },
+        {
+          "text": "A fried doughnut",
+          "correct": true
+        },
+        {
+          "text": "A pretzel twist",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The custom came to America with German-speaking settlers.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_137",
+      "question": "Which Portuguese treat is Hawaii's Mardi Gras favourite?",
+      "answers": [
+        {
+          "text": "The pastel de nata",
+          "correct": false
+        },
+        {
+          "text": "The malasada",
+          "correct": true
+        },
+        {
+          "text": "The bolo rei",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Portuguese plantation workers brought them to Hawaii in the nineteenth century.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_138",
+      "question": "In Sweden, which cardamom bun with cream and almond paste is the Shrove Tuesday treat?",
+      "answers": [
+        {
+          "text": "The lussekatt",
+          "correct": false
+        },
+        {
+          "text": "The semla",
+          "correct": true
+        },
+        {
+          "text": "The kanelbulle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Millions of them are sold around that day each year.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_139",
+      "question": "What is the French word for a thin pancake?",
+      "answers": [
+        {
+          "text": "Crêpe",
+          "correct": true
+        },
+        {
+          "text": "Gaufre",
+          "correct": false
+        },
+        {
+          "text": "Galette des Rois",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Brittany is especially famous for its crêpes.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_140",
+      "question": "What are the strings of colourful necklaces tossed from Mardi Gras floats called?",
+      "answers": [
+        {
+          "text": "Lanyards",
+          "correct": false
+        },
+        {
+          "text": "Beads",
+          "correct": true
+        },
+        {
+          "text": "Streamers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Most are plastic these days, and some krewes order their own designs.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_141",
+      "question": "Which music style, born in New Orleans, is closely tied to its Carnival brass bands?",
+      "answers": [
+        {
+          "text": "Jazz",
+          "correct": true
+        },
+        {
+          "text": "Polka",
+          "correct": false
+        },
+        {
+          "text": "Country",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Parade bands also mix in funk and rhythm and blues.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_142",
+      "question": "What shape is a classic New Orleans king cake?",
+      "answers": [
+        {
+          "text": "A square slab",
+          "correct": false
+        },
+        {
+          "text": "A braided ring",
+          "correct": true
+        },
+        {
+          "text": "A tall tower",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The ring recalls a crown.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_143",
+      "question": "Which Tuscan seaside city is known for giant satirical Carnival floats?",
+      "answers": [
+        {
+          "text": "Viareggio",
+          "correct": true
+        },
+        {
+          "text": "Siena",
+          "correct": false
+        },
+        {
+          "text": "Pisa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Its floats are sculpted from papier-mâché and often poke fun at politicians.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_144",
+      "question": "In Shakespeare's 'Romeo and Juliet', whose family hosts the feast where the lovers first meet?",
+      "answers": [
+        {
+          "text": "Prince Escalus's household",
+          "correct": false
+        },
+        {
+          "text": "The Montagues",
+          "correct": false
+        },
+        {
+          "text": "The Capulets",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Romeo and his friends gatecrash it wearing masks.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_145",
+      "question": "In which long-running musical does a lavish number called 'Masquerade' open the second act?",
+      "answers": [
+        {
+          "text": "Starlight Express",
+          "correct": false
+        },
+        {
+          "text": "Joseph and the Amazing Technicolor Dreamcoat",
+          "correct": false
+        },
+        {
+          "text": "The Phantom of the Opera",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The number is a showcase for elaborate masks and costumes.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_146",
+      "question": "Which Verdi opera is known in English as 'A Masked Ball'?",
+      "answers": [
+        {
+          "text": "La forza del destino",
+          "correct": false
+        },
+        {
+          "text": "Il trovatore",
+          "correct": false
+        },
+        {
+          "text": "Un ballo in maschera",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It premiered in Rome in 1859.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_147",
+      "question": "In which Shakespeare comedy do Beatrice and Benedick trade barbs at a masked ball in Messina?",
+      "answers": [
+        {
+          "text": "As You Like It",
+          "correct": false
+        },
+        {
+          "text": "Twelfth Night",
+          "correct": false
+        },
+        {
+          "text": "Much Ado About Nothing",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The masks let the guests speak freely, and Beatrice has sharp words for the man behind one.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_148",
+      "question": "Which 'Pope' is Quasimodo crowned in Victor Hugo's 'The Hunchback of Notre-Dame'?",
+      "answers": [
+        {
+          "text": "The Pope of Fools",
+          "correct": true
+        },
+        {
+          "text": "The Pope of Bells",
+          "correct": false
+        },
+        {
+          "text": "The Pope of Carnival",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The scene is set on Epiphany in the year 1482, during the Feast of Fools.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_149",
+      "question": "In which Italian town do teams on foot and cart riders pelt each other with fruit during Carnival?",
+      "answers": [
+        {
+          "text": "Ivrea",
+          "correct": true
+        },
+        {
+          "text": "Verona",
+          "correct": false
+        },
+        {
+          "text": "Viareggio",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The battle recalls a legendary revolt against a tyrant.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_150",
+      "question": "Which hymn-turned-parade standard is a favourite of New Orleans brass bands?",
+      "answers": [
+        {
+          "text": "Down by the Riverside",
+          "correct": false
+        },
+        {
+          "text": "Swing Low, Sweet Chariot",
+          "correct": false
+        },
+        {
+          "text": "When the Saints Go Marching In",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Brass bands often play it at a lively tempo.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_151",
+      "question": "Which coiled brass bass instrument, named after a composer, is a staple of New Orleans parade bands?",
+      "answers": [
+        {
+          "text": "The serpent",
+          "correct": false
+        },
+        {
+          "text": "The euphonium",
+          "correct": false
+        },
+        {
+          "text": "The sousaphone",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It wraps around the player's body so it can be carried on the march.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_152",
+      "question": "Which Flemish painter showed Carnival and Lent as rival camps in a crowded scene from 1559?",
+      "answers": [
+        {
+          "text": "Hieronymus Bosch",
+          "correct": false
+        },
+        {
+          "text": "Pieter Bruegel the Elder",
+          "correct": true
+        },
+        {
+          "text": "Jan van Eyck",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Carnival is shown with a pie on his head, while Lent is topped by a beehive.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_153",
+      "question": "Which composer wrote a piano suite called 'Carnaval' with movements named Pierrot and Arlequin?",
+      "answers": [
+        {
+          "text": "Franz Liszt",
+          "correct": false
+        },
+        {
+          "text": "Robert Schumann",
+          "correct": true
+        },
+        {
+          "text": "Frédéric Chopin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chopin and Paganini also get movements of their own.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_154",
+      "question": "In which Alexandre Dumas novel does Rome's Carnival set up a kidnapping by bandits?",
+      "answers": [
+        {
+          "text": "The Man in the Iron Mask",
+          "correct": false
+        },
+        {
+          "text": "The Count of Monte Cristo",
+          "correct": true
+        },
+        {
+          "text": "The Three Musketeers",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The chapters show masks, confetti and the candle-snuffing game of Carnival's last night.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_155",
+      "question": "Which Russian scholar developed the idea of the 'carnivalesque' in literature?",
+      "answers": [
+        {
+          "text": "Leo Tolstoy",
+          "correct": false
+        },
+        {
+          "text": "Mikhail Bakhtin",
+          "correct": true
+        },
+        {
+          "text": "Anton Chekhov",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "He saw carnival as a time when hierarchies are turned upside down.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_156",
+      "question": "Which Belgian artist from Ostend is famed for crowd scenes of grotesque masks?",
+      "answers": [
+        {
+          "text": "Peter Paul Rubens",
+          "correct": false
+        },
+        {
+          "text": "René Magritte",
+          "correct": false
+        },
+        {
+          "text": "James Ensor",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "His 'Christ's Entry into Brussels in 1889' shows a crowd in carnival-like disguises.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_157",
+      "question": "What does 'courir' mean in the name 'Courir de Mardi Gras'?",
+      "answers": [
+        {
+          "text": "To dance",
+          "correct": false
+        },
+        {
+          "text": "To sing",
+          "correct": false
+        },
+        {
+          "text": "To run",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The French name translates roughly as the Mardi Gras run.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_158",
+      "question": "On which day of the week does Weiberfastnacht fall?",
+      "answers": [
+        {
+          "text": "Thursday",
+          "correct": true
+        },
+        {
+          "text": "Saturday",
+          "correct": false
+        },
+        {
+          "text": "Monday",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It is also known as Fat Thursday.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_159",
+      "question": "Which UN cultural body recognised the Carnival of Binche as intangible heritage?",
+      "answers": [
+        {
+          "text": "UNICEF",
+          "correct": false
+        },
+        {
+          "text": "UNESCO",
+          "correct": true
+        },
+        {
+          "text": "The World Health Organization",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was first proclaimed a masterpiece in 2003, then moved to the Representative List in 2008.",
+      "category": "Mardi Gras & Carnival"
+    },
+    {
+      "id": "mardi_gras_en_160",
+      "question": "Which composer wrote the 'Roman Carnival' Overture?",
+      "answers": [
+        {
+          "text": "Giuseppe Verdi",
+          "correct": false
+        },
+        {
+          "text": "Gioachino Rossini",
+          "correct": false
+        },
+        {
+          "text": "Hector Berlioz",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It reuses themes from his opera 'Benvenuto Cellini'.",
+      "category": "Mardi Gras & Carnival"
+    }
+  ]
+}

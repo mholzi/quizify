@@ -1,0 +1,3333 @@
+{
+  "name": "Carnaval",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "mask",
+  "season": {
+    "start": "01-29",
+    "end": "03-10",
+    "label": "🎭 Carnaval",
+    "priority_easter": [
+      -52,
+      -46
+    ]
+  },
+  "questions": [
+    {
+      "id": "carnaval_fr_001",
+      "question": "Quel plat sucré se mange traditionnellement à Mardi gras en France ?",
+      "answers": [
+        {
+          "text": "Une bûche glacée",
+          "correct": false
+        },
+        {
+          "text": "Une galette des rois",
+          "correct": false
+        },
+        {
+          "text": "Des crêpes et des beignets",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces friandises permettaient d'écouler œufs et beurre avant le jeûne du Carême.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_002",
+      "question": "Dans le carnaval occitan de l'Aude, comment appelle-t-on les carnavaliers masqués qui suivent un groupe costumé sans en faire partie ?",
+      "answers": [
+        {
+          "text": "Les pierrots",
+          "correct": false
+        },
+        {
+          "text": "Les goudils",
+          "correct": true
+        },
+        {
+          "text": "Les fécos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les groupes costumés que l'on suit ainsi sont appelés les fécos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_003",
+      "question": "Quel spectacle voit une artiste descendre en câble du campanile de la place Saint-Marc ?",
+      "answers": [
+        {
+          "text": "Le Vol de l'Ange",
+          "correct": true
+        },
+        {
+          "text": "La Régate historique",
+          "correct": false
+        },
+        {
+          "text": "La Fête de la Sensa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il perpétue une ancienne tradition acrobatique du XVIe siècle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_004",
+      "question": "Comment appelle-t-on à La Nouvelle-Orléans les danseurs qui suivent une fanfare dans la rue ?",
+      "answers": [
+        {
+          "text": "La second line",
+          "correct": true
+        },
+        {
+          "text": "La grande ronde",
+          "correct": false
+        },
+        {
+          "text": "La ligne de front",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses participants agitent souvent des mouchoirs ou des ombrelles décorées.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_005",
+      "question": "Quel compositeur a écrit l'ouverture « Le Carnaval romain » en 1844 ?",
+      "answers": [
+        {
+          "text": "Hector Berlioz",
+          "correct": true
+        },
+        {
+          "text": "Jacques Offenbach",
+          "correct": false
+        },
+        {
+          "text": "Georges Bizet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle reprend des thèmes de son opéra « Benvenuto Cellini ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_006",
+      "question": "Comment appelle-t-on le chant composé sur le thème de chaque école de samba ?",
+      "answers": [
+        {
+          "text": "Le samba-enredo",
+          "correct": true
+        },
+        {
+          "text": "Le samba-canção",
+          "correct": false
+        },
+        {
+          "text": "Le samba-reggae",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chaque école choisit un thème, l'enredo, qu'elle raconte en chars, en costumes et en chanson.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_007",
+      "question": "Quelle ville du sud de l'Italie a vu naître Pulcinella, l'ancêtre de Polichinelle ?",
+      "answers": [
+        {
+          "text": "Naples",
+          "correct": true
+        },
+        {
+          "text": "Palerme",
+          "correct": false
+        },
+        {
+          "text": "Bari",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il porte une blouse blanche, un masque noir et un nez crochu.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_008",
+      "question": "De quoi les Blancs Moussis de Stavelot frappent-ils les passants pendant le cortège ?",
+      "answers": [
+        {
+          "text": "De vessies de porc gonflées",
+          "correct": true
+        },
+        {
+          "text": "De plumeaux",
+          "correct": false
+        },
+        {
+          "text": "De branches de buis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils dansent aussi un rondeau sur la place Saint-Remacle et lancent des confettis.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_009",
+      "question": "Quelle ville du Piémont organise un affrontement de fruits entre équipes pendant son carnaval ?",
+      "answers": [
+        {
+          "text": "Ivrea",
+          "correct": true
+        },
+        {
+          "text": "Alessandria",
+          "correct": false
+        },
+        {
+          "text": "Turin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La légende évoque une révolte du peuple contre un tyran médiéval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_010",
+      "question": "Que portent sur la tête les participants du Morgestraich de Bâle pour éclairer la ville plongée dans le noir ?",
+      "answers": [
+        {
+          "text": "Des lampes de mineur",
+          "correct": false
+        },
+        {
+          "text": "Des lanternes",
+          "correct": true
+        },
+        {
+          "text": "Des torches",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les grandes lanternes collectives sont ensuite exposées devant la cathédrale.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_011",
+      "question": "Quel personnage emblématique du carnaval de Malmedy est brûlé le Mardi gras ?",
+      "answers": [
+        {
+          "text": "La Haguète",
+          "correct": true
+        },
+        {
+          "text": "Le Long-Né",
+          "correct": false
+        },
+        {
+          "text": "Le Trouv'lê",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le carnaval compte une quinzaine de personnages masqués, dont le Long-Né au nez rouge.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_012",
+      "question": "Comment appelle-t-on en wallon le carnaval de Malmedy ?",
+      "answers": [
+        {
+          "text": "Le Laetare",
+          "correct": false
+        },
+        {
+          "text": "Le Cwarmê",
+          "correct": true
+        },
+        {
+          "text": "Le Rondeau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La fête reste étroitement liée à la langue wallonne.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_013",
+      "question": "Quel mot désigne la longue cape à capuchon des bals masqués d'autrefois ?",
+      "answers": [
+        {
+          "text": "Un domino",
+          "correct": true
+        },
+        {
+          "text": "Un poncho",
+          "correct": false
+        },
+        {
+          "text": "Un burnous",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot aurait d'abord désigné le capuchon noir des ecclésiastiques en hiver.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_014",
+      "question": "Dans quel quartier de Rio est née la Deixa Falar, souvent citée comme la première école de samba ?",
+      "answers": [
+        {
+          "text": "L'Estácio",
+          "correct": true
+        },
+        {
+          "text": "Ipanema",
+          "correct": false
+        },
+        {
+          "text": "Copacabana",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle n'a jamais participé à un concours de défilé et n'a existé que brièvement.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_015",
+      "question": "Comment appelle-t-on le faisceau de brindilles que porte chaque Gille de Binche ?",
+      "answers": [
+        {
+          "text": "Le goupillon",
+          "correct": false
+        },
+        {
+          "text": "Le fanion",
+          "correct": false
+        },
+        {
+          "text": "Le ramon",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On dit qu'il éloigne les mauvais esprits.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_016",
+      "question": "Quel propriétaire de journal a lancé le premier grand carnaval d'hiver de Québec ?",
+      "answers": [
+        {
+          "text": "Frank Carrel",
+          "correct": true
+        },
+        {
+          "text": "Wilfrid Laurier",
+          "correct": false
+        },
+        {
+          "text": "Honoré Mercier",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son palais de glace se dressait devant le Parlement.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_017",
+      "question": "Comment appelle-t-on les fanfares carnavalesques volontairement désaccordées de Suisse alémanique ?",
+      "answers": [
+        {
+          "text": "Les Guggenmusik",
+          "correct": true
+        },
+        {
+          "text": "Les Alphornbläser",
+          "correct": false
+        },
+        {
+          "text": "Les Jodlerchöre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leurs musiciens portent des masques grotesques et des costumes colorés.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_018",
+      "question": "Quel trio de couleurs domine le Mardi Gras de La Nouvelle-Orléans ?",
+      "answers": [
+        {
+          "text": "Rouge, blanc et bleu",
+          "correct": false
+        },
+        {
+          "text": "Orange, noir et argent",
+          "correct": false
+        },
+        {
+          "text": "Violet, vert et or",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le défilé de Rex a imposé ces couleurs dès 1872.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_019",
+      "question": "À quel siècle remonte la plus ancienne trace connue du carnaval de Malmedy ?",
+      "answers": [
+        {
+          "text": "Au XVe siècle",
+          "correct": true
+        },
+        {
+          "text": "Au XIIe siècle",
+          "correct": false
+        },
+        {
+          "text": "Au XIXe siècle",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le lundi, des sketches satiriques appelés « rôles » sont joués en plein air.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_020",
+      "question": "Quel compositeur allemand a écrit « Carnaval », suite pour piano de portraits masqués, en 1835 ?",
+      "answers": [
+        {
+          "text": "Robert Schumann",
+          "correct": true
+        },
+        {
+          "text": "Felix Mendelssohn",
+          "correct": false
+        },
+        {
+          "text": "Johannes Brahms",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y croise aussi Chopin et Paganini.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_021",
+      "question": "Quel beignet frit de pâte à choux est un classique de Mardi gras ?",
+      "answers": [
+        {
+          "text": "Les éclairs",
+          "correct": false
+        },
+        {
+          "text": "Les pets de nonne",
+          "correct": true
+        },
+        {
+          "text": "Les chouquettes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils gonflent à la friture et se roulent ensuite dans le sucre.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_022",
+      "question": "Quelle pâtisserie en couronne, aux couleurs du Mardi Gras, cache une petite figurine ?",
+      "answers": [
+        {
+          "text": "Le cheesecake",
+          "correct": false
+        },
+        {
+          "text": "Le king cake",
+          "correct": true
+        },
+        {
+          "text": "Le pecan pie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Celui qui trouve la figurine doit, par tradition, apporter le gâteau suivant.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_023",
+      "question": "Quelles sont les couleurs de l'école de samba Mangueira ?",
+      "answers": [
+        {
+          "text": "Rouge et noir",
+          "correct": false
+        },
+        {
+          "text": "Vert et rose",
+          "correct": true
+        },
+        {
+          "text": "Bleu et blanc",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle est installée sur une colline de la zone nord de Rio.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_024",
+      "question": "Quel événement a mis fin au carnaval de Venise à la fin du XVIIIe siècle ?",
+      "answers": [
+        {
+          "text": "Un incendie de la place Saint-Marc",
+          "correct": false
+        },
+        {
+          "text": "La chute de la République de Venise",
+          "correct": true
+        },
+        {
+          "text": "Une épidémie de peste",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les nouveaux maîtres craignaient, selon certains récits, que les masques servent à conspirer.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_025",
+      "question": "Comment appelle-t-on la tradition rurale cajun où des cavaliers masqués vont de ferme en ferme quêter une volaille pour le gumbo ?",
+      "answers": [
+        {
+          "text": "La Chasse-galerie",
+          "correct": false
+        },
+        {
+          "text": "Le Courir du Mardi Gras",
+          "correct": true
+        },
+        {
+          "text": "La Guignolée",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les coureurs portent des costumes bariolés et des chapeaux pointus, les capuchons.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_026",
+      "question": "Combien de jours séparent le mercredi des Cendres du dimanche de Pâques ?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 0,
+      "max": 100,
+      "unit": "jours",
+      "difficulty": "medium",
+      "fun_fact": "Le Carême compte quarante jours de jeûne, auxquels s'ajoutent les six dimanches, qui ne sont pas des jours de jeûne.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_027",
+      "question": "Comment s'appelle le mannequin de paille brûlé à Cologne pour clore le carnaval, bouc émissaire de la fête ?",
+      "answers": [
+        {
+          "text": "Le Nubbel",
+          "correct": true
+        },
+        {
+          "text": "Le Hännes",
+          "correct": false
+        },
+        {
+          "text": "Le Zöllner",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sa combustion, le mardi, marque la fin de la session.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_028",
+      "question": "Quelle mascotte préside le Carnaval de Québec ?",
+      "answers": [
+        {
+          "text": "Bonhomme Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Monsieur Glaçon",
+          "correct": false
+        },
+        {
+          "text": "Capitaine Hiver",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il rend visite aux patinoires de la région dès le mois de janvier.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_029",
+      "question": "Quel compositeur italien a écrit l'opéra « Un bal masqué » en 1859 ?",
+      "answers": [
+        {
+          "text": "Giuseppe Verdi",
+          "correct": true
+        },
+        {
+          "text": "Gioachino Rossini",
+          "correct": false
+        },
+        {
+          "text": "Giacomo Puccini",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La censure a obligé à déplacer l'intrigue de Stockholm à Boston.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_030",
+      "question": "Comment appelle-t-on les sociétés de tambours et de fifres qui défilent à Bâle ?",
+      "answers": [
+        {
+          "text": "Les cliques",
+          "correct": true
+        },
+        {
+          "text": "Les guildes",
+          "correct": false
+        },
+        {
+          "text": "Les compagnies",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque clique choisit un thème satirique, avec costumes et masques assortis.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_031",
+      "question": "Quel dimanche porte le nom de Laetare, jour de fête à Stavelot ?",
+      "answers": [
+        {
+          "text": "Le dimanche de Pâques",
+          "correct": false
+        },
+        {
+          "text": "Le quatrième dimanche de Carême",
+          "correct": true
+        },
+        {
+          "text": "Le dimanche des Rameaux",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "« Laetare » signifie « réjouis-toi » en latin.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_032",
+      "question": "Quel petit tambour de la samba, à la sonorité sèche, se joue avec une baguette flexible ?",
+      "answers": [
+        {
+          "text": "Le tamborim",
+          "correct": true
+        },
+        {
+          "text": "Le caixa",
+          "correct": false
+        },
+        {
+          "text": "Le repinique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On le tient d'une main et on le fait tourner pour varier le son.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_033",
+      "question": "Quel grand tambour grave marque le tempo de la batucada ?",
+      "answers": [
+        {
+          "text": "Le tamborim",
+          "correct": false
+        },
+        {
+          "text": "Le pandeiro",
+          "correct": false
+        },
+        {
+          "text": "Le surdo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom signifie « sourd » en portugais.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_034",
+      "question": "Comment appelle-t-on les longs rubans de papier enroulés que l'on lance pendant le carnaval ?",
+      "answers": [
+        {
+          "text": "Les serpentins",
+          "correct": true
+        },
+        {
+          "text": "Les cotillons",
+          "correct": false
+        },
+        {
+          "text": "Les guirlandes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils se déroulent en vol et finissent souvent accrochés aux chars et aux costumes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_035",
+      "question": "Quelle ville brésilienne, dominée par le Pain de Sucre, est célèbre pour son carnaval ?",
+      "answers": [
+        {
+          "text": "São Paulo",
+          "correct": false
+        },
+        {
+          "text": "Brasilia",
+          "correct": false
+        },
+        {
+          "text": "Rio de Janeiro",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les écoles de samba y défilent pendant plusieurs nuits d'affilée.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_036",
+      "question": "Quelle soupe mange-t-on à Bâle à l'aube du Morgestraich, avec la tarte à l'oignon ?",
+      "answers": [
+        {
+          "text": "La soupe au fromage",
+          "correct": false
+        },
+        {
+          "text": "La soupe de poisson",
+          "correct": false
+        },
+        {
+          "text": "La soupe à la farine",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Une tarte au fromage, la Käsewähe, l'accompagne souvent.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_037",
+      "question": "À quelle heure du matin commence le Morgestraich de Bâle ?",
+      "answers": [
+        {
+          "text": "À 4 heures",
+          "correct": true
+        },
+        {
+          "text": "À 6 heures",
+          "correct": false
+        },
+        {
+          "text": "À 2 heures",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il s'ouvre le lundi qui suit le début du Carême.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_038",
+      "question": "Quel compositeur français a écrit « Le Carnaval des animaux » ?",
+      "answers": [
+        {
+          "text": "Maurice Ravel",
+          "correct": false
+        },
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De son vivant, il n'a laissé publier qu'un seul morceau de la suite : « Le Cygne ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_039",
+      "question": "Quelle statue géante domine Rio de Janeiro depuis le Corcovado ?",
+      "answers": [
+        {
+          "text": "Notre-Dame de Fátima",
+          "correct": false
+        },
+        {
+          "text": "Le Christ rédempteur",
+          "correct": true
+        },
+        {
+          "text": "La statue de la Liberté",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a été inaugurée en 1931.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_040",
+      "question": "Quelle danse bolivienne de diables masqués est au cœur du carnaval d'Oruro ?",
+      "answers": [
+        {
+          "text": "La cueca",
+          "correct": false
+        },
+        {
+          "text": "La zamba",
+          "correct": false
+        },
+        {
+          "text": "La diablada",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce carnaval est lui aussi inscrit au patrimoine culturel de l'humanité.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_041",
+      "question": "Quel animal paré de rubans défilait autrefois dans les rues de Paris le Mardi gras ?",
+      "answers": [
+        {
+          "text": "Un cheval",
+          "correct": false
+        },
+        {
+          "text": "Un âne",
+          "correct": false
+        },
+        {
+          "text": "Un bœuf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il était promené en grande pompe, entouré de figurants costumés.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_042",
+      "question": "À quel aliment rattache-t-on généralement l'origine du mot « carnaval » ?",
+      "answers": [
+        {
+          "text": "Le miel",
+          "correct": false
+        },
+        {
+          "text": "Le pain",
+          "correct": false
+        },
+        {
+          "text": "La viande",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il vient de l'italien « carnevale », rapproché de « carne », que l'on cessait de manger pendant le Carême.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_043",
+      "question": "Quel instrument de percussion brésilien, une double cloche en métal, se frappe avec une baguette ?",
+      "answers": [
+        {
+          "text": "L'agogô",
+          "correct": true
+        },
+        {
+          "text": "Le ganzá",
+          "correct": false
+        },
+        {
+          "text": "Le reco-reco",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il vient des traditions afro-brésiliennes et se joue aussi dans le candomblé.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_044",
+      "question": "Quelle fête russe, d'une semaine, célèbre l'arrivée du printemps avec des blinis avant le Carême orthodoxe ?",
+      "answers": [
+        {
+          "text": "La Maslenitsa",
+          "correct": true
+        },
+        {
+          "text": "La Pâque orthodoxe",
+          "correct": false
+        },
+        {
+          "text": "La Kupala",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On y brûle une poupée de paille qui représente l'hiver.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_045",
+      "question": "Quel instrument fabriqué à partir de fûts de pétrole est né à Trinité-et-Tobago ?",
+      "answers": [
+        {
+          "text": "Le balafon",
+          "correct": false
+        },
+        {
+          "text": "Le steelpan",
+          "correct": true
+        },
+        {
+          "text": "Le marimba",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il s'est développé à Port of Spain dans les années 1930 et 1940, au rythme des carnavals.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_046",
+      "question": "Quel film d'animation Disney de 2009 se déroule à La Nouvelle-Orléans, au temps du jazz et du Mardi Gras ?",
+      "answers": [
+        {
+          "text": "Mulan",
+          "correct": false
+        },
+        {
+          "text": "Raiponce",
+          "correct": false
+        },
+        {
+          "text": "La Princesse et la Grenouille",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'héroïne y rêve d'ouvrir son propre restaurant.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_047",
+      "question": "Quelle épreuve sportive du Carnaval de Québec se dispute sur le Saint-Laurent ?",
+      "answers": [
+        {
+          "text": "Le rallye de traîneaux",
+          "correct": false
+        },
+        {
+          "text": "La course de canots à glace",
+          "correct": true
+        },
+        {
+          "text": "Le marathon de patinage",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On peut la suivre depuis les quais du port de Québec.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_048",
+      "question": "Quel nom britannique du Mardi gras vient d'un vieux verbe signifiant « confesser » ?",
+      "answers": [
+        {
+          "text": "Pancake Sunday",
+          "correct": false
+        },
+        {
+          "text": "Fat Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Shrove Tuesday",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "À Olney, une course de pancakes est connue dans le monde entier.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_049",
+      "question": "Quelle variante guyanaise de la mazurka rythme les bals de carnaval ?",
+      "answers": [
+        {
+          "text": "Le quadrille",
+          "correct": false
+        },
+        {
+          "text": "La biguine",
+          "correct": false
+        },
+        {
+          "text": "Le piké djouk",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On le danse surtout dans les bals paré-masqués.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_050",
+      "question": "Quel penseur russe a popularisé la notion de « carnavalesque » en littérature ?",
+      "answers": [
+        {
+          "text": "Mikhaïl Bakhtine",
+          "correct": true
+        },
+        {
+          "text": "Roman Jakobson",
+          "correct": false
+        },
+        {
+          "text": "Vladimir Propp",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il l'analyse à partir de l'œuvre de Rabelais et du rire populaire.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_051",
+      "question": "Quand débute la session de carnaval à Cologne ?",
+      "answers": [
+        {
+          "text": "Le 11 novembre à 11 h 11",
+          "correct": true
+        },
+        {
+          "text": "Le 6 janvier à midi",
+          "correct": false
+        },
+        {
+          "text": "Le 1er janvier à minuit",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le même jour, le trio qui règne sur la saison est présenté au public.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_052",
+      "question": "Combien d'heures dure le carnaval de Bâle, du coup d'envoi du lundi matin à la fin de la fête ?",
+      "type": "estimate",
+      "answer": 72,
+      "min": 0,
+      "max": 200,
+      "unit": "heures",
+      "difficulty": "hard",
+      "fun_fact": "Il s'achève par l'Ändstraich, au petit matin du jeudi.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_053",
+      "question": "Quelle fleur jaune, qui fleurit en plein hiver sur la Côte d'Azur, fait partie des fleurs lancées lors des batailles de fleurs ?",
+      "answers": [
+        {
+          "text": "Le tournesol",
+          "correct": false
+        },
+        {
+          "text": "Le coquelicot",
+          "correct": false
+        },
+        {
+          "text": "Le mimosa",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On y lance aussi des lys, des marguerites, des œillets et des roses.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_054",
+      "question": "Quel architecte brésilien a conçu le sambodrome de Rio, inauguré en 1984 ?",
+      "answers": [
+        {
+          "text": "Lúcio Costa",
+          "correct": false
+        },
+        {
+          "text": "Oscar Niemeyer",
+          "correct": true
+        },
+        {
+          "text": "Paulo Mendes da Rocha",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le chantier n'a duré qu'environ 110 jours.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_055",
+      "question": "Comment appelle-t-on à Cologne les bonbons lancés au public pendant le grand défilé ?",
+      "answers": [
+        {
+          "text": "Les Kamelle",
+          "correct": true
+        },
+        {
+          "text": "Les Bützje",
+          "correct": false
+        },
+        {
+          "text": "Les Strüßjer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le défilé distribue aussi quelque 300 000 petits bouquets, les Strüßjer.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_056",
+      "question": "Quel grand fleuve traverse La Nouvelle-Orléans ?",
+      "answers": [
+        {
+          "text": "Le Mississippi",
+          "correct": true
+        },
+        {
+          "text": "Le Missouri",
+          "correct": false
+        },
+        {
+          "text": "L'Ohio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La ville est bâtie dans une boucle du fleuve, d'où son surnom de Crescent City.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_057",
+      "question": "Comment appelle-t-on les défilés de chars du carnaval niçois ?",
+      "answers": [
+        {
+          "text": "Des rigodons",
+          "correct": false
+        },
+        {
+          "text": "Des farandoles",
+          "correct": false
+        },
+        {
+          "text": "Des corsos",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les corsos illuminés se tiennent le soir, les batailles de fleurs l'après-midi.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_058",
+      "question": "Comment s'appelle la ceinture tissée traditionnelle que porte à la taille la mascotte du Carnaval de Québec ?",
+      "answers": [
+        {
+          "text": "La ceinture de Saint-Jean",
+          "correct": false
+        },
+        {
+          "text": "La ceinture fléchée",
+          "correct": true
+        },
+        {
+          "text": "La ceinture à pompons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon l'organisation, elle compte parmi les plus anciennes traditions du Carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_059",
+      "question": "Quel plat de haricots noirs et de viande, servi avec du riz et du chou vert, accompagne souvent les fêtes de samba ?",
+      "answers": [
+        {
+          "text": "Le gumbo",
+          "correct": false
+        },
+        {
+          "text": "Le mole",
+          "correct": false
+        },
+        {
+          "text": "La feijoada",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la mange traditionnellement le samedi, à la table de la famille ou entre amis.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_060",
+      "question": "Quel mot désigne les groupes de carnavaliers de Dunkerque, qui défilent au son des fifres et des tambours ?",
+      "answers": [
+        {
+          "text": "Les troupes",
+          "correct": false
+        },
+        {
+          "text": "Les cavalcades",
+          "correct": false
+        },
+        {
+          "text": "Les bandes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le cortège n'a pas de chars : ce sont les carnavaliers eux-mêmes qui font le spectacle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_061",
+      "question": "Quels marins faisaient la fête à Dunkerque avant de partir pour de longues campagnes, à l'origine du carnaval ?",
+      "answers": [
+        {
+          "text": "Les mariniers de canal",
+          "correct": false
+        },
+        {
+          "text": "Les pêcheurs d'Islande",
+          "correct": true
+        },
+        {
+          "text": "Les pêcheurs de sardines",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur fête, la « Visschersbende », a fini par se mêler aux coutumes carnavalesques.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_062",
+      "question": "De quelles couleurs s'habille-t-on le dernier jour du carnaval antillais, en signe de deuil ?",
+      "answers": [
+        {
+          "text": "Jaune et vert",
+          "correct": false
+        },
+        {
+          "text": "Noir et blanc",
+          "correct": true
+        },
+        {
+          "text": "Bleu et or",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette journée de grand « vidé » clôt le carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_063",
+      "question": "Que symbolise le violet parmi les couleurs du Mardi Gras ?",
+      "answers": [
+        {
+          "text": "Le pouvoir",
+          "correct": false
+        },
+        {
+          "text": "La foi",
+          "correct": false
+        },
+        {
+          "text": "La justice",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le vert signifie la foi et l'or le pouvoir : ces sens ont été fixés plus tard.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_064",
+      "question": "Dans quelle province belge se trouve Binche ?",
+      "answers": [
+        {
+          "text": "Le Hainaut",
+          "correct": true
+        },
+        {
+          "text": "Le Brabant wallon",
+          "correct": false
+        },
+        {
+          "text": "Le Luxembourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La ville est aussi réputée pour sa dentelle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_065",
+      "question": "Que coupent traditionnellement les femmes aux hommes lors du Weiberfastnacht, le jeudi du carnaval rhénan ?",
+      "answers": [
+        {
+          "text": "Leur ceinture",
+          "correct": false
+        },
+        {
+          "text": "Leurs lacets",
+          "correct": false
+        },
+        {
+          "text": "Leur cravate",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce jeudi marque aussi, symboliquement, la prise de pouvoir des femmes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_066",
+      "question": "Quelle ville andalouse est célèbre pour ses chirigotas, groupes qui chantent des couplets satiriques au carnaval ?",
+      "answers": [
+        {
+          "text": "Cadix",
+          "correct": true
+        },
+        {
+          "text": "Séville",
+          "correct": false
+        },
+        {
+          "text": "Grenade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les groupes se disputent un concours au Gran Teatro Falla.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_067",
+      "question": "Quelle ville de l'Aude organise un carnaval qui s'étend sur plusieurs week-ends, de janvier à mars ?",
+      "answers": [
+        {
+          "text": "Limoux",
+          "correct": true
+        },
+        {
+          "text": "Castelnaudary",
+          "correct": false
+        },
+        {
+          "text": "Narbonne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ses groupes sortent parfois à la lueur de torches, les « entorches ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_068",
+      "question": "Pourquoi le Mardi gras s'appelle-t-il ainsi ?",
+      "answers": [
+        {
+          "text": "On y distribuait de la graisse aux pauvres",
+          "correct": false
+        },
+        {
+          "text": "Les masques s'y fabriquaient avec du saindoux",
+          "correct": false
+        },
+        {
+          "text": "Les repas riches y sont permis avant le Carême",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Gras » s'oppose aux jours « maigres » du Carême, où l'on renonçait à la viande.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_069",
+      "question": "Comment appelle-t-on au Québec le bonnet de laine que porte la mascotte du Carnaval ?",
+      "answers": [
+        {
+          "text": "Un béret",
+          "correct": false
+        },
+        {
+          "text": "Une tuque",
+          "correct": true
+        },
+        {
+          "text": "Une casquette",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot désigne un bonnet tricoté, typique du Canada français.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_070",
+      "question": "Qui a composé « Aquarela do Brasil », grand classique de la samba, en 1939 ?",
+      "answers": [
+        {
+          "text": "Ary Barroso",
+          "correct": true
+        },
+        {
+          "text": "Vinicius de Moraes",
+          "correct": false
+        },
+        {
+          "text": "Tom Jobim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le film Disney « Saludos Amigos » l'a fait découvrir au public américain en 1942.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_071",
+      "question": "Que trace le prêtre sur le front des fidèles au début du Carême ?",
+      "answers": [
+        {
+          "text": "Un cercle d'eau bénite",
+          "correct": false
+        },
+        {
+          "text": "Un trait d'huile",
+          "correct": false
+        },
+        {
+          "text": "Une croix de cendres",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les cendres proviennent traditionnellement de rameaux bénis l'année précédente.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_072",
+      "question": "Quelle brioche à la cardamome, garnie de crème fouettée et de pâte d'amande, mange-t-on en Suède à Mardi gras ?",
+      "answers": [
+        {
+          "text": "La kanelbulle",
+          "correct": false
+        },
+        {
+          "text": "La semla",
+          "correct": true
+        },
+        {
+          "text": "La princesstårta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Certains la mangent dans un bol de lait chaud.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_073",
+      "question": "Quel animal le nom de l'école de samba Beija-Flor désigne-t-il ?",
+      "answers": [
+        {
+          "text": "Un toucan",
+          "correct": false
+        },
+        {
+          "text": "Un perroquet",
+          "correct": false
+        },
+        {
+          "text": "Un colibri",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'école vient de Nilópolis, dans la banlieue de Rio.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_074",
+      "question": "Quel personnage porte un long masque à bec, associé aux médecins d'autrefois ?",
+      "answers": [
+        {
+          "text": "Le bouffon du roi",
+          "correct": false
+        },
+        {
+          "text": "Le médecin de la peste",
+          "correct": true
+        },
+        {
+          "text": "Le marchand de sable",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son costume est attribué à un médecin français du XVIIe siècle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_075",
+      "question": "Quelle ville colombienne de la côte caraïbe est célèbre pour son carnaval, reconnu par l'UNESCO ?",
+      "answers": [
+        {
+          "text": "Carthagène",
+          "correct": false
+        },
+        {
+          "text": "Medellín",
+          "correct": false
+        },
+        {
+          "text": "Barranquilla",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa « Bataille des fleurs » ouvre le cortège le samedi.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_076",
+      "question": "Quel genre musical satirique trinidadien se chante pendant le carnaval ?",
+      "answers": [
+        {
+          "text": "Le reggae",
+          "correct": false
+        },
+        {
+          "text": "Le calypso",
+          "correct": true
+        },
+        {
+          "text": "Le zouk",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Un concours couronne chaque année le « Calypso Monarch ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_077",
+      "question": "Quel objet officiel, redessiné chaque année, sert de billet d'entrée à la plupart des activités du Carnaval de Québec ?",
+      "answers": [
+        {
+          "text": "Le bracelet",
+          "correct": false
+        },
+        {
+          "text": "L'effigie",
+          "correct": true
+        },
+        {
+          "text": "La médaille",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce pendentif à l'image de la mascotte se porte accroché au manteau.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_078",
+      "question": "En quelle année le carnaval de Venise a-t-il été officiellement relancé ?",
+      "type": "estimate",
+      "answer": 1979,
+      "min": 1800,
+      "max": 2020,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Des associations de la ville ont porté ce renouveau, avec l'appui des autorités municipales.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_079",
+      "question": "Comment sont déguisés les Blancs Moussis, personnages du Laetare de Stavelot ?",
+      "answers": [
+        {
+          "text": "En pierrots noirs coiffés d'un grelot",
+          "correct": false
+        },
+        {
+          "text": "En diables rouges armés d'une fourche",
+          "correct": false
+        },
+        {
+          "text": "En moines blancs au long nez rouge",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce costume se moquerait d'une interdiction faite aux moines de participer à la fête.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_080",
+      "question": "Que sont les « Reuzes » qui accompagnent le carnaval de Dunkerque ?",
+      "answers": [
+        {
+          "text": "Des géants de cortège",
+          "correct": true
+        },
+        {
+          "text": "Des chants de marins",
+          "correct": false
+        },
+        {
+          "text": "Des bateaux décorés",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Reuze Papa et Reuze Maman sont aussi les géants de la ville de Cassel.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_081",
+      "question": "Quelle embarcation traditionnelle, longue et noire, glisse sur les canaux de Venise ?",
+      "answers": [
+        {
+          "text": "Le drakkar",
+          "correct": false
+        },
+        {
+          "text": "La felouque",
+          "correct": false
+        },
+        {
+          "text": "La gondole",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est menée par un seul rameur, le gondolier, debout à l'arrière.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_082",
+      "question": "Quel type de cortège caractérise le lundi gras aux Antilles ?",
+      "answers": [
+        {
+          "text": "Les bals d'enfants",
+          "correct": false
+        },
+        {
+          "text": "Les courses de canots",
+          "correct": false
+        },
+        {
+          "text": "Les mariages burlesques",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les couples défilent volontairement mal assortis, souvent travestis, pour amuser la foule.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_083",
+      "question": "Que lançait-on à l'origine en Italie sous le nom de « confetti » pendant le carnaval ?",
+      "answers": [
+        {
+          "text": "Des pétales de rose",
+          "correct": false
+        },
+        {
+          "text": "Des dragées",
+          "correct": true
+        },
+        {
+          "text": "Des pièces de monnaie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le papier n'a pris leur place que bien plus tard.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_084",
+      "question": "Quel personnage, jugé puis brûlé en public, clôt de nombreux carnavals ?",
+      "answers": [
+        {
+          "text": "Un cheval en carton",
+          "correct": false
+        },
+        {
+          "text": "Un grand mannequin, le roi Carnaval",
+          "correct": true
+        },
+        {
+          "text": "Un clown de cirque",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On lui reproche tous les excès de l'année avant de le brûler, pour repartir à neuf.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_085",
+      "question": "Comment nomme-t-on les trois derniers jours de fête du carnaval de Dunkerque ?",
+      "answers": [
+        {
+          "text": "Les Trois Joyeuses",
+          "correct": true
+        },
+        {
+          "text": "Les Trois Glorieuses",
+          "correct": false
+        },
+        {
+          "text": "Les Trois Folles",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elles couronnent une saison de sorties qui commence dès janvier.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_086",
+      "question": "Quel peintre de Provence a signé un tableau intitulé « Mardi gras », vers 1888 ?",
+      "answers": [
+        {
+          "text": "Paul Gauguin",
+          "correct": false
+        },
+        {
+          "text": "Paul Cézanne",
+          "correct": true
+        },
+        {
+          "text": "Vincent van Gogh",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son fils a posé pour le tableau.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_087",
+      "question": "Comment appelle-t-on à La Nouvelle-Orléans une association qui organise un défilé du Mardi Gras ?",
+      "answers": [
+        {
+          "text": "Une krewe",
+          "correct": true
+        },
+        {
+          "text": "Une troupe",
+          "correct": false
+        },
+        {
+          "text": "Un clan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les krewes sont financées en grande partie par les cotisations de leurs membres.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_088",
+      "question": "Que devient le roi du carnaval de Nice à la fin du dernier défilé nocturne ?",
+      "answers": [
+        {
+          "text": "Il est lancé à la mer",
+          "correct": false
+        },
+        {
+          "text": "Il est brûlé devant la foule",
+          "correct": true
+        },
+        {
+          "text": "Il est exposé dans un musée",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un feu d'artifice tiré au-dessus de la baie suit la cérémonie.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_089",
+      "question": "Sur quelle mer se trouve le port de Dunkerque ?",
+      "answers": [
+        {
+          "text": "La Méditerranée",
+          "correct": false
+        },
+        {
+          "text": "L'océan Atlantique",
+          "correct": false
+        },
+        {
+          "text": "La mer du Nord",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est l'un des principaux ports de France.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_090",
+      "question": "Comment s'appelle la fête de rue qui ouvre à l'aube le carnaval de Trinité-et-Tobago, avec peinture et boue ?",
+      "answers": [
+        {
+          "text": "J'ouvert",
+          "correct": true
+        },
+        {
+          "text": "Le Panorama",
+          "correct": false
+        },
+        {
+          "text": "La Dimanche Gras",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le nom vient du français « jour ouvert ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_091",
+      "question": "Comment s'appelle le tambour du gwoka, musique emblématique de la Guadeloupe ?",
+      "answers": [
+        {
+          "text": "Le djembé",
+          "correct": false
+        },
+        {
+          "text": "Le bélé",
+          "correct": false
+        },
+        {
+          "text": "Le ka",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les « groupes à peau » défilent au carnaval en jouant du ka.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_092",
+      "question": "Dans quel roman d'Alexandre Dumas une scène célèbre se déroule-t-elle pendant le carnaval de Rome ?",
+      "answers": [
+        {
+          "text": "Les Trois Mousquetaires",
+          "correct": false
+        },
+        {
+          "text": "Le Comte de Monte-Cristo",
+          "correct": true
+        },
+        {
+          "text": "La Reine Margot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fête romaine s'y termine par les moccoli, des bougies que chacun tente d'éteindre.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_093",
+      "question": "Comment s'appelle le « roi » du carnaval de Rio ?",
+      "answers": [
+        {
+          "text": "Vaval",
+          "correct": false
+        },
+        {
+          "text": "Bonhomme",
+          "correct": false
+        },
+        {
+          "text": "Rei Momo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom vient de Momus, le dieu grec de la raillerie.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_094",
+      "question": "Dans quel département normand se tient le carnaval de Granville ?",
+      "answers": [
+        {
+          "text": "Le Calvados",
+          "correct": false
+        },
+        {
+          "text": "La Manche",
+          "correct": true
+        },
+        {
+          "text": "L'Orne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La fête dure environ cinq jours autour du Mardi gras, avec des chars satiriques.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_095",
+      "question": "Comment appelle-t-on à Lyon les beignets de pâte frits du Mardi gras ?",
+      "answers": [
+        {
+          "text": "Les bugnes",
+          "correct": true
+        },
+        {
+          "text": "Les oreillettes",
+          "correct": false
+        },
+        {
+          "text": "Les merveilles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom de ces beignets change d'une région à l'autre, pour des pâtes très voisines.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_096",
+      "question": "Quel grand cuivre enroulé autour du corps soutient les fanfares de La Nouvelle-Orléans ?",
+      "answers": [
+        {
+          "text": "Le soubassophone",
+          "correct": true
+        },
+        {
+          "text": "Le cor d'harmonie",
+          "correct": false
+        },
+        {
+          "text": "Le trombone à pistons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il doit son nom à John Philip Sousa, qui en aurait inspiré la conception.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_097",
+      "question": "Quelle île espagnole de l'Atlantique est célèbre pour un carnaval de rue souvent comparé à celui de Rio ?",
+      "answers": [
+        {
+          "text": "Ibiza",
+          "correct": false
+        },
+        {
+          "text": "Majorque",
+          "correct": false
+        },
+        {
+          "text": "Tenerife",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On y élit chaque année une reine du carnaval lors d'un grand gala.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_098",
+      "question": "Quelles créatures aux masques de bois sculptés effraient le Lötschental, en Valais, avant le Carême ?",
+      "answers": [
+        {
+          "text": "Les Fritschi",
+          "correct": false
+        },
+        {
+          "text": "Les Waggis",
+          "correct": false
+        },
+        {
+          "text": "Les Tschäggättä",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ces masques étaient souvent brûlés après la fête : les plus anciens conservés datent d'environ 1800.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_099",
+      "question": "Comment appelle-t-on l'immense atelier où une école de samba construit ses chars et ses costumes ?",
+      "answers": [
+        {
+          "text": "Le palanque",
+          "correct": false
+        },
+        {
+          "text": "Le camarote",
+          "correct": false
+        },
+        {
+          "text": "Le barracão",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On y travaille pendant des mois, avec couturiers, sculpteurs et soudeurs.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_100",
+      "question": "Sur quelle célèbre promenade de Nice a eu lieu la première bataille de fleurs, en 1876 ?",
+      "answers": [
+        {
+          "text": "La promenade des Anglais",
+          "correct": true
+        },
+        {
+          "text": "Le quai des États-Unis",
+          "correct": false
+        },
+        {
+          "text": "Le cours Saleya",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle n'était à l'origine qu'un simple échange de fleurs pour distraire les visiteurs de l'hiver.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_101",
+      "question": "Dans quel pays le défilé de « Las Llamadas » fait-il résonner les tambours du candombe pendant le carnaval ?",
+      "answers": [
+        {
+          "text": "L'Uruguay",
+          "correct": true
+        },
+        {
+          "text": "Le Chili",
+          "correct": false
+        },
+        {
+          "text": "Le Pérou",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le candombe, né chez les descendants d'esclaves africains, est inscrit au patrimoine de l'UNESCO.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_102",
+      "question": "Quel vieux marchand vénitien avare est un personnage de la commedia dell'arte ?",
+      "answers": [
+        {
+          "text": "Le Capitan",
+          "correct": false
+        },
+        {
+          "text": "Le Docteur",
+          "correct": false
+        },
+        {
+          "text": "Pantalon",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il aurait donné son nom au vêtement que l'on porte aujourd'hui.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_103",
+      "question": "Quels danseurs bulgares, aux masques à cornes et aux grosses cloches, chassent les mauvais esprits au carnaval ?",
+      "answers": [
+        {
+          "text": "Les mamuthones",
+          "correct": false
+        },
+        {
+          "text": "Les kukeri",
+          "correct": true
+        },
+        {
+          "text": "Les perchten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leurs cloches sont censées faire fuir le mal avant le retour du printemps.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_104",
+      "question": "Combien de mouvements compte « Le Carnaval des animaux » de Saint-Saëns ?",
+      "type": "estimate",
+      "answer": 14,
+      "min": 0,
+      "max": 30,
+      "unit": "mouvements",
+      "difficulty": "medium",
+      "fun_fact": "Le dernier, le Finale, reprend des thèmes entendus plus tôt dans la suite.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_105",
+      "question": "Comment s'appelle la danseuse en uniforme de soldat qui exécute des sauts dans les cortèges de carnaval de Cologne ?",
+      "answers": [
+        {
+          "text": "La Funkenmariechen",
+          "correct": true
+        },
+        {
+          "text": "La Marketenderin",
+          "correct": false
+        },
+        {
+          "text": "La Jungfrau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle parodie les anciens soldats de la ville, avec leur uniforme rouge et blanc.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_106",
+      "question": "Comment s'appelle le roi du carnaval aux Antilles françaises ?",
+      "answers": [
+        {
+          "text": "Momo",
+          "correct": false
+        },
+        {
+          "text": "Triboulet",
+          "correct": false
+        },
+        {
+          "text": "Vaval",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est un mannequin géant, parfois satirique, promené sur un char.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_107",
+      "question": "Quel tambour à friction de la samba produit un son aigu proche d'un cri ?",
+      "answers": [
+        {
+          "text": "Le pandeiro",
+          "correct": false
+        },
+        {
+          "text": "L'agogô",
+          "correct": false
+        },
+        {
+          "text": "La cuíca",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "On frotte avec un chiffon humide une tige fixée à l'intérieur du fût.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_108",
+      "question": "Quel grand compositeur de samba a cofondé l'école de Mangueira ?",
+      "answers": [
+        {
+          "text": "Cartola",
+          "correct": true
+        },
+        {
+          "text": "Pixinguinha",
+          "correct": false
+        },
+        {
+          "text": "Noel Rosa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son surnom évoque un chapeau haut de forme.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_109",
+      "question": "Quelle devise cajun résume l'esprit du Mardi Gras louisianais ?",
+      "answers": [
+        {
+          "text": "Après la pluie, le beau temps",
+          "correct": false
+        },
+        {
+          "text": "Vive la joie et le rire",
+          "correct": false
+        },
+        {
+          "text": "Laissez les bons temps rouler",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La formule sonne comme un calque de l'anglais « Let the good times roll ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_110",
+      "question": "Quel écrivain américain a écrit « Le Masque de la mort rouge » ?",
+      "answers": [
+        {
+          "text": "Nathaniel Hawthorne",
+          "correct": false
+        },
+        {
+          "text": "Herman Melville",
+          "correct": false
+        },
+        {
+          "text": "Edgar Allan Poe",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'histoire se déroule pendant un bal masqué donné par un prince.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_111",
+      "question": "Quel masque vénitien blanc, au menton avancé, permet de manger et de boire sans l'ôter ?",
+      "answers": [
+        {
+          "text": "La colombina",
+          "correct": false
+        },
+        {
+          "text": "La bauta",
+          "correct": true
+        },
+        {
+          "text": "La moretta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Au XVIIIe siècle, la bauta était un masque de société dont l'usage était réglementé par la République.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_112",
+      "question": "Quelle chanson de carnaval de 1935 est devenue l'hymne de Rio ?",
+      "answers": [
+        {
+          "text": "Cidade Maravilhosa",
+          "correct": true
+        },
+        {
+          "text": "Garota de Ipanema",
+          "correct": false
+        },
+        {
+          "text": "Mas que nada",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est une marchinha, un air court composé pour le carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_113",
+      "question": "Quel acteur joue un employé timide devenu farfelu en enfilant un masque vert, dans « The Mask » (1994) ?",
+      "answers": [
+        {
+          "text": "Robin Williams",
+          "correct": false
+        },
+        {
+          "text": "Jim Carrey",
+          "correct": true
+        },
+        {
+          "text": "Mike Myers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film est tiré d'une bande dessinée publiée par Dark Horse.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_114",
+      "question": "Quel fruit les Gilles de Binche offrent-ils à la foule pendant le cortège de l'après-midi ?",
+      "answers": [
+        {
+          "text": "Des pommes",
+          "correct": false
+        },
+        {
+          "text": "Des oranges",
+          "correct": true
+        },
+        {
+          "text": "Des poires",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils sont plusieurs centaines à défiler ensemble.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_115",
+      "question": "Quel personnage lunaire à la blouse blanche et au visage enfariné est un grand classique des déguisements ?",
+      "answers": [
+        {
+          "text": "Scapin",
+          "correct": false
+        },
+        {
+          "text": "Polichinelle",
+          "correct": false
+        },
+        {
+          "text": "Pierrot",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mime Jean-Gaspard Deburau l'a rendu célèbre à Paris au XIXe siècle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_116",
+      "question": "Quel est le rôle de la « porta-bandeira » dans une école de samba ?",
+      "answers": [
+        {
+          "text": "Diriger les percussionnistes",
+          "correct": false
+        },
+        {
+          "text": "Porter le drapeau de l'école en dansant",
+          "correct": true
+        },
+        {
+          "text": "Chanter le thème du défilé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle danse en couple avec le « mestre-sala », qui l'escorte et la protège.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_117",
+      "question": "Quels personnages forment le trio, le Dreigestirn, du carnaval de Cologne ?",
+      "answers": [
+        {
+          "text": "Un maire, un évêque et un soldat",
+          "correct": false
+        },
+        {
+          "text": "Un roi, une reine et un bouffon",
+          "correct": false
+        },
+        {
+          "text": "Un prince, un paysan et une vierge",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La Vierge est traditionnellement jouée par un homme.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_118",
+      "question": "Quels marins faisaient leur dernière fête à terre au carnaval de Granville avant de partir pêcher la morue ?",
+      "answers": [
+        {
+          "text": "Les baleiniers",
+          "correct": false
+        },
+        {
+          "text": "Les corsaires",
+          "correct": false
+        },
+        {
+          "text": "Les Terre-Neuvas",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils dépensaient une partie de leur solde en déguisements avant l'embarquement.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_119",
+      "question": "Au bal paré-masqué de Guyane, qui invite à danser ?",
+      "answers": [
+        {
+          "text": "Le meneur de bal tire les couples au sort",
+          "correct": false
+        },
+        {
+          "text": "Les femmes masquées invitent les hommes",
+          "correct": true
+        },
+        {
+          "text": "Les hommes invitent les femmes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Selon la coutume, un cavalier invité par une masquée ne peut pas refuser.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_120",
+      "question": "Quel quartier de Londres accueille chaque année, en août, un grand carnaval caribéen ?",
+      "answers": [
+        {
+          "text": "Notting Hill",
+          "correct": true
+        },
+        {
+          "text": "Camden",
+          "correct": false
+        },
+        {
+          "text": "Brixton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a été lancé dans les années 1960 par des habitants d'origine antillaise.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_121",
+      "question": "Quel peintre belge, né à Ostende, aimait peindre des foules de masques grimaçants ?",
+      "answers": [
+        {
+          "text": "Paul Delvaux",
+          "correct": false
+        },
+        {
+          "text": "René Magritte",
+          "correct": false
+        },
+        {
+          "text": "James Ensor",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa famille tenait une boutique de souvenirs où l'on vendait des masques de carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_122",
+      "question": "Quelles sont les couleurs dominantes du costume des Gilles de Binche ?",
+      "answers": [
+        {
+          "text": "Rouge, jaune et noir",
+          "correct": true
+        },
+        {
+          "text": "Bleu, blanc et rouge",
+          "correct": false
+        },
+        {
+          "text": "Vert, blanc et rouge",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce sont aussi les couleurs du drapeau belge.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_123",
+      "question": "Quelle danse de Recife se danse avec une petite ombrelle colorée ?",
+      "answers": [
+        {
+          "text": "Le forró",
+          "correct": false
+        },
+        {
+          "text": "Le frevo",
+          "correct": true
+        },
+        {
+          "text": "La lambada",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le frevo est inscrit au patrimoine culturel immatériel de l'UNESCO.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_124",
+      "question": "Quelle ville de Toscane est célèbre pour ses chars satiriques géants ?",
+      "answers": [
+        {
+          "text": "Viareggio",
+          "correct": true
+        },
+        {
+          "text": "Lucques",
+          "correct": false
+        },
+        {
+          "text": "Sienne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces chars sont le fruit d'un travail de toute l'année, dans de grands hangars.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_125",
+      "question": "Dans quelle région de Belgique se tiennent les carnavals de Binche, de Malmedy et de Stavelot ?",
+      "answers": [
+        {
+          "text": "La Flandre",
+          "correct": false
+        },
+        {
+          "text": "Bruxelles-Capitale",
+          "correct": false
+        },
+        {
+          "text": "La Wallonie",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beaucoup de ces fêtes tombent à Mardi gras, mais le Laetare a lieu en plein Carême.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_126",
+      "question": "À quel moment de l'année tombe la mi-carême ?",
+      "answers": [
+        {
+          "text": "Juste avant le Mardi gras",
+          "correct": false
+        },
+        {
+          "text": "Environ trois semaines après le début du Carême",
+          "correct": true
+        },
+        {
+          "text": "La veille de Pâques",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On s'y déguise encore dans quelques villes, comme pour un petit second carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_127",
+      "question": "Dans quelle matière sont traditionnellement façonnés les masques vénitiens artisanaux ?",
+      "answers": [
+        {
+          "text": "En papier mâché",
+          "correct": true
+        },
+        {
+          "text": "En verre de Murano",
+          "correct": false
+        },
+        {
+          "text": "En bois de hêtre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On les recouvre ensuite de peinture, de feuille d'or ou de plumes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_128",
+      "question": "Quelle place niçoise au dallage en damier voit défiler les chars du carnaval ?",
+      "answers": [
+        {
+          "text": "La place Rossetti",
+          "correct": false
+        },
+        {
+          "text": "La place Masséna",
+          "correct": true
+        },
+        {
+          "text": "La place Saint-François",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les cortèges passent aussi par les jardins Albert-Ier.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_129",
+      "question": "Quel sort réserve-t-on, à la fin du carnaval antillais, au mannequin géant qui représente le roi de la fête ?",
+      "answers": [
+        {
+          "text": "Il est jeté à la mer",
+          "correct": false
+        },
+        {
+          "text": "Il est exposé au musée",
+          "correct": false
+        },
+        {
+          "text": "Il est brûlé",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La crémation a lieu sur les places ou sur les plages des communes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_130",
+      "question": "En quelle année a eu lieu le tout premier carnaval d'hiver de Québec ?",
+      "type": "estimate",
+      "answer": 1894,
+      "min": 1700,
+      "max": 2000,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Le carnaval n'est devenu annuel qu'au milieu du XXe siècle.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_131",
+      "question": "Quel petit instrument à vent, aigu, accompagne les tambours des défilés bâlois ?",
+      "answers": [
+        {
+          "text": "Le saxhorn",
+          "correct": false
+        },
+        {
+          "text": "Le piccolo",
+          "correct": true
+        },
+        {
+          "text": "La cornemuse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les musiciens jouent surtout des marches traditionnelles.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_132",
+      "question": "De quelle couleur sont les diables qui sortent le Mardi gras aux Antilles ?",
+      "answers": [
+        {
+          "text": "Rouge",
+          "correct": true
+        },
+        {
+          "text": "Blanc",
+          "correct": false
+        },
+        {
+          "text": "Vert",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ils brandissent parfois des fourches et pourchassent les passants pour rire.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_133",
+      "question": "Quel personnage de la commedia dell'arte porte un costume fait de losanges colorés ?",
+      "answers": [
+        {
+          "text": "Arlequin",
+          "correct": true
+        },
+        {
+          "text": "Pantalon",
+          "correct": false
+        },
+        {
+          "text": "Scaramouche",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "À l'origine, c'est un valet venu de Bergame.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_134",
+      "question": "Dans quelle ville est né le « trio elétrico », camion sonorisé qui mène la foule du carnaval ?",
+      "answers": [
+        {
+          "text": "Salvador",
+          "correct": true
+        },
+        {
+          "text": "Fortaleza",
+          "correct": false
+        },
+        {
+          "text": "Recife",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les premiers sont nés au début des années 1950, avec une vieille voiture et des guitares électriques.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_135",
+      "question": "Comment appelle-t-on les cortèges dansants du carnaval en Guadeloupe et en Martinique ?",
+      "answers": [
+        {
+          "text": "Les vidés",
+          "correct": true
+        },
+        {
+          "text": "Les biguines",
+          "correct": false
+        },
+        {
+          "text": "Les léwoz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaque groupe y défile avec ses musiciens et ses costumes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_136",
+      "question": "Comment dit-on « Mardi gras » en anglais, dans la tradition américaine ?",
+      "answers": [
+        {
+          "text": "Merry Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Big Tuesday",
+          "correct": false
+        },
+        {
+          "text": "Fat Tuesday",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'expression est la traduction littérale de « Mardi gras ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_137",
+      "question": "Quelle ville du Pernambouc, voisine de Recife, est célèbre pour ses poupées géantes de carnaval ?",
+      "answers": [
+        {
+          "text": "Natal",
+          "correct": false
+        },
+        {
+          "text": "Olinda",
+          "correct": true
+        },
+        {
+          "text": "João Pessoa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elles défilent dans les ruelles du centre historique, classé à l'UNESCO.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_138",
+      "question": "Comment appelle-t-on le petit masque qui ne couvre que les yeux, porté au bal masqué ?",
+      "answers": [
+        {
+          "text": "Un heaume",
+          "correct": false
+        },
+        {
+          "text": "Une visière",
+          "correct": false
+        },
+        {
+          "text": "Un loup",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est souvent en velours, en satin ou en cuir, et se noue derrière la tête avec un ruban.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_139",
+      "question": "Quel film de Marcel Camus, Palme d'or en 1959, se déroule pendant le carnaval de Rio ?",
+      "answers": [
+        {
+          "text": "Un homme et une femme",
+          "correct": false
+        },
+        {
+          "text": "Orfeu Negro",
+          "correct": true
+        },
+        {
+          "text": "Les Parapluies de Cherbourg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il transpose le mythe d'Orphée et Eurydice dans une favela et a reçu l'Oscar du meilleur film étranger.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_140",
+      "question": "Comment appelle-t-on les cortèges de quartier, libres, qui animent les rues de Rio pendant le carnaval ?",
+      "answers": [
+        {
+          "text": "Les passistas",
+          "correct": false
+        },
+        {
+          "text": "Les blocos",
+          "correct": true
+        },
+        {
+          "text": "Les barracões",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Un bloco peut réunir quelques voisins comme des dizaines de milliers de fêtards.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_141",
+      "question": "Comment les Bâlois appellent-ils les masques de leur carnaval ?",
+      "answers": [
+        {
+          "text": "Des Larven",
+          "correct": true
+        },
+        {
+          "text": "Des Gesichter",
+          "correct": false
+        },
+        {
+          "text": "Des Kappen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elles se portent avec le costume et cachent entièrement le visage.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_142",
+      "question": "Quel jour suit immédiatement le Mardi gras ?",
+      "answers": [
+        {
+          "text": "Le mercredi des Cendres",
+          "correct": true
+        },
+        {
+          "text": "Le dimanche des Rameaux",
+          "correct": false
+        },
+        {
+          "text": "Le jeudi saint",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il ouvre le Carême, période de préparation à Pâques, et clôt les festivités du carnaval.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_143",
+      "question": "Quel poisson fumé jette-t-on à la foule depuis le balcon de l'hôtel de ville de Dunkerque ?",
+      "answers": [
+        {
+          "text": "De la sardine",
+          "correct": false
+        },
+        {
+          "text": "Du hareng",
+          "correct": true
+        },
+        {
+          "text": "Du maquereau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est un clin d'œil aux pêcheurs d'Islande, ancêtres de nombre d'habitants du port.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_144",
+      "question": "Dans quelle matière sont faits les masques des Gilles de Binche ?",
+      "answers": [
+        {
+          "text": "En cire",
+          "correct": true
+        },
+        {
+          "text": "En cuir",
+          "correct": false
+        },
+        {
+          "text": "En plâtre",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le masque de cire s'orne de petites lunettes et d'une moustache.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_145",
+      "question": "Quelle résidence éphémère est reconstruite chaque année pour la mascotte du Carnaval de Québec ?",
+      "answers": [
+        {
+          "text": "Un chalet de bois rond",
+          "correct": false
+        },
+        {
+          "text": "Un fort en briques",
+          "correct": false
+        },
+        {
+          "text": "Un palais de glace",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son dessin change d'une année à l'autre.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_146",
+      "question": "Quelle ville de l'Alabama, ancienne capitale de la Louisiane française, revendique les plus anciens Mardi Gras des États-Unis ?",
+      "answers": [
+        {
+          "text": "Memphis",
+          "correct": false
+        },
+        {
+          "text": "Savannah",
+          "correct": false
+        },
+        {
+          "text": "Mobile",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les historiens discutent encore de la date des toutes premières fêtes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_147",
+      "question": "Que sont les « Schnitzelbänke » du carnaval bâlois ?",
+      "answers": [
+        {
+          "text": "Des couplets satiriques accompagnés d'images",
+          "correct": true
+        },
+        {
+          "text": "Des chars de fruits et de légumes",
+          "correct": false
+        },
+        {
+          "text": "Des bancs de menuisier géants",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Une centaine de groupes les présentent dans les restaurants, le lundi et le mercredi soir.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_148",
+      "question": "Comment appelle-t-on l'orchestre de percussions d'une école de samba ?",
+      "answers": [
+        {
+          "text": "La roda",
+          "correct": false
+        },
+        {
+          "text": "La bateria",
+          "correct": true
+        },
+        {
+          "text": "La banda",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot signifie simplement « batterie » en portugais.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_149",
+      "question": "Comment nomme-t-on, en Guyane, les femmes entièrement masquées qui mènent la danse dans les bals de carnaval ?",
+      "answers": [
+        {
+          "text": "Les Touloulous",
+          "correct": true
+        },
+        {
+          "text": "Les Atipas",
+          "correct": false
+        },
+        {
+          "text": "Les Mama Dlo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les bals se tiennent le samedi soir et durent jusqu'au petit matin.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_150",
+      "question": "Quel film Disney de 1996 montre un bossu couronné « roi des fous » pendant une fête de rue ?",
+      "answers": [
+        {
+          "text": "La Belle et la Bête",
+          "correct": false
+        },
+        {
+          "text": "Le Bossu de Notre-Dame",
+          "correct": true
+        },
+        {
+          "text": "Pinocchio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cette fête s'inspire d'une coutume médiévale où l'on renversait les rôles.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_151",
+      "question": "Aux Antilles, que désigne le mot « mas » ?",
+      "answers": [
+        {
+          "text": "Un tambour de bois",
+          "correct": false
+        },
+        {
+          "text": "Une danse de couple",
+          "correct": false
+        },
+        {
+          "text": "Un masque ou un groupe de masqués",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il existe de nombreux mas traditionnels, comme le mas à Congo en Guadeloupe.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_152",
+      "question": "Dans quel film de James Bond, avec Roger Moore, une scène d'action se déroule-t-elle pendant le carnaval de Rio ?",
+      "answers": [
+        {
+          "text": "Moonraker",
+          "correct": true
+        },
+        {
+          "text": "Rien que pour vos yeux",
+          "correct": false
+        },
+        {
+          "text": "Octopussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le film emmène aussi Bond à Venise, pour une poursuite sur les canaux.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_153",
+      "question": "Comment appelle-t-on les habitants de Rio de Janeiro ?",
+      "answers": [
+        {
+          "text": "Les Gaúchos",
+          "correct": false
+        },
+        {
+          "text": "Les Cariocas",
+          "correct": true
+        },
+        {
+          "text": "Les Paulistas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les habitants de la ville de São Paulo se disent plutôt Paulistanos.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_154",
+      "question": "Quel peintre flamand a représenté en 1559 un affrontement entre Carnaval et Carême ?",
+      "answers": [
+        {
+          "text": "Pierre-Paul Rubens",
+          "correct": false
+        },
+        {
+          "text": "Pieter Bruegel l'Ancien",
+          "correct": true
+        },
+        {
+          "text": "Jérôme Bosch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carnaval y brandit une broche chargée de viande, Carême une longue pelle de boulanger. Le tableau est conservé à Vienne.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_155",
+      "question": "Quel beignet fourré de confiture mange-t-on en Pologne le « jeudi gras » ?",
+      "answers": [
+        {
+          "text": "Les pierogi",
+          "correct": false
+        },
+        {
+          "text": "Les bagels",
+          "correct": false
+        },
+        {
+          "text": "Les pączki",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le fourrage classique est la confiture de rose.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_156",
+      "question": "Quel cri de ralliement lancent les fêtards de Cologne ?",
+      "answers": [
+        {
+          "text": "Narri-Narro",
+          "correct": false
+        },
+        {
+          "text": "Alaaf",
+          "correct": true
+        },
+        {
+          "text": "Helau",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'origine du mot reste incertaine ; à Düsseldorf et à Mayence, on lui préfère un autre cri.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_157",
+      "question": "Quel objet les enfants danois frappent-ils à coups de bâton au Fastelavn pour en faire tomber des friandises ?",
+      "answers": [
+        {
+          "text": "Une piñata",
+          "correct": false
+        },
+        {
+          "text": "Un tonneau",
+          "correct": true
+        },
+        {
+          "text": "Un tambour",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Celui qui fait tomber le dernier morceau est proclamé « roi des chats ».",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_158",
+      "question": "Que désigne le « dimanche gras » ?",
+      "answers": [
+        {
+          "text": "Le dernier dimanche de janvier",
+          "correct": false
+        },
+        {
+          "text": "Le dimanche qui précède le Mardi gras",
+          "correct": true
+        },
+        {
+          "text": "Le dimanche qui suit Pâques",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Avec le lundi et le mardi, il forme les trois jours gras.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_159",
+      "question": "Quelle fausse pièce en aluminium les chars de La Nouvelle-Orléans lancent-ils aux spectateurs ?",
+      "answers": [
+        {
+          "text": "Un dollar",
+          "correct": false
+        },
+        {
+          "text": "Un doublon",
+          "correct": true
+        },
+        {
+          "text": "Un jeton",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom évoque d'anciennes pièces d'or espagnoles.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_fr_160",
+      "question": "Quel plumage orne le grand chapeau des Gilles de Binche ?",
+      "answers": [
+        {
+          "text": "Des plumes de paon",
+          "correct": false
+        },
+        {
+          "text": "Des plumes d'autruche",
+          "correct": true
+        },
+        {
+          "text": "Des plumes de coq",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur costume est complété par des sabots de bois et des masques de cire.",
+      "category": "Carnaval"
+    }
+  ]
+}
