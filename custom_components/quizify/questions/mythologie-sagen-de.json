@@ -1,8 +1,9 @@
 {
   "name": "Mythologie & Sagen",
   "language": "de",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "trivia",
+  "icon": "trident",
   "questions": [
     {
       "id": "myth_de_001",

@@ -564,6 +564,7 @@ _PACK_ICONS = {
     "christmas": "🎄",
     "fireworks": "🎆",
     "mask": "🎭",
+    "trident": "🔱",
     "pumpkin": "🎃",
     "kid": "🧒",
     "palette": "🎨",
