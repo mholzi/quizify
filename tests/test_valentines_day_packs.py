@@ -71,7 +71,9 @@ def test_picker_pins_the_pack_in_its_window_only() -> None:
             if meta.get("language") == lang
             # The Super Bowl pack (8-14 Feb, #1533) takes the 8-14 Feb week
             # from Valentine's; that arbitration lives in test_super_bowl_pack.
-            and not s.startswith(("karneval-", "carnaval-", "super-bowl-"))
+            and not s.startswith(
+                ("karneval-", "mardi-gras-", "carnaval-", "super-bowl-")
+            )
         }
         assert pick_active_season(library, date(2027, 2, 1)) == slug
         assert pick_active_season(library, date(2027, 2, 14)) == slug
@@ -98,6 +100,8 @@ def test_easter_sunday_known_dates() -> None:
     [
         ("de", "valentinstag-de", "karneval-de"),
         ("es", "san-valentin-es", "carnaval-es"),
+        # English is pinned in test_super_bowl_pack: Super Bowl week joins there.
+        ("fr", "saint-valentin-fr", "carnaval-fr"),
     ],
 )
 def test_carnival_beats_valentines_from_weiberfastnacht_to_ash_wednesday(
@@ -141,7 +145,7 @@ def test_window_overlaps_no_other_seasonal_pack() -> None:
         # must overlap February; the picker arbitrates by soonest-ending.
         if path.stem == "versions" or path.stem in {p[0] for p in PACKS.values()}:
             continue
-        if path.stem.startswith(("karneval-", "carnaval-")):
+        if path.stem.startswith(("karneval-", "mardi-gras-", "carnaval-")):
             continue
         # Super Bowl week (8-14 Feb, #1533) overlaps the 14 February end by
         # design: both packs end that day, so the picker breaks the tie by slug

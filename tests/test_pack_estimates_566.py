@@ -165,10 +165,12 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
             "saint-valentin-fr",
         ),
     ),
-    # Karneval (German only for now): spring seasonal pack.
+    # Carnival: each language covers its own carnival, so the estimates differ
+    # per pack and every pack is a set of its own.
     EstimateSet(theme="karneval-de", packs=("karneval-de",)),
-    # Carnaval (Spanish only for now): spring seasonal pack.
+    EstimateSet(theme="mardi-gras-en", packs=("mardi-gras-en",)),
     EstimateSet(theme="carnaval-es", packs=("carnaval-es",)),
+    EstimateSet(theme="carnaval-fr", packs=("carnaval-fr",)),
     # K-Pop (German only for now): standing music pack.
     EstimateSet(theme="k-pop-de", packs=("k-pop-de",)),
     # English-only seasonal pack (#1109): one member, so the cross-language

@@ -50,10 +50,19 @@ def test_window_is_super_bowl_week() -> None:
 @pytest.mark.parametrize(
     ("today", "expected"),
     [
-        (date(2027, 2, 7), "valentines-day-en"),
-        (date(2027, 2, 8), "super-bowl-en"),
+        (date(2027, 2, 3), "valentines-day-en"),
+        # Carnival priority: 4 Feb (Easter -52) to Ash Wednesday, 10 Feb (#1543).
+        (date(2027, 2, 4), "mardi-gras-en"),
+        (date(2027, 2, 9), "mardi-gras-en"),
+        (date(2027, 2, 10), "mardi-gras-en"),
+        (date(2027, 2, 11), "super-bowl-en"),
         (date(2027, 2, 14), "super-bowl-en"),
-        (date(2027, 2, 15), None),
+        (date(2027, 2, 15), "mardi-gras-en"),
+        (date(2027, 3, 11), None),
+        # 2028: Ash Wednesday is 1 March, so Super Bowl week is undisturbed.
+        (date(2028, 2, 7), "valentines-day-en"),
+        (date(2028, 2, 8), "super-bowl-en"),
+        (date(2028, 2, 29), "mardi-gras-en"),
     ],
 )
 def test_real_english_library_arbitration(today: date, expected: str | None) -> None:
@@ -62,9 +71,9 @@ def test_real_english_library_arbitration(today: date, expected: str | None) -> 
     assert pick_active_season(library, today) == expected
 
 
-def test_valentines_is_pinned_before_super_bowl_week() -> None:
+def test_valentines_is_pinned_before_carnival_days() -> None:
     library = _english_library()
-    for day in range(1, 8):
+    for day in range(1, 4):
         assert pick_active_season(library, date(2027, 2, day)) == "valentines-day-en"
 
 
