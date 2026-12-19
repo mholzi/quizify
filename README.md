@@ -18,6 +18,8 @@ Turn any gathering into a trivia battle. Players scan, questions fly, everyone c
 
 ---
 
+**Featured in:** [The Average Guy](https://theaverageguy.tv/2026/12/18/quizify-home-assistant-party-game/?utm_source=quizify&utm_medium=referral&utm_campaign=quizify_article_launch) • [SmarthomeAssistent](https://www.smarthomeassistent.de/quizify-home-assistant-partyquiz/) (German)
+
 </div>
 
 <br>
