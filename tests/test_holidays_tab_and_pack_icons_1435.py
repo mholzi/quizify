@@ -26,13 +26,19 @@ QUESTIONS = BASE / "questions"
 WWW = BASE / "www"
 LOCALES = ("en", "de", "fr", "es")
 
-#: The approved glyphs: Christmas tree, fireworks, carnival mask, pumpkin, kid, palette,
-#: gamepad; picture and estimation packs keep fitting icons.
+#: The approved glyphs: Christmas tree, fireworks, carnival mask, trident, pumpkin,
+#: kid, palette, gamepad; picture and estimation packs keep fitting icons.
 EXPECTED = {
     "christmas": {"christmas-en", "weihnachten-de", "navidad-es", "noel-fr"},
     "fireworks": {"new-years-eve-en", "silvester-de", "nochevieja-es", "nouvel-an-fr"},
     # Carnival got its own mask instead of borrowing the fireworks (#1517).
     "mask": {"karneval-de", "carnaval-es"},
+    "trident": {
+        "mythologie-sagen-de",
+        "mythology-legends-en",
+        "mitologia-leyendas-es",
+        "mythologie-legendes-fr",
+    },
     "pumpkin": {"halloween-en", "halloween-de", "halloween-es", "halloween-fr"},
     "kid": {
         "kids-family-en",
