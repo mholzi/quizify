@@ -237,28 +237,17 @@ class HotSeatRound:
             )
             return False
 
-        self._bank.load_all_categories()
-
-        # "auto" is a group-adaptive mode, not a per-question difficulty; no
-        # question carries it, so filtering on it returns an empty pool.
-        difficulty = None if self.difficulty in (None, "auto") else self.difficulty
-        pool = self._bank.build_pool(
+        pool = self._bank.detour_pool(
             category=self.category,
             categories=self.categories,
-            difficulty=difficulty,
+            difficulty=self.difficulty,
             language=self.language,
-            exclude_ids=self._bank.shown_this_game_ids(),
         )
 
         queued_ids = self._bank.remaining_queue_ids()
         spare = max(0, len(queued_ids) - reserve)
 
         for q in pool:
-            # An estimate question (#275) has no answer grid, and a bet on
-            # "will they get it" has no meaning against a slider — the seat
-            # view would render an empty card. Skip them.
-            if getattr(q, "is_estimate", False):
-                continue
             if q.id in queued_ids and spare <= 0:
                 continue  # promised to a later round
             self.question = q

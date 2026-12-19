@@ -1321,6 +1321,39 @@ class QuestionBank:
             return never_shown + previously_shown
         return self.shuffle_questions(pool)
 
+    def detour_pool(
+        self,
+        category: str | None = None,
+        categories: list[str] | None = None,
+        difficulty: str | None = None,
+        language: str | None = None,
+    ) -> list[Question]:
+        """Return the question pool for a detour (Lightning, Hot Seat) (#1534).
+
+        A private :meth:`build_pool` list, so the main game's queue is never
+        touched (#350), minus what this game has already shown. Two rules every
+        detour needs live here, so a new mode can't forget one:
+
+        * ``"auto"`` is a group-adaptive *mode*, not a per-question difficulty.
+          No question carries it, so filtering on it returns an empty pool; it
+          maps to "any difficulty".
+        * Estimate questions (#275) have no answer grid. Detour views have no
+          slider and would render an empty card, so they are left out.
+
+        How much of the main game's pending queue a detour may claim (#544)
+        differs per mode and stays with the caller.
+        """
+        # Cache hit: the bank is preloaded off-loop at setup (#258).
+        self.load_all_categories()
+        pool = self.build_pool(
+            category=category,
+            categories=categories,
+            difficulty=None if difficulty == "auto" else difficulty,
+            language=language,
+            exclude_ids=self.shown_this_game_ids(),
+        )
+        return [q for q in pool if not q.is_estimate]
+
     def _pack_in_season(self, slug: str, today: date) -> bool:
         """True if the pack has no season window or its window is active."""
         season = parse_season(self._pack_versions.get(slug, {}).get("season"))

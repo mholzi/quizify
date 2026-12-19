@@ -70,10 +70,12 @@ def test_the_round_the_auction_interrupts_may_be_an_estimate() -> None:
     estimate round the sections would never be swapped when it opens."""
     source = (_CC / "game" / "hot_seat.py").read_text("utf-8")
 
-    assert "is_estimate" in source, (
-        "hot_seat.py filters estimate questions out of the CHAIR's question; "
-        "if that ever became a filter on the whole round, this bug's premise "
-        "would be gone and this file should say so"
+    # The estimate filter sits in the shared detour pool (#1534), which only
+    # the detour modes ask.
+    assert "self._bank.detour_pool(" in source, (
+        "the shared detour pool filters estimate questions out of the CHAIR's "
+        "question; if that ever became a filter on the whole round, this bug's "
+        "premise would be gone and this file should say so"
     )
     body = re.sub(r"^\s*#.*$", "", source, flags=re.M)
     assert "def start(" in body

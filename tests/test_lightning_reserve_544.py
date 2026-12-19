@@ -58,14 +58,11 @@ class _StubBank:
         self.shown: list[str] = []
         self.dropped: set[str] = set()
 
-    def load_all_categories(self) -> None:
-        return None
-
-    def build_pool(self, **_kwargs: object) -> list[Question]:
-        return list(self._pool)
-
-    def shown_this_game_ids(self) -> set[str]:
-        return set(self.shown)
+    def detour_pool(self, **_kwargs: object) -> list[Question]:
+        # Like the real one: no estimates, nothing this game has shown.
+        return [
+            q for q in self._pool if not q.is_estimate and q.id not in self.shown
+        ]
 
     def remaining_queue_ids(self) -> set[str]:
         return set(self._queued)
