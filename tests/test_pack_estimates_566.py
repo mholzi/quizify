@@ -165,6 +165,8 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
+    # English-only occasion pack for the Super Bowl, same one-member shape.
+    EstimateSet(theme="super-bowl", packs=("super-bowl-en",)),
 )
 
 PACKS_WITH_ESTIMATES = [p for s in ESTIMATE_SETS for p in s.packs]
