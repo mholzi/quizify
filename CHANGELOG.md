@@ -5,6 +5,26 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.32.0-RC1] — 2026-12-20
+
+**Gods, Beads and Touchdowns**
+
+Since 1.31.0 Quizify has grown from 12,254 questions in 85 packs to 13,314 questions in 92 packs.
+
+### 🔱 Myths and legends
+
+Four new Mythology & Legends packs arrive in English, German, Spanish and French, with 160 questions each. Greek, Roman, Norse and Egyptian myths appear in every one, and all four carry a new trident icon.
+
+### 🎭 Carnival goes further
+
+English players get a Mardi Gras pack and French players a Carnaval pack, each with 160 questions. Expect stops from New Orleans and Rio to Nice and Dunkerque.
+
+### 🏈 Super Bowl week
+
+A new English pack brings 100 questions on halftime shows, ads, records and MVPs, in season from 8 to 14 February.
+
+Also: the README now explains what data leaves your network and links to articles about Quizify.
+
 ## [1.31.0] — 2026-12-18
 
 **Masks On, Next Round**
