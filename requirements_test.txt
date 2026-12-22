@@ -46,4 +46,11 @@ pytest-asyncio
 # the cap quietly froze the suite on 2026.2 for seven months while core reached
 # 2026.9. If a core release does break the build, do not re-add a cap: fix the
 # incompatibility, or pin *and* open an issue to remove the pin again.
-pytest-homeassistant
+#
+# The [bluetooth] extra is not for any Bluetooth feature. The harness always
+# patches habluetooth internals, but without the extra nothing holds habluetooth
+# to the version core pins: home-assistant-bluetooth only asks for >=4.0, so pip
+# picked 10.x, which dropped `habluetooth.util.recover_adapter`, and the suite
+# errored in fixture setup. The extra installs core's own Bluetooth pins, which
+# move with each core release, so nothing here needs to be bumped by hand.
+pytest-homeassistant[bluetooth]
