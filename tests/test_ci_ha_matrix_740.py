@@ -58,7 +58,9 @@ def test_the_current_leg_is_not_capped() -> None:
     for line in _requirement_lines(CURRENT_REQS):
         name = re.split(r"[<>=!~\[]", line, maxsplit=1)[0].strip()
         if name in {"homeassistant", _HARNESS, _MODERN_HARNESS}:
-            assert line == name, (
+            # An extra ("pytest-homeassistant[bluetooth]") adds dependencies; it
+            # does not bound the version, so it is not a cap.
+            assert re.sub(r"\[[\w,-]+\]", "", line) == name, (
                 f"{CURRENT_REQS.name} pins {name!r} as {line!r}. This file is the "
                 "leg that is supposed to follow Home Assistant upstream; a bound "
                 "here is how the matrix froze on 2026.2 (#740)."
