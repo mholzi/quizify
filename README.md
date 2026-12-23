@@ -621,6 +621,10 @@ Yes. The QR code uses whatever URL the admin's browser sees, so opening <code>/q
 
 The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes for each release are on the [GitHub releases page](https://github.com/mholzi/quizify/releases).
 
+### v1.32.0 — Crowns, Myths and Touchdowns 👑
+- **Mythology & Legends packs** in all four languages, 160 questions each, and Monarchie-Tratsch, the first community pack from the in-app composer (#1541, #1542, #1552)
+- Mardi Gras in English and Carnaval in French, an English Super Bowl pack in season from 8 to 14 February, and a README that says what data can leave your network (#1543, #1533, #1532, #1531)
+
 ### v1.31.0 — Masks On, Next Round 🎭
 - **Karneval and Carnaval packs** in German and Spanish, 160 questions each, shown first around carnival days, plus a German K-Pop pack (#1516, #1517, #1527)
 - Hosts start the next game from the phone or the host card and locked phones keep their seats, setup puts in-season packs first, and switching House off mid-effect restores your lights (#1436, #1442, #1421, #1433, #1515)
