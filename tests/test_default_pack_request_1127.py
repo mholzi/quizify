@@ -160,6 +160,8 @@ function _isHeroPack(c) {{ return c.dataset.theme === _FEATURED_PACK_THEME; }}
 function _heroSeasonLabel() {{ return ''; }}
 function _applySeasonalBadge() {{}}
 function updateCategorySummary() {{}}
+// #1562: no broken host packs on this page.
+function appendBrokenPackTiles() {{}}
 function _carryI18nKey() {{}}
 {grid}
 {sync}

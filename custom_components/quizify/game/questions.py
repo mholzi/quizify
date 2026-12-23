@@ -505,6 +505,9 @@ class QuestionBank:
         )
         self._categories: dict[str, list[Question]] = {}
         self._pack_versions: dict[str, dict] = {}
+        # #1562: host packs that could not be loaded, with the reason, so the
+        # pack picker can show the file instead of leaving the host guessing.
+        self._broken_packs: list[dict] = []
         self._queue: list[Question] = []
         self._queue_index: int = 0
         self._loaded: bool = False
@@ -685,6 +688,7 @@ class QuestionBank:
         self._loaded = False
         self._categories = {}
         self._pack_versions = {}
+        self._broken_packs = []
         self._queue = []
         self._queue_index = 0
 
@@ -817,10 +821,36 @@ class QuestionBank:
         self._ensure_community_dir()
         self._migrate_legacy_community_packs()
 
+        self._broken_packs = []
         loaded: dict[str, list[Question]] = {}
         for root in self._community_scan_roots():
             loaded.update(self._load_community_dir(root))
         return loaded
+
+    def _note_broken_pack(
+        self, community_dir: Path, file_path: Path, code: str, **params: object
+    ) -> None:
+        """Remember a host pack that was skipped, for the pack picker (#1562).
+
+        Only the host-owned drop-in folder is reported: that is where a host
+        puts or composes their own pack, and the in-integration folder holds
+        nothing but the shipped example (its host files are migrated out).
+        ``code`` names the reason; ``params`` fills its text on the page.
+        """
+        if self._community_dir is None or community_dir != self._community_dir:
+            return
+        self._broken_packs.append(
+            {
+                "file": file_path.name,
+                "folder": str(community_dir),
+                "code": code,
+                "params": params,
+            }
+        )
+
+    def get_broken_packs(self) -> list[dict]:
+        """Host packs the last load skipped, with the reason (#1562)."""
+        return [dict(entry) for entry in self._broken_packs]
 
     def _load_community_dir(self, community_dir: Path) -> dict[str, list[Question]]:
         """Load every community pack found in a single scan root."""
@@ -841,12 +871,16 @@ class QuestionBank:
                     community_dir,
                     slug,
                 )
+                # Not reported (#1562): the host folder is scanned first, so a
+                # clash only ever skips the in-integration copy, which loses on
+                # purpose because the host's file of the same name won.
                 continue
 
             try:
                 size = file_path.stat().st_size
             except OSError as exc:
                 _LOGGER.warning("Cannot stat community pack '%s': %s", file_path, exc)
+                self._note_broken_pack(community_dir, file_path, "unreadable")
                 continue
 
             if size > MAX_COMMUNITY_PACK_BYTES:
@@ -856,12 +890,24 @@ class QuestionBank:
                     size,
                     MAX_COMMUNITY_PACK_BYTES,
                 )
+                self._note_broken_pack(community_dir, file_path, "too_large")
                 continue
 
             try:
                 raw = json.loads(file_path.read_text(encoding="utf-8"))
-            except (json.JSONDecodeError, UnicodeDecodeError, OSError) as exc:
+            except json.JSONDecodeError as exc:
                 _LOGGER.warning("Invalid community pack '%s': %s", file_path.name, exc)
+                self._note_broken_pack(
+                    community_dir,
+                    file_path,
+                    "invalid_json",
+                    line=exc.lineno,
+                    column=exc.colno,
+                )
+                continue
+            except (UnicodeDecodeError, OSError) as exc:
+                _LOGGER.warning("Invalid community pack '%s': %s", file_path.name, exc)
+                self._note_broken_pack(community_dir, file_path, "unreadable")
                 continue
 
             if not isinstance(raw, dict):
@@ -869,6 +915,7 @@ class QuestionBank:
                     "Skipping community pack '%s': top-level JSON must be an object",
                     file_path.name,
                 )
+                self._note_broken_pack(community_dir, file_path, "not_object")
                 continue
 
             questions_data = raw.get("questions")
@@ -878,6 +925,7 @@ class QuestionBank:
                     "non-empty list",
                     file_path.name,
                 )
+                self._note_broken_pack(community_dir, file_path, "no_questions")
                 continue
 
             if len(questions_data) > MAX_COMMUNITY_QUESTIONS:
@@ -895,6 +943,7 @@ class QuestionBank:
                     "Skipping community pack '%s': missing or empty 'name'",
                     file_path.name,
                 )
+                self._note_broken_pack(community_dir, file_path, "no_name")
                 continue
 
             pack_language = raw.get("language", "de")
@@ -939,6 +988,12 @@ class QuestionBank:
                 _LOGGER.warning(
                     "Skipping community pack '%s': no valid questions after validation",
                     file_path.name,
+                )
+                self._note_broken_pack(
+                    community_dir,
+                    file_path,
+                    "no_valid_questions",
+                    count=len(questions_data),
                 )
                 continue
 

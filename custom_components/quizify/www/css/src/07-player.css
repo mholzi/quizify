@@ -1414,6 +1414,49 @@
 .hero-wish-tile .hct-name,
 .hero-wish-tile .hct-count { color: #B85A4F; }
 
+/* #1562: a host pack that could not be loaded (setup.js appendBrokenPackTiles).
+   The pack tile's skeleton, dashed brick red, never selected; tapping it opens
+   it across both columns with the reason, the fix and the folder. */
+.hero-broken-tile {
+    font: inherit;
+    border: 1.5px dashed var(--color-error);
+    background: var(--color-error-bg);
+}
+.hero-broken-tile:hover {
+    border-color: var(--color-error);
+    transform: none;
+    box-shadow: none;
+}
+.hero-broken-tile .hct-icon {
+    background: var(--color-error-light);
+    color: var(--error-ink);
+}
+.hero-broken-tile .hct-name {
+    font-family: var(--font-mono);
+    font-size: var(--fs-1);
+    overflow-wrap: anywhere;
+}
+.hero-broken-tile .hct-why {
+    font-size: var(--fs-1);
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--error-ink);
+}
+.hero-broken-tile.open { grid-column: 1 / -1; }
+.hero-broken-tile .hct-full {
+    font-size: var(--fs-1);
+    line-height: 1.4;
+    color: var(--color-text-secondary);
+}
+.hero-broken-tile .hct-full[hidden] { display: none; }
+.hero-broken-tile .hct-folder {
+    display: block;
+    margin-top: 2px;
+    font-family: var(--font-mono);
+    color: var(--color-text-muted);
+    overflow-wrap: anywhere;
+}
+
 /* Topics step relocated to the hero — keep it out of the Adjust-settings view. */
 #vF-step-topics[hidden] { display: none; }
 

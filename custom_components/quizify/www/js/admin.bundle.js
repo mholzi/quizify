@@ -341,6 +341,105 @@
         if (key) target.setAttribute('data-i18n', key);
     }
 
+    var _BROKEN_REASON_KEYS = {
+        invalid_json: 'brokenPack.reason.invalidJson',
+        unreadable: 'brokenPack.reason.unreadable',
+        too_large: 'brokenPack.reason.tooLarge',
+        not_object: 'brokenPack.reason.notObject',
+        no_questions: 'brokenPack.reason.noQuestions',
+        no_name: 'brokenPack.reason.noName',
+        no_valid_questions: 'brokenPack.reason.noValidQuestions'
+    };
+    var _BROKEN_ICON_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+        '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>' +
+        '<path d="M14 3v5h5"/><path d="M12 11v4"/>' +
+        '<circle class="d" cx="12" cy="17.6" r="1"/></svg>';
+
+    function _brokenPacks() {
+        var node = document.getElementById('broken-packs-data');
+        if (!node) return [];
+        try {
+            var list = JSON.parse(node.textContent || '[]');
+            return Array.isArray(list) ? list : [];
+        } catch (_e) {
+            return [];
+        }
+    }
+
+    function _setI18nText(node, key, params) {
+        node.setAttribute('data-i18n', key);
+        if (params) node.setAttribute('data-i18n-params', JSON.stringify(params));
+        else node.removeAttribute('data-i18n-params');
+        var text = _c._t(key, params || undefined);
+        node.textContent = text === key ? '' : text;
+    }
+
+    function _brokenPackReason(entry) {
+        var key = _BROKEN_REASON_KEYS[entry.code];
+        if (!key) return { key: 'brokenPack.tile', params: null };
+        var params = entry.params && typeof entry.params === 'object' ? entry.params : null;
+        if (entry.code === 'invalid_json' && !(params && params.line)) {
+            return { key: 'brokenPack.reason.unreadable', params: null };
+        }
+        return { key: key, params: params };
+    }
+
+    function _setBrokenTileOpen(tile, entry, open) {
+        tile.classList.toggle('open', open);
+        tile.setAttribute('aria-expanded', open ? 'true' : 'false');
+        var why = tile.querySelector('.hct-why');
+        var full = tile.querySelector('.hct-full');
+        if (open) {
+            var reason = _brokenPackReason(entry);
+            _setI18nText(why, reason.key, reason.params);
+        } else {
+            _setI18nText(why, 'brokenPack.tile', null);
+        }
+        if (full) {
+            if (open) full.removeAttribute('hidden');
+            else full.setAttribute('hidden', '');
+        }
+    }
+
+    function _brokenPackTile(entry) {
+        var tile = document.createElement('button');
+        tile.type = 'button';
+        tile.className = 'hero-cat-tile hero-broken-tile';
+        tile.setAttribute('aria-disabled', 'true');
+        tile.setAttribute('aria-expanded', 'false');
+        tile.dataset.brokenFile = String(entry.file || '');
+        var folder = String(entry.folder || '');
+        if (folder && folder.charAt(folder.length - 1) !== '/') folder += '/';
+        tile.innerHTML = '<span class="hct-icon">' + _BROKEN_ICON_SVG + '</span>' +
+            '<span class="hct-name"></span>' +
+            '<span class="hct-why"></span>' +
+            '<span class="hct-full" hidden>' +
+            (entry.code === 'invalid_json'
+                ? '<span class="hct-hint" data-i18n="brokenPack.jsonHint"></span> '
+                : '') +
+            '<span class="hct-fix" data-i18n="brokenPack.fix"></span>' +
+            '<span class="hct-folder"></span>' +
+            '</span>';
+        tile.querySelector('.hct-name').textContent = String(entry.file || '');
+        tile.querySelector('.hct-folder').textContent = folder;
+        var hint = tile.querySelector('.hct-hint');
+        if (hint) _setI18nText(hint, 'brokenPack.jsonHint', null);
+        _setI18nText(tile.querySelector('.hct-fix'), 'brokenPack.fix', null);
+        _setBrokenTileOpen(tile, entry, false);
+        tile.addEventListener('click', function () {
+            _setBrokenTileOpen(tile, entry, tile.getAttribute('aria-expanded') !== 'true');
+        });
+        return tile;
+    }
+
+    function appendBrokenPackTiles(container) {
+        if (!container) return;
+        _brokenPacks().forEach(function (entry) {
+            if (!entry || !entry.file) return;
+            container.appendChild(_brokenPackTile(entry));
+        });
+    }
+
     function buildHeroPackChips() {
         if (!_c.els.heroPackChips || !_c.els.categoryChips) return;
         _c.els.heroPackChips.innerHTML = '';
@@ -400,6 +499,7 @@
                 syncHeroPackChips();
             }
         }
+        appendBrokenPackTiles(_c.els.heroPackChips);
         if (window.QuizifyPackSubmit && typeof window.QuizifyPackSubmit.appendWishTile === 'function') {
             window.QuizifyPackSubmit.appendWishTile(_c.els.heroPackChips);
         }

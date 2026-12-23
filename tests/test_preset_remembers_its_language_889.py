@@ -235,6 +235,8 @@ function updatePackUIScaling(v) {{ calls.push(['scaling', v]); }}
 function buildHeroPackChips() {{ calls.push(['heroChips', selectedLanguage]); }}
 function updateSettingsSummary() {{}}
 function updateCategorySummary() {{}}
+// #1562: no broken host packs on this page.
+function appendBrokenPackTiles() {{}}
 function markActivePreset() {{}}
 function _applyPreset() {{ calls.push(['applyPreset']); }}
 let posted = null;
