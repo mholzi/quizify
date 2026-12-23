@@ -62,6 +62,7 @@ const GITHUB_ISSUES_API = `https://api.github.com/repos/${REPO}/issues`;
 const MAX_QUESTIONS = 500;
 const MIN_QUESTIONS = 1;
 const ANSWERS_PER_QUESTION = 3;
+const MAX_AUTHOR_CHARS = 40; // #1565, mirrors const.py PACK_AUTHOR_MAX_CHARS
 const MAX_BYTES = 1_048_576; // 1 MiB
 
 // Pack-request caps (#579) — mirror REQUEST_MAX_* in const.py.
@@ -112,6 +113,11 @@ function validatePack(pack) {
   if (typeof pack.name !== 'string' || !pack.name.trim()) return "Field 'name' is required.";
   const lang = pack.language === undefined ? 'de' : pack.language;
   if (typeof lang !== 'string' || !lang.trim()) return "Field 'language' must be a non-empty string.";
+  // #1565: optional credit line from the composer's name field.
+  if (pack.author !== undefined && pack.author !== null) {
+    if (typeof pack.author !== 'string') return "Field 'author' must be a string when present.";
+    if (pack.author.length > MAX_AUTHOR_CHARS) return `Field 'author' exceeds ${MAX_AUTHOR_CHARS} characters.`;
+  }
   const qs = pack.questions;
   if (!Array.isArray(qs) || qs.length < MIN_QUESTIONS) return "Field 'questions' must be a non-empty list.";
   if (qs.length > MAX_QUESTIONS) return `Too many questions (max ${MAX_QUESTIONS}).`;
@@ -194,6 +200,10 @@ function buildIssue(pack) {
     `| **Name** | ${esc(pack.name)} |`,
     `| **Language** | ${esc(pack.language || 'de')} |`,
     `| **Questions** | ${qs.length} |`,
+    // #1565: shown in the pack picker as "by <name>"; check it before merging.
+    ...(typeof pack.author === 'string' && pack.author.trim()
+      ? [`| **Author** | ${esc(pack.author.trim())} |`]
+      : []),
     '', '### Questions', '',
   ];
   qs.forEach((q, i) => {

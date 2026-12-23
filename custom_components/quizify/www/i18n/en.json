@@ -174,7 +174,8 @@
     "scoringSomeGone": "{names} disconnected, {present} of {total} here",
     "scoringPodium": "Otherwise on the podium",
     "packNewsYoursAccepted": "Your pack “{name}” was accepted. Thank you!",
-    "packNewsYoursArrived": "Your pack “{name}” is in the game now."
+    "packNewsYoursArrived": "Your pack “{name}” is in the game now.",
+    "packAuthor": "by {author}"
   },
   "difficulties": {
     "easy": "Easy",
@@ -732,7 +733,9 @@
       "success": "Request sent — thanks! It shows up in the list below.",
       "failed": "Could not send the request.",
       "tooLong": "Too long — please shorten it."
-    }
+    },
+    "authorLabel": "Your name in the pack (optional)",
+    "authorHint": "Shown in the pack picker for everyone who plays your pack. Leave it empty to stay unnamed."
   },
   "lightning": {
     "title": "Lightning round",

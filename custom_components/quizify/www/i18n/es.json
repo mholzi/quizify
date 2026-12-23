@@ -174,7 +174,8 @@
     "scoringSomeGone": "Sin conexión: {names} · {present} de {total} aquí",
     "scoringPodium": "Si no, estará en el podio",
     "packNewsYoursAccepted": "Tu paquete «{name}» ha sido aceptado. ¡Gracias!",
-    "packNewsYoursArrived": "Tu paquete «{name}» ya viene incluido."
+    "packNewsYoursArrived": "Tu paquete «{name}» ya viene incluido.",
+    "packAuthor": "de {author}"
   },
   "difficulties": {
     "easy": "Fácil",
@@ -732,7 +733,9 @@
       "success": "Petición enviada — ¡gracias! Aparece en la lista de abajo.",
       "failed": "No se pudo enviar la petición.",
       "tooLong": "Demasiado largo — acórtalo, por favor."
-    }
+    },
+    "authorLabel": "Tu nombre en el paquete (opcional)",
+    "authorHint": "Aparece en la selección de paquetes para todos los que jueguen con tu paquete. Déjalo vacío para no aparecer."
   },
   "lightning": {
     "title": "Ronda relámpago",

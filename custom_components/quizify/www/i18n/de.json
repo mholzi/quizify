@@ -174,7 +174,8 @@
     "scoringSomeGone": "{names} getrennt, {present} von {total} da",
     "scoringPodium": "Steht sonst auf dem Podium",
     "packNewsYoursAccepted": "Dein Pack „{name}“ ist angenommen. Danke!",
-    "packNewsYoursArrived": "Dein Pack „{name}“ ist jetzt dabei."
+    "packNewsYoursArrived": "Dein Pack „{name}“ ist jetzt dabei.",
+    "packAuthor": "von {author}"
   },
   "difficulties": {
     "easy": "Einfach",
@@ -732,7 +733,9 @@
       "success": "Wunsch ist raus — danke! Du siehst ihn unten in der Liste.",
       "failed": "Wunsch konnte nicht gesendet werden.",
       "tooLong": "Zu lang — bitte kürzer fassen."
-    }
+    },
+    "authorLabel": "Dein Name im Pack (optional)",
+    "authorHint": "Steht in der Pack-Auswahl bei allen, die dein Pack spielen. Leer lassen, dann ohne Namen."
   },
   "lightning": {
     "title": "Blitzrunde",

@@ -4389,6 +4389,16 @@ footer {
 .hpt-sky   .hct-icon { background: rgba(127, 168, 196, 0.18); color: var(--sky-ink); }
 .hpt-sun   .hct-icon { background: rgba(232, 196, 127, 0.24); color: var(--sun-ink); }
 
+.hct-author {
+    max-width: 100%;
+    font-size: var(--fs-1);
+    line-height: 1.2;
+    color: var(--color-text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
 .hero-wish-tile {
     display: flex;
     flex-direction: column;
@@ -7656,6 +7666,13 @@ body:not(.is-admin) .pl-result { padding-bottom: 16px; }
 .pack-submit-confirm {
     font-size: var(--fs-2);
     color: var(--color-text-secondary);
+    margin: 0 0 var(--space-md, 16px);
+}
+.pack-submit-author { margin-bottom: var(--space-xs, 4px); }
+.pack-submit-hint {
+    font-size: var(--fs-1);
+    color: var(--color-text-muted);
+    line-height: 1.4;
     margin: 0 0 var(--space-md, 16px);
 }
 .pack-submit-status {

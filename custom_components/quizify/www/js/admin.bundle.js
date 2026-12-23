@@ -440,6 +440,24 @@
         });
     }
 
+    function _appendAuthorSpan(parent, author, className) {
+        var line = document.createElement('span');
+        line.className = className;
+        line.setAttribute('data-i18n', 'admin.packAuthor');
+        line.setAttribute('data-i18n-params', JSON.stringify({ author: author }));
+        var text = _c._t('admin.packAuthor', { author: author });
+        line.textContent = text === 'admin.packAuthor' ? author : text;
+        parent.appendChild(line);
+        return line;
+    }
+
+    function _addAuthorLine(chip, tile) {
+        var author = chip && chip.dataset.author;
+        if (!author) return;
+        var line = _appendAuthorSpan(tile, author, 'hct-author');
+        line.title = author;
+    }
+
     function buildHeroPackChips() {
         if (!_c.els.heroPackChips || !_c.els.categoryChips) return;
         _c.els.heroPackChips.innerHTML = '';
@@ -473,6 +491,7 @@
             tileCount.textContent = count;
             _carryI18nKey(nameEl, tileName);
             _carryI18nKey(countEl, tileCount);
+            _addAuthorLine(cat, tile);
             var seasonLabel = _heroSeasonLabel(value);
             if (seasonLabel) _applySeasonalBadge(tile, seasonLabel);
             tile.addEventListener('click', function () {
@@ -546,7 +565,10 @@
         }
         if (descEl) {
             descEl.removeAttribute('data-i18n');
-            descEl.textContent = countEl ? countEl.textContent : '';
+            var desc = countEl ? countEl.textContent : '';
+            var author = chip.dataset.author;
+            descEl.textContent = (desc && author) ? desc + ' \u00b7 ' : desc;
+            if (author) _appendAuthorSpan(descEl, author, 'hero-feature-author');
         }
         if (eyebrow && eyebrow.children.length > 1) {
             var tag = eyebrow.children[1];

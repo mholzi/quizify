@@ -812,6 +812,14 @@ body:not(.is-admin) .pl-result { padding-bottom: 16px; }
     color: var(--color-text-secondary);
     margin: 0 0 var(--space-md, 16px);
 }
+/* #1565: the optional name field sits under the question, its hint under it. */
+.pack-submit-author { margin-bottom: var(--space-xs, 4px); }
+.pack-submit-hint {
+    font-size: var(--fs-1);
+    color: var(--color-text-muted);
+    line-height: 1.4;
+    margin: 0 0 var(--space-md, 16px);
+}
 .pack-submit-status {
     margin-top: var(--space-sm, 8px);
     font-size: var(--fs-2);

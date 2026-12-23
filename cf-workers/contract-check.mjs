@@ -59,6 +59,9 @@ function applyMalformation(pack, spec) {
     case 'blank_first_question_text':
       p.questions[0].question = '   ';
       break;
+    case 'set_field':
+      p[spec.field] = spec.value;
+      break;
     default:
       fail(`unknown malformation kind: ${spec.kind}`);
   }
@@ -76,6 +79,7 @@ function extractConst(name) {
 const MIN_QUESTIONS = extractConst('MIN_QUESTIONS');
 const MAX_QUESTIONS = extractConst('MAX_QUESTIONS');
 const ANSWERS_PER_QUESTION = extractConst('ANSWERS_PER_QUESTION');
+const MAX_AUTHOR_CHARS = extractConst('MAX_AUTHOR_CHARS');
 
 // Extract the validatePack function definition verbatim.
 const fnMatch = workerSrc.match(/function validatePack\(pack\)\s*\{[\s\S]*?\n\}/);
@@ -86,9 +90,15 @@ const makeValidator = new Function(
   'MIN_QUESTIONS',
   'MAX_QUESTIONS',
   'ANSWERS_PER_QUESTION',
+  'MAX_AUTHOR_CHARS',
   `${fnMatch[0]}\nreturn validatePack;`,
 );
-const validatePack = makeValidator(MIN_QUESTIONS, MAX_QUESTIONS, ANSWERS_PER_QUESTION);
+const validatePack = makeValidator(
+  MIN_QUESTIONS,
+  MAX_QUESTIONS,
+  ANSWERS_PER_QUESTION,
+  MAX_AUTHOR_CHARS,
+);
 
 // 1. Canonical fixture must be accepted.
 const okErr = validatePack(fixture);

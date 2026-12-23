@@ -1383,6 +1383,18 @@
 .hpt-sky   .hct-icon { background: rgba(127, 168, 196, 0.18); color: var(--sky-ink); }
 .hpt-sun   .hct-icon { background: rgba(232, 196, 127, 0.24); color: var(--sun-ink); }
 
+/* #1565: the pack's optional credit under the count, "by <name>". Body text in
+   muted grey, one line, cut with "…" (the name is capped at 40 characters). */
+.hct-author {
+    max-width: 100%;
+    font-size: var(--fs-1);
+    line-height: 1.2;
+    color: var(--color-text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
 /* #1127: the dashed "Missing a topic? / Ask for a pack" tile that closes the
    grid (pack-submit.js appendWishTile). Same box as a pack tile, but dashed
    coral and never "selected" — tapping it opens the request card instead. */

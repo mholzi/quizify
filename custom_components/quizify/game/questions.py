@@ -14,7 +14,11 @@ from datetime import date
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
-from ..const import ANSWERS_PER_QUESTION, DEFAULT_AVOID_RECENT_REPEATS
+from ..const import (
+    ANSWERS_PER_QUESTION,
+    DEFAULT_AVOID_RECENT_REPEATS,
+    PACK_AUTHOR_MAX_CHARS,
+)
 from ..storage import read_json, write_json
 from .seasons import is_in_season, parse_season
 
@@ -273,6 +277,20 @@ def _normalize_icon_key(raw: object) -> str:
     if isinstance(raw, str) and re.fullmatch(r"[a-z]{1,20}", raw):
         return raw
     return ""
+
+
+def _normalize_author(raw: object) -> str:
+    """A pack's optional ``author`` credit (#1565), or "" when absent.
+
+    Whitespace runs collapse to one space (a newline must not break the tile
+    line) and the name is capped at ``PACK_AUTHOR_MAX_CHARS``; the composer and
+    both submit validators already refuse longer names, so the cap only ever
+    trims a hand-edited file.
+    """
+    if not isinstance(raw, str):
+        return ""
+    name = " ".join(raw.split())
+    return name[:PACK_AUTHOR_MAX_CHARS].strip()
 
 
 def _normalize_season(raw: object) -> dict | None:
@@ -620,6 +638,9 @@ class QuestionBank:
         icon_key = _normalize_icon_key(raw.get("icon"))
         if icon_key:
             meta["icon"] = icon_key
+        author = _normalize_author(raw.get("author"))
+        if author:
+            meta["author"] = author
         # Optional recurring seasonal window (#276). Parsed + validated here so
         # a malformed window is dropped at load time; the normalised MM-DD form
         # is stored on the pack metadata (date-agnostic) and the date check
@@ -1022,6 +1043,9 @@ class QuestionBank:
             community_icon = _normalize_icon_key(raw.get("icon"))
             if community_icon:
                 community_meta["icon"] = community_icon
+            community_author = _normalize_author(raw.get("author"))
+            if community_author:
+                community_meta["author"] = community_author
             community_season = _normalize_season(raw.get("season"))
             if community_season is not None:
                 community_meta["season"] = community_season

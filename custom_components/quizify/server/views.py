@@ -847,6 +847,10 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
         mc_count = meta.get("mc_count")
         if isinstance(mc_count, int) and not isinstance(mc_count, bool):
             attrs += f' data-mc-count="{int(mc_count)}"'
+        # #1565: the pack's optional credit, shown as "by <name>" on the tile.
+        author = meta.get("author")
+        if isinstance(author, str) and author.strip():
+            attrs += f' data-author="{_html.escape(author.strip(), quote=True)}"'
         cards.append(
             f'<button type="button" class="chip" {attrs}>'
             f'<span class="pack-card-icon">{icon}</span>'

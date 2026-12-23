@@ -53,6 +53,7 @@ from ..const import (
     ERR_SUBMIT_GITHUB_ERROR,
     ERR_SUBMIT_INVALID_FORMAT,
     ERR_SUBMIT_RATE_LIMITED,
+    PACK_AUTHOR_MAX_CHARS,
     RECORD_KIND_REQUEST,
     RECORD_KIND_SUBMISSION,
     REQUEST_MAX_LANGUAGE_CHARS,
@@ -159,6 +160,16 @@ def validate_pack(pack: object) -> tuple[bool, list[str]]:
     language = pack.get("language", "de")
     if not isinstance(language, str) or not language.strip():
         errors.append("Field 'language' must be a non-empty string.")
+
+    # #1565: optional credit line, filled from the composer's name field.
+    author = pack.get("author")
+    if author is not None:
+        if not isinstance(author, str):
+            errors.append("Field 'author' must be a string when present.")
+        elif len(author) > PACK_AUTHOR_MAX_CHARS:
+            errors.append(
+                f"Field 'author' exceeds {PACK_AUTHOR_MAX_CHARS} characters."
+            )
 
     questions = pack.get("questions")
     if not isinstance(questions, list) or not questions:
@@ -656,6 +667,8 @@ async def submit_config_view(request: web.Request) -> web.Response:
                 # the client learns both sets of limits in one call.
                 "max_theme_chars": REQUEST_MAX_THEME_CHARS,
                 "max_notes_chars": REQUEST_MAX_NOTES_CHARS,
+                # #1565: the composer's optional "your name in the pack" field.
+                "max_author_chars": PACK_AUTHOR_MAX_CHARS,
             },
         }
     )
