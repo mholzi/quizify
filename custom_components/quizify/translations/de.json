@@ -66,7 +66,7 @@
         },
         "pause": {
             "name": "Spiel pausieren",
-            "description": "Pausiert die aktive Frage und friert den Timer aller Spieler ein. Verknüpfe es mit einem Fernbedienungs-Button, Dashboard-Button oder Assist-Satz. Funktioniert nur, während eine Frage läuft."
+            "description": "Pausiert die aktive Frage und friert den Timer aller Spieler ein. Verknüpfe es mit einem Fernbedienungs-Button, Dashboard-Button oder Assist-Satz. Funktioniert, solange eine Uhr läuft: bei einer Frage, beim Einsatz in der Finalrunde, im Heißen Stuhl und in der Blitzrunde."
         },
         "resume": {
             "name": "Spiel fortsetzen",

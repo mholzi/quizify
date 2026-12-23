@@ -723,8 +723,6 @@
     var pu = window.QuizifyPlayerUtils;
     var state = pu.state;
 
-    var _GUEST_FALLBACK_COLOR = '#A89E89';
-
     function _renderHeroAndOrbits(players, data) {
         var hero = document.getElementById('pl-mega-avatar');
         var nameEl = document.getElementById('pl-mega-name');
@@ -784,186 +782,18 @@
             alsoEl.textContent = t(alsoKey, alsoParams);
         }
 
-        var amHost = !!(me && me.is_admin === true);
-        var anyAway = false;
-
         orbits.innerHTML = others.map(function (p) {
             var initial = (p.name || '?').charAt(0).toUpperCase();
-            var bg = p.color || _GUEST_FALLBACK_COLOR;
+            var bg = p.color || '#A89E89';
             var awayClass = p.connected === false ? ' is-away' : '';
             var hostClass = p.is_admin ? ' is-host' : '';
             var hostMark = p.is_admin ? '<span class="pl-orbit-host" aria-hidden="true">👑</span>' : '';
-            var kickable = amHost && !p.is_admin;
-            if (kickable && p.connected === false) anyAway = true;
-            var kickAttrs = kickable
-                ? ' role="button" tabindex="0" aria-haspopup="dialog"'
-                : '';
-            return '<div class="pl-orbit' + awayClass + hostClass
-                + (kickable ? ' is-kickable' : '') + '" data-player="' + _escape(p.name) + '"'
-                + kickAttrs + '>' +
+            return '<div class="pl-orbit' + awayClass + hostClass + '" data-player="' + _escape(p.name) + '">' +
                 '<span class="pl-orbit-av" style="background:' + bg + '">' + _escape(initial) + '</span>' +
                 '<span class="pl-orbit-nm">' + _escape(p.name || '') + '</span>' +
                 hostMark +
             '</div>';
         }).join('');
-
-        var kickHint = document.getElementById('pl-kick-hint');
-        if (kickHint) kickHint.classList.toggle('hidden', !(amHost && anyAway));
-
-        _syncKickSheet(players, amHost);
-    }
-
-    var _kickTarget = null;
-    var _kickPending = null;
-    var _kickPendingTimer = null;
-    var _kickTrigger = null;
-    var _kickKeyHandler = null;
-    var _lastPlayers = [];
-
-    function _findPlayer(players, name) {
-        for (var i = 0; i < players.length; i++) {
-            if (players[i] && players[i].name === name) return players[i];
-        }
-        return null;
-    }
-
-    function _paintKickSheet(p) {
-        var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-        var av = document.getElementById('kick-sheet-avatar');
-        var nm = document.getElementById('kick-sheet-name');
-        var st = document.getElementById('kick-sheet-status');
-        var hint = document.getElementById('kick-sheet-rejoin');
-        var name = p.name || '';
-        if (av) {
-            av.textContent = (name || '?').charAt(0).toUpperCase();
-            av.style.background = p.color || _GUEST_FALLBACK_COLOR;
-        }
-        if (nm) nm.textContent = name;
-        if (st) {
-            var away = p.connected === false;
-            var key = away ? 'lobby.away' : 'lobby.connected';
-            st.setAttribute('data-i18n', key);
-            st.textContent = t(key);
-            st.classList.toggle('is-away', away);
-        }
-        if (hint) {
-            var params = { name: name };
-            hint.setAttribute('data-i18n', 'lobby.kickRejoinHint');
-            hint.setAttribute('data-i18n-params', JSON.stringify(params));
-            hint.textContent = t('lobby.kickRejoinHint', params);
-        }
-    }
-
-    function openKickSheet(name, triggerEl) {
-        var modal = document.getElementById('kick-sheet');
-        if (!modal) return;
-        var p = _findPlayer(_lastPlayers, name);
-        if (!p || p.is_admin) return;
-        _kickTarget = name;
-        _kickTrigger = triggerEl || null;
-        _paintKickSheet(p);
-        modal.classList.remove('hidden');
-
-        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
-        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
-        setTimeout(function () { if (cancelBtn && cancelBtn.focus) cancelBtn.focus(); }, 0);
-
-        if (_kickKeyHandler) document.removeEventListener('keydown', _kickKeyHandler, true);
-        _kickKeyHandler = function (e) {
-            if (e.key === 'Escape') {
-                e.preventDefault();
-                closeKickSheet();
-                return;
-            }
-            if (e.key !== 'Tab' || !confirmBtn || !cancelBtn) return;
-            var active = document.activeElement;
-            if (e.shiftKey) {
-                if (active === confirmBtn || !modal.contains(active)) {
-                    e.preventDefault();
-                    cancelBtn.focus();
-                }
-            } else if (active === cancelBtn || !modal.contains(active)) {
-                e.preventDefault();
-                confirmBtn.focus();
-            }
-        };
-        document.addEventListener('keydown', _kickKeyHandler, true);
-    }
-
-    function closeKickSheet() {
-        var modal = document.getElementById('kick-sheet');
-        var wasOpen = _kickTarget !== null;
-        _kickTarget = null;
-        if (modal) modal.classList.add('hidden');
-        if (_kickKeyHandler) {
-            document.removeEventListener('keydown', _kickKeyHandler, true);
-            _kickKeyHandler = null;
-        }
-        var trigger = _kickTrigger;
-        _kickTrigger = null;
-        if (wasOpen && trigger && trigger.focus && document.body
-                && document.body.contains && document.body.contains(trigger)) {
-            trigger.focus();
-        }
-    }
-
-    function _syncKickSheet(players, amHost) {
-        _lastPlayers = players || [];
-        if (_kickTarget !== null) {
-            var p = _findPlayer(players, _kickTarget);
-            if (!p || p.is_admin || !amHost) {
-                _kickTrigger = null;
-                closeKickSheet();
-            } else {
-                _paintKickSheet(p);
-            }
-        }
-        if (_kickPending !== null && !_findPlayer(players, _kickPending)) {
-            var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-            pu.showToast(t('lobby.kickDone', { name: _kickPending }));
-            _kickPending = null;
-        }
-    }
-
-    function setupKickSheet(sendFn) {
-        var orbits = document.getElementById('player-list');
-        if (orbits) {
-            var openFrom = function (e) {
-                var el = e.target && e.target.closest
-                    ? e.target.closest('.pl-orbit.is-kickable')
-                    : null;
-                if (!el) return false;
-                openKickSheet(el.getAttribute('data-player') || '', el);
-                return true;
-            };
-            orbits.addEventListener('click', openFrom);
-            orbits.addEventListener('keydown', function (e) {
-                if (e.key !== 'Enter' && e.key !== ' ') return;
-                if (openFrom(e)) e.preventDefault();
-            });
-        }
-
-        var modal = document.getElementById('kick-sheet');
-        var backdrop = modal ? modal.querySelector('.qz-modal-backdrop') : null;
-        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
-        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
-        if (backdrop) backdrop.addEventListener('click', closeKickSheet);
-        if (cancelBtn) cancelBtn.addEventListener('click', closeKickSheet);
-        if (confirmBtn) confirmBtn.addEventListener('click', function () {
-            var name = _kickTarget;
-            if (!name) return;
-            if (!state.ws || state.ws.readyState !== WebSocket.OPEN) {
-                var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-                pu.showToast(t('connection.reconnecting'), 2500);
-                return;
-            }
-            _kickPending = name;
-            if (_kickPendingTimer) clearTimeout(_kickPendingTimer);
-            _kickPendingTimer = setTimeout(function () { _kickPending = null; }, 5000);
-            _kickTrigger = null;
-            closeKickSheet();
-            sendFn('kick_player', { player_name: name });
-        });
     }
 
     function renderAllTime(standing, elementId) {
@@ -1319,7 +1149,6 @@
         setupQRModal();
         setupInviteModal();
         setupAdminControls(sendFn);
-        setupKickSheet(sendFn);
         pu.setupCollapsibles();
     }
 
@@ -1332,8 +1161,7 @@
         setupInviteSection: setupInviteSection,
         updateAdminControls: updateAdminControls,
         rearmStartButton: rearmStartButton,
-        closeInviteModal: closeInviteModal,
-        closeKickSheet: closeKickSheet
+        closeInviteModal: closeInviteModal
     };
 
 })();
@@ -2416,16 +2244,29 @@
         return [_aaHeader, _aaButton].filter(Boolean);
     }
 
-    function syncAutoAdvance(status) {
+    function syncAutoAdvance(status, held) {
         _aaRings().forEach(function (ring) {
             if (status) ring.start(status); else ring.stop();
         });
+        var isHeld = !!held && !status;
+        var isHost = !!state.isAdmin;
+        var heldTag = document.getElementById('header-auto-advance-held');
+        if (heldTag) heldTag.hidden = !isHeld;
+        var heldHint = document.getElementById('reveal-held-hint');
+        if (heldHint) heldHint.hidden = !(isHeld && isHost);
+        var holdBtn = document.getElementById('hold-auto-advance-btn');
+        var canHold = !!status && isHost;
+        if (holdBtn) holdBtn.hidden = !canHold;
+        var bar = document.getElementById('reveal-admin-controls');
+        if (bar) bar.classList.toggle('has-hold', canHold);
     }
 
     function stopAutoAdvanceUnlessRevealing() {
         var view = document.getElementById('reveal-view');
         if (view && !view.classList.contains('hidden')) return;
-        if ((_aaHeader && _aaHeader.running()) || (_aaButton && _aaButton.running())) {
+        var heldTag = document.getElementById('header-auto-advance-held');
+        if ((_aaHeader && _aaHeader.running()) || (_aaButton && _aaButton.running()) ||
+            (heldTag && !heldTag.hidden)) {
             syncAutoAdvance(null);
         }
     }
@@ -3428,9 +3269,7 @@
         var qText = el('question-text');
         if (qText && msg.question) qText.textContent = msg.question;
         var qCat = el('question-category');
-        if (qCat) qCat.textContent = msg.category || '';
-        var game = window.QuizifyPlayerGame;
-        if (game && game.paintDifficultyBadge) game.paintDifficultyBadge(msg.difficulty);
+        if (qCat) qCat.textContent = '';
         paintQuestionImage(msg.image_url);
         var estimateSection = el('estimate-container');
         if (estimateSection) estimateSection.classList.add('hidden');
@@ -4408,7 +4247,11 @@
         var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
         var round = data.round_num || 0;
 
-        if (_wagerState.active && _wagerState.round === round) return;
+        if (_wagerState.active && _wagerState.round === round) {
+            var left = data.window_duration || 0;
+            if (left > 0) startCountdown(Date.now() + left * 1000);
+            return;
+        }
         _wagerState = { active: true, submitted: false, pct: 0, round: round };
 
         var categoryEl = document.getElementById('question-category');
@@ -5147,7 +4990,6 @@
         updateTimer: updateTimer,
         renderQuestion: renderQuestion,
         renderQuestionImageBanner: renderQuestionImageBanner,
-        paintDifficultyBadge: paintDifficultyBadge,
         renderWagerWindow: renderWagerWindow,
         takeWagerStake: takeWagerStake,
         clearRevealBlur: clearRevealBlur,
@@ -5480,12 +5322,12 @@
                 break;
 
             case 'auto_advance':
-                reveal.syncAutoAdvance(msg.auto_advance || null);
+                reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.held);
                 break;
 
             case 'round_summary':
                 handleRoundSummary(msg);
-                reveal.syncAutoAdvance(msg.auto_advance || null);
+                reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.auto_advance_held);
                 if (msg.next_image_url && window.QuizifyPlayerGame
                     && QuizifyPlayerGame.preloadNextImage) {
                     QuizifyPlayerGame.preloadNextImage(msg.next_image_url);
@@ -5554,14 +5396,17 @@
 
             case 'hot_seat_result':
                 if (hotSeat) hotSeat.handleResult(msg);
+                setHostPause(false);
                 break;
 
             case 'lightning_splash':
                 if (lightning) lightning.handleLightningSplash(msg);
+                setLightningHostBar(false);
                 break;
 
             case 'lightning_question':
                 if (lightning) lightning.handleLightningQuestion(msg);
+                setLightningHostBar(true);
                 break;
             case 'lightning_tick':
                 if (lightning) lightning.handleLightningTick(msg);
@@ -5574,6 +5419,7 @@
                 break;
             case 'lightning_recap':
                 if (lightning) lightning.handleLightningRecap(msg);
+                setLightningHostBar(false);
                 break;
 
             case 'guess_accepted':
@@ -5642,8 +5488,9 @@
         _rememberHostFlag(msg);
         _rememberRoster(msg);
         setResetStage(STAGE_RESET_AFFORDANCES[msg.phase] ? msg.phase : null);
-        clearStalePanelsForPhase(msg.phase);
-        if (msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet) lobby.closeKickSheet();
+        clearStalePanelsForPhase(
+            (msg.phase === 'PAUSED' && msg.pause_where && msg.pause_where.phase) || msg.phase
+        );
 
         switch (msg.phase) {
             case 'LOBBY':
@@ -5699,7 +5546,9 @@
                 game.stopCountdown();
                 pu.showView('reveal-view');
                 reveal.updateRevealView(msg);
-                if ('auto_advance' in msg) reveal.syncAutoAdvance(msg.auto_advance || null);
+                if ('auto_advance' in msg) {
+                    reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.auto_advance_held);
+                }
                 disarmResetAffordance('paused-reset-btn');
                 break;
 
@@ -5714,7 +5563,9 @@
                         num_questions: msg.lightning.num_questions,
                         seconds_per_question: msg.lightning.seconds_per_question
                     });
+                    setLightningHostBar(false);
                 } else if (lightning && msg.lightning) {
+                    setLightningHostBar(true);
                     var lq = msg.lightning.question;
                     lightning.handleLightningQuestion({
                         question_text: lq ? lq.text : '',
@@ -5734,6 +5585,7 @@
 
             case 'LIGHTNING_RECAP':
                 if (lightning) lightning.handleLightningRecap({ recap: msg.lightning_recap });
+                setLightningHostBar(false);
                 break;
 
             case 'HOT_SEAT_AUCTION':
@@ -5750,7 +5602,7 @@
                 var inReveal = msg.phase === 'HOT_SEAT_REVEAL';
                 if (nextRoundHS) nextRoundHS.classList.toggle('hidden', !inReveal);
                 if (skipHS) skipHS.classList.toggle('hidden', inReveal);
-                if (pauseHS) pauseHS.classList.add('hidden');
+                if (pauseHS) pauseHS.classList.toggle('hidden', inReveal);
                 if (resumeHS) resumeHS.classList.add('hidden');
                 break;
 
@@ -5900,7 +5752,7 @@
             skipLabel.setAttribute('data-i18n', 'admin.closeBets');
             skipLabel.textContent = window.QuizifyI18n.t('admin.closeBets');
         }
-        if (pauseBtn) pauseBtn.classList.add('hidden');
+        if (pauseBtn) pauseBtn.classList.toggle('hidden', !state.isAdmin);
         if (resumeBtn) resumeBtn.classList.add('hidden');
 
         var reactionBar = document.getElementById('reaction-bar');
@@ -6044,6 +5896,23 @@
         if (adminBar) adminBar.classList.add('hidden');
     }
 
+    function setHostPause(on) {
+        var pauseBtn = document.getElementById('pause-game-btn');
+        var resumeBtn = document.getElementById('resume-game-btn');
+        if (pauseBtn) pauseBtn.classList.toggle('hidden', !(on && state.isAdmin));
+        if (resumeBtn) resumeBtn.classList.add('hidden');
+    }
+
+    function setLightningHostBar(live) {
+        var bar = document.getElementById('admin-control-bar');
+        if (bar) bar.classList.toggle('hidden', !(live && state.isAdmin));
+        ['next-round-admin-btn', 'skip-question-btn'].forEach(function (id) {
+            var btn = document.getElementById(id);
+            if (btn) btn.classList.add('hidden');
+        });
+        setHostPause(live);
+    }
+
     function updatePausedView(data) {
         var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
         var titleEl = document.getElementById('pause-title');
@@ -6053,6 +5922,14 @@
         var hintKey = isDisconnect ? 'admin.pausedHostHint' : 'admin.pausedHint';
         if (titleEl) titleEl.textContent = t(titleKey);
         if (messageEl) messageEl.textContent = t(hintKey);
+        var whereEl = document.getElementById('pause-where');
+        if (whereEl) {
+            var shared = window.QuizifyRenderShared;
+            var where = (shared && shared.pauseWhereText)
+                ? shared.pauseWhereText(data.pause_where) : '';
+            whereEl.textContent = where;
+            whereEl.hidden = !where;
+        }
 
         if (isDisconnect && !state.isAdmin) {
             armResetAffordance('paused-reset-btn');
@@ -6810,6 +6687,11 @@
             nextRoundBtn.addEventListener('click', function () {
                 pu.hostStep(nextRoundBtn, send, 'next_round');
             });
+        }
+
+        var holdBtn = document.getElementById('hold-auto-advance-btn');
+        if (holdBtn) {
+            holdBtn.addEventListener('click', function () { send('hold_auto_advance', {}); });
         }
 
         [['void-question-btn', 'void'], ['hotseat-void-btn', 'voidHotSeat']].forEach(function (pair) {

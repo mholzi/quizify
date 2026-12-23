@@ -1430,8 +1430,8 @@ class QuizifyWebSocketHandler(PortForwardingMixin):
             lambda self, ws, data, gs: self.handle_set_scoring(ws, data, gs),
             HostCapability.HOST,
         ),
-        "void_question": (  # #1560: the host voids the question on the reveal
-            PortForwardingMixin.handle_void_question, HostCapability.HOST),
+        "void_question": (PortForwardingMixin.handle_void, HostCapability.HOST),
+        "hold_auto_advance": (PortForwardingMixin.handle_hold, HostCapability.HOST),
         MSG_CONFIGURE_TTS: (
             lambda self, ws, data, gs: self.handle_configure_tts(ws, data, gs),
             HostCapability.ADMIN_TAB,

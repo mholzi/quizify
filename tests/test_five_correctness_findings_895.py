@@ -184,6 +184,7 @@ function setResetStage() {{}}
 function clearStalePanelsForPhase() {{}}
 function handleFinale() {{}}
 function updatePausedView() {{}}
+function setLightningHostBar() {{}}
 
 {core}
 

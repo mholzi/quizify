@@ -530,14 +530,16 @@
 
             case 'auto_advance':
                 // #1560: the host's void sheet holds the countdown, and
-                // closing it starts it over.
-                reveal.syncAutoAdvance(msg.auto_advance || null);
+                // closing it starts it over. #1558: or the host's Hold
+                // stopped it for this reveal (``held``).
+                reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.held);
                 break;
 
             case 'round_summary':
                 handleRoundSummary(msg);
                 // #1249: the server's countdown to the next question.
-                reveal.syncAutoAdvance(msg.auto_advance || null);
+                // #1558: a held reveal sent again (after a void) stays held.
+                reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.auto_advance_held);
                 // #736: the reveal is the one stretch of the round with an idle
                 // network, and the server has told us which picture comes next.
                 // Warm it here so `question_started` finds it in cache instead
@@ -641,6 +643,8 @@
 
             case 'hot_seat_result':
                 if (hotSeat) hotSeat.handleResult(msg);
+                // #1558: the chair is settled, no clock left to pause.
+                setHostPause(false);
                 // #803: the settlement leaves the room on HOT_SEAT_REVEAL,
                 // which only a host tap leaves. If the host was the seat
                 // holder and their phone died, the clock settles the stake
@@ -651,10 +655,13 @@
             // ---- Lightning Round (issue #42) ----
             case 'lightning_splash':
                 if (lightning) lightning.handleLightningSplash(msg);
+                // #1558: the intro starts by itself; no clock to pause yet.
+                setLightningHostBar(false);
                 break;
 
             case 'lightning_question':
                 if (lightning) lightning.handleLightningQuestion(msg);
+                setLightningHostBar(true);
                 break;
             case 'lightning_tick':
                 if (lightning) lightning.handleLightningTick(msg);
@@ -669,6 +676,7 @@
                 break;
             case 'lightning_recap':
                 if (lightning) lightning.handleLightningRecap(msg);
+                setLightningHostBar(false);
                 // #803: the recap waits for the host's "Continue game" and
                 // nothing else. Same dead-end as the reveal, same hatch —
                 // armed by STAGE_ENTERED_BY, not from here (#858).
@@ -786,8 +794,12 @@
         _rememberHostFlag(msg);
         _rememberRoster(msg);
         setResetStage(STAGE_RESET_AFFORDANCES[msg.phase] ? msg.phase : null);
-        // #864: and the panels the phase no longer owns.
-        clearStalePanelsForPhase(msg.phase);
+        // #864: and the panels the phase no longer owns. #1558: a pause keeps
+        // the panels of the phase it stopped in (the Hot Seat's bid, say);
+        // the resume snapshot brings that phase straight back.
+        clearStalePanelsForPhase(
+            (msg.phase === 'PAUSED' && msg.pause_where && msg.pause_where.phase) || msg.phase
+        );
         // #1561: the remove-guest sheet is lobby-only (the server refuses a
         // kick once the game runs), so it closes when the lobby does.
         if (msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet) lobby.closeKickSheet();
@@ -884,7 +896,9 @@
                 reveal.updateRevealView(msg);
                 // #1249: a phone that (re)joins mid-pause. Only a full
                 // snapshot carries the key; a leaderboard refresh does not.
-                if ('auto_advance' in msg) reveal.syncAutoAdvance(msg.auto_advance || null);
+                if ('auto_advance' in msg) {
+                    reveal.syncAutoAdvance(msg.auto_advance || null, !!msg.auto_advance_held);
+                }
                 // The hatch itself is armed by setResetStage above, which
                 // reads this same phase off the snapshot.
                 disarmResetAffordance('paused-reset-btn');
@@ -906,7 +920,10 @@
                         num_questions: msg.lightning.num_questions,
                         seconds_per_question: msg.lightning.seconds_per_question
                     });
+                    setLightningHostBar(false);
                 } else if (lightning && msg.lightning) {
+                    // #1558: End and Pause, as on a normal question.
+                    setLightningHostBar(true);
                     var lq = msg.lightning.question;
                     lightning.handleLightningQuestion({
                         question_text: lq ? lq.text : '',
@@ -931,6 +948,7 @@
 
             case 'LIGHTNING_RECAP':
                 if (lightning) lightning.handleLightningRecap({ recap: msg.lightning_recap });
+                setLightningHostBar(false);
                 break;
 
             case 'HOT_SEAT_AUCTION':
@@ -952,8 +970,9 @@
                 // who plays along — the default, since the admin tab redirects
                 // to this page on start — had no Next, no Skip and no End for
                 // the rest of the game: HOT_SEAT_REVEAL is left only by an
-                // explicit next_round. End and Skip stay; Pause does not,
-                // because the detour owns its own clock.
+                // explicit next_round. End and Skip stay. Pause too while the
+                // auction or the chair's question runs (#1558); the settlement
+                // has no clock.
                 var adminBarHS = document.getElementById('admin-control-bar');
                 if (adminBarHS) adminBarHS.classList.toggle('hidden', !state.isAdmin);
                 var nextRoundHS = document.getElementById('next-round-admin-btn');
@@ -963,7 +982,7 @@
                 var inReveal = msg.phase === 'HOT_SEAT_REVEAL';
                 if (nextRoundHS) nextRoundHS.classList.toggle('hidden', !inReveal);
                 if (skipHS) skipHS.classList.toggle('hidden', inReveal);
-                if (pauseHS) pauseHS.classList.add('hidden');
+                if (pauseHS) pauseHS.classList.toggle('hidden', inReveal);
                 if (resumeHS) resumeHS.classList.add('hidden');
                 break;
 
@@ -1200,10 +1219,10 @@
         var banner = document.getElementById('last-round-banner');
         if (banner) banner.classList.remove('hidden');
 
-        // Admin control bar: End + Skip, no Pause. Pausing a window that has
-        // no timer does nothing (the backend refuses it), and Skip is the one
-        // useful host action here — it closes the window and asks the
-        // question instead of waiting the deadline out.
+        // Admin control bar: End + Pause + Skip. Skip closes the window and
+        // asks the question instead of waiting the deadline out; Pause stops
+        // the window's clock (#1558), so nobody loses betting time to the
+        // doorbell.
         var adminBar = document.getElementById('admin-control-bar');
         if (adminBar) adminBar.classList.toggle('hidden', !state.isAdmin);
         var nextRoundAdminBtn = document.getElementById('next-round-admin-btn');
@@ -1219,7 +1238,7 @@
             skipLabel.setAttribute('data-i18n', 'admin.closeBets');
             skipLabel.textContent = window.QuizifyI18n.t('admin.closeBets');
         }
-        if (pauseBtn) pauseBtn.classList.add('hidden');
+        if (pauseBtn) pauseBtn.classList.toggle('hidden', !state.isAdmin);
         if (resumeBtn) resumeBtn.classList.add('hidden');
 
         var reactionBar = document.getElementById('reaction-bar');
@@ -1459,6 +1478,34 @@
     }
 
     // ============================================
+    // Pause outside a normal question (#1558)
+    // ============================================
+
+    /** Show or hide the host bar's Pause, with Resume hidden. */
+    function setHostPause(on) {
+        var pauseBtn = document.getElementById('pause-game-btn');
+        var resumeBtn = document.getElementById('resume-game-btn');
+        if (pauseBtn) pauseBtn.classList.toggle('hidden', !(on && state.isAdmin));
+        if (resumeBtn) resumeBtn.classList.add('hidden');
+    }
+
+    /**
+     * The host bar in the Lightning Round: End and Pause while a question
+     * runs, the same bar a normal question has, and nothing on the intro or
+     * the recap (the recap has its own Continue). Skip and Next do nothing in
+     * the round, so they stay away.
+     */
+    function setLightningHostBar(live) {
+        var bar = document.getElementById('admin-control-bar');
+        if (bar) bar.classList.toggle('hidden', !(live && state.isAdmin));
+        ['next-round-admin-btn', 'skip-question-btn'].forEach(function (id) {
+            var btn = document.getElementById(id);
+            if (btn) btn.classList.add('hidden');
+        });
+        setHostPause(live);
+    }
+
+    // ============================================
     // Paused View
     // ============================================
 
@@ -1471,6 +1518,15 @@
         var hintKey = isDisconnect ? 'admin.pausedHostHint' : 'admin.pausedHint';
         if (titleEl) titleEl.textContent = t(titleKey);
         if (messageEl) messageEl.textContent = t(hintKey);
+        // #1558: where the game stands and where the clock stopped.
+        var whereEl = document.getElementById('pause-where');
+        if (whereEl) {
+            var shared = window.QuizifyRenderShared;
+            var where = (shared && shared.pauseWhereText)
+                ? shared.pauseWhereText(data.pause_where) : '';
+            whereEl.textContent = where;
+            whereEl.hidden = !where;
+        }
 
         // #299: host-permanently-gone escape hatch. When the admin device
         // dies for good, the server lets ANY client reset after 5 min (#207,
@@ -2583,6 +2639,13 @@
             nextRoundBtn.addEventListener('click', function () {
                 pu.hostStep(nextRoundBtn, send, 'next_round');
             });
+        }
+
+        // #1558: "Hold" on a reveal that counts down. The server's
+        // auto_advance frame takes the button away and says "On hold".
+        var holdBtn = document.getElementById('hold-auto-advance-btn');
+        if (holdBtn) {
+            holdBtn.addEventListener('click', function () { send('hold_auto_advance', {}); });
         }
 
         // #1560: "Void question" under the answer, on the normal reveal and

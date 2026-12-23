@@ -209,6 +209,10 @@ class HotSeatRound:
         #: The host struck the seat question (#1560): the stake and every bet
         #: are refunded and the reveal says so.
         self.voided: bool = False
+        #: The chair's question has gone out to the room (#1558). A pause in
+        #: the four-second bid reveal resumes by sending it; a pause after it
+        #: resumes the answer clock without sending it twice.
+        self.question_sent: bool = False
 
         self._shuffle: list[int] = []
         self._clock_start: float | None = None
@@ -312,6 +316,15 @@ class HotSeatRound:
         """(Re)start the seat holder's answer window."""
         self._clock_start = time.monotonic()
         self._window = self.answer_seconds
+
+    def shift_clock(self, delta: float) -> None:
+        """Move the running window's start by ``delta`` seconds (#1558).
+
+        A pause stops the window; on resume the start moves forward by the
+        pause, so the seconds that were left are left again.
+        """
+        if self._clock_start is not None:
+            self._clock_start += delta
 
     def time_remaining(self) -> float:
         """Seconds left on whichever window is running (>= 0)."""

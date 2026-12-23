@@ -425,7 +425,7 @@ async def handle_pause_game(
     ws: web.WebSocketResponse,
     game_state: QuizifyGameState,
 ) -> None:
-    """Pause the current question. No-op if not in QUESTION_ACTIVE."""
+    """Pause the running clock. No-op outside ``PAUSABLE_PHASES`` (#1558)."""
     # Silent no-op on a non-pausable phase — the admin UI can call this
     # anytime. The service path (admin_action_pause) instead surfaces the
     # False as a ServiceValidationError.
@@ -439,15 +439,26 @@ async def admin_action_pause(
     """Pause the current question — socket-independent core (#367).
 
     Returns ``True`` if the game was paused, ``False`` if the phase wasn't
-    pausable (only QUESTION_ACTIVE is). Shared by the admin ``pause_game``
-    WS handler and the ``quizify.pause`` HA service.
+    pausable: since #1558 a question, the betting window, the Hot Seat's
+    auction and question and a Lightning question are, wherever players
+    answer or bid against a clock. Shared by the admin ``pause_game`` WS
+    handler and the ``quizify.pause`` HA service.
     """
     if not game_state.pause(reason="admin_paused"):
         return False
     # Stop sending tick updates while paused.
     # DELIBERATE SUBSET (#746): a pause freezes the clock and nothing
     # else — the round is still live and resume() restarts it.
+    # cancel_timer_tick takes the betting window's deadline with it.
     handler.cancel_timer_tick()
+    # #1558: the detours run their clocks in their own loops. Stopping the
+    # loop is what stops the clock; admin_action_resume starts it again from
+    # the phase it stopped in.
+    paused_from = game_state.paused_from
+    if paused_from == GamePhase.LIGHTNING:
+        handler.cancel_lightning_loop()
+    elif paused_from in (GamePhase.HOT_SEAT_AUCTION, GamePhase.HOT_SEAT):
+        handler.cancel_hot_seat_loop()
     # pause_reason rides along in the snapshot itself since #703, so it
     # is identical here and on every reconnect.
     state = handler.snapshot(game_state)
@@ -481,7 +492,20 @@ async def admin_action_resume(
     # carries canonical answer order, so a plain broadcast here mis-scored
     # ~2/3 of taps after resume because the players re-render their answer
     # buttons from it while submit_answer maps through their own shuffle.
+    # The same snapshot puts a betting window or a detour back on every
+    # screen with the seconds that were left (#1558).
     await handler.broadcast_state_projected(game_state)
+    # Restart the clock of the phase the game resumed into.
+    phase = game_state.phase
+    if phase == GamePhase.WAGER_ACTIVE:
+        handler.start_wager_window(game_state, resumed=True)
+        return True
+    if phase in (GamePhase.HOT_SEAT_AUCTION, GamePhase.HOT_SEAT):
+        handler.start_hot_seat_loop(game_state)
+        return True
+    if phase == GamePhase.LIGHTNING:
+        handler.start_lightning_loop(game_state, resumed=True)
+        return True
     # Restart the per-player tick loop.
     handler.start_timer_tick(game_state)
     # #1422: a guest who dropped during the pause must not make the room wait

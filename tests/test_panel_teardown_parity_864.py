@@ -300,7 +300,9 @@ def test_the_snapshot_half_tears_down_too() -> None:
     source = _without_comments(_CORE.read_text("utf-8"))
     body = source.split("function handleGameState(msg)", 1)[1][:3000]
 
-    assert "clearStalePanelsForPhase(msg.phase)" in body
+    # #1558: a PAUSED snapshot tears down by the phase the pause stopped in.
+    call = body[body.index("clearStalePanelsForPhase(") :][:200]
+    assert "msg.phase" in call
 
 
 def test_the_hot_seat_row_is_the_one_the_live_test_found() -> None:

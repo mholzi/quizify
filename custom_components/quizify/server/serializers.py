@@ -650,6 +650,9 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
         # (re)connects mid-pause draws the seconds that are actually left.
         # ``None`` when the host left it Off or nothing is counting.
         snapshot["auto_advance"] = game_state.auto_advance_status()
+        # #1558: the host held it — the screens say "On hold" where the
+        # countdown was.
+        snapshot["auto_advance_held"] = game_state.auto_advance_held()
 
     if game_state.phase == GamePhase.FINALE:
         # The end screen is built by ``serialize_finale`` — the same function
@@ -802,6 +805,9 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
         # told "the host will resume" and lost the only way out (#299) —
         # on exactly the phones that had just reconnected.
         snapshot["pause_reason"] = game_state.get_pause_reason()
+        # #1558: where the game stopped and at what time the clock stands,
+        # for the pause screen's "Lightning round · clock stopped at 0:09".
+        snapshot["pause_where"] = game_state.pause_rules.where()
 
     return snapshot
 

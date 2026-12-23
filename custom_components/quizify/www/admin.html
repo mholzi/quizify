@@ -992,6 +992,8 @@
             <div id="admin-paused-indicator" class="admin-paused-indicator hidden" role="status">
                 <span class="qz-icon qz-icon--sky" data-ui-icon="pause" aria-hidden="true">⏸</span>
                 <span data-i18n="admin.pausedTitle">Game paused</span>
+                <!-- #1558: "Lightning round · clock stopped at 0:09". -->
+                <span id="admin-paused-where" class="admin-paused-where"></span>
             </div>
             <!-- #830: the submission tracker the phone and the television have
                  had since #619. The host is the one who decides to move on
@@ -1113,11 +1115,12 @@
                 <div id="admin-lightning-progress" class="round-indicator"></div>
                 <div id="admin-lightning-question" class="question-text" style="font-size:var(--fs-3);"></div>
                 <div id="admin-lightning-timer" class="timer-text mt-md"></div>
+                <!-- #1558: a Lightning question can be paused like any other
+                     clock the players race. Hidden on the intro splash. -->
+                <button type="button" id="admin-lightning-pause-btn" class="btn btn-secondary mt-md hidden" data-i18n="admin.pause">Pause</button>
             </section>
             <!-- #1030: End Game's slot while the round runs. Empty in the
-                 markup: showView('lightning') moves #end-game-btn in here.
-                 No Pause — the server only pauses QUESTION_ACTIVE
-                 (PhaseController.pause), not the lightning loop. -->
+                 markup: showView('lightning') moves #end-game-btn in here. -->
             <div class="admin-actions lobby-actions--sticky mt-lg" data-end-game-slot></div>
         </div>
 

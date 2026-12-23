@@ -180,7 +180,8 @@
     "voidConfirm": "Frage {n} streichen?",
     "voidWarning": "Für diese Frage bekommt und verliert niemand Punkte. Die Rangliste springt zurück auf den Stand vor Frage {n}.",
     "voidAlsoFlag": "Frage auch melden, damit sie im Pack korrigiert wird",
-    "voidBtn": "Streichen"
+    "voidBtn": "Streichen",
+    "hold": "Halten"
   },
   "difficulties": {
     "easy": "Einfach",
@@ -226,7 +227,11 @@
     "leaveConfirm": "Spiel verlassen?",
     "leaveWarning": "Deine Punkte bleiben. Scanne den Code wieder, dann bist du zurück.",
     "leave": "Verlassen",
-    "keepPlaying": "Weiterspielen"
+    "keepPlaying": "Weiterspielen",
+    "pausedWhere": "{phase} · Uhr steht bei {time}",
+    "pausedAtWager": "Einsatzrunde",
+    "pausedAtAuction": "Versteigerung",
+    "pausedAtHotSeat": "Heißer Stuhl"
   },
   "powerups": {
     "joker": "Joker",
@@ -311,7 +316,9 @@
     "voidPrompt": "Stimmt die Antwort nicht?",
     "voided": "Frage gestrichen",
     "voidedHint": "Zählt für niemanden. Deine Punkte sind wie vor Frage {n}.",
-    "voidedAnswer": "Antwort laut Pack:"
+    "voidedAnswer": "Antwort laut Pack:",
+    "held": "Angehalten",
+    "heldHint": "Angehalten — es geht weiter, wenn du tippst."
   },
   "a11y": {
     "qrCodeRegion": "QR-Code zum Beitreten",
@@ -758,7 +765,7 @@
     "totals": "Gesamt",
     "questionRecap": "Frage für Frage",
     "start": "Blitzrunde",
-    "startHint": "5 schnelle Fragen, 15 Sekunden pro Frage, ohne Pausen",
+    "startHint": "5 schnelle Fragen, je 15 Sekunden, direkt hintereinander",
     "splashKicker": "Blitzrunde",
     "splashTitle": "Bereit machen!",
     "splashQuestions": "Fragen",

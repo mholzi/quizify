@@ -52,6 +52,12 @@ class HotSeatDriver:
         self._reveal_hold = reveal_hold
 
     async def run(self, game_state: QuizifyGameState) -> None:
+        """Run the detour from wherever it stands to the settlement.
+
+        Normally that is the auction. After a pause (#1558) it can also be the
+        chair's question: the phase says which, and the question is sent only
+        if it has not gone out yet.
+        """
         try:
             await self._run(game_state)
         except asyncio.CancelledError:
@@ -63,7 +69,15 @@ class HotSeatDriver:
         hs = game_state.hot_seat
         if hs is None:
             return
+        if game_state.phase == GamePhase.HOT_SEAT_AUCTION:
+            if not await self._auction(game_state, hs):
+                return
+        elif game_state.phase != GamePhase.HOT_SEAT:
+            return
+        await self._question(game_state, hs)
 
+    async def _auction(self, game_state: QuizifyGameState, hs: HotSeatRound) -> bool:
+        """Auction and bid reveal. True when the chair's question comes next."""
         # --- bidding window ---------------------------------------------
         await self._wait_out(
             game_state,
@@ -79,7 +93,7 @@ class HotSeatDriver:
         # that landed in the last poll interval be followed by a ghost round in
         # the fresh lobby.
         if game_state.phase != GamePhase.HOT_SEAT_AUCTION:
-            return
+            return False
 
         winner = game_state.close_hot_seat_auction()
         if winner is None:
@@ -89,7 +103,7 @@ class HotSeatDriver:
             await self._out.send_hot_seat_no_bids()
             game_state.abort_hot_seat()
             await self._out.resume_normal_question(game_state)
-            return
+            return False
 
         # --- simultaneous reveal ----------------------------------------
         await self._out.send_hot_seat_awarded(game_state, hs)
@@ -102,28 +116,12 @@ class HotSeatDriver:
         # never happened, and a blueprint should not have to unwind one.
         self._milestone("hot_seat_started", hs)
         await asyncio.sleep(self._reveal_hold)
-        if game_state.phase != GamePhase.HOT_SEAT:
-            return
+        return game_state.phase == GamePhase.HOT_SEAT
 
-        # --- the question ------------------------------------------------
-        await self._out.send_hot_seat_question(game_state, hs)
-        # #708: the chair's question is an ordinary question as far as the
-        # house is concerned — the narrator reads it and the bus event fires,
-        # exactly as in a normal round. Before #788 these hooks were reachable
-        # from the normal-round path only, so the room went quiet for the whole
-        # detour. Fired after the fan-out for the same reason the normal round
-        # does it there: the players see it before the room hears it. The
-        # spoken options are deliberately withheld — only the seat holder has
-        # answer buttons, and reading the options to the room would hand the
-        # spectators a board the mode does not give them.
-        self._milestone(
-            "question_shown",
-            hs.question,
-            game_state.round,
-            game_state.total_rounds,
-            None,
-        )
-        hs.start_answer_clock()
+    async def _question(self, game_state: QuizifyGameState, hs: HotSeatRound) -> None:
+        """The chair's question and its settlement."""
+        if not hs.question_sent:
+            await self._send_question(game_state, hs)
         await self._wait_out(
             game_state,
             hs,
@@ -148,6 +146,30 @@ class HotSeatDriver:
         # summary (#1092): the game's round summary is still the normal round
         # before the detour.
         self._milestone("reveal", game_state, game_state.hot_seat_round_summary())
+
+    async def _send_question(
+        self, game_state: QuizifyGameState, hs: HotSeatRound
+    ) -> None:
+        """Send the chair's question and start its clock."""
+        await self._out.send_hot_seat_question(game_state, hs)
+        # #708: the chair's question is an ordinary question as far as the
+        # house is concerned — the narrator reads it and the bus event fires,
+        # exactly as in a normal round. Before #788 these hooks were reachable
+        # from the normal-round path only, so the room went quiet for the whole
+        # detour. Fired after the fan-out for the same reason the normal round
+        # does it there: the players see it before the room hears it. The
+        # spoken options are deliberately withheld — only the seat holder has
+        # answer buttons, and reading the options to the room would hand the
+        # spectators a board the mode does not give them.
+        self._milestone(
+            "question_shown",
+            hs.question,
+            game_state.round,
+            game_state.total_rounds,
+            None,
+        )
+        hs.start_answer_clock()
+        hs.question_sent = True
 
     async def _wait_out(
         self,

@@ -98,7 +98,8 @@ pause:
   description: >-
     Pause the active question, freezing every player's timer. Useful for a
     quick break, mapped to a remote button, dashboard button or Assist
-    sentence. Only works while a question is running.
+    sentence. Works while a clock is running: a question, the final round's
+    wagers, the hot seat and the lightning round.
   fields: {}
 
 resume:

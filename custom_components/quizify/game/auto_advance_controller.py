@@ -31,6 +31,9 @@ class AutoAdvanceController:
         self.seconds: int = 0
         self.deadline: float | None = None
         self.round: int | None = None
+        # The host's "Hold" (#1558): the round whose reveal no longer counts
+        # down. Only that reveal; the next one counts down again.
+        self.held_round: int | None = None
 
     def arm(self) -> int:
         """Start the pause for the reveal on screen now (#1249).
@@ -44,14 +47,46 @@ class AutoAdvanceController:
         if self.seconds <= 0 or g.phase != GamePhase.ANSWER_REVEAL:
             self.clear()
             return 0
+        if self.held():
+            # #1558: the host held this reveal. Closing the void sheet or
+            # voiding the question re-arms through here and must not undo it.
+            return 0
         self.deadline = time.monotonic() + self.seconds
         self.round = g.round
         return self.seconds
 
     def clear(self) -> None:
-        """Forget the running pause (#1249). Safe when none is running."""
+        """Forget the running pause (#1249). Safe when none is running.
+
+        Forgets a hold too (#1558). Nothing that clears runs while a reveal
+        is held: the void sheet's hold only clears a running countdown, and
+        a held reveal has none.
+        """
         self.deadline = None
         self.round = None
+        self.held_round = None
+
+    def hold(self) -> bool:
+        """Stop this reveal's countdown for good: the host's "Hold" (#1558).
+
+        Unlike ``clear`` it is remembered, so nothing re-arms the reveal. The
+        next reveal is another round and counts down again. False when no
+        countdown is running.
+        """
+        if self.status() is None:
+            return False
+        self.deadline = None
+        self.held_round = self._game.round
+        return True
+
+    def held(self) -> bool:
+        """Whether the reveal on screen is held (#1558)."""
+        g = self._game
+        return (
+            self.held_round is not None
+            and g.phase == GamePhase.ANSWER_REVEAL
+            and self.held_round == g.round
+        )
 
     def status(self) -> dict[str, Any] | None:
         """What the clients draw for the running pause, or None (#1249).

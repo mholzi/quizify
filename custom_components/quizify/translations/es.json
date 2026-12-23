@@ -66,7 +66,7 @@
         },
         "pause": {
             "name": "Pausar juego",
-            "description": "Pausa la pregunta activa y congela el temporizador de todos los jugadores. Asígnalo a un botón de mando, un botón del panel o una frase de Assist. Solo funciona mientras hay una pregunta en curso."
+            "description": "Pausa la pregunta activa y congela el temporizador de todos los jugadores. Asígnalo a un botón de mando, un botón del panel o una frase de Assist. Funciona mientras corre un reloj: una pregunta, las apuestas de la ronda final, la silla caliente y la ronda relámpago."
         },
         "resume": {
             "name": "Reanudar juego",

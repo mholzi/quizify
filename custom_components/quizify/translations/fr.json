@@ -66,7 +66,7 @@
         },
         "pause": {
             "name": "Mettre en pause",
-            "description": "Met en pause la question active et gèle le minuteur de tous les joueurs. Associe-le à un bouton de télécommande, un bouton de tableau de bord ou une phrase Assist. Ne fonctionne que pendant une question en cours."
+            "description": "Met en pause la question active et gèle le minuteur de tous les joueurs. Associe-le à un bouton de télécommande, un bouton de tableau de bord ou une phrase Assist. Fonctionne tant qu’un chrono tourne : une question, les mises de la manche finale, le fauteuil chaud et la manche éclair."
         },
         "resume": {
             "name": "Reprendre la partie",

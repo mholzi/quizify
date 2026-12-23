@@ -6,12 +6,14 @@ three moments:
 * ``hold`` — the sheet opened. The reveal's auto-advance countdown (#1249)
   stops, so the next question cannot start under the host's thumb while they
   read the sheet.
-* ``release`` — the sheet closed without striking. The countdown starts over.
+* ``release`` — the sheet closed without striking. The countdown starts over,
+  unless the host held the reveal (#1558): then it stays held.
 * ``confirm`` — strike. Points, streaks and power-ups go back to where they
   stood before the question (``game/void_controller.py``), the room is sent
   the same reveal again marked as struck, and the countdown starts over so
-  everyone gets to read the new verdict. With ``report`` the question also
-  lands in the flag log the 🚩 button writes to, so the pack gets fixed.
+  everyone gets to read the new verdict (a held reveal stays held, #1558).
+  With ``report`` the question also lands in the flag log the 🚩 button
+  writes to, so the pack gets fixed.
 """
 
 from __future__ import annotations
@@ -38,12 +40,41 @@ STAGE_RELEASE = "release"
 STAGE_CONFIRM = "confirm"
 
 async def _send_auto_advance(handler: VoidPort, game_state: QuizifyGameState) -> None:
-    """Tell every screen what the reveal's countdown is doing now (#1249)."""
+    """Tell every screen what the reveal's countdown is doing now (#1249).
+
+    ``held`` (#1558) says the host stopped it for this reveal: the screens
+    show "On hold" where the countdown was, instead of nothing.
+    """
     frame: dict[str, Any] = {
         "type": "auto_advance",
         "auto_advance": game_state.auto_advance_status(),
+        "held": game_state.auto_advance_held(),
     }
     await handler.conn.broadcast(frame)
+
+
+async def handle_hold_auto_advance(
+    handler: VoidPort,
+    ws: web.WebSocketResponse,
+    data: dict,
+    game_state: QuizifyGameState,
+) -> None:
+    """The host's "Hold" on a reveal that counts down (#1558).
+
+    Stops the auto-advance for this reveal only: the answer and the
+    leaderboard stay on screen, and the game waits for the host's Next. The
+    next reveal counts down again. A no-op when nothing counts down (the
+    setting is Off, the void sheet is open, or it is held already), like
+    ``pause_game`` outside a question.
+    """
+    if (
+        game_state.phase != GamePhase.ANSWER_REVEAL
+        or game_state.auto_advance_status() is None
+    ):
+        return
+    handler.cancel_auto_advance()
+    game_state.hold_auto_advance()
+    await _send_auto_advance(handler, game_state)
 
 
 async def handle_void_question(

@@ -170,7 +170,10 @@ class PortForwardingMixin:
     handle_guest_reset = game_commands.handle_guest_reset
     handle_kick_player = game_commands.handle_kick_player
     handle_set_scoring = game_commands.handle_set_scoring
-    handle_void_question = void_handlers.handle_void_question  # #1560
+    # #1560: the host voids the question on the reveal.
+    handle_void = void_handlers.handle_void_question
+    # #1558: the host holds the reveal's countdown (``hold_auto_advance``).
+    handle_hold = void_handlers.handle_hold_auto_advance
     send_scoring_status = game_commands.send_scoring_status
     start_auto_lightning = round_flow.start_auto_lightning
     continue_normal_question = round_flow.continue_normal_question

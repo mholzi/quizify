@@ -387,7 +387,9 @@ class TestTheBettingWindow:
         seen: dict = {}
 
         class _Recording:
-            def __init__(self, out, *, duration, milestones=None) -> None:  # noqa: ANN001
+            def __init__(  # noqa: ANN001
+                self, out, *, duration, milestones=None, resumed=False
+            ) -> None:
                 seen["milestones"] = milestones
 
             def run(self, game_state):  # noqa: ANN001, ANN202

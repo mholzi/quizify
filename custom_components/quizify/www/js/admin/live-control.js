@@ -172,6 +172,13 @@
                 if (els.nextQuestionBtn) els.nextQuestionBtn.classList.add('hidden');
                 if (els.endGameBtn) els.endGameBtn.classList.remove('hidden');
                 setLiveControls('PAUSED');
+                // #1558: where the game stands and where the clock stopped —
+                // a pause can now come from the betting window or a detour.
+                var pausedWhere = document.getElementById('admin-paused-where');
+                if (pausedWhere && window.QuizifyRenderShared) {
+                    pausedWhere.textContent =
+                        window.QuizifyRenderShared.pauseWhereText(msg.pause_where);
+                }
                 if (msg.leaderboard) renderLeaderboard(els.gameLeaderboard, msg.leaderboard);
                 break;
             case 'ANSWER_REVEAL':
@@ -304,6 +311,9 @@
         _c._lightningLive = false;
         showView('lightning');
         _toggleAdminLightningSplash(true);
+        // #1558: no Pause on the intro; it starts by itself.
+        var pauseBtn = document.getElementById('admin-lightning-pause-btn');
+        if (pauseBtn) pauseBtn.classList.add('hidden');
         if (els.adminLightningSplashRules) {
             var tFn = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
             var n = (typeof msg.num_questions === 'number') ? msg.num_questions : 5;
@@ -322,6 +332,9 @@
         _c._lightningLive = true;
         showView('lightning');
         _toggleAdminLightningSplash(false);
+        // #1558: a Lightning question pauses like any other clock.
+        var pauseBtn = document.getElementById('admin-lightning-pause-btn');
+        if (pauseBtn) pauseBtn.classList.remove('hidden');
         if (els.adminLightningProgress) {
             els.adminLightningProgress.textContent =
                 ((msg.index || 0) + 1) + ' / ' + (msg.num_questions || 5);
@@ -780,8 +793,9 @@
      * PHASE_ACTIONS + SKIPPABLE_PHASES) and the phone's host bar
      * (player-core.js): admin_skip closes the betting window in WAGER_ACTIVE
      * and evaluates the round now in QUESTION_ACTIVE; pause_game only does
-     * anything in QUESTION_ACTIVE (PhaseController.pause); resume_game only in
-     * PAUSED. A phase that is not listed gets none of the three, so nothing
+     * anything where a clock runs for the players (PAUSABLE_PHASES, #1558 —
+     * the Lightning Round has its own button in its own view); resume_game
+     * only in PAUSED. A phase that is not listed gets none of the three, so nothing
      * is ever offered that the server answers with ERR_INVALID_ACTION or a
      * silent no-op.
      *
@@ -790,8 +804,10 @@
      * below hid every control and the only thing left was the header Reset.
      */
     var LIVE_CONTROLS = {
-        WAGER_ACTIVE: { skip: true },
+        WAGER_ACTIVE: { skip: true, pause: true },
         QUESTION_ACTIVE: { skip: true, pause: true },
+        HOT_SEAT_AUCTION: { pause: true },
+        HOT_SEAT: { pause: true },
         PAUSED: { resume: true }
     };
 
@@ -1253,6 +1269,13 @@
         _t = core._t;
         _tOr = core._tOr;
         send = core.send;
+        // #1558: the Lightning view's own Pause (the live-control row sits in
+        // the game view, which the round replaces).
+        var lightningPause = document.getElementById('admin-lightning-pause-btn');
+        if (lightningPause && !lightningPause._qzBound) {
+            lightningPause._qzBound = true;
+            lightningPause.addEventListener('click', function () { send('pause_game', {}); });
+        }
     }
 
     window.QuizifyAdminLiveControl = {
