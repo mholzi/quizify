@@ -428,7 +428,11 @@ async def _serve_html(request: web.Request, filename: str) -> web.Response:
     # tokens with markup derived from the loaded packs. Only admin.html carries
     # these tokens; ``replace`` is a no-op on every other page, so the guard is
     # just to skip the (cheap) bank read for non-admin pages.
-    if _LANGUAGE_CHIPS_TOKEN in html_content or _CATEGORY_CHIPS_TOKEN in html_content:
+    if (
+        _LANGUAGE_CHIPS_TOKEN in html_content
+        or _CATEGORY_CHIPS_TOKEN in html_content
+        or _BROKEN_PACKS_TOKEN in html_content
+    ):
         html_content = _apply_admin_chip_tokens(ctx, html_content)
     # The player's UI-language picker (#492). Separate guard from the admin
     # chips above: player.html carries only this token, and resolving it needs
@@ -461,7 +465,35 @@ def _apply_admin_chip_tokens(ctx: AppContext, html_content: str) -> str:
     html_content = html_content.replace(
         _CATEGORY_CHIPS_TOKEN, _render_category_chips(pack_versions, default_lang)
     )
+    broken = bank.get_broken_packs() if bank is not None else []
+    html_content = html_content.replace(
+        _BROKEN_PACKS_TOKEN, _render_broken_packs(broken)
+    )
     return html_content
+
+
+def _render_broken_packs(broken: list[dict]) -> str:
+    """The skipped host packs as JSON for the page (#1562).
+
+    Lands inside a ``<script type="application/json">``, so a ``<`` in a file
+    name must not be able to close that element: every ``<``, ``>`` and ``&``
+    is written as a ``\\u`` escape, which ``JSON.parse`` reads back unchanged.
+    """
+    entries = [
+        {
+            "file": str(entry.get("file", "")),
+            "folder": str(entry.get("folder", "")),
+            "code": str(entry.get("code", "")),
+            "params": dict(entry.get("params") or {}),
+        }
+        for entry in broken
+    ]
+    return (
+        json.dumps(entries, ensure_ascii=False)
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("&", "\\u0026")
+    )
 
 
 async def sw_view(request: web.Request) -> web.Response:
@@ -598,6 +630,9 @@ def _pack_icon(meta: dict) -> tuple[str, str]:
 # ---------------------------------------------------------------------------
 _LANGUAGE_CHIPS_TOKEN = "{{LANGUAGE_CHIPS}}"
 _CATEGORY_CHIPS_TOKEN = "{{CATEGORY_CHIPS}}"
+# #1562: the host packs the bank skipped, as JSON inside a
+# ``<script type="application/json">``; setup.js turns each into a tile.
+_BROKEN_PACKS_TOKEN = "{{BROKEN_PACKS}}"
 # The player's own UI-language picker (#492) uses its own token, because it
 # answers a different question than {{LANGUAGE_CHIPS}} above. That one lists
 # the languages the host has *packs* for; this one lists the languages the

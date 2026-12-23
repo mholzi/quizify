@@ -814,5 +814,19 @@
     "continueAs": "¿Seguir como {name}?",
     "continue": "Seguir",
     "someoneElse": "Soy otra persona"
+  },
+  "brokenPack": {
+    "tile": "No se puede cargar",
+    "reason": {
+      "invalidJson": "JSON no válido en la línea {line}, columna {column}.",
+      "unreadable": "No se puede leer el archivo.",
+      "tooLarge": "El archivo ocupa más de 1 MB.",
+      "notObject": "Debe ser un objeto JSON.",
+      "noQuestions": "Necesita una lista 'questions' no vacía.",
+      "noName": "Falta el nombre del paquete ('name').",
+      "noValidQuestions": "Ninguna de las {count} preguntas es válida."
+    },
+    "jsonHint": "Suele faltar una coma o un corchete.",
+    "fix": "Corrige el archivo, recarga Quizify en Home Assistant y luego recarga esta página."
   }
 }

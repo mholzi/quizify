@@ -136,6 +136,8 @@ var _FEATURED_PACK_THEME = 'worldcup';
 function _categoryIconSvg() {{ return ''; }}
 function _packIconKey(chip) {{ return chip.dataset.theme || 'mixed'; }}
 function updateCategorySummary() {{}}
+// #1562: no broken host packs on this page.
+function appendBrokenPackTiles() {{}}
 function _carryI18nKey() {{}}
 {funcs}
 
