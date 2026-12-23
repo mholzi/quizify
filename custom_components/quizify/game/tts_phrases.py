@@ -46,6 +46,7 @@ _AND: dict[str, str] = {
     "de": "und",
     "es": "y",
     "fr": "et",
+    "nl": "en",
 }
 
 # str.format templates per language. Keys must be identical across languages;
@@ -173,6 +174,34 @@ _PHRASES: dict[str, dict[str, str]] = {
         "hot_seat_started": "Le fauteuil va à {name} pour {points} points.",
         "wager_open": "Manche finale. Place tes mises !",
         "lightning_started": "Manche éclair ! Place à la vitesse.",
+    },
+    "nl": {
+        "probe": (
+            "Het goede antwoord is de Europese paling. "
+            "Lena had het goed en heeft er nu 3 op rij."
+        ),
+        "question": "Vraag {round} van {total}: {text}",
+        "options": "De mogelijkheden zijn: {options}.",
+        "answer": "Het goede antwoord is {answer}.",
+        "got_it_single": "{names} had het goed.",
+        "got_it_multi": "{names} hadden het goed.",
+        "nobody": "Niemand had deze vraag goed.",
+        "leader_change": "{name} neemt de leiding!",
+        "tie_at_top": "Gelijkspel aan kop.",
+        "player_joined": "{name} doet mee!",
+        "countdown": "Nog {seconds} seconden!",
+        "game_start": "Quizify gaat beginnen. Veel succes!",
+        "final_round": "Laatste vraag!",
+        "game_over": "Het spel is afgelopen.",
+        "game_over_winner": (
+            "Het spel is afgelopen. "
+            "De winnaar is {name} met {score} punten!"
+        ),
+        "streak_now_single": "{names} heeft er nu {streak} op rij.",
+        "streak_now_multi": "{names} hebben er nu {streak} op rij.",
+        "hot_seat_started": "De stoel gaat naar {name} voor {points} punten.",
+        "wager_open": "Finaleronde. Zet je punten in!",
+        "lightning_started": "Blitzronde! Nu telt snelheid.",
     },
 }
 
