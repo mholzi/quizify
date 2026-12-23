@@ -433,7 +433,7 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
         "difficulty",
         "image_url",
         "seconds",
-        optional=("answers", "you_are_seated", "you_are_seat_team", "score"),
+        optional=("answers", "you_are_seated", "you_are_seat_team", "score", "category"),
     ),
     "hot_seat_answer_accepted": _spec(),
     "hot_seat_tick": _spec("phase", "remaining"),

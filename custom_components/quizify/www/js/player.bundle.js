@@ -3218,7 +3218,9 @@
         var qText = el('question-text');
         if (qText && msg.question) qText.textContent = msg.question;
         var qCat = el('question-category');
-        if (qCat) qCat.textContent = '';
+        if (qCat) qCat.textContent = msg.category || '';
+        var game = window.QuizifyPlayerGame;
+        if (game && game.paintDifficultyBadge) game.paintDifficultyBadge(msg.difficulty);
         paintQuestionImage(msg.image_url);
         var estimateSection = el('estimate-container');
         if (estimateSection) estimateSection.classList.add('hidden');
@@ -4929,6 +4931,7 @@
         updateTimer: updateTimer,
         renderQuestion: renderQuestion,
         renderQuestionImageBanner: renderQuestionImageBanner,
+        paintDifficultyBadge: paintDifficultyBadge,
         renderWagerWindow: renderWagerWindow,
         takeWagerStake: takeWagerStake,
         clearRevealBlur: clearRevealBlur,
