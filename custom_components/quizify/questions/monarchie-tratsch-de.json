@@ -1,0 +1,3032 @@
+{
+  "name": "Monarchie-Tratsch: Kronen, Klatsch & Königshäuser",
+  "language": "de",
+  "version": "1.0",
+  "theme": "popculture",
+  "questions": [
+    {
+      "id": "mon_de_001",
+      "question": "Wie lang war ungefähr die Schleppe von Prinzessin Dianas Brautkleid 1981?",
+      "answers": [
+        {
+          "text": "Rund 7,6 Meter",
+          "correct": true
+        },
+        {
+          "text": "Rund 2,5 Meter",
+          "correct": false
+        },
+        {
+          "text": "Rund 15 Meter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Schleppe war so lang, dass sie den Gang der St Paul’s Cathedral weit hinter der Braut ausfüllte.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_002",
+      "question": "In welcher Londoner Kirche heirateten Prinz William und Catherine Middleton 2011?",
+      "answers": [
+        {
+          "text": "Westminster Abbey",
+          "correct": true
+        },
+        {
+          "text": "St Paul's Cathedral",
+          "correct": false
+        },
+        {
+          "text": "St George's Chapel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nach der Trauung küsste sich das Paar auf dem Balkon des Buckingham Palace gleich zweimal.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_003",
+      "question": "Welchen Titel erhielten Harry und Meghan an ihrem Hochzeitstag 2018?",
+      "answers": [
+        {
+          "text": "Herzog und Herzogin von Sussex",
+          "correct": true
+        },
+        {
+          "text": "Prinz und Prinzessin von Wales",
+          "correct": false
+        },
+        {
+          "text": "Herzog und Herzogin von York",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Schottland führen die beiden zusätzlich den Titel Earl und Countess of Dumbarton.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_004",
+      "question": "Welcher britische König dankte 1936 ab, um Wallis Simpson heiraten zu können?",
+      "answers": [
+        {
+          "text": "Edward VIII.",
+          "correct": true
+        },
+        {
+          "text": "George VI.",
+          "correct": false
+        },
+        {
+          "text": "Edward VII.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nach der Abdankung erhielt er den Titel Herzog von Windsor und lebte vor allem in Frankreich.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_005",
+      "question": "In welchem Schloss heirateten Prinz Harry und Meghan Markle 2018?",
+      "answers": [
+        {
+          "text": "Windsor Castle",
+          "correct": true
+        },
+        {
+          "text": "Buckingham Palace",
+          "correct": false
+        },
+        {
+          "text": "Balmoral Castle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Getraut wurden die beiden in der St George’s Chapel innerhalb der Schlossmauern.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_006",
+      "question": "Wie heißt die Frau, die Charles III. 2005 heiratete?",
+      "answers": [
+        {
+          "text": "Camilla",
+          "correct": true
+        },
+        {
+          "text": "Anne",
+          "correct": false
+        },
+        {
+          "text": "Sophie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die standesamtliche Trauung fand 2005 im Rathaus von Windsor statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_007",
+      "question": "Welche britische Prinzessin behielt ihren Platz vor ihrem jüngeren Bruder Louis in der Thronfolge?",
+      "answers": [
+        {
+          "text": "Prinzessin Charlotte",
+          "correct": true
+        },
+        {
+          "text": "Prinzessin Beatrice",
+          "correct": false
+        },
+        {
+          "text": "Prinzessin Eugenie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ein Gesetz von 2013 sorgt dafür, dass jüngere Brüder ihre Schwestern in der Thronfolge nicht mehr überholen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_008",
+      "question": "Welche dänische Monarchin überraschte 2023 mit der Ankündigung ihrer Abdankung?",
+      "answers": [
+        {
+          "text": "Margrethe II.",
+          "correct": true
+        },
+        {
+          "text": "Mary I.",
+          "correct": false
+        },
+        {
+          "text": "Ingrid II.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie kündigte den Schritt in ihrer Neujahrsansprache am 31. Dezember 2023 an.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_009",
+      "question": "Welches dänische Paar sorgte 2004 mit einer Märchenhochzeit in Kopenhagen für Schlagzeilen?",
+      "answers": [
+        {
+          "text": "Kronprinz Frederik und Mary Donaldson",
+          "correct": true
+        },
+        {
+          "text": "Prinz Joachim und Marie Cavallier",
+          "correct": false
+        },
+        {
+          "text": "Königin Margrethe und Henri de Laborde de Monpezat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kennengelernt hatten sich die beiden während der Olympischen Spiele 2000 in Sydney in einer Bar.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_010",
+      "question": "Welcher spanische König dankte 2014 zugunsten seines Sohnes Felipe ab?",
+      "answers": [
+        {
+          "text": "Juan Carlos I.",
+          "correct": true
+        },
+        {
+          "text": "Alfonso XIII.",
+          "correct": false
+        },
+        {
+          "text": "Carlos III.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Juan Carlos regierte seit 1975 und begleitete Spaniens Übergang zur Demokratie.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_011",
+      "question": "Welche frühere Fernsehjournalistin heiratete 2004 ins spanische Königshaus ein und wurde später Königin?",
+      "answers": [
+        {
+          "text": "Letizia Ortiz",
+          "correct": true
+        },
+        {
+          "text": "Sofía Palazuelo",
+          "correct": false
+        },
+        {
+          "text": "Victoria Federica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vor ihrer Heirat moderierte sie die Nachrichten im spanischen Staatsfernsehen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_012",
+      "question": "In welchem Land wird der Geburtstag des Königs als orangefarbenes Straßenfest namens Königstag gefeiert?",
+      "answers": [
+        {
+          "text": "Niederlande",
+          "correct": true
+        },
+        {
+          "text": "Belgien",
+          "correct": false
+        },
+        {
+          "text": "Luxemburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Am Königstag darf im ganzen Land jeder auf der Straße Flohmarkt halten.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_013",
+      "question": "Wie heißt der niederländische König, der 2013 seiner Mutter Beatrix auf den Thron folgte?",
+      "answers": [
+        {
+          "text": "Willem-Alexander",
+          "correct": true
+        },
+        {
+          "text": "Constantijn",
+          "correct": false
+        },
+        {
+          "text": "Johan Friso",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mit ihm bekamen die Niederlande erstmals seit 1890 wieder einen König.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_014",
+      "question": "Welche frühere argentinische Investmentbankerin wurde durch ihre Heirat mit Willem-Alexander Königin der Niederlande?",
+      "answers": [
+        {
+          "text": "Máxima Zorreguieta",
+          "correct": true
+        },
+        {
+          "text": "Sofía von Griechenland",
+          "correct": false
+        },
+        {
+          "text": "Mathilde d'Udekem d'Acoz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Máxima arbeitete vor ihrer Heirat unter anderem in New York.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_015",
+      "question": "Welche Königin regierte das Vereinigte Königreich länger als jeder andere britische Monarch?",
+      "answers": [
+        {
+          "text": "Elizabeth II.",
+          "correct": true
+        },
+        {
+          "text": "Victoria",
+          "correct": false
+        },
+        {
+          "text": "Anne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sie regierte mehr als 70 Jahre, von 1952 bis 2022.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_016",
+      "question": "Wie heißt das schottische Schloss, in dem die britische Königsfamilie traditionell ihren Sommer verbringt?",
+      "answers": [
+        {
+          "text": "Balmoral Castle",
+          "correct": true
+        },
+        {
+          "text": "Sandringham House",
+          "correct": false
+        },
+        {
+          "text": "Kensington Palace",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Königin Victoria und Prinz Albert machten das Schloss im 19. Jahrhundert zum königlichen Rückzugsort.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_017",
+      "question": "Welcher britische Prinz lernte Catherine Middleton während des Studiums an der University of St Andrews kennen?",
+      "answers": [
+        {
+          "text": "Prinz William",
+          "correct": true
+        },
+        {
+          "text": "Prinz Harry",
+          "correct": false
+        },
+        {
+          "text": "Prinz Andrew",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Beide studierten in St Andrews zunächst Kunstgeschichte im selben Jahrgang.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_018",
+      "question": "Wie heißt die ältere Tochter von König Felipe VI. und Königin Letizia?",
+      "answers": [
+        {
+          "text": "Leonor",
+          "correct": true
+        },
+        {
+          "text": "Sofía",
+          "correct": false
+        },
+        {
+          "text": "Elena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihre Schwester Sofía kam 2007 zur Welt, anderthalb Jahre nach ihr.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_019",
+      "question": "Welches Land ist das einzige Großherzogtum der Welt?",
+      "answers": [
+        {
+          "text": "Luxemburg",
+          "correct": true
+        },
+        {
+          "text": "Liechtenstein",
+          "correct": false
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Land misst nur rund 2.600 Quadratkilometer und ist damit etwa so groß wie das Saarland.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_020",
+      "question": "Welcher monegassische Fürst heiratete 2011 die südafrikanische Schwimmerin Charlène Wittstock?",
+      "answers": [
+        {
+          "text": "Albert II.",
+          "correct": true
+        },
+        {
+          "text": "Rainier III.",
+          "correct": false
+        },
+        {
+          "text": "Louis II.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Feierlichkeiten dauerten zwei Tage, mit standesamtlicher und kirchlicher Trauung.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_021",
+      "question": "Welche Hollywood-Ikone wurde 1956 durch Heirat Fürstin von Monaco?",
+      "answers": [
+        {
+          "text": "Grace Kelly",
+          "correct": true
+        },
+        {
+          "text": "Audrey Hepburn",
+          "correct": false
+        },
+        {
+          "text": "Elizabeth Taylor",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vor ihrer Hochzeit gewann sie einen Oscar für „Ein Mädchen vom Lande“.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_022",
+      "question": "Welches Paar aus dem belgischen Königshaus heiratete 1999?",
+      "answers": [
+        {
+          "text": "Philippe und Mathilde",
+          "correct": true
+        },
+        {
+          "text": "Albert und Paola",
+          "correct": false
+        },
+        {
+          "text": "Baudouin und Fabiola",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mathilde wurde 2013 die erste in Belgien geborene Königin des Landes.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_023",
+      "question": "Welcher König von Belgien trat 2013 zurück und übergab den Thron an seinen Sohn Philippe?",
+      "answers": [
+        {
+          "text": "Albert II.",
+          "correct": true
+        },
+        {
+          "text": "Baudouin",
+          "correct": false
+        },
+        {
+          "text": "Leopold III.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er begründete den Schritt mit seinem Alter und seiner Gesundheit.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_024",
+      "question": "Welche schwedische Kronprinzessin heiratete 2010 ihren früheren Fitnesstrainer Daniel Westling?",
+      "answers": [
+        {
+          "text": "Victoria",
+          "correct": true
+        },
+        {
+          "text": "Madeleine",
+          "correct": false
+        },
+        {
+          "text": "Sofia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Hochzeit fand auf den Tag genau 34 Jahre nach der Hochzeit ihrer Eltern statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_025",
+      "question": "Welchen Beruf hatte Königin Silvia von Schweden, bevor sie König Carl XVI. Gustaf kennenlernte?",
+      "answers": [
+        {
+          "text": "Dolmetscherin und Hostess bei den Olympischen Spielen",
+          "correct": true
+        },
+        {
+          "text": "Opernsängerin",
+          "correct": false
+        },
+        {
+          "text": "Architektin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Silvia und Carl Gustaf lernten sich 1972 bei den Spielen in München kennen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_026",
+      "question": "Wie nennt man die jährliche Geburtstagsparade des britischen Monarchen, obwohl sie oft nicht am echten Geburtstag stattfindet?",
+      "answers": [
+        {
+          "text": "Trooping the Colour",
+          "correct": true
+        },
+        {
+          "text": "Changing the Guard",
+          "correct": false
+        },
+        {
+          "text": "Royal Ascot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der offizielle Geburtstag liegt im Juni, weil dann das Wetter für eine Parade besser ist.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_027",
+      "question": "Welches Pferderennen ist berühmt für extravagante Hüte und die Anwesenheit der britischen Königsfamilie?",
+      "answers": [
+        {
+          "text": "Royal Ascot",
+          "correct": true
+        },
+        {
+          "text": "Grand National",
+          "correct": false
+        },
+        {
+          "text": "Epsom Derby",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In der Royal Enclosure gelten strenge Kleidervorschriften, auch für die Kopfbedeckung.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_028",
+      "question": "Wie heißt der älteste Sohn von Prinz William und Catherine?",
+      "answers": [
+        {
+          "text": "George",
+          "correct": true
+        },
+        {
+          "text": "Louis",
+          "correct": false
+        },
+        {
+          "text": "Archie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "George Alexander Louis kam im Juli 2013 zur Welt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_029",
+      "question": "Welchen Titel verlieh Charles III. 2022 seinem Sohn William?",
+      "answers": [
+        {
+          "text": "Prince of Wales",
+          "correct": true
+        },
+        {
+          "text": "Duke of Edinburgh",
+          "correct": false
+        },
+        {
+          "text": "Earl of Wessex",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Den Titel trug zuvor sein Vater Charles mehr als sechs Jahrzehnte lang.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_030",
+      "question": "Wie heißt die älteste Tochter von König Willem-Alexander und Königin Máxima?",
+      "answers": [
+        {
+          "text": "Catharina-Amalia",
+          "correct": true
+        },
+        {
+          "text": "Alexia",
+          "correct": false
+        },
+        {
+          "text": "Ariane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihr offizieller Titel als Thronfolgerin lautet Prinzessin von Oranien.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_031",
+      "question": "In welcher Stadt heirateten Willem-Alexander und Máxima 2002?",
+      "answers": [
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Den Haag",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die kirchliche Trauung fand in der Nieuwe Kerk statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_032",
+      "question": "Wie heißt die jüngste Tochter von Willem-Alexander und Máxima?",
+      "answers": [
+        {
+          "text": "Ariane",
+          "correct": true
+        },
+        {
+          "text": "Alexia",
+          "correct": false
+        },
+        {
+          "text": "Amalia",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ariane wurde 2007 geboren und ist die Jüngste von drei Schwestern.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_033",
+      "question": "Welche Königin der Niederlande dankte 1980 zugunsten ihrer Tochter Beatrix ab?",
+      "answers": [
+        {
+          "text": "Juliana",
+          "correct": true
+        },
+        {
+          "text": "Wilhelmina",
+          "correct": false
+        },
+        {
+          "text": "Emma",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Juliana dankte an ihrem 71. Geburtstag ab.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_034",
+      "question": "In welchem Palast in Den Haag wohnt die Familie von König Willem-Alexander seit 2019?",
+      "answers": [
+        {
+          "text": "Paleis Huis ten Bosch",
+          "correct": true
+        },
+        {
+          "text": "Paleis Het Loo",
+          "correct": false
+        },
+        {
+          "text": "Paleis Noordeinde",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Name bedeutet auf Deutsch „Haus im Wald“.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_035",
+      "question": "Welche schwedische Prinzessin ist die ältere Schwester von Prinz Carl Philip?",
+      "answers": [
+        {
+          "text": "Victoria",
+          "correct": true
+        },
+        {
+          "text": "Madeleine",
+          "correct": false
+        },
+        {
+          "text": "Sofia",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seit 1980 gilt in Schweden, dass das älteste Kind erbt, egal ob Mädchen oder Junge.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_036",
+      "question": "Wie heißt die 2012 geborene Tochter von Kronprinzessin Victoria und Prinz Daniel?",
+      "answers": [
+        {
+          "text": "Estelle",
+          "correct": true
+        },
+        {
+          "text": "Madeleine",
+          "correct": false
+        },
+        {
+          "text": "Ingrid",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie trägt den Titel Herzogin von Östergötland.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_037",
+      "question": "Welchen Vornamen trägt der Sohn von Kronprinzessin Victoria und Prinz Daniel?",
+      "answers": [
+        {
+          "text": "Oscar",
+          "correct": true
+        },
+        {
+          "text": "Alexander",
+          "correct": false
+        },
+        {
+          "text": "Julian",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Prinz Oscar kam im März 2016 zur Welt und ist Herzog von Skåne.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_038",
+      "question": "In welcher Stadt heirateten Victoria und Daniel 2010?",
+      "answers": [
+        {
+          "text": "Stockholm",
+          "correct": true
+        },
+        {
+          "text": "Göteborg",
+          "correct": false
+        },
+        {
+          "text": "Malmö",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Getraut wurde das Paar in der Storkyrkan direkt neben dem Königsschloss.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_039",
+      "question": "Welche schwedische Prinzessin heiratete 2013 den Briten Christopher O’Neill?",
+      "answers": [
+        {
+          "text": "Madeleine",
+          "correct": true
+        },
+        {
+          "text": "Victoria",
+          "correct": false
+        },
+        {
+          "text": "Sofia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Hochzeit fand in der Schlosskirche in Stockholm statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_040",
+      "question": "Wen heiratete Prinz Carl Philip von Schweden 2015?",
+      "answers": [
+        {
+          "text": "Sofia Hellqvist",
+          "correct": true
+        },
+        {
+          "text": "Emma Pernald",
+          "correct": false
+        },
+        {
+          "text": "Chris O’Neill",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vor der Hochzeit hatte Sofia unter anderem an einer schwedischen Realityshow teilgenommen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_041",
+      "question": "Aus welchem Land stammt Königin Silvia von Schweden ursprünglich?",
+      "answers": [
+        {
+          "text": "Deutschland",
+          "correct": true
+        },
+        {
+          "text": "Österreich",
+          "correct": false
+        },
+        {
+          "text": "Schweiz",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Geboren wurde sie 1943 in Heidelberg und wuchs zum Teil in Brasilien auf.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_042",
+      "question": "Welche Norwegerin heiratete Kronprinz Haakon 2001?",
+      "answers": [
+        {
+          "text": "Mette-Marit",
+          "correct": true
+        },
+        {
+          "text": "Märtha Louise",
+          "correct": false
+        },
+        {
+          "text": "Ingrid Alexandra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mette-Marit brachte einen Sohn mit in die Ehe.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_043",
+      "question": "Wie heißt die 2004 geborene Tochter von Haakon und Mette-Marit von Norwegen?",
+      "answers": [
+        {
+          "text": "Ingrid Alexandra",
+          "correct": true
+        },
+        {
+          "text": "Estelle",
+          "correct": false
+        },
+        {
+          "text": "Leah Isadora",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ein Verfassungsgesetz von 1990 gibt in Norwegen dem ältesten Kind den Vorrang.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_044",
+      "question": "Welchen Sport auf dem Wasser betrieb König Harald V. von Norwegen leidenschaftlich?",
+      "answers": [
+        {
+          "text": "Segeln",
+          "correct": true
+        },
+        {
+          "text": "Tiefseetauchen",
+          "correct": false
+        },
+        {
+          "text": "Surfen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er nahm dreimal als Segler an Olympischen Spielen teil.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_045",
+      "question": "In welcher Stadt befindet sich der Königspalast von Norwegen?",
+      "answers": [
+        {
+          "text": "Oslo",
+          "correct": true
+        },
+        {
+          "text": "Bergen",
+          "correct": false
+        },
+        {
+          "text": "Trondheim",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Schloss steht am oberen Ende der Prachtstraße Karl Johans gate.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_046",
+      "question": "Wie heißt der gemeinsame Sohn von Haakon und Mette-Marit von Norwegen?",
+      "answers": [
+        {
+          "text": "Sverre Magnus",
+          "correct": true
+        },
+        {
+          "text": "Magnus Harald",
+          "correct": false
+        },
+        {
+          "text": "Christian",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Prinz Sverre Magnus wurde im Dezember 2005 geboren.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_047",
+      "question": "Wie heißt die ältere Schwester von Haakon, dem Sohn König Haralds V.?",
+      "answers": [
+        {
+          "text": "Märtha Louise",
+          "correct": true
+        },
+        {
+          "text": "Mette-Marit",
+          "correct": false
+        },
+        {
+          "text": "Astrid",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie verzichtete 2002 auf die Anrede Königliche Hoheit.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_048",
+      "question": "Wie heißt der 2005 geborene älteste Sohn von Frederik X. und Mary von Dänemark?",
+      "answers": [
+        {
+          "text": "Christian",
+          "correct": true
+        },
+        {
+          "text": "Vincent",
+          "correct": false
+        },
+        {
+          "text": "Joachim",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er wurde 2023 volljährig.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_049",
+      "question": "Wie heißt die ältere Tochter von König Frederik X. und Königin Mary?",
+      "answers": [
+        {
+          "text": "Isabella",
+          "correct": true
+        },
+        {
+          "text": "Josephine",
+          "correct": false
+        },
+        {
+          "text": "Athena",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Isabella kam 2007 zur Welt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_050",
+      "question": "Welche dänischen Zwillinge wurden 2011 geboren?",
+      "answers": [
+        {
+          "text": "Vincent und Josephine",
+          "correct": true
+        },
+        {
+          "text": "Christian und Isabella",
+          "correct": false
+        },
+        {
+          "text": "Nikolai und Felix",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Zwillinge wurden im Januar 2011 im Kopenhagener Rigshospital geboren.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_051",
+      "question": "Welcher Prinz ist der jüngere Bruder von König Frederik X.?",
+      "answers": [
+        {
+          "text": "Joachim",
+          "correct": true
+        },
+        {
+          "text": "Henrik",
+          "correct": false
+        },
+        {
+          "text": "Nikolai",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Prinz Joachim hat vier Kinder.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_052",
+      "question": "Wie hieß der Ehemann von Königin Margrethe II.?",
+      "answers": [
+        {
+          "text": "Prinz Henrik",
+          "correct": true
+        },
+        {
+          "text": "Prinz Claus",
+          "correct": false
+        },
+        {
+          "text": "Prinz Bernhard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der gebürtige Franzose dichtete und veröffentlichte Lyrik.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_053",
+      "question": "Wie heißt das älteste Kind von König Philippe und Königin Mathilde von Belgien?",
+      "answers": [
+        {
+          "text": "Elisabeth",
+          "correct": true
+        },
+        {
+          "text": "Eléonore",
+          "correct": false
+        },
+        {
+          "text": "Astrid",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie ist auf dem Weg, die erste regierende Königin Belgiens zu werden.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_054",
+      "question": "Welchen Titel erhielt Prinzessin Elisabeth 2013 als belgische Thronfolgerin?",
+      "answers": [
+        {
+          "text": "Herzogin von Brabant",
+          "correct": true
+        },
+        {
+          "text": "Gräfin von Flandern",
+          "correct": false
+        },
+        {
+          "text": "Prinzessin von Oranien",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brabant ist eine historische Region, die heute teils in Belgien und teils in den Niederlanden liegt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_055",
+      "question": "In welcher Stadt liegt der Königliche Palast von Belgien?",
+      "answers": [
+        {
+          "text": "Brüssel",
+          "correct": true
+        },
+        {
+          "text": "Antwerpen",
+          "correct": false
+        },
+        {
+          "text": "Gent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Am Palast wird die Flagge gehisst, wenn der König im Land ist.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_056",
+      "question": "Wie heißt der ältere der beiden Brüder von Prinzessin Elisabeth von Belgien?",
+      "answers": [
+        {
+          "text": "Gabriel",
+          "correct": true
+        },
+        {
+          "text": "Emmanuel",
+          "correct": false
+        },
+        {
+          "text": "Nicolas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gabriel wurde 2003 geboren, Emmanuel 2005.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_057",
+      "question": "In welcher Stadt heirateten Felipe und Letizia 2004?",
+      "answers": [
+        {
+          "text": "Madrid",
+          "correct": true
+        },
+        {
+          "text": "Barcelona",
+          "correct": false
+        },
+        {
+          "text": "Sevilla",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Trauung fand in der Almudena-Kathedrale statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_058",
+      "question": "Wie heißt der spanische Königspalast in Madrid?",
+      "answers": [
+        {
+          "text": "Palacio Real",
+          "correct": true
+        },
+        {
+          "text": "El Escorial",
+          "correct": false
+        },
+        {
+          "text": "Alcázar Real",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Palast hat mehr als 3.000 Räume, bewohnt wird er von der Königsfamilie aber nicht.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_059",
+      "question": "Welche frühere Königin von Spanien ist die Mutter von Felipe VI.?",
+      "answers": [
+        {
+          "text": "Sofía",
+          "correct": true
+        },
+        {
+          "text": "Letizia",
+          "correct": false
+        },
+        {
+          "text": "Elena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie war fast vier Jahrzehnte lang Königin von Spanien.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_060",
+      "question": "Aus welchem europäischen Königshaus stammt Königin Sofía von Spanien?",
+      "answers": [
+        {
+          "text": "Griechenland",
+          "correct": true
+        },
+        {
+          "text": "Belgien",
+          "correct": false
+        },
+        {
+          "text": "Dänemark",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie ist die Schwester des früheren griechischen Königs Konstantin II.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_061",
+      "question": "Welchen Titel trägt traditionell die spanische Thronfolgerin?",
+      "answers": [
+        {
+          "text": "Prinzessin von Asturien",
+          "correct": true
+        },
+        {
+          "text": "Herzogin von Brabant",
+          "correct": false
+        },
+        {
+          "text": "Prinzessin von Wales",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Den Titel gibt es seit dem 14. Jahrhundert.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_062",
+      "question": "Welcher monegassische Fürst war mit Grace Kelly verheiratet?",
+      "answers": [
+        {
+          "text": "Rainier III.",
+          "correct": true
+        },
+        {
+          "text": "Albert II.",
+          "correct": false
+        },
+        {
+          "text": "Louis II.",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Aus der Ehe stammen drei Kinder: Caroline, Albert und Stéphanie.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_063",
+      "question": "Wie heißen die Zwillinge von Fürst Albert II. und Charlène?",
+      "answers": [
+        {
+          "text": "Jacques und Gabriella",
+          "correct": true
+        },
+        {
+          "text": "Louis und Caroline",
+          "correct": false
+        },
+        {
+          "text": "Andrea und Pauline",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gabriella kam zwei Minuten vor Jacques zur Welt, die Krone erbt trotzdem er.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_064",
+      "question": "Wie heißt die ältere Schwester von Fürst Albert II. von Monaco?",
+      "answers": [
+        {
+          "text": "Caroline",
+          "correct": true
+        },
+        {
+          "text": "Charlène",
+          "correct": false
+        },
+        {
+          "text": "Gabriella",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Caroline ist durch ihre dritte Ehe auch Prinzessin von Hannover.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_065",
+      "question": "Wo liegt der Fürstenpalast von Monaco?",
+      "answers": [
+        {
+          "text": "Auf dem Felsen von Monaco",
+          "correct": true
+        },
+        {
+          "text": "In Monte Carlo am Strand",
+          "correct": false
+        },
+        {
+          "text": "Auf einer Insel vor Nizza",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Wachablösung vor dem Palast findet täglich kurz vor Mittag statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_066",
+      "question": "Wer wurde 2025 neuer Großherzog von Luxemburg?",
+      "answers": [
+        {
+          "text": "Guillaume",
+          "correct": true
+        },
+        {
+          "text": "Henri",
+          "correct": false
+        },
+        {
+          "text": "Jean",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er folgte am 3. Oktober 2025 auf seinen Vater Henri.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_067",
+      "question": "Wen heiratete Guillaume von Luxemburg 2012?",
+      "answers": [
+        {
+          "text": "Stéphanie",
+          "correct": true
+        },
+        {
+          "text": "Maria Teresa",
+          "correct": false
+        },
+        {
+          "text": "Claire",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Stéphanie de Lannoy stammt aus Belgien.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_068",
+      "question": "Wie heißt der erstgeborene Sohn von Guillaume und Stéphanie von Luxemburg?",
+      "answers": [
+        {
+          "text": "Charles",
+          "correct": true
+        },
+        {
+          "text": "François",
+          "correct": false
+        },
+        {
+          "text": "Henri",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Prinz Charles wurde im Mai 2020 geboren.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_069",
+      "question": "Wie heißt die Ehefrau von Henri, der von 2000 bis 2025 Großherzog von Luxemburg war?",
+      "answers": [
+        {
+          "text": "Maria Teresa",
+          "correct": true
+        },
+        {
+          "text": "Stéphanie",
+          "correct": false
+        },
+        {
+          "text": "Claire",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Maria Teresa wurde auf Kuba geboren.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_070",
+      "question": "Welcher Fürst folgte 1989 in Liechtenstein seinem Vater Franz Joseph II. nach?",
+      "answers": [
+        {
+          "text": "Hans-Adam II.",
+          "correct": true
+        },
+        {
+          "text": "Alois II.",
+          "correct": false
+        },
+        {
+          "text": "Johann III.",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er ist in Europa einer der Monarchen mit besonders weitreichenden Befugnissen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_071",
+      "question": "Welchem Sohn übertrug Fürst Hans-Adam II. 2004 die laufenden Staatsgeschäfte?",
+      "answers": [
+        {
+          "text": "Alois",
+          "correct": true
+        },
+        {
+          "text": "Maximilian",
+          "correct": false
+        },
+        {
+          "text": "Constantin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Formell blieb Hans-Adam II. Staatsoberhaupt, sein Sohn handelt als Stellvertreter.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_072",
+      "question": "Aus welchem Nachbarland der Schweiz stammt Erbprinzessin Sophie von Liechtenstein?",
+      "answers": [
+        {
+          "text": "Deutschland",
+          "correct": true
+        },
+        {
+          "text": "Italien",
+          "correct": false
+        },
+        {
+          "text": "Frankreich",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sie stammt aus dem Haus Wittelsbach und wurde in München geboren.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_073",
+      "question": "Welche Regel gilt für die Thronfolge im Fürstenhaus Liechtenstein?",
+      "answers": [
+        {
+          "text": "Nur Männer können Fürst werden",
+          "correct": true
+        },
+        {
+          "text": "Das älteste Kind erbt, egal welchen Geschlechts",
+          "correct": false
+        },
+        {
+          "text": "Das Parlament wählt den Erben",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Regel steht im Hausgesetz des Fürstenhauses, nicht in der Landesverfassung.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_074",
+      "question": "Welches Schloss gilt als das älteste und größte noch bewohnte Schloss der Welt?",
+      "answers": [
+        {
+          "text": "Windsor Castle",
+          "correct": true
+        },
+        {
+          "text": "Balmoral Castle",
+          "correct": false
+        },
+        {
+          "text": "Sandringham House",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Auf Schloss Windsor wird seit rund 900 Jahren gewohnt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_075",
+      "question": "Wo feiert die britische Königsfamilie traditionell Weihnachten?",
+      "answers": [
+        {
+          "text": "Sandringham House",
+          "correct": true
+        },
+        {
+          "text": "Balmoral Castle",
+          "correct": false
+        },
+        {
+          "text": "Highgrove House",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Am Weihnachtsmorgen geht die Familie traditionell zu Fuß zur Kirche auf dem Gelände.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_076",
+      "question": "Welcher britische Monarch war der Vater von Elizabeth II.?",
+      "answers": [
+        {
+          "text": "George VI.",
+          "correct": true
+        },
+        {
+          "text": "Edward VIII.",
+          "correct": false
+        },
+        {
+          "text": "George V.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er stotterte, was der Film „The King’s Speech“ erzählt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_077",
+      "question": "Wie lauteten die vollständigen Vornamen von Elizabeth II.?",
+      "answers": [
+        {
+          "text": "Elizabeth Alexandra Mary",
+          "correct": true
+        },
+        {
+          "text": "Elizabeth Victoria Anne",
+          "correct": false
+        },
+        {
+          "text": "Alexandra Elizabeth Diana",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Namen erinnern an ihre Mutter, ihre Urgroßmutter Alexandra und ihre Großmutter Mary.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_078",
+      "question": "Welchen Spitznamen trug Elizabeth II. in der Familie als Kind?",
+      "answers": [
+        {
+          "text": "Lilibet",
+          "correct": true
+        },
+        {
+          "text": "Betty Blue",
+          "correct": false
+        },
+        {
+          "text": "Queenie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Name entstand, weil sie als Kleinkind „Elizabeth“ nicht richtig aussprechen konnte.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_079",
+      "question": "Wie hieß der Ehemann von Elizabeth II., der 2021 starb?",
+      "answers": [
+        {
+          "text": "Prinz Philip",
+          "correct": true
+        },
+        {
+          "text": "Prinz Andrew",
+          "correct": false
+        },
+        {
+          "text": "Prinz Edward",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er war mehr als 73 Jahre mit ihr verheiratet.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_080",
+      "question": "Welchen Titel trug Prinz Philip?",
+      "answers": [
+        {
+          "text": "Duke of Edinburgh",
+          "correct": true
+        },
+        {
+          "text": "Duke of York",
+          "correct": false
+        },
+        {
+          "text": "Duke of Sussex",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Den Titel erhielt er zu seiner Hochzeit 1947.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_081",
+      "question": "Wie hieß die Mutter von Elizabeth II., die oft Queen Mum genannt wurde?",
+      "answers": [
+        {
+          "text": "Elizabeth Bowes-Lyon",
+          "correct": true
+        },
+        {
+          "text": "Margaret Rose",
+          "correct": false
+        },
+        {
+          "text": "Mary von Teck",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie wurde 101 Jahre alt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_082",
+      "question": "Welche jüngere Schwester hatte Königin Elizabeth II.?",
+      "answers": [
+        {
+          "text": "Prinzessin Margaret",
+          "correct": true
+        },
+        {
+          "text": "Prinzessin Anne",
+          "correct": false
+        },
+        {
+          "text": "Prinzessin Alexandra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Margaret starb 2002, wenige Wochen vor ihrer Mutter.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_083",
+      "question": "Welchen Titel trägt Prinzessin Anne seit 1987?",
+      "answers": [
+        {
+          "text": "Princess Royal",
+          "correct": true
+        },
+        {
+          "text": "Duchess of Kent",
+          "correct": false
+        },
+        {
+          "text": "Princess of Wales",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Titel wird höchstens an die älteste Tochter eines Monarchen vergeben.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_084",
+      "question": "Wie heißt der jüngste Bruder von König Charles III.?",
+      "answers": [
+        {
+          "text": "Prinz Edward",
+          "correct": true
+        },
+        {
+          "text": "Prinz Andrew",
+          "correct": false
+        },
+        {
+          "text": "Prinz Harry",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er war lange als Fernsehproduzent tätig.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_085",
+      "question": "Welchen Titel erhielt Prinz Edward 2023?",
+      "answers": [
+        {
+          "text": "Duke of Edinburgh",
+          "correct": true
+        },
+        {
+          "text": "Duke of Cornwall",
+          "correct": false
+        },
+        {
+          "text": "Duke of Gloucester",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er bekam den Titel an seinem 59. Geburtstag.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_086",
+      "question": "Welches Herzogtum fällt automatisch an den ältesten Sohn, wenn ein neuer britischer Monarch den Thron besteigt?",
+      "answers": [
+        {
+          "text": "Cornwall",
+          "correct": true
+        },
+        {
+          "text": "Sussex",
+          "correct": false
+        },
+        {
+          "text": "York",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Erträge des Herzogtums finanzieren den Thronfolger.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_087",
+      "question": "Welche Blume ist das Symbol Englands und oft bei königlichen Anlässen zu sehen?",
+      "answers": [
+        {
+          "text": "Tudor-Rose",
+          "correct": true
+        },
+        {
+          "text": "Distel",
+          "correct": false
+        },
+        {
+          "text": "Klee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sie verbindet die rote Rose von Lancaster mit der weißen von York.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_088",
+      "question": "Welches Tier erscheint auf vielen britischen königlichen Wappen?",
+      "answers": [
+        {
+          "text": "Löwe",
+          "correct": true
+        },
+        {
+          "text": "Adler",
+          "correct": false
+        },
+        {
+          "text": "Bär",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Im Wappen steht dem Löwen ein Einhorn gegenüber, das Schottland vertritt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_089",
+      "question": "Wie heißt die Zeremonie, bei der die Wachen am Buckingham Palace abgelöst werden?",
+      "answers": [
+        {
+          "text": "Changing the Guard",
+          "correct": true
+        },
+        {
+          "text": "Trooping the Colour",
+          "correct": false
+        },
+        {
+          "text": "State Opening",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Zeremonie zieht jedes Mal Scharen von Zuschauern an die Tore.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_090",
+      "question": "In welcher vergoldeten Kutsche fuhr Elizabeth II. 1953 bei ihrer Krönung?",
+      "answers": [
+        {
+          "text": "Gold State Coach",
+          "correct": true
+        },
+        {
+          "text": "Glass Coach",
+          "correct": false
+        },
+        {
+          "text": "Irish State Coach",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Kutsche wiegt rund vier Tonnen und fährt deshalb nur im Schritttempo.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_091",
+      "question": "Wie heißt die goldene Krone, die bei britischen Krönungen verwendet wird?",
+      "answers": [
+        {
+          "text": "St Edward’s Crown",
+          "correct": true
+        },
+        {
+          "text": "Imperial Crown of India",
+          "correct": false
+        },
+        {
+          "text": "Tudor Crown",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Krone wiegt gut zwei Kilogramm.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_092",
+      "question": "Welcher Erzbischof krönt traditionell den britischen Monarchen?",
+      "answers": [
+        {
+          "text": "Erzbischof von Canterbury",
+          "correct": true
+        },
+        {
+          "text": "Erzbischof von York",
+          "correct": false
+        },
+        {
+          "text": "Bischof von London",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Erzbischof von Canterbury ist der ranghöchste Geistliche der Church of England.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_093",
+      "question": "In welcher Kirche sind viele britische Monarchen bestattet?",
+      "answers": [
+        {
+          "text": "St George’s Chapel in Windsor",
+          "correct": true
+        },
+        {
+          "text": "St Paul’s Cathedral",
+          "correct": false
+        },
+        {
+          "text": "Liverpool Cathedral",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Auch Elizabeth II. wurde dort 2022 beigesetzt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_094",
+      "question": "Welcher britische König wurde 2023 gekrönt?",
+      "answers": [
+        {
+          "text": "Charles III.",
+          "correct": true
+        },
+        {
+          "text": "William V.",
+          "correct": false
+        },
+        {
+          "text": "George VII.",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Krönung fand am 6. Mai 2023 in der Westminster Abbey statt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_095",
+      "question": "Welcher berühmte Palast war die offizielle Residenz von Diana nach ihrer Scheidung?",
+      "answers": [
+        {
+          "text": "Kensington Palace",
+          "correct": true
+        },
+        {
+          "text": "Buckingham Palace",
+          "correct": false
+        },
+        {
+          "text": "Clarence House",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vor dem Palast legten 1997 Tausende Menschen Blumen nieder.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_096",
+      "question": "In welcher Stadt starb Prinzessin Diana 1997?",
+      "answers": [
+        {
+          "text": "Paris",
+          "correct": true
+        },
+        {
+          "text": "London",
+          "correct": false
+        },
+        {
+          "text": "Rom",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Unfall geschah in einem Tunnel nahe der Pont de l’Alma.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_097",
+      "question": "Wie heißt Dianas Bruder, der bei ihrer Trauerfeier eine vielbeachtete Rede hielt?",
+      "answers": [
+        {
+          "text": "Charles Spencer",
+          "correct": true
+        },
+        {
+          "text": "Andrew Spencer",
+          "correct": false
+        },
+        {
+          "text": "Edward Spencer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er ist der 9. Earl Spencer.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_098",
+      "question": "Welche britische Königin war vor Elizabeth II. besonders lange auf dem Thron?",
+      "answers": [
+        {
+          "text": "Victoria",
+          "correct": true
+        },
+        {
+          "text": "Anne",
+          "correct": false
+        },
+        {
+          "text": "Mary I.",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Victoria saß mehr als 63 Jahre auf dem Thron.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_099",
+      "question": "Wie heißt die offizielle Londoner Residenz des britischen Monarchen?",
+      "answers": [
+        {
+          "text": "Buckingham Palace",
+          "correct": true
+        },
+        {
+          "text": "Kensington Palace",
+          "correct": false
+        },
+        {
+          "text": "Balmoral Castle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Weht dort die königliche Standarte, ist der Monarch zu Hause.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_100",
+      "question": "Wie heißt die jährliche Parlamentseröffnung durch den britischen Monarchen?",
+      "answers": [
+        {
+          "text": "State Opening of Parliament",
+          "correct": true
+        },
+        {
+          "text": "Trooping the Colour",
+          "correct": false
+        },
+        {
+          "text": "Royal Ascot",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Monarch liest dabei das Programm vor, das die Regierung geschrieben hat.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_101",
+      "question": "Wie heißt der private Landsitz des britischen Monarchen in Norfolk?",
+      "answers": [
+        {
+          "text": "Sandringham",
+          "correct": true
+        },
+        {
+          "text": "Balmoral",
+          "correct": false
+        },
+        {
+          "text": "Highgrove",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Den ersten Fernseh-Weihnachtsgruß sendete Elizabeth II. 1957 von dort.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_102",
+      "question": "Welche Farbe tragen die Grenadier Guards oft bei Staatszeremonien?",
+      "answers": [
+        {
+          "text": "Rot",
+          "correct": true
+        },
+        {
+          "text": "Blau",
+          "correct": false
+        },
+        {
+          "text": "Grün",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zur roten Uniformjacke gehört die hohe Bärenfellmütze.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_103",
+      "question": "Welcher Orden gilt als höchster britischer Ritterorden?",
+      "answers": [
+        {
+          "text": "Order of the Garter",
+          "correct": true
+        },
+        {
+          "text": "Order of the Bath",
+          "correct": false
+        },
+        {
+          "text": "Order of Merit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sein Motto lautet „Honi soit qui mal y pense“.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_104",
+      "question": "Wie heißt die schottische Residenz des Monarchen in Edinburgh?",
+      "answers": [
+        {
+          "text": "Palace of Holyroodhouse",
+          "correct": true
+        },
+        {
+          "text": "Balmoral Castle",
+          "correct": false
+        },
+        {
+          "text": "Scone Palace",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hier lebte im 16. Jahrhundert Maria Stuart.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_105",
+      "question": "Welcher britische König gab dem Haus Windsor 1917 seinen Namen?",
+      "answers": [
+        {
+          "text": "George V.",
+          "correct": true
+        },
+        {
+          "text": "Edward VII.",
+          "correct": false
+        },
+        {
+          "text": "George VI.",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vorher hieß die Dynastie Sachsen-Coburg und Gotha, was im Ersten Weltkrieg zu deutsch klang.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_106",
+      "question": "Welche Stadt ist Sitz des schwedischen Königspalasts?",
+      "answers": [
+        {
+          "text": "Stockholm",
+          "correct": true
+        },
+        {
+          "text": "Göteborg",
+          "correct": false
+        },
+        {
+          "text": "Uppsala",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Schloss steht in der Altstadt Gamla Stan.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_107",
+      "question": "Wie heißt die schwedische Königsfamilie dynastisch?",
+      "answers": [
+        {
+          "text": "Bernadotte",
+          "correct": true
+        },
+        {
+          "text": "Glücksburg",
+          "correct": false
+        },
+        {
+          "text": "Oranien-Nassau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der erste Bernadotte auf dem Thron war ein französischer Marschall Napoleons.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_108",
+      "question": "Wie heißt der norwegische Nationalfeiertag im Volksmund?",
+      "answers": [
+        {
+          "text": "Syttende Mai",
+          "correct": true
+        },
+        {
+          "text": "Midsommar",
+          "correct": false
+        },
+        {
+          "text": "Luciadagen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Am 17. Mai 1814 wurde die norwegische Verfassung unterzeichnet.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_109",
+      "question": "Wie heißt die berühmte Statue in Kopenhagen, die auch Touristenmagnet ist?",
+      "answers": [
+        {
+          "text": "Die Kleine Meerjungfrau",
+          "correct": true
+        },
+        {
+          "text": "Die goldene Meerjungfrau",
+          "correct": false
+        },
+        {
+          "text": "Die Nordseeprinzessin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Figur erinnert an ein Märchen von Hans Christian Andersen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_110",
+      "question": "In welchem Ort am Fjord heiratete Märtha Louise von Norwegen 2024?",
+      "answers": [
+        {
+          "text": "Geiranger",
+          "correct": true
+        },
+        {
+          "text": "Bergen",
+          "correct": false
+        },
+        {
+          "text": "Tromsø",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ihr Ehemann Durek Verrett kommt aus den USA.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_111",
+      "question": "Welches Haus gab der niederländischen Nationalfarbe ihren Namen?",
+      "answers": [
+        {
+          "text": "Oranien-Nassau",
+          "correct": true
+        },
+        {
+          "text": "Habsburg",
+          "correct": false
+        },
+        {
+          "text": "Bernadotte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Name geht auf das Fürstentum Orange in Südfrankreich zurück.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_112",
+      "question": "Wie heißt die spanische Nationalhymne, die keinen offiziellen Text hat?",
+      "answers": [
+        {
+          "text": "Marcha Real",
+          "correct": true
+        },
+        {
+          "text": "Himno de Asturias",
+          "correct": false
+        },
+        {
+          "text": "Canto Real",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Hymne gehört zu den ältesten Europas.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_113",
+      "question": "In welcher Stadt liegt der Palast Zarzuela, die Wohnresidenz der spanischen Königsfamilie?",
+      "answers": [
+        {
+          "text": "Madrid",
+          "correct": true
+        },
+        {
+          "text": "Barcelona",
+          "correct": false
+        },
+        {
+          "text": "Toledo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Palast liegt im Waldgebiet El Pardo am Rand der Stadt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_114",
+      "question": "Welche zwei großen Sprachgemeinschaften prägen Belgien besonders?",
+      "answers": [
+        {
+          "text": "Niederländisch und Französisch",
+          "correct": true
+        },
+        {
+          "text": "Deutsch und Italienisch",
+          "correct": false
+        },
+        {
+          "text": "Englisch und Französisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dazu kommt Deutsch als dritte Amtssprache.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_115",
+      "question": "Wie heißt der belgische Nationalfeiertag?",
+      "answers": [
+        {
+          "text": "21. Juli",
+          "correct": true
+        },
+        {
+          "text": "14. Juli",
+          "correct": false
+        },
+        {
+          "text": "1. August",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Am 21. Juli 1831 legte Leopold I. seinen Eid als erster König der Belgier ab.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_116",
+      "question": "Wie heißt der bekannteste Hafen Monacos?",
+      "answers": [
+        {
+          "text": "Port Hercule",
+          "correct": true
+        },
+        {
+          "text": "Port Vauban",
+          "correct": false
+        },
+        {
+          "text": "Vieux-Port",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Am Port Hercule führt beim Grand Prix die Rennstrecke entlang.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_117",
+      "question": "Welche drei Sprachen werden in Luxemburg amtlich verwendet?",
+      "answers": [
+        {
+          "text": "Luxemburgisch, Französisch und Deutsch",
+          "correct": true
+        },
+        {
+          "text": "Luxemburgisch, Französisch und Niederländisch",
+          "correct": false
+        },
+        {
+          "text": "Luxemburgisch, Deutsch und Italienisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Verfassung und die Gesetze sind traditionell auf Französisch formuliert.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_118",
+      "question": "Wie heißt die Hauptstadt Liechtensteins?",
+      "answers": [
+        {
+          "text": "Vaduz",
+          "correct": true
+        },
+        {
+          "text": "Schaan",
+          "correct": false
+        },
+        {
+          "text": "Balzers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vaduz ist nicht einmal die bevölkerungsreichste Gemeinde, das ist Schaan.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_119",
+      "question": "Welche Währung verwendet Liechtenstein?",
+      "answers": [
+        {
+          "text": "Schweizer Franken",
+          "correct": true
+        },
+        {
+          "text": "Euro",
+          "correct": false
+        },
+        {
+          "text": "Liechtensteiner Krone",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Seit den 1920er-Jahren ist Liechtenstein währungspolitisch mit der Schweiz verbunden.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_120",
+      "question": "Welches Land hat zwei Co-Fürsten als Staatsoberhäupter?",
+      "answers": [
+        {
+          "text": "Andorra",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Liechtenstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die beiden Co-Fürsten sind der französische Präsident und der Bischof von Urgell.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_121",
+      "question": "Welche Pflanze ist das Symbol Schottlands?",
+      "answers": [
+        {
+          "text": "Distel",
+          "correct": true
+        },
+        {
+          "text": "Rose",
+          "correct": false
+        },
+        {
+          "text": "Lilie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Legende nach verriet ein Angreifer sich, als er barfuß in eine Distel trat.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_122",
+      "question": "Welche Pflanze steht traditionell für Irland?",
+      "answers": [
+        {
+          "text": "Klee",
+          "correct": true
+        },
+        {
+          "text": "Distel",
+          "correct": false
+        },
+        {
+          "text": "Lavendel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der heilige Patrick soll am dreiblättrigen Klee die Dreifaltigkeit erklärt haben.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_123",
+      "question": "In welchem Land liegt Schloss Schönbrunn?",
+      "answers": [
+        {
+          "text": "Österreich",
+          "correct": true
+        },
+        {
+          "text": "Deutschland",
+          "correct": false
+        },
+        {
+          "text": "Ungarn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Schloss Schönbrunn war die Sommerresidenz der Habsburger in Wien.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_124",
+      "question": "Welche Pariser Residenz war Sitz französischer Könige vor Versailles?",
+      "answers": [
+        {
+          "text": "Louvre",
+          "correct": true
+        },
+        {
+          "text": "Élysée-Palast",
+          "correct": false
+        },
+        {
+          "text": "Invalidendom",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ludwig XIV. verlegte den Hof 1682 nach Versailles.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_125",
+      "question": "Welche britische Monarchin nannte 1992 ihr „annus horribilis“?",
+      "answers": [
+        {
+          "text": "Elizabeth II.",
+          "correct": true
+        },
+        {
+          "text": "Victoria",
+          "correct": false
+        },
+        {
+          "text": "Anne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In jenem Jahr brannte unter anderem Schloss Windsor.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_126",
+      "question": "Welche Kapelle in Windsor ist die geistliche Heimat des Hosenbandordens?",
+      "answers": [
+        {
+          "text": "St George’s Chapel",
+          "correct": true
+        },
+        {
+          "text": "Royal Chapel of All Saints",
+          "correct": false
+        },
+        {
+          "text": "Albert Memorial Chapel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Über den Chorstühlen hängen die Banner der Ordensritter.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_127",
+      "question": "Wie heißt die Dynastie, die Monaco seit Jahrhunderten prägt?",
+      "answers": [
+        {
+          "text": "Grimaldi",
+          "correct": true
+        },
+        {
+          "text": "Bourbon",
+          "correct": false
+        },
+        {
+          "text": "Savoyen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Grimaldi herrschen mit Unterbrechungen seit dem Jahr 1297.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_128",
+      "question": "Welches Nachbarland grenzt neben der Schweiz an Liechtenstein?",
+      "answers": [
+        {
+          "text": "Österreich",
+          "correct": true
+        },
+        {
+          "text": "Deutschland",
+          "correct": false
+        },
+        {
+          "text": "Italien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Liechtenstein grenzt ausschließlich an diese zwei Länder und hat keinen Zugang zum Meer.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_129",
+      "question": "Welche Residenz in Kopenhagen besteht aus vier Palais rund um einen Platz?",
+      "answers": [
+        {
+          "text": "Amalienborg",
+          "correct": true
+        },
+        {
+          "text": "Kronborg",
+          "correct": false
+        },
+        {
+          "text": "Christiansborg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die vier Palais tragen die Namen dänischer Könige.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_130",
+      "question": "Welche Farben hat die königliche Standarte des britischen Monarchen, wie sie in England weht?",
+      "answers": [
+        {
+          "text": "Rot, Gold und Blau",
+          "correct": true
+        },
+        {
+          "text": "Grün und Weiß",
+          "correct": false
+        },
+        {
+          "text": "Schwarz und Silber",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In Schottland wird eine andere Version mit dem schottischen Löwen an erster und dritter Stelle geführt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_131",
+      "question": "Welche Farbe dominiert die schwedische Nationalflagge?",
+      "answers": [
+        {
+          "text": "Blau und Gelb",
+          "correct": true
+        },
+        {
+          "text": "Rot und Weiß",
+          "correct": false
+        },
+        {
+          "text": "Schwarz und Gold",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Flagge zeigt ein gelbes Kreuz auf blauem Grund.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_132",
+      "question": "Wie heißt die niederländische Hauptstadt laut Verfassung?",
+      "answers": [
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Den Haag",
+          "correct": false
+        },
+        {
+          "text": "Rotterdam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Parlament und Regierung sitzen trotzdem in Den Haag.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_133",
+      "question": "Welche Institution beschließt Gesetze in Luxemburg?",
+      "answers": [
+        {
+          "text": "Abgeordnetenkammer",
+          "correct": true
+        },
+        {
+          "text": "House of Lords",
+          "correct": false
+        },
+        {
+          "text": "Senat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Kammer hat 60 Abgeordnete.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_134",
+      "question": "Welcher Fluss bildet weitgehend die Grenze Liechtensteins zur Schweiz?",
+      "answers": [
+        {
+          "text": "Rhein",
+          "correct": true
+        },
+        {
+          "text": "Rhone",
+          "correct": false
+        },
+        {
+          "text": "Aare",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Über den Fluss führen mehrere Brücken ohne Grenzkontrollen.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_135",
+      "question": "Welche Stadt ist Sitz des britischen Parlaments?",
+      "answers": [
+        {
+          "text": "London",
+          "correct": true
+        },
+        {
+          "text": "Edinburgh",
+          "correct": false
+        },
+        {
+          "text": "Cardiff",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Parlament tagt im Palace of Westminster.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_136",
+      "question": "Wie heißt der Arbeitspalast des niederländischen Monarchen?",
+      "answers": [
+        {
+          "text": "Noordeinde",
+          "correct": true
+        },
+        {
+          "text": "Het Loo",
+          "correct": false
+        },
+        {
+          "text": "Huis ten Bosch",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vor dem Palast steht ein Reiterstandbild von Wilhelm von Oranien.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_137",
+      "question": "Welche Farbe hat die Flagge Monacos?",
+      "answers": [
+        {
+          "text": "Rot und Weiß",
+          "correct": true
+        },
+        {
+          "text": "Blau und Weiß",
+          "correct": false
+        },
+        {
+          "text": "Grün und Gold",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Flagge Indonesiens sieht fast genauso aus.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_138",
+      "question": "Welche Farben hat die Flagge Luxemburgs?",
+      "answers": [
+        {
+          "text": "Rot, Weiß und Hellblau",
+          "correct": true
+        },
+        {
+          "text": "Schwarz, Rot und Gold",
+          "correct": false
+        },
+        {
+          "text": "Blau, Weiß und Rot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das helle Blau unterscheidet sie von der niederländischen Flagge.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_139",
+      "question": "Welche Farben hat die Flagge Liechtensteins?",
+      "answers": [
+        {
+          "text": "Blau und Rot",
+          "correct": true
+        },
+        {
+          "text": "Rot und Weiß",
+          "correct": false
+        },
+        {
+          "text": "Blau und Gelb",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Die Fürstenkrone kam 1937 dazu, nachdem man bei den Olympischen Spielen eine Verwechslung mit Haiti bemerkt hatte.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_140",
+      "question": "Welches Land ist ein Fürstentum an der Côte d’Azur?",
+      "answers": [
+        {
+          "text": "Monaco",
+          "correct": true
+        },
+        {
+          "text": "Andorra",
+          "correct": false
+        },
+        {
+          "text": "Liechtenstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Monaco ist nach der Vatikanstadt der zweitkleinste Staat der Welt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_141",
+      "question": "Wie heißt der Turm des britischen Parlaments, in dem die Glocke Big Ben hängt?",
+      "answers": [
+        {
+          "text": "Elizabeth Tower",
+          "correct": true
+        },
+        {
+          "text": "Victoria Tower",
+          "correct": false
+        },
+        {
+          "text": "Windsor Tower",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zum diamantenen Thronjubiläum 2012 wurde der Turm nach Elizabeth II. benannt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_142",
+      "question": "An welchem Tag hat König Willem-Alexander der Niederlande Geburtstag?",
+      "answers": [
+        {
+          "text": "27. April",
+          "correct": true
+        },
+        {
+          "text": "30. April",
+          "correct": false
+        },
+        {
+          "text": "5. Mai",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er wurde 1967 geboren; bis 2013 feierte man den Feiertag am 30. April.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_143",
+      "question": "Welche Farben hat die dänische Flagge?",
+      "answers": [
+        {
+          "text": "Rot und Weiß",
+          "correct": true
+        },
+        {
+          "text": "Blau und Gelb",
+          "correct": false
+        },
+        {
+          "text": "Schwarz und Rot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die Flagge heißt Dannebrog und gilt als eine der ältesten der Welt.",
+      "category": "Monarchie-Tratsch"
+    },
+    {
+      "id": "mon_de_144",
+      "question": "Welche Farben hat die norwegische Flagge?",
+      "answers": [
+        {
+          "text": "Rot, Weiß und Blau",
+          "correct": true
+        },
+        {
+          "text": "Blau und Gelb",
+          "correct": false
+        },
+        {
+          "text": "Rot und Weiß",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Das Design greift das skandinavische Kreuz auf.",
+      "category": "Monarchie-Tratsch"
+    }
+  ]
+}
