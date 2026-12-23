@@ -782,6 +782,9 @@
         setResetStage(STAGE_RESET_AFFORDANCES[msg.phase] ? msg.phase : null);
         // #864: and the panels the phase no longer owns.
         clearStalePanelsForPhase(msg.phase);
+        // #1561: the remove-guest sheet is lobby-only (the server refuses a
+        // kick once the game runs), so it closes when the lobby does.
+        if (msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet) lobby.closeKickSheet();
 
         switch (msg.phase) {
             case 'LOBBY':

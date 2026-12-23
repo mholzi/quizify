@@ -178,6 +178,10 @@
                 <!-- Player cards rendered by JS — orbit chips for B layout. -->
             </div>
 
+            <!-- #1561: host only, and only while a guest is away. A tap on a
+                 guest circle opens #kick-sheet (player-lobby.js). -->
+            <p class="pl-kick-hint hidden" id="pl-kick-hint" data-i18n="lobby.kickHint">Tap a guest to remove them.</p>
+
             <!-- Teams (#365) — route C: the lobby asks ONE question first, and
                  only a player who says "with someone" ever sees a team list.
                  A mandatory name field is exactly the hurdle route C exists to
@@ -1035,6 +1039,26 @@
                 <button type="button" id="guest-reset-confirm-btn" class="btn btn-danger" data-i18n="admin.resetGame">Reset game</button>
                 <button type="button" id="guest-reset-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
             </div>
+        </div>
+    </div>
+
+    <!-- #1561: the host's phone removes a guest from the lobby. The sheet is
+         the confirmation (design variant B): who, whether connected, and a
+         red button with Cancel beside it. Wired by player-lobby.js. -->
+    <div id="kick-sheet" class="modal qz-modal modal--leave kick-sheet hidden" role="dialog" aria-modal="true"
+         aria-labelledby="kick-sheet-name" aria-describedby="kick-sheet-status">
+        <div class="modal-backdrop qz-modal-backdrop"></div>
+        <div class="modal-content qz-modal-card">
+            <div class="kick-sheet-who">
+                <span class="kick-sheet-avatar" id="kick-sheet-avatar" aria-hidden="true"></span>
+                <h2 class="kick-sheet-name" id="kick-sheet-name"></h2>
+                <p class="kick-sheet-status" id="kick-sheet-status"></p>
+            </div>
+            <div class="modal-actions">
+                <button type="button" id="kick-sheet-confirm-btn" class="btn btn-danger" data-i18n="lobby.kickRemove">Remove from lobby</button>
+                <button type="button" id="kick-sheet-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
+            </div>
+            <p class="kick-sheet-rejoin" id="kick-sheet-rejoin"></p>
         </div>
     </div>
 

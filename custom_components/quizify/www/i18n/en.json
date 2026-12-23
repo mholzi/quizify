@@ -75,7 +75,12 @@
     "nextGame": "Next game: {packs}",
     "changePacks": "Change packs",
     "backToSetup": "Settings",
-    "missingPlayers": "{count, plural, one{1 more player to start} other{# more players to start}}"
+    "missingPlayers": "{count, plural, one{1 more player to start} other{# more players to start}}",
+    "connected": "connected",
+    "kickHint": "Tap a guest to remove them.",
+    "kickRemove": "Remove from lobby",
+    "kickRejoinHint": "{name} can join again with the QR code.",
+    "kickDone": "{name} is out."
   },
   "teams": {
     "askTitle": "Playing alone or with someone?",

@@ -723,6 +723,8 @@
     var pu = window.QuizifyPlayerUtils;
     var state = pu.state;
 
+    var _GUEST_FALLBACK_COLOR = '#A89E89';
+
     function _renderHeroAndOrbits(players, data) {
         var hero = document.getElementById('pl-mega-avatar');
         var nameEl = document.getElementById('pl-mega-name');
@@ -782,18 +784,186 @@
             alsoEl.textContent = t(alsoKey, alsoParams);
         }
 
+        var amHost = !!(me && me.is_admin === true);
+        var anyAway = false;
+
         orbits.innerHTML = others.map(function (p) {
             var initial = (p.name || '?').charAt(0).toUpperCase();
-            var bg = p.color || '#A89E89';
+            var bg = p.color || _GUEST_FALLBACK_COLOR;
             var awayClass = p.connected === false ? ' is-away' : '';
             var hostClass = p.is_admin ? ' is-host' : '';
             var hostMark = p.is_admin ? '<span class="pl-orbit-host" aria-hidden="true">👑</span>' : '';
-            return '<div class="pl-orbit' + awayClass + hostClass + '" data-player="' + _escape(p.name) + '">' +
+            var kickable = amHost && !p.is_admin;
+            if (kickable && p.connected === false) anyAway = true;
+            var kickAttrs = kickable
+                ? ' role="button" tabindex="0" aria-haspopup="dialog"'
+                : '';
+            return '<div class="pl-orbit' + awayClass + hostClass
+                + (kickable ? ' is-kickable' : '') + '" data-player="' + _escape(p.name) + '"'
+                + kickAttrs + '>' +
                 '<span class="pl-orbit-av" style="background:' + bg + '">' + _escape(initial) + '</span>' +
                 '<span class="pl-orbit-nm">' + _escape(p.name || '') + '</span>' +
                 hostMark +
             '</div>';
         }).join('');
+
+        var kickHint = document.getElementById('pl-kick-hint');
+        if (kickHint) kickHint.classList.toggle('hidden', !(amHost && anyAway));
+
+        _syncKickSheet(players, amHost);
+    }
+
+    var _kickTarget = null;
+    var _kickPending = null;
+    var _kickPendingTimer = null;
+    var _kickTrigger = null;
+    var _kickKeyHandler = null;
+    var _lastPlayers = [];
+
+    function _findPlayer(players, name) {
+        for (var i = 0; i < players.length; i++) {
+            if (players[i] && players[i].name === name) return players[i];
+        }
+        return null;
+    }
+
+    function _paintKickSheet(p) {
+        var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
+        var av = document.getElementById('kick-sheet-avatar');
+        var nm = document.getElementById('kick-sheet-name');
+        var st = document.getElementById('kick-sheet-status');
+        var hint = document.getElementById('kick-sheet-rejoin');
+        var name = p.name || '';
+        if (av) {
+            av.textContent = (name || '?').charAt(0).toUpperCase();
+            av.style.background = p.color || _GUEST_FALLBACK_COLOR;
+        }
+        if (nm) nm.textContent = name;
+        if (st) {
+            var away = p.connected === false;
+            var key = away ? 'lobby.away' : 'lobby.connected';
+            st.setAttribute('data-i18n', key);
+            st.textContent = t(key);
+            st.classList.toggle('is-away', away);
+        }
+        if (hint) {
+            var params = { name: name };
+            hint.setAttribute('data-i18n', 'lobby.kickRejoinHint');
+            hint.setAttribute('data-i18n-params', JSON.stringify(params));
+            hint.textContent = t('lobby.kickRejoinHint', params);
+        }
+    }
+
+    function openKickSheet(name, triggerEl) {
+        var modal = document.getElementById('kick-sheet');
+        if (!modal) return;
+        var p = _findPlayer(_lastPlayers, name);
+        if (!p || p.is_admin) return;
+        _kickTarget = name;
+        _kickTrigger = triggerEl || null;
+        _paintKickSheet(p);
+        modal.classList.remove('hidden');
+
+        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
+        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
+        setTimeout(function () { if (cancelBtn && cancelBtn.focus) cancelBtn.focus(); }, 0);
+
+        if (_kickKeyHandler) document.removeEventListener('keydown', _kickKeyHandler, true);
+        _kickKeyHandler = function (e) {
+            if (e.key === 'Escape') {
+                e.preventDefault();
+                closeKickSheet();
+                return;
+            }
+            if (e.key !== 'Tab' || !confirmBtn || !cancelBtn) return;
+            var active = document.activeElement;
+            if (e.shiftKey) {
+                if (active === confirmBtn || !modal.contains(active)) {
+                    e.preventDefault();
+                    cancelBtn.focus();
+                }
+            } else if (active === cancelBtn || !modal.contains(active)) {
+                e.preventDefault();
+                confirmBtn.focus();
+            }
+        };
+        document.addEventListener('keydown', _kickKeyHandler, true);
+    }
+
+    function closeKickSheet() {
+        var modal = document.getElementById('kick-sheet');
+        var wasOpen = _kickTarget !== null;
+        _kickTarget = null;
+        if (modal) modal.classList.add('hidden');
+        if (_kickKeyHandler) {
+            document.removeEventListener('keydown', _kickKeyHandler, true);
+            _kickKeyHandler = null;
+        }
+        var trigger = _kickTrigger;
+        _kickTrigger = null;
+        if (wasOpen && trigger && trigger.focus && document.body
+                && document.body.contains && document.body.contains(trigger)) {
+            trigger.focus();
+        }
+    }
+
+    function _syncKickSheet(players, amHost) {
+        _lastPlayers = players || [];
+        if (_kickTarget !== null) {
+            var p = _findPlayer(players, _kickTarget);
+            if (!p || p.is_admin || !amHost) {
+                _kickTrigger = null;
+                closeKickSheet();
+            } else {
+                _paintKickSheet(p);
+            }
+        }
+        if (_kickPending !== null && !_findPlayer(players, _kickPending)) {
+            var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
+            pu.showToast(t('lobby.kickDone', { name: _kickPending }));
+            _kickPending = null;
+        }
+    }
+
+    function setupKickSheet(sendFn) {
+        var orbits = document.getElementById('player-list');
+        if (orbits) {
+            var openFrom = function (e) {
+                var el = e.target && e.target.closest
+                    ? e.target.closest('.pl-orbit.is-kickable')
+                    : null;
+                if (!el) return false;
+                openKickSheet(el.getAttribute('data-player') || '', el);
+                return true;
+            };
+            orbits.addEventListener('click', openFrom);
+            orbits.addEventListener('keydown', function (e) {
+                if (e.key !== 'Enter' && e.key !== ' ') return;
+                if (openFrom(e)) e.preventDefault();
+            });
+        }
+
+        var modal = document.getElementById('kick-sheet');
+        var backdrop = modal ? modal.querySelector('.qz-modal-backdrop') : null;
+        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
+        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
+        if (backdrop) backdrop.addEventListener('click', closeKickSheet);
+        if (cancelBtn) cancelBtn.addEventListener('click', closeKickSheet);
+        if (confirmBtn) confirmBtn.addEventListener('click', function () {
+            var name = _kickTarget;
+            if (!name) return;
+            if (!state.ws || state.ws.readyState !== WebSocket.OPEN) {
+                var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
+                pu.showToast(t('connection.reconnecting'), 2500);
+                return;
+            }
+            _kickPending = name;
+            if (_kickPendingTimer) clearTimeout(_kickPendingTimer);
+            _kickPendingTimer = setTimeout(function () { _kickPending = null; }, 5000);
+            _kickTrigger = null;
+            closeKickSheet();
+            sendFn('kick_player', { player_name: name });
+        });
     }
 
     function renderAllTime(standing, elementId) {
@@ -1149,6 +1319,7 @@
         setupQRModal();
         setupInviteModal();
         setupAdminControls(sendFn);
+        setupKickSheet(sendFn);
         pu.setupCollapsibles();
     }
 
@@ -1161,7 +1332,8 @@
         setupInviteSection: setupInviteSection,
         updateAdminControls: updateAdminControls,
         rearmStartButton: rearmStartButton,
-        closeInviteModal: closeInviteModal
+        closeInviteModal: closeInviteModal,
+        closeKickSheet: closeKickSheet
     };
 
 })();
@@ -5423,6 +5595,7 @@
         _rememberRoster(msg);
         setResetStage(STAGE_RESET_AFFORDANCES[msg.phase] ? msg.phase : null);
         clearStalePanelsForPhase(msg.phase);
+        if (msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet) lobby.closeKickSheet();
 
         switch (msg.phase) {
             case 'LOBBY':
