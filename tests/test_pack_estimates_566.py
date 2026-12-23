@@ -171,8 +171,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="mardi-gras-en", packs=("mardi-gras-en",)),
     EstimateSet(theme="carnaval-es", packs=("carnaval-es",)),
     EstimateSet(theme="carnaval-fr", packs=("carnaval-fr",)),
-    # K-Pop (German only for now): standing music pack.
+    # K-Pop: standing music pack. The English pack is written on its own, not
+    # translated, so each language is a set of its own.
     EstimateSet(theme="k-pop-de", packs=("k-pop-de",)),
+    EstimateSet(theme="k-pop-en", packs=("k-pop-en",)),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
