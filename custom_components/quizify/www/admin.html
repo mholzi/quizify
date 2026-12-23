@@ -760,6 +760,15 @@
                         <div class="pack-step-pane hidden" data-pane="3">
                             <p class="pack-submit-confirm" data-i18n="packSubmit.confirm">
                                 Looks good. Submit this pack for review?</p>
+                            <!-- #1565: optional credit, stored as "author" in the pack JSON
+                                 and shown as "by <name>" in everyone's pack picker. -->
+                            <label class="pack-submit-input-label" for="pack-submit-author"
+                                   data-i18n="packSubmit.authorLabel">Your name in the pack (optional)</label>
+                            <input type="text" id="pack-submit-author" class="pack-submit-input pack-request-line pack-submit-author"
+                                   maxlength="40" autocomplete="name"
+                                   aria-describedby="pack-submit-author-hint">
+                            <p id="pack-submit-author-hint" class="pack-submit-hint"
+                               data-i18n="packSubmit.authorHint">Shown in the pack picker for everyone who plays your pack. Leave it empty to stay unnamed.</p>
                             <button type="button" id="pack-submit-btn"
                                     class="btn btn-primary btn-block"
                                     data-i18n="packSubmit.submit">Submit pack</button>

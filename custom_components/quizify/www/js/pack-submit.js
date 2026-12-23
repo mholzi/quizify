@@ -31,7 +31,8 @@ window.QuizifyPackSubmit = (function () {
         answers_per_question: 3,
         max_bytes: 1048576,
         max_theme_chars: 80,
-        max_notes_chars: 500
+        max_notes_chars: 500,
+        max_author_chars: 40
     };
 
     // The pack that last passed validation — carried from Check to Submit.
@@ -272,9 +273,35 @@ window.QuizifyPackSubmit = (function () {
         });
     }
 
+    /** #1565: prefill the name field from a pasted pack's own "author", so
+     *  what the field shows is what goes out. */
+    function prefillAuthor(pack) {
+        var input = el('pack-submit-author');
+        if (!input) { return; }
+        input.setAttribute('maxlength', String(limits.max_author_chars));
+        // A name the host already typed wins over the JSON (Back → Continue).
+        if (String(input.value || '').trim()) { return; }
+        var current = pack && typeof pack.author === 'string' ? pack.author.trim() : '';
+        input.value = current.slice(0, limits.max_author_chars);
+    }
+
+    /** #1565: the pack as it is sent. The name field is the one source of the
+     *  credit: filled, it becomes "author" (whitespace collapsed, capped);
+     *  empty, any "author" the pasted JSON carried is dropped. */
+    function withAuthor(pack) {
+        var out = {};
+        Object.keys(pack).forEach(function (k) { out[k] = pack[k]; });
+        var input = el('pack-submit-author');
+        var name = input ? String(input.value || '').replace(/\s+/g, ' ').trim() : '';
+        name = name.slice(0, limits.max_author_chars).trim();
+        if (name) { out.author = name; } else { delete out.author; }
+        return out;
+    }
+
     async function doSubmit() {
         var parsed = validatedPack;
         if (!parsed) { goToStep(2); return; }
+        parsed = withAuthor(parsed);
 
         var submitBtn = el('pack-submit-btn');
         if (submitBtn) { submitBtn.disabled = true; }
@@ -295,6 +322,8 @@ window.QuizifyPackSubmit = (function () {
             setStatus(t('packSubmit.success') + link, 'ok');
             var input = el('pack-submit-input');
             if (input) { input.value = ''; }
+            var authorInput = el('pack-submit-author');
+            if (authorInput) { authorInput.value = ''; }
             validatedPack = null;
             loadSubmissions();
         } catch (err) {
@@ -567,7 +596,13 @@ window.QuizifyPackSubmit = (function () {
         if (checkBtn) { checkBtn.addEventListener('click', doCheck); }
 
         var continueBtn = el('pack-submit-continue-btn');
-        if (continueBtn) { continueBtn.addEventListener('click', function () { setStatus(''); goToStep(3); }); }
+        if (continueBtn) {
+            continueBtn.addEventListener('click', function () {
+                setStatus('');
+                prefillAuthor(validatedPack);
+                goToStep(3);
+            });
+        }
 
         var submitBtn = el('pack-submit-btn');
         if (submitBtn) { submitBtn.addEventListener('click', doSubmit); }
@@ -616,6 +651,8 @@ window.QuizifyPackSubmit = (function () {
         appendWishTile: appendWishTile,  // called by admin.js buildHeroPackChips
         openRequest: openRequest,
         validatePack: validatePack,      // exported for tests
+        withAuthor: withAuthor,          // exported for tests (#1565)
+        prefillAuthor: prefillAuthor,    // exported for tests (#1565)
         setMode: setMode                 // exported for tests
     };
 })();

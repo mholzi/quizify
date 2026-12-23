@@ -269,6 +269,9 @@ SUBMIT_MAX_QUESTIONS = 500
 SUBMIT_MIN_QUESTIONS = 1
 SUBMIT_ANSWERS_PER_QUESTION = ANSWERS_PER_QUESTION
 SUBMIT_MAX_PACK_BYTES = 1_048_576  # 1 MiB, mirrors MAX_COMMUNITY_PACK_BYTES
+# Optional ``author`` credit in the pack header (#1565): shown as "by <name>"
+# under the pack's question count, so it is capped to fit one tile line.
+PACK_AUTHOR_MAX_CHARS = 40
 # How many submission records we keep on disk per HA instance, and how often
 # the server reconciles their status against the GitHub issue state.
 SUBMIT_MAX_RECORDS = 100

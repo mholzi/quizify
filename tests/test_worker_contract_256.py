@@ -95,6 +95,8 @@ def _apply_malformation(pack: dict, spec: dict) -> dict:
         p["questions"][1]["id"] = p["questions"][0]["id"]
     elif kind == "blank_first_question_text":
         p["questions"][0]["question"] = "   "
+    elif kind == "set_field":
+        p[spec["field"]] = spec["value"]
     else:  # pragma: no cover - guards against an unhandled new kind
         raise ValueError(f"unknown malformation kind: {kind}")
     return p

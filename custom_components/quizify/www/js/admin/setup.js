@@ -294,6 +294,30 @@
         });
     }
 
+    // #1565: the credit line under a pack's question count, "by <name>". The
+    // key and the name ride on the node so a language sweep repaints the
+    // "by" without help (#866); the name itself is data and never translated.
+    // Only pack chips get it: a broken tile (#1562) is built from the file
+    // entry, shows the reason instead, and never carries an author.
+    function _appendAuthorSpan(parent, author, className) {
+        var line = document.createElement('span');
+        line.className = className;
+        line.setAttribute('data-i18n', 'admin.packAuthor');
+        line.setAttribute('data-i18n-params', JSON.stringify({ author: author }));
+        var text = _c._t('admin.packAuthor', { author: author });
+        line.textContent = text === 'admin.packAuthor' ? author : text;
+        parent.appendChild(line);
+        return line;
+    }
+
+    function _addAuthorLine(chip, tile) {
+        var author = chip && chip.dataset.author;
+        if (!author) return;
+        var line = _appendAuthorSpan(tile, author, 'hct-author');
+        // The tile cuts a long name with "…"; the full one is a hover away.
+        line.title = author;
+    }
+
     function buildHeroPackChips() {
         if (!_c.els.heroPackChips || !_c.els.categoryChips) return;
         _c.els.heroPackChips.innerHTML = '';
@@ -343,6 +367,7 @@
             // other label on the page.
             _carryI18nKey(nameEl, tileName);
             _carryI18nKey(countEl, tileCount);
+            _addAuthorLine(cat, tile);
             var seasonLabel = _heroSeasonLabel(value);
             if (seasonLabel) _applySeasonalBadge(tile, seasonLabel);
             tile.addEventListener('click', function () {
@@ -437,7 +462,12 @@
         }
         if (descEl) {
             descEl.removeAttribute('data-i18n');
-            descEl.textContent = countEl ? countEl.textContent : '';
+            var desc = countEl ? countEl.textContent : '';
+            // #1565: "144 questions · by <name>" for a credited pack. The
+            // credit is its own keyed span so a language sweep repaints it.
+            var author = chip.dataset.author;
+            descEl.textContent = (desc && author) ? desc + ' \u00b7 ' : desc;
+            if (author) _appendAuthorSpan(descEl, author, 'hero-feature-author');
         }
         if (eyebrow && eyebrow.children.length > 1) {
             var tag = eyebrow.children[1];

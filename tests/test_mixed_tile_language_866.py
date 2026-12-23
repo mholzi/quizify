@@ -177,6 +177,8 @@ function _applySeasonalBadge() {{}}
 function updateCategorySummary() {{}}
 // #1562: no broken host packs on this page.
 function appendBrokenPackTiles() {{}}
+// #1565: no credited pack on this grid.
+function _addAuthorLine() {{}}
 // Overridden by the real helper below when admin.js has one. Declared here so
 // that a checkout WITHOUT the fix still runs the page's own code path and
 // fails on what the host sees, rather than on a missing symbol.

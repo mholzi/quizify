@@ -138,6 +138,8 @@ function _packIconKey(chip) {{ return chip.dataset.theme || 'mixed'; }}
 function updateCategorySummary() {{}}
 // #1562: no broken host packs on this page.
 function appendBrokenPackTiles() {{}}
+// #1565: no credited pack on this grid.
+function _addAuthorLine() {{}}
 function _carryI18nKey() {{}}
 {funcs}
 

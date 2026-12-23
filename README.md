@@ -423,7 +423,7 @@ Your own packs go in your **Home Assistant config directory**, at `<config>/quiz
 - Exactly **3 answers** per question
 - Exactly **1 correct** answer
 - Per-question fields the loader reads: `id` (required), `question` (required), `answers` (required), `difficulty` (default `medium`), `fun_fact` (optional), `category` (optional, falls back to pack name), `image_url` (optional — an `https://` URL, or a path under `/quizify/static/` for an image shipped with the pack; anything else is ignored)
-- Pack-level fields: `name`, `language` (`de` / `en` / `es` / `fr` get their own flag chip in the language selector; any other code still loads and gets a generic 🌐 chip showing the upper-cased code), `theme` (one of `geography`, `nature`, `popculture`, `sport`, `music`, `science`, `history`, `food`, `tech`, `worldcup`, `trivia` — drives the theme-tab filter and pack-card icon), `version`
+- Pack-level fields: `name`, `language` (`de` / `en` / `es` / `fr` get their own flag chip in the language selector; any other code still loads and gets a generic 🌐 chip showing the upper-cased code), `theme` (one of `geography`, `nature`, `popculture`, `sport`, `music`, `science`, `history`, `food`, `tech`, `worldcup`, `trivia` — drives the theme-tab filter and pack-card icon), `version`, `author` (optional, up to 40 characters: shown as "by <name>" under the pack in the picker; the in-app composer fills it from its "Your name in the pack" field)
 - File goes in `<config>/quizify/packs/` — picked up on the next `quizify.reload_packs` call, or the next restart
 
 ---
@@ -441,7 +441,7 @@ Quizify speaks your guests' language.
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-727 i18n keys, full parity between all four locales, validated in CI.
+730 i18n keys, full parity between all four locales, validated in CI.
 
 ---
 

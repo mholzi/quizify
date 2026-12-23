@@ -174,7 +174,8 @@
     "scoringSomeGone": "{names} déconnecté(s), {present} sur {total} présents",
     "scoringPodium": "Sinon sur le podium",
     "packNewsYoursAccepted": "Ton pack « {name} » a été accepté. Merci !",
-    "packNewsYoursArrived": "Ton pack « {name} » est maintenant dans le jeu."
+    "packNewsYoursArrived": "Ton pack « {name} » est maintenant dans le jeu.",
+    "packAuthor": "par {author}"
   },
   "difficulties": {
     "easy": "Facile",
@@ -732,7 +733,9 @@
       "success": "Demande envoyée — merci ! Elle apparaît dans la liste ci-dessous.",
       "failed": "Impossible d’envoyer la demande.",
       "tooLong": "Trop long — merci de raccourcir."
-    }
+    },
+    "authorLabel": "Ton nom dans le pack (facultatif)",
+    "authorHint": "Affiché dans le choix des packs pour tous ceux qui jouent ton pack. Laisse vide pour rester anonyme."
   },
   "lightning": {
     "title": "Manche éclair",

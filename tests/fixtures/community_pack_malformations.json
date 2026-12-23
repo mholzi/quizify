@@ -27,6 +27,20 @@
       "id": "empty-question-text",
       "kind": "blank_first_question_text",
       "reason": "first question text blanked (required non-empty string)"
+    },
+    {
+      "id": "author-too-long",
+      "kind": "set_field",
+      "field": "author",
+      "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "reason": "optional 'author' longer than 40 characters (#1565)"
+    },
+    {
+      "id": "author-not-string",
+      "kind": "set_field",
+      "field": "author",
+      "value": 42,
+      "reason": "optional 'author' present but not a string (#1565)"
     }
   ]
 }
