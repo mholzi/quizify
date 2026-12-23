@@ -49,7 +49,10 @@ require(STUB);
 QZ.els(['loading', 'content', 'empty', 'load-error', 'load-error-detail', 'load-retry',
         'stale-note', 'flags-section', 'flags-error', 'flags-retry', 'flags-card',
         'flagged-questions', 'total-games', 'avg-players', 'total-rounds', 'chart',
-        'top-players', 'category-stats', 'recent-games']);
+        'top-players', 'category-stats', 'recent-games',
+        // #1559: the flagged-question cards, their folded list and the toast.
+        'flags-sub', 'flags-more', 'flags-removed', 'flags-removed-title',
+        'flags-removed-list', 'flags-toast', 'flags-toast-text', 'flags-toast-undo']);
 ['load-error', 'stale-note', 'flags-error'].forEach(function (id) {
     document.getElementById(id).hidden = true;
 });
@@ -108,7 +111,7 @@ _OK = {
     },
 }
 _EMPTY = {"status": 200, "body": dict(_OK["body"], total_games=0)}
-_FLAGS_NONE = {"status": 200, "body": {"flags": []}}
+_FLAGS_NONE = {"status": 200, "body": {"flags": [], "questions": [], "removed": []}}
 
 
 @_NEEDS_NODE

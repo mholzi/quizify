@@ -49,6 +49,9 @@ from custom_components.quizify.server.context import (  # noqa: E402
     APP_CTX_KEY,
     AppContext,
 )
+from custom_components.quizify.server.flag_store import (  # noqa: E402
+    load_removed_into,
+)
 from custom_components.quizify.server.views import (  # noqa: E402
     refresh_live_version,
 )
@@ -193,6 +196,7 @@ def main(argv: list[str] | None = None) -> int:
         if ctx.question_stats is not None:
             await ctx.question_stats.load()
         await ctx.game.async_load_history()
+        await load_removed_into(ctx.runtime, ctx.game.question_bank)
         await ctx.ws_handler._conn.async_load_admin_token()
         await ctx.ws_handler.interrupted_game.load()
         ctx.ws_handler.interrupted_game.watch(ctx.game)

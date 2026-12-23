@@ -209,6 +209,87 @@
             background: var(--color-bg-surface);
         }
         .analytics-error[hidden] { display: none; }
+        /* #1559: reported questions, one card each. */
+        .flag-sub { margin: calc(-1 * var(--space-sm)) 0 var(--space-md); color: var(--color-text-muted); font-size: var(--fs-2); }
+        .flag-cards { display: flex; flex-direction: column; gap: var(--space-md); }
+        .flag-q {
+            background: var(--color-bg-surface);
+            border: 1px solid var(--color-border-light);
+            border-radius: var(--radius-lg);
+            padding: var(--space-md);
+        }
+        .flag-chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-bottom: var(--space-sm); }
+        .flag-chip {
+            display: inline-block;
+            font-size: var(--fs-1);
+            font-weight: 700;
+            padding: var(--space-xs) var(--space-sm);
+            border-radius: var(--radius-sm);
+            background: var(--color-bg-card-alt);
+            color: var(--color-text-secondary);
+        }
+        .flag-chip--count { background: var(--color-error-bg); color: var(--color-error-dark); }
+        .flag-text { font-weight: 700; color: var(--color-text-primary); margin: 0 0 var(--space-sm); }
+        .flag-gone { color: var(--color-text-muted); margin: 0 0 var(--space-sm); }
+        .flag-ans {
+            display: flex;
+            align-items: center;
+            gap: var(--space-sm);
+            padding: var(--space-sm) var(--space-sm);
+            border-radius: var(--radius-md);
+            margin-top: var(--space-xs);
+            background: var(--color-bg-card-alt);
+            color: var(--color-text-secondary);
+            font-size: var(--fs-2);
+        }
+        .flag-ans--ok { background: var(--color-success-bg); color: var(--color-text-primary); font-weight: 700; }
+        .flag-ans-key { font-weight: 700; min-width: 1.2em; }
+        .flag-ans--ok .flag-ans-key::after { content: " \2713"; color: var(--color-success); }
+        .flag-who { color: var(--color-text-muted); font-size: var(--fs-1); margin: var(--space-sm) 0 0; }
+        .flag-btns { display: flex; gap: var(--space-sm); margin-top: var(--space-md); }
+        .flag-btns .btn { flex: 1; }
+        .flag-more { margin-top: var(--space-md); width: 100%; }
+        .flag-more[hidden], .flag-removed[hidden], .flag-toast[hidden] { display: none; }
+        .flag-removed { margin-top: var(--space-md); border-top: 1px solid var(--color-border-light); padding-top: var(--space-sm); }
+        .flag-removed summary { cursor: pointer; color: var(--color-text-muted); font-size: var(--fs-2); padding: var(--space-xs) 0; }
+        .flag-removed-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: var(--space-sm);
+            padding: var(--space-sm) 0;
+            border-bottom: 1px solid var(--color-border-light);
+            font-size: var(--fs-2);
+        }
+        .flag-removed-row:last-child { border-bottom: none; }
+        .flag-removed-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; color: var(--color-text-secondary); }
+        .flag-toast {
+            position: fixed;
+            left: 50%;
+            bottom: calc(var(--space-md) + env(safe-area-inset-bottom, 0px));
+            transform: translateX(-50%);
+            width: max-content;
+            max-width: calc(100vw - 2 * var(--space-md));
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            gap: var(--space-md);
+            padding: var(--space-sm) var(--space-md);
+            border-radius: var(--radius-md);
+            background: var(--color-text-primary);
+            color: var(--color-bg-primary);
+            font-size: var(--fs-2);
+            z-index: var(--z-toast);
+        }
+        .flag-toast-undo {
+            background: none;
+            border: 0;
+            padding: var(--space-xs) 0;
+            font: inherit;
+            font-weight: 700;
+            color: var(--color-gold);
+            cursor: pointer;
+        }
         .analytics-error-title { margin: 0 0 var(--space-xs); font-weight: 700; color: var(--color-text-primary); }
         .analytics-error-title .glyph { color: var(--coral-ink); margin-right: 0.35em; }
         .analytics-error-detail { margin: 0 0 var(--space-md); color: var(--color-text-muted); font-size: var(--fs-2); }
@@ -328,28 +409,31 @@
                 </div>
             </div>
 
-            <!-- Flagged Questions — populated from /api/quizify/flags -->
+            <!-- Flagged Questions — populated from /api/quizify/flags.
+                 #1559: one card per reported question, with its text and
+                 answers, and the host's two verdicts under it. -->
             <div class="analytics-section" id="flags-section" style="display:none;">
-                <div class="section-title" data-i18n="analytics.sectionFlagged">🚩 Flagged questions</div>
+                <div class="section-title" data-i18n="analytics.sectionFlagged">Flagged questions</div>
+                <p id="flags-sub" class="flag-sub"></p>
                 <!-- #1182 L5: a failed load says so instead of hiding the section. -->
                 <div id="flags-error" class="analytics-error" role="alert" hidden>
                     <p class="analytics-error-title"><span class="glyph" aria-hidden="true">⊘</span><span data-i18n="states.flagsError">Could not load the reported questions</span></p>
                     <button type="button" id="flags-retry" class="btn btn-secondary" data-i18n="states.reload">Load again</button>
                 </div>
-                <div class="card" id="flags-card" style="overflow-x:auto;">
-                    <table class="games-table">
-                        <thead>
-                            <tr>
-                                <th data-i18n="analytics.thFlagId">Question ID</th>
-                                <th data-i18n="analytics.thFlaggedWhen">Flagged</th>
-                                <th data-i18n="analytics.thFlaggedBy">Player</th>
-                                <th data-i18n="analytics.thFlagReason">Reason</th>
-                            </tr>
-                        </thead>
-                        <tbody id="flagged-questions"></tbody>
-                    </table>
+                <div id="flags-card">
+                    <div id="flagged-questions" class="flag-cards"></div>
+                    <button type="button" id="flags-more" class="btn btn-ghost flag-more" hidden></button>
+                    <details id="flags-removed" class="flag-removed" hidden>
+                        <summary id="flags-removed-title"></summary>
+                        <div id="flags-removed-list" class="flag-removed-list"></div>
+                    </details>
                 </div>
             </div>
+        </div>
+
+        <div id="flags-toast" class="flag-toast" role="status" aria-live="polite" hidden>
+            <span id="flags-toast-text"></span>
+            <button type="button" id="flags-toast-undo" class="flag-toast-undo" data-i18n="analytics.flagUndo">Undo</button>
         </div>
 
         <div id="empty" class="empty-state" style="display:none;" data-i18n="analytics.empty">
@@ -623,8 +707,175 @@
             if (on) document.getElementById('flags-section').style.display = 'block';
         }
 
+        // #1559: reported questions as cards — the question, its answers with
+        // the right one marked, who reported it — and the host's two
+        // verdicts. "Remove from games" takes the question out of every pool;
+        // both verdicts come with an undo, and a removed question can be
+        // brought back from the folded list, so neither asks first.
+        var FLAG_CARDS_SHOWN = 6;
+        var _flagsShowAll = false;
+        var _flagData = { questions: [], removed: [] };
+        var _toastTimer = null;
+        var _toastUndo = null;
+
+        function difficultyLabel(d) {
+            var key = 'difficulties.' + d;
+            var label = d ? t(key) : '';
+            return label === key ? d : label;
+        }
+
+        function flagCardHtml(f) {
+            var q = f.question;
+            var qid = escapeHtml(f.question_id || '');
+            var chips = [];
+            if (q) {
+                var meta = [q.pack, difficultyLabel(q.difficulty)].filter(Boolean).join(' · ');
+                if (meta) chips.push('<span class="flag-chip">' + escapeHtml(meta) + '</span>');
+            }
+            chips.push('<span class="flag-chip flag-chip--count">' +
+                escapeHtml(t('analytics.flagCount', { count: f.count || 1 })) + '</span>');
+            var body;
+            if (q) {
+                body = '<p class="flag-text">' + escapeHtml(q.text) + '</p>';
+                if (q.answers && q.answers.length) {
+                    body += q.answers.map(function (a, i) {
+                        return '<div class="flag-ans' + (a.correct ? ' flag-ans--ok' : '') + '">' +
+                            '<span class="flag-ans-key">' + String.fromCharCode(65 + i) + '</span>' +
+                            '<span>' + escapeHtml(a.text) + '</span></div>';
+                    }).join('');
+                } else if (q.estimate_answer !== undefined && q.estimate_answer !== null) {
+                    body += '<div class="flag-ans flag-ans--ok"><span class="flag-ans-key">=</span><span>' +
+                        escapeHtml(fmtNum(q.estimate_answer) + (q.estimate_unit ? ' ' + q.estimate_unit : '')) +
+                        '</span></div>';
+                }
+            } else {
+                body = '<p class="flag-gone">' + escapeHtml(t('analytics.flagGone')) +
+                    ' <code>' + qid + '</code></p>';
+            }
+            var when = formatWhen(f.last_ts, '');
+            var names = (f.players || []).join(', ');
+            var who = names
+                ? t('analytics.flagBy', { names: names, when: when })
+                : t('analytics.flagLast', { when: when });
+            var btns = q
+                ? '<button type="button" class="btn btn-secondary" data-action="ok" data-qid="' + qid + '">' +
+                    escapeHtml(t('analytics.flagOk')) + '</button>' +
+                  '<button type="button" class="btn btn-danger" data-action="remove" data-qid="' + qid + '">' +
+                    escapeHtml(t('analytics.flagRemove')) + '</button>'
+                : '<button type="button" class="btn btn-secondary" data-action="ok" data-qid="' + qid + '">' +
+                    escapeHtml(t('analytics.flagDelete')) + '</button>';
+            return '<div class="flag-q" data-qid="' + qid + '">' +
+                '<div class="flag-chips">' + chips.join('') + '</div>' +
+                body +
+                '<p class="flag-who">' + escapeHtml(who) + '</p>' +
+                '<div class="flag-btns">' + btns + '</div>' +
+                '</div>';
+        }
+
+        function renderFlags() {
+            var open = _flagData.questions;
+            var removed = _flagData.removed;
+            var section = document.getElementById('flags-section');
+            if (!open.length && !removed.length) {
+                section.style.display = 'none';
+                return;
+            }
+            section.style.display = 'block';
+            var sub = document.getElementById('flags-sub');
+            sub.textContent = open.length ? t('analytics.flagSub', { count: open.length }) : '';
+            var shown = _flagsShowAll ? open : open.slice(0, FLAG_CARDS_SHOWN);
+            document.getElementById('flagged-questions').innerHTML = shown.map(flagCardHtml).join('');
+            var more = document.getElementById('flags-more');
+            var rest = open.length - shown.length;
+            more.hidden = rest <= 0;
+            more.textContent = rest > 0 ? t('analytics.flagMore', { count: rest }) : '';
+            var fold = document.getElementById('flags-removed');
+            fold.hidden = !removed.length;
+            document.getElementById('flags-removed-title').textContent =
+                t('analytics.flagRemovedList', { count: removed.length });
+            document.getElementById('flags-removed-list').innerHTML = removed.map(function (r) {
+                var qid = escapeHtml(r.question_id || '');
+                var text = r.question ? r.question.text : (r.question_id || '');
+                return '<div class="flag-removed-row">' +
+                    '<span class="flag-removed-text">' + escapeHtml(text) + '</span>' +
+                    '<button type="button" class="btn btn-ghost" data-action="restore" data-qid="' + qid + '">' +
+                    escapeHtml(t('analytics.flagBringBack')) + '</button></div>';
+            }).join('');
+        }
+
+        function hideToast() {
+            if (_toastTimer) { clearTimeout(_toastTimer); _toastTimer = null; }
+            _toastUndo = null;
+            document.getElementById('flags-toast').hidden = true;
+        }
+
+        function showToast(text, undo) {
+            hideToast();
+            document.getElementById('flags-toast-text').textContent = text;
+            var btn = document.getElementById('flags-toast-undo');
+            btn.hidden = !undo;
+            _toastUndo = undo || null;
+            document.getElementById('flags-toast').hidden = false;
+            _toastTimer = setTimeout(hideToast, 6000);
+        }
+
+        function postReview(qid, action) {
+            var init = adminInit();
+            init.method = 'POST';
+            init.headers = init.headers || {};
+            init.headers['Content-Type'] = 'application/json';
+            init.body = JSON.stringify({ question_id: qid, action: action });
+            return fetch('/api/quizify/flags/review', init).then(function (r) {
+                if (!r.ok) throw new HttpError(r.status);
+                return r;
+            });
+        }
+
+        // The undo of each verdict, and the toast it leaves behind.
+        var REVIEW_UNDO = { ok: 'undo_ok', remove: 'restore' };
+        var REVIEW_TOAST = { ok: 'analytics.flagOkToast', remove: 'analytics.flagRemovedToast' };
+
+        function review(qid, action) {
+            return postReview(qid, action).then(function () {
+                if (REVIEW_TOAST[action]) {
+                    showToast(t(REVIEW_TOAST[action]), function () {
+                        hideToast();
+                        review(qid, REVIEW_UNDO[action]);
+                    });
+                } else {
+                    hideToast();
+                }
+                return loadFlags();
+            }).catch(function (err) {
+                console.warn('Flag review failed:', err);
+                renderFlags();  // re-arms the button the tap disabled
+                showToast(t('analytics.flagFailed'), null);
+            });
+        }
+
+        function onFlagClick(e) {
+            var el = e && e.target;
+            while (el && el.getAttribute && !el.getAttribute('data-action')) el = el.parentNode;
+            if (!el || !el.getAttribute) return;
+            var action = el.getAttribute('data-action');
+            var qid = el.getAttribute('data-qid');
+            if (!action || !qid) return;
+            el.disabled = true;
+            review(qid, action);
+        }
+
+        document.getElementById('flagged-questions').addEventListener('click', onFlagClick);
+        document.getElementById('flags-removed-list').addEventListener('click', onFlagClick);
+        document.getElementById('flags-more').addEventListener('click', function () {
+            _flagsShowAll = true;
+            renderFlags();
+        });
+        document.getElementById('flags-toast-undo').addEventListener('click', function () {
+            if (_toastUndo) _toastUndo();
+        });
+
         function loadFlags() {
-            fetch('/api/quizify/flags', adminInit())
+            return fetch('/api/quizify/flags', adminInit())
                 .then(function (r) {
                     // #1182 L5: a refused or failed request is not "nothing
                     // reported" — it used to hide the section exactly as if
@@ -633,27 +884,18 @@
                     return r.json();
                 })
                 .then(function (data) {
-                    if (!data || !Array.isArray(data.flags)) throw new HttpError(0);
-                    var flags = data.flags;
+                    if (!data || !Array.isArray(data.questions)) throw new HttpError(0);
                     showFlagsError(false);
-                    if (!flags.length) {
-                        document.getElementById('flags-section').style.display = 'none';
-                        return;
-                    }
-                    document.getElementById('flags-section').style.display = 'block';
-                    // Newest first.
-                    flags.sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
-                    var tbody = document.getElementById('flagged-questions');
-                    tbody.innerHTML = flags.slice(0, 100).map(function (f) {
-                        // Game language, not the browser's (#1177).
-                        var when = formatWhen(f.ts, '');
-                        return '<tr>' +
-                            '<td><code>' + escapeHtml(f.question_id || '') + '</code></td>' +
-                            '<td>' + escapeHtml(when) + '</td>' +
-                            '<td>' + escapeHtml(f.player_name || '—') + '</td>' +
-                            '<td>' + escapeHtml(f.reason || '—') + '</td>' +
-                            '</tr>';
-                    }).join('');
+                    // The server sends them newest first; sort anyway, the
+                    // order is a promise the subtitle makes.
+                    var open = data.questions.slice().sort(function (a, b) {
+                        return (b.last_ts || 0) - (a.last_ts || 0);
+                    });
+                    _flagData = {
+                        questions: open,
+                        removed: Array.isArray(data.removed) ? data.removed : []
+                    };
+                    renderFlags();
                 })
                 .catch(function (err) {
                     console.warn('Failed to load flags:', err);
@@ -667,11 +909,14 @@
             window.QuizifyI18n.init(window.QuizifyI18n.getPreferredLanguage()).then(function () {
                 window.QuizifyI18n.initPageTranslations(document);
                 loadData();
+                // #1559: the cards are built from bundle strings, so they
+                // wait for the bundle like the rest of the page.
+                loadFlags();
             });
         } else {
             loadData();
+            loadFlags();
         }
-        loadFlags();
     })();
     </script>
 </body>
