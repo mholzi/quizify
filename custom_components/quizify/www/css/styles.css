@@ -6017,6 +6017,72 @@ body.is-admin .reaction-bar {
     flex-direction: row-reverse;
 }
 
+.kick-sheet .modal-actions {
+    flex-direction: column;
+}
+
+.kick-sheet-who {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xs, 0.5rem);
+    text-align: center;
+}
+
+.kick-sheet-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: var(--fs-5);
+    line-height: 1;
+    color: var(--color-bg-primary);
+}
+
+.kick-sheet-name {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--fs-4);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    overflow-wrap: anywhere;
+}
+
+.kick-sheet-status {
+    margin: 0;
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+}
+
+.kick-sheet-rejoin {
+    margin: var(--space-sm) 0 0;
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.pl-kick-hint {
+    margin: 0;
+    text-align: center;
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+}
+
+.pl-orbit.is-kickable {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.pl-orbit.is-kickable:focus-visible {
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 4px;
+    border-radius: var(--radius-md);
+}
+
 .hotseat-bet-buttons {
     display: flex;
     gap: var(--space-sm);

@@ -75,7 +75,12 @@
     "nextGame": "Nächstes Spiel: {packs}",
     "changePacks": "Packs ändern",
     "backToSetup": "Einstellungen",
-    "missingPlayers": "Noch {count, plural, one{1 Spieler fehlt} other{# Spieler fehlen}}"
+    "missingPlayers": "Noch {count, plural, one{1 Spieler fehlt} other{# Spieler fehlen}}",
+    "connected": "verbunden",
+    "kickHint": "Tippe auf einen Gast, um ihn zu entfernen.",
+    "kickRemove": "Aus der Lobby entfernen",
+    "kickRejoinHint": "{name} kann danach über den QR-Code neu beitreten.",
+    "kickDone": "{name} ist raus."
   },
   "teams": {
     "askTitle": "Spielst du allein oder mit jemandem?",

@@ -75,7 +75,12 @@
     "nextGame": "Siguiente partida: {packs}",
     "changePacks": "Cambiar packs",
     "backToSetup": "Ajustes",
-    "missingPlayers": "{count, plural, one{Falta 1 jugador} other{Faltan # jugadores}} para empezar"
+    "missingPlayers": "{count, plural, one{Falta 1 jugador} other{Faltan # jugadores}} para empezar",
+    "connected": "conectado",
+    "kickHint": "Toca a un invitado para quitarlo.",
+    "kickRemove": "Quitar de la sala",
+    "kickRejoinHint": "{name} podrá volver a unirse con el código QR.",
+    "kickDone": "{name} ya no está."
   },
   "teams": {
     "askTitle": "¿Juegas solo o con alguien?",
