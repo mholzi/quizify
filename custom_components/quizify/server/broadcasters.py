@@ -378,6 +378,8 @@ class HotSeatBroadcaster(_Broadcaster):
             "type": "hot_seat_question",
             "question": q.question,
             "difficulty": q.difficulty,
+            # The category pill is painted from the same frame (#1563).
+            "category": q.category,
             # #698: see the auction broadcast — the TV interpolates both.
             "round_num": game_state.round,
             "total_rounds": game_state.total_rounds,

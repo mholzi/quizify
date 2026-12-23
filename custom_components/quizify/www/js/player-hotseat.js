@@ -317,8 +317,12 @@
         // msg.question — which the server sends to every phone, seated or not.
         var qText = el('question-text');
         if (qText && msg.question) qText.textContent = msg.question;
+        // #1563: the chair's own category and difficulty, not the previous
+        // round's. An empty value hides the pill rather than leaving it stale.
         var qCat = el('question-category');
-        if (qCat) qCat.textContent = '';
+        if (qCat) qCat.textContent = msg.category || '';
+        var game = window.QuizifyPlayerGame;
+        if (game && game.paintDifficultyBadge) game.paintDifficultyBadge(msg.difficulty);
         // #802: the same hole one field over. The server sends image_url to
         // every phone — seated or betting — and nothing here read it, so a
         // picture question in the chair was answered blind while the previous

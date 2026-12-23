@@ -1904,6 +1904,8 @@
         // the sanitizer, the alt text and the progressive-reveal reset stay in
         // one place.
         renderQuestionImageBanner: renderQuestionImageBanner,
+        // #1563: the Hot Seat question paints the same difficulty pill.
+        paintDifficultyBadge: paintDifficultyBadge,
         renderWagerWindow: renderWagerWindow,
         takeWagerStake: takeWagerStake,
         clearRevealBlur: clearRevealBlur,

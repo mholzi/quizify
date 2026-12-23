@@ -431,6 +431,7 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
         "entrant",
         "question",
         "difficulty",
+        "category",
         "image_url",
         "seconds",
         optional=("answers", "you_are_seated", "you_are_seat_team", "score"),
