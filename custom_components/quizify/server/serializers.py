@@ -643,6 +643,9 @@ def serialize_state_snapshot(game_state: QuizifyGameState) -> dict[str, Any]:
         # rebuilds the number line instead of an empty answer grid.
         if s.estimate is not None:
             snapshot["round_summary"]["estimate"] = s.estimate
+        # #1560: a screen that (re)connects after the strike shows it struck.
+        if getattr(s, "voided", False) is True:
+            snapshot["round_summary"]["voided"] = True
         # #1249: the reveal's auto-advance countdown, live, so a screen that
         # (re)connects mid-pause draws the seconds that are actually left.
         # ``None`` when the host left it Off or nothing is counting.
@@ -1104,6 +1107,7 @@ def serialize_round_summary(
     display_order: list[int] | None = None,
     next_image_url: str | None = None,
     entrant_of: dict[str, str] | None = None,
+    voided: bool = False,
 ) -> dict[str, Any]:
     """Build round summary broadcast payload.
 
@@ -1176,6 +1180,10 @@ def serialize_round_summary(
     # client can test one thing (`if (msg.next_image_url)`) rather than two.
     if next_image_url:
         summary["next_image_url"] = next_image_url
+    # #1560: the host struck the question. Absent on every scored round, for
+    # the same reason as ``next_image_url`` above.
+    if voided:
+        summary["voided"] = True
     return summary
 
 

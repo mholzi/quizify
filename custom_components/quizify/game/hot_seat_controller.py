@@ -134,6 +134,8 @@ class HotSeatController:
 
         if self._game.phase not in (GamePhase.LOBBY, GamePhase.ANSWER_REVEAL):
             return False
+        # #1560: the reveal before the detour can no longer be struck.
+        self._game.question_void.invalidate()
 
         # Keyed by ENTRANT (#804): a team id in team mode, a player name
         # otherwise. ``get_ranked_participants`` is the same list the

@@ -973,6 +973,12 @@
                 <div id="admin-detour-note" style="font-size:var(--fs-2);opacity:0.75;margin-top:0.25rem;display:none;"></div>
                 <!-- Correct answer is only shown after reveal, not during active question -->
                 <div id="admin-correct" class="admin-correct-answer" style="display:none;"></div>
+                <!-- #1560: the host strikes a question whose answer is wrong.
+                     Shown by admin/live-control.js on the reveal. -->
+                <p id="admin-void-row" class="admin-void-row hidden">
+                    <span data-i18n="reveal.voidPrompt">Answer wrong?</span>
+                    <button type="button" id="admin-void-btn" class="admin-void-link" data-i18n="admin.voidQuestion">Void question</button>
+                </p>
             </section>
 
             <!-- Timer -->
@@ -1169,6 +1175,24 @@
             <div class="modal-actions">
                 <button type="button" id="end-game-confirm-btn" class="btn btn-danger" data-i18n="admin.endGame">End game</button>
                 <button type="button" id="end-game-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- #1560: Void question confirmation modal. Title and text are set by
+         admin.js (they carry the question number). -->
+    <div id="void-question-modal" class="modal qz-modal hidden" role="dialog" aria-modal="true" aria-labelledby="void-question-modal-title" aria-describedby="void-question-modal-text">
+        <div class="modal-backdrop qz-modal-backdrop"></div>
+        <div class="modal-content qz-modal-card">
+            <h2 id="void-question-modal-title" data-i18n="admin.voidQuestion">Void question</h2>
+            <p id="void-question-modal-text"></p>
+            <label class="modal-check">
+                <input type="checkbox" id="void-question-flag" checked>
+                <span data-i18n="admin.voidAlsoFlag">Also report it so the pack gets fixed</span>
+            </label>
+            <div class="modal-actions">
+                <button type="button" id="void-question-confirm-btn" class="btn btn-danger" data-i18n="admin.voidBtn">Void</button>
+                <button type="button" id="void-question-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
             </div>
         </div>
     </div>

@@ -391,6 +391,13 @@ COVERAGE: dict[str, Coverage] = {
     "powerup_applied": _c("broadcast", "tv", "host", "phone"),
     "reactions": _c("broadcast", "tv", "host", "phone"),
     "reaction_bonus": _c("broadcast", "tv", "host", "phone"),
+    # #1560: the reveal's countdown held while the host's void sheet is open.
+    "auto_advance": _c(
+        "broadcast",
+        "tv",
+        "phone",
+        ignored={"host": "the host page draws no auto-advance countdown"},
+    ),
     # --- lightning --------------------------------------------------------
     "lightning_splash": _c("broadcast", "tv", "host", "phone"),
     "lightning_question": _c("broadcast", "tv", "host", "phone"),

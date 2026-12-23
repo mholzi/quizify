@@ -582,10 +582,16 @@
         var answerEl = el('hotseat-result-answer');
         if (answerEl) {
             answerEl.textContent = msg.correct_answer
-                ? t('reveal.correctAnswerWas') + ' ' + msg.correct_answer
+                ? t(msg.voided ? 'reveal.voidedAnswer' : 'reveal.correctAnswerWas') +
+                    ' ' + msg.correct_answer
                 : '';
             answerEl.classList.toggle('hidden', !msg.correct_answer);
         }
+        // #1560: the host may void the chair's question until it is voided.
+        var voidRow = el('hotseat-void-row');
+        if (voidRow) voidRow.classList.toggle('hidden', !isAdmin() || msg.voided === true);
+        var voidBtn = el('hotseat-void-btn');
+        if (voidBtn) voidBtn.setAttribute('data-round', String(msg.round_num || ''));
 
         renderOwnSettlement(msg, restored);
         renderResultStandings(msg.leaderboard);
@@ -594,8 +600,9 @@
         if (hint) {
             // The host has Next Question on their own bar; everyone else is
             // waiting for them to press it.
-            hint.textContent = t(isAdmin()
-                ? 'hotSeat.hostSettled' : 'lightning.recapWaitHint');
+            hint.textContent = msg.voided
+                ? t('hotSeat.voidedHint')
+                : t(isAdmin() ? 'hotSeat.hostSettled' : 'lightning.recapWaitHint');
         }
 
         // The chair is closed. A tap on a grid the seat holder never got to
@@ -638,7 +645,8 @@
         if (value) {
             // #1177: one key for sign, number and unit, not a unit glued on.
             value.textContent = t('reveal.pointsDelta', {
-                sign: mine < 0 ? '\u2212' : '+',
+                // #1560: a voided chair moved nobody's points.
+                sign: msg.voided ? '\u00b1' : (mine < 0 ? '\u2212' : '+'),
                 points: Math.abs(mine)
             });
         }

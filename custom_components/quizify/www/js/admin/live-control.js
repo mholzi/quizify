@@ -209,6 +209,8 @@
                 handleRoundSummary({
                     correct_answer: reveal.correct_answer,
                     last_round: msg.round >= msg.total_rounds,
+                    voided: reveal.voided === true,
+                    round: msg.round,
                 });
                 if (msg.leaderboard) renderLeaderboard(els.gameLeaderboard, msg.leaderboard);
                 break;
@@ -555,6 +557,15 @@
         // the host the chair had settled for 0 while the room read the real
         // number off the television.
         setDetourDetail(window.QuizifyRenderShared.hotSeatSettlement(msg).text);
+        // #1560: the host may void the chair's question until it is voided.
+        var voidKind = msg.voided ? null : 'hotSeat';
+        var voidRow = document.getElementById('admin-void-row');
+        var voidBtn = document.getElementById('admin-void-btn');
+        if (voidRow) voidRow.classList.toggle('hidden', !voidKind);
+        if (voidBtn && voidKind) {
+            voidBtn.setAttribute('data-kind', voidKind);
+            voidBtn.setAttribute('data-round', String(msg.round_num || ''));
+        }
         // The stake has just moved the standings the host is looking at. The
         // frame carries them keyed by name, ranked — a leaderboard that still
         // shows the pre-settlement scores next to "the chair is settled" is
@@ -787,6 +798,10 @@
     /** Show the controls ``LIVE_CONTROLS`` allows in ``phase``, hide the rest. */
     function setLiveControls(phase) {
         var allowed = LIVE_CONTROLS[phase] || {};
+        // #1560: "Void question" is the reveal's alone; its two handlers show
+        // it again after this runs.
+        var voidRow = document.getElementById('admin-void-row');
+        if (voidRow) voidRow.classList.add('hidden');
         if (els.skipBtn) els.skipBtn.classList.toggle('hidden', !allowed.skip);
         if (els.skipBtn && allowed.skip) {
             // #1177: one word per action on every surface, the Lovelace card
@@ -894,9 +909,13 @@
         clearAnswerProgress();
 
         if (els.adminCorrect && msg && msg.correct_answer) {
-            els.adminCorrect.textContent = _t('admin.correctLabel', {
+            var correctText = _t('admin.correctLabel', {
                 answer: msg.correct_answer,
             });
+            // #1560: a voided question keeps its answer on screen, marked.
+            els.adminCorrect.textContent = msg.voided
+                ? _t('reveal.voided') + ' \u00b7 ' + correctText
+                : correctText;
             els.adminCorrect.style.display = '';
         }
         // #849: the round the host is revealing has already been scored, and
@@ -932,6 +951,15 @@
         }
         if (els.endGameBtn) els.endGameBtn.classList.remove('hidden');
         setLiveControls('ANSWER_REVEAL');
+        // #1560: "Answer wrong? Void question", until it is voided.
+        var voidKind = (msg && !msg.voided) ? 'round' : null;
+        var voidRow = document.getElementById('admin-void-row');
+        var voidBtn = document.getElementById('admin-void-btn');
+        if (voidRow) voidRow.classList.toggle('hidden', !voidKind);
+        if (voidBtn && voidKind) {
+            voidBtn.setAttribute('data-kind', voidKind);
+            voidBtn.setAttribute('data-round', String((msg && msg.round) || ''));
+        }
     }
 
     function handleFinale(msg) {

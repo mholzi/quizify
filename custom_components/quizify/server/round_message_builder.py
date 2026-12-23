@@ -554,6 +554,7 @@ class RoundMessageBuilder:
                 question_type=question.type,
                 estimate=summary.estimate,
                 next_image_url=next_image_url,
+                voided=getattr(summary, "voided", False) is True,
             )
             est_streaks = _streak_milestones(summary)
             if est_streaks:
@@ -734,6 +735,7 @@ class RoundMessageBuilder:
             display_order=game_state.shuffle_map,
             next_image_url=next_image_url,
             entrant_of=entrant_of,
+            voided=getattr(summary, "voided", False) is True,
         )
         streaks = _streak_milestones(summary)
         if streaks:

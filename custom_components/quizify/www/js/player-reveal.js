@@ -23,6 +23,9 @@
     // Track the current question id so the 🚩 flag button knows what to send.
     var _currentQuestionId = '';
     var _flaggedThisRound = false;
+    // #1560: what this phone was shown for the round before the host voided
+    // it, so the struck reveal can say "+120 → ±0" instead of only "±0".
+    var _scored = { round: null, points: 0 };
 
     // ============================================
     // Reveal View Update
@@ -74,6 +77,15 @@
             }
         }
 
+        // #1560: remember what this round paid, until the host voids it.
+        var voided = data.voided === true;
+        if (!voided) {
+            _scored = {
+                round: data.round,
+                points: (myAnswerEntry && myAnswerEntry.points_earned) || 0
+            };
+        }
+
         // Find current player in the leaderboard (has is_admin)
         var currentPlayer = null;
         for (var j = 0; j < players.length; j++) {
@@ -107,9 +119,10 @@
             // in data.estimate.guesses. Without this the hero read the
             // players row, which never has an answer, and said "Time's up".
             var estimateEntry = _estimateResultFor(data) || currentPlayer;
+            if (!voided && estimateEntry) _scored.points = estimateEntry.points_earned || 0;
             renderResultHero(estimateEntry, data);
             renderStandings(data.leaderboard || players);
-            playResultCue(estimateEntry);
+            if (!voided) playResultCue(estimateEntry);
             _renderRevealAdminControls(data, currentPlayer);
             return;
         }
@@ -128,13 +141,14 @@
         // New result page: hero + answer strip + standings (with medals)
         var resultPlayer = myAnswerEntry || currentPlayer;
         renderResultHero(resultPlayer, data);
-        renderAnswerStrip(myAnswerEntry, data.correct_answer);
+        renderAnswerStrip(myAnswerEntry, data.correct_answer, voided);
         renderStandings(data.leaderboard || players);
 
         // Audio cue on the player's own device: a chime when they got it
         // right, a buzzer when wrong. Skipped for players who joined late /
         // missed the round (no per-player result). Honours the mute toggle.
-        playResultCue(resultPlayer);
+        // #1560: and for a voided question, which has no verdict to cue.
+        if (!voided) playResultCue(resultPlayer);
 
         // Admin controls — sticky bottom bar
         _renderRevealAdminControls(data, currentPlayer);
@@ -147,6 +161,12 @@
         var nextRoundBtn = document.getElementById('next-round-btn');
         var isAdmin = !!(currentPlayer && currentPlayer.is_admin);
         if (document.body) document.body.classList.toggle('is-admin', isAdmin);
+        // #1560: "Answer wrong? Void question" under the answer, host only,
+        // until the question is voided.
+        var voidRow = document.getElementById('reveal-void-row');
+        if (voidRow) voidRow.classList.toggle('hidden', !isAdmin || data.voided === true);
+        var voidBtn = document.getElementById('void-question-btn');
+        if (voidBtn) voidBtn.setAttribute('data-round', String(data.round || ''));
         if (adminControls) {
             if (isAdmin) adminControls.classList.remove('hidden');
             else adminControls.classList.add('hidden');
@@ -483,9 +503,30 @@
     }
 
     function renderResultHero(player, data) {
+        if (data && data.voided === true) {
+            _buildVoidedHero(data);
+            return;
+        }
         _buildResultHero(player, data);
         var hero = document.getElementById('reveal-hero');
         if (hero && player) _wagerReveal(hero, player.round_score || player.points_earned || 0);
+    }
+
+    // #1560: the host voided the question. Same result page, one verdict for
+    // everybody; what the round had paid this phone is shown struck through
+    // so nobody wonders where their points went.
+    function _buildVoidedHero(data) {
+        var hero = document.getElementById('reveal-hero');
+        if (!hero) return;
+        hero.className = 'pl-result-hero pl-result-hero--void';
+        var was = (_scored.round === data.round) ? (_scored.points || 0) : 0;
+        hero.innerHTML =
+            '<span class="pl-result-verdict-circle pl-result-verdict-circle--void" aria-hidden="true">\u2013</span>' +
+            '<div class="pl-result-verdict">' + pu.escapeHtml(t('reveal.voided')) + '</div>' +
+            '<div class="pl-result-sub">' + pu.escapeHtml(t('reveal.voidedHint', { n: data.round || '' })) + '</div>' +
+            '<div class="pl-result-zero">' +
+                (was ? '<s class="pl-result-void-was">' + _signedPoints(was) + '</s> ' : '') +
+                '\u00b10<span class="pl-result-zero-unit">' + pu.escapeHtml(t('game.points')) + '</span></div>';
     }
 
     function _buildResultHero(player, data) {
@@ -585,13 +626,21 @@
     // Answer strip — single line under the hero showing the correct answer
     // and a ✓/✗/— mark relative to what the player picked.
     // ============================================
-    function renderAnswerStrip(myAnswer, correctAnswer) {
+    function renderAnswerStrip(myAnswer, correctAnswer, voided) {
         var strip = document.getElementById('reveal-answer-strip');
         if (!strip) return;
 
         strip.className = 'pl-result-answer-strip';
 
         var ans = correctAnswer || '';
+        if (voided) {
+            // #1560: no ✓ or ✗ on a question that counts for nobody; the
+            // pack's answer stays readable so the room sees what was wrong.
+            strip.classList.add('pl-result-answer-strip--void');
+            strip.innerHTML =
+                '<span>' + pu.escapeHtml(t('reveal.voidedAnswer')) + ' <b>' + pu.escapeHtml(ans) + '</b></span>';
+            return;
+        }
         var hasAnswer = myAnswer && myAnswer.answer_index !== null && myAnswer.answer_index !== undefined;
         var isCorrect = myAnswer && myAnswer.correct === true;
 

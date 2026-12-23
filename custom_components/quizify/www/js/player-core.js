@@ -528,6 +528,12 @@
                 // the streak, at the reveal.
                 break;
 
+            case 'auto_advance':
+                // #1560: the host's void sheet holds the countdown, and
+                // closing it starts it over.
+                reveal.syncAutoAdvance(msg.auto_advance || null);
+                break;
+
             case 'round_summary':
                 handleRoundSummary(msg);
                 // #1249: the server's countdown to the next question.
@@ -1849,7 +1855,13 @@
         // the likely answer, so it is the primary button and comes first.
         leave: { title: 'game.leaveConfirm', text: 'game.leaveWarning',
             confirm: 'game.leave', cancel: 'game.keepPlaying',
-            confirmClass: 'btn-secondary', cancelClass: 'btn-primary', sheet: 'modal--leave' }
+            confirmClass: 'btn-secondary', cancelClass: 'btn-primary', sheet: 'modal--leave' },
+        // #1560: the host strikes a wrong question. "Also report" is ticked
+        // by default and rides the confirm as `report`.
+        void: { title: 'admin.voidConfirm', text: 'admin.voidWarning',
+            confirm: 'admin.voidBtn', cancel: 'common.cancel', check: true },
+        voidHotSeat: { title: 'hotSeat.voidConfirm', text: 'hotSeat.voidWarning',
+            confirm: 'admin.voidBtn', cancel: 'common.cancel', check: true }
     };
     var _guestResetTrigger = null;
     var _guestResetKeyHandler = null;
@@ -1861,7 +1873,7 @@
         if (el && typeof el.focus === 'function') el.focus();
     }
 
-    function _paintConfirmKind(kind) {
+    function _paintConfirmKind(kind, params) {
         var keys = CONFIRM_KINDS[kind] || CONFIRM_KINDS.reset;
         var t = window.QuizifyI18n && window.QuizifyI18n.t;
         [
@@ -1873,8 +1885,14 @@
             var el = document.getElementById(pair[0]);
             if (!el) return;
             el.setAttribute('data-i18n', pair[1]);
-            if (t) el.textContent = t(pair[1]);
+            if (t) el.textContent = t(pair[1], params || undefined);
         });
+        // #1560: the "also report" box, on the void sheet only, ticked
+        // afresh every time it opens.
+        var check = document.getElementById('guest-reset-modal-check');
+        if (check && check.classList) check.classList.toggle('hidden', !keys.check);
+        var box = document.getElementById('void-also-flag');
+        if (box) box.checked = true;
         var yes = document.getElementById('guest-reset-confirm-btn');
         var no = document.getElementById('guest-reset-cancel-btn');
         if (yes) yes.className = 'btn ' + (keys.confirmClass || 'btn-danger');
@@ -1885,11 +1903,11 @@
 
     // Open the sheet for `kind`; `run` fires only from its confirm button,
     // `onCancel` on every other way out (Cancel, backdrop, Esc, back).
-    function confirmThen(triggerBtn, kind, run, onCancel) {
+    function confirmThen(triggerBtn, kind, run, onCancel, params) {
         var modal = document.getElementById('guest-reset-modal');
         if (!modal) return false;
         _confirmPending = { kind: kind, run: run || null, onCancel: onCancel || null };
-        _paintConfirmKind(kind);
+        _paintConfirmKind(kind, params);
         return _openConfirmSheet(modal, triggerBtn);
     }
 
@@ -2566,6 +2584,23 @@
                 pu.hostStep(nextRoundBtn, send, 'next_round');
             });
         }
+
+        // #1560: "Void question" under the answer, on the normal reveal and
+        // on the Hot Seat settlement. Opening the sheet holds the reveal's
+        // countdown; closing it without voiding starts it over.
+        [['void-question-btn', 'void'], ['hotseat-void-btn', 'voidHotSeat']].forEach(function (pair) {
+            var voidBtn = document.getElementById(pair[0]);
+            if (!voidBtn) return;
+            voidBtn.addEventListener('click', function () {
+                send('void_question', { stage: 'hold' });
+                confirmThen(voidBtn, pair[1], function () {
+                    var box = document.getElementById('void-also-flag');
+                    send('void_question', { stage: 'confirm', report: !!(box && box.checked) });
+                }, function () {
+                    send('void_question', { stage: 'release' });
+                }, { n: voidBtn.getAttribute('data-round') || '' });
+            });
+        });
 
         // End game from the reveal page's sticky admin bar. Same server
         // semantics as end-game-btn — added because the redesign moved

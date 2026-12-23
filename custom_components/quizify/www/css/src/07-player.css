@@ -4288,3 +4288,41 @@ html.conn-back .view {
 @keyframes wager-win-tint {
     from { color: var(--sage-ink); }
 }
+
+/* #1560: host only — "Answer wrong? Void question" right under the answer,
+   far from the bottom bar's Next question. */
+.pl-result-void {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: var(--space-xs);
+    margin: var(--space-sm) 0 0;
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+}
+.pl-result-void-link {
+    background: none;
+    border: 0;
+    padding: var(--space-xs);
+    min-height: 44px;
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    color: var(--coral-ink);
+    text-decoration: underline;
+    cursor: pointer;
+}
+/* The voided verdict: a dashed, empty circle — no win, no loss. */
+.pl-result-verdict-circle--void {
+    background: var(--color-bg-card-alt);
+    color: var(--color-text-muted);
+    border: 2px dashed var(--color-border-medium);
+}
+.pl-result-void-was {
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-semibold);
+}
+.pl-result-answer-strip--void {
+    border-style: dashed;
+    color: var(--color-text-secondary);
+}

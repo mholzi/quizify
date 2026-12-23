@@ -175,7 +175,12 @@
     "scoringPodium": "Sinon sur le podium",
     "packNewsYoursAccepted": "Ton pack « {name} » a été accepté. Merci !",
     "packNewsYoursArrived": "Ton pack « {name} » est maintenant dans le jeu.",
-    "packAuthor": "par {author}"
+    "packAuthor": "par {author}",
+    "voidQuestion": "Annuler la question",
+    "voidConfirm": "Annuler la question {n} ?",
+    "voidWarning": "Personne ne gagne ni ne perd de points sur cette question. Le classement revient à avant la question {n}.",
+    "voidAlsoFlag": "La signaler aussi pour corriger le pack",
+    "voidBtn": "Annuler"
   },
   "difficulties": {
     "easy": "Facile",
@@ -302,7 +307,11 @@
     "timeUp": "Temps écoulé",
     "answerLabel": "Réponse",
     "noAnswerShort": "Aucune réponse envoyée",
-    "autoAdvanceAria": "Question suivante dans {seconds} secondes"
+    "autoAdvanceAria": "Question suivante dans {seconds} secondes",
+    "voidPrompt": "La réponse est fausse ?",
+    "voided": "Question annulée",
+    "voidedHint": "Elle ne compte pour personne. Tes points sont revenus à avant la question {n}.",
+    "voidedAnswer": "Réponse selon le pack :"
   },
   "a11y": {
     "qrCodeRegion": "QR code pour rejoindre",
@@ -535,7 +544,9 @@
     "scoringBack": "{name} est de retour",
     "streakStrip": "{name} : {points} d’affilée",
     "streakChip": "{count} d’affilée",
-    "nextQuestion": "Question suivante"
+    "nextQuestion": "Question suivante",
+    "voided": "La question {n} ne compte pas. Les points sont revenus à avant la question {n}.",
+    "voidedStamp": "Annulée"
   },
   "connection": {
     "connected": "Connecté",
@@ -622,7 +633,8 @@
     "HOST_PLAYER_NOT_FOUND": "Ce joueur n’est plus dans la partie. La liste n’est pas à jour.",
     "HOST_SCORING_LOCKED": "Le décompte de cette ligne ne peut pas changer pour l’instant. La liste se met à jour dans un instant.",
     "HOST_CANNOT_ADVANCE": "Impossible de continuer d’ici pour l’instant. Attends que la question en cours soit révélée.",
-    "NOT_FINALE": "La partie n'est pas terminée, il n'y a donc pas encore de partie suivante à préparer. Termine d'abord celle-ci."
+    "NOT_FINALE": "La partie n'est pas terminée, il n'y a donc pas encore de partie suivante à préparer. Termine d'abord celle-ci.",
+    "HOST_CANNOT_VOID": "Cette question ne peut plus être annulée. Seule la solution affichée en ce moment peut l’être."
   },
   "notHost": {
     "title": "Cet appareil\nn’est pas l’animateur.",
@@ -807,7 +819,10 @@
     "timeoutNote": "Ne pas répondre coûte autant qu’une mauvaise réponse.",
     "resultRight": "{name} a trouvé — +{pts} points",
     "resultWrong": "{name} s’est trompé — −{pts} points",
-    "resultTimeout": "{name} a manqué de temps — −{pts} points"
+    "resultTimeout": "{name} a manqué de temps — −{pts} points",
+    "voidedHint": "La mise et les paris ne comptent pas, tous les points sont rendus.",
+    "voidConfirm": "Annuler la question du fauteuil ?",
+    "voidWarning": "L’enchère et les paris ne comptent pas. Chacun récupère ses points."
   },
   "hostCard": {
     "lightningRunning": "Manche éclair en cours",

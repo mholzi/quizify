@@ -122,6 +122,65 @@
         return fallback != null ? fallback : key;
     }
 
+    /**
+     * #1560: the host voided the question on screen. The question and its
+     * answers stay up, dimmed and stamped, and a band under them says what
+     * that means for the scores. Every view change clears it; the reveal
+     * paths below set it again from their frame.
+     */
+    function setVoided(on, text) {
+        var body = document.getElementById('question-body');
+        if (body) body.classList.toggle('is-voided', !!on);
+        var stamp = document.getElementById('voided-stamp');
+        if (stamp) stamp.hidden = !on;
+        var band = document.getElementById('voided-band');
+        if (band) {
+            band.hidden = !on;
+            band.textContent = on ? (text || '') : '';
+        }
+    }
+
+    function voidedBandText(round) {
+        return t('dashboard.voided', 'Question {n} doesn\u2019t count.')
+            .split('{n}').join(String(round || ''));
+    }
+
+    var HOT_SEAT_VOIDED_FALLBACK = 'The bid and the bets don\u2019t count, all points are back.';
+
+    /**
+     * #1560: the voided mark, from whatever frame just arrived. Called once
+     * per frame from onMessage, after handleMessage drew the frame,
+     * so the reveal handlers stay as they were. A frame that says nothing
+     * about the reveal on screen (a tick, a reaction, a roster) leaves the
+     * mark alone; a new question, a betting window or a detour clears it.
+     */
+    function syncVoided(msg) {
+        var type = msg.type || msg.event;
+        if (type === 'round_summary') {
+            setVoided(msg.voided === true, voidedBandText(msg.round));
+        } else if (type === 'hot_seat_result') {
+            setVoided(msg.voided === true, t('hotSeat.voidedHint', HOT_SEAT_VOIDED_FALLBACK));
+        } else if (type === 'game_state') {
+            if (msg.phase === 'ANSWER_REVEAL') {
+                if (msg.round_summary) {
+                    setVoided(msg.round_summary.voided === true, voidedBandText(msg.round));
+                }
+            } else if (msg.phase === 'HOT_SEAT_REVEAL') {
+                var hsSummary = msg.hot_seat && msg.hot_seat.summary;
+                if (hsSummary) {
+                    setVoided(hsSummary.voided === true,
+                        t('hotSeat.voidedHint', HOT_SEAT_VOIDED_FALLBACK));
+                }
+            } else if (msg.phase) {
+                setVoided(false);
+            }
+        } else if (type === 'question_started' || type === 'wager_progress' ||
+                   type === 'hot_seat_auction' || type === 'game_reset' ||
+                   type === 'lightning_splash' || type === 'finale') {
+            setVoided(false);
+        }
+    }
+
     function showView(name) {
         Object.values(views).forEach(function(v) { v.classList.remove('active'); });
         if (views[name]) views[name].classList.add('active');
@@ -462,6 +521,8 @@
             onMessage: function (msg) {
                 handleMessage(msg);
                 _syncWakeLock();
+                // #1560: the voided mark follows the frame the same way.
+                syncVoided(msg);
             },
             stallGuard: function () {
                 return lightningLive && currentPhase === 'LIGHTNING';
@@ -559,6 +620,10 @@
                 break;
             case 'hot_seat_tick':
                 handleTimerTick({ remaining: msg.remaining });
+                break;
+            case 'auto_advance':
+                // #1560: held while the host's void sheet is open.
+                syncAutoAdvance(msg.auto_advance);
                 break;
             case 'round_summary':
                 handleRoundSummary(msg);

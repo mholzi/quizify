@@ -774,6 +774,18 @@
 
     function hotSeatSettlement(msg) {
         msg = msg || {};
+        if (msg.voided === true) {
+            return {
+                key: 'reveal.voided',
+                noAnswer: false,
+                right: false,
+                voided: true,
+                name: msg.entrant || msg.winner || '',
+                delta: 0,
+                vars: {},
+                text: _t('reveal.voided', 'Question voided', {})
+            };
+        }
         var noAnswer = msg.answered === null || msg.answered === undefined;
         var right = msg.answered === true;
         var name = msg.entrant || msg.winner || '';

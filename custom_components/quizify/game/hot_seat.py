@@ -206,6 +206,9 @@ class HotSeatRound:
         self.answered: bool | None = None  # True/False once answered, else None
         self.answer_index: int | None = None
         self.settled: dict[str, int] | None = None
+        #: The host struck the seat question (#1560): the stake and every bet
+        #: are refunded and the reveal says so.
+        self.voided: bool = False
 
         self._shuffle: list[int] = []
         self._clock_start: float | None = None
@@ -588,4 +591,7 @@ class HotSeatRound:
                 for b in self.bets.values()
             ],
             "deltas": deltas,
+            # #1560: only present once the host struck the question, so every
+            # payload from before stays exactly as it was.
+            **({"voided": True} if self.voided else {}),
         }

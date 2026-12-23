@@ -175,7 +175,12 @@
     "scoringPodium": "Steht sonst auf dem Podium",
     "packNewsYoursAccepted": "Dein Pack „{name}“ ist angenommen. Danke!",
     "packNewsYoursArrived": "Dein Pack „{name}“ ist jetzt dabei.",
-    "packAuthor": "von {author}"
+    "packAuthor": "von {author}",
+    "voidQuestion": "Frage streichen",
+    "voidConfirm": "Frage {n} streichen?",
+    "voidWarning": "Für diese Frage bekommt und verliert niemand Punkte. Die Rangliste springt zurück auf den Stand vor Frage {n}.",
+    "voidAlsoFlag": "Frage auch melden, damit sie im Pack korrigiert wird",
+    "voidBtn": "Streichen"
   },
   "difficulties": {
     "easy": "Einfach",
@@ -302,7 +307,11 @@
     "timeUp": "Zeit abgelaufen",
     "answerLabel": "Antwort",
     "noAnswerShort": "Keine Antwort abgegeben",
-    "autoAdvanceAria": "Nächste Frage in {seconds} Sekunden"
+    "autoAdvanceAria": "Nächste Frage in {seconds} Sekunden",
+    "voidPrompt": "Stimmt die Antwort nicht?",
+    "voided": "Frage gestrichen",
+    "voidedHint": "Zählt für niemanden. Deine Punkte sind wie vor Frage {n}.",
+    "voidedAnswer": "Antwort laut Pack:"
   },
   "a11y": {
     "qrCodeRegion": "QR-Code zum Beitreten",
@@ -535,7 +544,9 @@
     "scoringBack": "{name} ist wieder dabei",
     "streakStrip": "{name}: {points} in Folge",
     "streakChip": "{count} in Folge",
-    "nextQuestion": "Nächste Frage"
+    "nextQuestion": "Nächste Frage",
+    "voided": "Frage {n} zählt nicht. Die Punkte sind wieder wie vor Frage {n}.",
+    "voidedStamp": "Gestrichen"
   },
   "connection": {
     "connected": "Verbunden",
@@ -622,7 +633,8 @@
     "HOST_PLAYER_NOT_FOUND": "Dieser Spieler ist nicht mehr im Spiel. Die Liste ist nicht aktuell.",
     "HOST_SCORING_LOCKED": "Die Wertung dieser Zeile lässt sich gerade nicht ändern. Die Liste aktualisiert sich gleich.",
     "HOST_CANNOT_ADVANCE": "Von hier aus geht es gerade nicht weiter. Warte, bis die aktuelle Frage aufgelöst ist.",
-    "NOT_FINALE": "Das Spiel ist noch nicht vorbei, ein nächstes Spiel lässt sich noch nicht einrichten. Beende erst dieses."
+    "NOT_FINALE": "Das Spiel ist noch nicht vorbei, ein nächstes Spiel lässt sich noch nicht einrichten. Beende erst dieses.",
+    "HOST_CANNOT_VOID": "Diese Frage lässt sich nicht mehr streichen. Das geht nur bei der Auflösung, die gerade zu sehen ist."
   },
   "notHost": {
     "title": "Dieses Gerät\nist nicht der Host.",
@@ -807,7 +819,10 @@
     "timeoutNote": "Keine Antwort kostet so viel wie eine falsche.",
     "resultRight": "{name} hat sie gewusst — +{pts} Punkte",
     "resultWrong": "{name} lag daneben — −{pts} Punkte",
-    "resultTimeout": "{name} war zu langsam — −{pts} Punkte"
+    "resultTimeout": "{name} war zu langsam — −{pts} Punkte",
+    "voidedHint": "Einsatz und Wetten zählen nicht, alle Punkte sind wie vorher.",
+    "voidConfirm": "Frage auf dem Stuhl streichen?",
+    "voidWarning": "Gebot und Wetten zählen nicht. Alle bekommen ihre Punkte zurück."
   },
   "hostCard": {
     "lightningRunning": "Blitzrunde läuft",

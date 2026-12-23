@@ -58,6 +58,8 @@ ADMIN_REQUIRED_TYPES = {
     "kick_player",
     # set_scoring (#1150) moves a guest out of or back into the ranking.
     "set_scoring",
+    # void_question (#1560) voids the question on the reveal. Admin-only.
+    "void_question",
     # configure_tts pushes the narration settings during the lobby so player-
     # join announcements work before start_game (#281). Admin-only.
     "configure_tts",

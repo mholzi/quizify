@@ -273,6 +273,7 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
             "next_image_url",
             "streak_milestones",
             "auto_advance",
+            "voided",
         ),
         note=(
             "Three index spaces meet here — see the docstring on "
@@ -450,6 +451,14 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
             "``scores`` is a name→number map no board can build rows from."
         ),
     ),
+    # --- striking a question (#1560) --------------------------------------
+    "auto_advance": _spec(
+        "auto_advance",
+        note=(
+            "The reveal's countdown (#1249) stopped (``null``) while the host's "
+            "strike sheet is open, or started over after it closed."
+        ),
+    ),
     # --- errors -----------------------------------------------------------
     "error": _spec(
         "code",
@@ -509,6 +518,9 @@ CLIENT_MESSAGE_TYPES: frozenset[str] = OUT_OF_BAND_CLIENT_TYPES | frozenset({
     # #1150: a gone guest out of the scoring, or back in. Mid-game and undoable,
     # where kick_player is lobby-only and final.
     "set_scoring",
+    # #1560: the host strikes a wrong question from the reveal (stages hold /
+    # release / confirm), optionally reporting it to the flag log.
+    "void_question",
     # Host configuration (#494, #281), gated on WS-level admin (#724) because
     # both reach Home Assistant service calls with host-supplied entity ids.
     "configure_tts",

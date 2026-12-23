@@ -35,6 +35,7 @@ if TYPE_CHECKING:  # pragma: no cover - typing only
         WagerBroadcaster,
     )
     from custom_components.quizify.server.connection import ConnectionManager
+    from custom_components.quizify.server.flag_store import FlagStore
     from custom_components.quizify.server.interrupted_game import (
         InterruptedGameMarker,
     )
@@ -66,6 +67,28 @@ class HotSeatPort(PlayerLookupPort, Protocol):
 
     @property
     def hot_seat_out(self) -> HotSeatBroadcaster: ...
+
+
+class VoidPort(PlayerLookupPort, Protocol):
+    """What ``void_handlers`` needs (#1560)."""
+
+    @property
+    def runtime(self) -> Runtime: ...
+
+    @property
+    def round_out(self) -> RoundBroadcaster: ...
+
+    @property
+    def hot_seat_out(self) -> HotSeatBroadcaster: ...
+
+    def schedule_auto_advance(self, game_state: QuizifyGameState) -> None: ...
+
+    def cancel_auto_advance(self) -> None: ...
+
+    async def send_scoring_status(self, game_state: QuizifyGameState) -> None: ...
+
+    @property
+    def flag_store(self) -> FlagStore: ...
 
 
 class LightningPort(PlayerLookupPort, Protocol):
