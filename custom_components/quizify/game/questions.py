@@ -518,6 +518,9 @@ class QuestionBank:
         # a bank that is never told otherwise behaves like the user-visible
         # default. Threaded in from the config entry via set_avoid_recent_repeats.
         self._avoid_recent_repeats: bool = DEFAULT_AVOID_RECENT_REPEATS
+        # Questions the host took out of play from the stats page (#1559).
+        # Left out of every pool; filled at setup and on each host verdict.
+        self._removed_ids: frozenset[str] = frozenset()
 
     @property
     def categories(self) -> dict[str, list[Question]]:
@@ -1136,6 +1139,34 @@ class QuestionBank:
         """Bind the history file path without touching disk (non-blocking)."""
         self._history_path = history_path
 
+    def set_removed_ids(self, ids: set[str] | frozenset[str]) -> None:
+        """Replace the set of questions the host took out of play (#1559).
+
+        :meth:`build_pool` leaves them out of every game, Lightning and Hot
+        Seat included. Not-yet-served copies in a running game's queue are
+        dropped too, so a question removed mid-game does not show up later in
+        that same game either.
+        """
+        self._removed_ids = frozenset(ids)
+        self.drop_from_queue(set(self._removed_ids))
+
+    @property
+    def removed_ids(self) -> frozenset[str]:
+        """Ids of the questions the host took out of play (#1559)."""
+        return self._removed_ids
+
+    def find_question(self, question_id: str) -> Question | None:
+        """The loaded question with this id, or ``None`` (#1559).
+
+        A linear scan: it serves the stats page's handful of reported
+        questions, not the game loop.
+        """
+        for questions in self._categories.values():
+            for q in questions:
+                if q.id == question_id:
+                    return q
+        return None
+
     def set_avoid_recent_repeats(self, enabled: bool) -> None:
         """Enable/disable the #436 freshness engine's hard-exclude behaviour.
 
@@ -1267,7 +1298,8 @@ class QuestionBank:
 
         Priority: ``categories`` list > single ``category`` > all (mixed).
         ``exclude_ids`` drops those question ids from the pool (e.g. questions
-        the main game already showed this session).
+        the main game already showed this session). Questions the host took
+        out of play (#1559, :meth:`set_removed_ids`) are always dropped.
 
         Mixed mode (neither ``categories`` nor ``category``) skips packs whose
         recurring season window is not active on ``today`` (default: the real
@@ -1307,6 +1339,9 @@ class QuestionBank:
 
         if exclude_ids:
             pool = [q for q in pool if q.id not in exclude_ids]
+
+        if self._removed_ids:
+            pool = [q for q in pool if q.id not in self._removed_ids]
 
         if self._avoid_recent_repeats:
             return self._order_pool_freshness_aware(pool)

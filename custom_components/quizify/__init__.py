@@ -109,6 +109,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         CtxHolder,
         read_manifest_version,
     )
+    from .server.flag_store import load_removed_into  # noqa: PLC0415
     from .server.pack_submission import resolve_submit_target  # noqa: PLC0415
     from .server.views import (  # noqa: PLC0415
         prime_ui_languages,
@@ -152,6 +153,8 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     game_state.set_stats_services(analytics, question_stats)
     # Read persisted question history off the event loop (issue #222).
     await game_state.async_load_history()
+    # #1559: questions the host took out of play stay out after a restart.
+    await load_removed_into(runtime, game_state.question_bank)
 
     # Preload the ~2 MB question bank off the event loop once at setup
     # (issue #258). load_all_categories() is idempotent (guarded by

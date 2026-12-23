@@ -25,7 +25,7 @@ from aiohttp import web
 from ..const import SUPPORTED_LANGUAGES
 from ..game.seasons import is_in_season, parse_season, pick_active_season
 from .context import require_ctx
-from .flag_store import FlagStore
+from .flag_store import REVIEW_ACTIONS, FlagStore
 from .ha_auth import bearer_token, ha_refusal_reason, ha_user_for_token
 from .origin import check_unauthenticated_post, reject_cross_origin
 from .pack_news import PackNewsStore
@@ -1396,9 +1396,90 @@ async def flag_list_view(request: web.Request) -> web.Response:
     """
     if not _is_admin_authenticated(request):
         return _unauthorized()
+    store = _flag_store(request)
     # The store strips the stored client IP (#305) — the /api/quizify/* routes
     # are registered with NO HA auth, so a response is a publication.
-    return web.json_response({"flags": await _flag_store(request).list()})
+    #
+    # #1559: ``flags`` stays the raw log for API callers; the stats page reads
+    # ``questions`` (one entry per open report, with the question itself) and
+    # ``removed`` (what the host took out of play).
+    overview = await store.overview()
+    bank = await _loaded_bank(request)
+    for entry in overview["open"]:
+        entry["question"] = _flagged_question_payload(bank, entry["question_id"])
+    for entry in overview["removed"]:
+        entry["question"] = _flagged_question_payload(bank, entry["question_id"])
+    return web.json_response(
+        {
+            "flags": await store.list(),
+            "questions": overview["open"],
+            "removed": overview["removed"],
+        }
+    )
+
+
+async def _loaded_bank(request: web.Request) -> Any:
+    """The live question bank, loaded, or ``None`` without a game (#1559)."""
+    ctx = _get_ctx(request)
+    bank = getattr(getattr(ctx, "game", None), "question_bank", None)
+    if bank is None:
+        return None
+    if not bank.is_loaded:
+        await ctx.runtime.run_in_executor(bank.load_all_categories)
+    return bank
+
+
+def _flagged_question_payload(bank: Any, question_id: str) -> dict[str, Any] | None:
+    """What the stats page shows of a reported question (#1559).
+
+    ``None`` when no installed pack has the id any more — the page then says
+    so and offers to delete the report.
+    """
+    question = bank.find_question(question_id) if bank is not None else None
+    if question is None:
+        return None
+    payload: dict[str, Any] = {
+        "text": question.question,
+        "pack": question.category,
+        "difficulty": question.difficulty,
+        "answers": [
+            {"text": a.text, "correct": bool(a.correct)} for a in question.answers
+        ],
+    }
+    if question.is_estimate:
+        payload["estimate_answer"] = question.estimate_answer
+        payload["estimate_unit"] = question.estimate_unit
+    return payload
+
+
+async def flag_review_view(request: web.Request) -> web.Response:
+    """Apply the host's verdict on a reported question (#1559).
+
+    POST body: ``{"question_id": "...", "action": "ok" | "undo_ok" |
+    "remove" | "restore"}``. ``remove`` takes the question out of every
+    future pool at once — the bank is told here, not at the next restart.
+    Host-only, like the list it acts on.
+    """
+    if not _is_admin_authenticated(request):
+        return _unauthorized()
+    try:
+        body = await request.json()
+    except (ValueError, TypeError):
+        return web.json_response({"error": "invalid_json"}, status=400)
+    if not isinstance(body, dict):
+        return web.json_response({"error": "invalid_json"}, status=400)
+    question_id = body.get("question_id")
+    action = body.get("action")
+    if not isinstance(question_id, str) or not question_id:
+        return web.json_response({"error": "missing_question_id"}, status=400)
+    if action not in REVIEW_ACTIONS:
+        return web.json_response({"error": "unknown_action"}, status=400)
+    removed = await _flag_store(request).review(question_id, action)
+    bank = getattr(getattr(_get_ctx(request), "game", None), "question_bank", None)
+    if bank is not None:
+        bank.set_removed_ids(removed)
+    _LOGGER.info("Flagged question %s: %s", question_id[:64], action)
+    return web.json_response({"ok": True})
 
 
 # ---------------------------------------------------------------------------
@@ -1467,6 +1548,8 @@ ROUTES: list[tuple[str, str, _RouteHandler]] = [
     ("POST", "/api/quizify/packs/news/dismiss", pack_news_dismiss_view),
     ("POST", "/api/quizify/flag-question", flag_question_view),
     ("GET", "/api/quizify/flags", flag_list_view),
+    # #1559: the host's verdict on a report — fine, or out of play.
+    ("POST", "/api/quizify/flags/review", flag_review_view),
     # Community pack submission (#180). Inert until community_submit_url is set:
     # the config endpoint reports enabled:false and POSTs are refused.
     ("GET", "/api/quizify/pack-submit/config", submit_config_view),
