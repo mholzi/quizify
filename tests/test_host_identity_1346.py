@@ -48,6 +48,8 @@ _OLD_ADMIN_REQUIRED = frozenset({
     "play_again", "back_to_lobby", "pause_game", "resume_game", "kick_player",
     "set_scoring", "configure_tts", "configure_house", "house_probe",
     "set_language", "set_difficulty", "set_lobby_settings",
+    # #1560 came after #1346; it takes the same host bar as every game step.
+    "void_question",
 })
 
 

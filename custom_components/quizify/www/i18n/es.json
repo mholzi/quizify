@@ -175,7 +175,12 @@
     "scoringPodium": "Si no, estará en el podio",
     "packNewsYoursAccepted": "Tu paquete «{name}» ha sido aceptado. ¡Gracias!",
     "packNewsYoursArrived": "Tu paquete «{name}» ya viene incluido.",
-    "packAuthor": "de {author}"
+    "packAuthor": "de {author}",
+    "voidQuestion": "Anular pregunta",
+    "voidConfirm": "¿Anular la pregunta {n}?",
+    "voidWarning": "Nadie gana ni pierde puntos con esta pregunta. La clasificación vuelve a como estaba antes de la pregunta {n}.",
+    "voidAlsoFlag": "Reportarla también para que se corrija en el paquete",
+    "voidBtn": "Anular"
   },
   "difficulties": {
     "easy": "Fácil",
@@ -302,7 +307,11 @@
     "timeUp": "Se acabó el tiempo",
     "answerLabel": "Respuesta",
     "noAnswerShort": "No se envió ninguna respuesta",
-    "autoAdvanceAria": "Siguiente pregunta en {seconds} segundos"
+    "autoAdvanceAria": "Siguiente pregunta en {seconds} segundos",
+    "voidPrompt": "¿La respuesta está mal?",
+    "voided": "Pregunta anulada",
+    "voidedHint": "No cuenta para nadie. Tus puntos vuelven a como estaban antes de la pregunta {n}.",
+    "voidedAnswer": "Respuesta según el paquete:"
   },
   "a11y": {
     "qrCodeRegion": "Código QR para unirse",
@@ -535,7 +544,9 @@
     "scoringBack": "{name} ha vuelto",
     "streakStrip": "{name}: {points} seguidas",
     "streakChip": "{count} seguidas",
-    "nextQuestion": "Siguiente pregunta"
+    "nextQuestion": "Siguiente pregunta",
+    "voided": "La pregunta {n} no cuenta. Los puntos vuelven a como estaban antes de la pregunta {n}.",
+    "voidedStamp": "Anulada"
   },
   "connection": {
     "connected": "Conectado",
@@ -622,7 +633,8 @@
     "HOST_PLAYER_NOT_FOUND": "Ese jugador ya no está en la partida. La lista no está actualizada.",
     "HOST_SCORING_LOCKED": "Ahora no se puede cambiar la puntuación de esa fila. La lista se actualizará enseguida.",
     "HOST_CANNOT_ADVANCE": "Ahora no se puede avanzar desde aquí. Espera a que se resuelva la pregunta actual.",
-    "NOT_FINALE": "La partida aún no ha terminado, así que no hay siguiente partida que preparar. Termina o finaliza esta primero."
+    "NOT_FINALE": "La partida aún no ha terminado, así que no hay siguiente partida que preparar. Termina o finaliza esta primero.",
+    "HOST_CANNOT_VOID": "Esta pregunta ya no se puede anular. Solo se puede con la solución que está en pantalla ahora."
   },
   "notHost": {
     "title": "Este dispositivo\nno es el anfitrión.",
@@ -807,7 +819,10 @@
     "timeoutNote": "No responder cuesta lo mismo que fallar.",
     "resultRight": "{name} acertó — +{pts} puntos",
     "resultWrong": "{name} falló — −{pts} puntos",
-    "resultTimeout": "A {name} se le acabó el tiempo — −{pts} puntos"
+    "resultTimeout": "A {name} se le acabó el tiempo — −{pts} puntos",
+    "voidedHint": "La apuesta y los pronósticos no cuentan, todos los puntos vuelven.",
+    "voidConfirm": "¿Anular la pregunta de la silla?",
+    "voidWarning": "La puja y las apuestas no cuentan. Todos recuperan sus puntos."
   },
   "hostCard": {
     "lightningRunning": "Ronda relámpago en curso",

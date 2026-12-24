@@ -26,8 +26,10 @@ from custom_components.quizify.server import (
     lightning_handlers,
     round_flow,
     settings_handlers,
+    void_handlers,
     wager_handlers,
 )
+from custom_components.quizify.server.flag_store import FlagStore
 from custom_components.quizify.server.round_tasks import RoundTasks
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
@@ -84,6 +86,11 @@ class PortForwardingMixin:
     @cached_property
     def host_absence(self) -> host_identity.HostAbsenceClock:
         return host_identity.HostAbsenceClock()
+
+    # #1560: the flag log a host's strike writes to when "also report" is on.
+    @cached_property
+    def flag_store(self) -> FlagStore:
+        return FlagStore(self.runtime)
 
     def host_gone_for(self, game_state: Any) -> float:
         """Seconds since the room last had a host, 0.0 while one is here."""
@@ -163,6 +170,7 @@ class PortForwardingMixin:
     handle_guest_reset = game_commands.handle_guest_reset
     handle_kick_player = game_commands.handle_kick_player
     handle_set_scoring = game_commands.handle_set_scoring
+    handle_void_question = void_handlers.handle_void_question  # #1560
     send_scoring_status = game_commands.send_scoring_status
     start_auto_lightning = round_flow.start_auto_lightning
     continue_normal_question = round_flow.continue_normal_question

@@ -94,6 +94,43 @@
     flex: 1;
 }
 
+/* #1560: the "also report" box on the void-question sheet (phone and host
+   page). Ticked by default. */
+.modal-check {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+    font-size: var(--fs-2);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+}
+.modal-check input {
+    margin-top: var(--space-xs);
+    accent-color: var(--sage-ink);
+}
+
+/* #1560: "Answer wrong? Void question" on the host page's reveal. */
+.admin-void-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+}
+.admin-void-link {
+    background: none;
+    border: 0;
+    padding: var(--space-xs);
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    color: var(--coral-ink);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
 /* Inputs inside dark modal: lifted surface bg + parchment text + hairline border */
 .modal-content .input,
 .modal-content .name-input,

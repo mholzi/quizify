@@ -457,6 +457,11 @@
                          #hotseat-hint has none. -->
                     <div id="hotseat-result-stage" class="hidden">
                         <p id="hotseat-result-answer" class="wager-panel-hint"></p>
+                        <!-- #1560: the host strikes the chair's question. -->
+                        <p id="hotseat-void-row" class="pl-result-void hidden">
+                            <span data-i18n="reveal.voidPrompt">Answer wrong?</span>
+                            <button id="hotseat-void-btn" type="button" class="pl-result-void-link" data-i18n="admin.voidQuestion">Void question</button>
+                        </p>
                         <p id="hotseat-result-you" class="wager-bank-line hidden">
                             <span id="hotseat-result-you-label"></span>
                             <span id="hotseat-result-you-delta" class="wager-bank"></span>
@@ -625,6 +630,14 @@
                 <div id="reveal-estimate" class="reveal-estimate hidden"></div>
 
                 <div id="reveal-answer-strip" class="pl-result-answer-strip"></div>
+
+                <!-- #1560: host only. Strikes a question whose answer is
+                     wrong: nobody keeps or loses points on it. Shown by
+                     player-reveal.js, wired by player-core.js. -->
+                <p id="reveal-void-row" class="pl-result-void hidden">
+                    <span data-i18n="reveal.voidPrompt">Answer wrong?</span>
+                    <button id="void-question-btn" type="button" class="pl-result-void-link" data-i18n="admin.voidQuestion">Void question</button>
+                </p>
 
                 <section id="fun-fact-container" class="pl-result-section pl-result-funfact-section hidden">
                     <div class="pl-result-sec-head">
@@ -1035,6 +1048,11 @@
         <div class="modal-content qz-modal-card">
             <h2 id="guest-reset-modal-title" data-i18n="admin.resetGameConfirm">Reset game?</h2>
             <p id="guest-reset-modal-text" data-i18n="game.resetGuestWarning">All points will be cleared and everyone goes back to the lobby, still seated.</p>
+            <!-- #1560: only on the "void question" sheet, pre-selected. -->
+            <label id="guest-reset-modal-check" class="modal-check hidden">
+                <input type="checkbox" id="void-also-flag" checked>
+                <span data-i18n="admin.voidAlsoFlag">Also report it so the pack gets fixed</span>
+            </label>
             <div class="modal-actions">
                 <button type="button" id="guest-reset-confirm-btn" class="btn btn-danger" data-i18n="admin.resetGame">Reset game</button>
                 <button type="button" id="guest-reset-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>

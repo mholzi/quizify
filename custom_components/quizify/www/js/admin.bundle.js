@@ -2752,6 +2752,8 @@
                 handleRoundSummary({
                     correct_answer: reveal.correct_answer,
                     last_round: msg.round >= msg.total_rounds,
+                    voided: reveal.voided === true,
+                    round: msg.round,
                 });
                 if (msg.leaderboard) renderLeaderboard(els.gameLeaderboard, msg.leaderboard);
                 break;
@@ -2965,6 +2967,14 @@
         _setDetourRound(msg);
         setDetourNotice('HOT_SEAT_REVEAL', msg.winner);
         setDetourDetail(window.QuizifyRenderShared.hotSeatSettlement(msg).text);
+        var voidKind = msg.voided ? null : 'hotSeat';
+        var voidRow = document.getElementById('admin-void-row');
+        var voidBtn = document.getElementById('admin-void-btn');
+        if (voidRow) voidRow.classList.toggle('hidden', !voidKind);
+        if (voidBtn && voidKind) {
+            voidBtn.setAttribute('data-kind', voidKind);
+            voidBtn.setAttribute('data-round', String(msg.round_num || ''));
+        }
         if (msg.scores) {
             renderLeaderboard(els.gameLeaderboard, Object.keys(msg.scores)
                 .map(function (name) { return { name: name, score: msg.scores[name] }; })
@@ -3100,6 +3110,8 @@
 
     function setLiveControls(phase) {
         var allowed = LIVE_CONTROLS[phase] || {};
+        var voidRow = document.getElementById('admin-void-row');
+        if (voidRow) voidRow.classList.add('hidden');
         if (els.skipBtn) els.skipBtn.classList.toggle('hidden', !allowed.skip);
         if (els.skipBtn && allowed.skip) {
             var skipKey = phase === 'WAGER_ACTIVE' ? 'admin.closeBets' : 'admin.reveal';
@@ -3178,9 +3190,12 @@
         clearAnswerProgress();
 
         if (els.adminCorrect && msg && msg.correct_answer) {
-            els.adminCorrect.textContent = _t('admin.correctLabel', {
+            var correctText = _t('admin.correctLabel', {
                 answer: msg.correct_answer,
             });
+            els.adminCorrect.textContent = msg.voided
+                ? _t('reveal.voided') + ' \u00b7 ' + correctText
+                : correctText;
             els.adminCorrect.style.display = '';
         }
         if (msg && msg.leaderboard) {
@@ -3198,6 +3213,14 @@
         }
         if (els.endGameBtn) els.endGameBtn.classList.remove('hidden');
         setLiveControls('ANSWER_REVEAL');
+        var voidKind = (msg && !msg.voided) ? 'round' : null;
+        var voidRow = document.getElementById('admin-void-row');
+        var voidBtn = document.getElementById('admin-void-btn');
+        if (voidRow) voidRow.classList.toggle('hidden', !voidKind);
+        if (voidBtn && voidKind) {
+            voidBtn.setAttribute('data-kind', voidKind);
+            voidBtn.setAttribute('data-round', String((msg && msg.round) || ''));
+        }
     }
 
     function handleFinale(msg) {
@@ -4308,6 +4331,39 @@
         closeConfirmModal('end-game-modal');
     });
 
+    function _openVoidModal() {
+        var btn = document.getElementById('admin-void-btn');
+        if (!btn) return;
+        var hotSeat = btn.getAttribute('data-kind') === 'hotSeat';
+        var params = { n: btn.getAttribute('data-round') || '' };
+        var title = document.getElementById('void-question-modal-title');
+        var text = document.getElementById('void-question-modal-text');
+        if (title) title.textContent = _t(hotSeat ? 'hotSeat.voidConfirm' : 'admin.voidConfirm', params);
+        if (text) text.textContent = _t(hotSeat ? 'hotSeat.voidWarning' : 'admin.voidWarning', params);
+        var box = document.getElementById('void-question-flag');
+        if (box) box.checked = true;
+        send('void_question', { stage: 'hold' });
+        openConfirmModal('void-question-modal', 'void-question-cancel-btn', btn);
+    }
+
+    function _closeVoidModal(confirmed) {
+        var modal = document.getElementById('void-question-modal');
+        if (!modal || modal.classList.contains('hidden')) return;
+        if (confirmed) {
+            var box = document.getElementById('void-question-flag');
+            send('void_question', { stage: 'confirm', report: !!(box && box.checked) });
+        } else {
+            send('void_question', { stage: 'release' });
+        }
+        closeConfirmModal('void-question-modal');
+    }
+
+    on('admin-void-btn', 'click', _openVoidModal);
+    on('void-question-confirm-btn', 'click', function () { _closeVoidModal(true); });
+    on('void-question-cancel-btn', 'click', function () { _closeVoidModal(false); });
+    var voidBackdrop = document.querySelector('#void-question-modal .modal-backdrop');
+    if (voidBackdrop) on(voidBackdrop, 'click', function () { _closeVoidModal(false); });
+
     on(els.newGameBtn, 'click', function () {
         _debouncedSend(els.newGameBtn, 'back_to_lobby');
     });
@@ -4372,6 +4428,7 @@
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
             closeAdminJoinModal();
+            _closeVoidModal(false);
             var confirmIds = ['end-game-modal', 'reset-game-modal', 'kick-player-modal'];
             for (var i = 0; i < confirmIds.length; i++) {
                 var m = document.getElementById(confirmIds[i]);

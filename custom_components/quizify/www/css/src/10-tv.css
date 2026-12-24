@@ -700,6 +700,45 @@ body.dashboard-body {
     min-width: 0;
 }
 
+/* #1560: the host voided the question on screen. It stays up, struck and
+   faded, stamped, with a band saying what it means for the scores. */
+.dashboard-question-body.is-voided { position: relative; }
+.dashboard-question-body.is-voided .dashboard-question {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+.dashboard-question-body.is-voided .dashboard-answers,
+.dashboard-question-body.is-voided .dashboard-estimate {
+    opacity: 0.45;
+}
+.dashboard-voided-stamp {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-8deg);
+    padding: var(--space-sm) var(--space-lg);
+    border: 4px solid var(--coral-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-primary);
+    color: var(--coral-ink);
+    font-family: var(--font-display);
+    font-size: var(--tv-fs-8);
+    font-weight: var(--font-weight-extrabold);
+    pointer-events: none;
+}
+.dashboard-voided-stamp[hidden] { display: none; }
+.dashboard-voided-band {
+    margin-top: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card-alt);
+    color: var(--color-text-primary);
+    font-size: var(--tv-fs-4);
+    font-weight: var(--font-weight-semibold);
+    text-align: center;
+}
+.dashboard-voided-band[hidden] { display: none; }
+
 /* Estimate (#275): question-phase range hint + reveal number line. */
 .dashboard-estimate.hidden { display: none; }
 .dashboard-estimate-hint {

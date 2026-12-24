@@ -1707,6 +1707,7 @@
 
     var _currentQuestionId = '';
     var _flaggedThisRound = false;
+    var _scored = { round: null, points: 0 };
 
     var _prevRanks = null;
     var _deltaBase = null;
@@ -1737,6 +1738,14 @@
             }
         }
 
+        var voided = data.voided === true;
+        if (!voided) {
+            _scored = {
+                round: data.round,
+                points: (myAnswerEntry && myAnswerEntry.points_earned) || 0
+            };
+        }
+
         var currentPlayer = null;
         for (var j = 0; j < players.length; j++) {
             if (players[j].name === state.playerName) {
@@ -1759,9 +1768,10 @@
             if (answerStripEl) answerStripEl.classList.add('hidden');
             renderEstimateReveal(data);
             var estimateEntry = _estimateResultFor(data) || currentPlayer;
+            if (!voided && estimateEntry) _scored.points = estimateEntry.points_earned || 0;
             renderResultHero(estimateEntry, data);
             renderStandings(data.leaderboard || players);
-            playResultCue(estimateEntry);
+            if (!voided) playResultCue(estimateEntry);
             _renderRevealAdminControls(data, currentPlayer);
             return;
         }
@@ -1772,10 +1782,10 @@
 
         var resultPlayer = myAnswerEntry || currentPlayer;
         renderResultHero(resultPlayer, data);
-        renderAnswerStrip(myAnswerEntry, data.correct_answer);
+        renderAnswerStrip(myAnswerEntry, data.correct_answer, voided);
         renderStandings(data.leaderboard || players);
 
-        playResultCue(resultPlayer);
+        if (!voided) playResultCue(resultPlayer);
 
         _renderRevealAdminControls(data, currentPlayer);
     }
@@ -1785,6 +1795,10 @@
         var nextRoundBtn = document.getElementById('next-round-btn');
         var isAdmin = !!(currentPlayer && currentPlayer.is_admin);
         if (document.body) document.body.classList.toggle('is-admin', isAdmin);
+        var voidRow = document.getElementById('reveal-void-row');
+        if (voidRow) voidRow.classList.toggle('hidden', !isAdmin || data.voided === true);
+        var voidBtn = document.getElementById('void-question-btn');
+        if (voidBtn) voidBtn.setAttribute('data-round', String(data.round || ''));
         if (adminControls) {
             if (isAdmin) adminControls.classList.remove('hidden');
             else adminControls.classList.add('hidden');
@@ -2038,9 +2052,27 @@
     }
 
     function renderResultHero(player, data) {
+        if (data && data.voided === true) {
+            _buildVoidedHero(data);
+            return;
+        }
         _buildResultHero(player, data);
         var hero = document.getElementById('reveal-hero');
         if (hero && player) _wagerReveal(hero, player.round_score || player.points_earned || 0);
+    }
+
+    function _buildVoidedHero(data) {
+        var hero = document.getElementById('reveal-hero');
+        if (!hero) return;
+        hero.className = 'pl-result-hero pl-result-hero--void';
+        var was = (_scored.round === data.round) ? (_scored.points || 0) : 0;
+        hero.innerHTML =
+            '<span class="pl-result-verdict-circle pl-result-verdict-circle--void" aria-hidden="true">\u2013</span>' +
+            '<div class="pl-result-verdict">' + pu.escapeHtml(t('reveal.voided')) + '</div>' +
+            '<div class="pl-result-sub">' + pu.escapeHtml(t('reveal.voidedHint', { n: data.round || '' })) + '</div>' +
+            '<div class="pl-result-zero">' +
+                (was ? '<s class="pl-result-void-was">' + _signedPoints(was) + '</s> ' : '') +
+                '\u00b10<span class="pl-result-zero-unit">' + pu.escapeHtml(t('game.points')) + '</span></div>';
     }
 
     function _buildResultHero(player, data) {
@@ -2120,13 +2152,19 @@
             breakdownHtml;
     }
 
-    function renderAnswerStrip(myAnswer, correctAnswer) {
+    function renderAnswerStrip(myAnswer, correctAnswer, voided) {
         var strip = document.getElementById('reveal-answer-strip');
         if (!strip) return;
 
         strip.className = 'pl-result-answer-strip';
 
         var ans = correctAnswer || '';
+        if (voided) {
+            strip.classList.add('pl-result-answer-strip--void');
+            strip.innerHTML =
+                '<span>' + pu.escapeHtml(t('reveal.voidedAnswer')) + ' <b>' + pu.escapeHtml(ans) + '</b></span>';
+            return;
+        }
         var hasAnswer = myAnswer && myAnswer.answer_index !== null && myAnswer.answer_index !== undefined;
         var isCorrect = myAnswer && myAnswer.correct === true;
 
@@ -3562,18 +3600,24 @@
         var answerEl = el('hotseat-result-answer');
         if (answerEl) {
             answerEl.textContent = msg.correct_answer
-                ? t('reveal.correctAnswerWas') + ' ' + msg.correct_answer
+                ? t(msg.voided ? 'reveal.voidedAnswer' : 'reveal.correctAnswerWas') +
+                    ' ' + msg.correct_answer
                 : '';
             answerEl.classList.toggle('hidden', !msg.correct_answer);
         }
+        var voidRow = el('hotseat-void-row');
+        if (voidRow) voidRow.classList.toggle('hidden', !isAdmin() || msg.voided === true);
+        var voidBtn = el('hotseat-void-btn');
+        if (voidBtn) voidBtn.setAttribute('data-round', String(msg.round_num || ''));
 
         renderOwnSettlement(msg, restored);
         renderResultStandings(msg.leaderboard);
 
         var hint = el('hotseat-hint');
         if (hint) {
-            hint.textContent = t(isAdmin()
-                ? 'hotSeat.hostSettled' : 'lightning.recapWaitHint');
+            hint.textContent = msg.voided
+                ? t('hotSeat.voidedHint')
+                : t(isAdmin() ? 'hotSeat.hostSettled' : 'lightning.recapWaitHint');
         }
 
         var host = el('answer-buttons');
@@ -3600,7 +3644,7 @@
         if (label) label.textContent = t('lobby.you');
         if (value) {
             value.textContent = t('reveal.pointsDelta', {
-                sign: mine < 0 ? '\u2212' : '+',
+                sign: msg.voided ? '\u00b1' : (mine < 0 ? '\u2212' : '+'),
                 points: Math.abs(mine)
             });
         }
@@ -5435,6 +5479,10 @@
                 game.handleAnswerResult(msg);
                 break;
 
+            case 'auto_advance':
+                reveal.syncAutoAdvance(msg.auto_advance || null);
+                break;
+
             case 'round_summary':
                 handleRoundSummary(msg);
                 reveal.syncAutoAdvance(msg.auto_advance || null);
@@ -6199,7 +6247,11 @@
             confirm: 'admin.resetGame', cancel: 'common.cancel' },
         leave: { title: 'game.leaveConfirm', text: 'game.leaveWarning',
             confirm: 'game.leave', cancel: 'game.keepPlaying',
-            confirmClass: 'btn-secondary', cancelClass: 'btn-primary', sheet: 'modal--leave' }
+            confirmClass: 'btn-secondary', cancelClass: 'btn-primary', sheet: 'modal--leave' },
+        void: { title: 'admin.voidConfirm', text: 'admin.voidWarning',
+            confirm: 'admin.voidBtn', cancel: 'common.cancel', check: true },
+        voidHotSeat: { title: 'hotSeat.voidConfirm', text: 'hotSeat.voidWarning',
+            confirm: 'admin.voidBtn', cancel: 'common.cancel', check: true }
     };
     var _guestResetTrigger = null;
     var _guestResetKeyHandler = null;
@@ -6209,7 +6261,7 @@
         if (el && typeof el.focus === 'function') el.focus();
     }
 
-    function _paintConfirmKind(kind) {
+    function _paintConfirmKind(kind, params) {
         var keys = CONFIRM_KINDS[kind] || CONFIRM_KINDS.reset;
         var t = window.QuizifyI18n && window.QuizifyI18n.t;
         [
@@ -6221,8 +6273,12 @@
             var el = document.getElementById(pair[0]);
             if (!el) return;
             el.setAttribute('data-i18n', pair[1]);
-            if (t) el.textContent = t(pair[1]);
+            if (t) el.textContent = t(pair[1], params || undefined);
         });
+        var check = document.getElementById('guest-reset-modal-check');
+        if (check && check.classList) check.classList.toggle('hidden', !keys.check);
+        var box = document.getElementById('void-also-flag');
+        if (box) box.checked = true;
         var yes = document.getElementById('guest-reset-confirm-btn');
         var no = document.getElementById('guest-reset-cancel-btn');
         if (yes) yes.className = 'btn ' + (keys.confirmClass || 'btn-danger');
@@ -6231,11 +6287,11 @@
         if (modal && modal.classList) modal.classList.toggle('modal--leave', keys.sheet === 'modal--leave');
     }
 
-    function confirmThen(triggerBtn, kind, run, onCancel) {
+    function confirmThen(triggerBtn, kind, run, onCancel, params) {
         var modal = document.getElementById('guest-reset-modal');
         if (!modal) return false;
         _confirmPending = { kind: kind, run: run || null, onCancel: onCancel || null };
-        _paintConfirmKind(kind);
+        _paintConfirmKind(kind, params);
         return _openConfirmSheet(modal, triggerBtn);
     }
 
@@ -6755,6 +6811,20 @@
                 pu.hostStep(nextRoundBtn, send, 'next_round');
             });
         }
+
+        [['void-question-btn', 'void'], ['hotseat-void-btn', 'voidHotSeat']].forEach(function (pair) {
+            var voidBtn = document.getElementById(pair[0]);
+            if (!voidBtn) return;
+            voidBtn.addEventListener('click', function () {
+                send('void_question', { stage: 'hold' });
+                confirmThen(voidBtn, pair[1], function () {
+                    var box = document.getElementById('void-also-flag');
+                    send('void_question', { stage: 'confirm', report: !!(box && box.checked) });
+                }, function () {
+                    send('void_question', { stage: 'release' });
+                }, { n: voidBtn.getAttribute('data-round') || '' });
+            });
+        });
 
         var endFromReveal = document.getElementById('end-game-from-reveal-btn');
         if (endFromReveal) {

@@ -149,6 +149,8 @@ class LightningController:
         """
         from .lightning import LightningRound  # local import — avoid cycle
 
+        # #1560: the reveal before the detour can no longer be struck.
+        self._game.question_void.invalidate()
         if auto:
             if self._game.phase not in (GamePhase.LOBBY, GamePhase.ANSWER_REVEAL):
                 return False

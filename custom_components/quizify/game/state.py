@@ -54,6 +54,7 @@ from .team_roster import TeamRosterController
 from .team_settlement import TeamSettlementController
 from .timer import QuestionTimer
 from .types import TIME_LIMITS, Difficulty
+from .void_controller import QuestionVoidController
 from .wager_controller import WagerController
 
 if TYPE_CHECKING:
@@ -135,6 +136,7 @@ class RoundSummary:
     # distance + awarded points so the number-line reveal can be rendered on
     # both the player and TV screens. See ``build_estimate_reveal``.
     estimate: dict[str, Any] | None = None
+    voided: bool = False  # #1560: struck by the host, see void_controller.py
 
 
 class QuizifyGameState:
@@ -297,6 +299,7 @@ class QuizifyGameState:
         # delegates to them under the old private names below.
         self._estimate_controller = EstimateController(self)
         self._team_settlement = TeamSettlementController(self)
+        self.question_void = QuestionVoidController(self)  # #1560
 
         # Round shuffle state (owned here, not in WS handler).
         # `shuffle_map` is the "canonical" per-round shuffle used by the
@@ -821,6 +824,7 @@ class QuizifyGameState:
             self._phase_controller.begin_round(round_duration)
 
         self._deal_round_powerup(question)
+        self.question_void.capture()  # #1560: after the deal, see its docstring
 
         if not needs_wager_window:
             # begin_wager_window already put us in WAGER_ACTIVE; flipping to

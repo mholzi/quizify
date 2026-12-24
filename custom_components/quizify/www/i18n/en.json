@@ -175,7 +175,12 @@
     "scoringPodium": "Otherwise on the podium",
     "packNewsYoursAccepted": "Your pack “{name}” was accepted. Thank you!",
     "packNewsYoursArrived": "Your pack “{name}” is in the game now.",
-    "packAuthor": "by {author}"
+    "packAuthor": "by {author}",
+    "voidQuestion": "Void question",
+    "voidConfirm": "Void question {n}?",
+    "voidWarning": "Nobody wins or loses points on this question. The leaderboard goes back to before question {n}.",
+    "voidAlsoFlag": "Also report it so the pack gets fixed",
+    "voidBtn": "Void"
   },
   "difficulties": {
     "easy": "Easy",
@@ -302,7 +307,11 @@
     "timeUp": "Time's up",
     "answerLabel": "Answer",
     "noAnswerShort": "No answer submitted",
-    "autoAdvanceAria": "Next question in {seconds} seconds"
+    "autoAdvanceAria": "Next question in {seconds} seconds",
+    "voidPrompt": "Answer wrong?",
+    "voided": "Question voided",
+    "voidedHint": "Counts for nobody. Your points are back to before question {n}.",
+    "voidedAnswer": "Answer in the pack:"
   },
   "a11y": {
     "qrCodeRegion": "QR code to join",
@@ -535,7 +544,9 @@
     "scoringBack": "{name} is back in",
     "streakStrip": "{name}: {points} in a row",
     "streakChip": "{count} in a row",
-    "nextQuestion": "Next question"
+    "nextQuestion": "Next question",
+    "voided": "Question {n} doesn’t count. Scores are back to before question {n}.",
+    "voidedStamp": "Voided"
   },
   "connection": {
     "connected": "Connected",
@@ -622,7 +633,8 @@
     "HOST_PLAYER_NOT_FOUND": "That player is no longer in the game. The list is out of date.",
     "HOST_SCORING_LOCKED": "That row's scoring can't be changed right now. The list updates in a moment.",
     "HOST_CANNOT_ADVANCE": "You can't move on from here right now. Wait until the current question is revealed.",
-    "NOT_FINALE": "The game isn't over yet, so there is no next game to set up. Finish or end this one first."
+    "NOT_FINALE": "The game isn't over yet, so there is no next game to set up. Finish or end this one first.",
+    "HOST_CANNOT_VOID": "This question can't be voided any more. Only the reveal on screen right now can be."
   },
   "notHost": {
     "title": "This device\nisn't the host.",
@@ -807,7 +819,10 @@
     "timeoutNote": "No answer costs as much as a wrong one.",
     "resultRight": "{name} answered it — +{pts} points",
     "resultWrong": "{name} got it wrong — −{pts} points",
-    "resultTimeout": "{name} ran out of time — −{pts} points"
+    "resultTimeout": "{name} ran out of time — −{pts} points",
+    "voidedHint": "The bid and the bets don’t count, all points are back.",
+    "voidConfirm": "Void the chair’s question?",
+    "voidWarning": "The bid and the bets don’t count. Everyone gets their points back."
   },
   "hostCard": {
     "lightningRunning": "Lightning round running",

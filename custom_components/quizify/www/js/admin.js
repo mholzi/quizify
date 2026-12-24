@@ -1253,6 +1253,41 @@
         closeConfirmModal('end-game-modal');
     });
 
+    // #1560: "Void question" on the reveal. Opening the sheet holds the
+    // reveal's countdown; closing it without voiding starts it over.
+    function _openVoidModal() {
+        var btn = document.getElementById('admin-void-btn');
+        if (!btn) return;
+        var hotSeat = btn.getAttribute('data-kind') === 'hotSeat';
+        var params = { n: btn.getAttribute('data-round') || '' };
+        var title = document.getElementById('void-question-modal-title');
+        var text = document.getElementById('void-question-modal-text');
+        if (title) title.textContent = _t(hotSeat ? 'hotSeat.voidConfirm' : 'admin.voidConfirm', params);
+        if (text) text.textContent = _t(hotSeat ? 'hotSeat.voidWarning' : 'admin.voidWarning', params);
+        var box = document.getElementById('void-question-flag');
+        if (box) box.checked = true;
+        send('void_question', { stage: 'hold' });
+        openConfirmModal('void-question-modal', 'void-question-cancel-btn', btn);
+    }
+
+    function _closeVoidModal(confirmed) {
+        var modal = document.getElementById('void-question-modal');
+        if (!modal || modal.classList.contains('hidden')) return;
+        if (confirmed) {
+            var box = document.getElementById('void-question-flag');
+            send('void_question', { stage: 'confirm', report: !!(box && box.checked) });
+        } else {
+            send('void_question', { stage: 'release' });
+        }
+        closeConfirmModal('void-question-modal');
+    }
+
+    on('admin-void-btn', 'click', _openVoidModal);
+    on('void-question-confirm-btn', 'click', function () { _closeVoidModal(true); });
+    on('void-question-cancel-btn', 'click', function () { _closeVoidModal(false); });
+    var voidBackdrop = document.querySelector('#void-question-modal .modal-backdrop');
+    if (voidBackdrop) on(voidBackdrop, 'click', function () { _closeVoidModal(false); });
+
     // #1326: the finale's main action. Not a reset: back_to_lobby keeps every
     // guest's seat and session and lands the room in the lobby, so there is
     // nothing to confirm. The full reset (#1183, with its sheet) stays in the
@@ -1333,6 +1368,7 @@
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
             closeAdminJoinModal();
+            _closeVoidModal(false);
             // Restore focus to the trigger for whichever confirm dialog is open.
             var confirmIds = ['end-game-modal', 'reset-game-modal', 'kick-player-modal'];
             for (var i = 0; i < confirmIds.length; i++) {

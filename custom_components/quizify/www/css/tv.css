@@ -2910,6 +2910,40 @@ a[href]:not(.btn):active {
     flex: 1;
 }
 
+.modal-check {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+    font-size: var(--fs-2);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+}
+.modal-check input {
+    margin-top: var(--space-xs);
+    accent-color: var(--sage-ink);
+}
+
+.admin-void-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+    font-size: var(--fs-2);
+    color: var(--color-text-muted);
+}
+.admin-void-link {
+    background: none;
+    border: 0;
+    padding: var(--space-xs);
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    color: var(--coral-ink);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
 .modal-content .input,
 .modal-content .name-input,
 .modal-content input[type="text"] {
@@ -3760,6 +3794,43 @@ body.dashboard-body {
     justify-content: center;
     min-width: 0;
 }
+
+.dashboard-question-body.is-voided { position: relative; }
+.dashboard-question-body.is-voided .dashboard-question {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+.dashboard-question-body.is-voided .dashboard-answers,
+.dashboard-question-body.is-voided .dashboard-estimate {
+    opacity: 0.45;
+}
+.dashboard-voided-stamp {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-8deg);
+    padding: var(--space-sm) var(--space-lg);
+    border: 4px solid var(--coral-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-primary);
+    color: var(--coral-ink);
+    font-family: var(--font-display);
+    font-size: var(--tv-fs-8);
+    font-weight: var(--font-weight-extrabold);
+    pointer-events: none;
+}
+.dashboard-voided-stamp[hidden] { display: none; }
+.dashboard-voided-band {
+    margin-top: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card-alt);
+    color: var(--color-text-primary);
+    font-size: var(--tv-fs-4);
+    font-weight: var(--font-weight-semibold);
+    text-align: center;
+}
+.dashboard-voided-band[hidden] { display: none; }
 
 .dashboard-estimate.hidden { display: none; }
 .dashboard-estimate-hint {

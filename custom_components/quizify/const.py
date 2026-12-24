@@ -105,6 +105,9 @@ ERR_HOST_CANNOT_ADVANCE = "HOST_CANNOT_ADVANCE"
 #: ``back_to_lobby`` (#1326) arrived while no game was over. Host-facing: only
 #: the finale offers "Next game", so this is a stale tap or a second window.
 ERR_NOT_FINALE = "NOT_FINALE"
+#: ``void_question`` (#1560) arrived while no reveal could be struck: the next
+#: question already started, it was struck already, or it is a Lightning one.
+ERR_HOST_CANNOT_VOID = "HOST_CANNOT_VOID"
 
 #: English fallback text for every error code above (#812).
 #:
@@ -182,6 +185,10 @@ ERROR_FALLBACK_TEXT: dict[str, str] = {
     ERR_NOT_FINALE: (
         "The game isn't over yet, so there is no next game to set up. "
         "Finish or end this one first."
+    ),
+    ERR_HOST_CANNOT_VOID: (
+        "This question can't be voided any more. "
+        "Only the reveal on screen right now can be."
     ),
 }
 
