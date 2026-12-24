@@ -723,8 +723,8 @@
     // "Starting..." (#1445), so a refused start can put it back.
     var _startBtnHtml = null;
 
-    // #1445: the server refused the host's command (ADMIN_REQUIRED); nothing is
-    // starting, so give the button back instead of leaving it on "Starting...".
+    // Gives the button back after "Starting...": on a refused start
+    // (ADMIN_REQUIRED, #1445) and once the game has left the lobby (#1576).
     function rearmStartButton() {
         var startBtn = document.getElementById('start-game-btn');
         if (!startBtn || _startBtnHtml === null) return;
