@@ -643,8 +643,8 @@
 
             case 'hot_seat_result':
                 if (hotSeat) hotSeat.handleResult(msg);
-                // #1558: the chair is settled, no clock left to pause.
-                setHostPause(false);
+                // #1577: the bar still carried the chair question's Reveal.
+                setSettledHotSeatHostBar();
                 // #803: the settlement leaves the room on HOT_SEAT_REVEAL,
                 // which only a host tap leaves. If the host was the seat
                 // holder and their phone died, the clock settles the stake
@@ -1487,6 +1487,21 @@
         var resumeBtn = document.getElementById('resume-game-btn');
         if (pauseBtn) pauseBtn.classList.toggle('hidden', !(on && state.isAdmin));
         if (resumeBtn) resumeBtn.classList.add('hidden');
+    }
+
+    /**
+     * The host bar on the settled Hot Seat: End and Next question, the button
+     * the hint names and the one a reload here shows (#1577).
+     */
+    function setSettledHotSeatHostBar() {
+        var bar = document.getElementById('admin-control-bar');
+        if (bar) bar.classList.toggle('hidden', !state.isAdmin);
+        var next = document.getElementById('next-round-admin-btn');
+        if (next) next.classList.toggle('hidden', !state.isAdmin);
+        var skip = document.getElementById('skip-question-btn');
+        if (skip) skip.classList.add('hidden');
+        // #1558: no clock left to pause.
+        setHostPause(false);
     }
 
     /**

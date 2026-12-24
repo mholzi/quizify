@@ -5576,7 +5576,7 @@
 
             case 'hot_seat_result':
                 if (hotSeat) hotSeat.handleResult(msg);
-                setHostPause(false);
+                setSettledHotSeatHostBar();
                 break;
 
             case 'lightning_splash':
@@ -6082,6 +6082,16 @@
         var resumeBtn = document.getElementById('resume-game-btn');
         if (pauseBtn) pauseBtn.classList.toggle('hidden', !(on && state.isAdmin));
         if (resumeBtn) resumeBtn.classList.add('hidden');
+    }
+
+    function setSettledHotSeatHostBar() {
+        var bar = document.getElementById('admin-control-bar');
+        if (bar) bar.classList.toggle('hidden', !state.isAdmin);
+        var next = document.getElementById('next-round-admin-btn');
+        if (next) next.classList.toggle('hidden', !state.isAdmin);
+        var skip = document.getElementById('skip-question-btn');
+        if (skip) skip.classList.add('hidden');
+        setHostPause(false);
     }
 
     function setLightningHostBar(live) {
