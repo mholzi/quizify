@@ -68,13 +68,21 @@ class LightningDriver:
         self._watchdog_fired = False
 
     async def run(
-        self, game_state: QuizifyGameState, *, auto_dismiss_splash: bool = False
+        self,
+        game_state: QuizifyGameState,
+        *,
+        auto_dismiss_splash: bool = False,
+        resumed: bool = False,
     ) -> None:
         """Run the whole mode to its recap.
 
         With ``auto_dismiss_splash`` (the #285 auto flow) the loop first holds
         the intro splash for ``splash_hold`` seconds and dismisses it itself —
         there is no host "Start" tap any more.
+
+        With ``resumed`` (#1558) the host paused mid-question and resumed: the
+        loop picks the current question up where its clock stopped. The resume
+        snapshot already put it back on every screen, so it is not sent again.
         """
         self._touch()
         main = asyncio.current_task()
@@ -88,7 +96,9 @@ class LightningDriver:
             else None
         )
         try:
-            await self._run(game_state, auto_dismiss_splash=auto_dismiss_splash)
+            await self._run(
+                game_state, auto_dismiss_splash=auto_dismiss_splash, resumed=resumed
+            )
         except asyncio.CancelledError:
             lr = game_state.lightning
             if game_state.phase == GamePhase.LIGHTNING and not self._watchdog_fired:
@@ -153,8 +163,47 @@ class LightningDriver:
             _LOGGER.exception("Lightning watchdog crashed")
 
     async def _run(
+        self,
+        game_state: QuizifyGameState,
+        *,
+        auto_dismiss_splash: bool,
+        resumed: bool = False,
+    ) -> None:
+        if not resumed:
+            await self._open(game_state, auto_dismiss_splash=auto_dismiss_splash)
+
+        # #1558: after a pause the question on screen is still the current one.
+        send = not resumed
+        while game_state.phase == GamePhase.LIGHTNING:
+            lr = game_state.lightning
+            if lr is None:
+                return
+            if send:
+                await self._out.send_lightning_question(game_state, lr)
+                self._touch()
+                # Re-arm the question clock now (after the broadcast) so the
+                # countdown the players see matches the server window.
+                lr.restart_clock()
+            send = True
+            if not await self._wait_out_question(game_state, lr):
+                return
+            # #746, the re-check the hot-seat loop got in #671 and this one did
+            # not: the wait only tests the phase AFTER a sleep, so the
+            # all-answered ``break`` leaves it untested. An end_game landing in
+            # that gap was still followed by ``lr.advance()`` — a lightning
+            # question scored, and a recap frame broadcast, after the finale.
+            if game_state.phase != GamePhase.LIGHTNING:
+                return
+            # No reveal — score silently and arm the next question.
+            if not lr.advance():
+                game_state.finish_lightning_round()
+                await self._out.send_lightning_recap(game_state)
+                return
+
+    async def _open(
         self, game_state: QuizifyGameState, *, auto_dismiss_splash: bool
     ) -> None:
+        """The intro splash and its beat, before the first question."""
         # #708: the mode's one beat, on the splash rather than on the first
         # question — the splash IS the announcement, and the narrator should be
         # talking over it and not over the clock. Reported whichever way the
@@ -170,30 +219,6 @@ class LightningDriver:
         # Brief grace so clients swap from the intro splash (#201) to the
         # question view before the first clock starts ticking.
         await asyncio.sleep(self._splash_grace)
-
-        while game_state.phase == GamePhase.LIGHTNING:
-            lr = game_state.lightning
-            if lr is None:
-                return
-            await self._out.send_lightning_question(game_state, lr)
-            self._touch()
-            # Re-arm the question clock now (after the broadcast) so the
-            # countdown the players see matches the server window.
-            lr.restart_clock()
-            if not await self._wait_out_question(game_state, lr):
-                return
-            # #746, the re-check the hot-seat loop got in #671 and this one did
-            # not: the wait only tests the phase AFTER a sleep, so the
-            # all-answered ``break`` leaves it untested. An end_game landing in
-            # that gap was still followed by ``lr.advance()`` — a lightning
-            # question scored, and a recap frame broadcast, after the finale.
-            if game_state.phase != GamePhase.LIGHTNING:
-                return
-            # No reveal — score silently and arm the next question.
-            if not lr.advance():
-                game_state.finish_lightning_round()
-                await self._out.send_lightning_recap(game_state)
-                return
 
     async def _wait_out_question(
         self, game_state: QuizifyGameState, lr: LightningRound

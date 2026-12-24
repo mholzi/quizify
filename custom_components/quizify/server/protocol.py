@@ -274,6 +274,7 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
             "streak_milestones",
             "auto_advance",
             "voided",
+            "auto_advance_held",
         ),
         note=(
             "Three index spaces meet here — see the docstring on "
@@ -285,7 +286,9 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
             "``streak_milestones`` (#1185) lists ``{name, streak}`` for every "
             "streak level this round reached — absent when none did. "
             "``auto_advance`` (#1249) is ``{seconds, remaining, final}`` while "
-            "the host's auto-advance pause runs — absent when it is Off."
+            "the host's auto-advance pause runs — absent when it is Off. "
+            "``auto_advance_held`` (#1558) is ``true`` instead when the host "
+            "held this reveal."
         ),
     ),
     "finale": _spec(
@@ -454,9 +457,11 @@ SERVER_FRAMES: dict[str, FrameSpec] = {
     # --- striking a question (#1560) --------------------------------------
     "auto_advance": _spec(
         "auto_advance",
+        "held",
         note=(
             "The reveal's countdown (#1249) stopped (``null``) while the host's "
-            "strike sheet is open, or started over after it closed."
+            "strike sheet is open, or started over after it closed. ``held`` "
+            "(#1558): the host's Hold stopped it for this reveal."
         ),
     ),
     # --- errors -----------------------------------------------------------
@@ -521,6 +526,8 @@ CLIENT_MESSAGE_TYPES: frozenset[str] = OUT_OF_BAND_CLIENT_TYPES | frozenset({
     # #1560: the host strikes a wrong question from the reveal (stages hold /
     # release / confirm), optionally reporting it to the flag log.
     "void_question",
+    # #1558: the host's "Hold" stops the reveal's auto-advance for this reveal.
+    "hold_auto_advance",
     # Host configuration (#494, #281), gated on WS-level admin (#724) because
     # both reach Home Assistant service calls with host-supplied entity ids.
     "configure_tts",

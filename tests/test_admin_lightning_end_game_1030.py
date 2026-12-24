@@ -10,8 +10,8 @@ The fix moves the one End Game button into a ``[data-end-game-slot]`` bar of
 whichever view is shown. These tests run the real ``showView`` and lightning
 handlers from ``admin.js`` under node (``tests/fixtures/dom_stub.js``).
 
-Pause is deliberately not offered there: ``PhaseController.pause`` only pauses
-QUESTION_ACTIVE, so a Pause button in the lightning view would be dead.
+Pause was not offered there until #1558, because ``PhaseController.pause``
+only paused QUESTION_ACTIVE. Now a Lightning question has its own Pause.
 """
 
 from __future__ import annotations
@@ -65,13 +65,16 @@ def test_there_is_still_exactly_one_end_game_button() -> None:
     ), "End Game must start in the game view's slot"
 
 
-def test_no_pause_in_the_lightning_views_because_the_server_cannot() -> None:
+def test_the_lightning_question_pauses_and_the_recap_does_not() -> None:
+    """#1558: a Lightning question is one of the PAUSABLE_PHASES, so its view
+    has its own Pause; the recap has no clock and none. The live-control row
+    (``admin-pause-btn``) stays in the game view only."""
     controller = _PHASE_CONTROLLER.read_text("utf-8")
-    pause = controller[controller.index("def pause(") :]
-    pause = pause[: pause.index("def resume(")]
-    assert "self.phase != GamePhase.QUESTION_ACTIVE" in pause
+    assert "GamePhase.LIGHTNING," in controller[controller.index("PAUSABLE_PHASES") :]
+    assert "admin-lightning-pause-btn" in _view_markup("admin-lightning-view")
     for view_id in ("admin-lightning-view", "admin-lightning-recap-view"):
         assert "admin-pause-btn" not in _view_markup(view_id), view_id
+    assert "-pause-btn" not in _view_markup("admin-lightning-recap-view")
 
 
 _SCRIPT = r"""

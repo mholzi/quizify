@@ -899,7 +899,13 @@
         // A reconnect snapshot can arrive right behind the live message.
         // Re-rendering then would snap the slider back to 25% under the
         // player's thumb, or re-open a bet they had already locked in.
-        if (_wagerState.active && _wagerState.round === round) return;
+        if (_wagerState.active && _wagerState.round === round) {
+            // #1558: a resume after a pause. The bet stays as it was; only
+            // the window's clock picks up the seconds that were left.
+            var left = data.window_duration || 0;
+            if (left > 0) startCountdown(Date.now() + left * 1000);
+            return;
+        }
         _wagerState = { active: true, submitted: false, pct: 0, round: round };
 
         // Clear the question furniture: no text, no image, no answers. The

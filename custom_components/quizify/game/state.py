@@ -29,6 +29,7 @@ from .hot_seat_controller import HotSeatController
 from .lightning_controller import LightningController
 from .out_of_scoring import OutOfScoringController
 from .participant import Participant
+from .pause_controller import PauseController
 from .phase_controller import GamePhase, PhaseController, TickResolution
 from .phase_transition import announce_phase
 from .player import PlayerSession
@@ -243,6 +244,7 @@ class QuizifyGameState:
         # Auto-advance after the reveal (#1249): the setting and the running
         # pause live in AutoAdvanceController (#1344).
         self._auto_advance = AutoAdvanceController(self)
+        self.pause_rules = PauseController(self)  # #1558
 
         # Broadcast callback — set by websocket layer
         self._broadcast_callback: (
@@ -557,7 +559,7 @@ class QuizifyGameState:
         result = self._player_registry.add_player(
             name=name,
             connection_id=connection_id,
-            phase_value=self.phase.value,
+            phase_value=self.pause_rules.join_phase().value,  # #1558
             average_score_fn=self._late_joiner_seed_score,
             reclaim_by_name=reclaim_by_name,
         )
@@ -1184,32 +1186,20 @@ class QuizifyGameState:
     # Pause / resume
     # ------------------------------------------------------------------
     #
-    # PAUSED freezes the per-player timers and remembers the phase to
-    # resume back into. Only QUESTION_ACTIVE is meaningfully pausable —
-    # pausing in LOBBY / ANSWER_REVEAL / FINALE is a no-op so the admin
-    # button can be wired unconditionally without phase checks in JS.
+    # Since #1558 wherever a clock runs for the players; see PauseController.
 
     def pause(self, reason: str = "admin_paused") -> bool:
-        """Pause the game. Returns True if pause happened, False if no-op."""
-        if not self._phase_controller.pause(reason):
-            return False
-        announce_phase(self)
-        return True
+        """Delegate: see :meth:`PauseController.pause`."""
+        return self.pause_rules.pause(reason)
 
     def resume(self) -> bool:
-        """Resume a paused game. Returns True if resume happened."""
-        paused_at = self._phase_controller.paused_at
-        if not self._phase_controller.resume():
-            return False
-        if paused_at is not None:
-            # The round clock just moved forward by the pause length; the
-            # teams' standing answer stamps must follow so the speed bonus
-            # reads real elapsed time (#1336).
-            delta = time.monotonic() - paused_at
-            for team in self._team_registry.all_teams():
-                team.shift_response_times(delta)
-        announce_phase(self)
-        return True
+        """Delegate: see :meth:`PauseController.resume`."""
+        return self.pause_rules.resume()
+
+    @property
+    def paused_from(self) -> GamePhase | None:
+        """Delegate: see :meth:`PauseController.paused_from` (#1558)."""
+        return self.pause_rules.paused_from()
 
     def get_pause_reason(self) -> str | None:
         """Return the current pause reason (or None if not paused)."""
@@ -1571,6 +1561,14 @@ class QuizifyGameState:
     def auto_advance_due(self, round_num: int) -> bool:
         """Delegate: see :meth:`AutoAdvanceController.due`."""
         return self._auto_advance.due(round_num)
+
+    def hold_auto_advance(self) -> bool:
+        """Delegate: see :meth:`AutoAdvanceController.hold` (#1558)."""
+        return self._auto_advance.hold()
+
+    def auto_advance_held(self) -> bool:
+        """Delegate: see :meth:`AutoAdvanceController.held` (#1558)."""
+        return self._auto_advance.held()
 
     @property
     def wager_enabled(self) -> bool:

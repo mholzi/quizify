@@ -177,6 +177,13 @@
     font-weight: 600;
 }
 
+/* #1558: "Lightning round · clock stopped at 0:09" after the title. */
+.admin-paused-where {
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+.admin-paused-where:empty { display: none; }
+
 .admin-paused-indicator .qz-icon {
     width: 26px;
     height: 26px;

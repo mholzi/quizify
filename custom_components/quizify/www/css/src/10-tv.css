@@ -137,6 +137,14 @@ body.dashboard-body {
     color: var(--color-text-primary);
 }
 .dashboard-auto-advance-label[hidden] { display: none; }
+/* #1558: the host held the reveal — "On hold" where the countdown was. */
+.dashboard-auto-advance-label.is-held {
+    color: var(--sun-ink);
+    background: var(--color-bg-card-alt);
+    border: 1px solid var(--color-warning);
+    border-radius: var(--radius-full);
+    padding: 0.1em 0.7em;
+}
 .dashboard-auto-advance-ring {
     width: clamp(64px, 6.25vw, 120px);
     height: clamp(64px, 6.25vw, 120px);
@@ -1466,6 +1474,16 @@ body.dashboard-body {
     max-width: 640px;
 }
 .dashboard-paused-escape[hidden] { display: none; }
+
+/* #1558: where the game stands and where the clock stopped. */
+.dashboard-paused-where {
+    font-family: 'DM Sans', sans-serif;
+    font-size: var(--tv-fs-7);
+    font-weight: 600;
+    color: var(--color-text-primary);
+    font-variant-numeric: tabular-nums;
+}
+.dashboard-paused-where[hidden] { display: none; }
 
 /* ===================
    LIGHTNING (#296) — mirrors the question/recap vocabulary at

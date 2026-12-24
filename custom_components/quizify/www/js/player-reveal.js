@@ -979,18 +979,38 @@
         return [_aaHeader, _aaButton].filter(Boolean);
     }
 
-    /** Draw ``status`` ({seconds, remaining}) or take the rings down. */
-    function syncAutoAdvance(status) {
+    /**
+     * Draw ``status`` ({seconds, remaining}) or take the rings down.
+     *
+     * #1558: ``held`` — the host stopped the countdown for this reveal. The
+     * header says "On hold" where the ring was, and the host reads how to go
+     * on. While the countdown runs the host's bar offers "Hold"; End shrinks
+     * to its icon so three buttons fit.
+     */
+    function syncAutoAdvance(status, held) {
         _aaRings().forEach(function (ring) {
             if (status) ring.start(status); else ring.stop();
         });
+        var isHeld = !!held && !status;
+        var isHost = !!state.isAdmin;
+        var heldTag = document.getElementById('header-auto-advance-held');
+        if (heldTag) heldTag.hidden = !isHeld;
+        var heldHint = document.getElementById('reveal-held-hint');
+        if (heldHint) heldHint.hidden = !(isHeld && isHost);
+        var holdBtn = document.getElementById('hold-auto-advance-btn');
+        var canHold = !!status && isHost;
+        if (holdBtn) holdBtn.hidden = !canHold;
+        var bar = document.getElementById('reveal-admin-controls');
+        if (bar) bar.classList.toggle('has-hold', canHold);
     }
 
     /** Take the rings down once the reveal is no longer on screen. */
     function stopAutoAdvanceUnlessRevealing() {
         var view = document.getElementById('reveal-view');
         if (view && !view.classList.contains('hidden')) return;
-        if ((_aaHeader && _aaHeader.running()) || (_aaButton && _aaButton.running())) {
+        var heldTag = document.getElementById('header-auto-advance-held');
+        if ((_aaHeader && _aaHeader.running()) || (_aaButton && _aaButton.running()) ||
+            (heldTag && !heldTag.hidden)) {
             syncAutoAdvance(null);
         }
     }

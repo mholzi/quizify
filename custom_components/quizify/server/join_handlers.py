@@ -184,7 +184,11 @@ async def handle_join(
 
         # If a lightning round is mid-flight, register the late joiner so
         # they can score from the next question on (issue #42).
-        if game_state.phase == GamePhase.LIGHTNING and game_state.lightning:
+        # #1558: also while the host has the Lightning Round paused.
+        if game_state.lightning and GamePhase.LIGHTNING in (
+            game_state.phase,
+            game_state.paused_from,
+        ):
             game_state.lightning.add_player(name)
 
         # Cancel any deferred admin-disconnect pause: the admin's

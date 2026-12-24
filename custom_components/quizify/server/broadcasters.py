@@ -521,6 +521,9 @@ class RoundBroadcaster(_Broadcaster):
         auto_advance = game_state.auto_advance_status()
         if auto_advance is not None:
             summary_msg = {**summary_msg, "auto_advance": auto_advance}
+        elif game_state.auto_advance_held():
+            # #1558: voiding a held reveal sends it again; it stays held.
+            summary_msg = {**summary_msg, "auto_advance_held": True}
         await self._conn.broadcast(summary_msg)
 
     async def send_teams_update(self, game_state: QuizifyGameState) -> None:

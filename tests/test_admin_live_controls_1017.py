@@ -232,14 +232,14 @@ def test_a_live_question_offers_skip_pause_and_end() -> None:
 
 
 @_NEEDS_NODE
-def test_the_bet_window_offers_skip_and_end_but_not_pause() -> None:
-    """admin_skip closes the betting window (#656); pause is a no-op there
-    (PhaseController.pause only pauses QUESTION_ACTIVE), so it is not offered."""
+def test_the_bet_window_offers_skip_pause_and_end() -> None:
+    """admin_skip closes the betting window (#656); since #1558 pause stops the
+    window's clock (PAUSABLE_PHASES), so it is offered too."""
     w = _run()["phases"]["WAGER_ACTIVE"]
 
     assert w["skipBtn"] is True
     assert w["endGameBtn"] is True
-    assert w["pauseBtn"] is False
+    assert w["pauseBtn"] is True
     assert w["resumeBtn"] is False
     assert w["nextQuestionBtn"] is False
 
@@ -309,13 +309,24 @@ def test_the_reveal_and_the_detour_offer_none_of_the_three() -> None:
     worse than none (#801)."""
     phases = _run()["phases"]
 
-    for phase in ("ANSWER_REVEAL", "HOT_SEAT_AUCTION"):
-        snap = phases[phase]
-        assert snap["liveControls"] is False, phase
-        assert snap["skipBtn"] is False, phase
-        assert snap["pauseBtn"] is False, phase
-        assert snap["resumeBtn"] is False, phase
-        assert snap["endGameBtn"] is True, phase
+    snap = phases["ANSWER_REVEAL"]
+    assert snap["liveControls"] is False
+    assert snap["skipBtn"] is False
+    assert snap["pauseBtn"] is False
+    assert snap["resumeBtn"] is False
+    assert snap["endGameBtn"] is True
+
+
+@_NEEDS_NODE
+def test_the_hot_seat_auction_offers_pause_and_end() -> None:
+    """#1558: the auction runs a clock the players bid against, so it pauses;
+    skip still does nothing there."""
+    snap = _run()["phases"]["HOT_SEAT_AUCTION"]
+    assert snap["liveControls"] is True
+    assert snap["pauseBtn"] is True
+    assert snap["skipBtn"] is False
+    assert snap["resumeBtn"] is False
+    assert snap["endGameBtn"] is True
 
 
 @_NEEDS_NODE

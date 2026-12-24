@@ -68,6 +68,9 @@
                  the server says the next question starts by itself; the
                  result page below stays exactly as it is. -->
             <span id="header-auto-advance" class="player-header-ring" role="timer" hidden></span>
+            <!-- #1558: the host held this reveal; the ring's place says so. -->
+            <span id="header-auto-advance-held" class="player-header-held" role="status" hidden
+                  data-i18n="reveal.held">On hold</span>
         </span>
         <!-- Connection status dot — JS updates via conn-status div -->
         <div id="connection-indicator" class="connection-indicator" aria-hidden="true"></div>
@@ -663,10 +666,21 @@
                     <div id="reveal-standings" class="pl-result-standings"></div>
                 </section>
 
+                <!-- #1558: host only, once the host held the countdown. -->
+                <p id="reveal-held-hint" class="pl-result-held-hint" role="status" hidden
+                   data-i18n="reveal.heldHint">On hold — tap to continue.</p>
+
                 <div id="reveal-admin-controls" class="pl-result-admin-bar hidden" role="group" data-i18n-aria-label="a11y.hostActions" aria-label="Host actions">
-                    <button id="end-game-from-reveal-btn" class="pl-result-bar-btn pl-result-bar-btn--ghost btn-ghost" type="button">
+                    <button id="end-game-from-reveal-btn" class="pl-result-bar-btn pl-result-bar-btn--ghost btn-ghost" type="button" data-i18n-aria-label="admin.endGame" aria-label="End game">
                         <span aria-hidden="true">⏹</span>
-                        <span data-i18n="admin.endGame">End game</span>
+                        <span class="pl-result-bar-label" data-i18n="admin.endGame">End game</span>
+                    </button>
+                    <!-- #1558: only while the reveal counts down. Stops the
+                         auto-advance for this reveal; answer and leaderboard
+                         stay on screen. -->
+                    <button id="hold-auto-advance-btn" class="pl-result-bar-btn pl-result-bar-btn--ghost btn-ghost" type="button" hidden>
+                        <span aria-hidden="true">⏸</span>
+                        <span data-i18n="admin.hold">Hold</span>
                     </button>
                     <button id="next-round-btn" class="pl-result-bar-btn pl-result-bar-btn--primary btn-primary" type="button">
                         <span data-i18n="admin.nextQuestion">Next question</span>
@@ -706,6 +720,8 @@
                 <div class="paused-icon qz-icon qz-icon--mix" data-ui-icon="pause">⏸️</div>
                 <h1 id="pause-title" data-i18n="admin.pausedTitle">Game paused</h1>
                 <p id="pause-message" data-i18n="admin.pausedHint">The host paused the game — back in a moment</p>
+                <!-- #1558: where the game stands and where the clock stopped. -->
+                <p id="pause-where" class="paused-where" hidden></p>
                 <div class="paused-spinner">
                     <div class="spinner"></div>
                 </div>

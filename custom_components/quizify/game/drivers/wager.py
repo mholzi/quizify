@@ -38,17 +38,22 @@ class WagerWindowDriver:
         *,
         duration: float,
         milestones: MilestoneSink | None = None,
+        resumed: bool = False,
     ) -> None:
         self._out = broadcaster
         self._duration = duration
         self._milestones = milestones
+        # #1558: armed again after a pause, with what was left. The window
+        # opened once already, so the "bets are open" beat is not repeated.
+        self._resumed = resumed
 
     async def run(self, game_state: QuizifyGameState) -> None:
         # #708: reported before the wait, not after it — the beat is "bets are
         # open", and the room should change as the window appears rather than
         # as it closes. The deadline travels with it so a blueprint can time a
         # build against the same clock the players see.
-        self._milestone("wager_open", game_state, self._duration)
+        if not self._resumed:
+            self._milestone("wager_open", game_state, self._duration)
         try:
             await asyncio.sleep(self._duration)
         except asyncio.CancelledError:

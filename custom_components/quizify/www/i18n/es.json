@@ -180,7 +180,8 @@
     "voidConfirm": "¿Anular la pregunta {n}?",
     "voidWarning": "Nadie gana ni pierde puntos con esta pregunta. La clasificación vuelve a como estaba antes de la pregunta {n}.",
     "voidAlsoFlag": "Reportarla también para que se corrija en el paquete",
-    "voidBtn": "Anular"
+    "voidBtn": "Anular",
+    "hold": "Mantener"
   },
   "difficulties": {
     "easy": "Fácil",
@@ -226,7 +227,11 @@
     "leaveConfirm": "¿Salir de la partida?",
     "leaveWarning": "Tus puntos se quedan. Vuelve a escanear el código y estarás de vuelta.",
     "leave": "Salir",
-    "keepPlaying": "Seguir jugando"
+    "keepPlaying": "Seguir jugando",
+    "pausedWhere": "{phase} · el reloj se paró en {time}",
+    "pausedAtWager": "Apuestas",
+    "pausedAtAuction": "Subasta",
+    "pausedAtHotSeat": "Silla caliente"
   },
   "powerups": {
     "joker": "Comodín",
@@ -311,7 +316,9 @@
     "voidPrompt": "¿La respuesta está mal?",
     "voided": "Pregunta anulada",
     "voidedHint": "No cuenta para nadie. Tus puntos vuelven a como estaban antes de la pregunta {n}.",
-    "voidedAnswer": "Respuesta según el paquete:"
+    "voidedAnswer": "Respuesta según el paquete:",
+    "held": "En espera",
+    "heldHint": "En espera: sigue cuando toques."
   },
   "a11y": {
     "qrCodeRegion": "Código QR para unirse",
@@ -758,7 +765,7 @@
     "totals": "Totales",
     "questionRecap": "Pregunta por pregunta",
     "start": "Ronda relámpago",
-    "startHint": "5 preguntas rápidas, 15 segundos cada una, sin pausas",
+    "startHint": "5 preguntas rápidas, 15 segundos cada una, una tras otra",
     "splashKicker": "Ronda relámpago",
     "splashTitle": "¡Prepárate!",
     "splashQuestions": "Preguntas",

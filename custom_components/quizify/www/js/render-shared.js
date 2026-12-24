@@ -488,6 +488,36 @@
      * three surfaces printed the same sentence from the same key with the same
      * fallback, character for character; only the element it lands in differs.
      */
+    /**
+     * The pause screen's line under the title (#1558): where the game stands
+     * and where the clock stopped, "Lightning round · clock stopped at 0:09".
+     *
+     * ``where`` is the snapshot's ``pause_where``. '' when there is nothing to
+     * say (an older server, or no pause), so the caller can hide the line.
+     */
+    function pauseWhereText(where) {
+        if (!where || !where.phase) return '';
+        var phase;
+        switch (where.phase) {
+            case 'QUESTION_ACTIVE':
+                phase = _t('admin.questionCounter',
+                    'Question ' + where.round + ' of ' + where.total_rounds,
+                    { current: where.round, total: where.total_rounds });
+                break;
+            case 'WAGER_ACTIVE': phase = _t('game.pausedAtWager', 'Wagers'); break;
+            case 'HOT_SEAT_AUCTION': phase = _t('game.pausedAtAuction', 'Auction'); break;
+            case 'HOT_SEAT': phase = _t('game.pausedAtHotSeat', 'Hot seat'); break;
+            case 'LIGHTNING': phase = _t('lightning.title', 'Lightning round'); break;
+            default: return '';
+        }
+        if (typeof where.clock !== 'number') return phase;
+        var secs = Math.max(0, Math.round(where.clock));
+        var rest = secs % 60;
+        var time = Math.floor(secs / 60) + ':' + (rest < 10 ? '0' : '') + rest;
+        return _t('game.pausedWhere', phase + ' · clock stopped at ' + time,
+            { phase: phase, time: time });
+    }
+
     function hotSeatBidCountText(msg) {
         msg = msg || {};
         var count = msg.count || 0;
@@ -1047,6 +1077,7 @@
         rosterList: rosterList,
         teamGroupedRosterHtml: teamGroupedRosterHtml,
         hotSeatBidCountText: hotSeatBidCountText,
+        pauseWhereText: pauseWhereText,
         hotSeatAward: hotSeatAward,
         hotSeatSettlement: hotSeatSettlement,
         finaleStandings: finaleStandings,

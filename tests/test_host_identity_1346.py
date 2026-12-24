@@ -50,6 +50,8 @@ _OLD_ADMIN_REQUIRED = frozenset({
     "set_language", "set_difficulty", "set_lobby_settings",
     # #1560 came after #1346; it takes the same host bar as every game step.
     "void_question",
+    # #1558: the reveal's Hold, the same host bar again.
+    "hold_auto_advance",
 })
 
 

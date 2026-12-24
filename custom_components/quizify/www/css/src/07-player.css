@@ -4326,3 +4326,43 @@ html.conn-back .view {
     border-style: dashed;
     color: var(--color-text-secondary);
 }
+
+/* #1558: the host held the reveal. "On hold" where the header ring was, a
+   sun-tinted pill like the design, and the host's hint above the bar. */
+.player-header-held {
+    font-size: var(--fs-1);
+    font-weight: var(--font-weight-bold);
+    color: var(--sun-ink);
+    background: var(--color-bg-card-alt);
+    border: 1px solid var(--color-warning);
+    border-radius: var(--radius-full);
+    padding: 0 var(--space-sm);
+    white-space: nowrap;
+}
+.player-header-held[hidden] { display: none; }
+.pl-result-held-hint {
+    margin: var(--space-sm) 0 0;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card-alt);
+    border: 1px solid var(--color-warning);
+    color: var(--sun-ink);
+    font-size: var(--fs-2);
+    text-align: center;
+}
+.pl-result-held-hint[hidden] { display: none; }
+/* "Hold" sits between End and Next while the countdown runs; End shrinks to
+   its icon so the three fit one row. */
+.pl-result-bar-btn[hidden] { display: none; }
+.pl-result-admin-bar.has-hold { grid-template-columns: auto auto 1fr; }
+.pl-result-admin-bar.has-hold .pl-result-bar-label { display: none; }
+
+/* #1558: the pause screen's "where" line. */
+.paused-where {
+    margin: var(--space-xs) 0 0;
+    font-size: var(--fs-2);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-text-secondary);
+    font-variant-numeric: tabular-nums;
+}
+.paused-where[hidden] { display: none; }

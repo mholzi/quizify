@@ -100,6 +100,7 @@
         pausedOverlay: document.getElementById('paused-overlay'),
         pausedTitle: document.getElementById('paused-title'),
         pausedHint: document.getElementById('paused-hint'),
+        pausedWhere: document.getElementById('paused-where'),
         pausedEscape: document.getElementById('paused-escape'),
         lightningSplash: document.getElementById('lightning-splash'),
         lightningSplashRules: document.getElementById('lightning-splash-rules'),
@@ -376,7 +377,7 @@
     // resume when the host returns" — while the phones had already
     // switched to the disconnect wording and were counting down to a reset
     // button nobody in the room had been told about.
-    function setPaused(on, reason) {
+    function setPaused(on, reason, where) {
         isPaused = !!on;
         if (els.pausedOverlay) els.pausedOverlay.classList.toggle('active', isPaused);
         var hostGone = isPaused && reason === 'admin_disconnected';
@@ -384,6 +385,15 @@
             hostGone ? 'admin.pausedHostDisconnected' : 'game.paused');
         setPausedLine(els.pausedHint,
             hostGone ? 'admin.pausedHostHint' : 'game.pausedHint');
+        // #1558: where the game stands and where the clock stopped,
+        // "Lightning round · clock stopped at 0:09".
+        if (els.pausedWhere) {
+            var shared = window.QuizifyRenderShared;
+            var line = (isPaused && shared && shared.pauseWhereText)
+                ? shared.pauseWhereText(where) : '';
+            els.pausedWhere.textContent = line;
+            els.pausedWhere.hidden = !line;
+        }
         if (hostGone) armPausedEscape(); else disarmPausedEscape();
     }
 
@@ -541,7 +551,7 @@
     // The server counts; the TV only draws what the reveal frame or the
     // snapshot says is left. Anything that leaves the reveal stops it.
     var autoAdvanceRing = null;
-    function syncAutoAdvance(status) {
+    function syncAutoAdvance(status, held) {
         if (!els.autoAdvanceRing || !window.QuizifyRenderShared) return;
         if (!autoAdvanceRing) {
             autoAdvanceRing = window.QuizifyRenderShared.createCountdownRing(
@@ -552,6 +562,7 @@
                     }
                 });
         }
+        if (els.autoAdvanceLabel) els.autoAdvanceLabel.classList.remove('is-held');
         if (status && currentPhase === 'ANSWER_REVEAL') {
             if (els.autoAdvanceLabel) {
                 // The last reveal counts down into the podium, not a question.
@@ -562,6 +573,14 @@
             autoAdvanceRing.start(status);
         } else {
             autoAdvanceRing.stop();
+            // #1558: the host held this reveal. Answer and leaderboard stay;
+            // where the countdown was, the board says "On hold".
+            if (held && currentPhase === 'ANSWER_REVEAL' && els.autoAdvanceLabel) {
+                els.autoAdvanceLabel.setAttribute('data-i18n', 'reveal.held');
+                els.autoAdvanceLabel.textContent = t('reveal.held', 'On hold');
+                els.autoAdvanceLabel.classList.add('is-held');
+                els.autoAdvanceLabel.hidden = false;
+            }
         }
     }
 
@@ -622,12 +641,13 @@
                 handleTimerTick({ remaining: msg.remaining });
                 break;
             case 'auto_advance':
-                // #1560: held while the host's void sheet is open.
-                syncAutoAdvance(msg.auto_advance);
+                // #1560: held while the host's void sheet is open. #1558: or
+                // the host's Hold stopped it for this reveal.
+                syncAutoAdvance(msg.auto_advance, !!msg.held);
                 break;
             case 'round_summary':
                 handleRoundSummary(msg);
-                syncAutoAdvance(msg.auto_advance);
+                syncAutoAdvance(msg.auto_advance, !!msg.auto_advance_held);
                 // #736: same preload as the phones. The TV is the 21st
                 // client in the burst and the only one showing the picture
                 // full-screen, so it has the most to lose from a late one.
@@ -726,6 +746,12 @@
         // #1249: a ring left over from a reveal the room has moved past.
         if (currentPhase !== 'ANSWER_REVEAL' && autoAdvanceRing && autoAdvanceRing.running()) {
             autoAdvanceRing.stop();
+        }
+        // #1558: and an "On hold" left over from one.
+        if (currentPhase !== 'ANSWER_REVEAL' && els.autoAdvanceLabel &&
+            els.autoAdvanceLabel.classList.contains('is-held')) {
+            els.autoAdvanceLabel.classList.remove('is-held');
+            els.autoAdvanceLabel.hidden = true;
         }
     }
 
@@ -964,7 +990,7 @@
 
         // #296: the paused scrim is independent of the underlying view —
         // set it on any PAUSED snapshot, clear it otherwise.
-        setPaused(msg.phase === 'PAUSED', msg.pause_reason);
+        setPaused(msg.phase === 'PAUSED', msg.pause_reason, msg.pause_where);
 
         switch (msg.phase) {
             case 'LOBBY':
@@ -1044,7 +1070,7 @@
                 // #1249: a TV that joins mid-pause draws the seconds still left.
                 // Only a full snapshot carries the key; a leaderboard refresh
                 // in the same phase leaves the running ring alone.
-                if ('auto_advance' in msg) syncAutoAdvance(msg.auto_advance);
+                if ('auto_advance' in msg) syncAutoAdvance(msg.auto_advance, !!msg.auto_advance_held);
                 break;
             case 'HOT_SEAT_AUCTION':
             case 'HOT_SEAT':

@@ -95,11 +95,34 @@ class GamePhase(str, Enum):  # noqa: UP042 — StrEnum changes str()/serializati
     HOT_SEAT_AUCTION = "HOT_SEAT_AUCTION"
     HOT_SEAT = "HOT_SEAT"
     HOT_SEAT_REVEAL = "HOT_SEAT_REVEAL"
-    # PAUSED — admin-triggered pause during QUESTION_ACTIVE. Timer is
-    # frozen; resume returns to QUESTION_ACTIVE with the remaining time
-    # the player had before pause. Used both for explicit "Pause" button
-    # and for graceful host-disconnect handling.
+    # PAUSED — admin-triggered pause while a clock runs for the players
+    # (``PAUSABLE_PHASES``, #1558). Every clock is frozen; resume returns to
+    # the phase it came from with the time that was left. Used both for the
+    # explicit "Pause" button and for graceful host-disconnect handling (the
+    # latter in QUESTION_ACTIVE only).
     PAUSED = "PAUSED"
+
+
+# Phases in which players answer or bid against a clock, so the host can pause
+# them (#1558). Before that only QUESTION_ACTIVE could be paused, and a doorbell
+# during the final round's betting window, the Hot Seat or the Lightning Round
+# let the game run on without whoever went to the door.
+#
+#   * WAGER_ACTIVE — the betting window (``wager_window_start``).
+#   * HOT_SEAT_AUCTION / HOT_SEAT — the bidding window and the chair's
+#     question, both on ``HotSeatRound``'s own clock.
+#   * LIGHTNING — the fast questions, on ``LightningRound``'s clock. Its intro
+#     splash has no player clock and is refused by ``QuizifyGameState.pause``.
+#
+# The reveals (ANSWER_REVEAL, HOT_SEAT_REVEAL, LIGHTNING_RECAP) are not here:
+# nobody answers there. The reveal's auto-advance has its own "Hold".
+PAUSABLE_PHASES: frozenset[GamePhase] = frozenset({
+    GamePhase.QUESTION_ACTIVE,
+    GamePhase.WAGER_ACTIVE,
+    GamePhase.HOT_SEAT_AUCTION,
+    GamePhase.HOT_SEAT,
+    GamePhase.LIGHTNING,
+})
 
 
 # Phases in which a main-round question is genuinely in flight, i.e. the answer
@@ -124,9 +147,11 @@ class GamePhase(str, Enum):  # noqa: UP042 — StrEnum changes str()/serializati
 #   * FINALE — the game is over. The flag would only survive into a
 #     "play again" round.
 #
-# PAUSED belongs here because ``PhaseController.pause`` only ever enters it
-# from QUESTION_ACTIVE: a paused game is a live question with its clocks
-# frozen, and ``resume`` hands the joiner the round's shared remaining (#702).
+# PAUSED belongs here for a game paused in QUESTION_ACTIVE: a live question
+# with its clocks frozen, and ``resume`` hands the joiner the round's shared
+# remaining (#702). Since #1558 a game can also be paused in the betting window
+# or a detour; ``QuizifyGameState.add_player`` therefore judges a joiner by the
+# phase the pause stopped in, not by PAUSED itself.
 MID_QUESTION_PHASES: frozenset[str] = frozenset(
     {GamePhase.QUESTION_ACTIVE.value, GamePhase.PAUSED.value}
 )
@@ -180,6 +205,9 @@ class PhaseController:
         # as frozen. Only players actually frozen at pause get an entry.
         self.paused_frozen: dict[str, float] = {}
         self.paused_at: float | None = None
+        # Seconds left on the clock that stopped (#1558), for the pause
+        # screen's "clock stopped at 0:09". None when nothing was counting.
+        self.paused_clock: float | None = None
 
     # ------------------------------------------------------------------
     # Timer mechanics
@@ -381,17 +409,39 @@ class PhaseController:
     # Pause / resume
     # ------------------------------------------------------------------
     #
-    # PAUSED freezes the per-player timers and remembers the phase to
-    # resume back into. Only QUESTION_ACTIVE is meaningfully pausable —
-    # pausing in LOBBY / ANSWER_REVEAL / FINALE is a no-op so the admin
-    # button can be wired unconditionally without phase checks in JS.
+    # PAUSED freezes the running clock and remembers the phase to resume
+    # back into. Only the ``PAUSABLE_PHASES`` are pausable (#1558) — pausing
+    # in LOBBY / a reveal / FINALE is a no-op so the admin button can be
+    # wired unconditionally without phase checks in JS.
+    #
+    # This class owns two of the clocks: the per-player question timers and
+    # the betting window. The Hot Seat's and the Lightning Round's live on
+    # their round objects; ``QuizifyGameState.resume`` shifts those.
 
-    def pause(self, reason: str = "admin_paused") -> bool:
-        """Pause the game. Returns True if pause happened, False if no-op."""
-        if self.phase != GamePhase.QUESTION_ACTIVE:
+    def pause(
+        self, reason: str = "admin_paused", *, clock: float | None = None
+    ) -> bool:
+        """Pause the game. Returns True if pause happened, False if no-op.
+
+        ``clock`` is the seconds left on the clock that stops, kept for the
+        pause screen (#1558).
+        """
+        if self.phase not in PAUSABLE_PHASES:
             return False
-        self.paused_from = GamePhase.QUESTION_ACTIVE
+        self.paused_from = self.phase
         self.pause_reason = reason
+        self.paused_clock = clock
+        # Remember when we paused so resume() can shift the clocks by the
+        # exact pause duration (#295).
+        self.paused_at = time.monotonic()
+        if self.phase != GamePhase.QUESTION_ACTIVE:
+            # A detour or the betting window: no per-player timers to freeze.
+            # Their clocks are shifted on resume instead.
+            self.phase = GamePhase.PAUSED
+            _LOGGER.info(
+                "Game paused in %s (reason=%s)", self.paused_from.value, reason
+            )
+            return True
         # Snapshot remaining AND elapsed time per player and freeze timers in
         # place. On resume we rebuild timers that preserve BOTH (so the speed
         # bonus, which scores off elapsed, isn't inflated — #295/#254).
@@ -408,10 +458,6 @@ class PhaseController:
             if frozen_left > 0.0:
                 self.paused_frozen[name] = frozen_left
         self.timers.clear()
-        # Remember when we paused so resume() can shift the round wall-clock by
-        # the exact pause duration, keeping round_start_time in lock-step with
-        # the frozen per-player remaining (#295).
-        self.paused_at = time.monotonic()
         self.phase = GamePhase.PAUSED
         _LOGGER.info("Game paused (reason=%s)", reason)
         return True
@@ -420,6 +466,22 @@ class PhaseController:
         """Resume a paused game. Returns True if resume happened."""
         if self.phase != GamePhase.PAUSED:
             return False
+        if (
+            self.paused_from is not None
+            and self.paused_from != GamePhase.QUESTION_ACTIVE
+        ):
+            # #1558: the betting window's deadline moves by the pause, so the
+            # players get the seconds back that they could not bet in.
+            if (
+                self.paused_from == GamePhase.WAGER_ACTIVE
+                and self.paused_at is not None
+                and self.wager_window_start is not None
+            ):
+                self.wager_window_start += time.monotonic() - self.paused_at
+            self.phase = self.paused_from
+            self._clear_pause()
+            _LOGGER.info("Game resumed into %s", self.phase.value)
+            return True
         # Advance the round wall-clock by the pause duration FIRST, so
         # round_start_time stays in lock-step with the frozen per-player
         # remaining (#295). Without this shift a long pause leaves
@@ -460,12 +522,17 @@ class PhaseController:
                     late.start()
                 timer = late
             self.timers[name] = timer
+        self.phase = self.paused_from or GamePhase.QUESTION_ACTIVE
+        self._clear_pause()
+        _LOGGER.info("Game resumed")
+        return True
+
+    def _clear_pause(self) -> None:
+        """Forget everything the pause remembered."""
         self.paused_remaining = {}
         self.paused_elapsed = {}
         self.paused_frozen = {}
         self.paused_at = None
+        self.paused_clock = None
         self.pause_reason = None
-        self.phase = self.paused_from or GamePhase.QUESTION_ACTIVE
         self.paused_from = None
-        _LOGGER.info("Game resumed")
-        return True

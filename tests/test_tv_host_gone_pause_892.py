@@ -260,7 +260,8 @@ def test_the_snapshots_reason_reaches_setpaused() -> None:
     """``handleGameState`` is the only caller that has the reason to pass; the
     branch above is unreachable without it."""
     source = _DASHBOARD.read_text("utf-8")
-    assert "setPaused(msg.phase === 'PAUSED', msg.pause_reason)" in source
+    # #1558: the snapshot's pause_where rides along as a third argument.
+    assert "setPaused(msg.phase === 'PAUSED', msg.pause_reason" in source
 
 
 def test_the_escape_line_ships_hidden() -> None:

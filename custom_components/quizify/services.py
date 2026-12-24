@@ -218,7 +218,9 @@ def async_register_services(hass: HomeAssistant) -> None:
         handler, game = _require_runtime(hass)
         if not await handler.admin_action_pause(game):
             raise ServiceValidationError(
-                "There is no active question to pause right now."
+                "Nothing is counting down right now, so there is nothing to pause. "
+                "Pause works during a question, the final round's wagers, the "
+                "hot seat and the lightning round."
             )
 
     async def resume_service(call: ServiceCall) -> None:  # noqa: ARG001

@@ -180,7 +180,8 @@
     "voidConfirm": "Annuler la question {n} ?",
     "voidWarning": "Personne ne gagne ni ne perd de points sur cette question. Le classement revient à avant la question {n}.",
     "voidAlsoFlag": "La signaler aussi pour corriger le pack",
-    "voidBtn": "Annuler"
+    "voidBtn": "Annuler",
+    "hold": "Garder"
   },
   "difficulties": {
     "easy": "Facile",
@@ -226,7 +227,11 @@
     "leaveConfirm": "Quitter la partie ?",
     "leaveWarning": "Tes points sont conservés. Scanne à nouveau le code et tu reviens.",
     "leave": "Quitter",
-    "keepPlaying": "Continuer à jouer"
+    "keepPlaying": "Continuer à jouer",
+    "pausedWhere": "{phase} · chrono arrêté à {time}",
+    "pausedAtWager": "Mises",
+    "pausedAtAuction": "Enchères",
+    "pausedAtHotSeat": "Fauteuil chaud"
   },
   "powerups": {
     "joker": "Joker",
@@ -311,7 +316,9 @@
     "voidPrompt": "La réponse est fausse ?",
     "voided": "Question annulée",
     "voidedHint": "Elle ne compte pour personne. Tes points sont revenus à avant la question {n}.",
-    "voidedAnswer": "Réponse selon le pack :"
+    "voidedAnswer": "Réponse selon le pack :",
+    "held": "En attente",
+    "heldHint": "En attente — la suite quand tu appuies."
   },
   "a11y": {
     "qrCodeRegion": "QR code pour rejoindre",
@@ -758,7 +765,7 @@
     "totals": "Totaux",
     "questionRecap": "Question par question",
     "start": "Manche éclair",
-    "startHint": "5 questions éclair, 15 secondes chacune, sans pause",
+    "startHint": "5 questions éclair, 15 secondes chacune, à la suite",
     "splashKicker": "Manche éclair",
     "splashTitle": "Prépare-toi !",
     "splashQuestions": "Questions",

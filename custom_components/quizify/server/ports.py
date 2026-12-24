@@ -318,14 +318,20 @@ class RoundFlowPort(ConnectionPort, Protocol):
 
     async def close_wager_window(self, game_state: QuizifyGameState) -> None: ...
 
-    def start_wager_window(self, game_state: QuizifyGameState) -> None: ...
+    def start_wager_window(
+        self, game_state: QuizifyGameState, *, resumed: bool = False
+    ) -> None: ...
 
     def start_timer_tick(self, game_state: QuizifyGameState) -> None: ...
 
     def start_hot_seat_loop(self, game_state: QuizifyGameState) -> None: ...
 
     def start_lightning_loop(
-        self, game_state: QuizifyGameState, *, auto_dismiss_splash: bool = False
+        self,
+        game_state: QuizifyGameState,
+        *,
+        auto_dismiss_splash: bool = False,
+        resumed: bool = False,
     ) -> None: ...
 
 
@@ -407,6 +413,20 @@ class GameCommandPort(ConnectionPort, Protocol):
     def cancel_hot_seat_loop(self) -> None: ...
 
     def start_timer_tick(self, game_state: QuizifyGameState) -> None: ...
+
+    def start_wager_window(
+        self, game_state: QuizifyGameState, *, resumed: bool = False
+    ) -> None: ...
+
+    def start_hot_seat_loop(self, game_state: QuizifyGameState) -> None: ...
+
+    def start_lightning_loop(
+        self,
+        game_state: QuizifyGameState,
+        *,
+        auto_dismiss_splash: bool = False,
+        resumed: bool = False,
+    ) -> None: ...
 
     def maybe_evaluate_after_dropout(self, game_state: QuizifyGameState) -> bool: ...
 

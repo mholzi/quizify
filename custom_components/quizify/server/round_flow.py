@@ -110,8 +110,12 @@ def start_lightning_loop(
     game_state: QuizifyGameState,
     *,
     auto_dismiss_splash: bool = False,
+    resumed: bool = False,
 ) -> None:
     """Arm the Lightning Round driver (#42/#788).
+
+    ``resumed`` (#1558) picks the current question up after a pause instead
+    of opening the round.
 
     The loop itself — the fixed window, the all-answered short-circuit, the
     phase re-checks and the recap — lives in
@@ -128,7 +132,9 @@ def start_lightning_loop(
         runtime=handler.runtime,
     )
     handler.tasks.lightning_task = handler.runtime.create_background_task(
-        driver.run(game_state, auto_dismiss_splash=auto_dismiss_splash),
+        driver.run(
+            game_state, auto_dismiss_splash=auto_dismiss_splash, resumed=resumed
+        ),
         "quizify_lightning",
     )
     handler.tasks.lightning_task.add_done_callback(handler.log_task_exception)
@@ -182,7 +188,8 @@ def start_hot_seat_loop(
 
     Auction → reveal → question → settlement is
     :class:`~custom_components.quizify.game.drivers.HotSeatDriver`; the task
-    and the #746 attribute stay here.
+    and the #746 attribute stay here. After a pause (#1558) the same call
+    picks the detour up from the phase it stopped in.
     """
     handler.cancel_hot_seat_loop()
     driver = HotSeatDriver(
@@ -261,6 +268,10 @@ async def start_next_question(
     # host who taps Next early lands here too, so the pending auto-advance
     # cannot fire a second advance a few seconds later.
     handler.cancel_auto_advance()
+    # #1558: and its state with it, the host's "Hold" included. A detour
+    # (Lightning, Hot Seat) hands back to this reveal's round, which must not
+    # come back showing a countdown or a hold from before the detour.
+    game_state.clear_auto_advance()
 
     # Auto Lightning Round (#285): exactly once per game, when the game is
     # about to enter the pre-picked target round, detour into the fast
@@ -328,6 +339,8 @@ async def open_wager_window(
 def start_wager_window(
     handler: RoundFlowPort,
     game_state: QuizifyGameState,
+    *,
+    resumed: bool = False,
 ) -> None:
     """Arm the task that closes the betting window at the deadline (#656).
 
@@ -338,10 +351,15 @@ def start_wager_window(
     :class:`~custom_components.quizify.game.drivers.WagerWindowDriver`.
     """
     handler.cancel_wager_window()
+    # #1558: after a pause the window runs out what was left of it.
+    duration = (
+        game_state.wager_window_remaining() if resumed else WAGER_WINDOW_DURATION
+    )
     driver = WagerWindowDriver(
         handler.wager_out,
-        duration=WAGER_WINDOW_DURATION,
+        duration=duration,
         milestones=handler.house_beats,
+        resumed=resumed,
     )
     handler.tasks.wager_window_task = handler.runtime.create_background_task(
         driver.run(game_state), "quizify_wager_window"

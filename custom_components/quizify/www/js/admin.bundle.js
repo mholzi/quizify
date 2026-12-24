@@ -2734,6 +2734,11 @@
                 if (els.nextQuestionBtn) els.nextQuestionBtn.classList.add('hidden');
                 if (els.endGameBtn) els.endGameBtn.classList.remove('hidden');
                 setLiveControls('PAUSED');
+                var pausedWhere = document.getElementById('admin-paused-where');
+                if (pausedWhere && window.QuizifyRenderShared) {
+                    pausedWhere.textContent =
+                        window.QuizifyRenderShared.pauseWhereText(msg.pause_where);
+                }
                 if (msg.leaderboard) renderLeaderboard(els.gameLeaderboard, msg.leaderboard);
                 break;
             case 'ANSWER_REVEAL':
@@ -2814,6 +2819,8 @@
         _c._lightningLive = false;
         showView('lightning');
         _toggleAdminLightningSplash(true);
+        var pauseBtn = document.getElementById('admin-lightning-pause-btn');
+        if (pauseBtn) pauseBtn.classList.add('hidden');
         if (els.adminLightningSplashRules) {
             var tFn = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
             var n = (typeof msg.num_questions === 'number') ? msg.num_questions : 5;
@@ -2832,6 +2839,8 @@
         _c._lightningLive = true;
         showView('lightning');
         _toggleAdminLightningSplash(false);
+        var pauseBtn = document.getElementById('admin-lightning-pause-btn');
+        if (pauseBtn) pauseBtn.classList.remove('hidden');
         if (els.adminLightningProgress) {
             els.adminLightningProgress.textContent =
                 ((msg.index || 0) + 1) + ' / ' + (msg.num_questions || 5);
@@ -3103,8 +3112,10 @@
     }
 
     var LIVE_CONTROLS = {
-        WAGER_ACTIVE: { skip: true },
+        WAGER_ACTIVE: { skip: true, pause: true },
         QUESTION_ACTIVE: { skip: true, pause: true },
+        HOT_SEAT_AUCTION: { pause: true },
+        HOT_SEAT: { pause: true },
         PAUSED: { resume: true }
     };
 
@@ -3455,6 +3466,11 @@
         _t = core._t;
         _tOr = core._tOr;
         send = core.send;
+        var lightningPause = document.getElementById('admin-lightning-pause-btn');
+        if (lightningPause && !lightningPause._qzBound) {
+            lightningPause._qzBound = true;
+            lightningPause.addEventListener('click', function () { send('pause_game', {}); });
+        }
     }
 
     window.QuizifyAdminLiveControl = {

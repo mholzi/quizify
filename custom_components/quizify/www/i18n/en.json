@@ -180,7 +180,8 @@
     "voidConfirm": "Void question {n}?",
     "voidWarning": "Nobody wins or loses points on this question. The leaderboard goes back to before question {n}.",
     "voidAlsoFlag": "Also report it so the pack gets fixed",
-    "voidBtn": "Void"
+    "voidBtn": "Void",
+    "hold": "Hold"
   },
   "difficulties": {
     "easy": "Easy",
@@ -226,7 +227,11 @@
     "leaveConfirm": "Leave the game?",
     "leaveWarning": "Your points stay. Scan the code again and you're back.",
     "leave": "Leave",
-    "keepPlaying": "Keep playing"
+    "keepPlaying": "Keep playing",
+    "pausedWhere": "{phase} · clock stopped at {time}",
+    "pausedAtWager": "Wagers",
+    "pausedAtAuction": "Auction",
+    "pausedAtHotSeat": "Hot seat"
   },
   "powerups": {
     "joker": "Joker",
@@ -311,7 +316,9 @@
     "voidPrompt": "Answer wrong?",
     "voided": "Question voided",
     "voidedHint": "Counts for nobody. Your points are back to before question {n}.",
-    "voidedAnswer": "Answer in the pack:"
+    "voidedAnswer": "Answer in the pack:",
+    "held": "On hold",
+    "heldHint": "On hold — tap to continue."
   },
   "a11y": {
     "qrCodeRegion": "QR code to join",
@@ -758,7 +765,7 @@
     "totals": "Totals",
     "questionRecap": "Question-by-question",
     "start": "Lightning round",
-    "startHint": "5 rapid questions, 15 seconds each, no breaks",
+    "startHint": "5 rapid questions, 15 seconds each, back to back",
     "splashKicker": "Lightning round",
     "splashTitle": "Get ready!",
     "splashQuestions": "Questions",

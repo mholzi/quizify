@@ -449,7 +449,7 @@ def test_the_open_sheet_holds_the_countdown(tmp_path: Path) -> None:
     assert gs.auto_advance_status() is None
     h.cancel_auto_advance.assert_called_once()
     h.conn.broadcast.assert_awaited_once_with(
-        {"type": "auto_advance", "auto_advance": None}
+        {"type": "auto_advance", "auto_advance": None, "held": False}
     )
 
     # Closing the sheet starts it over.

@@ -400,6 +400,15 @@ class LightningRound:
         """
         self._question_start = time.monotonic()
 
+    def shift_clock(self, delta: float) -> None:
+        """Move the current question's start by ``delta`` seconds (#1558).
+
+        A pause stops the question's clock; on resume the start moves forward
+        by the pause, so the seconds that were left are left again.
+        """
+        if self._question_start is not None:
+            self._question_start += delta
+
     def time_remaining(self) -> float:
         """Seconds left on the current question (>= 0)."""
         if self._question_start is None:
