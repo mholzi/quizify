@@ -5,6 +5,34 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.33.0-RC1] — 2026-12-24
+
+**Pause, Strike, Play On**
+
+Since 1.32.0 Quizify has grown from 13,458 questions in 93 packs to 13,619 questions in 94 packs.
+
+### ⏸️ Time out
+
+Pause now also works during wagers, Hot Seat and Lightning rounds. Hosts can also hold the countdown on the reveal.
+
+### ✂️ Wrong answer?
+
+Hosts can void a faulty question from the reveal and report it so the pack gets fixed. The statistics page now shows reported questions and lets hosts remove them from play.
+
+### 👋 Tidier lobby
+
+Duplicate or ghost guests can be removed directly from the host's phone. They are still welcome to rejoin.
+
+### 📦 Clearer pack picker
+
+Community packs can now credit their authors. A pack of your own that fails to load appears as a tile instead of silently vanishing.
+
+### 🎤 K-Pop in English
+
+A new pack brings 161 questions on groups, songs and fan culture.
+
+Also: Hot Seat phones now show the correct difficulty and category.
+
 ## [1.32.0] — 2026-12-23
 
 **Crowns, Myths and Touchdowns**
