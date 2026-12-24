@@ -81,7 +81,9 @@ def test_each_rule_finds_what_it_is_for(tmp_path: Path) -> None:
                 "name": "Hola {name}", "lineLine1": "A"}}
     fr = {"a": {"ok": "Démarrer", "okOne": "1 chose", "missingDe": "x",
                 "name": "Salut {name}", "lineLine1": "A"}}
-    _seed(tmp_path, {"en": en, "de": de, "es": es, "fr": fr})
+    nl = {"a": {"ok": "Begin", "okOne": "1 ding", "missingDe": "x",
+                "name": "Hoi {name}", "lineLine1": "A"}}
+    _seed(tmp_path, {"en": en, "de": de, "es": es, "fr": fr, "nl": nl})
     check = _checker()
     report = check.run(tmp_path)
     count = report.count
@@ -118,7 +120,7 @@ def test_the_glossary_is_not_a_language() -> None:
     finally:
         views._available_ui_languages.cache_clear()
     assert "glossary" not in languages
-    assert set(languages) == {"de", "en", "es", "fr"}
+    assert set(languages) == {"de", "en", "es", "fr", "nl"}
 
 
 def test_the_glossary_carries_the_decisions_of_the_issue() -> None:

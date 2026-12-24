@@ -50,15 +50,16 @@
         // (it renders one per language present in the loaded packs) is not
         // playable and falls back to English. de/en/es keep their own path.
         function playable(code) {
-            if (code !== 'fr') return code;
+            if (code !== 'fr' && code !== 'nl') return code;
             var chips = document.getElementById('language-chips');
-            return (chips && chips.querySelector('.chip[data-value="fr"]')) ? 'fr' : 'en';
+            return (chips && chips.querySelector('.chip[data-value="' + code + '"]')) ? code : 'en';
         }
         function normalize(code) {
             var c = String(code || '').toLowerCase();
             if (c.indexOf('de') === 0) return 'de';
             if (c.indexOf('es') === 0) return 'es';
             if (c.indexOf('fr') === 0) return playable('fr');
+            if (c.indexOf('nl') === 0) return playable('nl');
             return 'en';
         }
         var meta = document.querySelector('meta[name="quizify-ha-lang"]');

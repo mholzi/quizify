@@ -653,6 +653,7 @@ _LANGUAGE_META = {
     "en": ("🇬🇧", "English"),
     "es": ("🇪🇸", "Español"),
     "fr": ("🇫🇷", "Français"),
+    "nl": ("🇳🇱", "Nederlands"),
 }
 # Deterministic ordering for the language chips. Known languages first in this
 # order; any unknown language code is appended afterwards, alphabetically.
@@ -669,6 +670,7 @@ _COUNT_UNITS = {
     "en": "questions",
     "es": "preguntas",
     "fr": "questions",
+    "nl": "vragen",
 }
 
 
@@ -886,6 +888,7 @@ _FEATURED_DEFAULTS = {
     "en": "geography",
     "es": "geografia-es",
     "fr": "geographie-fr",
+    "nl": "geografie-nl",
 }
 _FEATURED_MIN_PLAYS = 1   # need at least 1 play to qualify for most-played
 _FEATURED_MIN_SHOWN = 10  # aggregate shown_count for most-difficult
@@ -917,6 +920,12 @@ _FEATURED_SUB_TEXT = {
         "most-difficult": "Le défi le plus corsé",
         "default": "Pour toute la famille",
         "seasonal": "De saison",
+    },
+    "nl": {
+        "most-played": "Populair deze week",
+        "most-difficult": "Grootste uitdaging",
+        "default": "Voor het hele gezin",
+        "seasonal": "Seizoen",
     },
 }
 

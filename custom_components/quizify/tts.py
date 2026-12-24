@@ -66,6 +66,7 @@ _PREFERRED_REGIONAL_TAG = {
     "en": "en-US",
     "es": "es-ES",
     "fr": "fr-FR",
+    "nl": "nl-NL",
 }
 
 

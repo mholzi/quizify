@@ -187,7 +187,7 @@ def test_ha_config_flow_translation_is_complete() -> None:
 
 
 def test_client_registers_french() -> None:
-    assert "var SUPPORTED_LANGUAGES = ['en', 'de', 'es', 'fr'];" in _I18N_JS
+    assert "var SUPPORTED_LANGUAGES = ['en', 'de', 'es', 'fr', 'nl'];" in _I18N_JS
     assert "langLower.startsWith('fr')" in _I18N_JS
     assert "hl.indexOf('fr') === 0" in _I18N_JS
     assert "fr: true" in _HOST_CARD_JS
@@ -200,7 +200,7 @@ def test_pack_request_form_offers_french() -> None:
 
 def test_server_language_metadata() -> None:
     assert views._language_chip_meta("fr") == ("🇫🇷", "Français")
-    assert views._LANGUAGE_ORDER == ["de", "en", "es", "fr"]
+    assert views._LANGUAGE_ORDER == ["de", "en", "es", "fr", "nl"]
     assert views._COUNT_UNITS["fr"] == "questions"
 
 
@@ -221,7 +221,7 @@ def test_player_language_picker_offers_french() -> None:
         html = views._render_ui_language_chips("fr")
     finally:
         views._available_ui_languages.cache_clear()
-    assert langs == ("de", "en", "es", "fr")
+    assert langs == ("de", "en", "es", "fr", "nl")
     assert 'data-value="fr"' in html and "🇫🇷" in html
     assert 'aria-label="Français"' in html
 

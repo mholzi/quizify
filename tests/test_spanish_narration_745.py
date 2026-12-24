@@ -147,7 +147,7 @@ class TestSpanishPhraseTable:
             lang: set(table)
             for lang, table in tts_phrases._PHRASES.items()
         }
-        assert set(keys) == {"de", "en", "es", "fr"}
+        assert set(keys) == {"de", "en", "es", "fr", "nl"}
         assert keys["es"] == keys["en"] == keys["de"] == keys["fr"]
 
     @pytest.mark.parametrize(
