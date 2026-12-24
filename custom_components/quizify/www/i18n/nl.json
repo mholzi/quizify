@@ -75,7 +75,12 @@
     "nextGame": "Volgend spel: {packs}",
     "changePacks": "Pakketten wijzigen",
     "backToSetup": "Instellingen",
-    "missingPlayers": "{count, plural, one{Nog 1 speler nodig om te starten} other{Nog # spelers nodig om te starten}}"
+    "missingPlayers": "{count, plural, one{Nog 1 speler nodig om te starten} other{Nog # spelers nodig om te starten}}",
+    "connected": "verbonden",
+    "kickHint": "Tik op een gast om die te verwijderen.",
+    "kickRemove": "Uit de lobby verwijderen",
+    "kickRejoinHint": "{name} kan opnieuw meedoen met de QR-code.",
+    "kickDone": "{name} is eruit."
   },
   "teams": {
     "askTitle": "Speel je alleen of samen?",
@@ -169,7 +174,14 @@
     "scoringSomeGone": "{names} zonder verbinding, {present} van {total} aanwezig",
     "scoringPodium": "Anders op het podium",
     "packNewsYoursAccepted": "Je pakket “{name}” is geaccepteerd. Dank je wel!",
-    "packNewsYoursArrived": "Je pakket “{name}” zit nu in het spel."
+    "packNewsYoursArrived": "Je pakket “{name}” zit nu in het spel.",
+    "packAuthor": "door {author}",
+    "voidQuestion": "Vraag schrappen",
+    "voidConfirm": "Vraag {n} schrappen?",
+    "voidWarning": "Niemand wint of verliest punten met deze vraag. De ranglijst gaat terug naar de stand van vóór vraag {n}.",
+    "voidAlsoFlag": "Ook melden, zodat het pakket wordt verbeterd",
+    "voidBtn": "Schrappen",
+    "hold": "Stilzetten"
   },
   "difficulties": {
     "easy": "Makkelijk",
@@ -215,7 +227,11 @@
     "leaveConfirm": "Spel verlaten?",
     "leaveWarning": "Je punten blijven staan. Scan de code opnieuw en je bent terug.",
     "leave": "Verlaten",
-    "keepPlaying": "Doorspelen"
+    "keepPlaying": "Doorspelen",
+    "pausedWhere": "{phase} · klok gestopt op {time}",
+    "pausedAtWager": "Inzetronde",
+    "pausedAtAuction": "Veiling",
+    "pausedAtHotSeat": "Hete stoel"
   },
   "powerups": {
     "joker": "Joker",
@@ -296,7 +312,13 @@
     "timeUp": "De tijd is om",
     "answerLabel": "Antwoord",
     "noAnswerShort": "Geen antwoord ingediend",
-    "autoAdvanceAria": "Volgende vraag over {seconds} seconden"
+    "autoAdvanceAria": "Volgende vraag over {seconds} seconden",
+    "voidPrompt": "Klopt het antwoord niet?",
+    "voided": "Vraag geschrapt",
+    "voidedHint": "Telt voor niemand. Je punten staan weer zoals vóór vraag {n}.",
+    "voidedAnswer": "Antwoord in het pakket:",
+    "held": "Stilgezet",
+    "heldHint": "Stilgezet — tik om verder te gaan."
   },
   "a11y": {
     "qrCodeRegion": "QR-code om mee te doen",
@@ -529,7 +551,9 @@
     "scoringBack": "{name} doet weer mee",
     "streakStrip": "{name}: {points} op rij",
     "streakChip": "{count} op rij",
-    "nextQuestion": "Volgende vraag"
+    "nextQuestion": "Volgende vraag",
+    "voided": "Vraag {n} telt niet. De punten staan weer zoals vóór vraag {n}.",
+    "voidedStamp": "Geschrapt"
   },
   "connection": {
     "connected": "Verbonden",
@@ -554,21 +578,32 @@
     "sectionTopPlayers": "Beste spelers",
     "sectionCategories": "Categorieën",
     "sectionRecentGames": "Recente spellen",
-    "sectionFlagged": "🚩 Gemelde vragen",
+    "sectionFlagged": "Gemelde vragen",
     "thCategory": "Categorie",
     "thGames": "Spellen",
     "thAvgScore": "Gem. score",
     "thDate": "Datum",
     "thPlayers": "Spelers",
     "thWinner": "Winnaar",
-    "thFlagId": "Vraag-ID",
-    "thFlaggedWhen": "Gemeld",
-    "thFlaggedBy": "Speler",
-    "thFlagReason": "Reden",
     "empty": "Nog geen spellen gespeeld. Start een spel om statistieken te zien.",
     "emptyData": "Geen gegevens",
     "emptyPlayers": "Nog geen spelers",
-    "emptyGames": "Nog geen spellen"
+    "emptyGames": "Nog geen spellen",
+    "flagSub": "{count, plural, one{# vraag} other{# vragen}} · nieuwste eerst",
+    "flagCount": "{count}× gemeld",
+    "flagBy": "{names} · laatst {when}",
+    "flagLast": "Laatst gemeld {when}",
+    "flagOk": "Vraag klopt",
+    "flagRemove": "Uit het spel halen",
+    "flagRemovedToast": "Verwijderd. Deze vraag komt niet meer voorbij.",
+    "flagOkToast": "Melding afgehandeld.",
+    "flagUndo": "Ongedaan maken",
+    "flagRemovedList": "Verwijderd ({count})",
+    "flagBringBack": "Terughalen",
+    "flagGone": "Deze vraag zit niet meer in je pakketten.",
+    "flagDelete": "Melding wissen",
+    "flagMore": "Meer tonen ({count})",
+    "flagFailed": "Dat is niet gelukt. Probeer het opnieuw."
   },
   "errors": {
     "NAME_TAKEN": "Iemand speelt al onder die naam. Kies een andere.",
@@ -605,7 +640,8 @@
     "HOST_PLAYER_NOT_FOUND": "Die speler zit niet meer in het spel. De lijst is verouderd.",
     "HOST_SCORING_LOCKED": "De telling van die regel kan nu niet worden aangepast. De lijst wordt zo bijgewerkt.",
     "HOST_CANNOT_ADVANCE": "Je kunt nu niet verder. Wacht tot de huidige vraag is onthuld.",
-    "NOT_FINALE": "Het spel is nog niet afgelopen, dus er valt nog geen volgend spel in te stellen. Maak dit eerst af of beëindig het."
+    "NOT_FINALE": "Het spel is nog niet afgelopen, dus er valt nog geen volgend spel in te stellen. Maak dit eerst af of beëindig het.",
+    "HOST_CANNOT_VOID": "Deze vraag kan niet meer worden geschrapt. Dat kan alleen bij de onthulling die nu op het scherm staat."
   },
   "notHost": {
     "title": "Dit apparaat\nis niet de host.",
@@ -716,7 +752,9 @@
       "success": "Aanvraag verstuurd — bedankt! Hij verschijnt in de lijst hieronder.",
       "failed": "De aanvraag kon niet worden verstuurd.",
       "tooLong": "Te lang — maak het korter."
-    }
+    },
+    "authorLabel": "Jouw naam in het pakket (niet verplicht)",
+    "authorHint": "Zichtbaar in de pakketkeuze voor iedereen die je pakket speelt. Laat leeg om anoniem te blijven."
   },
   "lightning": {
     "title": "Blitzronde",
@@ -727,7 +765,7 @@
     "totals": "Totalen",
     "questionRecap": "Vraag voor vraag",
     "start": "Blitzronde",
-    "startHint": "5 snelle vragen, elk 15 seconden, zonder pauzes",
+    "startHint": "5 snelle vragen, elk 15 seconden, direct achter elkaar",
     "splashKicker": "Blitzronde",
     "splashTitle": "Maak je klaar!",
     "splashQuestions": "Vragen",
@@ -788,7 +826,10 @@
     "timeoutNote": "Geen antwoord kost evenveel als een fout antwoord.",
     "resultRight": "{name} had het goed — +{pts} punten",
     "resultWrong": "{name} had het fout — −{pts} punten",
-    "resultTimeout": "{name} had geen tijd meer — −{pts} punten"
+    "resultTimeout": "{name} had geen tijd meer — −{pts} punten",
+    "voidedHint": "Het bod en de weddenschappen tellen niet, alle punten zijn terug.",
+    "voidConfirm": "De vraag van de hete stoel schrappen?",
+    "voidWarning": "Het bod en de weddenschappen tellen niet. Iedereen krijgt zijn punten terug."
   },
   "hostCard": {
     "lightningRunning": "Blitzronde bezig",
@@ -803,5 +844,19 @@
     "continueAs": "Verder als {name}?",
     "continue": "Verder",
     "someoneElse": "Ik ben iemand anders"
+  },
+  "brokenPack": {
+    "tile": "Kan niet worden geladen",
+    "reason": {
+      "invalidJson": "Geen geldige JSON op regel {line}, kolom {column}.",
+      "unreadable": "Het bestand kan niet worden gelezen.",
+      "tooLarge": "Het bestand is groter dan 1 MB.",
+      "notObject": "Moet een JSON-object zijn.",
+      "noQuestions": "Er is een niet-lege 'questions'-lijst nodig.",
+      "noName": "De pakketnaam ontbreekt ('name').",
+      "noValidQuestions": "Geen van de {count} vragen is geldig."
+    },
+    "jsonHint": "Meestal ontbreekt er een komma of een haakje.",
+    "fix": "Herstel het bestand, herlaad Quizify in Home Assistant en laad daarna deze pagina opnieuw."
   }
 }
