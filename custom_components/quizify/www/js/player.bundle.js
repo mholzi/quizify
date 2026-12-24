@@ -72,6 +72,11 @@
         }
         state.currentView = viewId;
 
+        var lobby = window.QuizifyPlayerLobby;
+        if (viewId !== 'lobby-view' && lobby && lobby.rearmStartButton) {
+            lobby.rearmStartButton();
+        }
+
         var headerRound = document.getElementById('player-header-round');
         if (headerRound) {
             if (viewId === 'reveal-view') headerRound.removeAttribute('hidden');

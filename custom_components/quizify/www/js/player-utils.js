@@ -138,6 +138,15 @@
         }
         state.currentView = viewId;
 
+        // #1576: once the lobby is gone the tapped start is over, so the
+        // hidden Start button gets its label back before the next lobby.
+        // Here because question, wager, lightning and finale each arrive as
+        // their own message, but all of them pass through showView.
+        var lobby = window.QuizifyPlayerLobby;
+        if (viewId !== 'lobby-view' && lobby && lobby.rearmStartButton) {
+            lobby.rearmStartButton();
+        }
+
         // Round indicator next to the wordmark — only visible on the
         // reveal view. Text itself is populated by renderFinaleReveal.
         var headerRound = document.getElementById('player-header-round');
