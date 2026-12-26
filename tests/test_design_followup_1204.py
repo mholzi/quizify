@@ -201,7 +201,8 @@ def test_confirm_sheets_put_ink_on_the_error_fill() -> None:
                 continue
             assert "color" not in match.group(2), f"{module.name}: {match.group(1).strip()}"
     admin = (WWW / "admin.html").read_text("utf-8")
-    for confirm in ("end-game-confirm-btn", "reset-game-confirm-btn", "kick-player-confirm-btn"):
+    # The kick sheet left in #1585 (instant removal with an undo toast).
+    for confirm in ("end-game-confirm-btn", "reset-game-confirm-btn"):
         tag = re.search(r'<button[^>]*id="' + confirm + r'"[^>]*>', admin).group(0)
         assert "btn-danger" in tag
 

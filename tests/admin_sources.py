@@ -65,5 +65,10 @@ var _c = new Proxy({}, {
 });
 if (typeof window === 'undefined') { global.window = global; }
 window.QuizifyAdminSetup = window.QuizifyAdminHouse =
-    window.QuizifyAdminLiveControl = _c;
+    window.QuizifyAdminLiveControl = window.QuizifyAdminKickUndo = _c;
+// #1585: the lobby roster asks the kick-undo panel whether a guest is inside
+// their undo window. No harness kicks anyone unless it lifts the real ones.
+function pendingKickName() { return null; }
+function dropPendingKick() {}
+function flushPendingKick() {}
 """

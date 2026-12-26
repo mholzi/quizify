@@ -1214,19 +1214,6 @@
         </div>
     </div>
 
-    <!-- Kick player confirmation modal (#480) -->
-    <div id="kick-player-modal" class="modal qz-modal hidden" role="dialog" aria-modal="true" aria-labelledby="kick-player-modal-title">
-        <div class="modal-backdrop qz-modal-backdrop"></div>
-        <div class="modal-content qz-modal-card">
-            <h2 id="kick-player-modal-title" data-i18n="admin.kickModalTitle">Remove player?</h2>
-            <p id="kick-player-modal-text" data-i18n="admin.kickConfirm">Remove this player from the lobby?</p>
-            <div class="modal-actions">
-                <button type="button" id="kick-player-confirm-btn" class="btn btn-danger" data-i18n="admin.kickConfirmBtn">Remove</button>
-                <button type="button" id="kick-player-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
-            </div>
-        </div>
-    </div>
-
     <!-- #626: saving a preset used window.prompt, its failures window.alert,
          and deleting it window.confirm. The kick flow dropped window.confirm
          for exactly this reason in #480 — same file, a few hundred lines
@@ -1293,6 +1280,21 @@
 
     <!-- Error toast -->
     <div id="error-toast" class="toast qz-toast qz-toast--error hidden" role="alert" aria-live="assertive"></div>
+
+    <!-- #1585: removing a guest from the lobby. Their row is gone at once;
+         this offers Undo for 5 s before kick_player leaves (admin.js
+         kickWithUndo). The ring and the number count the window down. -->
+    <div id="kick-undo-toast" class="kick-undo-toast hidden" role="status" aria-live="polite">
+        <span class="kick-undo-ring" aria-hidden="true">
+            <svg viewBox="0 0 30 30" focusable="false">
+                <circle class="kick-undo-ring-track" cx="15" cy="15" r="12"></circle>
+                <circle class="kick-undo-ring-fill" cx="15" cy="15" r="12" transform="rotate(-90 15 15)"></circle>
+            </svg>
+            <span id="kick-undo-count" class="kick-undo-count">5</span>
+        </span>
+        <span id="kick-undo-text" class="kick-undo-text"></span>
+        <button type="button" id="kick-undo-btn" class="kick-undo-btn" data-i18n="admin.kickUndo">Undo</button>
+    </div>
 
     <!-- Version badge -->
     <div class="version-badge" id="version-badge">v{{VERSION}}</div>

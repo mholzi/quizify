@@ -139,6 +139,8 @@
     "kickConfirm": "{name} uit de lobby verwijderen?",
     "kickModalTitle": "Speler verwijderen?",
     "kickConfirmBtn": "Verwijderen",
+    "kickRemoved": "{name} verwijderd",
+    "kickUndo": "Ongedaan maken",
     "newGame": "Nieuw spel",
     "nextGame": "Volgend spel",
     "nextGameSub": "Iedereen blijft erbij",

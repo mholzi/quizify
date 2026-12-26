@@ -139,6 +139,8 @@
     "kickConfirm": "¿Quitar a {name} de la sala?",
     "kickModalTitle": "¿Quitar jugador?",
     "kickConfirmBtn": "Quitar",
+    "kickRemoved": "Has quitado a {name}",
+    "kickUndo": "Deshacer",
     "newGame": "Nueva partida",
     "nextGame": "Siguiente partida",
     "nextGameSub": "Todos siguen dentro",

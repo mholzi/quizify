@@ -13,7 +13,8 @@
     var REQUIRED = [
         'els', '_t', '_adminFetch', '_applyLanguage',
         'openConfirmModal', 'closeConfirmModal', 'showErrorToast',
-        '_pushDifficulty', '_sendLobbyPush', 'on', 'openKickModal',
+        '_pushDifficulty', '_sendLobbyPush', 'on', 'kickWithUndo',
+        'pendingKickName', 'dropPendingKick', 'flushPendingKick',
         'house', 'send', 'redirectToPlayer'
     ];
     var _c = new Proxy({}, {
@@ -1748,6 +1749,24 @@
         // #1182 L8: the first roster replaces the skeleton (innerHTML below).
         if (_c.els.lobbyPlayerChips) _c.els.lobbyPlayerChips.removeAttribute('aria-busy');
         _lastLobbyPlayers = list;
+        // #1585: a guest inside the 5 s undo window is already gone from this
+        // page (count, marquee, teams) but still on the server. Kept in
+        // _lastLobbyPlayers so Undo can paint them back without a round trip.
+        // If the roster arrives without them, they left on their own: the
+        // pending kick has nothing left to do, so it ends without a word.
+        var pendingKick = _c.pendingKickName();
+        if (pendingKick) {
+            var stillHere = list.some(function (p) {
+                return (typeof p === 'string' ? p : (p && p.name)) === pendingKick;
+            });
+            if (stillHere) {
+                list = list.filter(function (p) {
+                    return (typeof p === 'string' ? p : (p && p.name)) !== pendingKick;
+                });
+            } else {
+                _c.dropPendingKick();
+            }
+        }
         playerCount = list.length;
 
         var isReady = playerCount >= LOBBY_MIN_PLAYERS;
@@ -1874,8 +1893,9 @@
                     ev.stopPropagation();
                     var name = btn.getAttribute('data-kick-name');
                     if (!name) return;
-                    // #480: themed confirm modal instead of window.confirm().
-                    _c.openKickModal(name, btn);
+                    // #1585: gone at once, with 5 s to undo (was the #480
+                    // confirm sheet).
+                    _c.kickWithUndo(name, btn);
                 });
             });
         }
@@ -2050,6 +2070,9 @@
         // Server starts the game with whichever players are in the
         // lobby; admin stays on /quizify/admin as the pure TV host
         // view. No leaderboard entry for admin.
+        // #1585: a kick still inside its undo window goes out first, so the
+        // guest the host removed does not start the game with everyone else.
+        _c.flushPendingKick();
         _c.send('start_game', _buildStartGamePayload());
     }
 
@@ -2147,6 +2170,7 @@
         get _lobbyTeams() { return _lobbyTeams; },
         set _lobbyTeams(v) { _lobbyTeams = v; },
         renderLobbyPlayers: _guarded(renderLobbyPlayers),
+        rerenderLobbyPlayers: _guarded(function rerenderLobbyPlayers() { renderLobbyPlayers(_lastLobbyPlayers); }),
         setLobbyTeams: _guarded(setLobbyTeams),
         get _presetsLoaded() { return _presetsLoaded; },
         set _presetsLoaded(v) { _presetsLoaded = v; },

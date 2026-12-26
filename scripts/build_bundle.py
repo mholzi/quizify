@@ -81,6 +81,7 @@ ADMIN_MODULES = [
     "admin/setup.js",       # window.QuizifyAdminSetup (hero pack picker, presets, chips, lobby roster, join modal, start payload)
     "admin/house.js",       # window.QuizifyAdminHouse (TTS, house presets, volume, room matrix)
     "admin/live-control.js",  # window.QuizifyAdminLiveControl (phase handlers, lightning, hot seat, scoreboard)
+    "admin/kick-undo.js",   # window.QuizifyAdminKickUndo (kick + undo, #1585)
     "admin.js",
 ]
 

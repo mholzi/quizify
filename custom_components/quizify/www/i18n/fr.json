@@ -139,6 +139,8 @@
     "kickConfirm": "Retirer {name} du salon ?",
     "kickModalTitle": "Retirer le joueur ?",
     "kickConfirmBtn": "Retirer",
+    "kickRemoved": "Tu as retiré {name}",
+    "kickUndo": "Annuler",
     "newGame": "Nouvelle partie",
     "nextGame": "Partie suivante",
     "nextGameSub": "Tout le monde reste",
