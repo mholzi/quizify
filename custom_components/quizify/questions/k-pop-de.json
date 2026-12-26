@@ -1,7 +1,7 @@
 {
   "name": "K-Pop",
   "language": "de",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "music",
   "questions": [
     {
@@ -279,23 +279,23 @@
     },
     {
       "id": "k_pop_de_014",
-      "question": "In welcher Sprache werden die meisten K-Pop-Songs gesungen?",
+      "question": "Wer ist das jüngste Mitglied von BTS?",
       "answers": [
         {
-          "text": "Koreanisch",
+          "text": "Jungkook",
           "correct": true
         },
         {
-          "text": "Japanisch",
+          "text": "V",
           "correct": false
         },
         {
-          "text": "Mandarin",
+          "text": "Jimin",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Englische Sätze im Refrain sind trotzdem beliebt, damit auch Hörer außerhalb Koreas mitsingen können.",
+      "fun_fact": "Weil ihm so vieles gelingt, trägt er den Spitznamen „Golden Maknae“.",
       "category": "K-Pop"
     },
     {
@@ -942,23 +942,23 @@
     },
     {
       "id": "k_pop_de_046",
-      "question": "Wie heißt das berühmteste koreanische Gericht aus fermentiertem Gemüse?",
+      "question": "Welches BTS-Mitglied gilt als Tanzanführer der Gruppe?",
       "answers": [
         {
-          "text": "Kimchi",
+          "text": "J-Hope",
           "correct": true
         },
         {
-          "text": "Sauerkraut",
+          "text": "Jin",
           "correct": false
         },
         {
-          "text": "Miso",
+          "text": "Suga",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Meist besteht es aus Chinakohl mit Chili, Knoblauch und Ingwer. Es steht in Korea fast bei jeder Mahlzeit auf dem Tisch.",
+      "fun_fact": "Schon vor seiner Zeit als Trainee tanzte er in seiner Heimat in einer Streetdance-Crew.",
       "category": "K-Pop"
     },
     {
@@ -1563,44 +1563,44 @@
     },
     {
       "id": "k_pop_de_076",
-      "question": "In welche Richtung liest man koreanische Schrift heute normalerweise?",
+      "question": "Welches BTS-Mitglied sang 2022 bei der Eröffnung der Fußball-WM in Katar den Song „Dreamers“?",
       "answers": [
         {
-          "text": "Von links nach rechts",
+          "text": "Jungkook",
           "correct": true
         },
         {
-          "text": "Von rechts nach links",
+          "text": "Jimin",
           "correct": false
         },
         {
-          "text": "Von unten nach oben",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Früher schrieb man auch in Spalten von oben nach unten, heute ist die Zeilenschrift wie im Deutschen üblich.",
-      "category": "K-Pop"
-    },
-    {
-      "id": "k_pop_de_077",
-      "question": "Welche Netflix-Serie aus Südkorea löste 2021 weltweit einen Hype aus?",
-      "answers": [
-        {
-          "text": "Squid Game",
-          "correct": true
-        },
-        {
-          "text": "Lupin",
-          "correct": false
-        },
-        {
-          "text": "Dark",
+          "text": "V",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Die Serie erschien im September 2021.",
+      "fun_fact": "Er stand dabei gemeinsam mit dem katarischen Sänger Fahad Al Kubaisi auf der Bühne.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_077",
+      "question": "Wie lautet der bürgerliche Name von BTS-Rapper RM?",
+      "answers": [
+        {
+          "text": "Kim Nam-joon",
+          "correct": true
+        },
+        {
+          "text": "Kim Seok-jin",
+          "correct": false
+        },
+        {
+          "text": "Min Yoon-gi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Früher trat er unter dem längeren Namen „Rap Monster“ auf.",
       "category": "K-Pop"
     },
     {
@@ -1626,23 +1626,23 @@
     },
     {
       "id": "k_pop_de_079",
-      "question": "Was ist die Hauptstadt Südkoreas?",
+      "question": "Welches BTS-Mitglied stand 2023 mit dem Solosong „Like Crazy“ auf Platz 1 der US-Charts Billboard Hot 100?",
       "answers": [
         {
-          "text": "Seoul",
+          "text": "Jimin",
           "correct": true
         },
         {
-          "text": "Busan",
+          "text": "Jin",
           "correct": false
         },
         {
-          "text": "Incheon",
+          "text": "RM",
           "correct": false
         }
       ],
-      "difficulty": "easy",
-      "fun_fact": "Fast alle großen K-Pop-Agenturen haben dort ihren Sitz.",
+      "difficulty": "medium",
+      "fun_fact": "Damit führte erstmals ein südkoreanischer Solokünstler diese Charts an.",
       "category": "K-Pop"
     },
     {
@@ -2175,23 +2175,23 @@
     },
     {
       "id": "k_pop_de_106",
-      "question": "Bei welchem Streamingdienst startete der Animationsfilm „KPop Demon Hunters“?",
+      "question": "Welche zwei BTS-Mitglieder stammen aus der Hafenstadt Busan?",
       "answers": [
         {
-          "text": "Netflix",
+          "text": "Jimin und Jungkook",
           "correct": true
         },
         {
-          "text": "Disney+",
+          "text": "V und Suga",
           "correct": false
         },
         {
-          "text": "Prime Video",
+          "text": "RM und Jin",
           "correct": false
         }
       ],
-      "difficulty": "easy",
-      "fun_fact": "Der Film wurde dort zu einem der größten Hits des Jahres.",
+      "difficulty": "medium",
+      "fun_fact": "Einer der beiden studierte dort vor seinem Debüt modernen Tanz an einer Kunstschule.",
       "category": "K-Pop"
     },
     {
@@ -2280,23 +2280,23 @@
     },
     {
       "id": "k_pop_de_111",
-      "question": "Wofür steht das K in K-Pop?",
+      "question": "Aus welcher Stadt stammt BTS-Mitglied J-Hope?",
       "answers": [
         {
-          "text": "Korea",
+          "text": "Gwangju",
           "correct": true
         },
         {
-          "text": "Klassik",
+          "text": "Daegu",
           "correct": false
         },
         {
-          "text": "Kawaii",
+          "text": "Busan",
           "correct": false
         }
       ],
-      "difficulty": "easy",
-      "fun_fact": "Der Begriff fasst Popmusik aus Südkorea zusammen, die Gesang, Tanz und Video eng verbindet.",
+      "difficulty": "hard",
+      "fun_fact": "Seine Herkunft greift er im BTS-Song „Ma City“ selbst auf.",
       "category": "K-Pop"
     },
     {
@@ -2448,23 +2448,23 @@
     },
     {
       "id": "k_pop_de_119",
-      "question": "Wie viele Mitglieder hat die Film-Girlgroup HUNTR/X?",
+      "question": "In welcher historischen K-Drama-Serie von 2016 spielte BTS-Sänger V mit?",
       "answers": [
         {
-          "text": "3",
+          "text": "„Hwarang“",
           "correct": true
         },
         {
-          "text": "4",
+          "text": "„Goblin“",
           "correct": false
         },
         {
-          "text": "5",
+          "text": "„Moon Lovers“",
           "correct": false
         }
       ],
-      "difficulty": "medium",
-      "fun_fact": "Die Mitglieder heißen Rumi, Mira und Zoey.",
+      "difficulty": "hard",
+      "fun_fact": "Für die Serie steuerte er gemeinsam mit Jin auch einen Song zum Soundtrack bei.",
       "category": "K-Pop"
     },
     {
@@ -3279,23 +3279,149 @@
     },
     {
       "id": "k_pop_de_159",
-      "question": "Welche aus Korea stammende Kampfsportart wird weltweit trainiert und ist olympisch?",
+      "question": "Wie heißt das 2022 erschienene Soloalbum von BTS-Mitglied J-Hope?",
       "answers": [
         {
-          "text": "Taekwondo",
+          "text": "„Jack in the Box“",
           "correct": true
         },
         {
-          "text": "Judo",
+          "text": "„Indigo“",
           "correct": false
         },
         {
-          "text": "Kendo",
+          "text": "„Layover“",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vorab erschien daraus die Single „More“.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_160",
+      "question": "Wer ist der Leader von BTS?",
+      "answers": [
+        {
+          "text": "RM",
+          "correct": true
+        },
+        {
+          "text": "Jin",
+          "correct": false
+        },
+        {
+          "text": "Suga",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Der Name bedeutet in etwa „Weg des Fußes und der Faust“.",
+      "fun_fact": "Er hat sich sein Englisch zu großen Teilen mit der US-Serie „Friends“ beigebracht.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_161",
+      "question": "Welches BTS-Mitglied ist das älteste der Gruppe?",
+      "answers": [
+        {
+          "text": "Jin",
+          "correct": true
+        },
+        {
+          "text": "Suga",
+          "correct": false
+        },
+        {
+          "text": "RM",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er wurde 1992 geboren und studierte Schauspiel an der Konkuk-Universität.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_162",
+      "question": "Wie heißt Sänger V von BTS mit bürgerlichem Namen?",
+      "answers": [
+        {
+          "text": "Kim Tae-hyung",
+          "correct": true
+        },
+        {
+          "text": "Jeon Jung-kook",
+          "correct": false
+        },
+        {
+          "text": "Park Ji-min",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sein Künstlername soll für „Victory“, also Sieg, stehen.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_163",
+      "question": "Unter welchem Alias veröffentlicht BTS-Rapper Suga seine Solo-Musik?",
+      "answers": [
+        {
+          "text": "Agust D",
+          "correct": true
+        },
+        {
+          "text": "Runch Randa",
+          "correct": false
+        },
+        {
+          "text": "Supreme Boi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Liest man den Namen rückwärts, ergibt sich „DT Suga“, wobei DT für seine Heimatstadt Daegu (Daegu Town) steht.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_164",
+      "question": "Welches BTS-Mitglied trug 2024 vor den Olympischen Spielen in Paris die olympische Fackel?",
+      "answers": [
+        {
+          "text": "Jin",
+          "correct": true
+        },
+        {
+          "text": "V",
+          "correct": false
+        },
+        {
+          "text": "Jimin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sein Abschnitt des Fackellaufs führte am französischen Nationalfeiertag am Louvre vorbei.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_de_165",
+      "question": "Von welcher Position im Basketball leitet sich der Künstlername von BTS-Rapper Suga ab?",
+      "answers": [
+        {
+          "text": "Shooting Guard",
+          "correct": true
+        },
+        {
+          "text": "Point Guard",
+          "correct": false
+        },
+        {
+          "text": "Small Forward",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Name setzt sich aus den ersten Silben der englischen Bezeichnung in koreanischer Aussprache zusammen.",
       "category": "K-Pop"
     }
   ]
