@@ -56,7 +56,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-Seven Themes, Four Languages** — 13,619 questions across 94 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-two French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval). Mix them, filter them, swap mid-session.
+**Twenty-Seven Themes, Four Languages** — 13,939 questions across 96 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, K-Pop). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -345,7 +345,7 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **13,619 questions across 94 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day and Carnaval packs.
+Quizify ships with **13,939 questions across 96 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop packs.
 
 | Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français |
 |-------|-------------|-------------|-------------|-------------|
@@ -372,7 +372,7 @@ Quizify ships with **13,619 questions across 94 themed packs in 27 themes**, in 
 | 💘 **Valentinstag / Valentine's Day / San Valentín / Saint-Valentin** | 160 | 160 | 160 | 160 |
 | 🏮 **Sankt Martin** | 54 | – | – | – |
 | 🎭 **Karneval / Mardi Gras / Carnaval** | 160 | 160 | 160 | 160 |
-| 🎤 **K-Pop** | 159 | 161 | – | – |
+| 🎤 **K-Pop** | 159 | 161 | 160 | 160 |
 | 👑 **Royal Gossip** | 144 | – | – | – |
 | 🦃 **Thanksgiving** | – | 100 | – | – |
 | 🏈 **Super Bowl** | – | 100 | – | – |
@@ -592,7 +592,7 @@ Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a J
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with twenty-two French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day and Carnaval). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all four languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all four languages.
 </details>
 
 <details>
