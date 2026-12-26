@@ -1,0 +1,3323 @@
+{
+  "name": "K-Pop",
+  "language": "fr",
+  "version": "1.0",
+  "theme": "music",
+  "questions": [
+    {
+      "id": "k_pop_fr_001",
+      "question": "Comment s'appelle le fandom de BTS ?",
+      "answers": [
+        {
+          "text": "ARMY",
+          "correct": true
+        },
+        {
+          "text": "BLINK",
+          "correct": false
+        },
+        {
+          "text": "CARAT",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom est l'acronyme de « Adorable Representative M.C. for Youth ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_002",
+      "question": "Qui est le leader de BTS ?",
+      "answers": [
+        {
+          "text": "RM",
+          "correct": true
+        },
+        {
+          "text": "Jin",
+          "correct": false
+        },
+        {
+          "text": "Suga",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il a raconté avoir beaucoup appris l'anglais en regardant la série « Friends ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_003",
+      "question": "Quel membre de BTS est l'aîné du groupe ?",
+      "answers": [
+        {
+          "text": "Jin",
+          "correct": true
+        },
+        {
+          "text": "Suga",
+          "correct": false
+        },
+        {
+          "text": "J-Hope",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Né en 1992, il a aussi été le premier à partir au service militaire, fin 2022.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_004",
+      "question": "Quel membre de BTS est le « maknae », c'est-à-dire le plus jeune ?",
+      "answers": [
+        {
+          "text": "Jungkook",
+          "correct": true
+        },
+        {
+          "text": "V",
+          "correct": false
+        },
+        {
+          "text": "Jimin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est né en 1997 à Busan et avait 15 ans au moment des débuts du groupe.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_005",
+      "question": "Sous quel autre nom le rappeur Suga publie-t-il ses projets en solo ?",
+      "answers": [
+        {
+          "text": "Agust D",
+          "correct": true
+        },
+        {
+          "text": "Supreme Boi",
+          "correct": false
+        },
+        {
+          "text": "Rap Monster",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom se lit à l'envers comme « DT Suga », DT désignant sa ville natale, Daegu.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_006",
+      "question": "Quel membre de BTS a sorti l'album solo « Jack in the Box » en 2022 ?",
+      "answers": [
+        {
+          "text": "J-Hope",
+          "correct": true
+        },
+        {
+          "text": "RM",
+          "correct": false
+        },
+        {
+          "text": "Jimin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La même année, il a été tête d'affiche du festival Lollapalooza à Chicago.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_007",
+      "question": "Quel membre de BTS a pour nom de scène une seule lettre de l'alphabet ?",
+      "answers": [
+        {
+          "text": "V",
+          "correct": true
+        },
+        {
+          "text": "J",
+          "correct": false
+        },
+        {
+          "text": "K",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son vrai nom est Kim Tae-hyung.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_008",
+      "question": "Quel est le titre du premier album solo de Jimin, sorti en 2023 ?",
+      "answers": [
+        {
+          "text": "« Face »",
+          "correct": true
+        },
+        {
+          "text": "« Indigo »",
+          "correct": false
+        },
+        {
+          "text": "« Layover »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son titre « Like Crazy » a atteint la première place du Billboard Hot 100.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_009",
+      "question": "Quel membre de BTS a signé l'album solo « Layover » en 2023 ?",
+      "answers": [
+        {
+          "text": "V",
+          "correct": true
+        },
+        {
+          "text": "Jin",
+          "correct": false
+        },
+        {
+          "text": "Jungkook",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'album mise sur une ambiance douce, teintée de jazz et de R&B.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_010",
+      "question": "Comment s'intitule le premier album solo de Jungkook, paru en 2023 ?",
+      "answers": [
+        {
+          "text": "« Golden »",
+          "correct": true
+        },
+        {
+          "text": "« Face »",
+          "correct": false
+        },
+        {
+          "text": "« D-Day »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il contient le tube « Seven », enregistré avec la rappeuse Latto.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_011",
+      "question": "Quel membre de BTS a publié l'album solo « Indigo » fin 2022 ?",
+      "answers": [
+        {
+          "text": "RM",
+          "correct": true
+        },
+        {
+          "text": "J-Hope",
+          "correct": false
+        },
+        {
+          "text": "Suga",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chanteuse américaine Erykah Badu figure parmi les invités du disque.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_012",
+      "question": "Avec quel single Jin a-t-il dit au revoir aux fans en 2022, avant son service militaire ?",
+      "answers": [
+        {
+          "text": "« The Astronaut »",
+          "correct": true
+        },
+        {
+          "text": "« Like Crazy »",
+          "correct": false
+        },
+        {
+          "text": "« Slow Dancing »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chanson a été coécrite avec le groupe Coldplay.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_013",
+      "question": "Quel membre de BTS a porté la flamme olympique à Paris en juillet 2024 ?",
+      "answers": [
+        {
+          "text": "Jin",
+          "correct": true
+        },
+        {
+          "text": "RM",
+          "correct": false
+        },
+        {
+          "text": "Jimin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son relais passait près du musée du Louvre, devant de nombreux fans.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_014",
+      "question": "Qui a interprété « Dreamers » à l'ouverture de la Coupe du monde 2022 au Qatar ?",
+      "answers": [
+        {
+          "text": "Jungkook",
+          "correct": true
+        },
+        {
+          "text": "Taeyang",
+          "correct": false
+        },
+        {
+          "text": "Jackson Wang",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il chantait en duo avec l'artiste qatari Fahad Al Kubaisi.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_015",
+      "question": "Quel membre de BTS a joué dans le drama historique « Hwarang » ?",
+      "answers": [
+        {
+          "text": "V",
+          "correct": true
+        },
+        {
+          "text": "Suga",
+          "correct": false
+        },
+        {
+          "text": "RM",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La série se déroule à l'époque du royaume de Silla.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_016",
+      "question": "Quelle ville du sud de la Corée a vu naître Jimin et Jungkook ?",
+      "answers": [
+        {
+          "text": "Busan",
+          "correct": true
+        },
+        {
+          "text": "Daegu",
+          "correct": false
+        },
+        {
+          "text": "Gwangju",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est le plus grand port du pays.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_017",
+      "question": "Que signifie « Bangtan Sonyeondan », le nom coréen de BTS ?",
+      "answers": [
+        {
+          "text": "Les boy-scouts pare-balles",
+          "correct": true
+        },
+        {
+          "text": "Les étoiles de la nuit",
+          "correct": false
+        },
+        {
+          "text": "Les enfants de Séoul",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le sigle BTS a ensuite reçu une seconde lecture : « Beyond The Scene ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_018",
+      "question": "Avec quel titre BTS a-t-il fait ses débuts en 2013 ?",
+      "answers": [
+        {
+          "text": "« No More Dream »",
+          "correct": true
+        },
+        {
+          "text": "« Boy In Luv »",
+          "correct": false
+        },
+        {
+          "text": "« Danger »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson invite les jeunes à poursuivre leurs propres rêves.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_019",
+      "question": "Quel single en anglais a offert à BTS sa première place de numéro un du Billboard Hot 100 en 2020 ?",
+      "answers": [
+        {
+          "text": "« Dynamite »",
+          "correct": true
+        },
+        {
+          "text": "« Butter »",
+          "correct": false
+        },
+        {
+          "text": "« Permission to Dance »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce morceau disco-pop a aussi valu au groupe une nomination aux Grammy Awards.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_020",
+      "question": "Avec quel groupe britannique BTS a-t-il enregistré « My Universe » en 2021 ?",
+      "answers": [
+        {
+          "text": "Coldplay",
+          "correct": true
+        },
+        {
+          "text": "Muse",
+          "correct": false
+        },
+        {
+          "text": "Arctic Monkeys",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le titre figure sur l'album « Music of the Spheres ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_021",
+      "question": "Quelle chanteuse américaine accompagne BTS sur « Boy With Luv » ?",
+      "answers": [
+        {
+          "text": "Halsey",
+          "correct": true
+        },
+        {
+          "text": "Billie Eilish",
+          "correct": false
+        },
+        {
+          "text": "Ariana Grande",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson est sortie en 2019.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_022",
+      "question": "Dans quelle enceinte BTS a-t-il donné deux concerts en région parisienne en juin 2019 ?",
+      "answers": [
+        {
+          "text": "Le Stade de France",
+          "correct": true
+        },
+        {
+          "text": "Paris La Défense Arena",
+          "correct": false
+        },
+        {
+          "text": "Le Parc des Princes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ces dates faisaient partie de la tournée « Love Yourself: Speak Yourself ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_023",
+      "question": "Devant quelle organisation RM a-t-il prononcé en 2018 un discours encourageant les jeunes à s'exprimer ?",
+      "answers": [
+        {
+          "text": "Les Nations unies",
+          "correct": true
+        },
+        {
+          "text": "Le Parlement européen",
+          "correct": false
+        },
+        {
+          "text": "Le Forum économique de Davos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ce discours s'inscrivait dans le prolongement de la campagne « Love Myself » menée avec l'UNICEF.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_024",
+      "question": "Quel mot, lié à la couleur violette, V a-t-il inventé pour les fans ?",
+      "answers": [
+        {
+          "text": "Borahae",
+          "correct": true
+        },
+        {
+          "text": "Daebak",
+          "correct": false
+        },
+        {
+          "text": "Hwaiting",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il mêle « bora » (violet) et « saranghae » (je t'aime).",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_025",
+      "question": "Comment s'appelait l'agence de BTS avant de devenir HYBE en 2021 ?",
+      "answers": [
+        {
+          "text": "Big Hit Entertainment",
+          "correct": true
+        },
+        {
+          "text": "Pledis Entertainment",
+          "correct": false
+        },
+        {
+          "text": "Source Music",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle avait été fondée par le producteur Bang Si-hyuk.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_026",
+      "question": "Comment s'appelle le fandom de BLACKPINK ?",
+      "answers": [
+        {
+          "text": "BLINK",
+          "correct": true
+        },
+        {
+          "text": "ONCE",
+          "correct": false
+        },
+        {
+          "text": "MIDZY",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot réunit le début de « black » et la fin de « pink ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_027",
+      "question": "Au sein de quelle agence BLACKPINK a-t-il débuté en 2016 ?",
+      "answers": [
+        {
+          "text": "YG Entertainment",
+          "correct": true
+        },
+        {
+          "text": "SM Entertainment",
+          "correct": false
+        },
+        {
+          "text": "Cube Entertainment",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'était le premier nouveau girl group de l'agence depuis 2NE1.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_028",
+      "question": "De quel pays Lisa, membre de BLACKPINK, est-elle originaire ?",
+      "answers": [
+        {
+          "text": "La Thaïlande",
+          "correct": true
+        },
+        {
+          "text": "Le Vietnam",
+          "correct": false
+        },
+        {
+          "text": "Les Philippines",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est arrivée en Corée adolescente pour suivre la formation de l'agence.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_029",
+      "question": "Quelle membre de BLACKPINK est née en Nouvelle-Zélande et a grandi en Australie ?",
+      "answers": [
+        {
+          "text": "Rosé",
+          "correct": true
+        },
+        {
+          "text": "Jisoo",
+          "correct": false
+        },
+        {
+          "text": "Lisa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a passé une audition à Sydney avant de partir s'entraîner à Séoul.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_030",
+      "question": "Quelle membre de BLACKPINK a sorti le titre solo « Flower » en 2023 ?",
+      "answers": [
+        {
+          "text": "Jisoo",
+          "correct": true
+        },
+        {
+          "text": "Jennie",
+          "correct": false
+        },
+        {
+          "text": "Rosé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le geste de la fleur de la chorégraphie a été largement repris en ligne.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_031",
+      "question": "Quelle membre de BLACKPINK a lancé sa carrière solo en 2018 avec un single intitulé « Solo » ?",
+      "answers": [
+        {
+          "text": "Jennie",
+          "correct": true
+        },
+        {
+          "text": "Lisa",
+          "correct": false
+        },
+        {
+          "text": "Jisoo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle avait passé une partie de son enfance en Nouvelle-Zélande.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_032",
+      "question": "Avec quelle star Rosé a-t-elle chanté le tube « APT. » en 2024 ?",
+      "answers": [
+        {
+          "text": "Bruno Mars",
+          "correct": true
+        },
+        {
+          "text": "The Weeknd",
+          "correct": false
+        },
+        {
+          "text": "Harry Styles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le titre s'inspire d'un jeu à boire coréen.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_033",
+      "question": "Quel objet la tête du lightstick officiel de BLACKPINK évoque-t-elle ?",
+      "answers": [
+        {
+          "text": "Un marteau",
+          "correct": true
+        },
+        {
+          "text": "Une couronne",
+          "correct": false
+        },
+        {
+          "text": "Une étoile",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il ressemble à un marteau-jouet décoré de cœurs.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_034",
+      "question": "Quel documentaire Netflix de 2020 est consacré à BLACKPINK ?",
+      "answers": [
+        {
+          "text": "« Light Up the Sky »",
+          "correct": true
+        },
+        {
+          "text": "« Burn the Stage »",
+          "correct": false
+        },
+        {
+          "text": "« Break the Silence »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il suit les quatre artistes de leurs années de formation jusqu'aux grandes scènes.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_035",
+      "question": "À quel festival californien BLACKPINK est-il devenu en 2019 le premier girl group de K-pop programmé ?",
+      "answers": [
+        {
+          "text": "Coachella",
+          "correct": true
+        },
+        {
+          "text": "Lollapalooza",
+          "correct": false
+        },
+        {
+          "text": "Outside Lands",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le groupe y est revenu en 2023 comme tête d'affiche.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_036",
+      "question": "À quel gala caritatif parisien BLACKPINK s'est-il produit en janvier 2023 ?",
+      "answers": [
+        {
+          "text": "Le Gala des Pièces Jaunes",
+          "correct": true
+        },
+        {
+          "text": "Le concert des Enfoirés",
+          "correct": false
+        },
+        {
+          "text": "La soirée du Sidaction",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La soirée récolte des fonds pour les enfants et adolescents hospitalisés.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_037",
+      "question": "Dans quel stade BLACKPINK a-t-il donné un concert en juillet 2023, près de Paris ?",
+      "answers": [
+        {
+          "text": "Le Stade de France",
+          "correct": true
+        },
+        {
+          "text": "Le stade Charléty",
+          "correct": false
+        },
+        {
+          "text": "Le Parc des Princes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce concert avait lieu pendant la tournée mondiale « Born Pink ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_038",
+      "question": "De quelle maison française Jisoo est-elle devenue ambassadrice mondiale en 2021 ?",
+      "answers": [
+        {
+          "text": "Dior",
+          "correct": true
+        },
+        {
+          "text": "Hermès",
+          "correct": false
+        },
+        {
+          "text": "Givenchy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa présence aux défilés parisiens attire des foules de fans.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_039",
+      "question": "Pour quelle maison de couture française Jennie est-elle devenue une ambassadrice emblématique ?",
+      "answers": [
+        {
+          "text": "Chanel",
+          "correct": true
+        },
+        {
+          "text": "Balenciaga",
+          "correct": false
+        },
+        {
+          "text": "Lanvin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La presse coréenne l'a même surnommée « Chanel humaine ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_040",
+      "question": "Avec quelle chanteuse BLACKPINK a-t-il enregistré « Ice Cream » en 2020 ?",
+      "answers": [
+        {
+          "text": "Selena Gomez",
+          "correct": true
+        },
+        {
+          "text": "Cardi B",
+          "correct": false
+        },
+        {
+          "text": "Katy Perry",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson est sortie à la fin de l'été 2020.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_041",
+      "question": "Sur quelle chanson de 2020 Lady Gaga a-t-elle invité BLACKPINK ?",
+      "answers": [
+        {
+          "text": "« Sour Candy »",
+          "correct": true
+        },
+        {
+          "text": "« Rain on Me »",
+          "correct": false
+        },
+        {
+          "text": "« Stupid Love »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le morceau figure sur l'album « Chromatica ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_042",
+      "question": "Quelle chanteuse britannique a invité BLACKPINK sur « Kiss and Make Up » en 2018 ?",
+      "answers": [
+        {
+          "text": "Dua Lipa",
+          "correct": true
+        },
+        {
+          "text": "Adele",
+          "correct": false
+        },
+        {
+          "text": "Charli XCX",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson mêle des paroles en anglais et en coréen.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_043",
+      "question": "Quelle émission de 2015 a servi à sélectionner les membres de TWICE ?",
+      "answers": [
+        {
+          "text": "Sixteen",
+          "correct": true
+        },
+        {
+          "text": "Produce 101",
+          "correct": false
+        },
+        {
+          "text": "K-pop Star",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seize candidates étaient en lice au départ.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_044",
+      "question": "Comment s'appelle le fandom de TWICE ?",
+      "answers": [
+        {
+          "text": "ONCE",
+          "correct": true
+        },
+        {
+          "text": "STAY",
+          "correct": false
+        },
+        {
+          "text": "SONE",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "L'idée : si les fans aiment le groupe une fois, il leur rendra deux fois cet amour.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_045",
+      "question": "Quelle chanson de TWICE a fait de la réplique « shy shy shy » un phénomène en Corée ?",
+      "answers": [
+        {
+          "text": "« Cheer Up »",
+          "correct": true
+        },
+        {
+          "text": "« TT »",
+          "correct": false
+        },
+        {
+          "text": "« Likey »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La phrase, prononcée par Sana, a été imitée partout à la télévision.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_046",
+      "question": "Qui est la leader de TWICE ?",
+      "answers": [
+        {
+          "text": "Jihyo",
+          "correct": true
+        },
+        {
+          "text": "Nayeon",
+          "correct": false
+        },
+        {
+          "text": "Jeongyeon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle s'était entraînée une dizaine d'années chez JYP avant ses débuts.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_047",
+      "question": "Quelle membre de TWICE est originaire de Taïwan ?",
+      "answers": [
+        {
+          "text": "Tzuyu",
+          "correct": true
+        },
+        {
+          "text": "Mina",
+          "correct": false
+        },
+        {
+          "text": "Dahyun",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle est la plus jeune du groupe.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_048",
+      "question": "Laquelle de ces artistes de TWICE est japonaise ?",
+      "answers": [
+        {
+          "text": "Momo",
+          "correct": true
+        },
+        {
+          "text": "Chaeyoung",
+          "correct": false
+        },
+        {
+          "text": "Jihyo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe compte aussi Sana et Mina parmi ses membres venues du Japon.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_049",
+      "question": "De quelle agence relèvent les débuts de TWICE et de Stray Kids ?",
+      "answers": [
+        {
+          "text": "JYP Entertainment",
+          "correct": true
+        },
+        {
+          "text": "KQ Entertainment",
+          "correct": false
+        },
+        {
+          "text": "Starship Entertainment",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les deux groupes sont nés d'émissions de survie.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_050",
+      "question": "De quel fondateur les initiales ont-elles donné son nom à l'agence JYP ?",
+      "answers": [
+        {
+          "text": "Park Jin-young",
+          "correct": true
+        },
+        {
+          "text": "Jung Yong-hwa",
+          "correct": false
+        },
+        {
+          "text": "Yoon Jong-shin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est lui-même chanteur et auteur-compositeur.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_051",
+      "question": "Qui a fondé SM Entertainment ?",
+      "answers": [
+        {
+          "text": "Lee Soo-man",
+          "correct": true
+        },
+        {
+          "text": "Yang Hyun-suk",
+          "correct": false
+        },
+        {
+          "text": "Bang Si-hyuk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'agence est considérée comme pionnière du système de formation des idoles.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_052",
+      "question": "Quel fondateur de YG Entertainment a fait partie de Seo Taiji and Boys ?",
+      "answers": [
+        {
+          "text": "Yang Hyun-suk",
+          "correct": true
+        },
+        {
+          "text": "Lee Soo-man",
+          "correct": false
+        },
+        {
+          "text": "Han Sung-ho",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il a créé son agence après la séparation du trio en 1996.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_053",
+      "question": "Quelle agence a lancé EXO, SHINee et Girls' Generation ?",
+      "answers": [
+        {
+          "text": "SM Entertainment",
+          "correct": true
+        },
+        {
+          "text": "YG Entertainment",
+          "correct": false
+        },
+        {
+          "text": "FNC Entertainment",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle a aussi lancé Super Junior et Red Velvet.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_054",
+      "question": "Lors de la première venue de la tournée SMTown à Paris, dans quelle salle les artistes de SM se sont-ils produits ?",
+      "answers": [
+        {
+          "text": "Le Zénith",
+          "correct": true
+        },
+        {
+          "text": "L'Olympia",
+          "correct": false
+        },
+        {
+          "text": "Le Bataclan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Un flashmob de fans devant le Louvre avait réclamé, avec succès, une date supplémentaire.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_055",
+      "question": "En quelle année la tournée SMTown a-t-elle fait étape à Paris pour la première fois ?",
+      "type": "estimate",
+      "answer": 2011,
+      "min": 1995,
+      "max": 2025,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "Ces concerts ont marqué les esprits comme une arrivée spectaculaire de la K-pop en France.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_056",
+      "question": "Quel événement consacré à la culture coréenne s'est tenu à Bercy en juin 2016 ?",
+      "answers": [
+        {
+          "text": "KCON",
+          "correct": true
+        },
+        {
+          "text": "MAMA",
+          "correct": false
+        },
+        {
+          "text": "Music Bank",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cette édition s'inscrivait dans les années croisées France-Corée.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_057",
+      "question": "Dans quel festival parisien Stray Kids a-t-il été tête d'affiche en 2023 ?",
+      "answers": [
+        {
+          "text": "Lollapalooza Paris",
+          "correct": true
+        },
+        {
+          "text": "Rock en Seine",
+          "correct": false
+        },
+        {
+          "text": "Solidays",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le festival se tenait à l'hippodrome de Longchamp.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_058",
+      "question": "Comment s'appelle le fandom de Stray Kids ?",
+      "answers": [
+        {
+          "text": "STAY",
+          "correct": true
+        },
+        {
+          "text": "ATINY",
+          "correct": false
+        },
+        {
+          "text": "ENGENE",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le mot signifie « reste » en anglais.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_059",
+      "question": "Comment se nomme le trio de production interne à Stray Kids ?",
+      "answers": [
+        {
+          "text": "3RACHA",
+          "correct": true
+        },
+        {
+          "text": "Danceracha",
+          "correct": false
+        },
+        {
+          "text": "Vocalracha",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il réunit Bang Chan, Changbin et Han.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_060",
+      "question": "Quel membre de Stray Kids, né en Australie, est connu pour sa voix très grave ?",
+      "answers": [
+        {
+          "text": "Felix",
+          "correct": true
+        },
+        {
+          "text": "Hyunjin",
+          "correct": false
+        },
+        {
+          "text": "Seungmin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est devenu ambassadeur de la maison Louis Vuitton en 2023.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_061",
+      "question": "Qui est le leader de Stray Kids ?",
+      "answers": [
+        {
+          "text": "Bang Chan",
+          "correct": true
+        },
+        {
+          "text": "Lee Know",
+          "correct": false
+        },
+        {
+          "text": "I.N",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il a grandi à Sydney avant de rejoindre JYP.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_062",
+      "question": "Quel titre de 2020 de Stray Kids file la métaphore de la cuisine ?",
+      "answers": [
+        {
+          "text": "« God's Menu »",
+          "correct": true
+        },
+        {
+          "text": "« Miroh »",
+          "correct": false
+        },
+        {
+          "text": "« Thunderous »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe y compare ses chansons aux plats d'un chef.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_063",
+      "question": "Comment s'appelle le fandom de SEVENTEEN ?",
+      "answers": [
+        {
+          "text": "CARAT",
+          "correct": true
+        },
+        {
+          "text": "Shawol",
+          "correct": false
+        },
+        {
+          "text": "MOA",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le carat est l'unité de masse des pierres précieuses.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_064",
+      "question": "Avec combien de membres SEVENTEEN a-t-il fait ses débuts ?",
+      "type": "estimate",
+      "answer": 13,
+      "min": 3,
+      "max": 30,
+      "unit": "membres",
+      "difficulty": "medium",
+      "fun_fact": "Malgré son nom, le groupe n'a jamais débuté à dix-sept.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_065",
+      "question": "Sur combien d'unités, dont le hip-hop et le chant, repose l'organisation de SEVENTEEN ?",
+      "answers": [
+        {
+          "text": "Trois",
+          "correct": true
+        },
+        {
+          "text": "Deux",
+          "correct": false
+        },
+        {
+          "text": "Cinq",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La troisième unité est consacrée à la performance.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_066",
+      "question": "Avec quelle chanson SEVENTEEN a-t-il débuté en 2015 ?",
+      "answers": [
+        {
+          "text": "« Adore U »",
+          "correct": true
+        },
+        {
+          "text": "« Very Nice »",
+          "correct": false
+        },
+        {
+          "text": "« Don't Wanna Cry »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le membre Woozi a participé à son écriture.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_067",
+      "question": "Au sein de quelle agence SEVENTEEN a-t-il fait ses débuts ?",
+      "answers": [
+        {
+          "text": "Pledis Entertainment",
+          "correct": true
+        },
+        {
+          "text": "Woollim Entertainment",
+          "correct": false
+        },
+        {
+          "text": "DSP Media",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pledis a rejoint le groupe HYBE en 2020.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_068",
+      "question": "En combien de sous-groupes EXO était-il divisé à ses débuts, entre chansons en coréen et en mandarin ?",
+      "answers": [
+        {
+          "text": "Deux",
+          "correct": true
+        },
+        {
+          "text": "Trois",
+          "correct": false
+        },
+        {
+          "text": "Quatre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ils s'appelaient EXO-K et EXO-M.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_069",
+      "question": "Quel terme d'astronomie a inspiré le nom du boys band EXO ?",
+      "answers": [
+        {
+          "text": "Exoplanète",
+          "correct": true
+        },
+        {
+          "text": "Exosphère",
+          "correct": false
+        },
+        {
+          "text": "Équinoxe",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les membres ont été présentés comme venus d'une planète lointaine.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_070",
+      "question": "Quel titre de 2013 a propulsé EXO au sommet ?",
+      "answers": [
+        {
+          "text": "« Growl »",
+          "correct": true
+        },
+        {
+          "text": "« Love Shot »",
+          "correct": false
+        },
+        {
+          "text": "« Ko Ko Bop »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son clip, tourné comme en un seul plan, a beaucoup marqué.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_071",
+      "question": "Comment s'appelle le fandom d'EXO ?",
+      "answers": [
+        {
+          "text": "EXO-L",
+          "correct": true
+        },
+        {
+          "text": "EXO-S",
+          "correct": false
+        },
+        {
+          "text": "EXO-Z",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La lettre renvoie au mot « Love ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_072",
+      "question": "Quel groupe a chanté « Ring Ding Dong » ?",
+      "answers": [
+        {
+          "text": "SHINee",
+          "correct": true
+        },
+        {
+          "text": "2PM",
+          "correct": false
+        },
+        {
+          "text": "BEAST",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le refrain est réputé pour rester en tête, au point d'inquiéter les lycéens avant leurs examens.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_073",
+      "question": "Avec quelle chanson SHINee a-t-il fait ses débuts en 2008 ?",
+      "answers": [
+        {
+          "text": "« Replay »",
+          "correct": true
+        },
+        {
+          "text": "« Lucifer »",
+          "correct": false
+        },
+        {
+          "text": "« Sherlock »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le titre raconte une histoire d'amour avec une femme plus âgée.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_074",
+      "question": "Avec quel titre Girls' Generation a-t-il débuté en 2007 ?",
+      "answers": [
+        {
+          "text": "« Into the New World »",
+          "correct": true
+        },
+        {
+          "text": "« Gee »",
+          "correct": false
+        },
+        {
+          "text": "« Genie »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chanson est ensuite devenue un hymne repris lors de rassemblements en Corée.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_075",
+      "question": "Quel girl group a signé le méga-tube « Gee » en 2009 ?",
+      "answers": [
+        {
+          "text": "Girls' Generation",
+          "correct": true
+        },
+        {
+          "text": "KARA",
+          "correct": false
+        },
+        {
+          "text": "After School",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les jeans skinny colorés du clip ont lancé une mode.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_076",
+      "question": "Comment appelle-t-on les fans de Girls' Generation ?",
+      "answers": [
+        {
+          "text": "SONE",
+          "correct": true
+        },
+        {
+          "text": "ELF",
+          "correct": false
+        },
+        {
+          "text": "Cassiopeia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le nom évoque « so-won », qui signifie « souhait » en coréen.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_077",
+      "question": "Qui est la leader de Girls' Generation ?",
+      "answers": [
+        {
+          "text": "Taeyeon",
+          "correct": true
+        },
+        {
+          "text": "Yoona",
+          "correct": false
+        },
+        {
+          "text": "Tiffany",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle mène aussi une carrière solo très suivie.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_078",
+      "question": "Quel titre de 2009 a été le grand succès de Super Junior à travers l'Asie ?",
+      "answers": [
+        {
+          "text": "« Sorry, Sorry »",
+          "correct": true
+        },
+        {
+          "text": "« Mr. Simple »",
+          "correct": false
+        },
+        {
+          "text": "« Bonamana »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa chorégraphie, avec les mains frottées, a été copiée partout.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_079",
+      "question": "Comment s'appelle le fandom de Super Junior ?",
+      "answers": [
+        {
+          "text": "ELF",
+          "correct": true
+        },
+        {
+          "text": "Inspirit",
+          "correct": false
+        },
+        {
+          "text": "Primadonna",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "C'est l'abréviation de « Ever Lasting Friends ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_080",
+      "question": "Quel groupe a interprété « Fantastic Baby » ?",
+      "answers": [
+        {
+          "text": "BIGBANG",
+          "correct": true
+        },
+        {
+          "text": "Block B",
+          "correct": false
+        },
+        {
+          "text": "B.A.P",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son « boom shakalaka » est repris par tout le public en concert.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_081",
+      "question": "Quel membre de BIGBANG est surnommé « GD » ?",
+      "answers": [
+        {
+          "text": "G-Dragon",
+          "correct": true
+        },
+        {
+          "text": "Taeyang",
+          "correct": false
+        },
+        {
+          "text": "Daesung",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son vrai nom est Kwon Ji-yong.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_082",
+      "question": "Comment s'appelle le fandom de BIGBANG ?",
+      "answers": [
+        {
+          "text": "VIP",
+          "correct": true
+        },
+        {
+          "text": "A+",
+          "correct": false
+        },
+        {
+          "text": "Elite",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Leur lightstick a la forme d'une couronne.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_083",
+      "question": "Quel quatuor féminin a interprété « I Am the Best » ?",
+      "answers": [
+        {
+          "text": "2NE1",
+          "correct": true
+        },
+        {
+          "text": "Miss A",
+          "correct": false
+        },
+        {
+          "text": "Sistar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La chanson, sortie en 2011, incarne le style « girl crush ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_084",
+      "question": "Qui était la leader de 2NE1 ?",
+      "answers": [
+        {
+          "text": "CL",
+          "correct": true
+        },
+        {
+          "text": "Minzy",
+          "correct": false
+        },
+        {
+          "text": "Bom",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle a passé une partie de son enfance en France et au Japon.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_085",
+      "question": "Dans quel pays Sandara Park, membre de 2NE1, est-elle d'abord devenue célèbre ?",
+      "answers": [
+        {
+          "text": "Les Philippines",
+          "correct": true
+        },
+        {
+          "text": "L'Indonésie",
+          "correct": false
+        },
+        {
+          "text": "La Malaisie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle y avait été révélée par une émission de talents.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_086",
+      "question": "Quel girl group coréen est entré le premier dans le Billboard Hot 100 américain, en 2009 ?",
+      "answers": [
+        {
+          "text": "Wonder Girls",
+          "correct": true
+        },
+        {
+          "text": "Girls' Generation",
+          "correct": false
+        },
+        {
+          "text": "2NE1",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'était avec la version anglaise de « Nobody ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_087",
+      "question": "Quelle chanteuse, lancée par SM en 2000 à 13 ans, est aussi devenue une star au Japon ?",
+      "answers": [
+        {
+          "text": "BoA",
+          "correct": true
+        },
+        {
+          "text": "Lee Hyori",
+          "correct": false
+        },
+        {
+          "text": "Baek Ji-young",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On la surnomme souvent la « reine de la K-pop ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_088",
+      "question": "Quel chanteur et acteur coréen tient le rôle principal du film hollywoodien « Ninja Assassin » ?",
+      "answers": [
+        {
+          "text": "Rain",
+          "correct": true
+        },
+        {
+          "text": "Se7en",
+          "correct": false
+        },
+        {
+          "text": "Kangta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le film est sorti en 2009.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_089",
+      "question": "En quelle année Seo Taiji and Boys, souvent vu comme le point de départ de la K-pop moderne, a-t-il débuté ?",
+      "type": "estimate",
+      "answer": 1992,
+      "min": 1970,
+      "max": 2010,
+      "unit": "année",
+      "difficulty": "medium",
+      "fun_fact": "Le jury de leur première émission de télévision leur avait donné une note très faible.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_090",
+      "question": "Quel boys band lancé par SM en 1996 est vu comme le modèle de la première génération d'idoles ?",
+      "answers": [
+        {
+          "text": "H.O.T.",
+          "correct": true
+        },
+        {
+          "text": "g.o.d",
+          "correct": false
+        },
+        {
+          "text": "Sechs Kies",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Son nom signifie « High-five Of Teenagers ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_091",
+      "question": "Quel trio féminin fut le premier grand succès de SM côté girl groups, en 1997 ?",
+      "answers": [
+        {
+          "text": "S.E.S.",
+          "correct": true
+        },
+        {
+          "text": "Fin.K.L",
+          "correct": false
+        },
+        {
+          "text": "Baby V.O.X",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son nom reprend les initiales des trois chanteuses : Sea, Eugene et Shoo.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_092",
+      "question": "Quel groupe de la première génération, débuté en 1998, est célèbre pour avoir gardé la même formation malgré les changements d'agence ?",
+      "answers": [
+        {
+          "text": "Shinhwa",
+          "correct": true
+        },
+        {
+          "text": "H.O.T.",
+          "correct": false
+        },
+        {
+          "text": "Sechs Kies",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le mot « shinhwa » signifie « mythe » en coréen.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_093",
+      "question": "Quel tube de PSY a rendu célèbre dans le monde entier la danse du cheval invisible ?",
+      "answers": [
+        {
+          "text": "« Gangnam Style »",
+          "correct": true
+        },
+        {
+          "text": "« Gentleman »",
+          "correct": false
+        },
+        {
+          "text": "« Daddy »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ce fut la première vidéo YouTube à dépasser le milliard de vues.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_094",
+      "question": "Sur quelle place parisienne PSY a-t-il fait danser une foule immense en novembre 2012 ?",
+      "answers": [
+        {
+          "text": "Le Trocadéro",
+          "correct": true
+        },
+        {
+          "text": "La place de la Bastille",
+          "correct": false
+        },
+        {
+          "text": "La place de la Concorde",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Des milliers de personnes ont dansé face à la tour Eiffel.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_095",
+      "question": "Quel quartier chic de Séoul PSY parodie-t-il dans son succès de 2012 ?",
+      "answers": [
+        {
+          "text": "Gangnam",
+          "correct": true
+        },
+        {
+          "text": "Hongdae",
+          "correct": false
+        },
+        {
+          "text": "Itaewon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le nom signifie « au sud de la rivière ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_096",
+      "question": "Quelle chanteuse est réputée pour les trois notes aiguës de « Good Day » ?",
+      "answers": [
+        {
+          "text": "IU",
+          "correct": true
+        },
+        {
+          "text": "Ailee",
+          "correct": false
+        },
+        {
+          "text": "Heize",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle écrit beaucoup de ses chansons et joue aussi dans des dramas.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_097",
+      "question": "Quelle ancienne membre des Wonder Girls a triomphé en solo avec « Gashina » en 2017 ?",
+      "answers": [
+        {
+          "text": "Sunmi",
+          "correct": true
+        },
+        {
+          "text": "Yubin",
+          "correct": false
+        },
+        {
+          "text": "Sohee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La chorégraphie est reconnaissable à son geste du pistolet avec les doigts.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_098",
+      "question": "Quelle artiste a sorti le tube estival « Bubble Pop! » en 2011 ?",
+      "answers": [
+        {
+          "text": "HyunA",
+          "correct": true
+        },
+        {
+          "text": "Hyorin",
+          "correct": false
+        },
+        {
+          "text": "Jessi",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle faisait alors aussi partie du groupe 4Minute.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_099",
+      "question": "Quel rappeur a lancé un défi de danse viral avec « Any Song » en 2020 ?",
+      "answers": [
+        {
+          "text": "Zico",
+          "correct": true
+        },
+        {
+          "text": "Dean",
+          "correct": false
+        },
+        {
+          "text": "Crush",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il s'est d'abord fait connaître comme leader de Block B.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_100",
+      "question": "Quel membre de GOT7, né à Hong Kong, pratiquait l'escrime en compétition avant de devenir chanteur ?",
+      "answers": [
+        {
+          "text": "Jackson",
+          "correct": true
+        },
+        {
+          "text": "Mark",
+          "correct": false
+        },
+        {
+          "text": "BamBam",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Il avait fait partie de l'équipe nationale junior.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_101",
+      "question": "Que désigne le nombre du nom « NCT 127 » ?",
+      "answers": [
+        {
+          "text": "La longitude de Séoul",
+          "correct": true
+        },
+        {
+          "text": "Le numéro d'un bus de Séoul",
+          "correct": false
+        },
+        {
+          "text": "Le nombre de candidats auditionnés",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "NCT signifie « Neo Culture Technology ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_102",
+      "question": "Quel thème a marqué les débuts du groupe ATEEZ ?",
+      "answers": [
+        {
+          "text": "Les pirates",
+          "correct": true
+        },
+        {
+          "text": "Les vampires",
+          "correct": false
+        },
+        {
+          "text": "Les chevaliers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe a débuté en 2018 sous le label KQ Entertainment.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_103",
+      "question": "Avec quel titre le boys band TOMORROW X TOGETHER a-t-il débuté en 2019 ?",
+      "answers": [
+        {
+          "text": "« Crown »",
+          "correct": true
+        },
+        {
+          "text": "« Fever »",
+          "correct": false
+        },
+        {
+          "text": "« Cherry Bomb »",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le groupe est plus connu sous l'abréviation TXT.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_104",
+      "question": "Quelle émission de survie de 2020 a donné naissance à ENHYPEN ?",
+      "answers": [
+        {
+          "text": "I-LAND",
+          "correct": true
+        },
+        {
+          "text": "Boys Planet",
+          "correct": false
+        },
+        {
+          "text": "Mix Nine",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'était un projet commun de Big Hit et de CJ ENM.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_105",
+      "question": "Quel girl group a introduit des avatars virtuels appelés « æ » ?",
+      "answers": [
+        {
+          "text": "aespa",
+          "correct": true
+        },
+        {
+          "text": "NMIXX",
+          "correct": false
+        },
+        {
+          "text": "STAYC",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe a débuté chez SM en 2020.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_106",
+      "question": "Quel titre d'aespa, sorti en 2024, porte le nom d'une étoile qui explose ?",
+      "answers": [
+        {
+          "text": "« Supernova »",
+          "correct": true
+        },
+        {
+          "text": "« Black Mamba »",
+          "correct": false
+        },
+        {
+          "text": "« Savage »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson a dominé les classements coréens pendant des semaines.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_107",
+      "question": "Quel girl group a chanté « Hype Boy » et « Ditto » ?",
+      "answers": [
+        {
+          "text": "NewJeans",
+          "correct": true
+        },
+        {
+          "text": "Kep1er",
+          "correct": false
+        },
+        {
+          "text": "ILLIT",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son style rappelle la pop et la mode des années 1990 et 2000.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_108",
+      "question": "Quel girl group a connu un grand succès avec « Love Dive » en 2022 ?",
+      "answers": [
+        {
+          "text": "IVE",
+          "correct": true
+        },
+        {
+          "text": "Weeekly",
+          "correct": false
+        },
+        {
+          "text": "Billlie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deux de ses membres venaient du groupe temporaire IZ*ONE.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_109",
+      "question": "De quelle expression anglaise le nom LE SSERAFIM est-il l'anagramme ?",
+      "answers": [
+        {
+          "text": "« I'm fearless »",
+          "correct": true
+        },
+        {
+          "text": "« Fly as fire »",
+          "correct": false
+        },
+        {
+          "text": "« Stay forever »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le fandom du groupe s'appelle FEARNOT.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_110",
+      "question": "Quel girl group de JYP a débuté en 2019 avec « Dalla Dalla » ?",
+      "answers": [
+        {
+          "text": "ITZY",
+          "correct": true
+        },
+        {
+          "text": "NiziU",
+          "correct": false
+        },
+        {
+          "text": "miss A",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le titre veut à peu près dire « différente ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_111",
+      "question": "Quel groupe a sorti « Tomboy » en 2022, un titre écrit en grande partie par sa leader Soyeon ?",
+      "answers": [
+        {
+          "text": "(G)I-DLE",
+          "correct": true
+        },
+        {
+          "text": "Dreamcatcher",
+          "correct": false
+        },
+        {
+          "text": "Momoland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Soyeon s'était fait remarquer dans l'émission « Produce 101 ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_112",
+      "question": "Quel trio de titres correspond à Red Velvet ?",
+      "answers": [
+        {
+          "text": "« Red Flavor », « Bad Boy », « Psycho »",
+          "correct": true
+        },
+        {
+          "text": "« Gee », « Genie », « Oh! »",
+          "correct": false
+        },
+        {
+          "text": "« TT », « Likey », « Fancy »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le groupe alterne entre un versant pop vif et un versant R&B plus feutré.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_113",
+      "question": "Quel girl group, débuté en 2014, est particulièrement salué pour son chant en direct ?",
+      "answers": [
+        {
+          "text": "MAMAMOO",
+          "correct": true
+        },
+        {
+          "text": "AOA",
+          "correct": false
+        },
+        {
+          "text": "Lovelyz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Solar et Hwasa en font partie.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_114",
+      "question": "Quel girl group a vu « Up & Down » grimper dans les classements grâce à une vidéo filmée par un fan ?",
+      "answers": [
+        {
+          "text": "EXID",
+          "correct": true
+        },
+        {
+          "text": "Girl's Day",
+          "correct": false
+        },
+        {
+          "text": "Nine Muses",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La vidéo montrait la membre Hani lors d'une prestation.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_115",
+      "question": "Quel groupe a vu « Rollin' » atteindre la tête des ventes quatre ans après sa sortie de 2017 ?",
+      "answers": [
+        {
+          "text": "Brave Girls",
+          "correct": true
+        },
+        {
+          "text": "Laboum",
+          "correct": false
+        },
+        {
+          "text": "Berry Good",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Une compilation vidéo de concerts pour les soldats a tout relancé.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_116",
+      "question": "Quel girl group s'est fait remarquer en dansant avec des casques sur « Bar Bar Bar » ?",
+      "answers": [
+        {
+          "text": "Crayon Pop",
+          "correct": true
+        },
+        {
+          "text": "Orange Caramel",
+          "correct": false
+        },
+        {
+          "text": "T-ara",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Leur chorégraphie imitait des pistons qui montent et descendent.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_117",
+      "question": "Quel groupe a connu un succès viral mondial avec « Cupid » en 2023 ?",
+      "answers": [
+        {
+          "text": "FIFTY FIFTY",
+          "correct": true
+        },
+        {
+          "text": "tripleS",
+          "correct": false
+        },
+        {
+          "text": "Purple Kiss",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La chanson s'est largement diffusée par les réseaux sociaux.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_118",
+      "question": "Comment s'appelle le girl group au cœur du film « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "HUNTR/X",
+          "correct": true
+        },
+        {
+          "text": "Demon Queens",
+          "correct": false
+        },
+        {
+          "text": "Moonlight Girls",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses trois membres chantent le jour et chassent les démons la nuit.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_119",
+      "question": "Quel boys band de démons rivalise avec les héroïnes de « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "Saja Boys",
+          "correct": true
+        },
+        {
+          "text": "Tiger Boys",
+          "correct": false
+        },
+        {
+          "text": "Night Boys",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "« Saja » peut signifier « lion » ou désigner un messager de la mort.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_120",
+      "question": "Dans « KPop Demon Hunters », qui dirige le groupe des héroïnes ?",
+      "answers": [
+        {
+          "text": "Rumi",
+          "correct": true
+        },
+        {
+          "text": "Mira",
+          "correct": false
+        },
+        {
+          "text": "Zoey",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elle cache un secret lié à ses origines.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_121",
+      "question": "Comment s'appelle la barrière magique qui repousse les démons dans « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "Le Honmoon",
+          "correct": true
+        },
+        {
+          "text": "Le Dokkaebi",
+          "correct": false
+        },
+        {
+          "text": "Le Saja",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elle se renforce grâce au chant et à l'union du public.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_122",
+      "question": "Quel roi des démons est le grand méchant de « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "Gwi-Ma",
+          "correct": true
+        },
+        {
+          "text": "Jinu",
+          "correct": false
+        },
+        {
+          "text": "Bobby",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "En version originale, il a la voix de l'acteur Lee Byung-hun.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_123",
+      "question": "Quelle chanson de HUNTR/X a atteint la première place du Billboard Hot 100 ?",
+      "answers": [
+        {
+          "text": "« Golden »",
+          "correct": true
+        },
+        {
+          "text": "« Takedown »",
+          "correct": false
+        },
+        {
+          "text": "« How It's Done »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elle est chantée par EJAE, Audrey Nuna et REI AMI.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_124",
+      "question": "Avec quelle chanson acidulée les démons séduisent-ils le public dans « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "« Soda Pop »",
+          "correct": true
+        },
+        {
+          "text": "« Golden »",
+          "correct": false
+        },
+        {
+          "text": "« Free »",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sa danse a été reprise par de nombreux fans sur les réseaux.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_125",
+      "question": "Quel studio a produit l'animation de « KPop Demon Hunters » ?",
+      "answers": [
+        {
+          "text": "Sony Pictures Animation",
+          "correct": true
+        },
+        {
+          "text": "Pixar",
+          "correct": false
+        },
+        {
+          "text": "DreamWorks Animation",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Le même studio est derrière les films « Spider-Verse ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_126",
+      "question": "Comment les fans appellent-ils leur membre préféré dans un groupe ?",
+      "answers": [
+        {
+          "text": "Le bias",
+          "correct": true
+        },
+        {
+          "text": "Le visual",
+          "correct": false
+        },
+        {
+          "text": "Le center",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Celui qui menace de le détrôner est appelé « bias wrecker ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_127",
+      "question": "Quel mot coréen désigne le plus jeune membre d'un groupe ?",
+      "answers": [
+        {
+          "text": "Maknae",
+          "correct": true
+        },
+        {
+          "text": "Sunbae",
+          "correct": false
+        },
+        {
+          "text": "Hyung",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le maknae est souvent chouchouté, et parfois taquiné, par les autres.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_128",
+      "question": "En K-pop, qu'appelle-t-on un « comeback » ?",
+      "answers": [
+        {
+          "text": "Une nouvelle sortie avec sa période de promotion",
+          "correct": true
+        },
+        {
+          "text": "Les retrouvailles d'un groupe séparé",
+          "correct": false
+        },
+        {
+          "text": "Le rappel à la fin d'un concert",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il peut survenir quelques mois seulement après le précédent.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_129",
+      "question": "Comment nomme-t-on les jeunes artistes qu'une agence forme avant leurs débuts ?",
+      "answers": [
+        {
+          "text": "Les trainees",
+          "correct": true
+        },
+        {
+          "text": "Les rookies",
+          "correct": false
+        },
+        {
+          "text": "Les sasaengs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La formation combine chant, danse et langues étrangères.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_130",
+      "question": "Comment s'appelle le bâton lumineux que les fans agitent en concert ?",
+      "answers": [
+        {
+          "text": "Le lightstick",
+          "correct": true
+        },
+        {
+          "text": "La photocard",
+          "correct": false
+        },
+        {
+          "text": "Le slogan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Il est souvent synchronisé à distance pour créer des effets dans la salle.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_131",
+      "question": "Qu'est-ce qu'un « fanchant » ?",
+      "answers": [
+        {
+          "text": "Des mots criés en chœur à des moments précis",
+          "correct": true
+        },
+        {
+          "text": "Une chanson écrite et enregistrée par les fans",
+          "correct": false
+        },
+        {
+          "text": "Un karaoké organisé après le concert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les fans y scandent souvent les noms des membres dans l'ordre.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_132",
+      "question": "Qu'est-ce qu'une « fancam » ?",
+      "answers": [
+        {
+          "text": "Une vidéo centrée sur un seul artiste",
+          "correct": true
+        },
+        {
+          "text": "Une caméra cachée dans les loges",
+          "correct": false
+        },
+        {
+          "text": "Un appel vidéo entre fans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Certaines fancams virales ont lancé la carrière de leur vedette.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_133",
+      "question": "Que propose un « fansign » ?",
+      "answers": [
+        {
+          "text": "Un autographe et un court échange avec les artistes",
+          "correct": true
+        },
+        {
+          "text": "Un cours de langue des signes pour les fans",
+          "correct": false
+        },
+        {
+          "text": "Une pétition envoyée à l'agence",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les places sont généralement tirées au sort parmi les acheteurs d'albums.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_134",
+      "question": "Quelles cartes à collectionner trouve-t-on au hasard dans beaucoup d'albums de K-pop ?",
+      "answers": [
+        {
+          "text": "Les photocards",
+          "correct": true
+        },
+        {
+          "text": "Les tickets d'or",
+          "correct": false
+        },
+        {
+          "text": "Les cartes à gratter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les fans les échangent pour compléter leur collection.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_135",
+      "question": "Qu'est-ce qu'un album « repackage » ?",
+      "answers": [
+        {
+          "text": "Une réédition augmentée de nouveaux titres",
+          "correct": true
+        },
+        {
+          "text": "Un disque vendu sans son emballage",
+          "correct": false
+        },
+        {
+          "text": "Une compilation de reprises étrangères",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il arrive souvent avec un nouveau titre phare et un nouveau clip.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_136",
+      "question": "Que signifie réaliser un « all-kill » en Corée du Sud ?",
+      "answers": [
+        {
+          "text": "Être numéro un sur les grands classements à la fois",
+          "correct": true
+        },
+        {
+          "text": "Vendre tous les billets d'une tournée",
+          "correct": false
+        },
+        {
+          "text": "Remporter tous les prix d'une cérémonie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "La version la plus complète est appelée « perfect all-kill ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_137",
+      "question": "Qu'est-ce qu'un « daesang » dans une cérémonie coréenne ?",
+      "answers": [
+        {
+          "text": "Un grand prix, la plus haute récompense",
+          "correct": true
+        },
+        {
+          "text": "Le prix du meilleur débutant",
+          "correct": false
+        },
+        {
+          "text": "Le discours d'ouverture",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il est généralement remis en fin de soirée.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_138",
+      "question": "Que désigne le mot « aegyo » ?",
+      "answers": [
+        {
+          "text": "Une attitude volontairement mignonne",
+          "correct": true
+        },
+        {
+          "text": "Une danse parfaitement synchronisée",
+          "correct": false
+        },
+        {
+          "text": "Un passage rappé très rapide",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les animateurs de télévision en réclament souvent aux idoles.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_139",
+      "question": "Qu'appelle-t-on l'« ending fairy » ?",
+      "answers": [
+        {
+          "text": "L'idole filmée en gros plan à la fin d'une chanson",
+          "correct": true
+        },
+        {
+          "text": "La dernière chanson d'un album",
+          "correct": false
+        },
+        {
+          "text": "La maquilleuse qui accompagne le groupe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "L'artiste, souvent essoufflé, pose ou fait un petit signe à la caméra.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_140",
+      "question": "Que désigne le terme « sasaeng » ?",
+      "answers": [
+        {
+          "text": "Un fan obsessionnel qui viole la vie privée",
+          "correct": true
+        },
+        {
+          "text": "Un fan qui découvre tout juste le groupe",
+          "correct": false
+        },
+        {
+          "text": "Un critique musical très sévère",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les agences engagent parfois des poursuites contre eux.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_141",
+      "question": "Quel est le principe du « random play dance » ?",
+      "answers": [
+        {
+          "text": "Danser dès qu'on reconnaît un extrait diffusé au hasard",
+          "correct": true
+        },
+        {
+          "text": "Inventer une chorégraphie sur une musique inconnue",
+          "correct": false
+        },
+        {
+          "text": "Tirer au sort le danseur qui montera sur scène",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ces rassemblements ont lieu en plein air dans de nombreuses villes.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_142",
+      "question": "Quelle application liée à HYBE permet aux artistes de publier et de discuter avec les fans ?",
+      "answers": [
+        {
+          "text": "Weverse",
+          "correct": true
+        },
+        {
+          "text": "KakaoTalk",
+          "correct": false
+        },
+        {
+          "text": "Naver Map",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Des artistes d'autres agences l'ont également rejointe.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_143",
+      "question": "Quel service de musique coréen, au nom de fruit, publie des classements très suivis ?",
+      "answers": [
+        {
+          "text": "Melon",
+          "correct": true
+        },
+        {
+          "text": "Mango",
+          "correct": false
+        },
+        {
+          "text": "Kiwi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il organise aussi sa propre cérémonie de récompenses.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_144",
+      "question": "Quelle émission musicale hebdomadaire est diffusée par la chaîne publique KBS ?",
+      "answers": [
+        {
+          "text": "Music Bank",
+          "correct": true
+        },
+        {
+          "text": "Inkigayo",
+          "correct": false
+        },
+        {
+          "text": "M Countdown",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Les groupes y présentent leurs nouveautés chaque vendredi.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_145",
+      "question": "Quelle chaîne organise les prix MAMA et diffuse « M Countdown » ?",
+      "answers": [
+        {
+          "text": "Mnet",
+          "correct": true
+        },
+        {
+          "text": "SBS",
+          "correct": false
+        },
+        {
+          "text": "MBC",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "C'est aussi la chaîne de la franchise « Produce 101 ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_146",
+      "question": "Comment se nomme l'alphabet coréen ?",
+      "answers": [
+        {
+          "text": "Le hangul",
+          "correct": true
+        },
+        {
+          "text": "Le hiragana",
+          "correct": false
+        },
+        {
+          "text": "Le pinyin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les lettres se regroupent en blocs formant des syllabes.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_147",
+      "question": "Sous quel roi l'alphabet coréen a-t-il été créé au XVe siècle ?",
+      "answers": [
+        {
+          "text": "Sejong le Grand",
+          "correct": true
+        },
+        {
+          "text": "Taejo",
+          "correct": false
+        },
+        {
+          "text": "Gojong",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Il voulait que le peuple puisse apprendre à lire facilement.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_148",
+      "question": "En quelle année l'alphabet coréen a-t-il été officiellement promulgué ?",
+      "type": "estimate",
+      "answer": 1446,
+      "min": 1000,
+      "max": 1900,
+      "unit": "année",
+      "difficulty": "hard",
+      "fun_fact": "La Corée du Sud célèbre cet événement chaque 9 octobre.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_149",
+      "question": "Combien de lettres de base compte l'alphabet coréen actuel ?",
+      "type": "estimate",
+      "answer": 24,
+      "min": 10,
+      "max": 60,
+      "unit": "lettres",
+      "difficulty": "hard",
+      "fun_fact": "On compte 14 consonnes et 10 voyelles de base.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_150",
+      "question": "Comment appelle-t-on la « vague coréenne », c'est-à-dire la diffusion mondiale de cette pop culture ?",
+      "answers": [
+        {
+          "text": "Hallyu",
+          "correct": true
+        },
+        {
+          "text": "Hanbok",
+          "correct": false
+        },
+        {
+          "text": "Hanok",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Le terme s'est répandu à partir de la Chine à la fin des années 1990.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_151",
+      "question": "Quel est le nom du vêtement traditionnel coréen que les idoles portent souvent pour les fêtes ?",
+      "answers": [
+        {
+          "text": "Le hanbok",
+          "correct": true
+        },
+        {
+          "text": "Le kimono",
+          "correct": false
+        },
+        {
+          "text": "Le qipao",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "On le voit surtout au Nouvel An lunaire et à Chuseok.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_152",
+      "question": "Comment une femme appelle-t-elle traditionnellement un frère aîné ou un ami proche plus âgé ?",
+      "answers": [
+        {
+          "text": "Oppa",
+          "correct": true
+        },
+        {
+          "text": "Unnie",
+          "correct": false
+        },
+        {
+          "text": "Noona",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Les fans emploient souvent ce mot pour leurs idoles masculines.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_153",
+      "question": "Comment un homme appelle-t-il une femme plus âgée dont il est proche ?",
+      "answers": [
+        {
+          "text": "Noona",
+          "correct": true
+        },
+        {
+          "text": "Unnie",
+          "correct": false
+        },
+        {
+          "text": "Hyung",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Entre femmes, la cadette dit plutôt « unnie ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_154",
+      "question": "Quel terme désigne en Corée un collègue plus ancien dans le métier ?",
+      "answers": [
+        {
+          "text": "Sunbae",
+          "correct": true
+        },
+        {
+          "text": "Hoobae",
+          "correct": false
+        },
+        {
+          "text": "Maknae",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Les jeunes groupes saluent leurs aînés en s'inclinant.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_155",
+      "question": "Que veut dire « saranghae » ?",
+      "answers": [
+        {
+          "text": "Je t'aime",
+          "correct": true
+        },
+        {
+          "text": "Merci beaucoup",
+          "correct": false
+        },
+        {
+          "text": "À bientôt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Le mot s'accompagne souvent d'un cœur formé avec les doigts.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_156",
+      "question": "Que veut dire un Coréen qui lance « hwaiting ! » ?",
+      "answers": [
+        {
+          "text": "Courage, tu peux le faire !",
+          "correct": true
+        },
+        {
+          "text": "Attends-moi un instant !",
+          "correct": false
+        },
+        {
+          "text": "Bon appétit !",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "L'expression vient de l'anglais « fighting ».",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_157",
+      "question": "Que signifie « gamsahamnida » ?",
+      "answers": [
+        {
+          "text": "Merci",
+          "correct": true
+        },
+        {
+          "text": "Pardon",
+          "correct": false
+        },
+        {
+          "text": "Bienvenue",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "C'est la formule polie qu'on entend dans les discours de remerciement.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_158",
+      "question": "Qu'exprime l'exclamation coréenne « daebak » ?",
+      "answers": [
+        {
+          "text": "L'émerveillement, comme « génial ! »",
+          "correct": true
+        },
+        {
+          "text": "La fatigue après une longue journée",
+          "correct": false
+        },
+        {
+          "text": "Le refus poli d'une invitation",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "On l'emploie aussi pour parler d'un énorme succès.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_159",
+      "question": "Quel est le nom du grand fleuve qui traverse Séoul ?",
+      "answers": [
+        {
+          "text": "Le Han",
+          "correct": true
+        },
+        {
+          "text": "Le Nakdong",
+          "correct": false
+        },
+        {
+          "text": "Le Yalu",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ses rives sont un lieu prisé pour les pique-niques.",
+      "category": "K-Pop"
+    },
+    {
+      "id": "k_pop_fr_160",
+      "question": "Quel film sud-coréen a remporté la Palme d'or à Cannes en 2019 puis l'Oscar du meilleur film ?",
+      "answers": [
+        {
+          "text": "« Parasite »",
+          "correct": true
+        },
+        {
+          "text": "« Old Boy »",
+          "correct": false
+        },
+        {
+          "text": "« Dernier train pour Busan »",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Son réalisateur est Bong Joon-ho.",
+      "category": "K-Pop"
+    }
+  ]
+}
