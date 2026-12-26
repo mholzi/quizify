@@ -620,6 +620,26 @@ a[href]:not(.btn):active {
 .question-count-summary:not(.hidden) {
     display: block;
 }
+/* #1584: the count rolls to its new value when a pack is toggled
+   (QuizifyRenderShared.rollDigits), shorter than a score tick. */
+.question-count-summary {
+    --dur-roll: 250ms;
+    --dur-roll-stagger: 30ms;
+}
+
+/* #1584: a toggled pack presses in and settles back (~220 ms). The hero
+   tile is what the host taps; the hidden #category-chips card gets the
+   same class from the same click. Reduced motion collapses it to nothing
+   (00-tokens.css), which leaves the end state: the tile at rest. */
+.chip.chip-settle,
+.hero-cat-tile.chip-settle {
+    animation: chip-settle var(--dur-chip-settle) var(--ease-out);
+}
+@keyframes chip-settle {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(0.95); }
+    100% { transform: scale(1); }
+}
 
 /* ==========================================
    Phase 2: Featured-Spotlight + Theme-Tabs

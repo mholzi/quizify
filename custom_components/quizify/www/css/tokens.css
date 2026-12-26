@@ -215,6 +215,10 @@
     --dur-removed-fade: 400ms;    /* a removed guest dims to 40 % */
     --dur-removed-lead: 300ms;    /* ... then the row slides to the bottom */
     --dur-time-up: 260ms;         /* #1174: clock at zero, tiles dim */
+    --dur-chip-settle: 220ms;     /* #1584: a toggled pack presses in and settles */
+    --dur-float: 180ms;           /* #1584: a join field's label floats up */
+    --dur-thinking: 1200ms;       /* #1584: one breath of the TV thinking dots */
+    --dur-thinking-stagger: 150ms; /* ... each dot 150 ms after the last */
 
     /* Z-Index Tokens */
     --z-sticky: 10;         /* sticky header, bottom bars */

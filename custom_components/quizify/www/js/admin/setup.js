@@ -85,6 +85,7 @@
                 var mixedChip = container.querySelector('.chip[data-value="mixed"]');
                 if (mixedChip) mixedChip.classList.remove('active');
                 chip.classList.toggle('active');
+                _settleChip(chip);
                 selectedCategories = Array.from(container.querySelectorAll('.chip.active'))
                     .map(function (c) { return c.dataset.value; });
                 if (selectedCategories.length === 0) {
@@ -376,6 +377,7 @@
                 // logic (mixed/single/multi + summary) runs unchanged.
                 var target = _c.els.categoryChips.querySelector('.chip[data-value="' + value + '"]');
                 if (target) target.click();
+                _settleChip(tile);
                 syncHeroPackChips();
                 syncHeroFeatureCardState();
             });
@@ -757,6 +759,56 @@
         });
     }
 
+    // #1584: a toggled pack settles with a short press, replayed on every tap.
+    function _settleChip(el) {
+        if (!el || !el.classList) return;
+        el.classList.remove('chip-settle');
+        void el.offsetWidth;
+        el.classList.add('chip-settle');
+    }
+
+    // #1584: the question count rolls to its new value instead of swapping in
+    // place. ``_shownQuestionCount`` is what the line showed last; null while
+    // the line is hidden, so the first count after Mixed is painted, not rolled.
+    var _shownQuestionCount = null;
+    var _COUNT_MARK = '\u0001';
+
+    function _paintQuestionCount(countEl, key, params, total) {
+        var prev = _shownQuestionCount;
+        _shownQuestionCount = total;
+        var full = {};
+        Object.keys(params).forEach(function (k) { full[k] = params[k]; });
+        full.questions = total;
+        var RS = window.QuizifyRenderShared;
+        var wasShown = !countEl.classList.contains('hidden');
+        var marked = _c._t(key, Object.assign({}, params, { questions: _COUNT_MARK }));
+        var at = marked.indexOf(_COUNT_MARK);
+        if (!wasShown || typeof prev !== 'number' || prev === total || at === -1 ||
+                !RS || typeof RS.rollDigits !== 'function') {
+            countEl.textContent = _c._t(key, full);
+            return;
+        }
+        var before = marked.slice(0, at);
+        var after = marked.slice(at + _COUNT_MARK.length);
+        var text = _c._t(key, full);
+        // The number as the language writes it ("1.240" in German); the roll
+        // itself runs on plain digits and hands back to this when it lands.
+        var shown = text.slice(before.length, text.length - after.length);
+        var num = document.createElement('span');
+        num.className = 'question-count-num';
+        num.textContent = shown;
+        countEl.textContent = '';
+        countEl.appendChild(document.createTextNode(before));
+        countEl.appendChild(num);
+        countEl.appendChild(document.createTextNode(after));
+        RS.rollDigits(num, prev, total);
+        if (shown !== String(total)) {
+            setTimeout(function () {
+                if (num.parentNode === countEl) num.textContent = shown;
+            }, 600 + 60 * String(total).length);
+        }
+    }
+
     function updateCategorySummary() {
         // Keep the ready-screen topics line in sync with every category
         // change (chips, spotlight click, language switch).
@@ -768,6 +820,7 @@
         var countEl = document.getElementById('question-count-summary');
         if (selectedCategory === 'mixed') {
             if (countEl) countEl.classList.add('hidden');
+            _shownQuestionCount = null;
         } else if (selectedCategory === 'multi') {
             if (countEl) {
                 var total = 0;
@@ -775,10 +828,9 @@
                     var chip = _c.els.categoryChips.querySelector('.chip[data-value="' + val + '"]');
                     if (chip) total += parseInt(chip.dataset.count || '0', 10);
                 });
-                countEl.textContent = _c._t('admin.packsAndQuestions', {
+                _paintQuestionCount(countEl, 'admin.packsAndQuestions', {
                     packs: selectedCategories.length,
-                    questions: total,
-                });
+                }, total);
                 countEl.classList.remove('hidden');
             }
         } else {
@@ -786,12 +838,11 @@
             if (countEl) {
                 var count = activeChip ? parseInt(activeChip.dataset.count || '0', 10) : 0;
                 if (count > 0) {
-                    countEl.textContent = _c._t('admin.questionsOnly', {
-                        questions: count,
-                    });
+                    _paintQuestionCount(countEl, 'admin.questionsOnly', {}, count);
                     countEl.classList.remove('hidden');
                 } else {
                     countEl.classList.add('hidden');
+                    _shownQuestionCount = null;
                 }
             }
         }

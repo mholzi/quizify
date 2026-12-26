@@ -208,6 +208,10 @@
     --dur-removed-fade: 400ms;
     --dur-removed-lead: 300ms;
     --dur-time-up: 260ms;
+    --dur-chip-settle: 220ms;
+    --dur-float: 180ms;
+    --dur-thinking: 1200ms;
+    --dur-thinking-stagger: 150ms;
 
     --z-sticky: 10;
     --z-control-bar: 100;
@@ -1203,6 +1207,20 @@ a[href]:not(.btn):active {
 }
 .question-count-summary:not(.hidden) {
     display: block;
+}
+.question-count-summary {
+    --dur-roll: 250ms;
+    --dur-roll-stagger: 30ms;
+}
+
+.chip.chip-settle,
+.hero-cat-tile.chip-settle {
+    animation: chip-settle var(--dur-chip-settle) var(--ease-out);
+}
+@keyframes chip-settle {
+    0%   { transform: scale(1); }
+    40%  { transform: scale(0.95); }
+    100% { transform: scale(1); }
 }
 
 .featured-spotlight {
@@ -4983,4 +5001,75 @@ body.surface-tv.cursor-idle * {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+}
+
+.dashboard-leaderboard .leaderboard-row.has-thinking .leaderboard-name {
+    flex: 0 1 auto;
+}
+.thinking-mark {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 24px;
+    margin-right: auto;
+}
+.thinking-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+.thinking-dots i {
+    display: block;
+    width: 7px;
+    height: 7px;
+    border-radius: var(--radius-full);
+    background: var(--color-text-light);
+    animation: thinking-breathe var(--dur-thinking) var(--ease-out) infinite;
+}
+.thinking-dots i:nth-child(2) { animation-delay: var(--dur-thinking-stagger); }
+.thinking-dots i:nth-child(3) { animation-delay: calc(2 * var(--dur-thinking-stagger)); }
+@keyframes thinking-breathe {
+    0%, 100% { opacity: 0.35; transform: scale(0.85); }
+    40%      { opacity: 1;    transform: scale(1); }
+}
+.thinking-tick {
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 22px;
+    height: 22px;
+}
+.thinking-tick path {
+    fill: none;
+    stroke: var(--sage-ink);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 24;
+    stroke-dashoffset: 24;
+    animation: lock-in-draw var(--dur-check) var(--ease-out) forwards;
+}
+.thinking-mark.is-locking .thinking-dots {
+    position: absolute;
+    left: 0;
+    animation: thinking-fold var(--dur-check-delay) var(--ease-out) forwards;
+}
+.thinking-mark.is-locking .thinking-dots i {
+    animation: none;
+    background: var(--color-success);
+}
+.thinking-mark.is-locking .thinking-tick path {
+    animation-delay: var(--dur-check-delay);
+}
+.thinking-mark.is-static .thinking-tick path {
+    animation: none;
+    stroke-dashoffset: 0;
+}
+@keyframes thinking-fold {
+    to { opacity: 0; transform: scale(0.3); }
+}
+@keyframes lock-in-draw {
+    to { stroke-dashoffset: 0; }
 }
