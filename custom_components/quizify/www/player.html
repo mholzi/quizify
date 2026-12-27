@@ -188,7 +188,7 @@
             </div>
 
             <!-- #1561: host only, and only while a guest is away. A tap on a
-                 guest circle opens #kick-sheet (player-lobby.js). -->
+                 guest circle removes them, with undo (player-lobby.js, #1589). -->
             <p class="pl-kick-hint hidden" id="pl-kick-hint" data-i18n="lobby.kickHint">Tap a guest to remove them.</p>
 
             <!-- Teams (#365) — route C: the lobby asks ONE question first, and
@@ -1085,24 +1085,19 @@
         </div>
     </div>
 
-    <!-- #1561: the host's phone removes a guest from the lobby. The sheet is
-         the confirmation (design variant B): who, whether connected, and a
-         red button with Cancel beside it. Wired by player-lobby.js. -->
-    <div id="kick-sheet" class="modal qz-modal modal--leave kick-sheet hidden" role="dialog" aria-modal="true"
-         aria-labelledby="kick-sheet-name" aria-describedby="kick-sheet-status">
-        <div class="modal-backdrop qz-modal-backdrop"></div>
-        <div class="modal-content qz-modal-card">
-            <div class="kick-sheet-who">
-                <span class="kick-sheet-avatar" id="kick-sheet-avatar" aria-hidden="true"></span>
-                <h2 class="kick-sheet-name" id="kick-sheet-name"></h2>
-                <p class="kick-sheet-status" id="kick-sheet-status"></p>
-            </div>
-            <div class="modal-actions">
-                <button type="button" id="kick-sheet-confirm-btn" class="btn btn-danger" data-i18n="lobby.kickRemove">Remove from lobby</button>
-                <button type="button" id="kick-sheet-cancel-btn" class="btn btn-secondary" data-i18n="common.cancel">Cancel</button>
-            </div>
-            <p class="kick-sheet-rejoin" id="kick-sheet-rejoin"></p>
-        </div>
+    <!-- #1589: the host's phone removes a guest from the lobby. The guest is
+         gone at once; this offers Undo for 5 s (the console's toast, #1585).
+         Wired by player-lobby.js through admin/kick-undo.js. -->
+    <div id="kick-undo-toast" class="kick-undo-toast kick-undo-toast--phone hidden" role="status" aria-live="polite">
+        <span class="kick-undo-ring" aria-hidden="true">
+            <svg viewBox="0 0 30 30" focusable="false">
+                <circle class="kick-undo-ring-track" cx="15" cy="15" r="12"></circle>
+                <circle class="kick-undo-ring-fill" cx="15" cy="15" r="12" transform="rotate(-90 15 15)"></circle>
+            </svg>
+            <span id="kick-undo-count" class="kick-undo-count">5</span>
+        </span>
+        <span id="kick-undo-text" class="kick-undo-text"></span>
+        <button type="button" id="kick-undo-btn" class="kick-undo-btn" data-i18n="admin.kickUndo">Undo</button>
     </div>
 
     <!-- QR Modal (Lobby - full screen) -->

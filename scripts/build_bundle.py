@@ -46,6 +46,7 @@ PLAYER_MODULES = [
     "player-utils.js",
     "player-sound.js",
     "player-a11y.js",
+    "admin/kick-undo.js",  # kick + undo (#1589)
     "player-lobby.js",
     "player-team.js",
     "player-reveal.js",

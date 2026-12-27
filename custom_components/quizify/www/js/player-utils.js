@@ -146,6 +146,11 @@
         if (viewId !== 'lobby-view' && lobby && lobby.rearmStartButton) {
             lobby.rearmStartButton();
         }
+        // #1589: started elsewhere while a kick was in its undo window; the
+        // server takes it for a moment after the start (from_lobby, #1588).
+        if (viewId !== 'lobby-view' && lobby && lobby.flushPendingKick) {
+            lobby.flushPendingKick();
+        }
 
         // Round indicator next to the wordmark — only visible on the
         // reveal view. Text itself is populated by renderFinaleReveal.

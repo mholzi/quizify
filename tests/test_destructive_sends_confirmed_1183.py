@@ -39,6 +39,13 @@ _DESTRUCTIVE = re.compile(r"""['"](end_game|reset_game|kick_player)['"]""")
 # Each exception names the exact line and why it may stand.
 _ALLOWED_LINES = {
     (
+        "cards/quizify-host-card.js",
+        "this._send('kick_player', { name: name, from_lobby: true });",
+    ): (
+        "the card's kick (#1589): the same 5 s undo window as the console; "
+        "this line runs only from _flushKick (pinned by test_kick_undo_1589)"
+    ),
+    (
         "js/admin/kick-undo.js",
         "send('kick_player', { player_name: name, from_lobby: true });",
     ): (

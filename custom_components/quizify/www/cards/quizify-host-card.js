@@ -108,6 +108,11 @@
         HOT_SEAT_REVEAL: { labelKey: 'next', msg: 'next_question' }
     };
 
+    // #1589: a lobby kick waits this long for Undo, as on the host page
+    // (#1585); the row slides out for KICK_SLIDE_MS first.
+    var KICK_UNDO_MS = 5000;
+    var KICK_SLIDE_MS = 200;
+
     /*
      * Phases in which the expanded card's extra 'Reveal' button (admin_skip)
      * actually does something. Outside these two the server answers it with
@@ -133,7 +138,8 @@
         nextGame: 'admin.nextGame', nextGameSub: 'admin.nextGameSub', closeBets: 'admin.closeBets',
         lightningRunning: 'hostCard.lightningRunning', auctionRunning: 'hostCard.auctionRunning',
         seatAnswering: 'hostCard.seatAnswering', reveal: 'admin.reveal', end: 'admin.endGame',
-        reset: 'admin.resetGame', kick: 'admin.kickConfirmBtn',
+        reset: 'admin.resetGame', kick: 'admin.kickPlayer',
+        removed: 'admin.kickRemoved', undo: 'admin.kickUndo',
         scoringOut: 'admin.scoringOut', scoringBack: 'admin.scoringBack',
         scoringSection: 'admin.scoringSection', scoringPodium: 'admin.scoringPodium',
         meta: 'hostCard.meta', join: 'admin.joinModalBtnJoin', waiting: 'lobby.marqueeWaiting',
@@ -145,8 +151,7 @@
         connectNow: 'states.connectNow', lockedNote: 'states.cardLocked',
         // #1183: the console's confirm sheets, word for word.
         endConfirm: 'admin.endGameConfirm', endWarn: 'admin.endGameWarning',
-        resetWarn: 'admin.resetGameWarning', kickTitle: 'admin.kickModalTitle',
-        kickConfirm: 'admin.kickConfirm', cancel: 'common.cancel'
+        resetWarn: 'admin.resetGameWarning', cancel: 'common.cancel'
     };
     var FALLBACK = {
         start: 'Start game', skip: 'Reveal', next: 'Next question', resume: 'Resume',
@@ -154,7 +159,7 @@
         closeBets: 'Close wagers',
         lightningRunning: 'Lightning round running', auctionRunning: 'Bidding for the hot seat',
         seatAnswering: 'Hot seat: {name} is answering', reveal: 'Reveal', end: 'End game',
-        reset: 'Reset game', kick: 'Remove',
+        reset: 'Reset game', kick: 'Remove player', removed: '{name} removed', undo: 'Undo',
         scoringOut: 'Out of scoring', scoringBack: 'Bring back',
         scoringSection: 'Not in the scoring', scoringPodium: 'Otherwise on the podium',
         meta: 'Question {current} of {total} · {count, plural, one{1 player} other{# players}}',
@@ -165,7 +170,7 @@
         connectNow: 'Connect now', lockedNote: 'End and Reset are locked until the connection is back.',
         endConfirm: 'End game?',
         endWarn: 'The game ends here. Everyone jumps straight to the final results, and any remaining questions are skipped.',
-        kickTitle: 'Remove player?', kickConfirm: 'Remove {name} from the lobby?', cancel: 'Cancel'
+        cancel: 'Cancel'
         // resetWarn has no fallback: its English carries an apostrophe the
         // fallback table cannot hold verbatim, and an empty line beats a
         // paraphrase that check_i18n would flag as drift.
@@ -272,6 +277,31 @@
         'font:inherit;min-height:44px;min-width:44px;padding:0}',
         '.qr{flex:0 0 auto}',
         '.qr img,.qr canvas{display:block;border-radius:6px}',
+        // #1589: the undo toast (variant B of #1585): light card, countdown
+        // ring, coral Undo pill. It sits in the card, not over the dashboard.
+        // The Quizify token names with their values as fallbacks, since a
+        // dashboard does not load tokens.css.
+        '.roster li.is-kicking{pointer-events:none;',
+        'animation:kick-row-out var(--dur-kick-slide,200ms) ease-out forwards}',
+        '.roster li.is-returning{animation:kick-row-out var(--dur-kick-slide,200ms) ease-out reverse both}',
+        '@keyframes kick-row-out{from{transform:translateX(0);opacity:1}to{transform:translateX(60%);opacity:0}}',
+        '.undo{display:flex;align-items:center;gap:var(--space-sm,8px);',
+        'padding:var(--space-sm,8px) var(--space-sm,8px) var(--space-sm,8px) var(--space-md,16px);',
+        'background:var(--card-background-color,var(--color-bg-surface,#fff));',
+        'border:1px solid var(--divider-color);border-radius:var(--radius-lg,14px);',
+        'box-shadow:var(--elevation-2,0 6px 20px rgba(42,40,32,.1))}',
+        '.ring{position:relative;flex:none;width:30px;height:30px}',
+        '.ring svg{display:block;width:30px;height:30px}',
+        '.ring circle{fill:none;stroke-width:3;stroke:var(--divider-color)}',
+        '.ring .fill{stroke:var(--color-accent-primary,#E88A7F);stroke-linecap:round;stroke-dasharray:75.4;',
+        'animation:kick-undo-ring var(--dur-kick-undo,5s) linear forwards}',
+        '@keyframes kick-undo-ring{from{stroke-dashoffset:0}to{stroke-dashoffset:75.4}}',
+        '.ring .count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;',
+        'font-size:var(--fs-1,.75rem);font-weight:700}',
+        '.undo .text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+        '.undo button{flex:none;min-height:44px;padding:0 var(--space-md,16px);border:0;cursor:pointer;',
+        'border-radius:var(--radius-full,9999px);background:var(--color-accent-primary,#E88A7F);',
+        'color:var(--on-accent,#2A2820);font:inherit;font-weight:700}',
         '.bar{height:4px;border-radius:999px;background:var(--divider-color);overflow:hidden}',
         '.bar > i{display:block;height:100%;background:var(--primary-color)}',
         '.note{color:var(--secondary-text-color);font-size:.9em;margin:0}',
@@ -336,6 +366,10 @@
             this._onWake = this._onWake.bind(this);
             this._lang = 'en';
             this._qrDrawnFor = null;
+            // #1589: the kick inside its undo window, { name, deadline, timer,
+            // tick } or null.
+            this._pendingKick = null;
+            this._flushKick = this._flushKick.bind(this);
             // #1183: the open confirm sheet, { kind, name } or null.
             this._confirm = null;
             // #1183: the running host-step lock, { phase, at, timer } or null.
@@ -395,6 +429,8 @@
         }
 
         disconnectedCallback() {
+            // Leaving the view must not swallow a kick the host made.
+            this._flushKick();
             if (this._retry) { clearTimeout(this._retry); this._retry = null; }
             this._removed = true;   // stop reconnecting once removed
             this._listen('removeEventListener');
@@ -585,6 +621,7 @@
                 self._refused = true;
                 self._status = 'no-token';
                 self._state = null;
+                self._dropKick();
                 self._render();
                 return;
             }
@@ -592,6 +629,10 @@
             switch (msg.type || msg.event) {
                 case 'game_state':
                     self._state = msg;
+                    // #1589: started from elsewhere inside the undo window;
+                    // the server still takes the kick for a moment (#1588).
+                    if (msg.phase !== 'LOBBY') self._flushKick();
+                    else self._dropKickIfGone(msg.players);
                     self._render();
                     break;
                 case 'player_joined':
@@ -600,6 +641,7 @@
                     // replaces the snapshot's rather than patching it.
                     if (self._state && msg.players) {
                         self._state.players = msg.players;
+                        self._dropKickIfGone(msg.players);
                         self._render();
                     }
                     break;
@@ -613,6 +655,7 @@
                     }
                     break;
                 case 'game_reset':
+                    self._dropKick();
                     // The host's socket stays open through a reset and a
                     // fresh snapshot follows; until then the old roster
                     // is gone, not current.
@@ -657,7 +700,10 @@
         }
 
         _listen(method) {
-            if (typeof window[method] === 'function') window[method]('online', this._onWake);
+            if (typeof window[method] === 'function') {
+                window[method]('online', this._onWake);
+                window[method]('pagehide', this._flushKick);
+            }
             if (typeof document[method] === 'function') document[method]('visibilitychange', this._onWake);
         }
 
@@ -697,6 +743,8 @@
             var self = this;
             var hass = this._hass;
             this._startError = '';
+            // #1589: a kick still in its undo window goes out first.
+            this._flushKick();
             if (hass && typeof hass.callService === 'function') {
                 var call;
                 try {
@@ -744,7 +792,7 @@
         _primary() {
             var phase = this._state && this._state.phase;
             var action = PHASE_ACTIONS[phase] || null;
-            var players = (this._state && this._state.players) || [];
+            var players = this._visiblePlayers();
             // An empty lobby has nothing to start; say why rather than letting
             // the host tap a button that refuses.
             var blocked = phase === 'LOBBY' && players.length === 0;
@@ -781,7 +829,7 @@
                 return;
             }
 
-            var players = (s && s.players) || [];
+            var players = this._visiblePlayers();
             var primary = this._primary();
             var offline = this._status === 'offline';
             var meta;
@@ -820,6 +868,8 @@
                 var pct = total > 0 ? Math.min(100, Math.round((done / total) * 100)) : 0;
                 html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
             }
+
+            if (this._pendingKick) html += this._undoHtml();
 
             var joinUrl = (s && s.join_url) || '/quizify/player';
             if (offline) {
@@ -881,8 +931,15 @@
             }
 
             html += '</ha-card>';
+            // A re-render must not drop the keyboard focus off Undo.
+            var held = this.shadowRoot.activeElement;
+            var undoHeld = !!held && held.id === 'kick-undo';
             this.shadowRoot.innerHTML = html;
             this._bind(primary);
+            if (undoHeld) {
+                var undo = this.shadowRoot.getElementById('kick-undo');
+                if (undo) undo.focus();
+            }
             if (expanded) this._drawQr(joinUrl);
         }
 
@@ -893,17 +950,15 @@
 
         /*
          * #1183: the one confirm sheet for everything that reaches every guest
-         * (end, reset) or throws one out (remove). Same words and the same
+         * (end, reset). Same words and the same
          * button order as the console's dialogs; focus starts on Cancel.
          */
         _confirmHtml() {
             var t = this._t;
             var c = this._confirm;
-            var title = c.kind === 'end' ? t.endConfirm : c.kind === 'reset' ? t.resetConfirm : t.kickTitle;
-            var text = c.kind === 'end' ? t.endWarn
-                : c.kind === 'reset' ? t.resetWarn
-                    : fmt(t.kickConfirm, { name: c.name }, this._lang);
-            var yes = c.kind === 'end' ? t.end : c.kind === 'reset' ? t.reset : t.kick;
+            var title = c.kind === 'end' ? t.endConfirm : t.resetConfirm;
+            var text = c.kind === 'end' ? t.endWarn : t.resetWarn;
+            var yes = c.kind === 'end' ? t.end : t.reset;
             return '<div class="confirm" role="alertdialog" aria-modal="true" ' +
                 'aria-labelledby="cf-title" aria-describedby="cf-text">' +
                 '<p class="cf-title" id="cf-title">' + esc(title) + '</p>' +
@@ -912,8 +967,8 @@
                 '<button id="cf-no">' + esc(t.cancel) + '</button></div></div>';
         }
 
-        _ask(kind, name) {
-            this._confirm = { kind: kind, name: name || null };
+        _ask(kind) {
+            this._confirm = { kind: kind };
             this._confirmFocus = true;
             this._render();
         }
@@ -923,7 +978,7 @@
             this._render();
         }
 
-        // The only place the card sends end_game, reset_game or kick_player.
+        // The only place the card sends end_game or reset_game.
         _onConfirmed() {
             var c = this._confirm;
             this._confirm = null;
@@ -931,8 +986,107 @@
             if (this._status !== 'online') c = null;
             if (c && c.kind === 'end') this._send('end_game');
             else if (c && c.kind === 'reset') this._send('reset_game');
-            else if (c && c.kind === 'kick') this._send('kick_player', { name: c.name });
             this._render();
+        }
+
+        // ---- Kick with undo (#1589, same rules as admin/kick-undo.js) ----
+
+        // The roster without the guest inside the undo window.
+        _visiblePlayers() {
+            var players = (this._state && this._state.players) || [];
+            var pending = this._pendingKick;
+            if (!pending) return players;
+            return players.filter(function (p) { return p.name !== pending.name; });
+        }
+
+        _kickWithUndo(name, button) {
+            if (!name) return;
+            this._flushKick();
+            var self = this;
+            var pending = { name: name, deadline: Date.now() + KICK_UNDO_MS };
+            pending.timer = setTimeout(function () { self._flushKick(); self._render(); }, KICK_UNDO_MS);
+            pending.tick = setInterval(function () { self._paintKickCount(); }, 250);
+            this._pendingKick = pending;
+            var row = button && button.closest ? button.closest('li') : null;
+            var reduced = !!(window.matchMedia
+                && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+            if (row && !reduced) {
+                // The row slides out before the render that drops it.
+                row.classList.add('is-kicking');
+                setTimeout(function () { self._render(); }, KICK_SLIDE_MS);
+            } else {
+                this._render();
+            }
+        }
+
+        _secondsLeft() {
+            return Math.max(0, Math.ceil((this._pendingKick.deadline - Date.now()) / 1000));
+        }
+
+        _paintKickCount() {
+            var el = this._pendingKick && this.shadowRoot.getElementById('kick-count');
+            if (el) el.textContent = String(this._secondsLeft());
+        }
+
+        _undoHtml() {
+            var t = this._t;
+            var name = this._pendingKick.name;
+            var text = String(t.removed).split('{name}').map(esc)
+                .join('<b>' + esc(name) + '</b>');
+            // Every render rebuilds the ring; the negative delay keeps its
+            // sweep where the countdown is.
+            var gone = KICK_UNDO_MS - (this._pendingKick.deadline - Date.now());
+            return '<div class="undo" role="status">' +
+                '<span class="ring" aria-hidden="true"><svg viewBox="0 0 30 30">' +
+                '<circle cx="15" cy="15" r="12"></circle>' +
+                '<circle class="fill" cx="15" cy="15" r="12" transform="rotate(-90 15 15)" ' +
+                'style="animation-delay:-' + Math.max(0, gone) + 'ms"></circle></svg>' +
+                '<span class="count" id="kick-count">' + this._secondsLeft() + '</span></span>' +
+                '<span class="text">' + text + '</span>' +
+                '<button type="button" id="kick-undo">' + esc(t.undo) + '</button></div>';
+        }
+
+        // Ends the pending kick without sending: Undo, the guest left, a reset.
+        _dropKick() {
+            var pending = this._pendingKick;
+            if (!pending) return null;
+            clearTimeout(pending.timer);
+            clearInterval(pending.tick);
+            this._pendingKick = null;
+            return pending.name;
+        }
+
+        _dropKickIfGone(players) {
+            var pending = this._pendingKick;
+            if (!pending || !players) return;
+            if (!players.some(function (p) { return p.name === pending.name; })) this._dropKick();
+        }
+
+        // The undo window has closed (timeout, a second kick, game start, the
+        // card going away): the kick goes out now. The only place the card
+        // sends kick_player.
+        _flushKick() {
+            var name = this._dropKick();
+            if (name === null) return;
+            this._send('kick_player', { name: name, from_lobby: true });
+            // Keep the row gone until the server's roster says the same.
+            if (this._state && this._state.players && this._ws && this._ws.readyState === 1) {
+                this._state.players = this._state.players.filter(function (p) { return p.name !== name; });
+            }
+        }
+
+        _undoKick() {
+            var name = this._dropKick();
+            if (name === null) return;
+            this._render();
+            var buttons = this.shadowRoot.querySelectorAll('[data-kick]');
+            for (var i = 0; i < buttons.length; i++) {
+                if (buttons[i].getAttribute('data-kick') !== name) continue;
+                var row = buttons[i].closest('li');
+                if (row) row.classList.add('is-returning');
+                // Keyboard users land back on the row they just restored.
+                buttons[i].focus();
+            }
         }
 
         _lobbyRosterHtml(players) {
@@ -943,7 +1097,7 @@
                     '<span class="dot' + (p.connected ? '' : ' off') + '"></span>' +
                     '<span class="nm">' + esc(p.name) + '</span>' +
                     '<span class="sc">' + esc(p.score != null ? p.score : '—') + '</span>' +
-                    '<button class="kick" data-ask="kick" data-name="' + esc(p.name) + '"' + lock + ' ' +
+                    '<button class="kick" data-kick="' + esc(p.name) + '"' + lock + ' ' +
                     'title="' + esc(t.kick) + '" aria-label="' + esc(t.kick) + ' ' + esc(p.name) + '">×</button>' +
                     '</li>';
             }).join('');
@@ -1044,10 +1198,20 @@
             for (var q = 0; q < asks.length; q++) {
                 (function (el) {
                     el.addEventListener('click', function () {
-                        self._ask(el.dataset.ask, el.dataset.name);
+                        self._ask(el.dataset.ask);
                     });
                 })(asks[q]);
             }
+            var kicks = this.shadowRoot.querySelectorAll('[data-kick]');
+            for (var k = 0; k < kicks.length; k++) {
+                (function (el) {
+                    el.addEventListener('click', function () {
+                        self._kickWithUndo(el.getAttribute('data-kick'), el);
+                    });
+                })(kicks[k]);
+            }
+            var undo = this.shadowRoot.getElementById('kick-undo');
+            if (undo) undo.addEventListener('click', function () { self._undoKick(); });
             var yes = this.shadowRoot.getElementById('cf-yes');
             var no = this.shadowRoot.getElementById('cf-no');
             if (yes) yes.addEventListener('click', function () { self._onConfirmed(); });

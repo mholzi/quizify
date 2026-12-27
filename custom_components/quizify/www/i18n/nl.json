@@ -76,11 +76,7 @@
     "changePacks": "Pakketten wijzigen",
     "backToSetup": "Instellingen",
     "missingPlayers": "{count, plural, one{Nog 1 speler nodig om te starten} other{Nog # spelers nodig om te starten}}",
-    "connected": "verbonden",
-    "kickHint": "Tik op een gast om die te verwijderen.",
-    "kickRemove": "Uit de lobby verwijderen",
-    "kickRejoinHint": "{name} kan opnieuw meedoen met de QR-code.",
-    "kickDone": "{name} is eruit."
+    "kickHint": "Tik op een gast om die te verwijderen."
   },
   "teams": {
     "askTitle": "Speel je alleen of samen?",
@@ -136,9 +132,6 @@
     "resetGameWarning": "Het huidige spel en alle spelers worden gewist. Je gaat terug naar de instellingen.",
     "hostBadge": "Host",
     "kickPlayer": "Speler verwijderen",
-    "kickConfirm": "{name} uit de lobby verwijderen?",
-    "kickModalTitle": "Speler verwijderen?",
-    "kickConfirmBtn": "Verwijderen",
     "kickRemoved": "{name} verwijderd",
     "kickUndo": "Ongedaan maken",
     "newGame": "Nieuw spel",

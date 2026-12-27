@@ -76,11 +76,7 @@
     "changePacks": "Changer de packs",
     "backToSetup": "Réglages",
     "missingPlayers": "{count, plural, one{# joueur de plus pour commencer} other{# joueurs de plus pour commencer}}",
-    "connected": "connecté",
-    "kickHint": "Touche un invité pour le retirer.",
-    "kickRemove": "Retirer du salon",
-    "kickRejoinHint": "{name} pourra revenir avec le QR code.",
-    "kickDone": "{name} est sorti."
+    "kickHint": "Touche un invité pour le retirer."
   },
   "teams": {
     "askTitle": "Tu joues seul ou à plusieurs ?",
@@ -136,9 +132,6 @@
     "resetGameWarning": "La partie en cours et tous les joueurs seront effacés. Tu reviens aux réglages.",
     "hostBadge": "Animateur",
     "kickPlayer": "Retirer le joueur",
-    "kickConfirm": "Retirer {name} du salon ?",
-    "kickModalTitle": "Retirer le joueur ?",
-    "kickConfirmBtn": "Retirer",
     "kickRemoved": "Tu as retiré {name}",
     "kickUndo": "Annuler",
     "newGame": "Nouvelle partie",

@@ -76,11 +76,7 @@
     "changePacks": "Change packs",
     "backToSetup": "Settings",
     "missingPlayers": "{count, plural, one{1 more player to start} other{# more players to start}}",
-    "connected": "connected",
-    "kickHint": "Tap a guest to remove them.",
-    "kickRemove": "Remove from lobby",
-    "kickRejoinHint": "{name} can join again with the QR code.",
-    "kickDone": "{name} is out."
+    "kickHint": "Tap a guest to remove them."
   },
   "teams": {
     "askTitle": "Playing alone or with someone?",
@@ -136,9 +132,6 @@
     "resetGameWarning": "The current game and all players will be cleared. You'll go back to the setup.",
     "hostBadge": "Host",
     "kickPlayer": "Remove player",
-    "kickConfirm": "Remove {name} from the lobby?",
-    "kickModalTitle": "Remove player?",
-    "kickConfirmBtn": "Remove",
     "kickRemoved": "{name} removed",
     "kickUndo": "Undo",
     "newGame": "New game",

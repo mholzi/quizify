@@ -76,11 +76,7 @@
     "changePacks": "Cambiar packs",
     "backToSetup": "Ajustes",
     "missingPlayers": "{count, plural, one{Falta 1 jugador} other{Faltan # jugadores}} para empezar",
-    "connected": "conectado",
-    "kickHint": "Toca a un invitado para quitarlo.",
-    "kickRemove": "Quitar de la sala",
-    "kickRejoinHint": "{name} podrá volver a unirse con el código QR.",
-    "kickDone": "{name} ya no está."
+    "kickHint": "Toca a un invitado para quitarlo."
   },
   "teams": {
     "askTitle": "¿Juegas solo o con alguien?",
@@ -136,9 +132,6 @@
     "resetGameWarning": "Se borrarán la partida actual y todos los jugadores. Volverás a la configuración.",
     "hostBadge": "Anfitrión",
     "kickPlayer": "Quitar jugador",
-    "kickConfirm": "¿Quitar a {name} de la sala?",
-    "kickModalTitle": "¿Quitar jugador?",
-    "kickConfirmBtn": "Quitar",
     "kickRemoved": "Has quitado a {name}",
     "kickUndo": "Deshacer",
     "newGame": "Nueva partida",
