@@ -3653,7 +3653,7 @@
         if (!_pendingKick) return;
         var name = _pendingKick.name;
         _clearPendingKick();
-        send('kick_player', { player_name: name });
+        send('kick_player', { player_name: name, from_lobby: true });
     }
 
     function dropPendingKick() {

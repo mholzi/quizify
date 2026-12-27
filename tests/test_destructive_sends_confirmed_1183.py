@@ -40,7 +40,7 @@ _DESTRUCTIVE = re.compile(r"""['"](end_game|reset_game|kick_player)['"]""")
 _ALLOWED_LINES = {
     (
         "js/admin/kick-undo.js",
-        "send('kick_player', { player_name: name });",
+        "send('kick_player', { player_name: name, from_lobby: true });",
     ): (
         "the console's kick (#1585): no sheet, the row leaves at once and the "
         "5 s undo toast stands in for the question; this line runs only once "

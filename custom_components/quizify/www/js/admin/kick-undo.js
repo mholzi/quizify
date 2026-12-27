@@ -102,7 +102,9 @@
         if (!_pendingKick) return;
         var name = _pendingKick.name;
         _clearPendingKick();
-        send('kick_player', { player_name: name });
+        // #1588: from_lobby lets the server apply it even when the TV or a
+        // phone has started the game in the meantime.
+        send('kick_player', { player_name: name, from_lobby: true });
     }
 
     // The guest left by themselves inside the window: nothing to send.
