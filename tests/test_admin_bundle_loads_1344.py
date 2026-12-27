@@ -41,6 +41,7 @@ PANELS = {
     "admin/setup.js": "QuizifyAdminSetup",
     "admin/house.js": "QuizifyAdminHouse",
     "admin/live-control.js": "QuizifyAdminLiveControl",
+    "admin/kick-undo.js": "QuizifyAdminKickUndo",
 }
 
 _NEEDS_NODE = pytest.mark.skipif(
@@ -191,9 +192,10 @@ out.before = msg(function () {{ S.run1(); }});
 out.empty = msg(function () {{ S.bind({{}}); }});
 var ctx = {{}};
 ['els','_t','_adminFetch','_applyLanguage','openConfirmModal','closeConfirmModal',
- 'showErrorToast','_pushDifficulty','_sendLobbyPush','on','openKickModal','house',
+ 'showErrorToast','_pushDifficulty','_sendLobbyPush','on','kickWithUndo',
+ 'pendingKickName','dropPendingKick','flushPendingKick','house',
  'send','redirectToPlayer'].forEach(function (k) {{ ctx[k] = function () {{}}; }});
-delete ctx.openKickModal;
+delete ctx.kickWithUndo;
 out.partial = msg(function () {{ S.bind(ctx); }});
 console.log(JSON.stringify(out));
 """
@@ -202,4 +204,4 @@ console.log(JSON.stringify(out));
     out = json.loads(res.stdout.strip().splitlines()[-1])
     assert "before bind" in out["before"]
     assert "els" in out["empty"] and "redirectToPlayer" in out["empty"]
-    assert "openKickModal" in out["partial"] and "els" not in out["partial"]
+    assert "kickWithUndo" in out["partial"] and "els" not in out["partial"]

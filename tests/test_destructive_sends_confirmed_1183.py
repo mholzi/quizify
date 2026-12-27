@@ -39,11 +39,12 @@ _DESTRUCTIVE = re.compile(r"""['"](end_game|reset_game|kick_player)['"]""")
 # Each exception names the exact line and why it may stand.
 _ALLOWED_LINES = {
     (
-        "js/admin.js",
-        "if (window.confirm(msg)) send('kick_player', { player_name: name });",
+        "js/admin/kick-undo.js",
+        "send('kick_player', { player_name: name });",
     ): (
-        "the kick sheet's markup-missing fallback (#480, kept on purpose and "
-        "pinned by test_r5_fe_ux); it still asks"
+        "the console's kick (#1585): no sheet, the row leaves at once and the "
+        "5 s undo toast stands in for the question; this line runs only once "
+        "that window has closed (pinned by test_kick_undo_1585)"
     ),
 }
 
@@ -213,7 +214,9 @@ def test_the_scan_sees_every_surface() -> None:
         code, _blank = _strip(path.read_text("utf-8"))
         for m in _DESTRUCTIVE.finditer(code):
             seen.setdefault(path.relative_to(_WWW).as_posix(), set()).add(m.group(1))
-    assert {"end_game", "reset_game", "kick_player"} <= seen.get("js/admin.js", set())
+    assert {"end_game", "reset_game"} <= seen.get("js/admin.js", set())
+    # #1585: the console's kick moved into its own panel with the undo window.
+    assert "kick_player" in seen.get("js/admin/kick-undo.js", set())
     assert {"end_game", "reset_game"} <= seen.get("js/player-core.js", set())
     assert "reset_game" in seen.get("js/player-end.js", set())
     assert {"end_game", "reset_game", "kick_player"} <= seen.get(

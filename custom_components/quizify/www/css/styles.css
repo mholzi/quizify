@@ -199,6 +199,8 @@
     --dur-desat: 400ms;
     --dur-conn-back: 1200ms;
     --dur-skeleton: 1600ms;
+    --dur-kick-slide: 200ms;
+    --dur-kick-undo: 5s;
     --dur-guess: 600ms;
     --dur-guess-stagger: 80ms;
     --dur-truth: 360ms;
@@ -5452,6 +5454,106 @@ footer {
     .lobby-e-row-card .player-chip-kick:active {
         opacity: 1;
         color: var(--error-ink);
+    }
+}
+
+.lobby-e-row-card.is-kicking {
+    animation: kick-row-out var(--dur-kick-slide) var(--ease-out, ease-out) forwards;
+    pointer-events: none;
+}
+.lobby-e-row-card.is-returning {
+    animation: kick-row-out var(--dur-kick-slide) var(--ease-out, ease-out) reverse both;
+}
+@keyframes kick-row-out {
+    from { transform: translateX(0); opacity: 1; }
+    to { transform: translateX(60%); opacity: 0; }
+}
+
+.kick-undo-toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--space-md) + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-50%);
+    width: calc(100vw - 2 * var(--space-md));
+    max-width: 440px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-sm) var(--space-sm) var(--space-md);
+    background: var(--color-bg-surface);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--elevation-2);
+    font-size: var(--fs-3);
+    z-index: var(--z-toast);
+}
+.kick-undo-ring {
+    position: relative;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+}
+.kick-undo-ring svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+.kick-undo-ring circle {
+    fill: none;
+    stroke-width: 3;
+}
+.kick-undo-ring-track {
+    stroke: var(--color-border-light);
+}
+.kick-undo-ring-fill {
+    stroke: var(--color-accent-primary);
+    stroke-linecap: round;
+    stroke-dasharray: 75.4;
+    stroke-dashoffset: 0;
+}
+.kick-undo-toast.is-counting .kick-undo-ring-fill {
+    animation: kick-undo-ring var(--dur-kick-undo) linear forwards;
+}
+@keyframes kick-undo-ring {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: 75.4; }
+}
+.kick-undo-count {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: var(--fs-1, 0.8rem);
+}
+.kick-undo-text {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.kick-undo-btn {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 0 var(--space-md);
+    border: 0;
+    border-radius: var(--radius-full);
+    background: var(--color-accent-primary);
+    color: var(--on-accent);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+    .lobby-e-row-card.is-kicking,
+    .lobby-e-row-card.is-returning,
+    .kick-undo-toast.is-counting .kick-undo-ring-fill {
+        animation: none;
     }
 }
 

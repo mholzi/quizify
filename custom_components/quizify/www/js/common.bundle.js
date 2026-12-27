@@ -136,6 +136,8 @@
             '--dur-desat': '400ms',
             '--dur-conn-back': '1200ms',
             '--dur-skeleton': '1600ms',
+            '--dur-kick-slide': '200ms',
+            '--dur-kick-undo': '5s',
             '--dur-guess': '600ms',
             '--dur-guess-stagger': '80ms',
             '--dur-truth': '360ms',

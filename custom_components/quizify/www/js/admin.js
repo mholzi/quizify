@@ -267,9 +267,20 @@
         on: on,
         send: send,
     });
+    window.QuizifyAdminKickUndo.bind({
+        els: els,
+        _t: _t,
+        on: on,
+        send: send,
+    });
     window.QuizifyAdminLiveControl.bind({
         get currentPhase() { return currentPhase; },
-        set currentPhase(v) { currentPhase = v; },
+        set currentPhase(v) {
+            currentPhase = v;
+            // #1585: the game left the lobby (started from the TV card or a
+            // phone): a kick still in its undo window goes out now.
+            if (v && v !== 'LOBBY') window.QuizifyAdminKickUndo.flushPendingKick();
+        },
         get _adminJoinedAs() { return _adminJoinedAs; },
         set _adminJoinedAs(v) { _adminJoinedAs = v; },
         get _redirecting() { return _redirecting; },
@@ -303,7 +314,11 @@
         get currentPhase() { return currentPhase; },
         get _adminJoinedAs() { return _adminJoinedAs; },
         set _adminJoinedAs(v) { _adminJoinedAs = v; },
-        openKickModal: openKickModal,
+        // #1585: the lobby's kick with its 5 s undo window (admin/kick-undo.js).
+        kickWithUndo: window.QuizifyAdminKickUndo.kickWithUndo,
+        pendingKickName: window.QuizifyAdminKickUndo.pendingKickName,
+        dropPendingKick: window.QuizifyAdminKickUndo.dropPendingKick,
+        flushPendingKick: window.QuizifyAdminKickUndo.flushPendingKick,
         house: window.QuizifyAdminHouse,
         send: send,
         get _redirecting() { return _redirecting; },
@@ -529,6 +544,7 @@
     window.QuizifyAdminSetup.run1();
 
     window.QuizifyAdminHouse.run1();
+    window.QuizifyAdminKickUndo.run1();
 
 
     // Tell the server which language the lobby is being run in (#776). No-op
@@ -1328,54 +1344,15 @@
         closeConfirmModal('reset-game-modal');
     });
 
-    // ---- Kick player confirmation modal (#480) ----
-    // Replaces the raw window.confirm() with the themed btn-danger modal used by
-    // end/reset. The kick action itself is unchanged (send('kick_player', ...)).
-    var _pendingKickName = null;
-
-    function openKickModal(name, triggerEl) {
-        _pendingKickName = name;
-        var textEl = document.getElementById('kick-player-modal-text');
-        if (textEl) {
-            var tmpl = _t('admin.kickConfirm') || 'Remove {name} from the lobby?';
-            textEl.textContent = tmpl.replace('{name}', name);
-        }
-        var modal = document.getElementById('kick-player-modal');
-        if (!modal) {
-            // Fallback: markup missing → keep the old confirm() so kicks still work.
-            var msg = (_t('admin.kickConfirm') || ('Remove ' + name + ' from the lobby?')).replace('{name}', name);
-            if (window.confirm(msg)) send('kick_player', { player_name: name });
-            _pendingKickName = null;
-            return;
-        }
-        openConfirmModal('kick-player-modal', 'kick-player-cancel-btn', triggerEl);
-    }
-
-    on('kick-player-confirm-btn', 'click', function () {
-        if (_pendingKickName) send('kick_player', { player_name: _pendingKickName });
-        _pendingKickName = null;
-        closeConfirmModal('kick-player-modal');
-    });
-    on('kick-player-cancel-btn', 'click', function () {
-        _pendingKickName = null;
-        closeConfirmModal('kick-player-modal');
-    });
-    var kickBackdrop = document.querySelector('#kick-player-modal .modal-backdrop');
-    if (kickBackdrop) on(kickBackdrop, 'click', function () {
-        _pendingKickName = null;
-        closeConfirmModal('kick-player-modal');
-    });
-
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
             closeAdminJoinModal();
             _closeVoidModal(false);
             // Restore focus to the trigger for whichever confirm dialog is open.
-            var confirmIds = ['end-game-modal', 'reset-game-modal', 'kick-player-modal'];
+            var confirmIds = ['end-game-modal', 'reset-game-modal'];
             for (var i = 0; i < confirmIds.length; i++) {
                 var m = document.getElementById(confirmIds[i]);
                 if (m && !m.classList.contains('hidden')) {
-                    _pendingKickName = null;
                     closeConfirmModal(confirmIds[i]);
                 }
             }

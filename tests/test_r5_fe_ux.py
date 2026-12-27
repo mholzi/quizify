@@ -14,7 +14,8 @@ Now ink-based alphas + ink initials.
 #479 — the end/reset confirm dialogs toggled .hidden with no focus management.
 admin.js now moves focus to Cancel on open and restores it on close.
 
-#480 — kick_player used window.confirm(); it now uses a themed btn-danger modal.
+#480 — kick_player used window.confirm(); it then used a themed btn-danger modal,
+replaced in #1585 by an instant removal with a 5 s undo toast.
 """
 
 import json
@@ -131,29 +132,33 @@ def test_confirm_dialog_focus_code_present() -> None:
     assert "openConfirmModal('reset-game-modal'" in js
 
 
-# --- #480: styled kick modal --------------------------------------------------
+# --- #480 → #1585: the kick no longer asks, it offers Undo -------------------
+# #480 replaced window.confirm() with a themed sheet; #1585 replaced the sheet
+# with an instant removal and a 5 s undo toast. The behaviour is pinned in
+# tests/test_kick_undo_1585.py; these keep the markup and keys honest.
 
-def test_kick_modal_markup_present() -> None:
+def test_kick_sheet_is_gone_and_the_undo_toast_is_there() -> None:
     html = (_WWW / "admin.html").read_text(encoding="utf-8")
-    assert 'id="kick-player-modal"' in html, "kick modal markup missing (#480)"
-    assert 'id="kick-player-confirm-btn"' in html and "btn-danger" in html.split(
-        'id="kick-player-confirm-btn"', 1
-    )[1].split(">", 1)[0], "kick confirm must be a btn-danger (#480)"
-    assert 'id="kick-player-cancel-btn"' in html
+    # The #480 sheet is replaced by the undo toast (#1585).
+    assert 'id="kick-player-modal"' not in html
+    assert 'id="kick-undo-toast"' in html
+    assert 'id="kick-undo-btn"' in html and 'data-i18n="admin.kickUndo"' in html
 
 
-def test_kick_uses_modal_not_confirm() -> None:
+def test_kick_goes_through_the_undo_window() -> None:
     js = ADMIN_SOURCES.read_text(encoding="utf-8")
-    assert "openKickModal(" in js, "kick should open the themed modal (#480)"
-    # The kick action is unchanged.
+    assert "openKickModal" not in js
+    assert "kickWithUndo(name, btn)" in js
+    # The kick action itself is unchanged.
     assert "send('kick_player'" in js
 
 
-def test_kick_modal_i18n_keys() -> None:
+def test_kick_undo_i18n_keys() -> None:
     for lang in _LANGS:
         data = _load(lang)
-        for key in ("admin.kickModalTitle", "admin.kickConfirmBtn"):
+        for key in ("admin.kickRemoved", "admin.kickUndo"):
             val = _get(data, key)
             assert isinstance(val, str) and val.strip(), (
-                f"{lang}: {key} empty/non-string (#480)"
+                f"{lang}: {key} empty/non-string (#1585)"
             )
+        assert "{name}" in _get(data, "admin.kickRemoved")

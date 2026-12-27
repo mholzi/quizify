@@ -139,6 +139,8 @@
     "kickConfirm": "{name} aus der Lobby entfernen?",
     "kickModalTitle": "Spieler entfernen?",
     "kickConfirmBtn": "Entfernen",
+    "kickRemoved": "{name} entfernt",
+    "kickUndo": "Rückgängig",
     "newGame": "Neues Spiel",
     "nextGame": "Nächstes Spiel",
     "nextGameSub": "Alle bleiben dabei",
