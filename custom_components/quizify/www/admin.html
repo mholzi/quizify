@@ -144,6 +144,10 @@
                 <div class="hero-packs" id="hero-packs">
                     <div class="hero-packs-label" data-i18n="featured.chooseCategory">Choose a category</div>
                     <div class="hero-pack-chips" id="hero-pack-chips" role="group" data-i18n-aria-label="a11y.packChips" aria-label="Question pack"></div>
+                    <!-- #1584: the live question count sits under the tiles the host
+                         actually taps. It used to live under #category-chips in the
+                         hidden "Which topics?" step, where nobody could see it. -->
+                    <div id="question-count-summary" class="question-count-summary hidden" aria-live="polite"></div>
                     <!-- #1562: host packs that could not be loaded; setup.js shows
                          each as a dashed tile at the end of the grid. -->
                     <script type="application/json" id="broken-packs-data">{{BROKEN_PACKS}}</script>
@@ -311,7 +315,6 @@
                              with icon+name+count. JS wiring (setupCategoryChips) unchanged —
                              still operates on `.chip` selectors. -->
                         <div class="vF-answers chip-group chip-group--cards" id="category-chips" role="group" data-i18n-aria-label="admin.category" aria-label="Category">{{CATEGORY_CHIPS}}</div>
-                        <div id="question-count-summary" class="question-count-summary hidden"></div>
                     </div>
 
                     <div class="vF-step">

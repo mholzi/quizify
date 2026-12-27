@@ -4471,3 +4471,66 @@ html.conn-back .view {
     font-variant-numeric: tabular-nums;
 }
 .paused-where[hidden] { display: none; }
+
+/* ==========================================
+   Floating label on the join fields (#1584)
+   ==========================================
+   The field's placeholder becomes a label: it sits in the field while it is
+   empty and slides up to the top-left, smaller, once the field is focused or
+   holds text. The placeholder text stays on the input (transparent) so
+   :placeholder-shown can tell an empty field; the label carries the same
+   i18n key, so every UI language gets it. Reduced motion collapses the
+   transition (00-tokens.css): the label is simply up or down. */
+.float-field {
+    position: relative;
+}
+.float-field > input::placeholder {
+    color: transparent;
+}
+.float-field > input {
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-xs);
+}
+.float-field > .float-label {
+    position: absolute;
+    left: var(--space-md);
+    right: var(--space-md);
+    top: 50%;
+    color: var(--color-text-muted);
+    font-family: var(--font-system);
+    font-size: var(--fs-4);
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    pointer-events: none;
+    transform: translateY(-50%);
+    transform-origin: left top;
+    transition: top var(--dur-float) var(--ease-out),
+        transform var(--dur-float) var(--ease-out),
+        color var(--dur-float) var(--ease-out);
+}
+.float-field > .name-input + .float-label {
+    /* the 2 px border of .name-input */
+    left: calc(var(--space-md) + 2px);
+}
+.float-field > input:focus + .float-label,
+.float-field > input:not(:placeholder-shown) + .float-label {
+    top: 6px;
+    transform: translateY(0) scale(0.7);
+    right: auto;
+    max-width: calc((100% - 2 * var(--space-md)) / 0.7);
+}
+.float-field > input:focus + .float-label {
+    color: var(--coral-ink);
+}
+.qz-team-nameField {
+    flex: 1 1 100%;
+    min-width: 0;
+}
+.qz-team-nameField > .qz-team-nameInput {
+    width: 100%;
+}
+.qz-team-nameField > .float-label {
+    font-size: var(--fs-3);
+}

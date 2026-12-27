@@ -134,11 +134,17 @@
                 <p id="join-hint" class="join-hint hidden" role="status"></p>
                 <p data-i18n="join.enterName">Enter your name to play</p>
                 <div class="form-group">
-                    <input type="text" id="name-input" class="name-input"
-                           data-i18n-placeholder="join.namePlaceholder"
-                           placeholder="Your name" maxlength="20"
-                           autocomplete="off" autocapitalize="words" enterkeyhint="go"
-                           aria-describedby="name-validation-msg">
+                    <!-- #1584: the placeholder doubles as a label that floats up
+                         when the field is focused or filled. The placeholder text
+                         stays (transparent) so :placeholder-shown can tell. -->
+                    <div class="float-field">
+                        <input type="text" id="name-input" class="name-input"
+                               data-i18n-placeholder="join.namePlaceholder"
+                               placeholder="Your name" maxlength="20"
+                               autocomplete="off" autocapitalize="words" enterkeyhint="go"
+                               aria-describedby="name-validation-msg">
+                        <label for="name-input" class="float-label" data-i18n="join.namePlaceholder">Your name</label>
+                    </div>
                     <p id="name-validation-msg" class="validation-msg hidden"></p>
                 </div>
                 <button id="join-btn" class="btn btn-primary btn-glow join-btn" disabled data-i18n="join.joinButton">Join game</button>
@@ -223,10 +229,13 @@
                         <span data-i18n="teams.openTeam">Open a team</span>
                     </button>
                     <div class="qz-team-name hidden" id="team-name-row">
-                        <input type="text" id="team-name-input" class="qz-team-nameInput"
-                               maxlength="24" autocomplete="off" enterkeyhint="done"
-                               data-i18n-placeholder="teams.namePlaceholder" placeholder="e.g. Sofa"
-                               data-i18n-aria-label="teams.openTeam" aria-label="Team name">
+                        <div class="float-field qz-team-nameField">
+                            <input type="text" id="team-name-input" class="qz-team-nameInput"
+                                   maxlength="24" autocomplete="off" enterkeyhint="done"
+                                   data-i18n-placeholder="teams.namePlaceholder" placeholder="e.g. Sofa"
+                                   data-i18n-aria-label="teams.openTeam" aria-label="Team name">
+                            <label for="team-name-input" class="float-label" data-i18n="teams.namePlaceholder">e.g. Sofa</label>
+                        </div>
                         <button type="button" id="team-name-confirm" class="btn btn-primary qz-team-nameBtn" data-i18n="teams.confirmOpen">Open</button>
                         <button type="button" id="team-name-cancel" class="btn btn-secondary qz-team-nameBtn" data-i18n="teams.cancel">Cancel</button>
                     </div>

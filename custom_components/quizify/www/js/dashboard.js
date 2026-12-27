@@ -54,6 +54,13 @@
     var shownStreaks = {};
     var shownOrder = {};
     var answersShown = null;
+    // #1584: who is still thinking on the open question. null = no question
+    // open, no marks. ``answered`` maps entrant id -> answered yes/no; an id
+    // that is missing is still thinking, unless ``restored`` is set (a TV that
+    // reloaded mid-question and has not seen answer_progress yet: then a row
+    // it cannot vouch for gets no mark at all). ``drawn`` holds the ids whose
+    // tick has already been drawn, so a repainted board never redraws it.
+    var thinking = null;
     // #1173: the team each lobby guest was last shown under.
     var shownGroups = {};
 
@@ -192,6 +199,8 @@
         // Every view change away from the question clears it, so a new
         // path cannot forget again. The hot-seat frame shows the question
         // view and sets its own tally afterwards, so it is unaffected.
+        // #1584: and so do the thinking dots on the board beside it.
+        if (name !== 'question' && typeof stopThinking === 'function') stopThinking();
         if (name !== 'question' && els.answerProgress) {
             els.answerProgress.textContent = '';
             els.answerProgress.classList.add('hidden');
@@ -606,6 +615,7 @@
                     els.answerProgress.classList.remove('is-complete');
                 }
                 handleQuestionStarted(msg);
+                startThinking(null);
                 break;
             case 'timer_tick':
                 handleTimerTick(msg);
@@ -654,6 +664,7 @@
                 preloadNextImage(msg.next_image_url);
                 break;
             case 'answer_progress':
+                noteAnswered(msg);
                 handleAnswerProgress(msg);
                 break;
             case 'evening_tally':
@@ -982,6 +993,7 @@
 
     function handleGameState(msg) {
         syncServerLanguage(msg);
+        stopThinking();
         if (msg.phase) {
             currentPhase = msg.phase;
             currentSegment = segmentForPhase(msg.phase);
@@ -1040,6 +1052,7 @@
                         question_type: msg.question.question_type,
                         estimate: msg.question.estimate,
                     });
+                    startThinking(msg.leaderboard || []);
                 } else {
                     showView('question');
                 }
@@ -1746,6 +1759,7 @@
 
     function handleRoundSummary(msg) {
         currentPhase = 'ANSWER_REVEAL';
+        stopThinking();
         var summary = msg.round_summary || msg;
 
         // #434: the summary keeps the question view's image element, so
@@ -2013,6 +2027,96 @@
                 shownStreaks
             );
         }
+        if (container === els.leaderboard) paintThinking();
+    }
+
+    // ---- #1584: thinking dots ----
+    // While a question is open, every row on the in-game board that has not
+    // answered carries three breathing dots after the name; when it locks in,
+    // the dots fold away and the lock-in tick draws in their place. The TV
+    // only ever learns THAT a row answered (answer_progress), never what.
+
+    // ``seedRows`` is a snapshot's leaderboard (a TV that reloaded mid-
+    // question): a player row carries its own ``submitted``; a team row's
+    // flag is not the team's answer state (#835), so it stays unmarked until
+    // the next answer_progress. null = a live question that just opened.
+    function startThinking(seedRows) {
+        thinking = { answered: {}, drawn: {}, restored: !!seedRows };
+        (seedRows || []).forEach(function (row) {
+            if (!row) return;
+            var key = String(row.entrant_id || row.name);
+            var members = row.members || [row.name];
+            var solo = members.length === 1 && members[0] === row.name && key === row.name;
+            if (!solo) return;
+            thinking.answered[key] = !!row.submitted;
+            // Already in before this screen loaded: shown, not drawn.
+            if (row.submitted) thinking.drawn[key] = true;
+        });
+        paintThinking();
+    }
+
+    // The per-row "answered" flags of answer_progress. Only ``submitted`` is
+    // read, never anything about the answer itself.
+    function noteAnswered(msg) {
+        if (!thinking || !msg || !Array.isArray(msg.players)) return;
+        msg.players.forEach(function (row) {
+            var key = row && (row.entrant_id || row.name);
+            if (key != null) thinking.answered[String(key)] = !!row.submitted;
+        });
+        thinking.restored = false;
+        paintThinking();
+    }
+
+    function stopThinking() {
+        if (!thinking) return;
+        thinking = null;
+        paintThinking();
+    }
+
+    var THINKING_TICK = '<svg class="thinking-tick" viewBox="0 0 24 24" aria-hidden="true">' +
+        '<path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    var THINKING_DOTS = '<span class="thinking-dots"><i></i><i></i><i></i></span>';
+
+    function paintThinking() {
+        if (!els.leaderboard || !els.leaderboard.querySelectorAll) return;
+        var rows = els.leaderboard.querySelectorAll('.leaderboard-row[data-entrant]');
+        Array.prototype.forEach.call(rows, function (row) {
+            var key = row.getAttribute('data-entrant');
+            var mark = row.querySelector('.thinking-mark');
+            var answered = thinking ? thinking.answered[key] : undefined;
+            var want = !thinking ? '' :
+                (answered === true ? 'done' :
+                    (answered === undefined && thinking.restored ? '' : 'thinking'));
+            if (!want) {
+                if (mark) mark.parentNode.removeChild(mark);
+                row.classList.remove('has-thinking');
+                return;
+            }
+            if (mark && mark.getAttribute('data-state') === want) return;
+            var next = document.createElement('span');
+            next.className = 'thinking-mark';
+            next.setAttribute('aria-hidden', 'true');
+            next.setAttribute('data-state', want);
+            if (want === 'thinking') {
+                next.innerHTML = THINKING_DOTS;
+            } else if (thinking.drawn[key]) {
+                next.className += ' is-static';
+                next.innerHTML = THINKING_TICK;
+            } else {
+                // Live lock-in: the dots that were on screen fold into the tick.
+                if (mark) next.className += ' is-locking';
+                next.innerHTML = (mark ? THINKING_DOTS : '') + THINKING_TICK;
+                thinking.drawn[key] = true;
+            }
+            if (mark) {
+                mark.parentNode.replaceChild(next, mark);
+            } else {
+                var nameEl = row.querySelector('.leaderboard-name');
+                if (!nameEl) return;
+                nameEl.parentNode.insertBefore(next, nameEl.nextSibling);
+            }
+            row.classList.add('has-thinking');
+        });
     }
 
     // #1170: FLIP. Rows that changed place start where they were and slide
