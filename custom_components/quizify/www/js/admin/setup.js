@@ -779,9 +779,12 @@
         var full = {};
         Object.keys(params).forEach(function (k) { full[k] = params[k]; });
         full.questions = total;
+        // #1596: `n` picks singular/plural. `questions` cannot, because the
+        // roll below swaps it for a mark that is not a number.
+        full.n = total;
         var RS = window.QuizifyRenderShared;
         var wasShown = !countEl.classList.contains('hidden');
-        var marked = _c._t(key, Object.assign({}, params, { questions: _COUNT_MARK }));
+        var marked = _c._t(key, Object.assign({}, params, { questions: _COUNT_MARK, n: total }));
         var at = marked.indexOf(_COUNT_MARK);
         if (!wasShown || typeof prev !== 'number' || prev === total || at === -1 ||
                 !RS || typeof RS.rollDigits !== 'function') {

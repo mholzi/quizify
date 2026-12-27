@@ -673,6 +673,22 @@ _COUNT_UNITS = {
     "nl": "vragen",
 }
 
+# Singular unit word, used when the count is exactly 1 ("1 question", not
+# "1 questions"). Same fallback rule as _COUNT_UNITS.
+_COUNT_UNITS_SINGULAR = {
+    "de": "Frage",
+    "en": "question",
+    "es": "pregunta",
+    "fr": "question",
+    "nl": "vraag",
+}
+
+
+def _count_unit(lang: str, count: int) -> str:
+    """Return the unit word for a pack question count in ``lang``."""
+    table = _COUNT_UNITS_SINGULAR if count == 1 else _COUNT_UNITS
+    return table.get(lang, table["en"])
+
 
 def _language_chip_meta(lang: str) -> tuple[str, str]:
     """Return (flag, display-name) for a language code, with a safe fallback."""
@@ -829,7 +845,7 @@ def _render_category_chips(pack_versions: dict[str, dict], default_lang: str) ->
             theme = ""
         icon_key, icon = _pack_icon(meta)
         count = meta.get("question_count", 0)
-        unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
+        unit = _count_unit(lang, int(count))
         name_esc = _html.escape(name)
         attrs = (
             f'data-value="{_html.escape(slug, quote=True)}" '
@@ -1030,11 +1046,11 @@ def _build_featured_response(
     # packs resolve their real icon without re-reading the pack JSON.
     _icon_key, icon = _pack_icon(meta)
 
-    unit = _COUNT_UNITS.get(lang, _COUNT_UNITS["en"])
     sub = _FEATURED_SUB_TEXT.get(lang, _FEATURED_SUB_TEXT["en"])[logic_used]
     if seasonal_active and season_label:
         sub = season_label
     count = meta.get("question_count", 0)
+    unit = _count_unit(lang, int(count))
 
     return {
         "value": chosen,

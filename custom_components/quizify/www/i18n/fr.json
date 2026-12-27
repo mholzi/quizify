@@ -106,7 +106,7 @@
     "categoryMixed": "Mélange",
     "mixedAllPacks": "Tous les packs",
     "packsAndQuestions": "{packs} packs · {questions} questions",
-    "questionsOnly": "{questions} questions",
+    "questionsOnly": "{questions} {n, plural, one{question} other{questions}}",
     "spotlightFeatured": "⭐ À l’honneur",
     "spotlightPlay": "▶︎ Jouer maintenant",
     "themes": "Thèmes",
@@ -849,7 +849,7 @@
       "notObject": "Doit être un objet JSON.",
       "noQuestions": "Il faut une liste « questions » non vide.",
       "noName": "Le nom du pack manque (« name »).",
-      "noValidQuestions": "Aucune des {count} questions n’est valide."
+      "noValidQuestions": "{count, plural, one{La seule question n’est pas valide.} other{Aucune des # questions n’est valide.}}"
     },
     "jsonHint": "Il manque souvent une virgule ou une accolade.",
     "fix": "Corrige le fichier, recharge Quizify dans Home Assistant, puis recharge cette page."
