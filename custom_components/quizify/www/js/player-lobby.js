@@ -9,8 +9,7 @@
     var pu = window.QuizifyPlayerUtils;
     var state = pu.state;
 
-    // A guest whose color the server has not sent yet: orbit chip and the
-    // remove sheet (#1561) paint the same circle.
+    // A guest whose color the server has not sent yet.
     var _GUEST_FALLBACK_COLOR = '#A89E89';
 
     // ============================================
@@ -39,6 +38,19 @@
             if (p && p.name === myName) me = p;
             else others.push(p);
         }
+
+        // #1561: the host on a phone may remove a guest. Read off our own
+        // roster entry, not state.isAdmin — updateAdminControls sets that
+        // only after this paint. The crowned guest is never removable (the
+        // server refuses it too), and our own circle is not in `others`.
+        var amHost = !!(me && me.is_admin === true);
+
+        // #1589: a guest inside the undo window is already off the screen.
+        _lastPlayers = players;
+        _lastData = data;
+        var visible = _withoutPendingKick(others, amHost);
+        if (visible !== others) _paintPlayerCount(players.length - 1);
+        others = visible;
 
         // Hero — only meaningful once we know our color from the server.
         if (hero && nameEl) {
@@ -97,11 +109,6 @@
             alsoEl.textContent = t(alsoKey, alsoParams);
         }
 
-        // #1561: the host on a phone may remove a guest. Read off our own
-        // roster entry, not state.isAdmin — updateAdminControls sets that
-        // only after this paint. The crowned guest is never removable (the
-        // server refuses it too), and our own circle is not in `others`.
-        var amHost = !!(me && me.is_admin === true);
         var anyAway = false;
 
         // Orbit chips — one per OTHER player. Uses the same color the
@@ -116,7 +123,8 @@
             var kickable = amHost && !p.is_admin;
             if (kickable && p.connected === false) anyAway = true;
             var kickAttrs = kickable
-                ? ' role="button" tabindex="0" aria-haspopup="dialog"'
+                ? ' role="button" tabindex="0" aria-label="'
+                    + _escape(t('admin.kickPlayer') + ': ' + (p.name || '')) + '"'
                 : '';
             return '<div class="pl-orbit' + awayClass + hostClass
                 + (kickable ? ' is-kickable' : '') + '" data-player="' + _escape(p.name) + '"'
@@ -132,179 +140,112 @@
         // has nothing to clean up, so it does not get a line about it.
         var kickHint = document.getElementById('pl-kick-hint');
         if (kickHint) kickHint.classList.toggle('hidden', !(amHost && anyAway));
-
-        _syncKickSheet(players, amHost);
     }
 
     // ============================================
     // Remove a guest from the host's phone (#1561)
     // ============================================
 
-    // The guest the open sheet is about, or null when it is closed.
-    var _kickTarget = null;
-    // A removal that was sent and is waiting for the roster to drop the name;
-    // that roster is what says "Lena2 ist raus", not the tap.
-    var _kickPending = null;
-    var _kickPendingTimer = null;
-    var _kickTrigger = null;
-    var _kickKeyHandler = null;
-    // The roster of the last paint, so a tap can find the guest's status.
+    // The roster of the last paint, so an undo can repaint it.
     var _lastPlayers = [];
+    var _lastData = null;
 
-    function _findPlayer(players, name) {
-        for (var i = 0; i < players.length; i++) {
-            if (players[i] && players[i].name === name) return players[i];
+    function _kickUndo() {
+        return window.QuizifyAdminKickUndo;
+    }
+
+    // The guests to paint. The pending one is left out; if they left on their
+    // own, or this phone may no longer remove them, the kick ends quietly.
+    function _withoutPendingKick(others, amHost) {
+        var undo = _kickUndo();
+        var name = undo ? undo.pendingKickName() : null;
+        if (name === null) return others;
+        var target = null;
+        for (var i = 0; i < others.length; i++) {
+            if (others[i] && others[i].name === name) target = others[i];
+        }
+        if (!target || target.is_admin || !amHost) {
+            undo.dropPendingKick();
+            return others;
+        }
+        return others.filter(function (p) { return p !== target; });
+    }
+
+    function _paintPlayerCount(count) {
+        ['player-count-badge', 'players-summary'].forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) el.textContent = count;
+        });
+    }
+
+    function _orbitFor(name) {
+        var orbits = document.getElementById('player-list');
+        if (!orbits || !orbits.querySelectorAll) return null;
+        var chips = orbits.querySelectorAll('.pl-orbit');
+        for (var i = 0; i < chips.length; i++) {
+            if (chips[i].getAttribute('data-player') === name) {
+                return { row: chips[i], focus: chips[i] };
+            }
         }
         return null;
     }
 
-    // Paint the sheet's circle, name and connection line for one guest.
-    function _paintKickSheet(p) {
-        var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-        var av = document.getElementById('kick-sheet-avatar');
-        var nm = document.getElementById('kick-sheet-name');
-        var st = document.getElementById('kick-sheet-status');
-        var hint = document.getElementById('kick-sheet-rejoin');
-        var name = p.name || '';
-        if (av) {
-            av.textContent = (name || '?').charAt(0).toUpperCase();
-            av.style.background = p.color || _GUEST_FALLBACK_COLOR;
-        }
-        if (nm) nm.textContent = name;
-        if (st) {
-            var away = p.connected === false;
-            var key = away ? 'lobby.away' : 'lobby.connected';
-            st.setAttribute('data-i18n', key);
-            st.textContent = t(key);
-            st.classList.toggle('is-away', away);
-        }
-        if (hint) {
-            var params = { name: name };
-            hint.setAttribute('data-i18n', 'lobby.kickRejoinHint');
-            hint.setAttribute('data-i18n-params', JSON.stringify(params));
-            hint.textContent = t('lobby.kickRejoinHint', params);
-        }
-    }
-
-    function openKickSheet(name, triggerEl) {
-        var modal = document.getElementById('kick-sheet');
-        if (!modal) return;
-        var p = _findPlayer(_lastPlayers, name);
-        if (!p || p.is_admin) return;
-        _kickTarget = name;
-        _kickTrigger = triggerEl || null;
-        _paintKickSheet(p);
-        modal.classList.remove('hidden');
-
-        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
-        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
-        // Cancel takes the focus: a stray Enter must not remove anyone.
-        setTimeout(function () { if (cancelBtn && cancelBtn.focus) cancelBtn.focus(); }, 0);
-
-        if (_kickKeyHandler) document.removeEventListener('keydown', _kickKeyHandler, true);
-        _kickKeyHandler = function (e) {
-            if (e.key === 'Escape') {
-                e.preventDefault();
-                closeKickSheet();
-                return;
-            }
-            if (e.key !== 'Tab' || !confirmBtn || !cancelBtn) return;
-            var active = document.activeElement;
-            if (e.shiftKey) {
-                if (active === confirmBtn || !modal.contains(active)) {
-                    e.preventDefault();
-                    cancelBtn.focus();
-                }
-            } else if (active === cancelBtn || !modal.contains(active)) {
-                e.preventDefault();
-                confirmBtn.focus();
-            }
+    // #1589: a tap removes the guest at once, with the console's 5 s undo
+    // (admin/kick-undo.js) in place of the confirm sheet.
+    function setupKickUndo(sendFn) {
+        var undo = _kickUndo();
+        if (!undo) return;
+        var t = function (key, params) {
+            var i18n = window.QuizifyI18n;
+            return i18n && i18n.t ? i18n.t(key, params) : null;
         };
-        document.addEventListener('keydown', _kickKeyHandler, true);
-    }
-
-    function closeKickSheet() {
-        var modal = document.getElementById('kick-sheet');
-        var wasOpen = _kickTarget !== null;
-        _kickTarget = null;
-        if (modal) modal.classList.add('hidden');
-        if (_kickKeyHandler) {
-            document.removeEventListener('keydown', _kickKeyHandler, true);
-            _kickKeyHandler = null;
-        }
-        var trigger = _kickTrigger;
-        _kickTrigger = null;
-        if (wasOpen && trigger && trigger.focus && document.body
-                && document.body.contains && document.body.contains(trigger)) {
-            trigger.focus();
-        }
-    }
-
-    // Every roster repaint: keep the open sheet honest, and say "ist raus"
-    // once the removed guest has left the roster.
-    function _syncKickSheet(players, amHost) {
-        _lastPlayers = players || [];
-        if (_kickTarget !== null) {
-            var p = _findPlayer(players, _kickTarget);
-            // Gone (left, or someone else removed them), crowned, or we lost
-            // the crown: nothing left to confirm.
-            if (!p || p.is_admin || !amHost) {
-                _kickTrigger = null;
-                closeKickSheet();
-            } else {
-                _paintKickSheet(p);
+        undo.bind({
+            _t: t,
+            send: sendFn,
+            on: function (id, type, fn) {
+                var el = document.getElementById(id);
+                if (el) el.addEventListener(type, fn);
             }
-        }
-        if (_kickPending !== null && !_findPlayer(players, _kickPending)) {
-            var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-            pu.showToast(t('lobby.kickDone', { name: _kickPending }));
-            _kickPending = null;
-        }
-    }
-
-    function setupKickSheet(sendFn) {
-        var orbits = document.getElementById('player-list');
-        if (orbits) {
-            var openFrom = function (e) {
-                var el = e.target && e.target.closest
-                    ? e.target.closest('.pl-orbit.is-kickable')
-                    : null;
-                if (!el) return false;
-                openKickSheet(el.getAttribute('data-player') || '', el);
-                return true;
-            };
-            orbits.addEventListener('click', openFrom);
-            orbits.addEventListener('keydown', function (e) {
-                if (e.key !== 'Enter' && e.key !== ' ') return;
-                if (openFrom(e)) e.preventDefault();
-            });
-        }
-
-        var modal = document.getElementById('kick-sheet');
-        var backdrop = modal ? modal.querySelector('.qz-modal-backdrop') : null;
-        var cancelBtn = document.getElementById('kick-sheet-cancel-btn');
-        var confirmBtn = document.getElementById('kick-sheet-confirm-btn');
-        if (backdrop) backdrop.addEventListener('click', closeKickSheet);
-        if (cancelBtn) cancelBtn.addEventListener('click', closeKickSheet);
-        // The sheet IS the confirmation (design, variant B): it names the
-        // guest and their connection, with Cancel beside the red button.
-        if (confirmBtn) confirmBtn.addEventListener('click', function () {
-            var name = _kickTarget;
-            if (!name) return;
-            if (!state.ws || state.ws.readyState !== WebSocket.OPEN) {
-                var t = (window.QuizifyI18n && window.QuizifyI18n.t) || function (k) { return k; };
-                pu.showToast(t('connection.reconnecting'), 2500);
-                return;
-            }
-            _kickPending = name;
-            // A refused removal (the game just started, the list was stale)
-            // must not toast "ist raus" when that guest leaves later on.
-            if (_kickPendingTimer) clearTimeout(_kickPendingTimer);
-            _kickPendingTimer = setTimeout(function () { _kickPending = null; }, 5000);
-            _kickTrigger = null;
-            closeKickSheet();
-            sendFn('kick_player', { player_name: name });
         });
+        undo.useView({
+            rowOf: function (trigger) { return trigger; },
+            find: _orbitFor,
+            repaint: function () {
+                _paintPlayerCount(_lastPlayers.length);
+                _renderHeroAndOrbits(_lastPlayers, _lastData);
+            }
+        });
+        undo.run1();
+
+        var orbits = document.getElementById('player-list');
+        if (!orbits) return;
+        var removeFrom = function (e) {
+            var el = e.target && e.target.closest
+                ? e.target.closest('.pl-orbit.is-kickable')
+                : null;
+            if (!el) return false;
+            if (!state.ws || state.ws.readyState !== WebSocket.OPEN) {
+                pu.showToast(t('connection.reconnecting') || 'connection.reconnecting', 2500);
+                return true;
+            }
+            undo.kickWithUndo(el.getAttribute('data-player') || '', el);
+            return true;
+        };
+        orbits.addEventListener('click', removeFrom);
+        orbits.addEventListener('keydown', function (e) {
+            if (e.key !== 'Enter' && e.key !== ' ') return;
+            if (removeFrom(e)) e.preventDefault();
+        });
+    }
+
+    // Game start, or the lobby is gone: the pending kick goes out now.
+    function flushPendingKick() {
+        if (_kickUndo()) _kickUndo().flushPendingKick();
+    }
+
+    // This phone lost its seat: it can no longer remove anyone.
+    function dropPendingKick() {
+        if (_kickUndo()) _kickUndo().dropPendingKick();
     }
 
     /**
@@ -757,6 +698,8 @@
                 startBtn.innerHTML = '<span class="btn-icon" aria-hidden="true">🎉</span><span>'
                     + t('admin.starting') + '</span>';
 
+                // #1589: a kick still in its undo window goes out first.
+                flushPendingKick();
                 sendFn('start_game', {});
             });
         }
@@ -770,7 +713,7 @@
         setupQRModal();
         setupInviteModal();
         setupAdminControls(sendFn);
-        setupKickSheet(sendFn);
+        setupKickUndo(sendFn);
         pu.setupCollapsibles();
     }
 
@@ -788,7 +731,8 @@
         updateAdminControls: updateAdminControls,
         rearmStartButton: rearmStartButton,
         closeInviteModal: closeInviteModal,
-        closeKickSheet: closeKickSheet
+        flushPendingKick: flushPendingKick,
+        dropPendingKick: dropPendingKick
     };
 
 })();

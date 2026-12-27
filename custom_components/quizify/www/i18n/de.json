@@ -76,11 +76,7 @@
     "changePacks": "Packs ändern",
     "backToSetup": "Einstellungen",
     "missingPlayers": "Noch {count, plural, one{1 Spieler fehlt} other{# Spieler fehlen}}",
-    "connected": "verbunden",
-    "kickHint": "Tippe auf einen Gast, um ihn zu entfernen.",
-    "kickRemove": "Aus der Lobby entfernen",
-    "kickRejoinHint": "{name} kann danach über den QR-Code neu beitreten.",
-    "kickDone": "{name} ist raus."
+    "kickHint": "Tippe auf einen Gast, um ihn zu entfernen."
   },
   "teams": {
     "askTitle": "Spielst du allein oder mit jemandem?",
@@ -136,9 +132,6 @@
     "resetGameWarning": "Das laufende Spiel und alle Spieler werden gelöscht. Du landest wieder bei den Einstellungen.",
     "hostBadge": "Host",
     "kickPlayer": "Spieler entfernen",
-    "kickConfirm": "{name} aus der Lobby entfernen?",
-    "kickModalTitle": "Spieler entfernen?",
-    "kickConfirmBtn": "Entfernen",
     "kickRemoved": "{name} entfernt",
     "kickUndo": "Rückgängig",
     "newGame": "Neues Spiel",

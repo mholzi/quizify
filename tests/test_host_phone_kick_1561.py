@@ -4,9 +4,10 @@
 The kick existed on the admin page only. A host running the evening from their
 phone was stuck with a duplicate or a ghost guest in the lobby and, later, in
 the scores. Design variant B (approved): a tap on a guest circle opens a sheet
-with the guest's name, "verbunden" / "abwesend" and a red "Aus der Lobby
-entfernen"; the sheet is the confirmation. The hint line shows only while a
-guest is away; a removed guest may rejoin.
+with the guest's name and a red button. #1589 replaced that sheet with the
+admin page's 5 s undo: a tap removes the circle at once, a toast offers Undo,
+and ``kick_player`` leaves when the window closes. The hint line shows only
+while a guest is away; a removed guest may rejoin.
 
 The server side was already host-gated (``HostCapability.HOST``); the tests
 below pin both halves of that through the real dispatch: a crowned phone may
@@ -155,31 +156,51 @@ async def test_a_removed_guest_may_join_again(tmp_path: Path) -> None:
 
 
 # --------------------------------------------------------------------------
-# Phone: the lobby sheet (real player-lobby.js under node)
+# Phone: tap, then undo (#1589) — real kick-undo.js + player-lobby.js under node
 # --------------------------------------------------------------------------
 
 _SCRIPT = """
 require(%(stub)s);
-var ids = ['player-list', 'pl-kick-hint', 'kick-sheet', 'kick-sheet-avatar',
-           'kick-sheet-name', 'kick-sheet-status', 'kick-sheet-rejoin',
-           'kick-sheet-confirm-btn', 'kick-sheet-cancel-btn', 'admin-controls',
-           'lobby-status', 'start-game-btn', 'pl-also'];
+var ids = ['player-list', 'pl-kick-hint', 'kick-undo-toast', 'kick-undo-text',
+           'kick-undo-count', 'kick-undo-btn', 'admin-controls', 'lobby-status',
+           'start-game-btn', 'pl-also', 'player-count-badge'];
 QZ.els(ids);
-QZ.el('kick-sheet').classList.add('hidden');
+QZ.document.createTextNode = function (t) { return { text: t }; };
+QZ.el('kick-undo-toast').classList.add('hidden');
 QZ.el('pl-kick-hint').classList.add('hidden');
-var backdrop = QZ.document.createElement('div');
-QZ.el('kick-sheet').querySelector = function () { return backdrop; };
+
+// A clock the test drives: the undo window is 5 s.
+var now = 0, timers = [], nextId = 1;
+global.setTimeout = function (fn, ms) { timers.push({ id: nextId, fn: fn, at: now + (ms || 0) }); return nextId++; };
+global.clearTimeout = function (id) { timers = timers.filter(function (x) { return x.id !== id; }); };
+global.setInterval = function () { return nextId++; };
+global.clearInterval = function () {};
+Date.now = function () { return now; };
+function advance(ms) {
+    var until = now + ms;
+    for (;;) {
+        var due = timers.filter(function (x) { return x.at <= until; })
+            .sort(function (a, b) { return a.at - b.at || a.id - b.id; })[0];
+        if (!due) break;
+        timers = timers.filter(function (x) { return x !== due; });
+        now = due.at;
+        due.fn();
+    }
+    now = until;
+}
+var winListeners = {};
+window.addEventListener = function (type, fn) { winListeners[type] = fn; };
 
 // The orbit row is delegated: catch its listeners so a test can "tap" a chip.
 var orbitListeners = {};
 QZ.el('player-list').addEventListener = function (type, fn) { orbitListeners[type] = fn; };
+QZ.el('player-list').querySelectorAll = function () { return []; };
 function tapChip(name) {
-    var html = QZ.el('player-list').innerHTML;
-    var re = new RegExp('<div class="([^"]*)" data-player="' + name + '"');
-    var m = re.exec(html);
-    var kickable = !!m && m[1].split(' ').indexOf('is-kickable') !== -1;
-    var chip = { getAttribute: function () { return name; } };
+    var classes = chipClasses(name);
+    var kickable = !!classes && classes.split(' ').indexOf('is-kickable') !== -1;
+    var chip = { getAttribute: function () { return name; }, classList: { add: function () {} } };
     orbitListeners.click({ target: { closest: function () { return kickable ? chip : null; } } });
+    advance(200);   // the slide
 }
 
 global.WebSocket = { OPEN: 1 };
@@ -193,16 +214,18 @@ var puBase = {
 window.QuizifyPlayerUtils = new Proxy(puBase, { get: function (t, k) {
     return k in t ? t[k] : function () {};
 } });
+QZ.load(%(undo)s);
 QZ.load(%(lobby)s);
 var lobby = window.QuizifyPlayerLobby;
 var sent = [];
-lobby.init(function (type, payload) { sent.push([type, payload]); });
+lobby.init(function (type, payload) { sent.push([type, payload]); return true; });
 
 function roster(list) { lobby.renderLobby({ players: list }); }
 function chipClasses(name) {
     var m = new RegExp('<div class="([^"]*)" data-player="' + name + '"').exec(QZ.el('player-list').innerHTML);
     return m ? m[1] : null;
 }
+function toastShown() { return !QZ.el('kick-undo-toast').classList.contains('hidden'); }
 var HOST = { name: 'Host', is_admin: true, connected: true, color: '#111111' };
 var LENA = { name: 'Lena', connected: true, color: '#222222' };
 var LENA2 = { name: 'Lena2', connected: false, color: '#333333' };
@@ -217,6 +240,7 @@ console.log(JSON.stringify(out));
 def _run(body: str) -> dict:
     script = _SCRIPT % {
         "stub": json.dumps(str(_STUB)),
+        "undo": json.dumps(str(_JS / "admin" / "kick-undo.js")),
         "lobby": json.dumps(str(_JS / "player-lobby.js")),
         "body": body,
     }
@@ -226,58 +250,83 @@ def _run(body: str) -> dict:
     return json.loads(res.stdout.strip().splitlines()[-1])
 
 
+_KICK = ["kick_player", {"player_name": "Lena2", "from_lobby": True}]
+
+
 @_NEEDS_NODE
-def test_host_taps_a_ghost_and_removes_it() -> None:
+def test_a_tap_removes_the_circle_and_sends_after_five_seconds() -> None:
     out = _run(
         """
 roster([HOST, LENA, LENA2]);
-out.lena = chipClasses('Lena');
 out.hintHidden = QZ.el('pl-kick-hint').classList.contains('hidden');
 tapChip('Lena2');
-out.sheetOpen = !QZ.el('kick-sheet').classList.contains('hidden');
-out.name = QZ.el('kick-sheet-name').textContent;
-out.status = QZ.el('kick-sheet-status').getAttribute('data-i18n');
-out.rejoin = QZ.el('kick-sheet-rejoin').getAttribute('data-i18n');
-out.sentBefore = sent.length;
-QZ.el('kick-sheet-confirm-btn').click();
-out.sent = sent;
-out.sheetClosed = QZ.el('kick-sheet').classList.contains('hidden');
-out.toastsBefore = toasts.slice();
-roster([HOST, LENA]);
-out.toasts = toasts;
+out.gone = chipClasses('Lena2') === null;
+out.toast = toastShown();
+out.count = QZ.el('player-count-badge').textContent;
+advance(4700); out.before = sent.slice();
+advance(100); out.after = sent.slice();
+out.toastAfter = toastShown();
 """
     )
-    assert "is-kickable" in out["lena"].split()
     assert out["hintHidden"] is False
-    assert out["sheetOpen"] is True
-    assert out["name"] == "Lena2"
-    assert out["status"] == "lobby.away"
-    assert out["rejoin"] == "lobby.kickRejoinHint"
-    # The tap only opens the sheet; the red button is what sends.
-    assert out["sentBefore"] == 0
-    assert out["sent"] == [["kick_player", {"player_name": "Lena2"}]]
-    assert out["sheetClosed"] is True
-    # "ist raus" waits for the roster, not the tap.
-    assert out["toastsBefore"] == []
-    assert out["toasts"] == ["lobby.kickDone"]
+    assert out["gone"] is True and out["toast"] is True
+    assert str(out["count"]) == "2"
+    assert out["before"] == []
+    assert out["after"] == [_KICK]
+    assert out["toastAfter"] is False
 
 
 @_NEEDS_NODE
-def test_cancel_removes_nobody_and_status_reads_connected() -> None:
+def test_undo_brings_the_guest_back_and_sends_nothing() -> None:
     out = _run(
         """
 roster([HOST, LENA, LENA2]);
-tapChip('Lena');
-out.status = QZ.el('kick-sheet-status').getAttribute('data-i18n');
-QZ.el('kick-sheet-cancel-btn').click();
-out.closed = QZ.el('kick-sheet').classList.contains('hidden');
-QZ.el('kick-sheet-confirm-btn').click();
-out.sent = sent;
+tapChip('Lena2');
+QZ.el('kick-undo-btn').click();
+out.back = chipClasses('Lena2') !== null;
+advance(10000);
+out.sent = sent; out.toast = toastShown();
 """
     )
-    assert out["status"] == "lobby.connected"
-    assert out["closed"] is True
-    assert out["sent"] == []
+    assert out == {"back": True, "sent": [], "toast": False}
+
+
+@_NEEDS_NODE
+def test_second_kick_start_button_and_page_close_flush() -> None:
+    out = _run(
+        """
+roster([HOST, LENA, LENA2]);
+tapChip('Lena2');
+tapChip('Lena');
+out.second = sent.map(function (s) { return s[1].player_name; });
+QZ.el('start-game-btn').click();
+out.start = sent.map(function (s) { return s[0] + ':' + (s[1].player_name || ''); });
+tapChip('Lena2');
+winListeners.pagehide();
+out.close = sent.length;
+"""
+    )
+    assert out["second"] == ["Lena2"]
+    assert out["start"] == ["kick_player:Lena2", "kick_player:Lena", "start_game:"]
+    assert out["close"] == 4
+
+
+@_NEEDS_NODE
+@pytest.mark.parametrize(
+    "then",
+    [
+        "roster([HOST, LENA]);",  # left on their own
+        "roster([{ name: 'Host', connected: true }, LENA, LENA2]);",  # crown lost
+        "lobby.dropPendingKick();",  # this phone lost its seat
+    ],
+)
+def test_pending_kick_ends_quietly(then: str) -> None:
+    out = _run(
+        "roster([HOST, LENA, LENA2]); tapChip('Lena2');"
+        + then
+        + "advance(10000); out.sent = sent; out.toast = toastShown();"
+    )
+    assert out == {"sent": [], "toast": False}
 
 
 @_NEEDS_NODE
@@ -303,13 +352,13 @@ out.lena2 = chipClasses('Lena2');
 out.host = chipClasses('Host');
 out.hintHidden = QZ.el('pl-kick-hint').classList.contains('hidden');
 tapChip('Lena2');
-out.sheetHidden = QZ.el('kick-sheet').classList.contains('hidden');
+out.toast = toastShown();
 """
     )
     assert "is-kickable" not in out["lena2"].split()
     assert "is-kickable" not in out["host"].split()
     assert out["hintHidden"] is True
-    assert out["sheetHidden"] is True
+    assert out["toast"] is False
 
 
 @_NEEDS_NODE
@@ -323,75 +372,42 @@ out.co = chipClasses('Co');
     assert "is-kickable" not in out["co"].split()
 
 
-@_NEEDS_NODE
-def test_sheet_closes_when_its_guest_leaves_or_the_game_starts() -> None:
-    out = _run(
-        """
-roster([HOST, LENA, LENA2]);
-tapChip('Lena2');
-roster([HOST, LENA]);
-out.closedOnLeave = QZ.el('kick-sheet').classList.contains('hidden');
-tapChip('Lena');
-lobby.closeKickSheet();
-out.closedOnStart = QZ.el('kick-sheet').classList.contains('hidden');
-out.toasts = toasts;
-"""
-    )
-    assert out["closedOnLeave"] is True
-    assert out["closedOnStart"] is True
-    # Nobody was removed from this phone, so no "ist raus".
-    assert out["toasts"] == []
-
-
 # --------------------------------------------------------------------------
 # Markup, wiring and strings
 # --------------------------------------------------------------------------
 
 
-def test_sheet_markup() -> None:
+def test_toast_markup_replaces_the_sheet() -> None:
     html = (_WWW / "player.html").read_text("utf-8")
-    assert 'id="kick-sheet"' in html
-    confirm = html.split('id="kick-sheet-confirm-btn"', 1)[1].split(">", 1)[0]
-    assert "btn-danger" in confirm and 'data-i18n="lobby.kickRemove"' in confirm
-    assert 'id="kick-sheet-cancel-btn"' in html
-    assert 'id="pl-kick-hint"' in html
+    assert 'id="kick-sheet"' not in html
+    assert 'id="kick-undo-toast"' in html and 'id="kick-undo-btn"' in html
+    assert 'data-i18n="admin.kickUndo"' in html
     # Hidden until the lobby script finds a guest away.
     assert re.search(r'<p class="pl-kick-hint hidden" id="pl-kick-hint"', html)
 
 
-def test_sheet_closes_outside_the_lobby() -> None:
+def test_leaving_the_lobby_flushes_and_losing_the_seat_drops() -> None:
+    utils = (_JS / "player-utils.js").read_text("utf-8")
+    assert "viewId !== 'lobby-view' && lobby && lobby.flushPendingKick" in utils
     core = (_JS / "player-core.js").read_text("utf-8")
-    assert "msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet" in core
+    assert core.count("lobby.dropPendingKick()") == 2
+    bundle = (_JS / "player.bundle.js").read_text("utf-8")
+    assert "window.QuizifyAdminKickUndo =" in bundle
 
 
 _STRINGS = {
-    "de": {
-        "kickHint": "Tippe auf einen Gast, um ihn zu entfernen.",
-        "connected": "verbunden",
-        "away": "abwesend",
-        "kickRemove": "Aus der Lobby entfernen",
-        "kickRejoinHint": "{name} kann danach über den QR-Code neu beitreten.",
-        "kickDone": "{name} ist raus.",
-    },
-    "en": {
-        "kickHint": "Tap a guest to remove them.",
-        "connected": "connected",
-        "away": "away",
-        "kickRemove": "Remove from lobby",
-        "kickRejoinHint": "{name} can join again with the QR code.",
-        "kickDone": "{name} is out.",
-    },
+    "de": "Tippe auf einen Gast, um ihn zu entfernen.",
+    "en": "Tap a guest to remove them.",
 }
 
 
-@pytest.mark.parametrize("lang", ["de", "en", "es", "fr"])
+@pytest.mark.parametrize("lang", ["de", "en", "es", "fr", "nl"])
 def test_strings_in_every_bundle(lang: str) -> None:
     bundle = json.loads((_WWW / "i18n" / f"{lang}.json").read_text("utf-8"))
-    lobby = bundle["lobby"]
-    for key in ("kickHint", "connected", "away", "kickRemove", "kickRejoinHint", "kickDone"):
-        assert lobby.get(key), f"{lang}: lobby.{key} missing"
-    for key in ("kickRejoinHint", "kickDone"):
-        assert "{name}" in lobby[key]
+    assert bundle["lobby"].get("kickHint")
     if lang in _STRINGS:
-        for key, value in _STRINGS[lang].items():
-            assert lobby[key] == value
+        assert bundle["lobby"]["kickHint"] == _STRINGS[lang]
+    assert "{name}" in bundle["admin"]["kickRemoved"]
+    assert bundle["admin"]["kickUndo"] and bundle["admin"]["kickPlayer"]
+    for gone in ("kickConfirm", "kickModalTitle", "kickConfirmBtn"):
+        assert gone not in bundle["admin"]

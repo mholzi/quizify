@@ -3575,6 +3575,33 @@
     var _t;
     var on;
     var send;
+    var view;
+
+    var ADMIN_VIEW = {
+        rowOf: function (trigger) {
+            return trigger && trigger.closest ? trigger.closest('.lobby-e-row-card') : null;
+        },
+        find: function (name) {
+            var chips = els.lobbyPlayerChips;
+            if (!chips) return null;
+            var btns = chips.querySelectorAll('.player-chip-kick');
+            for (var i = 0; i < btns.length; i++) {
+                if (btns[i].getAttribute('data-kick-name') === name) {
+                    var row = btns[i].closest('.lobby-e-row-card');
+                    return row ? { row: row, focus: btns[i] } : null;
+                }
+            }
+            return null;
+        },
+        repaint: function () {
+            window.QuizifyAdminSetup.rerenderLobbyPlayers();
+        },
+    };
+    view = ADMIN_VIEW;
+
+    function useView(other) {
+        view = other;
+    }
 
     var KICK_UNDO_MS = 5000;
     var KICK_SLIDE_MS = 200;
@@ -3583,22 +3610,6 @@
     function _kickReducedMotion() {
         return !!(window.matchMedia
             && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    }
-
-    function _kickCardFor(name) {
-        var chips = els.lobbyPlayerChips;
-        if (!chips) return null;
-        var btns = chips.querySelectorAll('.player-chip-kick');
-        for (var i = 0; i < btns.length; i++) {
-            if (btns[i].getAttribute('data-kick-name') === name) {
-                return btns[i].closest('.lobby-e-row-card');
-            }
-        }
-        return null;
-    }
-
-    function _rerenderLobbyAfterKick() {
-        window.QuizifyAdminSetup.rerenderLobbyPlayers();
     }
 
     function pendingKickName() {
@@ -3666,12 +3677,12 @@
         _pendingKick = { name: name, deadline: Date.now() + KICK_UNDO_MS };
         _pendingKick.timer = setTimeout(flushPendingKick, KICK_UNDO_MS);
         _pendingKick.tick = setInterval(_paintKickCountdown, 250);
-        var card = triggerEl && triggerEl.closest ? triggerEl.closest('.lobby-e-row-card') : null;
+        var card = view.rowOf(triggerEl);
         if (card && !_kickReducedMotion()) {
             card.classList.add('is-kicking');
-            setTimeout(_rerenderLobbyAfterKick, KICK_SLIDE_MS);
+            setTimeout(view.repaint, KICK_SLIDE_MS);
         } else {
-            _rerenderLobbyAfterKick();
+            view.repaint();
         }
         _showKickToast(name);
     }
@@ -3680,15 +3691,15 @@
         if (!_pendingKick) return;
         var name = _pendingKick.name;
         _clearPendingKick();
-        _rerenderLobbyAfterKick();
-        var card = _kickCardFor(name);
-        if (!card) return;
+        view.repaint();
+        var found = view.find(name);
+        if (!found) return;
+        var card = found.row;
         if (!_kickReducedMotion()) {
             card.classList.add('is-returning');
             setTimeout(function () { card.classList.remove('is-returning'); }, KICK_SLIDE_MS + 50);
         }
-        var btn = card.querySelector('.player-chip-kick');
-        if (btn) btn.focus();
+        if (found.focus) found.focus.focus();
     }
 
     function run1() {
@@ -3705,6 +3716,7 @@
 
     window.QuizifyAdminKickUndo = {
         bind: bind,
+        useView: useView,
         run1: run1,
         kickWithUndo: kickWithUndo,
         pendingKickName: pendingKickName,

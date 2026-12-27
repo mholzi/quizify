@@ -75,6 +75,8 @@
     // Before #981 this was hand-spelled at five call sites and one of them
     // (`reconnect_failed`) spelled it short.
     function forgetIdentity() {
+        // #1589: no seat, no kick — a pending one ends here.
+        if (typeof lobby !== 'undefined' && lobby && lobby.dropPendingKick) lobby.dropPendingKick();
         pu.clearSession();
         state.sessionToken = null;
         state.playerName = null;
@@ -87,6 +89,7 @@
     // tab must not clear the shared storage: the session there is the other
     // tab's now.
     function dropIdentity() {
+        if (typeof lobby !== 'undefined' && lobby && lobby.dropPendingKick) lobby.dropPendingKick();
         state.sessionToken = null;
         state.playerName = null;
         state.playerId = null;
@@ -800,10 +803,6 @@
         clearStalePanelsForPhase(
             (msg.phase === 'PAUSED' && msg.pause_where && msg.pause_where.phase) || msg.phase
         );
-        // #1561: the remove-guest sheet is lobby-only (the server refuses a
-        // kick once the game runs), so it closes when the lobby does.
-        if (msg.phase !== 'LOBBY' && lobby && lobby.closeKickSheet) lobby.closeKickSheet();
-
         switch (msg.phase) {
             case 'LOBBY':
                 // #1032: a lobby has no answered row yet. The next game's
