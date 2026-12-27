@@ -5,6 +5,38 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.33.0-RC3] — 2026-12-27
+
+**Second Thoughts Welcome**
+
+Since 1.32.0 Quizify has grown from 13,458 questions in 93 packs to 13,945 in 96.
+
+### 🎤 K-Pop everywhere
+
+New English, Spanish and French packs join the German one, which gains more BTS questions.
+
+### 🇳🇱 Dutch
+
+Menus and narration now speak Dutch, though Dutch question packs aren't included yet.
+
+### ⏸️ Take a breather
+
+Hosts can pause wagers, Hot Seat and Lightning rounds, or hold the reveal countdown.
+
+### ✂️ Faulty questions
+
+Hosts can void and report a wrong question at the reveal. The statistics page shows reported questions and lets hosts remove them.
+
+### 👋 Tidier lobby
+
+Hosts can now remove guests from their phone too. Removal is instant, with five seconds to undo.
+
+### 📦 Pack shelf
+
+Community authors can get credit, and your own broken packs appear as tiles instead of vanishing.
+
+Also: smoother little animations, plus fixes for Hot Seat displays and a stuck Start button.
+
 ## [1.33.0-RC2] — 2026-12-24
 
 **Hold That Thought**
