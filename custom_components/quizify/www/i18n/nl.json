@@ -106,7 +106,7 @@
     "categoryMixed": "Gemengd",
     "mixedAllPacks": "Alle pakketten",
     "packsAndQuestions": "{packs} pakketten · {questions} vragen",
-    "questionsOnly": "{questions} vragen",
+    "questionsOnly": "{questions} {n, plural, one{vraag} other{vragen}}",
     "spotlightFeatured": "⭐ Uitgelicht",
     "spotlightPlay": "▶︎ Nu spelen",
     "themes": "Thema's",
@@ -849,7 +849,7 @@
       "notObject": "Moet een JSON-object zijn.",
       "noQuestions": "Er is een niet-lege 'questions'-lijst nodig.",
       "noName": "De pakketnaam ontbreekt ('name').",
-      "noValidQuestions": "Geen van de {count} vragen is geldig."
+      "noValidQuestions": "{count, plural, one{De enige vraag is niet geldig.} other{Geen van de # vragen is geldig.}}"
     },
     "jsonHint": "Meestal ontbreekt er een komma of een haakje.",
     "fix": "Herstel het bestand, herlaad Quizify in Home Assistant en laad daarna deze pagina opnieuw."
