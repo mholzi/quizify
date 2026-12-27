@@ -1806,6 +1806,8 @@
         // If the roster arrives without them, they left on their own: the
         // pending kick has nothing left to do, so it ends without a word.
         var pendingKick = _c.pendingKickName();
+        // #1592: the team groups name their members themselves.
+        var teams = _lobbyTeams;
         if (pendingKick) {
             var stillHere = list.some(function (p) {
                 return (typeof p === 'string' ? p : (p && p.name)) === pendingKick;
@@ -1814,6 +1816,7 @@
                 list = list.filter(function (p) {
                     return (typeof p === 'string' ? p : (p && p.name)) !== pendingKick;
                 });
+                teams = window.QuizifyRenderShared.teamsWithout(teams, pendingKick);
             } else {
                 _c.dropPendingKick();
             }
@@ -1922,7 +1925,7 @@
                         + '</div>';
             };
 
-            if (!isTeamMode()) {
+            if (!teams.length) {
                 _c.els.lobbyPlayerChips.innerHTML = list.map(card).join('');
             } else {
                 // Same grouping the television has used since #365 — which is
@@ -1930,7 +1933,7 @@
                 // #787 moved it to render-shared.js; the card, the palette
                 // index and the #312 colour validation stay this page's.
                 _c.els.lobbyPlayerChips.innerHTML =
-                    window.QuizifyRenderShared.teamGroupedRosterHtml(list, _lobbyTeams, {
+                    window.QuizifyRenderShared.teamGroupedRosterHtml(list, teams, {
                         entry: card,
                         groupClass: 'lobby-e-team',
                         nameClass: 'lobby-e-team-name',
