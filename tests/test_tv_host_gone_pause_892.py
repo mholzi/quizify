@@ -135,16 +135,17 @@ def _run(body: str) -> dict:
 
 
 @_NEEDS_NODE
-def test_a_pause_the_host_chose_still_reads_as_before() -> None:
-    """The deliberate pause is the sentence that was always right for it."""
-    result = _run("out.deliberate = (setPaused(true), card());")
+def test_a_pause_the_host_chose_reads_like_the_phones() -> None:
+    """#1595: the host is right there, so the screen must not say they left."""
+    result = _run("out.deliberate = (setPaused(true, 'admin_paused'), card());")
 
     assert result["deliberate"]["overlay"] is True
     assert result["deliberate"]["title"] == "Game paused"
     assert (
         result["deliberate"]["hint"]
-        == "The game will resume when the host returns"
+        == "The host paused the game — back in a moment"
     )
+    assert result["deliberate"]["hintKey"] == "admin.pausedHint"
     assert result["deliberate"]["escapeHidden"] is True
     # Nothing counts down: this host is coming back.
     assert result["deliberate"]["armed"] == []
@@ -159,7 +160,7 @@ def test_the_host_dropping_is_not_told_as_a_deliberate_pause() -> None:
     assert gone["title"] == "Lost connection to the host"
     assert gone["hint"] == "Trying to reconnect the host — hang tight"
     assert gone["title"] != "Game paused"
-    assert gone["hint"] != "The game will resume when the host returns"
+    assert gone["hint"] != "The host paused the game — back in a moment"
 
 
 @_NEEDS_NODE
@@ -184,7 +185,7 @@ def test_the_card_goes_back_to_the_ordinary_wording() -> None:
     )
 
     assert result["after"]["titleKey"] == "game.paused"
-    assert result["after"]["hintKey"] == "game.pausedHint"
+    assert result["after"]["hintKey"] == "admin.pausedHint"
 
 
 # ---------------------------------------------------------------------------
@@ -262,6 +263,13 @@ def test_the_snapshots_reason_reaches_setpaused() -> None:
     source = _DASHBOARD.read_text("utf-8")
     # #1558: the snapshot's pause_where rides along as a third argument.
     assert "setPaused(msg.phase === 'PAUSED', msg.pause_reason" in source
+
+
+def test_the_shipped_markup_starts_on_the_phones_sentence() -> None:
+    """#1595: the first paint, before any snapshot, matches the phones too."""
+    html = _DASHBOARD_HTML.read_text("utf-8")
+    line = next(line for line in html.splitlines() if 'id="paused-hint"' in line)
+    assert 'data-i18n="admin.pausedHint"' in line
 
 
 def test_the_escape_line_ships_hidden() -> None:

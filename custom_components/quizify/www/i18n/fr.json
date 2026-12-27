@@ -203,7 +203,6 @@
     "yourAnswer": "Ta réponse",
     "powerup": "Bonus",
     "paused": "Partie en pause",
-    "pausedHint": "La partie reprendra au retour de l’animateur",
     "pausedResetHint": "Tout téléphone présent peut maintenant réinitialiser la partie",
     "resetGuestWarning": "Tous les points seront effacés et chacun revient au salon, sans perdre sa place.",
     "stoleFromYou": "{name} t’a volé {points} points !",

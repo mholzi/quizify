@@ -382,10 +382,11 @@
     //
     // #892: `reason` is the snapshot's pause_reason. A host who tapped
     // pause is coming back; a host whose phone dropped may not be, and the
-    // room was being told the same sentence for both — "The game will
-    // resume when the host returns" — while the phones had already
-    // switched to the disconnect wording and were counting down to a reset
-    // button nobody in the room had been told about.
+    // room was being told the same sentence for both, while the phones had
+    // already switched to the disconnect wording and were counting down to
+    // a reset button nobody in the room had been told about.
+    // #1595: a deliberate pause reads exactly what the phones read
+    // (admin.pausedHint); the host has not gone anywhere.
     function setPaused(on, reason, where) {
         isPaused = !!on;
         if (els.pausedOverlay) els.pausedOverlay.classList.toggle('active', isPaused);
@@ -393,7 +394,7 @@
         setPausedLine(els.pausedTitle,
             hostGone ? 'admin.pausedHostDisconnected' : 'game.paused');
         setPausedLine(els.pausedHint,
-            hostGone ? 'admin.pausedHostHint' : 'game.pausedHint');
+            hostGone ? 'admin.pausedHostHint' : 'admin.pausedHint');
         // #1558: where the game stands and where the clock stopped,
         // "Lightning round · clock stopped at 0:09".
         if (els.pausedWhere) {
