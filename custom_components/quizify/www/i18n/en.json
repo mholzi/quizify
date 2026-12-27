@@ -203,7 +203,6 @@
     "yourAnswer": "Your answer",
     "powerup": "Power-up",
     "paused": "Game paused",
-    "pausedHint": "The game will resume when the host returns",
     "pausedResetHint": "Any phone in the room can reset the game now",
     "resetGuestWarning": "All points will be cleared and everyone goes back to the lobby, still seated.",
     "stoleFromYou": "{name} stole {points} points from you!",

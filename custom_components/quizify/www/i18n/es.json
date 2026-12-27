@@ -203,7 +203,6 @@
     "yourAnswer": "Tu respuesta",
     "powerup": "Potenciador",
     "paused": "Partida en pausa",
-    "pausedHint": "La partida se reanudará cuando vuelva el anfitrión",
     "pausedResetHint": "Cualquier móvil de la sala puede reiniciar la partida ahora",
     "resetGuestWarning": "Se borrarán todos los puntos y todos volverán a la sala, con su sitio.",
     "stoleFromYou": "¡{name} te robó {points} puntos!",
