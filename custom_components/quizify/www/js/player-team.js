@@ -70,6 +70,14 @@
         return !!myTeamId;
     }
 
+    // #1592: a guest inside the host's undo window is already out of the
+    // lobby, the team block included.
+    function lobbyTeams() {
+        var undo = window.QuizifyAdminKickUndo;
+        var name = undo ? undo.pendingKickName() : null;
+        return name === null ? teams : window.QuizifyRenderShared.teamsWithout(teams, name);
+    }
+
     // ==================================================================
     // Lobby (route C)
     // ==================================================================
@@ -78,7 +86,9 @@
         var section = $('team-section');
         if (!section) return;
 
-        var mine = myTeam();
+        var shown = lobbyTeams();
+        // Our own team by id: we are in it, so it never drops out of `shown`.
+        var mine = shown.filter(function (team) { return team.team_id === myTeamId; })[0] || null;
         var ask = $('team-ask');
         var pick = $('team-pick');
         var mineEl = $('team-mine');
@@ -123,8 +133,8 @@
         if (showSolo) {
             var soloText = $('team-solo-text');
             if (soloText) {
-                soloText.textContent = t('teams.playingAlone') + (teams.length
-                    ? ' \u00b7 ' + t('teams.openCount', { count: teams.length })
+                soloText.textContent = t('teams.playingAlone') + (shown.length
+                    ? ' \u00b7 ' + t('teams.openCount', { count: shown.length })
                     : '');
             }
         }
@@ -132,7 +142,7 @@
 
         var list = $('team-list');
         if (list) {
-            list.innerHTML = teams.map(function (team) {
+            list.innerHTML = shown.map(function (team) {
                 return '<button type="button" class="qz-team-item" data-team="' + esc(team.team_id) + '">' +
                     '<span class="qz-team-itemDot" style="background:' + colorOf(team) + '"></span>' +
                     '<span class="qz-team-itemName">' + esc(team.name) + '</span>' +
@@ -142,7 +152,7 @@
             }).join('');
         }
         var empty = $('team-empty');
-        if (empty) empty.classList.toggle('hidden', teams.length > 0);
+        if (empty) empty.classList.toggle('hidden', shown.length > 0);
     }
 
     function showNote(message) {
@@ -411,6 +421,7 @@
 
     window.QuizifyPlayerTeam = {
         setupLobby: setupLobby,
+        renderLobby: renderLobby,
         isTeamMode: isTeamMode,
         myTeam: myTeam,
         handleTeamsUpdate: handleTeamsUpdate,

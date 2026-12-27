@@ -166,9 +166,16 @@
         }
         if (!target || target.is_admin || !amHost) {
             undo.dropPendingKick();
+            _repaintTeams();
             return others;
         }
         return others.filter(function (p) { return p !== target; });
+    }
+
+    // #1592: the team block lists the same guests and follows the same kick.
+    function _repaintTeams() {
+        var team = window.QuizifyPlayerTeam;
+        if (team) team.renderLobby();
     }
 
     function _paintPlayerCount(count) {
@@ -213,6 +220,7 @@
             repaint: function () {
                 _paintPlayerCount(_lastPlayers.length);
                 _renderHeroAndOrbits(_lastPlayers, _lastData);
+                _repaintTeams();
             }
         });
         undo.run1();

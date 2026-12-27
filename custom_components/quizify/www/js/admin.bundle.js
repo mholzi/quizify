@@ -1594,6 +1594,7 @@
         if (_c.els.lobbyPlayerChips) _c.els.lobbyPlayerChips.removeAttribute('aria-busy');
         _lastLobbyPlayers = list;
         var pendingKick = _c.pendingKickName();
+        var teams = _lobbyTeams;
         if (pendingKick) {
             var stillHere = list.some(function (p) {
                 return (typeof p === 'string' ? p : (p && p.name)) === pendingKick;
@@ -1602,6 +1603,7 @@
                 list = list.filter(function (p) {
                     return (typeof p === 'string' ? p : (p && p.name)) !== pendingKick;
                 });
+                teams = window.QuizifyRenderShared.teamsWithout(teams, pendingKick);
             } else {
                 _c.dropPendingKick();
             }
@@ -1682,11 +1684,11 @@
                         + '</div>';
             };
 
-            if (!isTeamMode()) {
+            if (!teams.length) {
                 _c.els.lobbyPlayerChips.innerHTML = list.map(card).join('');
             } else {
                 _c.els.lobbyPlayerChips.innerHTML =
-                    window.QuizifyRenderShared.teamGroupedRosterHtml(list, _lobbyTeams, {
+                    window.QuizifyRenderShared.teamGroupedRosterHtml(list, teams, {
                         entry: card,
                         groupClass: 'lobby-e-team',
                         nameClass: 'lobby-e-team-name',

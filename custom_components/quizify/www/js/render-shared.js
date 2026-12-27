@@ -476,6 +476,25 @@
         return html + solo.map(function (p) { return entry(p, index++); }).join('');
     }
 
+    /**
+     * `teams` as it will look once `name` has been removed (#1592): the guest
+     * leaves their team, and a team they were alone in goes with them, which
+     * is what the server does when the kick arrives.
+     */
+    function teamsWithout(teams, name) {
+        var out = [];
+        (teams || []).forEach(function (team) {
+            var members = team.members || [];
+            if (members.indexOf(name) === -1) {
+                out.push(team);
+                return;
+            }
+            var rest = members.filter(function (n) { return n !== name; });
+            if (rest.length) out.push(Object.assign({}, team, { members: rest }));
+        });
+        return out;
+    }
+
     // ============================================
     // Hot Seat (#664, #698, #804, #832)
     // ============================================
@@ -1076,6 +1095,7 @@
         winnerNames: winnerNames,
         rosterList: rosterList,
         teamGroupedRosterHtml: teamGroupedRosterHtml,
+        teamsWithout: teamsWithout,
         hotSeatBidCountText: hotSeatBidCountText,
         pauseWhereText: pauseWhereText,
         hotSeatAward: hotSeatAward,
