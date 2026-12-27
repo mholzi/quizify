@@ -23,6 +23,7 @@ from __future__ import annotations
 import asyncio
 import contextlib
 import logging
+import time
 from typing import TYPE_CHECKING, Any
 
 from custom_components.quizify.const import (
@@ -714,6 +715,22 @@ async def handle_reset_game(
             await pws.close()
 
 
+#: How long after a start a kick decided in the lobby is still accepted (#1588):
+#: the admin page's 5 s undo window plus the start grace, with room to spare.
+LATE_LOBBY_KICK_WINDOW_S = 10.0
+
+
+def _just_started(game_state: QuizifyGameState) -> bool:
+    """True while a game's first round began a moment ago (#1588)."""
+    started = game_state._game_start_time  # noqa: SLF001
+    return (
+        game_state.phase != GamePhase.LOBBY
+        and game_state.round <= 1
+        and started is not None
+        and time.time() - started <= LATE_LOBBY_KICK_WINDOW_S
+    )
+
+
 async def handle_kick_player(
     handler: GameCommandPort,
     ws: web.WebSocketResponse,
@@ -723,8 +740,13 @@ async def handle_kick_player(
     """Remove a player from the lobby. LOBBY-only — kicking mid-game
     would orphan their score and surprise everyone watching the TV.
     Admins can always end the game first if they want a hard reset.
+
+    One exception (#1588): the admin page holds a lobby kick for a 5 s undo.
+    If the TV or a phone starts the game inside that window, the kick arrives
+    with ``from_lobby`` just after the start and is still applied.
     """
-    if game_state.phase != GamePhase.LOBBY:
+    late = data.get("from_lobby") is True and _just_started(game_state)
+    if game_state.phase != GamePhase.LOBBY and not late:
         await handler.conn.send_error(
             ws, ERR_HOST_KICK_LOBBY_ONLY, "Players can only be kicked from the lobby"
         )
@@ -755,6 +777,9 @@ async def handle_kick_player(
     # immediately and the WS cleanup path is idempotent.
     target_ws = handler.conn.socket_for(target.connection_id)
     game_state.remove_player(target.name)
+    # Mid-game remove_player keeps the team seat (#936); a lobby kick does not.
+    if late:
+        game_state.team_registry.remove_player(target.name)
     handler.conn.tokens.revoke_player(target.name)
 
     if target_ws is not None and not target_ws.closed:
@@ -770,6 +795,9 @@ async def handle_kick_player(
 
     # Coalesced roster broadcast (#453).
     handler.mark_roster_dirty("player_left")
+    # #1588: the removed guest may have been the only one still to answer.
+    if late:
+        handler.maybe_evaluate_after_dropout(game_state)
 
 
 async def handle_set_scoring(
