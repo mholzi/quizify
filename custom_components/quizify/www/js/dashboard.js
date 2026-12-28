@@ -524,7 +524,8 @@
     // phone use. The retry POLICY stays here on purpose: a television
     // retries forever on a flat two seconds, because there is nobody
     // standing at it to press anything and the room notices a dark board
-    // long before it notices a missing frame.
+    // long before it notices a missing frame. The two seconds are jittered
+    // (#1604) so the television does not come back in step with the phones.
     var DASHBOARD_RETRY_MS = 2000;
 
     function connect() {
@@ -552,7 +553,7 @@
                 // #421: surface the dead socket so a mid-question freeze doesn't
                 // look like a live-but-stalled board. Hidden again in onopen.
                 if (els.reconnectPill) els.reconnectPill.hidden = false;
-                setTimeout(connect, DASHBOARD_RETRY_MS);
+                setTimeout(connect, window.QuizifyClientCore.jitter(DASHBOARD_RETRY_MS));
             }
         });
     }

@@ -56,7 +56,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-Seven Themes, Five Languages** — 14,903 questions across 102 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, K-Pop) and six Dutch packs (Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). Mix them, filter them, swap mid-session.
+**Twenty-Seven Themes, Five Languages** — 15,382 questions across 105 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, K-Pop) and nine Dutch packs (Geography, Pop Culture, Film & TV, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -107,7 +107,7 @@ Quizify automatically adds itself to your Home Assistant sidebar.
 1. Open Home Assistant
 2. Look for **Quizify** in the left sidebar
 3. Click to open the launcher
-4. Hit **"Quizify öffnen"** / **"Open Quizify"** — navigates to `/quizify/admin`. The HA sidebar/header still wraps it; install Quizify as a PWA (next paragraph) if you want a truly chromeless fullscreen launcher.
+4. Choose **Open in Home Assistant** to keep the sidebar and header, or **Open Quizify** for a new browser tab. The Android Companion app opens both options inside Home Assistant.
 
 > **Tip:** If you don't see Quizify in the sidebar, restart Home Assistant.
 
@@ -196,6 +196,8 @@ Reset the game at any time (header ⟲ button), end the game cleanly (finale + p
 In Lovelace storage mode, Quizify registers **Quizify TV** at `/quizify-tv/game` and adds the `custom:quizify-tv` card automatically. The TV dashboard is hidden from the sidebar by default. You can still open it directly at that address.
 
 If you manage Lovelace resources in YAML, add `/quizify/static/cards/quizify-tv.js` as a JavaScript module. Quizify leaves manually configured resources in place.
+
+The TV button and the hidden **Quizify TV** dashboard appear only when Home Assistant's [Google Cast integration](https://www.home-assistant.io/integrations/cast/) is set up. Adding it later needs no reinstall; reload the host page. Without it, open `/quizify/dashboard` in the TV's browser.
 
 Sign in as a Home Assistant administrator, open **Quizify** from the sidebar, enter the lobby and select **Open on the TV**. Choose a Google Cast display and press **Start** to show the quiz. **Stop** closes the Home Assistant Cast receiver or stops regular media playback when supported. **On** and **Off** send power commands to the selected Cast device. Depending on the hardware these may only wake or close the receiver. The browser address `/quizify/dashboard` also works without Google Cast.
 
@@ -356,20 +358,20 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **14,903 questions across 102 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop packs, and Dutch Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family packs.
+Quizify ships with **15,382 questions across 105 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop packs, and Dutch Geography, Pop Culture, Film & TV, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family packs.
 
 | Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français | 🇳🇱 Nederlands |
 |-------|-------------|-------------|-------------|-------------|-------------|
-| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 165 | – |
+| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 165 | 159 |
 | 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | 165 | 160 |
-| 🎬 **Popkultur / Pop Culture / Cultura Pop / Culture pop** | 159 | 160 | 160 | 164 | – |
+| 🎬 **Popkultur / Pop Culture / Cultura Pop / Culture pop** | 159 | 160 | 160 | 164 | 160 |
 | ⚽ **Sport / Deportes** | 158 | 160 | 159 | 164 | – |
 | 🎵 **Musik / Music / Música** | 158 | 158 | 160 | 165 | – |
 | 🔬 **Wissenschaft / Science / Ciencia** | 159 | 159 | 159 | 165 | 159 |
 | 📜 **Geschichte / History / Historia** | 159 | 160 | 160 | 165 | 160 |
 | 🍔 **Essen & Trinken / Food & Drink / Comida** | 160 | 159 | 160 | 165 | 159 |
 | 💡 **Technik / Technology / Tecnología** | 158 | 160 | 159 | 165 | 160 |
-| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 | 160 | – |
+| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 | 160 | 160 |
 | 🎨 **Kunst & Literatur / Art & Literature / Arte y literatura** | 160 | 160 | 160 | 160 | – |
 | 🐉 **Mythologie & Sagen / Mythology & Legends / Mitología y leyendas** | 160 | 160 | 160 | 160 | – |
 | 🎮 **Videospiele / Video Games / Videojuegos** | 160 | 160 | 160 | 160 | – |
@@ -392,7 +394,7 @@ Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed
 
 French has twenty-two packs so far. Geography (`geographie-fr`, 165 questions), History (`histoire-fr`, 165 questions), Animals & Nature (`animaux-nature-fr`, 165 questions), Technology (`technologie-fr`, 165 questions), Music (`musique-fr`, 165 questions), Food & Drink (`cuisine-fr`, 165 questions), Science (`sciences-fr`, 165 questions), Film & TV (`cinema-series-fr`, 160 questions), Kids & Family (`enfants-famille-fr`, 160 questions), Pop Culture (`culture-pop-fr`, 164 questions), Sport (`sport-fr`, 164 questions), Art & Literature (`arts-litterature-fr`, 160 questions), Mythology & Legends (`mythologie-legendes-fr`, 160 questions), Video Games (`jeux-video-fr`, 160 questions), Estimation (`estimation-fr`, 40 slider questions), Picture Round (`images-fr`, 40 picture questions that share the images of the other Picture Round packs), World Cup (`coupe-du-monde-fr`, 161 questions, with the same 1 June to 31 July season window as the other World Cup packs), Christmas (`noel-fr`, 160 questions, with the same 1 to 26 December season window as the other Christmas packs), New Year's Eve (`nouvel-an-fr`, 160 questions, with the same 27 December to 6 January window as the other New Year's Eve packs), Halloween (`halloween-fr`, 101 questions, with the same October window as the other Halloween packs), Valentine's Day (`saint-valentin-fr`, 160 questions, with the same 1 to 14 February window as the other Valentine's Day packs) and Carnaval (`carnaval-fr`, 160 questions, with the same 29 January to 10 March window as the other carnival packs) are written in French rather than translated, with Belgian, Swiss, Québécois and African angles next to French ones; the other themes follow, and the admin offers French as a game language as soon as a French pack is loaded.
 
-Dutch has six packs so far: Animals & Nature (`dieren-natuur-nl`, 160 questions), Science (`wetenschap-nl`, 159 questions), History (`geschiedenis-nl`, 160 questions), Food & Drink (`eten-drinken-nl`, 159 questions), Technology (`techniek-nl`, 160 questions) and Kids & Family (`kinderen-gezin-nl`, 160 questions). They follow the English packs question by question, with facts corrected where a check turned up something outdated or wrong.
+Dutch has nine packs so far: Geography (`geografie-nl`, 159 questions), Pop Culture (`popcultuur-nl`, 160 questions), Film & TV (`film-tv-nl`, 160 questions), Animals & Nature (`dieren-natuur-nl`, 160 questions), Science (`wetenschap-nl`, 159 questions), History (`geschiedenis-nl`, 160 questions), Food & Drink (`eten-drinken-nl`, 159 questions), Technology (`techniek-nl`, 160 questions) and Kids & Family (`kinderen-gezin-nl`, 160 questions). They follow the English packs question by question, with facts corrected where a check turned up something outdated or wrong.
 
 Some rows only show up when they are due. The **Halloween** packs carry a season window for all of October, the **Sankt Martin** pack (German only) one from 4 to 11 November, the English **Thanksgiving** pack one from 19 to 28 November, the English **Super Bowl** pack one from 8 to 14 February (Super Bowl week), the **Valentine's Day** packs one from 1 to 14 February, the **Karneval**, **Mardi Gras** and **Carnaval** packs one from 29 January to 10 March (Ash Wednesday moves between 4 February and 10 March, so the window covers Weiberfastnacht to Ash Wednesday in every year), the **Christmas** packs one from 1 to 26 December and the **New Year's Eve** packs one from 27 December to 6 January; inside its window a seasonal pack is pinned as the featured pack on the setup screen and its card in the picker gets a badge. Outside it, the pack is still selectable like any other — it simply stops asking for attention. The World Cup packs use the same mechanism for June and July.
 
@@ -454,7 +456,7 @@ Quizify speaks your guests' language.
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-All five languages share the same 766 i18n keys, validated in CI.
+All five languages share the same 767 i18n keys, validated in CI.
 
 ---
 
@@ -605,7 +607,7 @@ Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a J
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧), Spanish (🇪🇸), French (🇫🇷) and Dutch (🇳🇱) for the UI; question packs come in German, English and Spanish, with twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop) and six Dutch packs (Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all five languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸), French (🇫🇷) and Dutch (🇳🇱) for the UI; question packs come in German, English and Spanish, with twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop) and nine Dutch packs (Geography, Pop Culture, Film & TV, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all five languages.
 </details>
 
 <details>

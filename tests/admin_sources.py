@@ -71,4 +71,7 @@ window.QuizifyAdminCast = window.QuizifyAdminSetup = window.QuizifyAdminHouse =
 function pendingKickName() { return null; }
 function dropPendingKick() {}
 function flushPendingKick() {}
+// The TV button is only there with Home Assistant Cast; no harness has one.
+function renderCastButton() {}
+function checkCastAvailable() {}
 """

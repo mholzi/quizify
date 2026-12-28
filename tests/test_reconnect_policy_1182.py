@@ -50,6 +50,9 @@ global.clearInterval = window.clearInterval = function () {};
 var now = 1000000;
 Date.now = function () { return now; };
 document.visibilityState = 'visible';
+// The shortest jittered wait (#1604): the long-outage screen must not depend
+// on the delay itself reaching the cap.
+Math.random = function () { return 0; };
 
 var sockets = [];
 function FakeSocket(url) { this.url = url; this.readyState = 0; sockets.push(this); }
@@ -139,7 +142,7 @@ def test_the_first_connection_is_connecting_not_reconnecting(result: dict) -> No
 
 def test_there_is_no_attempt_cap(result: dict) -> None:
     assert result["scheduled"] == 20
-    assert result["maxDelay"] == 30000
+    assert result["maxDelay"] == 15000
 
 
 def test_the_first_seconds_keep_the_overlay(result: dict) -> None:

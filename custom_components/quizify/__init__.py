@@ -283,7 +283,6 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # the helper swallows every failure and logs the manual step instead, so a
     # YAML-mode dashboard or a changed core API can't take setup down with it.
     from .cards import (  # noqa: PLC0415
-        TV_CARD_URL,
         async_register_card_resource,
         async_unregister_card_resource,
     )
@@ -292,19 +291,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         # Only a registration this setup made (or confirmed) is undone on unload.
         entry.async_on_unload(partial(async_unregister_card_resource, hass))
 
-    # Optional on older cores and installations without Lovelace.
+    # Optional on older cores and installations without Lovelace. The TV
+    # dashboard only exists while the Home Assistant Cast integration does.
     try:
-        from .cast import QuizifyTV  # noqa: PLC0415
+        from .cast import async_setup_tv  # noqa: PLC0415
 
-        tv = QuizifyTV(hass)
-        entry.async_on_unload(tv.unregister)
-        await tv.register()
-        if tv.dashboard is not None and await async_register_card_resource(
-            hass, ctx.version, TV_CARD_URL
-        ):
-            entry.async_on_unload(
-                partial(async_unregister_card_resource, hass, TV_CARD_URL)
-            )
+        await async_setup_tv(hass, entry, ctx.version)
     except Exception:
         _LOGGER.warning("Quizify TV registration failed", exc_info=True)
 

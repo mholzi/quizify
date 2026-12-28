@@ -597,9 +597,14 @@ async def status_view(request: web.Request) -> web.Response:
     ``version`` is the version of the code loaded in memory (``ctx.version``).
     Consumer: the host page's restart-pending check (#1341, admin.js) compares
     it with the quizify-version tag stamped into the page from disk. Keep it.
+
+    ``cast`` is True while the TV dashboard is registered (Home Assistant Cast
+    set up); the host page shows its TV button and picker only then.
     """
     ctx = _get_ctx(request)
-    return web.json_response({"version": ctx.version, "status": "ok"})
+    data = getattr(getattr(ctx.runtime, "hass", None), "data", None)
+    cast = bool(data and data.get("quizify_cast"))
+    return web.json_response({"version": ctx.version, "status": "ok", "cast": cast})
 
 
 # Theme → emoji map. Mirrors admin.html data-icon attributes.

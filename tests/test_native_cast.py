@@ -1,7 +1,10 @@
 """Exercise Cast lifecycle without a running Home Assistant or Chromecast."""
 
 import asyncio
+import json
 import runpy
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 from types import SimpleNamespace as NS
@@ -59,6 +62,9 @@ def cast():
             MediaPlayerEntityFeature=NS(TURN_ON=128, TURN_OFF=256, STOP=4096)
         ),
         "homeassistant.core": NS(Context=NS, callback=identity),
+        "homeassistant.config_entries": NS(
+            SIGNAL_CONFIG_ENTRY_CHANGED="config_entry_changed"
+        ),
         "homeassistant.helpers": NS(entity_registry=NS(async_get=lambda h: h.registry)),
     }
     with patch.dict(sys.modules, modules):
@@ -251,7 +257,9 @@ def test_zoom_is_live_per_tv_and_restored_after_reload(cast):
         await asyncio.sleep(0)
         conn = Mock(
             subscriptions={},
-            user=NS(id="receiver", system_generated=True, is_active=True, is_admin=False),
+            user=NS(
+                id="receiver", system_generated=True, is_active=True, is_admin=False
+            ),
         )
         cast.api["tv_mount"](cast.hass, conn, {"id": 1})
         mount = conn.send_result.call_args.args[1]
@@ -491,3 +499,151 @@ def test_real_ha_gate_only_trusts_admin_or_cast():
     user.id = "receiver"
     native.tv_mount(hass, conn, {"id": 3})
     conn.send_result.assert_called_with(3, {"token": None})
+
+
+def _setup(cast, entries):
+    """Run the real setup gate against a configurable list of cast entries."""
+    cast.hass.config_entries = NS(
+        async_entries=lambda domain: list(entries) if domain == "cast" else []
+    )
+    created = []
+
+    async def create(data):
+        cast.items.append({"id": "tv", **data, "url": data["url"]})
+        created.append(data["url"])
+
+    async def delete(item_id):
+        cast.items[:] = [item for item in cast.items if item["id"] != item_id]
+
+    cast.ll.resources.async_create_item = create
+    cast.ll.resources.async_delete_item = delete
+    unload = []
+    return NS(async_on_unload=unload.append), unload, created
+
+
+def _cast_entry(**kwargs):
+    return NS(domain="cast", data={"user_id": "receiver"}, **kwargs)
+
+
+@pytest.mark.parametrize(
+    "entries",
+    [[], [_cast_entry(source="ignore")], [_cast_entry(disabled_by="user")]],
+)
+def test_without_cast_nothing_is_registered_and_leftovers_are_removed(cast, entries):
+    entry, _, created = _setup(cast, entries)
+    cast.items[:] = [
+        {"id": "host", "url": "/quizify/static/cards/quizify-host-card.js?v=1"},
+        {"id": "old", "url": "/quizify/static/cards/quizify-tv.js?source=quizify&v=1"},
+        {"id": "mine", "url": "/quizify/static/cards/quizify-tv.js?v=custom"},
+    ]
+    asyncio.run(cast.api["async_setup_tv"](cast.hass, entry, "2"))
+    assert not cast.ll.dashboards and not created
+    assert [item["id"] for item in cast.items] == ["host", "mine"]
+    assert not cast.hass.data.get("quizify_cast")
+    cast.ws.async_register_command.assert_not_called()
+
+
+def test_cast_added_and_removed_while_running(cast):
+    listeners = []
+
+    def connect(hass, signal, listener):
+        assert signal == "config_entry_changed"
+        listeners.append(listener)
+        return listeners.clear
+
+    cast.api["async_setup_tv"].__globals__["async_dispatcher_connect"] = connect
+    entries = []
+    entry, unload, created = _setup(cast, entries)
+
+    async def check():
+        await cast.api["async_setup_tv"](cast.hass, entry, "2")
+        assert not cast.ll.dashboards
+        entries.append(_cast_entry())
+        await listeners[0]("added", entries[0])
+        await listeners[0]("updated", entries[0])
+        assert "quizify-tv" in cast.ll.dashboards
+        assert len(created) == 1 and len(cast.items) == 1
+        removed = entries.pop()
+        await listeners[0]("removed", removed)
+        assert not cast.ll.dashboards and not cast.items
+        assert not cast.hass.data["quizify_cast"]
+        entries.append(removed)
+        await listeners[0]("added", removed)
+        assert "quizify-tv" in cast.ll.dashboards
+        for callback in unload:
+            result = callback()
+            if result is not None:
+                await result
+        assert not listeners and not cast.ll.dashboards and not cast.items
+
+    asyncio.run(check())
+
+
+def test_with_cast_dashboard_and_resource_are_registered(cast):
+    entry, _, created = _setup(cast, [_cast_entry()])
+    asyncio.run(cast.api["async_setup_tv"](cast.hass, entry, "2"))
+    assert "quizify-tv" in cast.ll.dashboards
+    assert created == ["/quizify/static/cards/quizify-tv.js?source=quizify&v=2"]
+
+
+@pytest.mark.parametrize("available", [False, True])
+def test_status_and_picker_report_availability(cast, monkeypatch, available):
+    from custom_components.quizify.server import views
+
+    async def check():
+        if available:
+            await cast.tv.register()
+        cast.hass.services.has_service = Mock(return_value=available)
+        user = NS(is_active=True, is_admin=True, id="host")
+        cast.hass.auth = NS(async_validate_access_token=lambda token: NS(user=user))
+        ctx = NS(runtime=NS(hass=cast.hass), version="1")
+        monkeypatch.setattr(views, "_get_ctx", lambda request: ctx)
+        status = await views.status_view(NS())
+        assert json.loads(status.body)["cast"] is available
+        picker = await views.cast_view(
+            NS(
+                method="GET",
+                headers={"Authorization": "Bearer signed-in"},
+                host="ha.local",
+                query={},
+            )
+        )
+        assert picker.status == (200 if available else 503)
+
+    asyncio.run(check())
+
+
+def test_tv_button_starts_hidden():
+    www = Path(__file__).parents[1] / "custom_components/quizify/www"
+    tag = (www / "admin.html").read_text("utf-8").split('id="admin-tv-btn"')[1]
+    assert "hidden" in tag.split(">")[0]
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
+@pytest.mark.parametrize("available", [False, True])
+def test_button_and_picker_follow_availability(available):
+    www = Path(__file__).parents[1] / "custom_components/quizify/www"
+    source = www / "js/admin/cast.js"
+    script = """
+    const assert = require('assert');
+    let hidden = true, picker = 0;
+    const box = {hidden: false, get dataset() { picker++; return {busy: '1'}; }};
+    global.window = global;
+    global.document = {getElementById: id => id === 'native-cast' ? box : {
+        classList: {toggle: (name, on) => { hidden = on; }}}};
+    global.fetch = async () => ({ok: true, json: async () => ({cast: AVAILABLE})});
+    require(SOURCE);
+    const cast = window.QuizifyAdminCast;
+    cast.checkCastAvailable().then(() => {
+        assert.strictEqual(hidden, !AVAILABLE);
+        cast.openCastPicker();
+        assert.strictEqual(picker > 0, AVAILABLE);
+        if (!AVAILABLE) assert.strictEqual(box.hidden, true);
+        cast.renderCastButton(true);
+        assert.strictEqual(hidden, true);
+    });
+    """.replace("AVAILABLE", str(available).lower()).replace(
+        "SOURCE", json.dumps(str(source))
+    )
+    result = subprocess.run(["node", "-e", script], capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr

@@ -281,8 +281,16 @@
         return proto + '//' + location.host + path;
     }
 
-    function backoffDelay(attempt, capMs) {
+    function jitter(ms) {
+        return Math.round(ms / 2 + Math.random() * (ms / 2));
+    }
+
+    function backoffCeiling(attempt, capMs) {
         return Math.min(1000 * Math.pow(2, attempt), capMs);
+    }
+
+    function backoffDelay(attempt, capMs) {
+        return jitter(backoffCeiling(attempt, capMs));
     }
 
     var STALL_TIMEOUT_MS = 5000;
@@ -448,6 +456,8 @@
         getHostSeat: getHostSeat,
         clearHostSeat: clearHostSeat,
         useHostSeat: useHostSeat,
+        jitter: jitter,
+        backoffCeiling: backoffCeiling,
         backoffDelay: backoffDelay,
         createSocket: createSocket,
         STALL_TIMEOUT_MS: STALL_TIMEOUT_MS,

@@ -2105,13 +2105,40 @@
         }
     }
 
+    var available = false;
+    var onNotHost = false;
+
+    function renderCastButton(notHost) {
+        if (notHost !== undefined) onNotHost = !!notHost;
+        var button = document.getElementById('admin-tv-btn');
+        if (button) button.classList.toggle('hidden', !available || onNotHost);
+    }
+
+    function checkCastAvailable() {
+        return fetch('/api/quizify/status', { cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (data) {
+                available = !!(data && data.cast);
+                renderCastButton();
+            })
+            .catch(function () { });
+    }
+
+    function openCastPicker() {
+        if (available) return initCastPicker();
+        var box = document.getElementById('native-cast');
+        if (box) box.hidden = true;
+    }
+
     function bind(core) {
         _t = core._t;
     }
 
     window.QuizifyAdminCast = {
         bind: bind,
-        initCastPicker: initCastPicker,
+        renderCastButton: renderCastButton,
+        checkCastAvailable: checkCastAvailable,
+        openCastPicker: openCastPicker,
     };
 })();
 
@@ -4253,8 +4280,7 @@
         if (_redirecting) return;
         Object.values(views).forEach(function (v) { if (v) v.classList.remove('active'); });
         if (views[name]) views[name].classList.add('active');
-        var tvButton = document.getElementById('admin-tv-btn');
-        if (tvButton) tvButton.classList.toggle('hidden', name === 'notHost');
+        window.QuizifyAdminCast.renderCastButton(name === 'notHost');
         if (els.resetGameBtn) {
             els.resetGameBtn.classList.toggle(
                 'hidden', name === 'setup' || name === 'notHost'
@@ -4383,6 +4409,7 @@
                 reconnectAttempts = 0;
                 updateConnectionStatus('connected');
                 if (typeof checkRestartPending === 'function') checkRestartPending();
+                if (window.QuizifyAdminCast) window.QuizifyAdminCast.checkCastAvailable();
                 if (savedToken) send('admin_auth', { token: savedToken });
                 send('admin_connect', {});
             },
@@ -4404,8 +4431,11 @@
                 var delay = window.QuizifyClientCore.backoffDelay(
                     reconnectAttempts, MAX_RECONNECT_DELAY_MS
                 );
+                var atCap = window.QuizifyClientCore.backoffCeiling(
+                    reconnectAttempts, MAX_RECONNECT_DELAY_MS
+                ) >= MAX_RECONNECT_DELAY_MS;
                 reconnectAttempts++;
-                updateConnectionStatus(delay >= MAX_RECONNECT_DELAY_MS ? 'disconnected' : 'reconnecting');
+                updateConnectionStatus(atCap ? 'disconnected' : 'reconnecting');
                 _reconnectTimer = setTimeout(connect, delay);
             }
         });
@@ -4970,7 +5000,7 @@
             }
             return;
         }
-        window.QuizifyAdminCast.initCastPicker();
+        window.QuizifyAdminCast.openCastPicker();
         openConfirmModal('cast-tv-modal', 'cast-tv-cancel-btn', triggerEl);
     }
 
@@ -5021,6 +5051,7 @@
 
     initStatsLink();
     initRestartPending();
+    window.QuizifyAdminCast.checkCastAvailable();
 
     connect();
     updateConnectionStatus('connecting');

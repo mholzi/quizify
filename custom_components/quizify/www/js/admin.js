@@ -457,8 +457,7 @@
         if (_redirecting) return;
         Object.values(views).forEach(function (v) { if (v) v.classList.remove('active'); });
         if (views[name]) views[name].classList.add('active');
-        var tvButton = document.getElementById('admin-tv-btn');
-        if (tvButton) tvButton.classList.toggle('hidden', name === 'notHost');
+        window.QuizifyAdminCast.renderCastButton(name === 'notHost');
         // Header reset button: only useful once a game exists. Hide it on
         // the setup screen (nothing to reset) and reveal it everywhere
         // else. handleGameReset returns us to 'setup', re-hiding it.
@@ -676,6 +675,8 @@
                 updateConnectionStatus('connected');
                 // #1341: a reconnect may follow a restart; re-compare versions.
                 if (typeof checkRestartPending === 'function') checkRestartPending();
+                // A restart may also have added or removed Cast.
+                if (window.QuizifyAdminCast) window.QuizifyAdminCast.checkCastAvailable();
                 // Token first, so the server can grant admin before
                 // admin_connect. No token: "Admin only", then enterNotHost.
                 if (savedToken) send('admin_auth', { token: savedToken });
@@ -710,14 +711,18 @@
                 // Exponential backoff, capped at 30s — the same curve the
                 // phone uses, which is why it lives in the shared core
                 // since #787. 1s, 2s, 4s, 8s, 16s, 30s, 30s, … with no cap
-                // (#1182). From the first 30-second wait on, the pill turns
+                // on attempts (#1182), each wait jittered down to as little
+                // as half (#1604). From the first 30-second step on, the pill turns
                 // into the tappable "Retry connection" while the automatic
                 // attempts carry on underneath.
                 var delay = window.QuizifyClientCore.backoffDelay(
                     reconnectAttempts, MAX_RECONNECT_DELAY_MS
                 );
+                var atCap = window.QuizifyClientCore.backoffCeiling(
+                    reconnectAttempts, MAX_RECONNECT_DELAY_MS
+                ) >= MAX_RECONNECT_DELAY_MS;
                 reconnectAttempts++;
-                updateConnectionStatus(delay >= MAX_RECONNECT_DELAY_MS ? 'disconnected' : 'reconnecting');
+                updateConnectionStatus(atCap ? 'disconnected' : 'reconnecting');
                 _reconnectTimer = setTimeout(connect, delay);
             }
         });
@@ -1511,7 +1516,7 @@
             }
             return;
         }
-        window.QuizifyAdminCast.initCastPicker();
+        window.QuizifyAdminCast.openCastPicker();
         openConfirmModal('cast-tv-modal', 'cast-tv-cancel-btn', triggerEl);
     }
 
@@ -1584,6 +1589,7 @@
     // rather than on the way into the lobby.
     initStatsLink();
     initRestartPending();
+    window.QuizifyAdminCast.checkCastAvailable();
 
     connect();
     // #1182 L9: the first connection is 'connecting'; nothing to re-establish.

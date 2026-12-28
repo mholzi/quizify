@@ -178,12 +178,41 @@
         }
     }
 
+    // The TV button and the display picker exist only while Home Assistant's
+    // Cast integration is set up; /api/quizify/status says so without sign-in.
+    var available = false;
+    var onNotHost = false;
+
+    function renderCastButton(notHost) {
+        if (notHost !== undefined) onNotHost = !!notHost;
+        var button = document.getElementById('admin-tv-btn');
+        if (button) button.classList.toggle('hidden', !available || onNotHost);
+    }
+
+    function checkCastAvailable() {
+        return fetch('/api/quizify/status', { cache: 'no-store' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (data) {
+                available = !!(data && data.cast);
+                renderCastButton();
+            })
+            .catch(function () { /* stays as it was */ });
+    }
+
+    function openCastPicker() {
+        if (available) return initCastPicker();
+        var box = document.getElementById('native-cast');
+        if (box) box.hidden = true;
+    }
+
     function bind(core) {
         _t = core._t;
     }
 
     window.QuizifyAdminCast = {
         bind: bind,
-        initCastPicker: initCastPicker,
+        renderCastButton: renderCastButton,
+        checkCastAvailable: checkCastAvailable,
+        openCastPicker: openCastPicker,
     };
 })();

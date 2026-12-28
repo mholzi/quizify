@@ -74,6 +74,9 @@ async def async_unregister_card_resource(
         resources = _lovelace_collection(hass, "resources")
         if not hasattr(resources, "async_delete_item"):
             return
+        if not getattr(resources, "loaded", True):
+            await resources.async_load()
+            resources.loaded = True
         for item in list(resources.async_items() or []):
             url = str(item.get("url", ""))
             if _managed_url(url, card_url):

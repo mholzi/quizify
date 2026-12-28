@@ -222,13 +222,31 @@
     }
 
     /**
-     * The retry curve the host page and the phone both use: 1s, 2s, 4s, 8s,
-     * 16s, then the cap, which keeps a client trying across the full 1-5
-     * minutes of a Home Assistant restart (#290). `attempt` is the number of
-     * failures SO FAR, so the first retry is one second.
+     * #1604: equal jitter. Somewhere between half of `ms` and `ms`, so that
+     * clients which lost the server at the same moment do not all come back
+     * at the same moment. Never longer than `ms`.
+     */
+    function jitter(ms) {
+        return Math.round(ms / 2 + Math.random() * (ms / 2));
+    }
+
+    /**
+     * The retry curve without its jitter: 1s, 2s, 4s, 8s, 16s, then the cap.
+     * `attempt` is the number of failures SO FAR. Ask this, not the jittered
+     * delay, whether the curve has reached the cap.
+     */
+    function backoffCeiling(attempt, capMs) {
+        return Math.min(1000 * Math.pow(2, attempt), capMs);
+    }
+
+    /**
+     * How long the host page and the phone wait before the next retry: the
+     * curve above, jittered (#1604). There is no attempt limit, so a client
+     * keeps trying across the full 1-5 minutes of a Home Assistant restart
+     * (#290).
      */
     function backoffDelay(attempt, capMs) {
-        return Math.min(1000 * Math.pow(2, attempt), capMs);
+        return jitter(backoffCeiling(attempt, capMs));
     }
 
     /**
@@ -488,6 +506,8 @@
         getHostSeat: getHostSeat,
         clearHostSeat: clearHostSeat,
         useHostSeat: useHostSeat,
+        jitter: jitter,
+        backoffCeiling: backoffCeiling,
         backoffDelay: backoffDelay,
         createSocket: createSocket,
         STALL_TIMEOUT_MS: STALL_TIMEOUT_MS,

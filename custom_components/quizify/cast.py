@@ -11,6 +11,7 @@ from functools import wraps
 from homeassistant.components import frontend, websocket_api
 from homeassistant.components.lovelace.dashboard import LovelaceYAML
 from homeassistant.components.media_player import MediaPlayerEntityFeature
+from homeassistant.config_entries import SIGNAL_CONFIG_ENTRY_CHANGED
 from homeassistant.core import Context, callback
 from homeassistant.helpers import entity_registry
 from homeassistant.helpers.dispatcher import (
@@ -19,7 +20,12 @@ from homeassistant.helpers.dispatcher import (
 )
 from homeassistant.helpers.storage import Store
 
-from .cards import dashboard_registry
+from .cards import (
+    TV_CARD_URL,
+    async_register_card_resource,
+    async_unregister_card_resource,
+    dashboard_registry,
+)
 from .const import LAST_DISPLAY_STORE, TV_ZOOM_STORE
 
 _LOGGER = logging.getLogger(__name__)
@@ -339,3 +345,61 @@ class QuizifyTV:
         finally:
             self.launching = None
             self.token = None
+
+
+def cast_configured(hass):
+    """True when the Home Assistant Cast integration is set up and enabled."""
+    return any(
+        getattr(entry, "source", None) != "ignore"
+        and not getattr(entry, "disabled_by", None)
+        for entry in hass.config_entries.async_entries("cast")
+    )
+
+
+async def async_setup_tv(hass, entry, version):
+    """Offer the TV dashboard only while the Cast integration is set up.
+
+    Follows Cast being added, disabled or removed while Quizify is running.
+    Without Cast, a resource left behind by an earlier setup is removed.
+    """
+    tv = None
+    closed = False
+    lock = asyncio.Lock()
+
+    async def sync():
+        nonlocal tv
+        async with lock:
+            if closed:
+                return
+            try:
+                if not cast_configured(hass):
+                    if tv:
+                        await tv.unregister()
+                        tv = None
+                    await async_unregister_card_resource(hass, TV_CARD_URL)
+                elif tv is None:
+                    candidate = QuizifyTV(hass)
+                    await candidate.register()
+                    if candidate.dashboard is not None:
+                        tv = candidate
+                        await async_register_card_resource(hass, version, TV_CARD_URL)
+            except Exception:
+                _LOGGER.warning("Quizify TV registration failed", exc_info=True)
+
+    async def changed(_change, config_entry):
+        if config_entry.domain == "cast":
+            await sync()
+
+    async def unload():
+        nonlocal closed
+        closed = True
+        async with lock:
+            if tv:
+                await tv.unregister()
+                await async_unregister_card_resource(hass, TV_CARD_URL)
+
+    entry.async_on_unload(
+        async_dispatcher_connect(hass, SIGNAL_CONFIG_ENTRY_CHANGED, changed)
+    )
+    entry.async_on_unload(unload)
+    await sync()
