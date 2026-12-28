@@ -1,7 +1,7 @@
 {
   "name": "Naturaleza",
   "language": "es",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "nature",
   "questions": [
     {
@@ -673,7 +673,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "La ballena azul puede medir más de 30 metros y pesar unas 150 toneladas.",
+      "fun_fact": "La ballena azul puede medir unos 30 metros y pesar unas 150 toneladas.",
       "category": "Naturaleza"
     },
     {
@@ -3228,12 +3228,12 @@
       "id": "nat_es_166",
       "question": "¿Cuánto mide la ballena azul más larga jamás medida con fiabilidad?",
       "type": "estimate",
-      "answer": 33,
+      "answer": 30,
       "min": 5,
       "max": 60,
       "unit": "metros",
       "difficulty": "medium",
-      "fun_fact": "Solo su lengua pesa lo mismo que un elefante adulto. Las longitudes mayores que se citan de la época ballenera se calcularon a ojo en cubierta, no con cinta métrica.",
+      "fun_fact": "La ballena azul más larga medida con fiabilidad alcanzaba 29,9 metros. De la época ballenera se citan hasta 33 metros, pero esos datos son menos seguros. Solo su lengua pesa lo mismo que un elefante adulto.",
       "category": "Naturaleza"
     },
     {

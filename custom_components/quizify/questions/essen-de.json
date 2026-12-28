@@ -1,7 +1,7 @@
 {
   "name": "Essen & Trinken",
   "language": "de",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "food",
   "questions": [
     {
@@ -3072,7 +3072,7 @@
     },
     {
       "id": "essen_de_150",
-      "question": "Als was wurde Tomatenketchup-Extrakt in den USA der 1830er Jahre verkauft?",
+      "question": "Als was wurde Tomatenextrakt in den USA der 1830er Jahre verkauft?",
       "answers": [
         {
           "text": "Als Medizin in Pillenform gegen Verdauungsleiden",
@@ -3088,7 +3088,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Um 1834 pries der Arzt John Cook Bennett Tomaten als Heilmittel und verkaufte 'Tomato Pills' gegen Durchfall und Gelbsucht. Der Hype kollabierte als Quacksalberei, doch die Begeisterung für Tomatenextrakt ebnete den Weg für das Würzketchup von heute.",
+      "fun_fact": "Um 1834 pries der Arzt John Cook Bennett die Tomate als Heilmittel gegen Durchfall und Verdauungsbeschwerden, bald verkauften Händler 'Tomatenpillen'. Der Hype brach als Quacksalberei zusammen. Ketchup aus Tomaten gab es da schon: Das erste bekannte Rezept stammt von 1812.",
       "category": "Essen & Trinken"
     },
     {

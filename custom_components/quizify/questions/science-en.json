@@ -1,7 +1,7 @@
 {
   "name": "Science",
   "language": "en",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "science",
   "questions": [
     {
@@ -498,14 +498,14 @@
     },
     {
       "id": "science_en_042",
-      "question": "Roughly how much of your body weight is made up of bacteria and other microbes?",
+      "question": "Roughly how much do all the bacteria in your body weigh together?",
       "answers": [
-        {"text": "About 1–2 kilograms", "correct": true},
-        {"text": "Less than 10 grams", "correct": false},
+        {"text": "About 200 grams", "correct": true},
+        {"text": "About 2 kilograms", "correct": false},
         {"text": "About 10 kilograms", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "You carry roughly the same number of microbial cells as human cells. Total mass is around 1–2 kg — most of it living in your gut, where it helps digest food and train immunity.",
+      "fun_fact": "You carry roughly as many bacteria as human cells, but they are far smaller. The often quoted 1–2 kg is outdated: a 2016 calculation arrived at about 200 grams, most of it in your large intestine.",
       "category": "Science"
     },
     {

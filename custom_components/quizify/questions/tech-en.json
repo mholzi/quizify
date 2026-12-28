@@ -1,7 +1,7 @@
 {
   "name": "Technology",
   "language": "en",
-  "version": "1.6",
+  "version": "1.7",
   "theme": "tech",
   "questions": [
     {
@@ -1644,23 +1644,23 @@
     },
     {
       "id": "tech_en_079",
-      "question": "Why are most car license plates in Europe roughly the same size?",
+      "question": "Which part of a car license plate did the EU standardise in 1998?",
       "answers": [
         {
-          "text": "An EU directive standardised the dimensions in the 1990s",
+          "text": "The blue strip with the stars and country code",
           "correct": true
         },
         {
-          "text": "Plate makers across Europe share a single supplier",
+          "text": "The size of the plate",
           "correct": false
         },
         {
-          "text": "Speed cameras can only read one specific plate size",
+          "text": "The background colour of the plate",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "The EU's standard plate (520×110 mm) lets cars cross borders without swapping plates and gives speed cameras a predictable target. Some countries — like the UK — also allow a taller two-row variant.",
+      "fun_fact": "With the blue strip, cars no longer need a separate country sticker inside the EU. Size, colour and lettering are still up to each country, although most European plates look very alike.",
       "category": "Technology"
     },
     {
