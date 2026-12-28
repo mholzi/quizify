@@ -1,7 +1,7 @@
 {
   "name": "Animaux et nature",
   "language": "fr",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "nature",
   "questions": [
     {
@@ -3333,12 +3333,12 @@
       "id": "nat_fr_156",
       "question": "Quelle est la longueur de la plus grande baleine bleue mesurée de façon fiable ?",
       "type": "estimate",
-      "answer": 33,
+      "answer": 30,
       "min": 5,
       "max": 60,
       "unit": "mètres",
       "difficulty": "medium",
-      "fun_fact": "Sa langue pèse à elle seule autant qu'un éléphant adulte. Les longueurs plus grandes citées à l'époque de la chasse à la baleine étaient presque toujours estimées à l'œil sur le pont.",
+      "fun_fact": "La plus grande baleine bleue mesurée de façon fiable faisait 29,9 mètres. L'époque de la chasse à la baleine rapporte jusqu'à 33 mètres, mais ces chiffres sont moins sûrs. Sa langue pèse à elle seule autant qu'un éléphant adulte.",
       "category": "Animaux et nature"
     },
     {

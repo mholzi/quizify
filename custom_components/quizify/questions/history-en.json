@@ -1,7 +1,7 @@
 {
   "name": "History",
   "language": "en",
-  "version": "1.2",
+  "version": "1.3",
   "theme": "history",
   "questions": [
     {
@@ -1542,14 +1542,14 @@
     },
     {
       "id": "history_en_133",
-      "question": "What is the real reason ketchup was originally bottled and sold?",
+      "question": "In the 1830s, how did American sellers market tomato extract?",
       "answers": [
         {"text": "As a medicine sold in pill form", "correct": true},
         {"text": "As a wood stain for furniture", "correct": false},
         {"text": "As a fuel additive for lamps", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "In the 1830s an American doctor branded tomato ketchup as a cure for indigestion and even sold it as concentrated 'tomato pills' before it became a condiment.",
+      "fun_fact": "Tomato pills were sold as a cure for indigestion and other complaints. Ketchup did not start out this way: it was already a sauce, and the first known tomato ketchup recipe dates from 1812.",
       "category": "History"
     },
     {

@@ -1102,6 +1102,9 @@
         openCastModal(window.location.origin + '/quizify/dashboard', this);
     });
 
+    // The HA panel already sits below the phone's system and HA headers.
+    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
+
     // Setup screen → Lobby screen (shows QR, waits for players)
     on(els.startGameBtn, 'click', function () {
         showView('lobby');

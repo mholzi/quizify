@@ -4673,6 +4673,8 @@
         openCastModal(window.location.origin + '/quizify/dashboard', this);
     });
 
+    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
+
     on(els.startGameBtn, 'click', function () {
         showView('lobby');
         initJoinUrl();

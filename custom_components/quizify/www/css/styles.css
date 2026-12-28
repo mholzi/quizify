@@ -8070,6 +8070,132 @@ body:not(.is-admin) .pl-result { padding-bottom: 16px; }
 }
 .lr-score-note { color: var(--color-text-muted); }
 
+.admin-header-actions .connection-indicator {
+    position: static;
+    display: flex;
+    align-items: center;
+    margin-left: var(--space-xs);
+}
+
+@media (max-width: 767px) {
+    body.surface-host {
+        --host-inset: calc(var(--space-sm) + var(--space-xs));
+        --host-top: env(safe-area-inset-top, 0px);
+        --host-bottom: env(safe-area-inset-bottom, 0px);
+        padding-top: 0;
+    }
+
+    body.surface-host.host-embedded {
+        --host-top: 0px;
+        --host-bottom: 0px;
+    }
+
+    .surface-host .admin-header {
+        position: sticky;
+        top: 0;
+        z-index: var(--z-control-bar);
+        background: var(--color-bg-primary);
+        padding: calc(var(--space-xs) + var(--host-top)) var(--host-inset) var(--space-xs);
+        gap: var(--space-xs);
+        margin-bottom: var(--space-xs);
+    }
+
+    .surface-host .admin-content {
+        min-height: 0;
+        padding: 0 var(--host-inset);
+    }
+
+    .surface-host .version-badge {
+        padding: var(--space-xs) 0 calc(var(--space-xs) + var(--host-bottom));
+    }
+
+    .surface-host:has(.view.active .admin-actions) .version-badge {
+        display: none;
+    }
+
+    .surface-host .view > .card-section {
+        margin: 0 0 var(--space-sm);
+        padding: var(--space-sm) var(--space-sm);
+    }
+
+    .surface-host .card-section .section-header {
+        margin-bottom: var(--space-xs);
+    }
+
+    .surface-host .leaderboard-row {
+        gap: var(--space-sm);
+        padding: var(--space-xs) var(--space-sm);
+    }
+
+    .surface-host .admin-actions {
+        margin: 0 calc(-1 * var(--host-inset));
+        padding: var(--space-xs) var(--host-inset) calc(var(--space-xs) + var(--host-bottom));
+        background: var(--color-bg-primary);
+        gap: var(--space-sm);
+    }
+
+    .surface-host .admin-actions .btn {
+        min-height: 44px;
+        padding: var(--space-sm);
+        font-size: var(--fs-3);
+        overflow-wrap: anywhere;
+    }
+
+    .surface-host .admin-actions[data-end-game-slot] {
+        flex-flow: row wrap;
+    }
+
+    .surface-host .admin-live-controls {
+        flex-basis: 100%;
+    }
+
+    .surface-host .admin-actions[data-end-game-slot] > .btn {
+        flex: 3 1 0;
+        min-width: 0;
+        gap: var(--space-xs);
+    }
+
+    .surface-host .admin-actions #end-game-btn {
+        flex-grow: 2;
+    }
+
+    #admin-lightning-recap-grid {
+        gap: var(--space-xs);
+    }
+
+    .surface-host .lr-admin-row {
+        margin: 0;
+        padding: var(--space-xs) var(--space-sm);
+        border-radius: var(--radius-md);
+        overflow-wrap: anywhere;
+    }
+
+    .surface-host .lr-admin-q {
+        margin-bottom: var(--space-xs);
+    }
+
+    .surface-host .lr-admin-row:has(.lr-admin-chip:only-child) {
+        font-size: var(--fs-2);
+        line-height: 1.35;
+    }
+
+    .surface-host .lr-admin-row:has(.lr-admin-chip:only-child) .lr-admin-q,
+    .surface-host .lr-admin-chips:has(.lr-admin-chip:only-child) {
+        display: inline;
+    }
+
+    .surface-host .lr-admin-chip {
+        display: inline-block;
+        max-width: 100%;
+        white-space: normal;
+        padding: 0 var(--space-xs);
+    }
+
+    .surface-host .lr-admin-chip:only-child {
+        margin-left: var(--space-xs);
+    }
+}
+
 .lightning-recap-grid {
     display: flex;
     flex-direction: column;

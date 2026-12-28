@@ -1,0 +1,3333 @@
+{
+  "name": "Muziek",
+  "language": "nl",
+  "theme": "music",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "muziek_nl_001",
+      "question": "Welke zanger uit Amsterdam scoorde met 'Een beetje verliefd'?",
+      "answers": [
+        {
+          "text": "André Hazes",
+          "correct": true
+        },
+        {
+          "text": "Lee Towers",
+          "correct": false
+        },
+        {
+          "text": "René Froger",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hazes werd als jongetje ontdekt toen hij op de Albert Cuypmarkt stond te zingen. Daar staat nu zijn standbeeld.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_002",
+      "question": "Uit welke Nederlandse stad komt de band Golden Earring?",
+      "answers": [
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Eindhoven",
+          "correct": false
+        },
+        {
+          "text": "Den Haag",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De groep begon begin jaren zestig als The Golden Earrings en bleef tientallen jaren bij elkaar.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_003",
+      "question": "Met welk nummer scoorde Golden Earring in 1973 een wereldhit over een nachtelijke autorit?",
+      "answers": [
+        {
+          "text": "Radar Love",
+          "correct": true
+        },
+        {
+          "text": "Twilight Zone",
+          "correct": false
+        },
+        {
+          "text": "When the Lady Smiles",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Radar Love staat nog altijd hoog in lijstjes met de beste nummers om bij te autorijden.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_004",
+      "question": "Welke Nederlandse band haalde met 'Venus' in 1970 de eerste plaats in de Amerikaanse Billboard Hot 100?",
+      "answers": [
+        {
+          "text": "Shocking Blue",
+          "correct": true
+        },
+        {
+          "text": "Golden Earring",
+          "correct": false
+        },
+        {
+          "text": "George Baker Selection",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zangeres Mariska Veres was het gezicht van de band. Bananarama had in 1986 opnieuw een nummer 1-hit met het lied.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_005",
+      "question": "Welk nummer van de George Baker Selection is te horen in de openingstitels van de film Reservoir Dogs?",
+      "answers": [
+        {
+          "text": "Little Green Bag",
+          "correct": true
+        },
+        {
+          "text": "Dear Ann",
+          "correct": false
+        },
+        {
+          "text": "Una Paloma Blanca",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Door Quentin Tarantino kreeg het nummer uit 1969 ruim twintig jaar later een tweede leven.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_006",
+      "question": "Welke zanger won in 2019 het Eurovisiesongfestival voor Nederland met 'Arcade'?",
+      "answers": [
+        {
+          "text": "Waylon",
+          "correct": false
+        },
+        {
+          "text": "Duncan Laurence",
+          "correct": true
+        },
+        {
+          "text": "Douwe Bob",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Door zijn overwinning kwam het songfestival naar Rotterdam, waar het na een jaar uitstel in 2021 werd gehouden.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_007",
+      "question": "Met welk lied won Teach-In in 1975 het Eurovisiesongfestival?",
+      "answers": [
+        {
+          "text": "Net als toen",
+          "correct": false
+        },
+        {
+          "text": "Ding-a-dong",
+          "correct": true
+        },
+        {
+          "text": "De troubadour",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het vrolijke lied werd in het Engels gezongen en werd in veel Europese landen een hit.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_008",
+      "question": "Wie won in 1957 als eerste Nederlandse deelnemer het Eurovisiesongfestival?",
+      "answers": [
+        {
+          "text": "Teddy Scholten",
+          "correct": false
+        },
+        {
+          "text": "Annie Palmen",
+          "correct": false
+        },
+        {
+          "text": "Corry Brokken",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Corry Brokken won met 'Net als toen'. Later werd zij rechter.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_009",
+      "question": "Met welk lied was Lenny Kuhr in 1969 een van de vier winnaars van het Eurovisiesongfestival?",
+      "answers": [
+        {
+          "text": "Visioenen",
+          "correct": false
+        },
+        {
+          "text": "De troubadour",
+          "correct": true
+        },
+        {
+          "text": "'n Beetje",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dat jaar eindigden vier landen gelijk, omdat er nog geen regel bestond voor een gelijke stand.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_010",
+      "question": "Welke Belgische zangeres won in 1986 als tiener het Eurovisiesongfestival met 'J'aime la vie'?",
+      "answers": [
+        {
+          "text": "Dana Winner",
+          "correct": false
+        },
+        {
+          "text": "Sandra Kim",
+          "correct": true
+        },
+        {
+          "text": "Natalia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sandra Kim was pas dertien jaar oud. Het bleef lange tijd de enige Belgische overwinning.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_011",
+      "question": "Met welk duo, met Waylon als partner, werd Ilse DeLange in 2014 tweede op het songfestival?",
+      "answers": [
+        {
+          "text": "Twarres",
+          "correct": false
+        },
+        {
+          "text": "The Common Linnets",
+          "correct": true
+        },
+        {
+          "text": "The Scene",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het ingetogen countrynummer 'Calm After the Storm' werd daarna in verschillende landen een hit.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_012",
+      "question": "Welke Belgische zanger brak door met 'Alors on danse'?",
+      "answers": [
+        {
+          "text": "Angèle",
+          "correct": false
+        },
+        {
+          "text": "Milow",
+          "correct": false
+        },
+        {
+          "text": "Stromae",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zijn artiestennaam is 'maestro' met de lettergrepen omgedraaid, zoals in het Franse straattaaltje verlan.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_013",
+      "question": "Welke Belgische zanger schreef en zong 'Ne me quitte pas'?",
+      "answers": [
+        {
+          "text": "Jacques Brel",
+          "correct": true
+        },
+        {
+          "text": "Adamo",
+          "correct": false
+        },
+        {
+          "text": "Arno",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Brel werd in 1929 in Schaarbeek geboren en ligt begraven op het eiland Hiva Oa in de Stille Oceaan.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_014",
+      "question": "Over welke stad zingt Jacques Brel in zijn beroemde lied over zeelieden in de haven?",
+      "answers": [
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Antwerpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brel nam het lied in 1964 live op in de Parijse zaal Olympia en bracht het nooit als studio-opname uit.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_015",
+      "question": "Welk instrument bespeelde de Brusselse jazzmuzikant Toots Thielemans vooral?",
+      "answers": [
+        {
+          "text": "Mondharmonica",
+          "correct": true
+        },
+        {
+          "text": "Trompet",
+          "correct": false
+        },
+        {
+          "text": "Saxofoon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Thielemans speelde ook gitaar en kon prachtig fluiten. Zijn mondharmonica klinkt in de muziek van Sesamstraat.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_016",
+      "question": "In welke Belgische stad werd Adolphe Sax, de uitvinder van de saxofoon, geboren?",
+      "answers": [
+        {
+          "text": "Mechelen",
+          "correct": false
+        },
+        {
+          "text": "Dinant",
+          "correct": true
+        },
+        {
+          "text": "Luik",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Dinant staan de bruggen en straten vol met verwijzingen naar de saxofoon.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_017",
+      "question": "In welke stad staat het Concertgebouw, de thuisbasis van het Koninklijk Concertgebouworkest?",
+      "answers": [
+        {
+          "text": "Den Haag",
+          "correct": false
+        },
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Utrecht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Concertgebouw opende in 1888 en is wereldberoemd om zijn akoestiek.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_018",
+      "question": "In welke provincie wordt het popfestival Pinkpop gehouden?",
+      "answers": [
+        {
+          "text": "Limburg",
+          "correct": true
+        },
+        {
+          "text": "Noord-Brabant",
+          "correct": false
+        },
+        {
+          "text": "Gelderland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pinkpop begon in 1970 in Geleen en verhuisde in 1988 naar Landgraaf.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_019",
+      "question": "In welke Belgische plaats wordt het dancefestival Tomorrowland gehouden?",
+      "answers": [
+        {
+          "text": "Dour",
+          "correct": false
+        },
+        {
+          "text": "Boom",
+          "correct": true
+        },
+        {
+          "text": "Werchter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het festivalterrein is provinciaal domein De Schorre, waar vroeger klei werd gewonnen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_020",
+      "question": "Bij welke stad ligt Werchter, bekend van het festival Rock Werchter?",
+      "answers": [
+        {
+          "text": "Hasselt",
+          "correct": false
+        },
+        {
+          "text": "Leuven",
+          "correct": true
+        },
+        {
+          "text": "Gent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Werchter is een deelgemeente van Rotselaar. Het festival groeide uit een kleine dubbelfestivaldag in de jaren zeventig.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_021",
+      "question": "In welke stad begon in 1976 het North Sea Jazz Festival?",
+      "answers": [
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Maastricht",
+          "correct": false
+        },
+        {
+          "text": "Den Haag",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het festival verhuisde in 2006 van het Congresgebouw in Den Haag naar Ahoy in Rotterdam.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_022",
+      "question": "In welk dorp in Flevoland vindt het festival Lowlands plaats?",
+      "answers": [
+        {
+          "text": "Zeewolde",
+          "correct": false
+        },
+        {
+          "text": "Biddinghuizen",
+          "correct": true
+        },
+        {
+          "text": "Urk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lowlands wordt in augustus gehouden en biedt naast muziek ook theater, film en wetenschap.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_023",
+      "question": "Bij welk Gelders dorp wordt de Zwarte Cross gehouden, een mix van motorcross en muziekfestival?",
+      "answers": [
+        {
+          "text": "Lichtenvoorde",
+          "correct": true
+        },
+        {
+          "text": "Hummelo",
+          "correct": false
+        },
+        {
+          "text": "Ruurlo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De naam verwijst naar een motorcross die los van de officiële bond wordt gereden. Het groeide uit tot een van de grootste festivals van Nederland.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_024",
+      "question": "Welke band uit de Achterhoek geldt als grondlegger van de boerenrock?",
+      "answers": [
+        {
+          "text": "Normaal",
+          "correct": true
+        },
+        {
+          "text": "Skik",
+          "correct": false
+        },
+        {
+          "text": "Jovink",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Voorman Bennie Jolink zong in het dialect. Met 'Oerend hard' brak de band in 1977 door.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_025",
+      "question": "Uit welke provincie komt de band Skik van Daniël Lohues?",
+      "answers": [
+        {
+          "text": "Friesland",
+          "correct": false
+        },
+        {
+          "text": "Drenthe",
+          "correct": true
+        },
+        {
+          "text": "Overijssel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lohues zingt in het Drents. 'Op fietse' is een van de bekendste nummers van de band.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_026",
+      "question": "Uit welk vissersdorp komen Jan Smit, Nick & Simon en BZN?",
+      "answers": [
+        {
+          "text": "Katwijk",
+          "correct": false
+        },
+        {
+          "text": "Volendam",
+          "correct": true
+        },
+        {
+          "text": "Urk",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De muziek uit dit dorp wordt ook wel de palingsound genoemd.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_027",
+      "question": "Welke band uit Volendam had in de jaren zestig en zeventig hits als 'Lea' en 'One Way Wind'?",
+      "answers": [
+        {
+          "text": "The Buffoons",
+          "correct": false
+        },
+        {
+          "text": "The Cats",
+          "correct": true
+        },
+        {
+          "text": "BZN",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Cats worden gezien als de grondleggers van de palingsound.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_028",
+      "question": "Welke zanger scoorde in 1994 met 'Dromen zijn bedrog' een grote hit?",
+      "answers": [
+        {
+          "text": "Marco Borsato",
+          "correct": true
+        },
+        {
+          "text": "Frans Bauer",
+          "correct": false
+        },
+        {
+          "text": "Gordon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lied is een Nederlandstalige versie van een Italiaans nummer en stond wekenlang op nummer 1.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_029",
+      "question": "Welke zanger uit Brabant zingt over een nacht die je normaal alleen in films ziet?",
+      "answers": [
+        {
+          "text": "Frans Duijts",
+          "correct": false
+        },
+        {
+          "text": "Guus Meeuwis",
+          "correct": true
+        },
+        {
+          "text": "Jeroen van der Boom",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "'Het is een nacht... (Levensecht)' was in 1995 zijn doorbraak, samen met de groep Vagant.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_030",
+      "question": "Welke Zeeuwse band had hits als 'Dansen aan zee' en 'Zoutelande'?",
+      "answers": [
+        {
+          "text": "Kane",
+          "correct": false
+        },
+        {
+          "text": "De Dijk",
+          "correct": false
+        },
+        {
+          "text": "BLØF",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zoutelande is een duet met de Vlaamse zangeres Geike Arnaert, gebaseerd op een Duits lied.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_031",
+      "question": "Welke zangeres van Hooverphonic zingt mee op 'Zoutelande' van BLØF?",
+      "answers": [
+        {
+          "text": "Geike Arnaert",
+          "correct": true
+        },
+        {
+          "text": "Sarah Bettens",
+          "correct": false
+        },
+        {
+          "text": "An Pierlé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het nummer werd in 2018 een van de grootste hits uit de geschiedenis van BLØF.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_032",
+      "question": "Met welk nummer brak Anouk in 1997 door?",
+      "answers": [
+        {
+          "text": "Lost",
+          "correct": false
+        },
+        {
+          "text": "Girl",
+          "correct": false
+        },
+        {
+          "text": "Nobody's Wife",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Anouk komt uit Den Haag en groeide uit tot een van de bekendste rockzangeressen van het land.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_033",
+      "question": "Wie is de zangeres van de Nederlandse symfonische rockband Within Temptation?",
+      "answers": [
+        {
+          "text": "Anneke van Giersbergen",
+          "correct": false
+        },
+        {
+          "text": "Floor Jansen",
+          "correct": false
+        },
+        {
+          "text": "Sharon den Adel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De band werd in 1996 opgericht en kreeg vooral in het buitenland een grote aanhang.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_034",
+      "question": "Bij welke Finse metalband werd de Nederlandse Floor Jansen de zangeres?",
+      "answers": [
+        {
+          "text": "Sonata Arctica",
+          "correct": false
+        },
+        {
+          "text": "Nightwish",
+          "correct": true
+        },
+        {
+          "text": "Apocalyptica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Floor Jansen zong eerder bij After Forever en ReVamp.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_035",
+      "question": "Welke Nederlandse dj draaide bij de openingsceremonie van de Olympische Spelen van Athene in 2004?",
+      "answers": [
+        {
+          "text": "Armin van Buuren",
+          "correct": false
+        },
+        {
+          "text": "Tiësto",
+          "correct": true
+        },
+        {
+          "text": "Ferry Corsten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tiësto komt uit Breda en was de eerste dj met zo'n rol bij een Olympische opening.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_036",
+      "question": "Welke dj uit Nederland presenteert het radioprogramma 'A State of Trance'?",
+      "answers": [
+        {
+          "text": "Afrojack",
+          "correct": false
+        },
+        {
+          "text": "Hardwell",
+          "correct": false
+        },
+        {
+          "text": "Armin van Buuren",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het programma begon in 2001 en wordt in tientallen landen uitgezonden.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_037",
+      "question": "Met welk instrumentaal dancenummer brak Martin Garrix in 2013 wereldwijd door?",
+      "answers": [
+        {
+          "text": "Levels",
+          "correct": false
+        },
+        {
+          "text": "Tremor",
+          "correct": false
+        },
+        {
+          "text": "Animals",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Garrix was nog een tiener toen het nummer in veel landen de hitlijsten haalde.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_038",
+      "question": "Welk instrument bespeelt Candy Dulfer?",
+      "answers": [
+        {
+          "text": "Saxofoon",
+          "correct": true
+        },
+        {
+          "text": "Dwarsfluit",
+          "correct": false
+        },
+        {
+          "text": "Trompet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar samenwerking met Dave Stewart, 'Lily Was Here', werd een internationale hit.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_039",
+      "question": "Welke Nederlandse band scoorde met 'Hocus Pocus', een rocknummer vol gejodel?",
+      "answers": [
+        {
+          "text": "Kayak",
+          "correct": false
+        },
+        {
+          "text": "Focus",
+          "correct": true
+        },
+        {
+          "text": "Ekseption",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Toetsenist en fluitist Thijs van Leer nam het jodelen voor zijn rekening.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_040",
+      "question": "Welke Nederpopband zong '32 jaar (Sinds een dag of twee)' en 'Is dit alles'?",
+      "answers": [
+        {
+          "text": "Toontje Lager",
+          "correct": false
+        },
+        {
+          "text": "Doe Maar",
+          "correct": true
+        },
+        {
+          "text": "Het Goede Doel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Doe Maar veroorzaakte begin jaren tachtig een ware gekte onder tieners en stopte op het hoogtepunt in 1984.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_041",
+      "question": "Welke band vroeg zich in een hit af 'Is er leven op Pluto?' in een lied over België?",
+      "answers": [
+        {
+          "text": "Klein Orkest",
+          "correct": false
+        },
+        {
+          "text": "Het Goede Doel",
+          "correct": true
+        },
+        {
+          "text": "De Dijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het nummer somt allerlei landen op waar de zanger niet wil wonen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_042",
+      "question": "Welke groep bracht in 1984 het lied 'Over de muur' uit, over de verdeelde stad Berlijn?",
+      "answers": [
+        {
+          "text": "VOF de Kunst",
+          "correct": false
+        },
+        {
+          "text": "Klein Orkest",
+          "correct": true
+        },
+        {
+          "text": "Frank Boeijen Groep",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zanger Harrie Jekkers ging later als cabaretier de theaters in.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_043",
+      "question": "Wie zong 'Avond', een lied dat jaren later hoog eindigde in de Top 2000?",
+      "answers": [
+        {
+          "text": "Rob de Nijs",
+          "correct": false
+        },
+        {
+          "text": "Boudewijn de Groot",
+          "correct": true
+        },
+        {
+          "text": "Armand",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Boudewijn de Groot werkte vaak samen met tekstschrijver Lennaert Nijgh.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_044",
+      "question": "Wie schreef de teksten van veel bekende liedjes van Boudewijn de Groot, zoals 'Het land van Maas en Waal'?",
+      "answers": [
+        {
+          "text": "Simon Carmiggelt",
+          "correct": false
+        },
+        {
+          "text": "Jaap Fischer",
+          "correct": false
+        },
+        {
+          "text": "Lennaert Nijgh",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Nijgh schreef ook 'Pastorale', het duet van Liesbeth List en Ramses Shaffy.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_045",
+      "question": "Welke zanger vertolkte 'Zing, vecht, huil, bid, lach, werk en bewonder'?",
+      "answers": [
+        {
+          "text": "Herman van Veen",
+          "correct": false
+        },
+        {
+          "text": "Robert Long",
+          "correct": false
+        },
+        {
+          "text": "Ramses Shaffy",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het lied is een ode aan iedereen die in het leven iets meemaakt, van verliefden tot eenzamen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_046",
+      "question": "Hoe heet het jaarlijkse overzicht van tweeduizend favoriete liedjes dat NPO Radio 2 eind december uitzendt?",
+      "answers": [
+        {
+          "text": "Mega Top 30",
+          "correct": false
+        },
+        {
+          "text": "Top 40",
+          "correct": false
+        },
+        {
+          "text": "Top 2000",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste editie was in 1999 en was eigenlijk als eenmalige actie rond de eeuwwisseling bedoeld.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_047",
+      "question": "Welk nummer van Queen voerde de allereerste Top 2000 aan?",
+      "answers": [
+        {
+          "text": "Bohemian Rhapsody",
+          "correct": true
+        },
+        {
+          "text": "We Are the Champions",
+          "correct": false
+        },
+        {
+          "text": "Love of My Life",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bohemian Rhapsody stond in de meeste edities bovenaan.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_048",
+      "question": "Hoe heet het Nederlandse volkslied?",
+      "answers": [
+        {
+          "text": "Brabançonne",
+          "correct": false
+        },
+        {
+          "text": "Wilhelmus",
+          "correct": true
+        },
+        {
+          "text": "Wien Neêrlands Bloed",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De tekst is geschreven als een toespraak van Willem van Oranje en de melodie komt van een Frans soldatenlied.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_049",
+      "question": "Hoe heet het Belgische volkslied?",
+      "answers": [
+        {
+          "text": "Brabançonne",
+          "correct": true
+        },
+        {
+          "text": "Marseillaise",
+          "correct": false
+        },
+        {
+          "text": "Vlaamse Leeuw",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam verwijst naar Brabant. De melodie werd gecomponeerd door François Van Campenhout.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_050",
+      "question": "Welke organist en componist uit de Gouden Eeuw werkte zijn hele leven in de Oude Kerk van Amsterdam?",
+      "answers": [
+        {
+          "text": "Constantijn Huygens",
+          "correct": false
+        },
+        {
+          "text": "Jan Pieterszoon Sweelinck",
+          "correct": true
+        },
+        {
+          "text": "Jacob van Eyck",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sweelinck trok leerlingen uit heel Noord-Europa aan.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_051",
+      "question": "In welke stad werd de componist César Franck geboren?",
+      "answers": [
+        {
+          "text": "Namen",
+          "correct": false
+        },
+        {
+          "text": "Brugge",
+          "correct": false
+        },
+        {
+          "text": "Luik",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Franck bouwde zijn loopbaan op in Parijs, waar hij organist van de Sainte-Clotilde was.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_052",
+      "question": "In welke Vlaamse stad staat de oudste beiaardschool ter wereld?",
+      "answers": [
+        {
+          "text": "Ieper",
+          "correct": false
+        },
+        {
+          "text": "Brugge",
+          "correct": false
+        },
+        {
+          "text": "Mechelen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Mechelse beiaardschool werd in 1922 opgericht en trekt studenten uit vele landen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_053",
+      "question": "Hoe heet het klokkenspel in een toren dat met een stokkenklavier bespeeld wordt?",
+      "answers": [
+        {
+          "text": "Beiaard",
+          "correct": true
+        },
+        {
+          "text": "Draaiorgel",
+          "correct": false
+        },
+        {
+          "text": "Xylofoon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een beiaard heet ook wel carillon. De beiaardcultuur van de Lage Landen is beroemd.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_054",
+      "question": "Welk mechanisch instrument hoor je vaak in Nederlandse winkelstraten, waarbij iemand met een centenbakje rammelt?",
+      "answers": [
+        {
+          "text": "Harmonium",
+          "correct": false
+        },
+        {
+          "text": "Doedelzak",
+          "correct": false
+        },
+        {
+          "text": "Draaiorgel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Grote straatorgels spelen met behulp van geperforeerde orgelboeken.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_055",
+      "question": "Wie zong 't Smurfenlied' onder de naam Vader Abraham?",
+      "answers": [
+        {
+          "text": "Pierre Kartner",
+          "correct": true
+        },
+        {
+          "text": "Jack de Nijs",
+          "correct": false
+        },
+        {
+          "text": "Johnny Hoes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kartner schreef ook 'Het kleine café aan de haven', dat in vele talen is gecoverd.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_056",
+      "question": "Welke Limburgse jongen scoorde eind jaren zestig als kind een grote hit met 'Mama'?",
+      "answers": [
+        {
+          "text": "Wilma",
+          "correct": false
+        },
+        {
+          "text": "Heintje",
+          "correct": true
+        },
+        {
+          "text": "Danny de Munk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Heintje Simons was vooral in Duitsland enorm populair en speelde daar ook in films.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_057",
+      "question": "Wie zong als jonge jongen 'Ik voel me zo verdomd alleen' uit de film Ciske de Rat?",
+      "answers": [
+        {
+          "text": "Jamai",
+          "correct": false
+        },
+        {
+          "text": "Danny de Munk",
+          "correct": true
+        },
+        {
+          "text": "Heintje",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De film uit 1984 is gebaseerd op het boek van Piet Bakker.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_058",
+      "question": "Welke Amsterdamse rocker stond bekend om 'Saturday Night' en om zijn schilderijen?",
+      "answers": [
+        {
+          "text": "Herman Brood",
+          "correct": true
+        },
+        {
+          "text": "Barry Hay",
+          "correct": false
+        },
+        {
+          "text": "Peter Koelewijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brood trad op met zijn band Wild Romance.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_059",
+      "question": "Wie scoorde in 1960 met 'Kom van dat dak af', een van de eerste Nederlandstalige rock-'n-rollhits?",
+      "answers": [
+        {
+          "text": "Peter Koelewijn",
+          "correct": true
+        },
+        {
+          "text": "Rob de Nijs",
+          "correct": false
+        },
+        {
+          "text": "Willeke Alberti",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Koelewijn werd later ook een succesvol producer en liedschrijver.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_060",
+      "question": "Welke zangeres brak in 1963 door met 'Spiegelbeeld'?",
+      "answers": [
+        {
+          "text": "Conny Vandenbos",
+          "correct": false
+        },
+        {
+          "text": "Willeke Alberti",
+          "correct": true
+        },
+        {
+          "text": "Anneke Grönloh",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar vader Willy was een bekende vertolker van Italiaanse liederen, en vader en dochter traden vaak samen op.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_061",
+      "question": "Welke zangeres had in 1962 een grote hit met 'Brandend zand'?",
+      "answers": [
+        {
+          "text": "Anneke Grönloh",
+          "correct": true
+        },
+        {
+          "text": "Ria Valk",
+          "correct": false
+        },
+        {
+          "text": "Rita Corita",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Anneke Grönloh werd in Nederlands-Indië geboren en was ook in Azië populair.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_062",
+      "question": "Welke Vlaamse meidengroep zingt 'Oya lélé'?",
+      "answers": [
+        {
+          "text": "Spring",
+          "correct": false
+        },
+        {
+          "text": "Hi-5",
+          "correct": false
+        },
+        {
+          "text": "K3",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "K3 ontstond eind jaren negentig en is intussen al meerdere keren van samenstelling veranderd.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_063",
+      "question": "Wie is de zanger van de Vlaamse popgroep Clouseau?",
+      "answers": [
+        {
+          "text": "Gene Thomas",
+          "correct": false
+        },
+        {
+          "text": "Bart Peeters",
+          "correct": false
+        },
+        {
+          "text": "Koen Wauters",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Koen en zijn broer Kris vormden het hart van de groep. Koen is ook bekend als tv-presentator.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_064",
+      "question": "Welke Vlaamse band zong het geliefde nummer 'Mia'?",
+      "answers": [
+        {
+          "text": "De Kreuners",
+          "correct": false
+        },
+        {
+          "text": "Noordkaap",
+          "correct": false
+        },
+        {
+          "text": "Gorki",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zanger Luc De Vos schreef het lied, dat jaar na jaar hoog staat in Vlaamse eindejaarslijsten.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_065",
+      "question": "Welke Vlaamse zanger is bekend van 'Meisjes' en 'Je veux de l'amour'?",
+      "answers": [
+        {
+          "text": "Johan Verminnen",
+          "correct": false
+        },
+        {
+          "text": "Raymond van het Groenewoud",
+          "correct": true
+        },
+        {
+          "text": "Kris De Bruyne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Raymond van het Groenewoud werd in Brussel geboren uit Nederlandse ouders.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_066",
+      "question": "Welke Antwerpse rockband rond Tom Barman brak in de jaren negentig door met het album 'Worst Case Scenario'?",
+      "answers": [
+        {
+          "text": "Evil Superstars",
+          "correct": false
+        },
+        {
+          "text": "Zita Swoon",
+          "correct": false
+        },
+        {
+          "text": "dEUS",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "dEUS liet zien dat Belgische rock ook internationaal meetelde.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_067",
+      "question": "Welk Belgisch dance-project had in 1989 een wereldhit met 'Pump Up the Jam'?",
+      "answers": [
+        {
+          "text": "Lords of Acid",
+          "correct": false
+        },
+        {
+          "text": "Confetti's",
+          "correct": false
+        },
+        {
+          "text": "Technotronic",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het project was bedacht door de Belgische producer Jo Bogaert.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_068",
+      "question": "Welke groep met zangers Ray en Anita scoorde in 1993 met 'No Limit'?",
+      "answers": [
+        {
+          "text": "Vengaboys",
+          "correct": false
+        },
+        {
+          "text": "Twenty 4 Seven",
+          "correct": false
+        },
+        {
+          "text": "2 Unlimited",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zangers kwamen uit Nederland, de producers uit België.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_069",
+      "question": "Welke Nederlandse groep reed in 1999 de hitlijsten in met 'We're Going to Ibiza!'?",
+      "answers": [
+        {
+          "text": "Alice Deejay",
+          "correct": false
+        },
+        {
+          "text": "2 Brothers on the 4th Floor",
+          "correct": false
+        },
+        {
+          "text": "Vengaboys",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lied is gebaseerd op 'Barbados' van Typically Tropical uit 1975.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_070",
+      "question": "Welke Nederlandse groep had in 1976 als eerste uit Nederland een nummer 1-hit in Groot-Brittannië met 'Mississippi'?",
+      "answers": [
+        {
+          "text": "Luv'",
+          "correct": false
+        },
+        {
+          "text": "Pussycat",
+          "correct": true
+        },
+        {
+          "text": "Teach-In",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pussycat bestond uit drie zussen uit Limburg met hun begeleidingsband.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_071",
+      "question": "Welk Nederlands vrouwentrio had eind jaren zeventig hits als 'U.O.Me' en 'Trojan Horse'?",
+      "answers": [
+        {
+          "text": "Babe",
+          "correct": false
+        },
+        {
+          "text": "Luv'",
+          "correct": true
+        },
+        {
+          "text": "Mai Tai",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Luv' was in veel Europese landen populair en ook ver daarbuiten.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_072",
+      "question": "Welke componist schreef samen met Annie M.G. Schmidt veel liedjes, onder meer voor 'Ja zuster, nee zuster'?",
+      "answers": [
+        {
+          "text": "Cor Lemaire",
+          "correct": false
+        },
+        {
+          "text": "Harry Bannink",
+          "correct": true
+        },
+        {
+          "text": "Joop Stokkermans",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bannink schreef ook tientallen liedjes voor het tv-programma Het Klokhuis en Sesamstraat.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_073",
+      "question": "Welke Nederlandse violiste verwierf internationale faam en richtte een kamermuziekfestival in Utrecht op?",
+      "answers": [
+        {
+          "text": "Janine Jansen",
+          "correct": true
+        },
+        {
+          "text": "Isabelle van Keulen",
+          "correct": false
+        },
+        {
+          "text": "Liza Ferschtman",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Haar festival groeide uit tot een vaste waarde in de Utrechtse muziekzomer.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_074",
+      "question": "Welke dirigent leidde het Concertgebouworkest een halve eeuw, van 1895 tot 1945?",
+      "answers": [
+        {
+          "text": "Willem Mengelberg",
+          "correct": true
+        },
+        {
+          "text": "Eduard van Beinum",
+          "correct": false
+        },
+        {
+          "text": "Bernard Haitink",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Mengelberg maakte van het orkest een wereldberoemd Mahlerorkest.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_075",
+      "question": "Uit welke stad kwamen The Beatles?",
+      "answers": [
+        {
+          "text": "Liverpool",
+          "correct": true
+        },
+        {
+          "text": "Londen",
+          "correct": false
+        },
+        {
+          "text": "Manchester",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De band speelde eerst talloze avonden in de Cavern Club en in Hamburg.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_076",
+      "question": "In welk Noord-Hollands dorp gaven The Beatles in 1964 een concert in een veilinghal?",
+      "answers": [
+        {
+          "text": "Volendam",
+          "correct": false
+        },
+        {
+          "text": "Aalsmeer",
+          "correct": false
+        },
+        {
+          "text": "Blokker",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Drummer Ringo Starr was ziek en werd vervangen door Jimmie Nicol.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_077",
+      "question": "Welke Amerikaanse zanger kreeg de bijnaam 'The King of Rock and Roll'?",
+      "answers": [
+        {
+          "text": "Little Richard",
+          "correct": false
+        },
+        {
+          "text": "Chuck Berry",
+          "correct": false
+        },
+        {
+          "text": "Elvis Presley",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elvis groeide op in Memphis, waar zijn landhuis Graceland nu een museum is.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_078",
+      "question": "Wie wordt de 'King of Pop' genoemd?",
+      "answers": [
+        {
+          "text": "Prince",
+          "correct": false
+        },
+        {
+          "text": "Michael Jackson",
+          "correct": true
+        },
+        {
+          "text": "George Michael",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jackson begon als kind al te zingen met zijn broers in The Jackson 5.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_079",
+      "question": "Welke Britse band had Freddie Mercury als zanger?",
+      "answers": [
+        {
+          "text": "The Who",
+          "correct": false
+        },
+        {
+          "text": "Genesis",
+          "correct": false
+        },
+        {
+          "text": "Queen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Freddie Mercury werd op Zanzibar geboren als Farrokh Bulsara.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_080",
+      "question": "Uit welk land komt de popgroep ABBA?",
+      "answers": [
+        {
+          "text": "Zweden",
+          "correct": true
+        },
+        {
+          "text": "Denemarken",
+          "correct": false
+        },
+        {
+          "text": "Noorwegen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam bestaat uit de beginletters van Agnetha, Björn, Benny en Anni-Frid.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_081",
+      "question": "Welke zangeres staat bekend als de 'Queen of Pop'?",
+      "answers": [
+        {
+          "text": "Cyndi Lauper",
+          "correct": false
+        },
+        {
+          "text": "Whitney Houston",
+          "correct": false
+        },
+        {
+          "text": "Madonna",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Madonna brak begin jaren tachtig door in de clubs van New York.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_082",
+      "question": "Welke Britse zanger zong 'Rocket Man' en 'Your Song'?",
+      "answers": [
+        {
+          "text": "Billy Joel",
+          "correct": false
+        },
+        {
+          "text": "Elton John",
+          "correct": true
+        },
+        {
+          "text": "Rod Stewart",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zijn vaste tekstschrijver is Bernie Taupin.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_083",
+      "question": "Welke band van zanger Mick Jagger heeft een uitgestoken tong als logo?",
+      "answers": [
+        {
+          "text": "The Kinks",
+          "correct": false
+        },
+        {
+          "text": "The Rolling Stones",
+          "correct": true
+        },
+        {
+          "text": "Aerosmith",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het logo verscheen begin jaren zeventig en is een van de bekendste uit de popgeschiedenis.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_084",
+      "question": "Uit welk land komt de reggaezanger Bob Marley?",
+      "answers": [
+        {
+          "text": "Trinidad",
+          "correct": false
+        },
+        {
+          "text": "Barbados",
+          "correct": false
+        },
+        {
+          "text": "Jamaica",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Marley werd een wereldster met zijn band The Wailers.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_085",
+      "question": "Welke muziekstijl ontstond in Suriname en wordt vaak met trommels en koperblazers op feesten gespeeld?",
+      "answers": [
+        {
+          "text": "Calypso",
+          "correct": false
+        },
+        {
+          "text": "Merengue",
+          "correct": false
+        },
+        {
+          "text": "Kaseko",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kaseko is ook in Nederland te horen, onder meer tijdens het Kwaku Summer Festival.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_086",
+      "question": "Welk Caribisch muziekgenre, populair op Aruba en Curaçao, wordt gedanst tijdens carnaval met een slepend ritme?",
+      "answers": [
+        {
+          "text": "Flamenco",
+          "correct": false
+        },
+        {
+          "text": "Tumba",
+          "correct": true
+        },
+        {
+          "text": "Fado",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op Curaçao wordt elk jaar een Tumbafestival gehouden om het carnavalslied te kiezen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_087",
+      "question": "Uit welk land komt de muziekstijl fado?",
+      "answers": [
+        {
+          "text": "Spanje",
+          "correct": false
+        },
+        {
+          "text": "Portugal",
+          "correct": true
+        },
+        {
+          "text": "Italië",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fado wordt traditioneel begeleid door een Portugese gitaar.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_088",
+      "question": "Uit welk land komt de tango oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Mexico",
+          "correct": false
+        },
+        {
+          "text": "Spanje",
+          "correct": false
+        },
+        {
+          "text": "Argentinië",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De tango ontstond in de havenwijken rond de Río de la Plata, ook in Uruguay.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_089",
+      "question": "In welke stad vindt het Weense nieuwjaarsconcert plaats?",
+      "answers": [
+        {
+          "text": "Wenen",
+          "correct": true
+        },
+        {
+          "text": "Salzburg",
+          "correct": false
+        },
+        {
+          "text": "Berlijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het concert van de Wiener Philharmoniker wordt wereldwijd op televisie uitgezonden.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_090",
+      "question": "Welke componist schreef de wals 'An der schönen blauen Donau'?",
+      "answers": [
+        {
+          "text": "Johann Strauss junior",
+          "correct": true
+        },
+        {
+          "text": "Franz Lehár",
+          "correct": false
+        },
+        {
+          "text": "Joseph Lanner",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deze wals is een vaste toegift van het Weense nieuwjaarsconcert.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_091",
+      "question": "Welke Duitse componist schreef 'Für Elise'?",
+      "answers": [
+        {
+          "text": "Ludwig van Beethoven",
+          "correct": true
+        },
+        {
+          "text": "Robert Schumann",
+          "correct": false
+        },
+        {
+          "text": "Johannes Brahms",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het stukje werd pas tientallen jaren na Beethovens dood gepubliceerd.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_092",
+      "question": "Welke componist schreef 'De vier jaargetijden'?",
+      "answers": [
+        {
+          "text": "Tomaso Albinoni",
+          "correct": false
+        },
+        {
+          "text": "Antonio Vivaldi",
+          "correct": true
+        },
+        {
+          "text": "Arcangelo Corelli",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het werk bestaat uit vier vioolconcerten, die voor het eerst in Amsterdam werden uitgegeven.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_093",
+      "question": "Welke Russische componist schreef de muziek voor het ballet 'Het Zwanenmeer'?",
+      "answers": [
+        {
+          "text": "Modest Moessorgski",
+          "correct": false
+        },
+        {
+          "text": "Sergej Prokofjev",
+          "correct": false
+        },
+        {
+          "text": "Pjotr Tsjaikovski",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook 'De Notenkraker' en 'De schone slaapster' zijn van zijn hand.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_094",
+      "question": "In welk werk van Sergej Prokofjev wordt elk personage door een eigen instrument uitgebeeld?",
+      "answers": [
+        {
+          "text": "Carnaval der dieren",
+          "correct": false
+        },
+        {
+          "text": "De tovenaarsleerling",
+          "correct": false
+        },
+        {
+          "text": "Peter en de wolf",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De vogel is de dwarsfluit, de eend de hobo en de grootvader de fagot.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_095",
+      "question": "Wie componeerde 'Le carnaval des animaux', het Carnaval der dieren?",
+      "answers": [
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Erik Satie",
+          "correct": false
+        },
+        {
+          "text": "Gabriel Fauré",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Saint-Saëns wilde niet dat het hele werk tijdens zijn leven werd uitgegeven.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_096",
+      "question": "Welke componist schreef de opera 'Carmen'?",
+      "answers": [
+        {
+          "text": "Georges Bizet",
+          "correct": true
+        },
+        {
+          "text": "Charles Gounod",
+          "correct": false
+        },
+        {
+          "text": "Jules Massenet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bizet stierf kort na de première en maakte het wereldsucces niet meer mee.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_097",
+      "question": "Wie schreef het koorwerk 'Messiah' met het beroemde 'Hallelujah'?",
+      "answers": [
+        {
+          "text": "Henry Purcell",
+          "correct": false
+        },
+        {
+          "text": "Georg Friedrich Händel",
+          "correct": true
+        },
+        {
+          "text": "Johann Sebastian Bach",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De eerste uitvoering was in 1742 in Dublin.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_098",
+      "question": "Welk werk van Bach wordt in Nederland rond Pasen massaal uitgevoerd?",
+      "answers": [
+        {
+          "text": "Matthäus-Passion",
+          "correct": true
+        },
+        {
+          "text": "Brandenburgse Concerten",
+          "correct": false
+        },
+        {
+          "text": "Weihnachtsoratorium",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De uitvoeringen in de Grote Kerk van Naarden zijn een begrip.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_099",
+      "question": "Hoeveel snaren heeft een gewone viool?",
+      "answers": [
+        {
+          "text": "Vijf",
+          "correct": false
+        },
+        {
+          "text": "Zes",
+          "correct": false
+        },
+        {
+          "text": "Vier",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De snaren zijn gestemd op G, D, A en E.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_100",
+      "question": "Welk instrument heeft zwarte en witte toetsen en hamertjes die op snaren slaan?",
+      "answers": [
+        {
+          "text": "Piano",
+          "correct": true
+        },
+        {
+          "text": "Accordeon",
+          "correct": false
+        },
+        {
+          "text": "Klavecimbel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De volledige naam pianoforte betekent zacht-luid.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_101",
+      "question": "Welk koperblaasinstrument heeft een schuif in plaats van alleen ventielen?",
+      "answers": [
+        {
+          "text": "Hoorn",
+          "correct": false
+        },
+        {
+          "text": "Trombone",
+          "correct": true
+        },
+        {
+          "text": "Trompet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Door de schuif uit te schuiven wordt de buis langer en de toon lager.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_102",
+      "question": "Hoe heet het stokje waarmee een dirigent de maat aangeeft?",
+      "answers": [
+        {
+          "text": "Dirigeerstok",
+          "correct": true
+        },
+        {
+          "text": "Strijkstok",
+          "correct": false
+        },
+        {
+          "text": "Trommelstok",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sommige dirigenten werken liever alleen met hun handen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_103",
+      "question": "Welke toonsleutel wordt ook de G-sleutel genoemd?",
+      "answers": [
+        {
+          "text": "Vioolsleutel",
+          "correct": true
+        },
+        {
+          "text": "Bassleutel",
+          "correct": false
+        },
+        {
+          "text": "Altsleutel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De krul van de sleutel draait om de lijn van de noot G.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_104",
+      "question": "Hoeveel tellen duurt een hele noot in een vierkwartsmaat?",
+      "answers": [
+        {
+          "text": "Vier",
+          "correct": true
+        },
+        {
+          "text": "Twee",
+          "correct": false
+        },
+        {
+          "text": "Een",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een halve noot duurt twee tellen en een kwartnoot één.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_105",
+      "question": "Welke maatsoort hoort bij een wals?",
+      "answers": [
+        {
+          "text": "Tweekwartsmaat",
+          "correct": false
+        },
+        {
+          "text": "Vierkwartsmaat",
+          "correct": false
+        },
+        {
+          "text": "Driekwartsmaat",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je telt een-twee-drie, met de nadruk op de eerste tel.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_106",
+      "question": "Hoe heet zingen zonder begeleiding van instrumenten?",
+      "answers": [
+        {
+          "text": "A capella",
+          "correct": true
+        },
+        {
+          "text": "Staccato",
+          "correct": false
+        },
+        {
+          "text": "Legato",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De term betekent letterlijk 'op de manier van de kapel'.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_107",
+      "question": "Welke term betekent in de muziek dat je geleidelijk luider speelt?",
+      "answers": [
+        {
+          "text": "Diminuendo",
+          "correct": false
+        },
+        {
+          "text": "Crescendo",
+          "correct": true
+        },
+        {
+          "text": "Ritenuto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het tegenovergestelde heet decrescendo of diminuendo.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_108",
+      "question": "Wat betekent de muziekterm 'pizzicato'?",
+      "answers": [
+        {
+          "text": "Met een demper spelen",
+          "correct": false
+        },
+        {
+          "text": "Heel snel strijken",
+          "correct": false
+        },
+        {
+          "text": "De snaren plukken",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Strijkers leggen de stok dan even stil en tokkelen met een vinger.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_109",
+      "question": "Welke zangstem is de hoogste vrouwenstem?",
+      "answers": [
+        {
+          "text": "Alt",
+          "correct": false
+        },
+        {
+          "text": "Sopraan",
+          "correct": true
+        },
+        {
+          "text": "Mezzosopraan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De laagste mannenstem heet bas.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_110",
+      "question": "Welke Amerikaanse zangeres zong 'I Will Always Love You' in de film The Bodyguard?",
+      "answers": [
+        {
+          "text": "Mariah Carey",
+          "correct": false
+        },
+        {
+          "text": "Céline Dion",
+          "correct": false
+        },
+        {
+          "text": "Whitney Houston",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lied werd oorspronkelijk geschreven en gezongen door Dolly Parton.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_111",
+      "question": "Welke zangeres zong het titellied 'My Heart Will Go On' van de film Titanic?",
+      "answers": [
+        {
+          "text": "Céline Dion",
+          "correct": true
+        },
+        {
+          "text": "Shania Twain",
+          "correct": false
+        },
+        {
+          "text": "Toni Braxton",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Céline Dion komt uit de Canadese provincie Quebec.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_112",
+      "question": "Welke Britse zangeres bracht de albums '19', '21' en '25' uit?",
+      "answers": [
+        {
+          "text": "Duffy",
+          "correct": false
+        },
+        {
+          "text": "Adele",
+          "correct": true
+        },
+        {
+          "text": "Amy Winehouse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De titels verwijzen naar haar leeftijd toen ze aan de albums werkte.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_113",
+      "question": "Welke Colombiaanse zangeres zong 'Waka Waka' voor het WK voetbal van 2010?",
+      "answers": [
+        {
+          "text": "Gloria Estefan",
+          "correct": false
+        },
+        {
+          "text": "Shakira",
+          "correct": true
+        },
+        {
+          "text": "Jennifer Lopez",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het WK werd dat jaar in Zuid-Afrika gehouden, waar Nederland de finale haalde.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_114",
+      "question": "Welke Ierse band heeft Bono als zanger?",
+      "answers": [
+        {
+          "text": "U2",
+          "correct": true
+        },
+        {
+          "text": "Simple Minds",
+          "correct": false
+        },
+        {
+          "text": "The Cranberries",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De vier leden leerden elkaar kennen op school in Dublin.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_115",
+      "question": "Welke Britse band bracht het album 'The Wall' uit?",
+      "answers": [
+        {
+          "text": "Pink Floyd",
+          "correct": true
+        },
+        {
+          "text": "Led Zeppelin",
+          "correct": false
+        },
+        {
+          "text": "Deep Purple",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het nummer 'Another Brick in the Wall' stond in veel landen op nummer 1.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_116",
+      "question": "Welke Australische band scoorde met 'Highway to Hell'?",
+      "answers": [
+        {
+          "text": "Midnight Oil",
+          "correct": false
+        },
+        {
+          "text": "INXS",
+          "correct": false
+        },
+        {
+          "text": "AC/DC",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gitarist Angus Young treedt op in een schooluniform.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_117",
+      "question": "Met welk album brak de Amerikaanse band Nirvana in 1991 wereldwijd door?",
+      "answers": [
+        {
+          "text": "Bleach",
+          "correct": false
+        },
+        {
+          "text": "Nevermind",
+          "correct": true
+        },
+        {
+          "text": "In Utero",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Smells Like Teen Spirit' werd het lijflied van de grunge.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_118",
+      "question": "Welke Amerikaanse zanger kreeg in 2016 de Nobelprijs voor Literatuur?",
+      "answers": [
+        {
+          "text": "Paul Simon",
+          "correct": false
+        },
+        {
+          "text": "Leonard Cohen",
+          "correct": false
+        },
+        {
+          "text": "Bob Dylan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het was de eerste keer dat een zanger-liedschrijver die prijs kreeg.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_119",
+      "question": "Welke Britse zanger schiep de personages Ziggy Stardust en Major Tom?",
+      "answers": [
+        {
+          "text": "Marc Bolan",
+          "correct": false
+        },
+        {
+          "text": "Bryan Ferry",
+          "correct": false
+        },
+        {
+          "text": "David Bowie",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Major Tom komt voor het eerst voor in 'Space Oddity' uit 1969.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_120",
+      "question": "In welk jaartal vond het beroemde Woodstockfestival plaats?",
+      "answers": [
+        {
+          "text": "1969",
+          "correct": true
+        },
+        {
+          "text": "1973",
+          "correct": false
+        },
+        {
+          "text": "1965",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jimi Hendrix speelde er op de maandagochtend het Amerikaanse volkslied.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_121",
+      "question": "Welk Nederlands popfestival uit 1970 in het Kralingse Bos wordt wel het Nederlandse Woodstock genoemd?",
+      "answers": [
+        {
+          "text": "Parkpop",
+          "correct": false
+        },
+        {
+          "text": "Pinkpop",
+          "correct": false
+        },
+        {
+          "text": "Holland Pop Festival",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Onder meer Pink Floyd en Santana traden er op, voor een enorm publiek in Rotterdam.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_122",
+      "question": "Welk poppodium in Amsterdam zit in een voormalige melkfabriek?",
+      "answers": [
+        {
+          "text": "Paradiso",
+          "correct": false
+        },
+        {
+          "text": "Tivoli",
+          "correct": false
+        },
+        {
+          "text": "Melkweg",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Paradiso, de andere bekende Amsterdamse zaal, zit in een voormalige kerk.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_123",
+      "question": "Hoe heet het muziekcentrum in Utrecht dat verschillende zalen boven elkaar heeft, van klassiek tot pop?",
+      "answers": [
+        {
+          "text": "Muziekgebouw Frits Philips",
+          "correct": false
+        },
+        {
+          "text": "TivoliVredenburg",
+          "correct": true
+        },
+        {
+          "text": "De Doelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het gebouw opende in 2014 op de plek van het oude Vredenburg.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_124",
+      "question": "In welke stad staat concertzaal De Doelen?",
+      "answers": [
+        {
+          "text": "Arnhem",
+          "correct": false
+        },
+        {
+          "text": "Haarlem",
+          "correct": false
+        },
+        {
+          "text": "Rotterdam",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Doelen is de thuisbasis van het Rotterdams Philharmonisch Orkest.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_125",
+      "question": "In welke Belgische stad staat de Muntschouwburg, waar in 1830 een opera het begin van de revolutie inluidde?",
+      "answers": [
+        {
+          "text": "Antwerpen",
+          "correct": false
+        },
+        {
+          "text": "Brussel",
+          "correct": true
+        },
+        {
+          "text": "Gent",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Na de opera 'La muette de Portici' braken rellen uit die leidden tot de Belgische onafhankelijkheid.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_126",
+      "question": "Welke Belgische zanger van Italiaanse afkomst scoorde in de jaren zestig met 'Tombe la neige'?",
+      "answers": [
+        {
+          "text": "Adamo",
+          "correct": true
+        },
+        {
+          "text": "Frédéric François",
+          "correct": false
+        },
+        {
+          "text": "Claude Barzotti",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Salvatore Adamo werd in Sicilië geboren en groeide op in de Belgische streek rond Bergen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_127",
+      "question": "Welke Vlaamse zanger geldt als de 'keizer van het Vlaamse lied'?",
+      "answers": [
+        {
+          "text": "Luc Steeno",
+          "correct": false
+        },
+        {
+          "text": "Eddy Wally",
+          "correct": false
+        },
+        {
+          "text": "Will Tura",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Will Tura scoorde sinds de jaren zestig tientallen hits, zoals 'Eenzaam zonder jou'.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_128",
+      "question": "Welke kleurrijke Vlaamse zanger was bekend van 'Chérie' en zijn uitroep 'Wow!'?",
+      "answers": [
+        {
+          "text": "John Terra",
+          "correct": false
+        },
+        {
+          "text": "Jimmy Frey",
+          "correct": false
+        },
+        {
+          "text": "Eddy Wally",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Eddy Wally noemde zichzelf graag de Voice of Europe.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_129",
+      "question": "Welke zangeres uit Brussel, zus van rapper Roméo Elvis, brak door met 'Balance ton quoi'?",
+      "answers": [
+        {
+          "text": "Angèle",
+          "correct": true
+        },
+        {
+          "text": "Selah Sue",
+          "correct": false
+        },
+        {
+          "text": "Lous and the Yakuza",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar debuutalbum 'Brol' was in België en Frankrijk een groot succes.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_130",
+      "question": "Welke Nederlandse componist schreef het stuwende werk 'De Staat'?",
+      "answers": [
+        {
+          "text": "Simeon ten Holt",
+          "correct": false
+        },
+        {
+          "text": "Louis Andriessen",
+          "correct": true
+        },
+        {
+          "text": "Michel van der Aa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het stuk gebruikt teksten van Plato over de rol van muziek in de samenleving.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_131",
+      "question": "Welke Nederlandse componist schreef 'Canto ostinato', geliefd om de urenlange uitvoeringen op piano's?",
+      "answers": [
+        {
+          "text": "Louis Andriessen",
+          "correct": false
+        },
+        {
+          "text": "Joep Franssens",
+          "correct": false
+        },
+        {
+          "text": "Simeon ten Holt",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De spelers bepalen zelf hoe vaak zij elk deeltje herhalen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_132",
+      "question": "Welke zanger uit Rotterdam werd bekend als crooner met het nummer 'It's Raining in My Heart'?",
+      "answers": [
+        {
+          "text": "Ben Cramer",
+          "correct": false
+        },
+        {
+          "text": "Lee Towers",
+          "correct": true
+        },
+        {
+          "text": "Jan Keizer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lee Towers werkte als kraanmachinist in de haven voordat hij doorbrak.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_133",
+      "question": "Welke Friese band zong 'Wêr bisto' en 'Mei nimmen oars'?",
+      "answers": [
+        {
+          "text": "De Kast",
+          "correct": false
+        },
+        {
+          "text": "Skik",
+          "correct": false
+        },
+        {
+          "text": "Twarres",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Wêr bisto' werd in 2000 een grote hit, helemaal in het Fries.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_134",
+      "question": "Welke Friese band rond zanger Syb van der Ploeg zong 'In nije dei'?",
+      "answers": [
+        {
+          "text": "De Kast",
+          "correct": true
+        },
+        {
+          "text": "Van Dik Hout",
+          "correct": false
+        },
+        {
+          "text": "Twarres",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "'In nije dei' is Fries voor 'een nieuwe dag'.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_135",
+      "question": "Welk rapnummer in het Nederlands maakte de groep De Jeugd van Tegenwoordig in 2005 bekend?",
+      "answers": [
+        {
+          "text": "Sterrenstof",
+          "correct": false
+        },
+        {
+          "text": "Watskeburt?!",
+          "correct": true
+        },
+        {
+          "text": "Manon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De titel is straattaal voor 'wat is er gebeurd'.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_136",
+      "question": "Welke rapgroep uit Zwolle geldt als een van de pioniers van de Nederhop?",
+      "answers": [
+        {
+          "text": "Osdorp Posse",
+          "correct": false
+        },
+        {
+          "text": "Opgezwolle",
+          "correct": true
+        },
+        {
+          "text": "Extince",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Opgezwolle bestond uit Sticks, Rico en dj Delic.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_137",
+      "question": "Welke Amsterdamse groep rond Def P was begin jaren negentig een van de eersten die in het Nederlands rapte?",
+      "answers": [
+        {
+          "text": "Osdorp Posse",
+          "correct": true
+        },
+        {
+          "text": "Spookrijders",
+          "correct": false
+        },
+        {
+          "text": "The Opposites",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Def P begon met het vertalen van Amerikaanse rapteksten naar het Nederlands.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_138",
+      "question": "Welk instrument speelt orkestleider André Rieu?",
+      "answers": [
+        {
+          "text": "Viool",
+          "correct": true
+        },
+        {
+          "text": "Cello",
+          "correct": false
+        },
+        {
+          "text": "Piano",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "André Rieu komt uit Maastricht en trekt met zijn Johann Strauss Orkest volle stadions.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_139",
+      "question": "In welke stad geeft André Rieu elk jaar zijn zomerconcerten op het Vrijthof?",
+      "answers": [
+        {
+          "text": "Venlo",
+          "correct": false
+        },
+        {
+          "text": "Breda",
+          "correct": false
+        },
+        {
+          "text": "Maastricht",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De concerten op het Vrijthof trekken bezoekers uit de hele wereld.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_140",
+      "question": "Hoe heet in het Limburgs een carnavalsliedje?",
+      "answers": [
+        {
+          "text": "Smartlap",
+          "correct": false
+        },
+        {
+          "text": "Levenslied",
+          "correct": false
+        },
+        {
+          "text": "Vastelaovesleedje",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vastelaovend is het Limburgse woord voor carnaval, en veel liedjes staan in driekwartsmaat om op te schunkelen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_141",
+      "question": "Hoe noemen we een Nederlandstalig lied vol verdriet en tranen dat luidkeels wordt meegezongen?",
+      "answers": [
+        {
+          "text": "Madrigaal",
+          "correct": false
+        },
+        {
+          "text": "Smartlap",
+          "correct": true
+        },
+        {
+          "text": "Aubade",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er zijn in verschillende steden speciale smartlappenfestivals.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_142",
+      "question": "Welke Amsterdamse band rond zanger Huub van der Lubbe brak door met 'Bloedend hart'?",
+      "answers": [
+        {
+          "text": "De Dijk",
+          "correct": true
+        },
+        {
+          "text": "Het Goede Doel",
+          "correct": false
+        },
+        {
+          "text": "Tröckener Kecks",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Van der Lubbe is ook dichter en acteur.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_143",
+      "question": "Met welk nummer had Frank Boeijen midden jaren tachtig een hit over racisme?",
+      "answers": [
+        {
+          "text": "Linda",
+          "correct": false
+        },
+        {
+          "text": "Kronenburg Park",
+          "correct": false
+        },
+        {
+          "text": "Zwart wit",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het lied werd geschreven naar aanleiding van de moord op de Antilliaanse jongen Kerwin Duinmeijer.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_144",
+      "question": "Welke Nijmeegse zanger zong over 'Kronenburg Park'?",
+      "answers": [
+        {
+          "text": "Frank Boeijen",
+          "correct": true
+        },
+        {
+          "text": "Thé Lau",
+          "correct": false
+        },
+        {
+          "text": "Henk Westbroek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het Kronenburgerpark ligt in Nijmegen, niet ver van het station.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_145",
+      "question": "Welke zanger was de stem van The Scene, bekend van 'Iedereen is van de wereld'?",
+      "answers": [
+        {
+          "text": "Thé Lau",
+          "correct": true
+        },
+        {
+          "text": "Stef Bos",
+          "correct": false
+        },
+        {
+          "text": "Bram Vermeulen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het lied wordt nog vaak gezongen bij grote manifestaties.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_146",
+      "question": "Welke zanger schreef en zong het lied 'Papa' over zijn band met zijn vader?",
+      "answers": [
+        {
+          "text": "Stef Bos",
+          "correct": true
+        },
+        {
+          "text": "Herman van Veen",
+          "correct": false
+        },
+        {
+          "text": "Boudewijn de Groot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Stef Bos komt uit Veenendaal en bouwde ook in België en Zuid-Afrika een publiek op.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_147",
+      "question": "Welk instrument bespeel je met twee stokken en bestaat uit trommels en bekkens?",
+      "answers": [
+        {
+          "text": "Hobo",
+          "correct": false
+        },
+        {
+          "text": "Harp",
+          "correct": false
+        },
+        {
+          "text": "Drumstel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De drummer houdt het tempo van de band bij elkaar.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_148",
+      "question": "Welk houten blaasinstrument krijgen veel kinderen op de basisschool als eerste in handen?",
+      "answers": [
+        {
+          "text": "Fagot",
+          "correct": false
+        },
+        {
+          "text": "Klarinet",
+          "correct": false
+        },
+        {
+          "text": "Blokfluit",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De blokfluit was in de barok een volwaardig concertinstrument.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_149",
+      "question": "Hoe heet een blaasorkest met koperblazers, saxofoons en slagwerk, zonder klarinetten en fluiten?",
+      "answers": [
+        {
+          "text": "Brassband",
+          "correct": false
+        },
+        {
+          "text": "Fanfare",
+          "correct": true
+        },
+        {
+          "text": "Harmonie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een harmonieorkest heeft ook houtblazers zoals klarinetten en fluiten.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_150",
+      "question": "Welk instrument, een kistje met toetsen en een balg, hoor je vaak in Franse straatmuziek en in het levenslied?",
+      "answers": [
+        {
+          "text": "Accordeon",
+          "correct": true
+        },
+        {
+          "text": "Banjo",
+          "correct": false
+        },
+        {
+          "text": "Klarinet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De accordeonist trekt en duwt de balg om lucht langs metalen tongetjes te blazen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_151",
+      "question": "Welke componist zie je op dit schilderij uit 1820?",
+      "answers": [
+        {
+          "text": "Ludwig van Beethoven",
+          "correct": true
+        },
+        {
+          "text": "Franz Schubert",
+          "correct": false
+        },
+        {
+          "text": "Johannes Brahms",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Joseph Karl Stieler schilderde hem terwijl Beethoven werkte aan zijn Missa solemnis.",
+      "category": "Muziek",
+      "image_url": "/quizify/static/img/packs/music/beethoven-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "muziek_nl_152",
+      "question": "In welke Italiaanse stad werkte de bouwer van deze viool?",
+      "answers": [
+        {
+          "text": "Cremona",
+          "correct": true
+        },
+        {
+          "text": "Venetië",
+          "correct": false
+        },
+        {
+          "text": "Florence",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Antonio Stradivari bouwde er ongeveer elfhonderd instrumenten, waarvan er ruim zeshonderd bewaard zijn.",
+      "category": "Muziek",
+      "image_url": "/quizify/static/img/packs/music/stradivari-violin.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "muziek_nl_153",
+      "question": "Welk apparaat stelde deze man in 1877 voor?",
+      "answers": [
+        {
+          "text": "De radio",
+          "correct": false
+        },
+        {
+          "text": "De telegraaf",
+          "correct": false
+        },
+        {
+          "text": "De fonograaf",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Edison legde het geluid vast op een rol met tinfolie. De grammofoonplaat van Emile Berliner kwam later.",
+      "category": "Muziek",
+      "image_url": "/quizify/static/img/packs/music/edison-phonograph.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "muziek_nl_154",
+      "question": "Wat staat er op dit vel papier?",
+      "answers": [
+        {
+          "text": "Een oude zeekaart",
+          "correct": false
+        },
+        {
+          "text": "Met de hand geschreven muziek",
+          "correct": true
+        },
+        {
+          "text": "Een belastingregister",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Beethovens handschrift was berucht om het vele doorstrepen en overplakken.",
+      "category": "Muziek",
+      "image_url": "/quizify/static/img/packs/music/beethoven-manuscript.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "muziek_nl_155",
+      "question": "Welk toetsinstrument zie je hier?",
+      "answers": [
+        {
+          "text": "Een klavecimbel",
+          "correct": true
+        },
+        {
+          "text": "Een harmonium",
+          "correct": false
+        },
+        {
+          "text": "Een piano",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een klavecimbel tokkelt de snaren aan. Vooral de Antwerpse familie Ruckers was beroemd om haar klavecimbels.",
+      "category": "Muziek",
+      "image_url": "/quizify/static/img/packs/music/harpsichord.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "muziek_nl_156",
+      "question": "Hoeveel toetsen heeft een moderne concertpiano?",
+      "type": "estimate",
+      "answer": 88,
+      "min": 20,
+      "max": 200,
+      "unit": "toetsen",
+      "difficulty": "easy",
+      "fun_fact": "Het zijn 52 witte en 36 zwarte toetsen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_157",
+      "question": "Hoeveel snaren heeft een concertharp?",
+      "type": "estimate",
+      "answer": 47,
+      "min": 5,
+      "max": 100,
+      "unit": "snaren",
+      "difficulty": "medium",
+      "fun_fact": "Met zeven pedalen kan de harpist de toonhoogte van de snaren veranderen.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_158",
+      "question": "Hoeveel coupletten telt het Wilhelmus?",
+      "type": "estimate",
+      "answer": 15,
+      "min": 1,
+      "max": 40,
+      "unit": "coupletten",
+      "difficulty": "medium",
+      "fun_fact": "De beginletters van de coupletten vormen de naam Willem van Nassov.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_159",
+      "question": "Hoeveel landen deden mee aan het allereerste Eurovisiesongfestival in 1956?",
+      "type": "estimate",
+      "answer": 7,
+      "min": 1,
+      "max": 40,
+      "unit": "landen",
+      "difficulty": "hard",
+      "fun_fact": "Elk land mocht twee liedjes insturen. Nederland was er vanaf het begin bij en Zwitserland won.",
+      "category": "Muziek"
+    },
+    {
+      "id": "muziek_nl_160",
+      "question": "Hoeveel seconden duurt het stuk van John Cage waarin geen enkele noot wordt gespeeld?",
+      "type": "estimate",
+      "answer": 273,
+      "min": 1,
+      "max": 1000,
+      "unit": "seconden",
+      "difficulty": "hard",
+      "fun_fact": "Het heet 4'33\": vier minuten en drieëndertig seconden.",
+      "category": "Muziek"
+    }
+  ]
+}
