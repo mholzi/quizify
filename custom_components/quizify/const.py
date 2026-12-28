@@ -1,6 +1,8 @@
 """Constants for Quizify."""
 
 DOMAIN = "quizify"
+TV_ZOOM_STORE = f"{DOMAIN}.tv_zoom"
+LAST_DISPLAY_STORE = f"{DOMAIN}.last_display"
 
 # The languages the UI, the question packs and the spoken phrases ship in (#1451).
 # Python reads this one tuple; the JS copies (``www/js/i18n.js``, the host card)

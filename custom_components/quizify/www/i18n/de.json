@@ -518,7 +518,6 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Quizify öffnen",
-    "openEmbedded": "In Home Assistant öffnen",
     "clickToLaunch": "Quiz im Vollbild starten — keine Ablenkungen.",
     "opening": "Wird geöffnet…",
     "pairingFailed": "Ob du der Host bist, ließ sich nicht bestätigen. Beim Öffnen musst du dich eventuell anmelden."

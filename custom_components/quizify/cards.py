@@ -31,34 +31,52 @@ _LOGGER = logging.getLogger(__name__)
 #: URL the card is served from. It lives under the existing static mount
 #: (``STATIC_URL_PREFIX`` + ``www/``), so no extra route is needed.
 CARD_URL = "/quizify/static/cards/quizify-host-card.js"
+TV_CARD_URL = "/quizify/static/cards/quizify-tv.js"
 
 
-def _resource_url(version: str | None) -> str:
+def _resource_url(version: str | None, card_url: str = CARD_URL) -> str:
     """Return the card URL with the manifest version as a cache-buster.
 
     Same trick the HTML pages use: a dashboard that cached the previous card
     would otherwise keep it until the host cleared their browser.
     """
-    return f"{CARD_URL}?v={version}" if version else CARD_URL
+    if card_url == TV_CARD_URL:
+        # Keep the ownership marker used by the initial Cast implementation.
+        return f"{card_url}?source=quizify&v={version or '0'}"
+    return f"{card_url}?v={version}" if version else card_url
 
 
-def _find_resources(hass: HomeAssistant) -> Any:
+def _managed_url(url: str, card_url: str) -> bool:
+    """Preserve manually registered TV resources, including custom versions."""
+    if card_url == TV_CARD_URL:
+        return url.startswith(card_url + "?source=quizify&")
+    return url.split("?")[0] == card_url
+
+
+def _lovelace_collection(hass: HomeAssistant, name: str) -> Any:
+    """HA 2024.12 stores a mapping, newer cores expose attributes."""
     lovelace: Any = hass.data.get("lovelace")
-    resources: Any = getattr(lovelace, "resources", None)
-    if resources is None and isinstance(lovelace, dict):
-        # Older cores kept Lovelace's pieces in a plain dict.
-        resources = lovelace.get("resources")
-    return resources
+    if isinstance(lovelace, dict):
+        return lovelace.get(name)
+    return getattr(lovelace, name, None)
 
 
-async def async_unregister_card_resource(hass: HomeAssistant) -> None:
+def dashboard_registry(hass: HomeAssistant) -> Any:
+    """Return the dashboard mapping when Lovelace is loaded."""
+    return _lovelace_collection(hass, "dashboards")
+
+
+async def async_unregister_card_resource(
+    hass: HomeAssistant, card_url: str = CARD_URL
+) -> None:
     """Remove the card resource setup registered (#1342). Never raises."""
     try:
-        resources = _find_resources(hass)
-        if resources is None:
+        resources = _lovelace_collection(hass, "resources")
+        if not hasattr(resources, "async_delete_item"):
             return
         for item in list(resources.async_items() or []):
-            if str(item.get("url", "")).split("?")[0] == CARD_URL:
+            url = str(item.get("url", ""))
+            if _managed_url(url, card_url):
                 await resources.async_delete_item(item["id"])
                 _LOGGER.debug("Removed Quizify card resource")
     except Exception:  # noqa: BLE001 — unload must not fail over a convenience
@@ -66,23 +84,23 @@ async def async_unregister_card_resource(hass: HomeAssistant) -> None:
 
 
 async def async_register_card_resource(
-    hass: HomeAssistant, version: str | None = None
+    hass: HomeAssistant, version: str | None = None, card_url: str = CARD_URL
 ) -> bool:
-    """Add the host card to Lovelace's resource list if it isn't there yet.
+    """Add a Quizify card to Lovelace's resource list if it isn't there yet.
 
     Returns ``True`` when the resource is present afterwards (either because we
     added it or because it already was), ``False`` when the host has to add it
     by hand. Never raises.
     """
-    url = _resource_url(version)
+    url = _resource_url(version, card_url)
     try:
-        resources = _find_resources(hass)
+        resources = _lovelace_collection(hass, "resources")
 
         if resources is None:
             _LOGGER.info(
                 "Lovelace resources are not available (YAML mode?) — add %s "
                 "manually under Settings > Dashboards > Resources to use the "
-                "Quizify host card",
+                "Quizify card",
                 url,
             )
             return False
@@ -95,7 +113,11 @@ async def async_register_card_resource(
             existing = str(item.get("url", ""))
             # Compare without the cache-buster so a version bump updates the
             # entry instead of adding a second one.
-            if existing.split("?")[0] == CARD_URL:
+            if existing.split("?")[0] == card_url:
+                if not hasattr(resources, "async_update_item"):
+                    return True  # YAML resources belong to the administrator.
+                if not _managed_url(existing, card_url):
+                    return True
                 if existing != url:
                     await resources.async_update_item(
                         item["id"], {"url": url, "res_type": "module"}
@@ -103,12 +125,15 @@ async def async_register_card_resource(
                     _LOGGER.debug("Updated Quizify card resource to %s", url)
                 return True
 
+        if not hasattr(resources, "async_create_item"):
+            _LOGGER.info("Add %s as a module in Lovelace YAML resources", url)
+            return False
         await resources.async_create_item({"res_type": "module", "url": url})
-        _LOGGER.info("Registered Quizify host card as a Lovelace resource (%s)", url)
+        _LOGGER.info("Registered Quizify card as a Lovelace resource (%s)", url)
         return True
     except Exception:  # noqa: BLE001 — a broken card must not break setup
         _LOGGER.warning(
-            "Could not register the Quizify host card automatically. Add %s as a "
+            "Could not register the Quizify card automatically. Add %s as a "
             "JavaScript Module under Settings > Dashboards > Resources to use it.",
             url,
             exc_info=True,

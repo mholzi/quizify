@@ -107,7 +107,7 @@ Quizify automatically adds itself to your Home Assistant sidebar.
 1. Open Home Assistant
 2. Look for **Quizify** in the left sidebar
 3. Click to open the launcher
-4. Choose **Open in Home Assistant** to keep the sidebar and header, or **Open Quizify** for a new browser tab. The Android Companion app opens both options inside Home Assistant.
+4. Hit **"Quizify öffnen"** / **"Open Quizify"** — navigates to `/quizify/admin`. The HA sidebar/header still wraps it; install Quizify as a PWA (next paragraph) if you want a truly chromeless fullscreen launcher.
 
 > **Tip:** If you don't see Quizify in the sidebar, restart Home Assistant.
 
@@ -193,7 +193,9 @@ Reset the game at any time (header ⟲ button), end the game cleanly (finale + p
 
 **TV Dashboard**
 
-Quizify registers **Quizify TV** at `/quizify-tv/game` and adds the `custom:quizify-tv` card automatically. The TV dashboard is hidden from the sidebar by default. You can still open it directly at that address.
+In Lovelace storage mode, Quizify registers **Quizify TV** at `/quizify-tv/game` and adds the `custom:quizify-tv` card automatically. The TV dashboard is hidden from the sidebar by default. You can still open it directly at that address.
+
+If you manage Lovelace resources in YAML, add `/quizify/static/cards/quizify-tv.js` as a JavaScript module. Quizify leaves manually configured resources in place.
 
 Sign in as a Home Assistant administrator, open **Quizify** from the sidebar, enter the lobby and select **Open on the TV**. Choose a Google Cast display and press **Start** to show the quiz. **Stop** closes the Home Assistant Cast receiver or stops regular media playback when supported. **On** and **Off** send power commands to the selected Cast device. Depending on the hardware these may only wake or close the receiver. The browser address `/quizify/dashboard` also works without Google Cast.
 
@@ -449,11 +451,10 @@ Quizify speaks your guests' language.
 - **🇬🇧 English** — Full support
 - **🇪🇸 Español** — Compatibilidad completa
 - **🇫🇷 Français** — Prise en charge complète
-- **🇳🇱 Nederlands** — Volledige ondersteuning
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-All five languages share the same 767 i18n keys, validated in CI.
+All five languages share the same 766 i18n keys, validated in CI.
 
 ---
 

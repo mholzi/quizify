@@ -1992,22 +1992,6 @@
    flex-shrink:0 so it stays a switch). */
 .setup-house-light {
     min-width: 0;
-    position: relative;
-    flex-shrink: 0;
-}
-/* Make the native checkbox the tap target across the entire row, including
-   the switch and its label, while keeping vertical list scrolling native. */
-.setup-house-light input[type="checkbox"] {
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    margin: 0;
-    cursor: pointer;
-    touch-action: manipulation;
-}
-.setup-house-light .toggle-label,
-.setup-house-light .toggle-switch-compact {
-    pointer-events: none;
 }
 .setup-house-light .toggle-switch-compact {
     flex-shrink: 0;

@@ -17,7 +17,15 @@ def cast():
 
     frontend = Mock()
     frontend.async_panel_exists.return_value = False
-    ws = Mock(websocket_command=lambda schema: identity)
+    def require_admin(handler):
+        def checked(hass, connection, msg):
+            if not connection.user or not connection.user.is_admin:
+                raise PermissionError
+            return handler(hass, connection, msg)
+
+        return checked
+
+    ws = Mock(websocket_command=lambda schema: identity, require_admin=require_admin)
     stores = {}
 
     def store(hass, version, key):
@@ -37,13 +45,15 @@ def cast():
         if signal in listeners:
             listeners[signal](value)
 
+    from custom_components.quizify import const
+
     modules = {
+        "custom_components.quizify.const": const,
         "homeassistant.helpers.storage": NS(Store=store),
         "homeassistant.helpers.dispatcher": NS(
             async_dispatcher_connect=connect, async_dispatcher_send=dispatch
         ),
         "homeassistant.components": NS(frontend=frontend, websocket_api=ws),
-        "homeassistant.components.lovelace.const": NS(LOVELACE_DATA="lovelace"),
         "homeassistant.components.lovelace.dashboard": NS(LovelaceYAML=Mock()),
         "homeassistant.components.media_player": NS(
             MediaPlayerEntityFeature=NS(TURN_ON=128, TURN_OFF=256, STOP=4096)
@@ -53,7 +63,8 @@ def cast():
     }
     with patch.dict(sys.modules, modules):
         api = runpy.run_path(
-            str(Path(__file__).parents[1] / "custom_components/quizify/cast.py")
+            str(Path(__file__).parents[1] / "custom_components/quizify/cast.py"),
+            run_name="custom_components.quizify.cast",
         )
     items = []
     ll = NS(dashboards={}, resources=NS(loaded=True, async_items=lambda: items))
@@ -76,6 +87,11 @@ def cast():
     states["media_player.speaker"].attributes["device_class"] = "speaker"
     hass = NS(
         data={"lovelace": ll},
+        config_entries=NS(
+            async_entries=lambda domain: (
+                [NS(data={"user_id": "receiver"})] if domain == "cast" else []
+            )
+        ),
         registry=NS(async_get=registry.get),
         services=NS(async_call=AsyncMock()),
         states=NS(async_all=lambda domain: states.values(), get=states.get),
@@ -93,9 +109,15 @@ def test_hidden_tv_panel_keeps_cast_path(cast, legacy):
     def older(hass, component, *, sidebar_title=None, **kwargs):
         pass
 
+    if legacy:
+        cast.hass.data["lovelace"] = vars(cast.ll)
+        del cast.api["frontend"].async_panel_exists
     register = create_autospec(older if legacy else modern)
     cast.api["frontend"].async_register_built_in_panel = register
-    asyncio.run(cast.tv.register("1"))
+    asyncio.run(cast.tv.register())
+    assert cast.ll.dashboards["quizify-tv"] is cast.tv.dashboard
+    asyncio.run(cast.tv.unregister())
+    assert not cast.ll.dashboards
     panel = register.call_args.kwargs
     assert panel["frontend_url_path"] == "quizify-tv"
     assert cast.api["LovelaceYAML"].call_args.args[2]["show_in_sidebar"] is False
@@ -110,14 +132,14 @@ def test_registration_and_reload(cast):
     async def check():
         for _ in range(2):
             tv = cast.api["QuizifyTV"](cast.hass)
-            await tv.register("1")
+            await tv.register()
             assert cast.ll.dashboards["quizify-tv"] is tv.dashboard
-            assert len(cast.items) == 1
+            assert not cast.items  # Only cards.py handles resources.
             await tv.unregister()
             assert not cast.items and not cast.ll.dashboards
         assert cast.ws.async_register_command.call_count == 3
         cast.ll.dashboards["quizify-tv"] = "mine"
-        await cast.tv.register("1")
+        await cast.tv.register()
         await cast.tv.unregister()
         assert cast.ll.dashboards["quizify-tv"] == "mine"
 
@@ -127,14 +149,14 @@ def test_registration_and_reload(cast):
 def test_retry_and_real_confirmation(cast):
     async def check():
         tv = cast.tv
-        await tv.register("1")
+        await tv.register()
         assert tv.players() == [{"name": "tv", "id": "media_player.tv", "zoom": 100}]
         assert await tv.launch("media_player.other", "user") == "unavailable"
         call = cast.hass.services.async_call
         task = asyncio.create_task(tv.launch("media_player.tv", "user"))
         await asyncio.sleep(0)
         assert await tv.launch("media_player.tv", "user") == "busy"
-        conn = Mock()
+        conn = Mock(user=NS(system_generated=False, is_admin=True))
         cast.api["tv_mount"](cast.hass, conn, {"id": 1})
         token = conn.send_result.call_args.args[1]["token"]
         cast.api["tv_ready"](cast.hass, conn, {"id": 2, "token": "old"})
@@ -158,7 +180,7 @@ def test_retry_and_real_confirmation(cast):
 def test_switched_app_and_unload(cast):
     async def check():
         tv = cast.tv
-        await tv.register("1")
+        await tv.register()
         cast.hass.states.get("media_player.tv").attributes["app_id"] = "another"
         assert await tv.launch("media_player.tv", "user") == "timeout"
         assert cast.hass.services.async_call.await_count == 1
@@ -220,14 +242,17 @@ def test_interrupt_suppresses_retry(cast, action):
 def test_zoom_is_live_per_tv_and_restored_after_reload(cast):
     async def check():
         tv = cast.tv
-        await tv.register("1")
+        await tv.register()
         player = "media_player.tv"
         other = "media_player.duplicate"
         cast.hass.registry.async_get(other).device_id = "second-tv"
         assert await tv.set_zoom(player, 90) == "sent"
         task = asyncio.create_task(tv.launch(player, "host"))
         await asyncio.sleep(0)
-        conn = Mock(subscriptions={})
+        conn = Mock(
+            subscriptions={},
+            user=NS(id="receiver", system_generated=True, is_active=True, is_admin=False),
+        )
         cast.api["tv_mount"](cast.hass, conn, {"id": 1})
         mount = conn.send_result.call_args.args[1]
         assert mount["zoom"] == 90
@@ -245,7 +270,7 @@ def test_zoom_is_live_per_tv_and_restored_after_reload(cast):
             tv.zoom_store.async_save.await_args.args[0]
         )
         restored = cast.api["QuizifyTV"](cast.hass)
-        await restored.register("1")
+        await restored.register()
         assert {p["id"]: p["zoom"] for p in restored.players()} == {
             player: 85,
             other: 110,
@@ -273,7 +298,7 @@ def test_zoom_rejects_invalid_values_and_failed_writes(cast):
 def test_last_tv_per_host_survives_reload_and_offline_fallback(cast):
     async def check():
         tv = cast.tv
-        await tv.register("1")
+        await tv.register()
         first, second = "media_player.tv", "media_player.duplicate"
         cast.hass.registry.async_get(second).device_id = "second-tv"
         assert await tv.select_player("media_player.other", "a") == "unavailable"
@@ -284,7 +309,7 @@ def test_last_tv_per_host_survives_reload_and_offline_fallback(cast):
             tv.selection_store.async_save.await_args.args[0]
         )
         restored = cast.api["QuizifyTV"](cast.hass)
-        await restored.register("1")
+        await restored.register()
 
         def selected(user):
             return [p["id"] for p in restored.players(user) if p.get("selected")]
@@ -309,7 +334,7 @@ def test_ha_admin_required_for_cast(cast, monkeypatch):
 
     async def check():
         hass = cast.hass
-        await cast.tv.register("1")
+        await cast.tv.register()
         hass.services.has_service = Mock(return_value=True)
         user = NS(is_active=True, is_admin=False, id="host")
         hass.auth = NS(async_validate_access_token=lambda token: NS(user=user))
@@ -359,3 +384,110 @@ def test_cast_frame_policy_is_opt_in(monkeypatch):
             assert policy.startswith("frame-ancestors 'self'")
 
     asyncio.run(check())
+
+@pytest.mark.parametrize("command", ["tv_mount", "tv_ready", "tv_zoom"])
+@pytest.mark.parametrize(
+    ("uid", "system", "active"),
+    [("receiver", False, True), ("other", True, True), ("receiver", True, False)],
+)
+def test_receiver_commands_deny_untrusted_users(cast, command, uid, system, active):
+    cast.hass.data["quizify_cast"] = cast.tv
+    cast.tv.token = "pending"
+    conn = Mock(
+        subscriptions={},
+        user=NS(id=uid, system_generated=system, is_active=active, is_admin=False),
+    )
+    with pytest.raises(PermissionError):
+        cast.api[command](
+            cast.hass, conn, {"id": 1, "token": "pending", "display": "tv"}
+        )
+    conn.send_result.assert_not_called()
+    conn.send_event.assert_not_called()
+    assert not conn.subscriptions and not cast.tv.ready.is_set()
+
+
+def test_uninstall_removes_both_preferences(cast):
+    from custom_components.quizify import async_remove_entry
+
+    removed = []
+
+    def store(hass, version, key):
+        return NS(async_remove=AsyncMock(side_effect=lambda: removed.append(key)))
+
+    async def check():
+        await cast.tv.register()
+        await cast.tv.unregister()
+        assert not removed
+        await async_remove_entry(cast.hass, Mock())
+        assert sorted(removed) == ["quizify.last_display", "quizify.tv_zoom"]
+
+    with patch.dict(sys.modules, {"homeassistant.helpers.storage": NS(Store=store)}):
+        asyncio.run(check())
+
+
+def test_tv_resource_storage_and_yaml(cast):
+    from custom_components.quizify import cards
+
+    async def check():
+        url = cards.TV_CARD_URL
+        register = cards.async_register_card_resource
+        unregister = cards.async_unregister_card_resource
+        # A YAML collection exposes only async_items. Never edit its list.
+        assert not await register(cast.hass, "1", url)
+        assert not cast.items
+        manual = {"url": url + "?custom=1", "type": "module"}
+        cast.items.append(manual)
+        assert await register(cast.hass, "1", url)
+        await unregister(cast.hass, url)
+        assert cast.items == [manual]
+
+        res = cast.ll.resources
+        res.async_create_item = AsyncMock()
+        res.async_update_item = AsyncMock()
+        res.async_delete_item = AsyncMock()
+        assert await register(cast.hass, "1", url)
+        await unregister(cast.hass, url)
+        res.async_update_item.assert_not_awaited()
+        res.async_delete_item.assert_not_awaited()
+        cast.items[:] = [{"url": cards.CARD_URL, "id": "host"}]
+        assert await register(cast.hass, "1", url)
+        created = res.async_create_item.call_args.args[0]
+        assert created["url"].startswith(url + "?source=quizify&")
+        cast.items.append({"id": "tv", "url": created["url"]})
+        assert await register(cast.hass, "1", url)
+        assert await register(cast.hass, "2", url)
+        res.async_create_item.assert_awaited_once()
+        res.async_update_item.assert_awaited_once()
+        await unregister(cast.hass, url)
+        res.async_delete_item.assert_awaited_once_with("tv")
+
+    asyncio.run(check())
+
+
+def test_real_ha_gate_only_trusts_admin_or_cast():
+    """Exercise the actual HA decorator when core is installed."""
+    pytest.importorskip("homeassistant.components.websocket_api")
+    from homeassistant.exceptions import Unauthorized
+
+    from custom_components.quizify import cast as native
+
+    hass = NS(
+        data={},
+        config_entries=NS(
+            async_entries=lambda domain: [NS(data={"user_id": "receiver"})]
+        ),
+    )
+    user = NS(id="guest", is_admin=False, system_generated=False, is_active=True)
+    conn = Mock(user=user)
+    for command in (native.tv_mount, native.tv_ready, native.tv_zoom):
+        with pytest.raises(Unauthorized):
+            command(hass, conn, {"id": 1})
+    conn.send_result.assert_not_called()
+    user.is_admin = True
+    native.tv_mount(hass, conn, {"id": 2})
+    conn.send_result.assert_called_once_with(2, {"token": None})
+    user.is_admin = False
+    user.system_generated = True
+    user.id = "receiver"
+    native.tv_mount(hass, conn, {"id": 3})
+    conn.send_result.assert_called_with(3, {"token": None})

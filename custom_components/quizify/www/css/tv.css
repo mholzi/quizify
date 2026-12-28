@@ -3304,6 +3304,16 @@ footer {
 .timer-custom-input { width: 6em; text-align: center; }
 .timer-custom-input.invalid, .timer-custom-input[aria-invalid="true"] { border-color: var(--color-error); }
 .timer-custom-unit { opacity: 0.7; font-size: var(--fs-2); }
+
+#admin-tv-btn {
+    padding: 0;
+    color: var(--sky-ink);
+}
+
+#admin-tv-btn svg {
+    width: 23px;
+    height: 23px;
+}
 @media (min-width: 768px) {
 
     .question-text {
@@ -5028,72 +5038,6 @@ body.dashboard-body {
 
 .finale-leaderboard-card .dashboard-leaderboard {
     padding: 8px;
-}
-
-@media (min-width: 769px) {
-    :is(#question-view, #lightning-view) .dashboard-left {
-        flex: 8;
-        min-height: 0;
-    }
-    #question-view .dashboard-left.has-image {
-        flex: 10;
-        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-        grid-template-rows: minmax(0, 1fr);
-        gap: 1.5vw;
-    }
-    #question-view .dashboard-question-image {
-        max-height: 100%;
-    }
-    :is(#question-view, #lightning-view) .dashboard-question-body {
-        flex: none;
-        overflow-wrap: anywhere;
-        font-size: var(--question-unit, 3vh);
-    }
-    :is(#question-view, #lightning-view) .dashboard-category {
-        font-size: var(--tv-fs-3);
-        max-width: 100%;
-        margin-bottom: 0.5em;
-        padding-bottom: 0.25em;
-    }
-    :is(#question-view, #lightning-view) .dashboard-question {
-        font-size: calc(var(--question-unit, 3vh) * 1.52);
-        max-width: none;
-        margin-bottom: 0.55em;
-    }
-    :is(#question-view, #lightning-view) .dashboard-answers {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 0.42em;
-    }
-    :is(#question-view, #lightning-view) .dashboard-answer {
-        font-size: inherit;
-        line-height: 1.2;
-        min-height: 2.45em;
-        padding: 0.42em 0.65em;
-        flex-wrap: nowrap;
-        gap: 0.48em;
-    }
-    .dashboard-body .dashboard-answer .answer-text {
-        flex-basis: 0;
-        min-width: 0;
-        overflow-wrap: anywhere;
-    }
-    .dashboard-body .dashboard-answer .answer-label,
-    .dashboard-body .dashboard-answer.correct::after {
-        font-size: inherit;
-    }
-    .dashboard-body .dashboard-answer.revealed .dashboard-answer-distribution {
-        flex: 0 0 5.6em;
-        min-width: 0;
-        gap: 0.3em;
-    }
-    .dashboard-body .dashboard-answer-bar {
-        min-width: 0;
-        height: 0.4em;
-    }
-    .dashboard-body .dashboard-answer-percent {
-        font-size: calc(var(--question-unit, 3vh) * 0.8);
-        min-width: 0;
-    }
 }
 
 @media (max-width: 768px) {

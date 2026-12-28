@@ -2670,6 +2670,7 @@
         var box = _houseEls.lightList;
         if (!box) return;
         var selected = savedValue || [];
+        var on_ = _houseEls.enable ? !!_houseEls.enable.checked : false;
         box.textContent = '';
         if (lights === null) {
             var failed = document.createElement('div');
@@ -2711,6 +2712,7 @@
             cb.id = cbId;
             cb.value = ent.entity_id;
             cb.checked = selected.indexOf(ent.entity_id) !== -1;
+            cb.disabled = !on_;
             var sw = document.createElement('span');
             sw.className = 'toggle-switch-compact';
             sw.setAttribute('aria-hidden', 'true');
@@ -4639,7 +4641,6 @@
         if (el) el.addEventListener(event, fn);
     }
 
-    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
     on('admin-tv-btn', 'click', function () {
         openCastModal(window.location.origin + '/quizify/dashboard', this);
     });

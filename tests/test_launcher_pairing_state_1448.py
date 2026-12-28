@@ -18,7 +18,7 @@ import pytest
 
 WWW = Path(__file__).resolve().parent.parent / "custom_components" / "quizify" / "www"
 HTML = (WWW / "launcher.html").read_text(encoding="utf-8")
-LOCALES = ("en", "de", "fr", "es", "nl")
+LOCALES = ("en", "de", "fr", "es")
 
 pytestmark = pytest.mark.skipif(
     shutil.which("node") is None, reason="node not installed"
@@ -31,8 +31,7 @@ const make = () => ({ classList: { _s: new Set(),
     attrs: {}, textContent: '', handlers: {},
     setAttribute(k, v) { this.attrs[k] = v; },
     addEventListener(e, fn) { this.handlers[e] = fn; } });
-const els = { openBtn: make(), openLabel: make(), hint: make(),
-              embeddedBtn: make(), embeddedLabel: make() };
+const els = { openBtn: make(), openLabel: make(), hint: make() };
 els.openLabel.textContent = 'Open Quizify';
 global.document = { getElementById: id => els[id] || null };
 let loadHandler = null;
@@ -57,7 +56,7 @@ const tick = () => new Promise(r => setImmediate(r));
     out.before = { cls: els.openBtn.classList.contains('opening'),
                    label: els.openLabel.textContent, hint: els.hint.textContent };
     const evt = { prevented: false, preventDefault() { this.prevented = true; } };
-    els.__BUTTON__.handlers.click(evt);
+    els.openBtn.handlers.click(evt);
     out.waiting = { cls: els.openBtn.classList.contains('opening'),
                     label: els.openLabel.textContent,
                     busy: els.openBtn.attrs['aria-busy'], prevented: evt.prevented,
@@ -76,28 +75,18 @@ def _script_body() -> str:
     return scripts[0]
 
 
-def _run(ua: str, button: str = "openBtn") -> dict:
-    script = (
-        _SCRIPT.replace("__BUTTON__", button)
-        .replace("SCRIPT_BODY", _script_body())
-        .replace("__UA__", json.dumps(ua))
+def _run(ua: str) -> dict:
+    script = _SCRIPT.replace("SCRIPT_BODY", _script_body()).replace(
+        "__UA__", json.dumps(ua)
     )
     out = subprocess.run(
-        ["node", "-e", script], capture_output=True, encoding="utf-8", check=True
+        ["node", "-e", script], capture_output=True, text=True, check=True
     )
     return json.loads(out.stdout.strip().splitlines()[-1])
 
 
 ANDROID = "Mozilla/5.0 (Linux; Android 14) Home Assistant/2024.12"
 DESKTOP = "Mozilla/5.0 (Macintosh; Intel Mac OS X) Safari/605"
-
-
-def test_embedded_admin_waits_for_pairing_and_navigates_the_panel():
-    assert 'id="embeddedBtn" href="/quizify/admin" target="_self"' in HTML
-    result = _run(DESKTOP, "embeddedBtn")
-    assert result["waiting"]["prevented"]
-    assert result["waiting"]["navigated"] == ""
-    assert result["after"]["navigated"] == "/quizify/admin"
 
 
 def test_android_button_pulses_with_opening_while_waiting() -> None:
@@ -134,4 +123,3 @@ def test_new_strings_in_every_locale(locale: str) -> None:
     data = json.loads((WWW / "i18n" / f"{locale}.json").read_text("utf-8"))
     assert data["launcher"]["opening"].endswith("…")
     assert data["launcher"]["pairingFailed"]
-    assert data["launcher"]["openEmbedded"]

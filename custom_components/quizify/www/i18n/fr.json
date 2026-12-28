@@ -518,7 +518,6 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Ouvrir Quizify",
-    "openEmbedded": "Ouvrir dans Home Assistant",
     "clickToLaunch": "Lance le quiz en plein écran — sans distraction.",
     "opening": "Ouverture…",
     "pairingFailed": "Impossible de confirmer que tu es l’animateur. L’ouverture peut te demander de te connecter."

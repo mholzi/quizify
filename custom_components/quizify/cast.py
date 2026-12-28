@@ -6,9 +6,9 @@ import asyncio
 import inspect
 import logging
 import secrets
+from functools import wraps
 
 from homeassistant.components import frontend, websocket_api
-from homeassistant.components.lovelace.const import LOVELACE_DATA
 from homeassistant.components.lovelace.dashboard import LovelaceYAML
 from homeassistant.components.media_player import MediaPlayerEntityFeature
 from homeassistant.core import Context, callback
@@ -19,9 +19,11 @@ from homeassistant.helpers.dispatcher import (
 )
 from homeassistant.helpers.storage import Store
 
+from .cards import dashboard_registry
+from .const import LAST_DISPLAY_STORE, TV_ZOOM_STORE
+
 _LOGGER = logging.getLogger(__name__)
 PATH = "quizify-tv"
-MODULE = "/quizify/static/cards/quizify-tv.js"
 KEY = "quizify_cast"
 RETRY_SECONDS = 8
 TIMEOUT_SECONDS = 30
@@ -29,8 +31,30 @@ HA_RECEIVER = "A078F6B0"
 ZOOM_SIGNAL = "quizify_tv_zoom_"
 
 
+def _require_cast_or_admin(handler):
+    """Use HA's admin gate except for its own configured Cast receiver.
+
+    Core creates this system user in GROUP_ID_USER and downgrades legacy
+    admin receivers. Neither a matching name nor a system flag alone suffices.
+    """
+    admin_handler = websocket_api.require_admin(handler)
+
+    @wraps(handler)
+    def checked(hass, connection, msg):
+        user = connection.user
+        if user and user.system_generated and user.is_active and any(
+            entry.data.get("user_id") == user.id
+            for entry in hass.config_entries.async_entries("cast")
+        ):
+            return handler(hass, connection, msg)
+        return admin_handler(hass, connection, msg)
+
+    return checked
+
+
 @websocket_api.websocket_command({"type": "quizify/tv_mount"})
 @callback
+@_require_cast_or_admin
 def tv_mount(hass, connection, msg):
     """Only newly mounted cards can acknowledge the pending attempt."""
     tv = hass.data.get(KEY)
@@ -44,6 +68,7 @@ def tv_mount(hass, connection, msg):
 
 @websocket_api.websocket_command({"type": "quizify/tv_zoom", "display": str})
 @callback
+@_require_cast_or_admin
 def tv_zoom(hass, connection, msg):
     """Keep a mounted receiver on its original display across later launches."""
     tv = hass.data.get(KEY)
@@ -65,6 +90,7 @@ def tv_zoom(hass, connection, msg):
 
 @websocket_api.websocket_command({"type": "quizify/tv_ready", "token": str})
 @callback
+@_require_cast_or_admin
 def tv_ready(hass, connection, msg):
     tv = hass.data.get(KEY)
     if tv and tv.token == msg["token"]:
@@ -77,21 +103,29 @@ class QuizifyTV:
 
     def __init__(self, hass):
         self.hass = hass
-        self.dashboard = self.resource = self.token = None
+        self.dashboard = self.token = None
         self.ready = asyncio.Event()
         self.closed = False
         self.launching = None
         self.zoom = {}
-        self.zoom_store = Store(hass, 1, "quizify.tv_zoom")
+        self.zoom_store = Store(hass, 1, TV_ZOOM_STORE)
         self.zoom_lock = asyncio.Lock()
         self.last_display = {}
-        self.selection_store = Store(hass, 1, "quizify.last_display")
+        self.selection_store = Store(hass, 1, LAST_DISPLAY_STORE)
         self.selection_lock = asyncio.Lock()
 
-    async def register(self, version):
+    async def register(self):
         hass = self.hass
-        lovelace = hass.data[LOVELACE_DATA]
-        if PATH in lovelace.dashboards or frontend.async_panel_exists(hass, PATH):
+        dashboards = dashboard_registry(hass)
+        if dashboards is None:
+            return
+        exists = getattr(frontend, "async_panel_exists", None)
+        panel_taken = (
+            exists(hass, PATH)
+            if exists
+            else PATH in hass.data.get("frontend_panels", {})
+        )
+        if PATH in dashboards or panel_taken:
             _LOGGER.warning(
                 "Dashboard path %s already in use, skipping Quizify TV", PATH
             )
@@ -111,30 +145,6 @@ class QuizifyTV:
                 self.last_display = selections
         except Exception:
             _LOGGER.warning("Unable to load previous TV selections", exc_info=True)
-        resources = lovelace.resources
-        if not resources.loaded:
-            await resources.async_load()
-            resources.loaded = True
-        url = f"{MODULE}?source=quizify&v={version}&zoom=1"
-        existing = next(
-            (r for r in resources.async_items() if r["url"].split("?")[0] == MODULE),
-            None,
-        )
-        if existing is None:
-            if hasattr(resources, "async_create_item"):
-                self.resource = await resources.async_create_item(
-                    {"res_type": "module", "url": url}
-                )
-            else:
-                self.resource = {"type": "module", "url": url}
-                resources.async_items().append(self.resource)
-        elif existing["url"].startswith(MODULE + "?source=quizify&"):
-            self.resource = existing
-            if existing["url"] != url and hasattr(resources, "async_update_item"):
-                self.resource = await resources.async_update_item(
-                    existing["id"], {"url": url}
-                )
-
         if KEY not in hass.data:
             websocket_api.async_register_command(hass, tv_mount)
             websocket_api.async_register_command(hass, tv_ready)
@@ -148,7 +158,6 @@ class QuizifyTV:
             "filename": "custom_components/quizify/tv.yaml",
         }
         self.dashboard = LovelaceYAML(hass, PATH, config)
-        lovelace.dashboards[PATH] = self.dashboard
         # Older frontends hide panels by omitting the sidebar title.
         register_panel = frontend.async_register_built_in_panel
         sidebar = {}
@@ -166,29 +175,25 @@ class QuizifyTV:
             require_admin=False,
             config={"mode": "yaml"},
         )
+        dashboards[PATH] = self.dashboard
         hass.data[KEY] = self
 
     async def unregister(self):
         self.closed = True
         self.ready.set()
+        # Drain pending saves before removal can delete the stores.
+        async with self.zoom_lock, self.selection_lock:
+            pass
         if self.hass.data.get(KEY) is self:
             self.hass.data[KEY] = None  # WebSocket commands persist across reloads.
-        lovelace = self.hass.data.get(LOVELACE_DATA)
-        if not lovelace:
-            return
+        dashboards = dashboard_registry(self.hass)
         if (
             self.dashboard is not None
-            and lovelace.dashboards.get(PATH) is self.dashboard
+            and dashboards is not None
+            and dashboards.get(PATH) is self.dashboard
         ):
-            del lovelace.dashboards[PATH]
+            del dashboards[PATH]
             frontend.async_remove_panel(self.hass, PATH)
-        resources = lovelace.resources
-        if self.resource and self.resource in resources.async_items():
-            if hasattr(resources, "async_delete_item"):
-                await resources.async_delete_item(self.resource["id"])
-            else:
-                resources.async_items().remove(self.resource)
-        self.resource = None
 
     def players(self, user_id=None):
         registry = entity_registry.async_get(self.hass)

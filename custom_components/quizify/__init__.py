@@ -13,7 +13,7 @@ import logging
 from functools import partial
 from typing import TYPE_CHECKING
 
-from .const import DOMAIN
+from .const import DOMAIN, LAST_DISPLAY_STORE, TV_ZOOM_STORE
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -283,6 +283,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # the helper swallows every failure and logs the manual step instead, so a
     # YAML-mode dashboard or a changed core API can't take setup down with it.
     from .cards import (  # noqa: PLC0415
+        TV_CARD_URL,
         async_register_card_resource,
         async_unregister_card_resource,
     )
@@ -297,7 +298,13 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
         tv = QuizifyTV(hass)
         entry.async_on_unload(tv.unregister)
-        await tv.register(ctx.version)
+        await tv.register()
+        if tv.dashboard is not None and await async_register_card_resource(
+            hass, ctx.version, TV_CARD_URL
+        ):
+            entry.async_on_unload(
+                partial(async_unregister_card_resource, hass, TV_CARD_URL)
+            )
     except Exception:
         _LOGGER.warning("Quizify TV registration failed", exc_info=True)
 
@@ -399,6 +406,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     _LOGGER.info("Quizify integration setup complete")
     return True
+
+
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Forget display preferences on uninstall, never on a reload."""
+    from homeassistant.helpers.storage import Store  # noqa: PLC0415
+
+    for key in (TV_ZOOM_STORE, LAST_DISPLAY_STORE):
+        await Store(hass, 1, key).async_remove()
 
 
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:

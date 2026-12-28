@@ -511,3 +511,13 @@ footer {
 /* #1446: typed number outside 5-300 */
 .timer-custom-input.invalid, .timer-custom-input[aria-invalid="true"] { border-color: var(--color-error); }
 .timer-custom-unit { opacity: 0.7; font-size: var(--fs-2); }
+
+#admin-tv-btn {
+    padding: 0;
+    color: var(--sky-ink);
+}
+
+#admin-tv-btn svg {
+    width: 23px;
+    height: 23px;
+}

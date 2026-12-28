@@ -518,7 +518,6 @@
   "launcher": {
     "title": "Quizify",
     "openQuizify": "Quizify openen",
-    "openEmbedded": "Openen in Home Assistant",
     "clickToLaunch": "Start de quiz op volledig scherm — zonder afleiding.",
     "opening": "Openen…",
     "pairingFailed": "We konden niet bevestigen dat jij de host bent. Bij het openen kan om aanmelden worden gevraagd."

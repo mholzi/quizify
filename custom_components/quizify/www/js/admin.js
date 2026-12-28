@@ -1093,8 +1093,6 @@
 
     // ---- Event listeners ----
 
-    // The HA panel already sits below the phone's system and HA headers.
-    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
     on('admin-tv-btn', 'click', function () {
         openCastModal(window.location.origin + '/quizify/dashboard', this);
     });
