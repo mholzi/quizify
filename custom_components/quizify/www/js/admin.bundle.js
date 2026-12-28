@@ -4446,6 +4446,8 @@
         if (el) el.addEventListener(event, fn);
     }
 
+    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
+
     on(els.startGameBtn, 'click', function () {
         showView('lobby');
         initJoinUrl();
