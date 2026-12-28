@@ -55,7 +55,13 @@ class EstimateSet:
 ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(
         theme="nature",
-        packs=("tiere-natur", "animals-nature", "naturaleza-es", "animaux-nature-fr"),
+        packs=(
+            "tiere-natur",
+            "animals-nature",
+            "naturaleza-es",
+            "animaux-nature-fr",
+            "dieren-natuur-nl",
+        ),
     ),
     EstimateSet(
         theme="geography",
@@ -178,13 +184,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="k-pop-en", packs=("k-pop-en",)),
     EstimateSet(theme="k-pop-es", packs=("k-pop-es",)),
     EstimateSet(theme="k-pop-fr", packs=("k-pop-fr",)),
-    # Dutch nature pack: a set of its own because one estimate differs on purpose.
-    # nat_nl_164 (longest reliably measured blue whale) answers 30 m, the other
-    # languages 33 m. The four remaining estimates match the English pack.
-    EstimateSet(theme="nature-nl", packs=("dieren-natuur-nl",)),
-    # Dutch pop culture pack: a set of its own for the same reason. pop_nl_169
-    # (Macaulay Culkin's age while filming Home Alone) answers 9, the other
-    # languages 10. The four remaining estimates match the English pack.
+    # Dutch pop culture pack: a set of its own because one estimate differs on
+    # purpose. pop_nl_169 (Macaulay Culkin's age while filming Home Alone)
+    # answers 9, the other languages 10. The four remaining estimates match the
+    # English pack.
     EstimateSet(theme="pop-culture-nl", packs=("popcultuur-nl",)),
     # Dutch music and sport packs: written on their own, with Dutch estimates
     # (Wilhelmus couplets, Elfstedentocht, Alpe d'Huez), so each is its own set.

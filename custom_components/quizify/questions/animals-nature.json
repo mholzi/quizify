@@ -1,7 +1,7 @@
 {
   "name": "Animals & Nature",
   "language": "en",
-  "version": "1.5",
+  "version": "1.6",
   "theme": "nature",
   "questions": [
     {
@@ -42,14 +42,14 @@
     },
     {
       "id": "nat_en_005",
-      "question": "Which insect can pull 850 times its own body weight?",
+      "question": "Which insect can pull more than 1,100 times its own body weight?",
       "answers": [
         {"text": "Ant", "correct": false},
         {"text": "Dung beetle", "correct": true},
         {"text": "Stag beetle", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "The horned dung beetle (Onthophagus taurus) is the world's strongest animal relative to its weight. That's equivalent to a human pulling six fully loaded double-decker buses.",
+      "fun_fact": "The horned dung beetle (Onthophagus taurus) pulled 1,141 times its own weight in a study, making it the world's strongest animal relative to its size. That's equivalent to a human pulling six fully loaded double-decker buses.",
       "category": "Animals & Nature"
     },
     {
@@ -690,14 +690,14 @@
     },
     {
       "id": "nat_en_066",
-      "question": "What stops a woodpecker from giving itself brain damage while hammering?",
+      "question": "Why doesn't a woodpecker get brain damage from all that hammering?",
       "answers": [
-        {"text": "A spongy bone structure and a hyoid bone that wraps around the skull", "correct": true},
-        {"text": "An extra-thick layer of fluid around the brain", "correct": false},
-        {"text": "They pause between strikes long enough for shock to dissipate", "correct": false}
+        {"text": "Its brain is so small and light that it can take the blows", "correct": true},
+        {"text": "Its skull works as a shock absorber", "correct": false},
+        {"text": "It pauses between strikes until the shock has faded", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "A woodpecker's skull contains spongy plate-like bone and a long elastic hyoid that loops over the cranium like a seat belt, distributing impact. Strikes can hit 1,200 g of deceleration — enough to concuss most animals.",
+      "fun_fact": "Spongy bone in the skull was long thought to cushion the blows. Research published in 2022 showed that the head works as a stiff hammer instead. A woodpecker's brain is about 700 times smaller than ours, so it can survive much harder impacts.",
       "category": "Animals & Nature"
     },
     {
@@ -1158,14 +1158,14 @@
     },
     {
       "id": "nat_en_105",
-      "question": "Roughly how many lightning strikes hit the Earth every second?",
+      "question": "Roughly how many lightning flashes occur around the world every second?",
       "answers": [
         {"text": "About 1", "correct": false},
-        {"text": "About 100", "correct": true},
+        {"text": "About 45", "correct": true},
         {"text": "About 10,000", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Satellites count around 8 million lightning strikes a day — roughly 100 per second worldwide. The single most lightning-prone spot is Lake Maracaibo in Venezuela, where storms light up the sky almost every night.",
+      "fun_fact": "Satellite measurements put it at about 45 flashes per second, nearly 4 million a day. The older figure of 100 dates back to 1925. The single most lightning-prone spot is Lake Maracaibo in Venezuela.",
       "category": "Animals & Nature"
     },
     {
@@ -1782,12 +1782,12 @@
       "id": "nat_en_164",
       "question": "How long was the longest blue whale ever reliably measured?",
       "type": "estimate",
-      "answer": 33,
+      "answer": 30,
       "min": 5,
       "max": 60,
       "unit": "metres",
       "difficulty": "medium",
-      "fun_fact": "Its tongue alone weighs as much as a grown elephant. The larger lengths quoted from the whaling era were almost always eyeballed on deck rather than measured.",
+      "fun_fact": "The longest reliably measured blue whale was 29.9 metres. Longer lengths of up to 33 metres were reported in the whaling era, but those are less certain. Its tongue alone weighs as much as a grown elephant.",
       "category": "Animals & Nature"
     },
     {

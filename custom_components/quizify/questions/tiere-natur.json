@@ -1,7 +1,7 @@
 {
   "name": "Tiere & Natur",
   "language": "de",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "nature",
   "questions": [
     {
@@ -42,14 +42,14 @@
     },
     {
       "id": "nat_005",
-      "question": "Welches Insekt kann das 850-fache seines eigenen Körpergewichts ziehen?",
+      "question": "Welches Insekt kann mehr als das 1.100-fache seines eigenen Körpergewichts ziehen?",
       "answers": [
         {"text": "Ameise", "correct": false},
         {"text": "Mistkäfer", "correct": true},
         {"text": "Hirschkäfer", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Der Mistkäfer (Onthophagus taurus) ist das stärkste Tier der Welt relativ zu seinem Gewicht. Das entspricht einem Menschen, der sechs vollbeladene Doppeldeckerbusse ziehen würde.",
+      "fun_fact": "Der Mistkäfer Onthophagus taurus zog in einer Studie das 1.141-fache seines Gewichts und ist damit relativ gesehen das stärkste Tier der Welt. Das entspricht einem Menschen, der sechs vollbeladene Doppeldeckerbusse ziehen würde.",
       "category": "Tiere & Natur"
     },
     {
@@ -774,14 +774,14 @@
     },
     {
       "id": "nat_075",
-      "question": "Wie verhindern Spechte, dass sie sich beim Hämmern Gehirnerschütterungen zuziehen?",
+      "question": "Warum bekommen Spechte beim Hämmern keine Gehirnerschütterung?",
       "answers": [
-        {"text": "Ein Knochenbügel um das Gehirn", "correct": true},
-        {"text": "Eine flüssigkeitsgefüllte Schädelkammer", "correct": false},
-        {"text": "Verlangsamte Reaktion im Aufprallmoment", "correct": false}
+        {"text": "Ihr Gehirn ist so klein und leicht, dass es die Schläge verträgt", "correct": true},
+        {"text": "Ihr Schädel wirkt wie ein Stoßdämpfer", "correct": false},
+        {"text": "Sie pausieren zwischen den Schlägen, bis die Erschütterung abgeklungen ist", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Spechte haben ein knöchernes Zungenbein, das vom Schnabel über den Schädel zurück ins Gehirn führt und das Gehirn wie ein Sicherheitsgurt umfasst. Zusätzlich schließt sich ein drittes Augenlid, damit ihnen die Augen nicht aus dem Kopf springen.",
+      "fun_fact": "Lange dachte man, schwammartiger Knochen im Schädel dämpfe den Aufprall. Eine 2022 veröffentlichte Studie zeigte, dass der Kopf im Gegenteil wie ein steifer Hammer arbeitet. Ein Spechtgehirn ist etwa 700-mal kleiner als unseres und verträgt deshalb viel härtere Stöße.",
       "category": "Tiere & Natur"
     },
     {
@@ -1854,12 +1854,12 @@
       "id": "nat_166",
       "question": "Wie lang ist der längste jemals verlässlich vermessene Blauwal?",
       "type": "estimate",
-      "answer": 33,
+      "answer": 30,
       "min": 5,
       "max": 60,
       "unit": "Meter",
       "difficulty": "medium",
-      "fun_fact": "Schon seine Zunge wiegt so viel wie ein ausgewachsener Elefant. Größere Längenangaben aus der Walfangzeit stammen fast immer von Schätzungen an Deck, nicht von einem Maßband.",
+      "fun_fact": "Der längste verlässlich vermessene Blauwal maß 29,9 Meter. Aus der Walfangzeit sind bis zu 33 Meter überliefert, doch diese Angaben sind weniger sicher. Schon seine Zunge wiegt so viel wie ein ausgewachsener Elefant.",
       "category": "Tiere & Natur"
     },
     {

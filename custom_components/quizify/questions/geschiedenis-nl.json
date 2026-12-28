@@ -2,7 +2,7 @@
   "name": "Geschiedenis",
   "language": "nl",
   "theme": "history",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "history_nl_001",
@@ -2694,7 +2694,7 @@
     },
     {
       "id": "history_nl_133",
-      "question": "Wat is de werkelijke reden waarom ketchup oorspronkelijk werd gebotteld en verkocht?",
+      "question": "Hoe werd tomatenextract in de jaren 1830 in Amerika aan de man gebracht?",
       "answers": [
         {
           "text": "Als medicijn dat in pilvorm werd verkocht",
@@ -2710,7 +2710,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "In de jaren 1830 maakte een Amerikaanse arts reclame voor tomatenketchup als middel tegen indigestie en verkocht hem zelfs als geconcentreerde 'tomatenpillen' voordat het een saus werd.",
+      "fun_fact": "Tomatenpillen werden verkocht als middel tegen indigestie en andere kwalen. Ketchup is niet zo begonnen: het was toen al een saus, en het oudste bekende recept voor tomatenketchup stamt uit 1812.",
       "category": "Geschiedenis"
     },
     {
