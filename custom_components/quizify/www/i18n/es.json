@@ -517,6 +517,7 @@
   },
   "launcher": {
     "title": "Quizify",
+    "openEmbedded": "Abrir en Home Assistant",
     "openQuizify": "Abrir Quizify",
     "clickToLaunch": "Inicia el quiz en pantalla completa — sin distracciones.",
     "opening": "Abriendo…",
