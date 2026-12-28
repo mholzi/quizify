@@ -2480,6 +2480,56 @@
         window.addEventListener('resize', scheduleFitAwards);
     }
 
+    // Measure the actual column after the header, timer and progress rows
+    // have taken their space. Each new question starts at the largest size.
+    function fitTVQuestion(left) {
+        if (window.innerWidth < 769 || !left.clientHeight) return;
+        var body = left.querySelector('.dashboard-question-body');
+        var prompt = body.querySelector('.dashboard-question');
+        if (!prompt.offsetHeight) {
+            body.style.removeProperty('--question-unit');
+            return;
+        }
+        var available = left.clientHeight - 2;
+        var high = Math.round(Math.min(window.innerHeight * 0.036, window.innerWidth * 0.022));
+        var low = 10;
+        function fits(size) {
+            body.style.setProperty('--question-unit', size + 'px');
+            return body.offsetHeight <= available && body.scrollWidth <= body.clientWidth + 1;
+        }
+        if (fits(high)) return;
+        while (low < high) {
+            var mid = Math.ceil((low + high) / 2);
+            if (fits(mid)) low = mid;
+            else high = mid - 1;
+        }
+        body.style.setProperty('--question-unit', low + 'px');
+    }
+    // End TV question fitting
+
+    function watchTVQuestion(left) {
+        if (!left || typeof MutationObserver !== 'function') return;
+        var pending = false;
+        function schedule() {
+            if (pending) return;
+            pending = true;
+            requestAnimationFrame(function () {
+                pending = false;
+                fitTVQuestion(left);
+            });
+        }
+        new MutationObserver(schedule).observe(left, {
+            subtree: true, childList: true, characterData: true,
+            attributes: true, attributeFilter: ['class', 'hidden']
+        });
+        if (typeof ResizeObserver === 'function') new ResizeObserver(schedule).observe(left);
+        window.addEventListener('resize', schedule);
+        if (document.fonts) document.fonts.ready.then(schedule);
+        schedule();
+    }
+    watchTVQuestion(document.querySelector('#question-view .dashboard-left'));
+    watchTVQuestion(document.querySelector('#lightning-view .dashboard-left'));
+
     // The OS releases the wake lock whenever the tab hides; take it back
     // when the board is in front again (#1131). The socket needs no help
     // here: onClose already retries forever.
