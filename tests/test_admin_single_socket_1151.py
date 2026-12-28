@@ -65,6 +65,7 @@ global.WebSocket = { CONNECTING: 0, OPEN: 1, CLOSING: 2, CLOSED: 3 };
 var made = [];
 window.QuizifyClientCore = {
     backoffDelay: function () { return 1000; },
+    backoffCeiling: function () { return 1000; },
     createSocket: function (path, opts) {
         var s = { readyState: 0, opts: opts, sent: [],
                   send: function (d) {

@@ -141,7 +141,10 @@
                             state.reconnectTimer = null;
                             if (handlers.onReconnect) handlers.onReconnect();
                         }, delay);
-                        if (delay >= MAX_RECONNECT_DELAY_MS ||
+                        var atCap = window.QuizifyClientCore.backoffCeiling(
+                            state.reconnectAttempts, MAX_RECONNECT_DELAY_MS
+                        ) >= MAX_RECONNECT_DELAY_MS;
+                        if (atCap ||
                                 Date.now() - state.disconnectedSince >= LONG_OUTAGE_MS) {
                             showLongOutage(delay);
                         } else {

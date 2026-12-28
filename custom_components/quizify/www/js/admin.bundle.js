@@ -4208,8 +4208,11 @@
                 var delay = window.QuizifyClientCore.backoffDelay(
                     reconnectAttempts, MAX_RECONNECT_DELAY_MS
                 );
+                var atCap = window.QuizifyClientCore.backoffCeiling(
+                    reconnectAttempts, MAX_RECONNECT_DELAY_MS
+                ) >= MAX_RECONNECT_DELAY_MS;
                 reconnectAttempts++;
-                updateConnectionStatus(delay >= MAX_RECONNECT_DELAY_MS ? 'disconnected' : 'reconnecting');
+                updateConnectionStatus(atCap ? 'disconnected' : 'reconnecting');
                 _reconnectTimer = setTimeout(connect, delay);
             }
         });

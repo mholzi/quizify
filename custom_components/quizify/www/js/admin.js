@@ -705,14 +705,18 @@
                 // Exponential backoff, capped at 30s — the same curve the
                 // phone uses, which is why it lives in the shared core
                 // since #787. 1s, 2s, 4s, 8s, 16s, 30s, 30s, … with no cap
-                // (#1182). From the first 30-second wait on, the pill turns
+                // on attempts (#1182), each wait jittered down to as little
+                // as half (#1604). From the first 30-second step on, the pill turns
                 // into the tappable "Retry connection" while the automatic
                 // attempts carry on underneath.
                 var delay = window.QuizifyClientCore.backoffDelay(
                     reconnectAttempts, MAX_RECONNECT_DELAY_MS
                 );
+                var atCap = window.QuizifyClientCore.backoffCeiling(
+                    reconnectAttempts, MAX_RECONNECT_DELAY_MS
+                ) >= MAX_RECONNECT_DELAY_MS;
                 reconnectAttempts++;
-                updateConnectionStatus(delay >= MAX_RECONNECT_DELAY_MS ? 'disconnected' : 'reconnecting');
+                updateConnectionStatus(atCap ? 'disconnected' : 'reconnecting');
                 _reconnectTimer = setTimeout(connect, delay);
             }
         });

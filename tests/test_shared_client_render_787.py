@@ -480,12 +480,43 @@ def test_the_backoff_is_the_curve_the_host_and_the_phone_had(
         """
 const C = window.QuizifyClientCore;
 const curve = [];
-for (let i = 0; i < 8; i++) curve.push(C.backoffDelay(i, 30000));
+for (let i = 0; i < 8; i++) curve.push(C.backoffCeiling(i, 30000));
 console.log(JSON.stringify({ curve: curve }));
 """,
         tmp_path,
     )
     assert out["curve"] == [1000, 2000, 4000, 8000, 16000, 30000, 30000, 30000]
+
+
+def test_the_backoff_delay_is_jittered_within_its_range(tmp_path: Path) -> None:
+    """#1604: every attempt waits between half its step and the step itself."""
+    out = _run(
+        """
+const C = window.QuizifyClientCore;
+const real = Math.random;
+const at = function (r) {
+  Math.random = function () { return r; };
+  const row = [];
+  for (let i = 0; i < 8; i++) row.push(C.backoffDelay(i, 30000));
+  return row;
+};
+const low = at(0);
+const high = at(0.9999999);
+const tv = [0, 0.9999999].map(function (r) {
+  Math.random = function () { return r; };
+  return C.jitter(2000);
+});
+Math.random = real;
+const seen = new Set();
+for (let i = 0; i < 200; i++) seen.add(C.backoffDelay(5, 30000));
+console.log(JSON.stringify({ low: low, high: high, tv: tv, distinct: seen.size }));
+""",
+        tmp_path,
+    )
+    assert out["low"] == [500, 1000, 2000, 4000, 8000, 15000, 15000, 15000]
+    assert out["high"] == [1000, 2000, 4000, 8000, 16000, 30000, 30000, 30000]
+    assert out["tv"] == [1000, 2000]
+    assert out["distinct"] > 1
 
 
 def _socket_harness(body: str) -> str:
