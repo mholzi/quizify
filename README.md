@@ -621,6 +621,10 @@ Yes. The QR code uses whatever URL the admin's browser sees, so opening <code>/q
 
 The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes for each release are on the [GitHub releases page](https://github.com/mholzi/quizify/releases).
 
+### v1.33.0 — Pause, Undo, Play ⏸️
+- **Pause and hold beyond the question**: wagers, Hot Seat and Lightning rounds can be paused and the reveal countdown held, and hosts can void a wrong question at the reveal and remove reported ones on the statistics page (#1558, #1560, #1559)
+- Menus and narration in Dutch, K-Pop packs in English, Spanish and French, hosts removing lobby guests from their phone with five seconds to undo, and community pack credits (#1567, #1564, #1582, #1561, #1565)
+
 ### v1.32.0 — Crowns, Myths and Touchdowns 👑
 - **Mythology & Legends packs** in all four languages, 160 questions each, and Monarchie-Tratsch, the first community pack from the in-app composer (#1541, #1542, #1552)
 - Mardi Gras in English and Carnaval in French, an English Super Bowl pack in season from 8 to 14 February, and a README that says what data can leave your network (#1543, #1533, #1532, #1531)
