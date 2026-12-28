@@ -1,0 +1,3331 @@
+{
+  "name": "Sport",
+  "language": "nl",
+  "theme": "sport",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "sport_nl_001",
+      "question": "Met welk rugnummer is Johan Cruijff voor altijd verbonden?",
+      "answers": [
+        {
+          "text": "14",
+          "correct": true
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "9",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ajax besloot in 2007 dat niemand meer met nummer 14 zou spelen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_002",
+      "question": "Voor welke Spaanse club speelde en coachte Johan Cruijff?",
+      "answers": [
+        {
+          "text": "Real Madrid",
+          "correct": false
+        },
+        {
+          "text": "Valencia",
+          "correct": false
+        },
+        {
+          "text": "FC Barcelona",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Als coach bezorgde hij Barcelona in 1992 de eerste Europacup I.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_003",
+      "question": "Welke trainer geldt als de bedenker van het 'totaalvoetbal' bij Ajax en Oranje?",
+      "answers": [
+        {
+          "text": "Rinus Michels",
+          "correct": true
+        },
+        {
+          "text": "Guus Hiddink",
+          "correct": false
+        },
+        {
+          "text": "Ernst Happel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Michels had de bijnaam De Generaal en leidde Oranje in 1988 naar de Europese titel.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_004",
+      "question": "Welk toernooi won het Nederlands mannenelftal in 1988?",
+      "answers": [
+        {
+          "text": "Het EK",
+          "correct": true
+        },
+        {
+          "text": "Het WK",
+          "correct": false
+        },
+        {
+          "text": "De Olympische Spelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nederland versloeg in de finale in München de Sovjet-Unie met 2-0.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_005",
+      "question": "Wie maakte in de EK-finale van 1988 het beroemde doelpunt uit een volley vanuit een schuine hoek?",
+      "answers": [
+        {
+          "text": "Marco van Basten",
+          "correct": true
+        },
+        {
+          "text": "Ronald Koeman",
+          "correct": false
+        },
+        {
+          "text": "Ruud Gullit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gullit had eerder in de wedstrijd met een kopbal de score geopend.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_006",
+      "question": "Tegen welk land verloor Oranje de WK-finale van 1974?",
+      "answers": [
+        {
+          "text": "Argentinië",
+          "correct": false
+        },
+        {
+          "text": "West-Duitsland",
+          "correct": true
+        },
+        {
+          "text": "Brazilië",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nederland kwam al in de tweede minuut op voorsprong via een strafschop van Neeskens.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_007",
+      "question": "Tegen welk land verloor Oranje de WK-finale van 1978?",
+      "answers": [
+        {
+          "text": "Italië",
+          "correct": false
+        },
+        {
+          "text": "Argentinië",
+          "correct": true
+        },
+        {
+          "text": "West-Duitsland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de slotminuut van de reguliere speeltijd schoot Rensenbrink op de paal.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_008",
+      "question": "Wie maakte in de WK-finale van 2010 in de verlenging het winnende doelpunt tegen Nederland?",
+      "answers": [
+        {
+          "text": "Xavi",
+          "correct": false
+        },
+        {
+          "text": "David Villa",
+          "correct": false
+        },
+        {
+          "text": "Andrés Iniesta",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het was de eerste wereldtitel voor Spanje.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_009",
+      "question": "Welke Nederlandse club won in 1970 als eerste de Europacup I?",
+      "answers": [
+        {
+          "text": "PSV",
+          "correct": false
+        },
+        {
+          "text": "Feyenoord",
+          "correct": true
+        },
+        {
+          "text": "Ajax",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Feyenoord versloeg Celtic in Milaan met 2-1 na verlenging.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_010",
+      "question": "Wie maakte in 1995 het winnende doelpunt voor Ajax in de Champions League-finale tegen AC Milan?",
+      "answers": [
+        {
+          "text": "Jari Litmanen",
+          "correct": false
+        },
+        {
+          "text": "Patrick Kluivert",
+          "correct": true
+        },
+        {
+          "text": "Marc Overmars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kluivert was toen pas achttien en kwam als invaller in het veld.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_011",
+      "question": "In welke stad speelt voetbalclub PSV?",
+      "answers": [
+        {
+          "text": "Breda",
+          "correct": false
+        },
+        {
+          "text": "Eindhoven",
+          "correct": true
+        },
+        {
+          "text": "Tilburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "PSV begon als sportvereniging van het Philips-concern.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_012",
+      "question": "Hoe heet het stadion van Feyenoord in Rotterdam?",
+      "answers": [
+        {
+          "text": "De Galgenwaard",
+          "correct": false
+        },
+        {
+          "text": "De Arena",
+          "correct": false
+        },
+        {
+          "text": "De Kuip",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Officieel heet het Stadion Feijenoord. Het opende in 1937.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_013",
+      "question": "Welke bijnaam heeft het Belgische nationale voetbalelftal van de mannen?",
+      "answers": [
+        {
+          "text": "De Rode Duivels",
+          "correct": true
+        },
+        {
+          "text": "De Gouden Leeuwen",
+          "correct": false
+        },
+        {
+          "text": "De Blauwe Draken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De vrouwen worden de Red Flames genoemd.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_014",
+      "question": "Welke bijnaam heeft het Nederlandse vrouwenvoetbalelftal?",
+      "answers": [
+        {
+          "text": "De Leeuwinnen",
+          "correct": true
+        },
+        {
+          "text": "De Oranje Adelaars",
+          "correct": false
+        },
+        {
+          "text": "De Tulpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Leeuwinnen werden in 2017 in eigen land Europees kampioen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_015",
+      "question": "Op welke plaats eindigde België op het WK voetbal van 2018 in Rusland?",
+      "answers": [
+        {
+          "text": "Derde",
+          "correct": true
+        },
+        {
+          "text": "Vierde",
+          "correct": false
+        },
+        {
+          "text": "Tweede",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Rode Duivels versloegen Engeland in de troostfinale.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_016",
+      "question": "Welke Belgische speler gaf zijn naam aan een Europees arrest dat transfers na afloop van een contract vrij maakte?",
+      "answers": [
+        {
+          "text": "Jean-Marie Pfaff",
+          "correct": false
+        },
+        {
+          "text": "Jean-Marc Bosman",
+          "correct": true
+        },
+        {
+          "text": "Enzo Scifo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het arrest uit 1995 veranderde de voetbalwereld voorgoed.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_017",
+      "question": "Welke Belgische doelman werd wereldberoemd op het WK van 1986 en speelde later voor Bayern München?",
+      "answers": [
+        {
+          "text": "Michel Preud'homme",
+          "correct": false
+        },
+        {
+          "text": "Jean-Marie Pfaff",
+          "correct": true
+        },
+        {
+          "text": "Christian Piot",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pfaff speelde al van 1982 bij Bayern en België haalde in 1986 de halve finale.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_018",
+      "question": "Welke Nederlandse voetballer kreeg de bijnaam 'De Zwarte Tulp'?",
+      "answers": [
+        {
+          "text": "Ruud Gullit",
+          "correct": true
+        },
+        {
+          "text": "Frank Rijkaard",
+          "correct": false
+        },
+        {
+          "text": "Edgar Davids",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gullit won in 1987 de Gouden Bal.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_019",
+      "question": "Hoeveel spelers van één ploeg staan er bij de start van een voetbalwedstrijd op het veld?",
+      "answers": [
+        {
+          "text": "Twaalf",
+          "correct": false
+        },
+        {
+          "text": "Elf",
+          "correct": true
+        },
+        {
+          "text": "Tien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een ploeg moet minstens zeven spelers hebben om te mogen beginnen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_020",
+      "question": "Hoe lang duurt een voetbalwedstrijd zonder verlenging en blessuretijd?",
+      "answers": [
+        {
+          "text": "100 minuten",
+          "correct": false
+        },
+        {
+          "text": "90 minuten",
+          "correct": true
+        },
+        {
+          "text": "60 minuten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De wedstrijd is verdeeld in twee helften van 45 minuten.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_021",
+      "question": "Welke kleur kaart krijgt een voetballer die van het veld gestuurd wordt?",
+      "answers": [
+        {
+          "text": "Geel",
+          "correct": false
+        },
+        {
+          "text": "Zwart",
+          "correct": false
+        },
+        {
+          "text": "Rood",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Twee gele kaarten in één wedstrijd leveren ook rood op.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_022",
+      "question": "Welke Nederlander vond het korfbal uit?",
+      "answers": [
+        {
+          "text": "Pim Mulier",
+          "correct": false
+        },
+        {
+          "text": "Nico Broekhuysen",
+          "correct": true
+        },
+        {
+          "text": "Kees Boeke",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Amsterdamse onderwijzer introduceerde het spel in 1902 als sport voor jongens en meisjes samen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_023",
+      "question": "Bij welke in Nederland bedachte sport spelen mannen en vrouwen samen en gooien ze een bal door een mand op een paal?",
+      "answers": [
+        {
+          "text": "Korfbal",
+          "correct": true
+        },
+        {
+          "text": "Handbal",
+          "correct": false
+        },
+        {
+          "text": "Basketbal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Anders dan bij basketbal heeft de korf geen achterbord.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_024",
+      "question": "Wie geldt als de pionier die eind negentiende eeuw veel sporten in Nederland introduceerde, waaronder voetbal?",
+      "answers": [
+        {
+          "text": "Pim Mulier",
+          "correct": true
+        },
+        {
+          "text": "Jaap Eden",
+          "correct": false
+        },
+        {
+          "text": "Coen de Koning",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mulier stond ook aan de wieg van de eerste tochten langs de Friese elf steden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_025",
+      "question": "In welke provincie wordt de Elfstedentocht geschaatst?",
+      "answers": [
+        {
+          "text": "Groningen",
+          "correct": false
+        },
+        {
+          "text": "Friesland",
+          "correct": true
+        },
+        {
+          "text": "Noord-Holland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De tocht voert langs de elf Friese steden en kan alleen doorgaan bij sterk natuurijs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_026",
+      "question": "In welke stad beginnen en eindigen de deelnemers aan de Elfstedentocht?",
+      "answers": [
+        {
+          "text": "Franeker",
+          "correct": false
+        },
+        {
+          "text": "Leeuwarden",
+          "correct": true
+        },
+        {
+          "text": "Sneek",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De finish ligt traditioneel op de Bonkevaart.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_027",
+      "question": "In welk jaar werd de tot nu toe laatste Elfstedentocht gereden?",
+      "answers": [
+        {
+          "text": "2005",
+          "correct": false
+        },
+        {
+          "text": "1997",
+          "correct": true
+        },
+        {
+          "text": "1987",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Daarna bleef het ijs steeds te dun, ook al liep de spanning een paar keer hoog op.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_028",
+      "question": "Wie won de Elfstedentocht van 1997?",
+      "answers": [
+        {
+          "text": "Henk Angenent",
+          "correct": true
+        },
+        {
+          "text": "Evert van Benthem",
+          "correct": false
+        },
+        {
+          "text": "Erik Hulzebosch",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Angenent, een spruitjesteler uit Zuid-Holland, versloeg Hulzebosch in de eindsprint.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_029",
+      "question": "Wie won de Elfstedentochten van 1985 en 1986?",
+      "answers": [
+        {
+          "text": "Jeen van den Berg",
+          "correct": false
+        },
+        {
+          "text": "Evert van Benthem",
+          "correct": true
+        },
+        {
+          "text": "Henk Angenent",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Van Benthem verhuisde later als boer naar Canada.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_030",
+      "question": "Wie won de barre Elfstedentocht van 1963, waarbij maar weinig rijders de finish haalden?",
+      "answers": [
+        {
+          "text": "Anton Verhoeven",
+          "correct": false
+        },
+        {
+          "text": "Jan Uitham",
+          "correct": false
+        },
+        {
+          "text": "Reinier Paping",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Paping reed het laatste deel alleen door sneeuw en harde wind.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_031",
+      "question": "Hoe heet het ijsstadion in Heerenveen waar veel grote schaatswedstrijden worden gehouden?",
+      "answers": [
+        {
+          "text": "Thialf",
+          "correct": true
+        },
+        {
+          "text": "Vechtsebanen",
+          "correct": false
+        },
+        {
+          "text": "Jaap Edenbaan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Thialf is genoemd naar de dienaar van de Noorse god Thor.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_032",
+      "question": "Welke schaats met een scharnier onder de voorvoet veroverde eind jaren negentig de schaatswereld?",
+      "answers": [
+        {
+          "text": "De kunstschaats",
+          "correct": false
+        },
+        {
+          "text": "De noor",
+          "correct": false
+        },
+        {
+          "text": "De klapschaats",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Onderzoekers van de Vrije Universiteit in Amsterdam ontwikkelden de moderne versie.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_033",
+      "question": "Welke Nederlandse schaatser miste in 2010 olympisch goud op de 10 kilometer door een verkeerde wissel?",
+      "answers": [
+        {
+          "text": "Mark Tuitert",
+          "correct": false
+        },
+        {
+          "text": "Bob de Jong",
+          "correct": false
+        },
+        {
+          "text": "Sven Kramer",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijn coach Gerard Kemkers had hem naar de verkeerde baan gestuurd.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_034",
+      "question": "Welke schaatsster won drie gouden medailles op de Olympische Winterspelen van Calgary in 1988?",
+      "answers": [
+        {
+          "text": "Christine Aaftink",
+          "correct": false
+        },
+        {
+          "text": "Yvonne van Gennip",
+          "correct": true
+        },
+        {
+          "text": "Gunda Niemann",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze was kort daarvoor nog aan haar voet geopereerd.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_035",
+      "question": "Welke Nederlander won op de Winterspelen van 1972 in Sapporo drie gouden schaatsmedailles?",
+      "answers": [
+        {
+          "text": "Kees Verkerk",
+          "correct": false
+        },
+        {
+          "text": "Ard Schenk",
+          "correct": true
+        },
+        {
+          "text": "Jan Bols",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Schenk won dat jaar ook het wereldkampioenschap allround.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_036",
+      "question": "Hoe heet de gele trui die de leider in het klassement van de Tour de France draagt?",
+      "answers": [
+        {
+          "text": "Lanterne rouge",
+          "correct": false
+        },
+        {
+          "text": "Maglia rosa",
+          "correct": false
+        },
+        {
+          "text": "Maillot jaune",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De maglia rosa is de roze trui van de Ronde van Italië.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_037",
+      "question": "Wie won in 1968 als eerste Nederlander de Tour de France?",
+      "answers": [
+        {
+          "text": "Joop Zoetemelk",
+          "correct": false
+        },
+        {
+          "text": "Hennie Kuiper",
+          "correct": false
+        },
+        {
+          "text": "Jan Janssen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Janssen pakte de eindzege pas in de afsluitende tijdrit.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_038",
+      "question": "Wie won de Tour de France van 1980 voor Nederland?",
+      "answers": [
+        {
+          "text": "Joop Zoetemelk",
+          "correct": true
+        },
+        {
+          "text": "Gerrie Knetemann",
+          "correct": false
+        },
+        {
+          "text": "Jan Raas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zoetemelk eindigde in zijn loopbaan ook zes keer als tweede.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_039",
+      "question": "Welke Belgische wielrenner kreeg de bijnaam 'De Kannibaal'?",
+      "answers": [
+        {
+          "text": "Lucien Van Impe",
+          "correct": false
+        },
+        {
+          "text": "Eddy Merckx",
+          "correct": true
+        },
+        {
+          "text": "Roger De Vlaeminck",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Merckx wilde elke koers winnen. Hij won vijf keer de Tour en vijf keer de Giro.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_040",
+      "question": "Welke Belg was in 1976 de winnaar van de Tour de France?",
+      "answers": [
+        {
+          "text": "Johan De Muynck",
+          "correct": false
+        },
+        {
+          "text": "Lucien Van Impe",
+          "correct": true
+        },
+        {
+          "text": "Freddy Maertens",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Impe was vooral een klimmer en won zes keer de bolletjestrui.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_041",
+      "question": "Welke Alpenklim vol genummerde haarspeldbochten wordt de 'Nederlandse berg' genoemd?",
+      "answers": [
+        {
+          "text": "Mont Ventoux",
+          "correct": false
+        },
+        {
+          "text": "Alpe d'Huez",
+          "correct": true
+        },
+        {
+          "text": "Col du Galibier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nederlandse renners wonnen er in de jaren zeventig en tachtig opvallend vaak.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_042",
+      "question": "In welke provincie wordt de wielerklassieker Amstel Gold Race verreden?",
+      "answers": [
+        {
+          "text": "Utrecht",
+          "correct": false
+        },
+        {
+          "text": "Limburg",
+          "correct": true
+        },
+        {
+          "text": "Gelderland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De koers dankt zijn naam aan een biermerk.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_043",
+      "question": "Welke Vlaamse voorjaarsklassieker is beroemd om de Oude Kwaremont en de Paterberg?",
+      "answers": [
+        {
+          "text": "Luik-Bastenaken-Luik",
+          "correct": false
+        },
+        {
+          "text": "Ronde van Vlaanderen",
+          "correct": true
+        },
+        {
+          "text": "Milaan-San Remo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Vlaanderen wordt de koers ook wel Vlaanderens Mooiste genoemd.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_044",
+      "question": "Welke klassieker eindigt op de wielerbaan van Roubaix en is berucht om zijn kasseien?",
+      "answers": [
+        {
+          "text": "Gent-Wevelgem",
+          "correct": false
+        },
+        {
+          "text": "Waalse Pijl",
+          "correct": false
+        },
+        {
+          "text": "Parijs-Roubaix",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bijnaam is de Hel van het Noorden. De winnaar krijgt een kassei als trofee.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_045",
+      "question": "Wie won in 2017 als eerste Nederlander de Ronde van Italië?",
+      "answers": [
+        {
+          "text": "Steven Kruijswijk",
+          "correct": false
+        },
+        {
+          "text": "Bauke Mollema",
+          "correct": false
+        },
+        {
+          "text": "Tom Dumoulin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tom Dumoulin moest onderweg zelfs noodgedwongen langs de kant van de weg stoppen voor een toiletpauze.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_046",
+      "question": "Van welke Franse wielerlegende is Mathieu van der Poel een kleinzoon?",
+      "answers": [
+        {
+          "text": "Bernard Hinault",
+          "correct": false
+        },
+        {
+          "text": "Jacques Anquetil",
+          "correct": false
+        },
+        {
+          "text": "Raymond Poulidor",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn vader Adrie van der Poel was zelf ook een succesvol renner en veldrijder.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_047",
+      "question": "Welke Nederlandse wielrenster won olympisch goud op de weg in 2012 en op de baan in 2008?",
+      "answers": [
+        {
+          "text": "Marianne Vos",
+          "correct": true
+        },
+        {
+          "text": "Ellen van Dijk",
+          "correct": false
+        },
+        {
+          "text": "Kirsten Wild",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vos werd ook wereldkampioen veldrijden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_048",
+      "question": "Welke Belgische renner won in 2024 in Parijs zowel de olympische tijdrit als de wegrit?",
+      "answers": [
+        {
+          "text": "Greg Van Avermaet",
+          "correct": false
+        },
+        {
+          "text": "Remco Evenepoel",
+          "correct": true
+        },
+        {
+          "text": "Wout van Aert",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Evenepoel speelde als jongen in de jeugd van Anderlecht voordat hij op de fiets stapte.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_049",
+      "question": "Welke veldsport op de fiets rijdt men in de winter door modder en over hindernissen?",
+      "answers": [
+        {
+          "text": "Veldrijden",
+          "correct": true
+        },
+        {
+          "text": "Mountainbike-downhill",
+          "correct": false
+        },
+        {
+          "text": "BMX",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vooral in België trekken de crossen duizenden toeschouwers.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_050",
+      "question": "Welke judoka won in 1964 in Tokio goud en versloeg daarbij een Japanse favoriet?",
+      "answers": [
+        {
+          "text": "Wim Ruska",
+          "correct": false
+        },
+        {
+          "text": "Anton Geesink",
+          "correct": true
+        },
+        {
+          "text": "Willem Ruhtenberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijn zege in de open klasse was een schok voor Japan en hielp judo een wereldsport te worden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_051",
+      "question": "Uit welk land komt judo oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Korea",
+          "correct": false
+        },
+        {
+          "text": "China",
+          "correct": false
+        },
+        {
+          "text": "Japan",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Jigoro Kano stichtte in 1882 zijn judoschool, de Kodokan.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_052",
+      "question": "Welke atlete won vier gouden medailles op de Olympische Spelen van Londen in 1948?",
+      "answers": [
+        {
+          "text": "Tollien Schuurman",
+          "correct": false
+        },
+        {
+          "text": "Nel van Vliet",
+          "correct": false
+        },
+        {
+          "text": "Fanny Blankers-Koen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De dertigjarige moeder van twee kinderen kreeg de bijnaam 'de vliegende huisvrouw'.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_053",
+      "question": "Wie won bij de Olympische Spelen van Sydney in 2000 goud op de 100 meter vrije slag bij de mannen?",
+      "answers": [
+        {
+          "text": "Pieter van den Hoogenband",
+          "correct": true
+        },
+        {
+          "text": "Ian Thorpe",
+          "correct": false
+        },
+        {
+          "text": "Alexander Popov",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Van den Hoogenband klopte Thorpe ook op de 200 meter vrije slag.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_054",
+      "question": "Welke Nederlandse zwemster won drie gouden medailles in Sydney 2000?",
+      "answers": [
+        {
+          "text": "Marleen Veldhuis",
+          "correct": false
+        },
+        {
+          "text": "Femke Heemskerk",
+          "correct": false
+        },
+        {
+          "text": "Inge de Bruijn",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Bruijn zwom daar ook wereldrecords.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_055",
+      "question": "Wie won op de Olympische Spelen van Londen 2012 goud aan de rekstok?",
+      "answers": [
+        {
+          "text": "Epke Zonderland",
+          "correct": true
+        },
+        {
+          "text": "Yuri van Gelder",
+          "correct": false
+        },
+        {
+          "text": "Fabian Hambüchen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn reeks met aaneengeschakelde vluchtelementen leverde hem de bijnaam 'de vliegende Hollander' op.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_056",
+      "question": "Welke Nederlandse atlete won in 2015 de wereldtitel op de 200 meter?",
+      "answers": [
+        {
+          "text": "Nadine Visser",
+          "correct": false
+        },
+        {
+          "text": "Dafne Schippers",
+          "correct": true
+        },
+        {
+          "text": "Sifan Hassan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Schippers begon als zevenkampster.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_057",
+      "question": "Welke Nederlandse atlete won in 2024 de olympische marathon in Parijs?",
+      "answers": [
+        {
+          "text": "Hilda Kibet",
+          "correct": false
+        },
+        {
+          "text": "Sifan Hassan",
+          "correct": true
+        },
+        {
+          "text": "Lornah Kiplagat",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hassan had enkele dagen eerder ook medailles gewonnen op de 5000 en 10.000 meter.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_058",
+      "question": "Welke Nederlandse won in 1992 in Barcelona goud op de 800 meter?",
+      "answers": [
+        {
+          "text": "Ellen van Langen",
+          "correct": true
+        },
+        {
+          "text": "Letitia Vriesde",
+          "correct": false
+        },
+        {
+          "text": "Elly van Hulst",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Langen was niet de favoriete en sprintte in de laatste meters naar de titel.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_059",
+      "question": "Welke Belgische hoogspringster won goud op de Olympische Spelen van 2008?",
+      "answers": [
+        {
+          "text": "Tia Hellebaut",
+          "correct": true
+        },
+        {
+          "text": "Kim Gevaert",
+          "correct": false
+        },
+        {
+          "text": "Nafissatou Thiam",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hellebaut had eerst de zevenkamp gedaan.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_060",
+      "question": "In welke discipline won de Belgische Nafi Thiam in 2016, 2021 en 2024 olympisch goud?",
+      "answers": [
+        {
+          "text": "Kogelstoten",
+          "correct": false
+        },
+        {
+          "text": "Zevenkamp",
+          "correct": true
+        },
+        {
+          "text": "Polsstokhoogspringen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze was de eerste die drie keer op rij olympisch zevenkampgoud won.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_061",
+      "question": "In welke Nederlandse stad werden in 1928 de Olympische Zomerspelen gehouden?",
+      "answers": [
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Den Haag",
+          "correct": false
+        },
+        {
+          "text": "Rotterdam",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de Marathontoren van het Olympisch Stadion brandde voor het eerst een olympische vlam.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_062",
+      "question": "In welke Belgische stad werden in 1920 de Olympische Zomerspelen gehouden?",
+      "answers": [
+        {
+          "text": "Gent",
+          "correct": false
+        },
+        {
+          "text": "Brussel",
+          "correct": false
+        },
+        {
+          "text": "Antwerpen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Daar wapperde voor het eerst de vlag met de vijf ringen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_063",
+      "question": "Welke Belg was van 2001 tot 2013 voorzitter van het Internationaal Olympisch Comité?",
+      "answers": [
+        {
+          "text": "Henri de Baillet-Latour",
+          "correct": false
+        },
+        {
+          "text": "Pierre-Olivier Beckers",
+          "correct": false
+        },
+        {
+          "text": "Jacques Rogge",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rogge was orthopedisch chirurg en zeiler.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_064",
+      "question": "Uit hoeveel ringen bestaat het olympische symbool?",
+      "answers": [
+        {
+          "text": "Zes",
+          "correct": false
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Vijf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ringen staan voor de verbinding van de continenten.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_065",
+      "question": "Hoe vaak worden de Olympische Zomerspelen normaal gehouden?",
+      "answers": [
+        {
+          "text": "Om de twee jaar",
+          "correct": false
+        },
+        {
+          "text": "Om de vier jaar",
+          "correct": true
+        },
+        {
+          "text": "Om de vijf jaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De periode tussen twee Spelen heet een olympiade.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_066",
+      "question": "Welke Nederlander won in 1996 het herentoernooi van Wimbledon?",
+      "answers": [
+        {
+          "text": "Jacco Eltingh",
+          "correct": false
+        },
+        {
+          "text": "Paul Haarhuis",
+          "correct": false
+        },
+        {
+          "text": "Richard Krajicek",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Krajicek stond aanvankelijk niet eens op de plaatsingslijst.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_067",
+      "question": "Welke Belgische tennisster won de US Open van 2005, 2009 en 2010?",
+      "answers": [
+        {
+          "text": "Elise Mertens",
+          "correct": false
+        },
+        {
+          "text": "Justine Henin",
+          "correct": false
+        },
+        {
+          "text": "Kim Clijsters",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar zege in 2009 kwam kort nadat ze was teruggekeerd na de geboorte van haar dochter.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_068",
+      "question": "Welke Belgische tennisster won vier keer Roland Garros?",
+      "answers": [
+        {
+          "text": "Dominique Monami",
+          "correct": false
+        },
+        {
+          "text": "Kim Clijsters",
+          "correct": false
+        },
+        {
+          "text": "Justine Henin",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Henin stond bekend om haar elegante enkelhandige backhand.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_069",
+      "question": "Welke Nederlander haalde in 2003 de finale van Roland Garros?",
+      "answers": [
+        {
+          "text": "Raemon Sluiter",
+          "correct": false
+        },
+        {
+          "text": "Sjeng Schalken",
+          "correct": false
+        },
+        {
+          "text": "Martin Verkerk",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Verkerk was vooraf nauwelijks bekend bij het grote publiek.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_070",
+      "question": "In welk land wordt het tennistoernooi Roland Garros gehouden?",
+      "answers": [
+        {
+          "text": "Australië",
+          "correct": false
+        },
+        {
+          "text": "Frankrijk",
+          "correct": true
+        },
+        {
+          "text": "Engeland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het wordt op gravel gespeeld, in Parijs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_071",
+      "question": "Hoe noemt men nul punten bij tennis in het Engels?",
+      "answers": [
+        {
+          "text": "Nil",
+          "correct": false
+        },
+        {
+          "text": "Love",
+          "correct": true
+        },
+        {
+          "text": "Zero",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een game waarin de tegenstander geen punt maakt, heet daarom een lovegame.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_072",
+      "question": "Welke darter staat bekend als 'Barney'?",
+      "answers": [
+        {
+          "text": "Michael van Gerwen",
+          "correct": false
+        },
+        {
+          "text": "Raymond van Barneveld",
+          "correct": true
+        },
+        {
+          "text": "Co Stompé",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Van Barneveld was postbode voordat hij professioneel darter werd.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_073",
+      "question": "Welke Nederlandse darter heeft de bijnaam 'Mighty Mike'?",
+      "answers": [
+        {
+          "text": "Michael van Gerwen",
+          "correct": true
+        },
+        {
+          "text": "Vincent van der Voort",
+          "correct": false
+        },
+        {
+          "text": "Jelle Klaasen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Van Gerwen komt uit Boxtel en won meerdere wereldtitels.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_074",
+      "question": "Wat is de hoogste score die je met drie pijlen kunt gooien bij darts?",
+      "answers": [
+        {
+          "text": "180",
+          "correct": true
+        },
+        {
+          "text": "150",
+          "correct": false
+        },
+        {
+          "text": "200",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Daarvoor moet je drie keer de triple 20 raken.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_075",
+      "question": "In welk jaar won Max Verstappen zijn eerste Grand Prix, in Spanje?",
+      "answers": [
+        {
+          "text": "2016",
+          "correct": true
+        },
+        {
+          "text": "2019",
+          "correct": false
+        },
+        {
+          "text": "2014",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij was toen achttien jaar, de jongste winnaar in de Formule 1.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_076",
+      "question": "In welke Belgische stad werd Max Verstappen geboren?",
+      "answers": [
+        {
+          "text": "Luik",
+          "correct": false
+        },
+        {
+          "text": "Genk",
+          "correct": false
+        },
+        {
+          "text": "Hasselt",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn moeder is Belgisch en zijn vader Jos reed zelf ook in de Formule 1.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_077",
+      "question": "Op welk circuit aan de kust keerde de Grand Prix van Nederland in 2021 terug?",
+      "answers": [
+        {
+          "text": "Zolder",
+          "correct": false
+        },
+        {
+          "text": "Assen",
+          "correct": false
+        },
+        {
+          "text": "Zandvoort",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De race was sinds 1985 niet meer gehouden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_078",
+      "question": "In welke stad wordt de TT, een beroemde motorrace, gehouden?",
+      "answers": [
+        {
+          "text": "Zandvoort",
+          "correct": false
+        },
+        {
+          "text": "Assen",
+          "correct": true
+        },
+        {
+          "text": "Emmen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De TT van Assen wordt al sinds 1925 verreden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_079",
+      "question": "Op welk Belgisch circuit, in de Ardennen, ligt de bocht Eau Rouge?",
+      "answers": [
+        {
+          "text": "Mettet",
+          "correct": false
+        },
+        {
+          "text": "Zolder",
+          "correct": false
+        },
+        {
+          "text": "Spa-Francorchamps",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is een van de meest geliefde circuits onder coureurs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_080",
+      "question": "Welke Nederlander werd in 1935 wereldkampioen schaken?",
+      "answers": [
+        {
+          "text": "Max Euwe",
+          "correct": true
+        },
+        {
+          "text": "Jan Hein Donner",
+          "correct": false
+        },
+        {
+          "text": "Jan Timman",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Euwe versloeg Aleksandr Aljechin en werd later voorzitter van de wereldschaakbond.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_081",
+      "question": "Bij welke Friese sport is de PC in Franeker het hoogtepunt van het seizoen?",
+      "answers": [
+        {
+          "text": "Fierljeppen",
+          "correct": false
+        },
+        {
+          "text": "Skûtsjesilen",
+          "correct": false
+        },
+        {
+          "text": "Kaatsen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De PC wordt al sinds de negentiende eeuw gehouden en geldt als een van de oudste sportwedstrijden van Nederland.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_082",
+      "question": "Wat doen deelnemers bij het Friese fierljeppen?",
+      "answers": [
+        {
+          "text": "Op klompen hardlopen",
+          "correct": false
+        },
+        {
+          "text": "Met een lange stok over een sloot springen",
+          "correct": true
+        },
+        {
+          "text": "Met zeilschepen om het snelst varen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De springer klimt tijdens de sprong omhoog in de paal om verder te komen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_083",
+      "question": "Bij welk Fries evenement strijden traditionele zeilschepen in wedstrijden op de meren?",
+      "answers": [
+        {
+          "text": "Fierljeppen",
+          "correct": false
+        },
+        {
+          "text": "Skûtsjesilen",
+          "correct": true
+        },
+        {
+          "text": "Kaatsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Skûtsjes waren vroeger vrachtschepen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_084",
+      "question": "Bij welk oud-Hollands bordspel schuif je houten schijven door vier poortjes?",
+      "answers": [
+        {
+          "text": "Knikkeren",
+          "correct": false
+        },
+        {
+          "text": "Koersbal",
+          "correct": false
+        },
+        {
+          "text": "Sjoelen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een sjoelbak heeft vier vakken met de punten 2, 3, 4 en 1.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_085",
+      "question": "Welk Nederlands team won in Atlanta 1996 olympisch goud door Italië in een spannende finale te verslaan?",
+      "answers": [
+        {
+          "text": "De waterpolomannen",
+          "correct": false
+        },
+        {
+          "text": "De handbalvrouwen",
+          "correct": false
+        },
+        {
+          "text": "De volleybalmannen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het werd 3-2 in sets, met een zenuwslopende beslissende set.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_086",
+      "question": "Welk Nederlands vrouwenteam won in Peking 2008 olympisch goud in het zwembad?",
+      "answers": [
+        {
+          "text": "Het synchroonzwemteam",
+          "correct": false
+        },
+        {
+          "text": "Het waterpoloteam",
+          "correct": true
+        },
+        {
+          "text": "De estafetteploeg wisselslag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Danielle de Bruijn scoorde in de finale tegen de VS zeven keer.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_087",
+      "question": "Welk Nederlands vrouwenteam werd in 2019 in Japan wereldkampioen?",
+      "answers": [
+        {
+          "text": "Het volleybalteam",
+          "correct": false
+        },
+        {
+          "text": "Het handbalteam",
+          "correct": true
+        },
+        {
+          "text": "Het basketbalteam",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In de finale versloegen ze Spanje met één doelpunt verschil.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_088",
+      "question": "In welke sport gebruikt men een stick met een gebogen uiteinde en speelt men op een kunstgrasveld?",
+      "answers": [
+        {
+          "text": "Cricket",
+          "correct": false
+        },
+        {
+          "text": "Lacrosse",
+          "correct": false
+        },
+        {
+          "text": "Hockey",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nederland is een van de sterkste hockeylanden ter wereld.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_089",
+      "question": "Hoeveel spelers, keeper meegerekend, heeft een hockeyteam op het veld?",
+      "answers": [
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "9",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wissels mogen onbeperkt en doorlopend worden gedaan.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_090",
+      "question": "Hoeveel spelers heeft een volleybalteam op het veld?",
+      "answers": [
+        {
+          "text": "6",
+          "correct": true
+        },
+        {
+          "text": "5",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Na een opslagwissel draaien de spelers een positie met de klok mee.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_091",
+      "question": "Hoeveel spelers per ploeg staan bij basketbal op het veld?",
+      "answers": [
+        {
+          "text": "5",
+          "correct": true
+        },
+        {
+          "text": "6",
+          "correct": false
+        },
+        {
+          "text": "7",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het spel werd in 1891 bedacht door James Naismith.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_092",
+      "question": "In welke kleur spelen Nederlandse nationale sportteams meestal?",
+      "answers": [
+        {
+          "text": "Blauw",
+          "correct": false
+        },
+        {
+          "text": "Oranje",
+          "correct": true
+        },
+        {
+          "text": "Rood",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De kleur verwijst naar het Huis van Oranje-Nassau.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_093",
+      "question": "Hoe heette de beker die tot en met 1970 aan de wereldkampioen voetbal werd uitgereikt?",
+      "answers": [
+        {
+          "text": "Europacup",
+          "correct": false
+        },
+        {
+          "text": "Davis Cup",
+          "correct": false
+        },
+        {
+          "text": "Jules Rimetbeker",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brazilië mocht de beker na drie wereldtitels houden. In 1983 werd hij gestolen en nooit teruggevonden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_094",
+      "question": "Welke Nederlandse bokser won in Amsterdam 1928 olympisch goud?",
+      "answers": [
+        {
+          "text": "Regilio Tuur",
+          "correct": false
+        },
+        {
+          "text": "Arnold Vanderlyde",
+          "correct": false
+        },
+        {
+          "text": "Bep van Klaveren",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Klaveren kreeg de bijnaam The Dutch Windmill en was later Europees kampioen bij de profs.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_095",
+      "question": "Met welke sport veroverde Anky van Grunsven meerdere olympische titels?",
+      "answers": [
+        {
+          "text": "Dressuur",
+          "correct": true
+        },
+        {
+          "text": "Zeilen",
+          "correct": false
+        },
+        {
+          "text": "Springen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze won goud in 2000, 2004 en 2008.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_096",
+      "question": "Welke Nederlandse windsurfer won olympisch goud in 2012 en 2016?",
+      "answers": [
+        {
+          "text": "Dorian van Rijsselberghe",
+          "correct": true
+        },
+        {
+          "text": "Marit Bouwmeester",
+          "correct": false
+        },
+        {
+          "text": "Kiran Badloe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Rijsselberghe komt van Texel. In Tokio volgde zijn trainingsmaat Kiran Badloe hem op.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_097",
+      "question": "Uit welk land komt de sport cricket oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Australië",
+          "correct": false
+        },
+        {
+          "text": "Engeland",
+          "correct": true
+        },
+        {
+          "text": "India",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tegenwoordig is de sport in India het populairst.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_098",
+      "question": "Hoeveel holes heeft een volledige golfbaan normaal?",
+      "answers": [
+        {
+          "text": "18",
+          "correct": true
+        },
+        {
+          "text": "20",
+          "correct": false
+        },
+        {
+          "text": "12",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het getal komt van de oude baan van St Andrews in Schotland.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_099",
+      "question": "Hoe heet een score van één slag onder par op een hole bij golf?",
+      "answers": [
+        {
+          "text": "Eagle",
+          "correct": false
+        },
+        {
+          "text": "Bogey",
+          "correct": false
+        },
+        {
+          "text": "Birdie",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een eagle is twee slagen onder par, een bogey juist een slag erboven.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_100",
+      "question": "In welke sport wordt de Stanley Cup gewonnen?",
+      "answers": [
+        {
+          "text": "IJshockey",
+          "correct": true
+        },
+        {
+          "text": "Honkbal",
+          "correct": false
+        },
+        {
+          "text": "American football",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De trofee reist elke zomer langs de spelers van de winnende ploeg.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_101",
+      "question": "Hoe lang is één ronde op een standaard atletiekbaan?",
+      "answers": [
+        {
+          "text": "500 meter",
+          "correct": false
+        },
+        {
+          "text": "400 meter",
+          "correct": true
+        },
+        {
+          "text": "300 meter",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De binnenste baan is het kortst, daarom staan de startlijnen in de buitenbanen verspringend.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_102",
+      "question": "Hoe lang is een olympisch zwembad?",
+      "answers": [
+        {
+          "text": "50 meter",
+          "correct": true
+        },
+        {
+          "text": "25 meter",
+          "correct": false
+        },
+        {
+          "text": "100 meter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De wedstrijdbaden voor kortebaankampioenschappen zijn 25 meter.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_103",
+      "question": "In welke sport gebruik je een shuttle?",
+      "answers": [
+        {
+          "text": "Badminton",
+          "correct": true
+        },
+        {
+          "text": "Tennis",
+          "correct": false
+        },
+        {
+          "text": "Squash",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een shuttle heeft veertjes of een plastic rok en remt daardoor snel af.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_104",
+      "question": "Bij welke sport krijg je een strike als je met één worp alle kegels omgooit?",
+      "answers": [
+        {
+          "text": "Bowlen",
+          "correct": true
+        },
+        {
+          "text": "Curling",
+          "correct": false
+        },
+        {
+          "text": "Biljarten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een perfecte partij is 300 punten.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_105",
+      "question": "Welke sport op ijs gebruikt zware granieten stenen en bezems?",
+      "answers": [
+        {
+          "text": "Bobslee",
+          "correct": false
+        },
+        {
+          "text": "IJshockey",
+          "correct": false
+        },
+        {
+          "text": "Curling",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Door te vegen wordt het ijs gladder, zodat de steen verder en rechter glijdt.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_106",
+      "question": "Welke Nederlandse wielrenster won in Sydney 2000 drie gouden medailles?",
+      "answers": [
+        {
+          "text": "Leontien van Moorsel",
+          "correct": true
+        },
+        {
+          "text": "Ingrid Haringa",
+          "correct": false
+        },
+        {
+          "text": "Monique Knol",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Moorsel werd na een zware periode met een eetstoornis nog beter dan daarvoor.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_107",
+      "question": "Wie was de eerste Nederlandse vrouw die olympisch goud won op de weg bij het wielrennen, in Seoul 1988?",
+      "answers": [
+        {
+          "text": "Leontien van Moorsel",
+          "correct": false
+        },
+        {
+          "text": "Monique Knol",
+          "correct": true
+        },
+        {
+          "text": "Hennie Top",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Knol won de massasprint.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_108",
+      "question": "Uit welk land komt tennisser Rafael Nadal, die veertien keer Roland Garros won?",
+      "answers": [
+        {
+          "text": "Italië",
+          "correct": false
+        },
+        {
+          "text": "Argentinië",
+          "correct": false
+        },
+        {
+          "text": "Spanje",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nadal komt van het eiland Mallorca en kreeg de bijnaam 'Koning van het gravel'.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_109",
+      "question": "Welke Zwitserse tennisser won Wimbledon acht keer bij de mannen?",
+      "answers": [
+        {
+          "text": "Stan Wawrinka",
+          "correct": false
+        },
+        {
+          "text": "Roger Federer",
+          "correct": true
+        },
+        {
+          "text": "Marc Rosset",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Federer nam in 2022 afscheid van het tennis.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_110",
+      "question": "Welke Jamaicaanse sprinter liep in 2009 de 100 meter in 9,58 seconden?",
+      "answers": [
+        {
+          "text": "Yohan Blake",
+          "correct": false
+        },
+        {
+          "text": "Asafa Powell",
+          "correct": false
+        },
+        {
+          "text": "Usain Bolt",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bolt liep dat wereldrecord op het WK in Berlijn.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_111",
+      "question": "Welke Amerikaanse zwemmer won 23 gouden olympische medailles?",
+      "answers": [
+        {
+          "text": "Michael Phelps",
+          "correct": true
+        },
+        {
+          "text": "Mark Spitz",
+          "correct": false
+        },
+        {
+          "text": "Ryan Lochte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Acht daarvan won hij op de Spelen van Peking in 2008.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_112",
+      "question": "Welke Braziliaanse voetballer won drie keer het wereldkampioenschap?",
+      "answers": [
+        {
+          "text": "Ronaldo",
+          "correct": false
+        },
+        {
+          "text": "Pelé",
+          "correct": true
+        },
+        {
+          "text": "Romário",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pelé won in 1958, 1962 en 1970.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_113",
+      "question": "Welk land won in 2022 het WK voetbal in Qatar?",
+      "answers": [
+        {
+          "text": "Kroatië",
+          "correct": false
+        },
+        {
+          "text": "Argentinië",
+          "correct": true
+        },
+        {
+          "text": "Frankrijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De finale eindigde in 3-3 en werd met strafschoppen beslist.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_114",
+      "question": "Welk land organiseerde en won het allereerste WK voetbal in 1930?",
+      "answers": [
+        {
+          "text": "Uruguay",
+          "correct": true
+        },
+        {
+          "text": "Italië",
+          "correct": false
+        },
+        {
+          "text": "Brazilië",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De finale in Montevideo ging tegen buurland Argentinië.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_115",
+      "question": "In welk jaar werd het EK voetbal mede door Nederland en België georganiseerd?",
+      "answers": [
+        {
+          "text": "2000",
+          "correct": true
+        },
+        {
+          "text": "1996",
+          "correct": false
+        },
+        {
+          "text": "2008",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Frankrijk won de finale in Rotterdam met een golden goal van David Trezeguet.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_116",
+      "question": "Op welke ondergrond wordt op Wimbledon gespeeld?",
+      "answers": [
+        {
+          "text": "Hardcourt",
+          "correct": false
+        },
+        {
+          "text": "Gravel",
+          "correct": false
+        },
+        {
+          "text": "Gras",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Spelers moeten er grotendeels in het wit gekleed zijn.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_117",
+      "question": "Hoeveel minuten duurt een officiële hockeywedstrijd sinds de invoering van vier kwarten?",
+      "answers": [
+        {
+          "text": "70",
+          "correct": false
+        },
+        {
+          "text": "60",
+          "correct": true
+        },
+        {
+          "text": "90",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tot halverwege de jaren 2010 duurde een wedstrijd twee helften van 35 minuten.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_118",
+      "question": "Welke sport beoefen je op een tatami?",
+      "answers": [
+        {
+          "text": "Boksen",
+          "correct": false
+        },
+        {
+          "text": "Schermen",
+          "correct": false
+        },
+        {
+          "text": "Judo",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een tatami is een Japanse mat van oorsprong gemaakt van rijststro.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_119",
+      "question": "Welke drie onderdelen vormen samen een triatlon?",
+      "answers": [
+        {
+          "text": "Roeien, fietsen en hardlopen",
+          "correct": false
+        },
+        {
+          "text": "Zwemmen, schaatsen en skiën",
+          "correct": false
+        },
+        {
+          "text": "Zwemmen, fietsen en hardlopen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bekendste lange afstand is de Ironman.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_120",
+      "question": "Welk wapen hoort niet bij het schermen als olympische sport?",
+      "answers": [
+        {
+          "text": "Katana",
+          "correct": true
+        },
+        {
+          "text": "Sabel",
+          "correct": false
+        },
+        {
+          "text": "Floret",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De derde wapensoort is de degen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_121",
+      "question": "Welk onderdeel in de atletiek gebruikt een polsstok?",
+      "answers": [
+        {
+          "text": "Hink-stap-springen",
+          "correct": false
+        },
+        {
+          "text": "Verspringen",
+          "correct": false
+        },
+        {
+          "text": "Polsstokhoogspringen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vroeger waren de stokken van bamboe, nu van glas- of koolstofvezel.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_122",
+      "question": "In welke sport worden de termen 'hole in one' en 'fairway' gebruikt?",
+      "answers": [
+        {
+          "text": "Cricket",
+          "correct": false
+        },
+        {
+          "text": "Polo",
+          "correct": false
+        },
+        {
+          "text": "Golf",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een hole-in-one is een hole die in één slag wordt uitgespeeld.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_123",
+      "question": "Wat is de naam van de afsluitende rit van de Tour de France die traditioneel eindigt op een beroemde Parijse laan?",
+      "answers": [
+        {
+          "text": "Rue de Rivoli",
+          "correct": false
+        },
+        {
+          "text": "Champs-Élysées",
+          "correct": true
+        },
+        {
+          "text": "Boulevard Saint-Germain",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nederlandse en Belgische sprinters hebben daar regelmatig gewonnen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_124",
+      "question": "Welke kleur trui draagt de beste klimmer in de Tour de France?",
+      "answers": [
+        {
+          "text": "Witte trui",
+          "correct": false
+        },
+        {
+          "text": "Groene trui",
+          "correct": false
+        },
+        {
+          "text": "Witte trui met rode bollen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De groene trui is voor het puntenklassement en de witte voor de beste jongere.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_125",
+      "question": "Welke kleur trui draagt de leider van het puntenklassement in de Tour de France?",
+      "answers": [
+        {
+          "text": "Geel",
+          "correct": false
+        },
+        {
+          "text": "Groen",
+          "correct": true
+        },
+        {
+          "text": "Rood",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De groene trui is vooral geliefd bij de sprinters.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_126",
+      "question": "Welke Belgische renner won het wereldkampioenschap op de weg in 1960 en 1961 en alle grote klassiekers?",
+      "answers": [
+        {
+          "text": "Rik Van Looy",
+          "correct": true
+        },
+        {
+          "text": "Roger De Vlaeminck",
+          "correct": false
+        },
+        {
+          "text": "Briek Schotte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Van Looy, de Keizer van Herentals, won alle vijf de monumenten.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_127",
+      "question": "Welke Nederlandse wielrenner won in 1978 het wereldkampioenschap op de weg op de Nürburgring?",
+      "answers": [
+        {
+          "text": "Hennie Kuiper",
+          "correct": false
+        },
+        {
+          "text": "Jan Raas",
+          "correct": false
+        },
+        {
+          "text": "Gerrie Knetemann",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Knetemann klopte Francesco Moser in de sprint.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_128",
+      "question": "Welke Nederlandse wielrenner werd in 1979 wereldkampioen in Valkenburg?",
+      "answers": [
+        {
+          "text": "Gerrie Knetemann",
+          "correct": false
+        },
+        {
+          "text": "Joop Zoetemelk",
+          "correct": false
+        },
+        {
+          "text": "Jan Raas",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Raas won ook vijf keer de Amstel Gold Race.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_129",
+      "question": "Welke Nederlandse won goud op de 1500 meter schaatsen op de Spelen van 2014 en groeide uit tot een van de succesvolste Olympiërs van het land?",
+      "answers": [
+        {
+          "text": "Ireen Wüst",
+          "correct": true
+        },
+        {
+          "text": "Jorien ter Mors",
+          "correct": false
+        },
+        {
+          "text": "Marianne Timmer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wüst won op vijf verschillende Winterspelen een gouden medaille.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_130",
+      "question": "Welke schaatsster won in Nagano 1998 zowel de 1000 als de 1500 meter?",
+      "answers": [
+        {
+          "text": "Tonny de Jong",
+          "correct": false
+        },
+        {
+          "text": "Marianne Timmer",
+          "correct": true
+        },
+        {
+          "text": "Annamarie Thomas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Timmer veroverde in 2006 nog een derde olympische titel.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_131",
+      "question": "Welke Nederlander won in Nagano 1998 de 5000 en 10.000 meter?",
+      "answers": [
+        {
+          "text": "Rintje Ritsma",
+          "correct": false
+        },
+        {
+          "text": "Bart Veldkamp",
+          "correct": false
+        },
+        {
+          "text": "Gianni Romme",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Romme zette op beide afstanden een wereldrecord neer.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_132",
+      "question": "Welke schaatser, geboren in Nederland, won olympisch brons voor België in 1998?",
+      "answers": [
+        {
+          "text": "Falko Zandstra",
+          "correct": false
+        },
+        {
+          "text": "Bart Veldkamp",
+          "correct": true
+        },
+        {
+          "text": "Leo Visser",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Veldkamp won in 1992 voor Nederland goud op de 10 kilometer.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_133",
+      "question": "Hoe heet de sport waarbij schaatsers op een korte baan tegen elkaar rijden in series?",
+      "answers": [
+        {
+          "text": "Marathonschaatsen",
+          "correct": false
+        },
+        {
+          "text": "Allroundschaatsen",
+          "correct": false
+        },
+        {
+          "text": "Shorttrack",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Suzanne Schulting werd in deze sport olympisch kampioene op de 1000 meter.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_134",
+      "question": "Welke Nederlandse shorttrackster won in 2018 goud op de 1000 meter?",
+      "answers": [
+        {
+          "text": "Suzanne Schulting",
+          "correct": true
+        },
+        {
+          "text": "Jorien ter Mors",
+          "correct": false
+        },
+        {
+          "text": "Yara van Kerkhof",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het was het eerste olympische shorttrackgoud voor Nederland.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_135",
+      "question": "Welke sport wordt gespeeld met een lange houten knuppel, een honk en een werper?",
+      "answers": [
+        {
+          "text": "Lacrosse",
+          "correct": false
+        },
+        {
+          "text": "Honkbal",
+          "correct": true
+        },
+        {
+          "text": "Cricket",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nederland is in Europa een van de sterkste honkballanden, mede dankzij Curaçao en Aruba.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_136",
+      "question": "Van welk Caribisch eiland komt honkballer Andruw Jones, die vele jaren voor de Atlanta Braves speelde?",
+      "answers": [
+        {
+          "text": "Aruba",
+          "correct": false
+        },
+        {
+          "text": "Curaçao",
+          "correct": true
+        },
+        {
+          "text": "Bonaire",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jones won tien jaar op rij de Gold Glove voor zijn veldwerk.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_137",
+      "question": "Welke Amerikaanse basketballer speelde zijn grootste jaren bij de Chicago Bulls met nummer 23?",
+      "answers": [
+        {
+          "text": "Michael Jordan",
+          "correct": true
+        },
+        {
+          "text": "Magic Johnson",
+          "correct": false
+        },
+        {
+          "text": "Larry Bird",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jordan won met de Bulls zes NBA-titels.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_138",
+      "question": "Hoe heet de bekende Belgische trofee voor de beste voetballer van het jaar?",
+      "answers": [
+        {
+          "text": "Gouden Schoen",
+          "correct": true
+        },
+        {
+          "text": "Gouden Fiets",
+          "correct": false
+        },
+        {
+          "text": "Gouden Speer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De prijs wordt sinds 1954 uitgereikt.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_139",
+      "question": "Hoe heet de Vlaamse prijs voor de beste wielrenner van het jaar?",
+      "answers": [
+        {
+          "text": "Gouden Schoen",
+          "correct": false
+        },
+        {
+          "text": "Kristallen Fiets",
+          "correct": false
+        },
+        {
+          "text": "Flandrien",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Flandrien' is in Vlaanderen ook de naam voor een taaie renner die niet opgeeft.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_140",
+      "question": "Welke Nederlander was bondscoach toen Zuid-Korea op het WK van 2002 de halve finale haalde?",
+      "answers": [
+        {
+          "text": "Dick Advocaat",
+          "correct": false
+        },
+        {
+          "text": "Leo Beenhakker",
+          "correct": false
+        },
+        {
+          "text": "Guus Hiddink",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Zuid-Korea werd hij een nationale held.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_141",
+      "question": "Met welke club won trainer Louis van Gaal in 1995 de Champions League?",
+      "answers": [
+        {
+          "text": "Barcelona",
+          "correct": false
+        },
+        {
+          "text": "Ajax",
+          "correct": true
+        },
+        {
+          "text": "AZ",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ajax bleef dat seizoen in de Champions League en de Eredivisie ongeslagen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_142",
+      "question": "Welk dier siert het embleem van de KNVB?",
+      "answers": [
+        {
+          "text": "Leeuw",
+          "correct": true
+        },
+        {
+          "text": "Haan",
+          "correct": false
+        },
+        {
+          "text": "Adelaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De leeuw komt ook voor in het rijkswapen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_143",
+      "question": "Met welk onderdeel eindigt de tienkamp?",
+      "answers": [
+        {
+          "text": "Speerwerpen",
+          "correct": false
+        },
+        {
+          "text": "110 meter horden",
+          "correct": false
+        },
+        {
+          "text": "1500 meter",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De afsluitende 1500 meter is voor veel meerkampers het zwaarste onderdeel.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_144",
+      "question": "Welke Nederlandse snowboardster won in 2010 in Vancouver olympisch goud?",
+      "answers": [
+        {
+          "text": "Nicolien Sauerbreij",
+          "correct": true
+        },
+        {
+          "text": "Cheryl Maas",
+          "correct": false
+        },
+        {
+          "text": "Michelle Dekker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze won de parallelreuzenslalom, waarin twee snowboarders naast elkaar een parcours afdalen.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_145",
+      "question": "Wie won op de Winterspelen van 2002 zowel de 5000 als de 10.000 meter?",
+      "answers": [
+        {
+          "text": "Jochem Uytdehaage",
+          "correct": true
+        },
+        {
+          "text": "Bob de Jong",
+          "correct": false
+        },
+        {
+          "text": "Gianni Romme",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Uytdehaage reed in Salt Lake City twee wereldrecords.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_146",
+      "question": "In welke stad wordt elk jaar in juli de beroemde Vierdaagse gewandeld?",
+      "answers": [
+        {
+          "text": "Nijmegen",
+          "correct": true
+        },
+        {
+          "text": "Apeldoorn",
+          "correct": false
+        },
+        {
+          "text": "Arnhem",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wandelaars leggen vier dagen lang tientallen kilometers per dag af. De laatste dag eindigt met een feestelijke intocht.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_147",
+      "question": "Welke jaarlijkse atletiekwedstrijd in Brussel is vernoemd naar een jong overleden Belgische loper?",
+      "answers": [
+        {
+          "text": "Grote Prijs Gaston Reiff",
+          "correct": false
+        },
+        {
+          "text": "Memorial Roger Moens",
+          "correct": false
+        },
+        {
+          "text": "Memorial Van Damme",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ivo Van Damme won in 1976 twee zilveren medailles en kwam later dat jaar om bij een verkeersongeval.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_148",
+      "question": "Met welke vogels wordt een in België en Nederland bekende wedstrijdsport beoefend?",
+      "answers": [
+        {
+          "text": "Zwaluwen",
+          "correct": false
+        },
+        {
+          "text": "Parkieten",
+          "correct": false
+        },
+        {
+          "text": "Postduiven",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De duiven worden ver van huis losgelaten en de snelste terug naar het hok wint.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_149",
+      "question": "Welke racketsport speel je in een gesloten ruimte, waarbij de bal tegen de muur wordt geslagen?",
+      "answers": [
+        {
+          "text": "Tafeltennis",
+          "correct": false
+        },
+        {
+          "text": "Squash",
+          "correct": true
+        },
+        {
+          "text": "Badminton",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De spelers staan in dezelfde ruimte en slaan om de beurt.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_150",
+      "question": "Welke sport beoefent men met een bal en een net, waarbij de bal niet de grond mag raken en met de handen wordt gespeeld?",
+      "answers": [
+        {
+          "text": "Volleybal",
+          "correct": true
+        },
+        {
+          "text": "Tennis",
+          "correct": false
+        },
+        {
+          "text": "Badminton",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elke ploeg mag de bal hoogstens drie keer spelen voordat hij over het net moet.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_151",
+      "question": "Welke zwemslag is de snelste?",
+      "answers": [
+        {
+          "text": "Vrije slag",
+          "correct": true
+        },
+        {
+          "text": "Schoolslag",
+          "correct": false
+        },
+        {
+          "text": "Vlinderslag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bij de vrije slag kiezen zwemmers vrijwel altijd de borstcrawl.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_152",
+      "question": "Welke atleet zie je hier op de Olympische Spelen van 1936 in Berlijn?",
+      "answers": [
+        {
+          "text": "Jesse Owens",
+          "correct": true
+        },
+        {
+          "text": "Ralph Metcalfe",
+          "correct": false
+        },
+        {
+          "text": "Paavo Nurmi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Owens won in Berlijn vier gouden medailles. Een daarvan was op de 100 meter.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/jesse-owens-1936.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_nl_153",
+      "question": "Welke sport wordt op deze foto uit 1915 beoefend?",
+      "answers": [
+        {
+          "text": "Golf",
+          "correct": false
+        },
+        {
+          "text": "Cricket",
+          "correct": false
+        },
+        {
+          "text": "Honkbal",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De man op de foto, Babe Ruth, begon als werper en werd later beroemd om zijn homeruns.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/babe-ruth.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_nl_154",
+      "question": "Van welke wielerwedstrijd is deze foto uit 1903?",
+      "answers": [
+        {
+          "text": "Parijs-Roubaix",
+          "correct": false
+        },
+        {
+          "text": "De Tour de France",
+          "correct": true
+        },
+        {
+          "text": "De Ronde van Italië",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De eerste Tour telde maar zes etappes, maar die waren vaak honderden kilometers lang.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/tour-de-france-1903.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_nl_155",
+      "question": "Welke sport maakte deze Française in de jaren twintig populair?",
+      "answers": [
+        {
+          "text": "Tennis",
+          "correct": true
+        },
+        {
+          "text": "Hockey",
+          "correct": false
+        },
+        {
+          "text": "Schermen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Suzanne Lenglen won zes keer Wimbledon. Een baan van Roland Garros draagt haar naam.",
+      "category": "Sport",
+      "image_url": "/quizify/static/img/packs/sport/suzanne-lenglen.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "sport_nl_156",
+      "question": "Hoe lang is een marathon?",
+      "type": "estimate",
+      "answer": 42195,
+      "min": 1000,
+      "max": 100000,
+      "unit": "meter",
+      "difficulty": "medium",
+      "fun_fact": "De afstand werd vastgelegd na de Spelen van Londen in 1908.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_157",
+      "question": "Hoe hoog boven de vloer hangt een basketbalring?",
+      "type": "estimate",
+      "answer": 305,
+      "min": 100,
+      "max": 500,
+      "unit": "centimeter",
+      "difficulty": "medium",
+      "fun_fact": "Dat is precies tien voet.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_158",
+      "question": "Hoe lang is de Elfstedentocht ongeveer?",
+      "type": "estimate",
+      "answer": 200,
+      "min": 20,
+      "max": 500,
+      "unit": "kilometer",
+      "difficulty": "medium",
+      "fun_fact": "De tocht is bijna tweehonderd kilometer en voert langs alle elf Friese steden.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_159",
+      "question": "Hoeveel haarspeldbochten telt de klim naar Alpe d'Huez?",
+      "type": "estimate",
+      "answer": 21,
+      "min": 1,
+      "max": 80,
+      "unit": "bochten",
+      "difficulty": "medium",
+      "fun_fact": "De bochten zijn genummerd en dragen de namen van etappewinnaars.",
+      "category": "Sport"
+    },
+    {
+      "id": "sport_nl_160",
+      "question": "Hoe hoog is een tennisnet in het midden?",
+      "type": "estimate",
+      "answer": 91,
+      "min": 20,
+      "max": 200,
+      "unit": "centimeter",
+      "difficulty": "hard",
+      "fun_fact": "Bij de palen is het net hoger, ongeveer 107 centimeter.",
+      "category": "Sport"
+    }
+  ]
+}
