@@ -5,6 +5,38 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.33.0] — 2026-12-28
+
+**Pause, Undo, Play**
+
+Since 1.32.0 Quizify has grown from 13,458 questions in 93 packs to 13,945 in 96.
+
+### 🎤 K-Pop everywhere
+
+New English, Spanish and French packs join the German one, now richer in BTS.
+
+### 🇳🇱 Hallo, Nederlands
+
+Menus and narration speak Dutch; question packs don't yet.
+
+### ⏸️ Take a breather
+
+Wagers, Hot Seat and Lightning rounds can be paused, and the reveal countdown held.
+
+### ✂️ Bad questions
+
+Hosts can void and report a wrong question at the reveal, then remove reported ones on the statistics page.
+
+### 👋 Kick, then undo
+
+Hosts can now remove lobby guests from their phone too. Removal is instant, with five seconds to undo.
+
+### 📦 Pack shelf
+
+Community authors can get credit, and your broken packs now appear as tiles.
+
+Also: smoother animations, a clearer TV pause message, and fixes for Hot Seat phones and a stuck Start button.
+
 ## [1.33.0-RC4] — 2026-12-27
 
 **Pause, Undo, Play**
