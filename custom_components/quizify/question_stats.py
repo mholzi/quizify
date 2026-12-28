@@ -152,13 +152,22 @@ class QuestionStatsService:
 
         Cheap to call after every game end; no-op if nothing changed.
         """
-        if not self._dirty:
-            return
+        # The dirty check sits inside the lock so that a flush on shutdown
+        # waits for a write already in flight instead of returning past it.
         async with self._save_lock:
-            # The serialize runs inside the executor (#304) so the (often
-            # large) ``json.dumps`` is off the event loop, not just the write.
-            if await self._file.save(self._data):
-                self._dirty = False
+            if not self._dirty:
+                return
+            # Cleared before the write: a round recorded while the executor is
+            # encoding may miss this snapshot and must stay dirty (#1605).
+            self._dirty = False
+            saved = False
+            try:
+                # The serialize runs inside the executor (#304) so the (often
+                # large) encode is off the event loop, not just the write.
+                saved = await self._file.save(self._data)
+            finally:
+                if not saved:
+                    self._dirty = True
 
     def _schedule_save(self) -> None:
         """(Re-)arm the debounced write after a recorded round (#588).
@@ -192,6 +201,10 @@ class QuestionStatsService:
             # Superseded by a later round, or cancelled by async_flush() —
             # which persists itself. Nothing to do.
             return
+        # Past the quiet period this task is a writer, not a timer: forget it
+        # so a later round cannot cancel it mid-write and start a second write
+        # on the same .tmp file while the executor is still busy.
+        self._save_timer = None
         await self.save_if_dirty()
 
     async def async_flush(self) -> None:
