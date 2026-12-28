@@ -107,7 +107,7 @@ Quizify automatically adds itself to your Home Assistant sidebar.
 1. Open Home Assistant
 2. Look for **Quizify** in the left sidebar
 3. Click to open the launcher
-4. Hit **"Quizify öffnen"** / **"Open Quizify"** — navigates to `/quizify/admin`. The HA sidebar/header still wraps it; install Quizify as a PWA (next paragraph) if you want a truly chromeless fullscreen launcher.
+4. Choose **Open in Home Assistant** to keep the sidebar and header, or **Open Quizify** for a new browser tab. The Android Companion app opens both options inside Home Assistant.
 
 > **Tip:** If you don't see Quizify in the sidebar, restart Home Assistant.
 
@@ -443,7 +443,7 @@ Quizify speaks your guests' language.
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-746 i18n keys, full parity between all four locales, validated in CI.
+All five languages share the same 747 i18n keys, validated in CI.
 
 ---
 
