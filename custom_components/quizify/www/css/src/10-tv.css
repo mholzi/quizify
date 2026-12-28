@@ -2344,6 +2344,15 @@ body.surface-tv.cursor-idle * {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+    /* #1615: fitTVQuestion sets a type size and measures in the same frame.
+       Even a 0.01ms transition leaves the old size in place for that read,
+       so no size fits and the question shrinks to the 10px floor. */
+    :is(#question-view, #lightning-view) .dashboard-left,
+    :is(#question-view, #lightning-view) .dashboard-left *,
+    :is(#question-view, #lightning-view) .dashboard-left *::before,
+    :is(#question-view, #lightning-view) .dashboard-left *::after {
+        transition: none !important;
+    }
 }
 
 /* ---- Thinking dots (#1584) ----

@@ -5067,6 +5067,12 @@ body.surface-tv.cursor-idle * {
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+    :is(#question-view, #lightning-view) .dashboard-left,
+    :is(#question-view, #lightning-view) .dashboard-left *,
+    :is(#question-view, #lightning-view) .dashboard-left *::before,
+    :is(#question-view, #lightning-view) .dashboard-left *::after {
+        transition: none !important;
+    }
 }
 
 .dashboard-leaderboard .leaderboard-row.has-thinking .leaderboard-name {
