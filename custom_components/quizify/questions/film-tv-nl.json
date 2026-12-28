@@ -1,0 +1,3323 @@
+{
+  "name": "Film en tv",
+  "language": "nl",
+  "theme": "popculture",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "film_nl_001",
+      "question": "Welke film uit 1927 geldt als de eerste lange speelfilm met synchroon gesproken en gezongen scènes, die het tijdperk van de stomme film deed wankelen?",
+      "answers": [
+        {
+          "text": "The Jazz Singer",
+          "correct": true
+        },
+        {
+          "text": "Metropolis",
+          "correct": false
+        },
+        {
+          "text": "Wings",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Maar een klein deel van de film is echt gesproken of gezongen; het meeste werkt nog met tussentitels. Hoofdrolspeler Al Jolson improviseerde de zin 'You ain't heard nothin' yet'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_002",
+      "question": "In wat voor Parijse ruimte vond in december 1895 de beroemde betaalde filmvoorstelling van de gebroeders Lumière plaats?",
+      "answers": [
+        {
+          "text": "Een café",
+          "correct": true
+        },
+        {
+          "text": "Een kerk",
+          "correct": false
+        },
+        {
+          "text": "Een treinstation",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hun films duurden maar zo'n 50 seconden, omdat er in de Cinématographe ongeveer 17 meter film paste.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_003",
+      "question": "Welke film uit 1935 was de eerste lange speelfilm met acteurs die helemaal in driestroken-Technicolor werd gedraaid?",
+      "answers": [
+        {
+          "text": "Becky Sharp",
+          "correct": true
+        },
+        {
+          "text": "Gone with the Wind",
+          "correct": false
+        },
+        {
+          "text": "The Adventures of Robin Hood",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rouben Mamoulian regisseerde de bewerking van Thackerays 'Vanity Fair'. Driestroken-Technicolor belichtte drie aparte zwart-witnegatieven, één per primaire kleur.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_004",
+      "question": "Hoe heetten de regels voor zelfcensuur die de Hollywoodstudio's van de jaren dertig tot eind jaren zestig volgden?",
+      "answers": [
+        {
+          "text": "De Hays Code",
+          "correct": true
+        },
+        {
+          "text": "De Comstock Code",
+          "correct": false
+        },
+        {
+          "text": "De Warner Pledge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze zijn vernoemd naar Will H. Hays, oud-minister van Posterijen en later baas van de filmindustrie. Zelfs voor het woordje 'damn' aan het eind van Gone with the Wind was speciale toestemming nodig.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_005",
+      "question": "Welke komiek uit de stomme film kreeg vanwege zijn uitgestreken gezicht de bijnaam 'The Great Stone Face'?",
+      "answers": [
+        {
+          "text": "Buster Keaton",
+          "correct": true
+        },
+        {
+          "text": "Charlie Chaplin",
+          "correct": false
+        },
+        {
+          "text": "Harold Lloyd",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Steamboat Bill, Jr. (1928) valt de gevel van een huis van twee ton over hem heen; hij staat precies waar een open zolderraam met maar een paar centimeter speling passeert.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_006",
+      "question": "Welke komiek bungelde in Safety Last! (1923) aan de wijzerplaat van een klok, hoog boven een straat?",
+      "answers": [
+        {
+          "text": "Harold Lloyd",
+          "correct": true
+        },
+        {
+          "text": "Buster Keaton",
+          "correct": false
+        },
+        {
+          "text": "Fatty Arbuckle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lloyd had in 1919 bij een ongeluk met een nepbom een duim en wijsvinger verloren en deed de stunt met een speciale handschoenprothese.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_007",
+      "question": "Welke Duitse stomme film uit 1927 bracht een van de eerste onvergetelijke robots in de cinema: een machinale dubbelgangster van een vrouw genaamd Maria?",
+      "answers": [
+        {
+          "text": "Metropolis",
+          "correct": true
+        },
+        {
+          "text": "Nosferatu",
+          "correct": false
+        },
+        {
+          "text": "M",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fritz Langs oorspronkelijke versie werd lang als verloren beschouwd. In 2008 dook in een filmmuseum in Buenos Aires een bijna complete 16mm-kopie op.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_008",
+      "question": "Welke film won de allereerste Oscar voor 'Outstanding Picture'?",
+      "answers": [
+        {
+          "text": "Wings",
+          "correct": true
+        },
+        {
+          "text": "The Jazz Singer",
+          "correct": false
+        },
+        {
+          "text": "Sunrise",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het is een stomme film over luchtgevechten in de Eerste Wereldoorlog. Sindsdien won maar één grotendeels stomme film beste film: het Franse The Artist in 2011.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_009",
+      "question": "Welke krantenmagnaat was de nauwelijks verhulde inspiratie voor de hoofdfiguur van Citizen Kane (1941)?",
+      "answers": [
+        {
+          "text": "William Randolph Hearst",
+          "correct": true
+        },
+        {
+          "text": "Joseph Pulitzer",
+          "correct": false
+        },
+        {
+          "text": "Lord Northcliffe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hearsts kranten probeerden de film te smoren door geen advertenties te plaatsen. Regisseur en hoofdrolspeler Orson Welles was nog maar 25 toen hij uitkwam.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_010",
+      "question": "Door hoeveel mensen tegelijk kon je naar Edisons Kinetoscoop uit de jaren 1890 kijken, het eerste commerciële kijktoestel voor bewegende beelden?",
+      "answers": [
+        {
+          "text": "Eén",
+          "correct": true
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer twintig",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je keek door een kijkgaatje naar een filmlus. De films werden opgenomen in de 'Black Maria', een studio bekleed met teerpapier die met de zon meedraaide.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_011",
+      "question": "Hoe werd het geluid van The Jazz Singer (1927) in de bioscoop afgespeeld?",
+      "answers": [
+        {
+          "text": "Van grote platen die gelijk liepen met de projector",
+          "correct": true
+        },
+        {
+          "text": "Van een magneetstrook op de film",
+          "correct": false
+        },
+        {
+          "text": "Door een orkest met een cuesheet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Vitaphone-systeem gebruikte platen van 16 inch die op 33⅓ toeren draaiden, de eerste grootschalige toepassing van die snelheid. Sprong de naald, dan liepen beeld en geluid uit elkaar.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_012",
+      "question": "Waarvan waren de Oscarbeeldjes tijdens het metaaltekort van de Tweede Wereldoorlog, van 1943 tot 1945, gemaakt?",
+      "answers": [
+        {
+          "text": "Beschilderd gips",
+          "correct": true
+        },
+        {
+          "text": "Hout",
+          "correct": false
+        },
+        {
+          "text": "Karton",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Na de oorlog konden winnaars hun gipsen beeldje inruilen voor een echt metalen exemplaar.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_013",
+      "question": "Welke film van Charlie Chaplin was zijn eerste met volledig gesproken dialoog, ondanks zijn lange weerstand tegen de geluidsfilm?",
+      "answers": [
+        {
+          "text": "The Great Dictator",
+          "correct": true
+        },
+        {
+          "text": "Modern Times",
+          "correct": false
+        },
+        {
+          "text": "City Lights",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Chaplin en Adolf Hitler werden in april 1889 vier dagen na elkaar geboren. Chaplin zei later dat hij de film niet had kunnen maken als hij van de gruwelen in de kampen had geweten.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_014",
+      "question": "Welke horrorster van de stomme film kreeg de bijnaam 'The Man of a Thousand Faces' vanwege de make-up die hij zelf aanbracht?",
+      "answers": [
+        {
+          "text": "Lon Chaney",
+          "correct": true
+        },
+        {
+          "text": "Boris Karloff",
+          "correct": false
+        },
+        {
+          "text": "Bela Lugosi",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Chaney schreef eind jaren twintig het lemma over filmmake-up voor de Encyclopaedia Britannica.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_015",
+      "question": "Welk bijbelepos uit 1953 was de eerste speelfilm in het breedbeeldsysteem CinemaScope?",
+      "answers": [
+        {
+          "text": "The Robe",
+          "correct": true
+        },
+        {
+          "text": "Ben-Hur",
+          "correct": false
+        },
+        {
+          "text": "Quo Vadis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "CinemaScope was gebaseerd op de anamorfe lens van de Fransman Henri Chrétien uit de jaren twintig. Fox kocht de rechten om kijkers van de televisie terug te lokken.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_016",
+      "question": "Welk oerwoudavontuur uit 1952 startte de 3D-rage van de jaren vijftig, met de slogan 'A lion in your lap!'?",
+      "answers": [
+        {
+          "text": "Bwana Devil",
+          "correct": true
+        },
+        {
+          "text": "House of Wax",
+          "correct": false
+        },
+        {
+          "text": "Creature from the Black Lagoon",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De film werd gedraaid met 3D-camera's met gepolariseerd licht. De latere hits House of Wax en Creature from the Black Lagoon liftten mee op de golf.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_017",
+      "question": "Wat moesten de grote Hollywoodstudio's verkopen na een uitspraak van het Amerikaanse Hooggerechtshof in 1948?",
+      "answers": [
+        {
+          "text": "Hun bioscoopketens",
+          "correct": true
+        },
+        {
+          "text": "Hun sterrencontracten",
+          "correct": false
+        },
+        {
+          "text": "Hun studiohallen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zaak United States v. Paramount Pictures maakte een einde aan studio's die eigenaar waren van de bioscopen die hun films draaiden, en aan het gedwongen afnemen van filmpakketten.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_018",
+      "question": "De fotoreeksen van Eadweard Muybridge uit de jaren 1870 beslechtten een oude discussie over galopperende paarden. Wat lieten ze zien?",
+      "answers": [
+        {
+          "text": "Op een bepaald moment zijn alle vier de hoeven van de grond",
+          "correct": true
+        },
+        {
+          "text": "Er raakt altijd minstens één hoef de grond",
+          "correct": false
+        },
+        {
+          "text": "De voorbenen zijn in de lucht altijd naar voren gestrekt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leland Stanford huurde Muybridge in. Het paard zweeft als de benen onder het lijf zijn gevouwen, niet gestrekt zoals schilders eeuwenlang hadden getekend.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_019",
+      "question": "Waarom was het oude celluloidnitraatfilmmateriaal zo'n gevaar voor filmarchieven?",
+      "answers": [
+        {
+          "text": "Het kon zelfs onder water blijven branden",
+          "correct": true
+        },
+        {
+          "text": "Het werd vloeibaar bij kamertemperatuur",
+          "correct": false
+        },
+        {
+          "text": "Het kromp binnen een jaar tot de helft",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nitraatfilm levert bij het branden zijn eigen zuurstof. Branden in opslagkluizen vernietigden talloze stomme films; het meeste is later op veiliger materiaal overgezet.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_020",
+      "question": "Scenarioschrijver Dalton Trumbo stond in de jaren vijftig op de zwarte lijst. Hoe won hij toch een Oscar voor The Brave One?",
+      "answers": [
+        {
+          "text": "Hij schreef het onder het pseudoniem Robert Rich",
+          "correct": true
+        },
+        {
+          "text": "Een studiobaas diende zijn script onder eigen naam in",
+          "correct": false
+        },
+        {
+          "text": "Hij won door bijgeschreven stemmen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Trumbo kreeg pas met Spartacus (1960) weer zijn naam op het scherm. In 1975 overhandigde de Academy hem de Oscar die onder de valse naam was toegekend.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_021",
+      "question": "Hoe werd de Spaanstalige versie van Universals Dracula (1931) gemaakt?",
+      "answers": [
+        {
+          "text": "'s Nachts in dezelfde decors met een andere cast en ploeg",
+          "correct": true
+        },
+        {
+          "text": "De Engelse versie werd door de oorspronkelijke acteurs ingesproken",
+          "correct": false
+        },
+        {
+          "text": "Ze werd in Madrid met lokale decors gedraaid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Engelse ploeg ging 's avonds naar huis en de Spaanse nam de decors over. Sommige critici vinden de Spaanse versie vlotter dan die met Bela Lugosi.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_022",
+      "question": "Hoe heette het procedé met drie schermen dat Abel Gance gebruikte voor de finale van zijn epos Napoléon uit 1927?",
+      "answers": [
+        {
+          "text": "Polyvision",
+          "correct": true
+        },
+        {
+          "text": "Cinerama",
+          "correct": false
+        },
+        {
+          "text": "Vitascope",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Voor het slot toonden drie projectoren een panorama over drie schermen naast elkaar. Gance bond camera's op de rug van een paard en liet ze aan een slinger zwaaien.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_023",
+      "question": "Welke kindster kreeg in 1935 een miniatuur-Oscar?",
+      "answers": [
+        {
+          "text": "Shirley Temple",
+          "correct": true
+        },
+        {
+          "text": "Judy Garland",
+          "correct": false
+        },
+        {
+          "text": "Mickey Rooney",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het was de eerste jeugdprijs. Mickey Rooney en Judy Garland kregen een paar jaar later zo'n zelfde mini-beeldje.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_024",
+      "question": "Welke ongewone toegangsregel eiste Alfred Hitchcock voor Psycho (1960)?",
+      "answers": [
+        {
+          "text": "Niemand mocht naar binnen nadat de film was begonnen",
+          "correct": true
+        },
+        {
+          "text": "Bezoekers moesten een leeftijdsverklaring tekenen",
+          "correct": false
+        },
+        {
+          "text": "Niemand mocht op de eerste rij zitten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Toen liepen mensen vaak halverwege een film binnen en bleven tot het programma weer rond was. Bioscopen plaatsten borden en kartonnen Hitchcocks om de regel te handhaven.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_025",
+      "question": "Hoe testte uitvinder Richard Hollingshead op zijn eigen oprit zijn idee van een drive-inbioscoop?",
+      "answers": [
+        {
+          "text": "Hij spijkerde een doek aan bomen en zette een projector op zijn auto",
+          "correct": true
+        },
+        {
+          "text": "Hij projecteerde een film op de zijkant van een schuur",
+          "correct": false
+        },
+        {
+          "text": "Hij huurde een filmdoek op een kermis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn eerste echte drive-in opende in 1933 in Camden, New Jersey. In hetzelfde jaar kreeg hij er patent op.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_026",
+      "question": "Hoe heet het standaardgeluidseffect van een schreeuwende man, voor het eerst opgenomen voor de western Distant Drums uit 1951 en daarna in honderden films hergebruikt?",
+      "answers": [
+        {
+          "text": "De Wilhelmschreeuw",
+          "correct": true
+        },
+        {
+          "text": "De Howdy-gil",
+          "correct": false
+        },
+        {
+          "text": "De Warner-jammerkreet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij is genoemd naar soldaat Wilhelm, een personage dat hem slaakt in The Charge at Feather River (1953). Geluidsmakers stopten hem in alles van Star Wars tot Toy Story.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_027",
+      "question": "Wat slaan foleyartiesten van oudsher tegen elkaar om het geluid van galopperende paarden na te doen?",
+      "answers": [
+        {
+          "text": "Kokosnoothelften",
+          "correct": true
+        },
+        {
+          "text": "Deegrollers",
+          "correct": false
+        },
+        {
+          "text": "Fietsbellen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Foley is vernoemd naar Jack Foley, een pionier bij Universal die geluiden live opnam terwijl hij naar de film keek.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_028",
+      "question": "Welke groente breken foleyartiesten vaak om het geluid van brekende botten na te doen?",
+      "answers": [
+        {
+          "text": "Bleekselderij",
+          "correct": true
+        },
+        {
+          "text": "Komkommer",
+          "correct": false
+        },
+        {
+          "text": "Banaan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Foleyartiesten bouwen hele geluidswerelden uit huishoudspullen. Voetstappen in de sneeuw maken ze bijvoorbeeld door in een zak maizena te knijpen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_029",
+      "question": "Hoe noemde de ploeg de humeurige mechanische haai in Jaws (1975)?",
+      "answers": [
+        {
+          "text": "Bruce",
+          "correct": true
+        },
+        {
+          "text": "Larry",
+          "correct": false
+        },
+        {
+          "text": "Sid",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij was vernoemd naar Bruce Ramer, de advocaat van regisseur Steven Spielberg. De haai ging door het zoute water zo vaak kapot dat hij veel minder te zien is dan gepland, wat de film enger maakte.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_030",
+      "question": "Wat stond in de douchescène van Psycho (1960), in zwart-wit, voor bloed door?",
+      "answers": [
+        {
+          "text": "Chocoladesiroop",
+          "correct": true
+        },
+        {
+          "text": "Tomatensoep",
+          "correct": false
+        },
+        {
+          "text": "Bietensap",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De scène duurt nog geen minuut, maar vroeg zo'n 78 camerastandpunten en 52 cuts.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_031",
+      "question": "Een dierentuinbeer genaamd Tarik leverde een deel van de stem van welk Star Wars-personage?",
+      "answers": [
+        {
+          "text": "Chewbacca",
+          "correct": true
+        },
+        {
+          "text": "R2-D2",
+          "correct": false
+        },
+        {
+          "text": "Jabba de Hutt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Geluidsontwerper Ben Burtt nam Tarik op en mengde de beer met andere dierengeluiden tot Chewbacca's gegrom.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_032",
+      "question": "Het geluid van welk dier werd mee verwerkt in de brul van de Tyrannosaurus rex in Jurassic Park (1993)?",
+      "answers": [
+        {
+          "text": "Een babyolifant",
+          "correct": true
+        },
+        {
+          "text": "Een grizzlybeer",
+          "correct": false
+        },
+        {
+          "text": "Een gorilla",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Geluidsontwerper Gary Rydstrom mengde het met een tijger en een alligator. In de geluiden van de raptors zitten parende schildpadden.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_033",
+      "question": "Welke meester van stop-motion animeerde de vechtende skeletten in Jason and the Argonauts (1963)?",
+      "answers": [
+        {
+          "text": "Ray Harryhausen",
+          "correct": true
+        },
+        {
+          "text": "Willis O'Brien",
+          "correct": false
+        },
+        {
+          "text": "Phil Tippett",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het skeletgevecht duurt maar een paar minuten, maar kostte ongeveer vier en een halve maand animatiewerk.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_034",
+      "question": "Hoe groot was de Kong-pop die voor het grootste deel van King Kong (1933) werd geanimeerd?",
+      "answers": [
+        {
+          "text": "Ongeveer 45 cm",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 1,80 meter",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 90 cm",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het model met metalen skelet van Willis O'Brien was bekleed met konijnenbont. De vingerafdrukken van de animators bleven erin staan en zie je als rimpelingen op het doek.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_035",
+      "question": "Met wat voor instrument werden de krijsende vogelgeluiden in Hitchcocks The Birds (1963) gemaakt, een film zonder gewone filmmuziek?",
+      "answers": [
+        {
+          "text": "Een vroeg elektronisch instrument, het Trautonium",
+          "correct": true
+        },
+        {
+          "text": "Een theremin",
+          "correct": false
+        },
+        {
+          "text": "Een pijporgel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Oskar Sala, een Duitse pionier in elektronische muziek, maakte de geluiden. Componist Bernard Herrmann was geluidsadviseur.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_036",
+      "question": "Welke acteur zou oorspronkelijk de Blikken Man in The Wizard of Oz spelen, maar moest stoppen nadat de aluminiummake-up zijn longen had aangetast?",
+      "answers": [
+        {
+          "text": "Buddy Ebsen",
+          "correct": true
+        },
+        {
+          "text": "Ray Bolger",
+          "correct": false
+        },
+        {
+          "text": "Jack Haley",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jack Haley nam de rol over. De make-up werd een aluminiumpasta, maar ook Haley kreeg er een oogontsteking van.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_037",
+      "question": "In welk land werd het grootste deel van Apocalypse Now opgenomen, als decor voor Vietnam?",
+      "answers": [
+        {
+          "text": "De Filipijnen",
+          "correct": true
+        },
+        {
+          "text": "Thailand",
+          "correct": false
+        },
+        {
+          "text": "Mexico",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De helikopters kwamen van de Filipijnse luchtmacht en werden soms midden in een opname weggeroepen om tegen rebellen te vechten. Een tyfoon vernielde ook de decors.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_038",
+      "question": "Voor welke film van Werner Herzog sleepte de ploeg echt een stoomschip over een berg in het Peruaanse oerwoud?",
+      "answers": [
+        {
+          "text": "Fitzcarraldo",
+          "correct": true
+        },
+        {
+          "text": "Aguirre, der Zorn Gottes",
+          "correct": false
+        },
+        {
+          "text": "Cobra Verde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De eerste hoofdrolspeler Jason Robards werd ziek en Mick Jagger, die een bijrol had, moest weg voor een tour van The Rolling Stones. Klaus Kinski nam de hoofdrol over.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_039",
+      "question": "Waarom had Hitchcock in zijn 'in één shot' gedraaide film Rope (1948) verborgen knippen nodig, bijvoorbeeld op een donkere rug of jas?",
+      "answers": [
+        {
+          "text": "Een filmrol in de camera ging maar zo'n tien minuten mee",
+          "correct": true
+        },
+        {
+          "text": "De acteurs konden geen langere scènes onthouden",
+          "correct": false
+        },
+        {
+          "text": "De studiolampen raakten na een paar minuten oververhit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Rope was Hitchcocks eerste kleurenfilm. Muren en meubels konden opzij worden geschoven, zodat de camera door het appartement kon glijden.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_040",
+      "question": "Wat werd voor het grootste deel van de cast verzwegen vóór de opname van de scène met het wezen uit de borstkas in Alien (1979)?",
+      "answers": [
+        {
+          "text": "Dat er bloed op ze zou spuiten",
+          "correct": true
+        },
+        {
+          "text": "Dat het decor zou schudden",
+          "correct": false
+        },
+        {
+          "text": "Dat de scène in het script stond",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hun geschrokken reacties in de film zijn echt. John Hurt lag met zijn lichaam door een gat in de tafel terwijl het wezen door zijn shirt omhoog werd geduwd.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_041",
+      "question": "Hoe werden in de slaapkamerscènes van The Exorcist (1973) de ademwolkjes van de acteurs zichtbaar gemaakt?",
+      "answers": [
+        {
+          "text": "De set werd tot ver onder nul gekoeld",
+          "correct": true
+        },
+        {
+          "text": "Met droogijs in de mond",
+          "correct": false
+        },
+        {
+          "text": "Met later toegevoegde digitale effecten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De ploeg droeg tussen de opnames winterkleding. Ellen Burstyn bezeerde haar rug bij een stunt aan een kabel, en haar echte schreeuw bleef in de film.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_042",
+      "question": "Welke film van Stanley Kubrick gebruikte lenzen die oorspronkelijk voor NASA waren gemaakt, om scènes bij alleen kaarslicht te filmen?",
+      "answers": [
+        {
+          "text": "Barry Lyndon",
+          "correct": true
+        },
+        {
+          "text": "2001: A Space Odyssey",
+          "correct": false
+        },
+        {
+          "text": "Full Metal Jacket",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het waren Zeiss-lenzen met een extreem groot diafragma van f/0.7, gemaakt voor het Apolloprogramma. Kubrick kocht ze en liet ze aanpassen voor een filmcamera.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_043",
+      "question": "Hoe werden de landschappen in het deel 'The Dawn of Man' van 2001: A Space Odyssey gemaakt?",
+      "answers": [
+        {
+          "text": "Met voorprojectie op een reflecterend scherm",
+          "correct": true
+        },
+        {
+          "text": "Met geschilderde achtergronden op glas",
+          "correct": false
+        },
+        {
+          "text": "Met bluescreen-compositie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het reflecterende Scotchlite-scherm kaatste het licht terug naar de lens, zodat het geprojecteerde beeld naadloos aansloot op de voorgrond.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_044",
+      "question": "Welk dier aait Marlon Brando in de openingsscène van The Godfather (1972)?",
+      "answers": [
+        {
+          "text": "Een kat",
+          "correct": true
+        },
+        {
+          "text": "Een hond",
+          "correct": false
+        },
+        {
+          "text": "Een papegaai",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De kat stond niet in het script. Coppola vond hem rondzwervend in de studio en zette hem vlak voor de opname op Brando's schoot.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_045",
+      "question": "Hoe kreeg Alfred Hitchcock zijn cameo in Lifeboat (1944), een film die zich helemaal in een kleine boot afspeelt?",
+      "answers": [
+        {
+          "text": "In een krantenadvertentie voor een vermageringsmiddel",
+          "correct": true
+        },
+        {
+          "text": "Als stem op de radio",
+          "correct": false
+        },
+        {
+          "text": "Als voorbijdrijvend lijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hij was net flink afgevallen, dus zijn voor-en-nafoto's verschenen in een nepadvertentie voor 'Reduco-Obesity Slayer'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_046",
+      "question": "Welke filmtechniek gebruikt filters en onderbelichting om opnames overdag op een maanverlichte nacht te laten lijken?",
+      "answers": [
+        {
+          "text": "Day for night",
+          "correct": true
+        },
+        {
+          "text": "Dutch angle",
+          "correct": false
+        },
+        {
+          "text": "Match cut",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In het Frans heet dit 'la nuit américaine'. François Truffaut noemde er zijn film over filmmaken uit 1973 naar, in het Engels Day for Night.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_047",
+      "question": "Welke film van Hitchcock uit 1958 introduceerde de cameratruc waarbij de achtergrond uitrekt terwijl het onderwerp even groot blijft?",
+      "answers": [
+        {
+          "text": "Vertigo",
+          "correct": true
+        },
+        {
+          "text": "Rear Window",
+          "correct": false
+        },
+        {
+          "text": "Psycho",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De truc heet de dolly zoom. In Jaws werd hij later gebruikt voor het moment waarop de politiechef beseft dat er een haai aanvalt op het strand.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_048",
+      "question": "Welke uitvinding om de camera te stabiliseren maakte de vloeiende, meerennende beelden van Rocky op de trappen in Rocky (1976) mogelijk?",
+      "answers": [
+        {
+          "text": "De Steadicam",
+          "correct": true
+        },
+        {
+          "text": "De camerawagen",
+          "correct": false
+        },
+        {
+          "text": "De camerakraan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Uitvinder Garrett Brown bediende het apparaat zelf. Kubrick gebruikte het voor de achtervolgingen door de hotelgangen in The Shining.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_049",
+      "question": "Waarom schiet Indiana Jones in Raiders of the Lost Ark gewoon de man met het zwaard neer?",
+      "answers": [
+        {
+          "text": "Harrison Ford had dysenterie en een lang gevecht werd geschrapt",
+          "correct": true
+        },
+        {
+          "text": "Het zwaard brak op de eerste draaidag",
+          "correct": false
+        },
+        {
+          "text": "De studio vond de scène te gewelddadig",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gepland was een uitgebreid gevecht zweep tegen zwaard, van meerdere dagen. De korte versie werd een van de grootste lachers van de film.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_050",
+      "question": "De 'bullet time'-beelden in The Matrix (1999) werden gemaakt met een opstelling van wat?",
+      "answers": [
+        {
+          "text": "Fotocamera's die na elkaar afgaan",
+          "correct": true
+        },
+        {
+          "text": "Eén camera die over een rail draait",
+          "correct": false
+        },
+        {
+          "text": "Puur computeranimatie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Michel Gondry had in 1995 een vergelijkbare techniek gebruikt in de clip 'Like a Rolling Stone' van The Rolling Stones.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_051",
+      "question": "Welke Japanse klassieker uit 1954 kreeg in 1960 een Hollywoodremake als de western The Magnificent Seven?",
+      "answers": [
+        {
+          "text": "Seven Samurai",
+          "correct": true
+        },
+        {
+          "text": "Rashomon",
+          "correct": false
+        },
+        {
+          "text": "Ran",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Akira Kurosawa was zo blij met de western dat hij regisseur John Sturges een ceremonieel zwaard cadeau deed.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_052",
+      "question": "Welke film van Kurosawa remaakte Sergio Leone zonder toestemming als A Fistful of Dollars (1964)?",
+      "answers": [
+        {
+          "text": "Yojimbo",
+          "correct": true
+        },
+        {
+          "text": "Ran",
+          "correct": false
+        },
+        {
+          "text": "Sanjuro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kurosawa's studio spande een zaak aan en kreeg bij de schikking een deel van de wereldwijde winst. Yojimbo was zelf geïnspireerd op Amerikaanse hardboiled misdaadromans.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_053",
+      "question": "Welke Japanse film uit 1950 gaf zijn naam aan de vertelvorm waarin dezelfde gebeurtenis in tegenstrijdige versies wordt verteld?",
+      "answers": [
+        {
+          "text": "Rashomon",
+          "correct": true
+        },
+        {
+          "text": "Ikiru",
+          "correct": false
+        },
+        {
+          "text": "Throne of Blood",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De film won in 1951 de hoofdprijs in Venetië en een ere-Oscar, en maakte het westerse publiek bekend met de Japanse cinema.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_054",
+      "question": "Welke Sovjet-stomme film maakte de scène op de trappen in de haven van Odessa beroemd?",
+      "answers": [
+        {
+          "text": "Pantserkruiser Potjomkin",
+          "correct": true
+        },
+        {
+          "text": "Oktober",
+          "correct": false
+        },
+        {
+          "text": "De moeder",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het bloedbad op de trappen heeft zo nooit plaatsgevonden; regisseur Sergej Eisenstein verzon het voor het dramatische effect.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_055",
+      "question": "Tot welke naoorlogse Italiaanse stroming, bekend om amateuracteurs en echte straten, behoort Fietsendieven (1948)?",
+      "answers": [
+        {
+          "text": "Neorealisme",
+          "correct": true
+        },
+        {
+          "text": "De nouvelle vague",
+          "correct": false
+        },
+        {
+          "text": "Dogma 95",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hoofdrolspeler Lamberto Maggiorani was fabrieksarbeider, geen opgeleid acteur.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_056",
+      "question": "Van welke regisseur was het debuut Les Quatre Cents Coups (1959), dat de Franse nouvelle vague mee op gang bracht?",
+      "answers": [
+        {
+          "text": "François Truffaut",
+          "correct": true
+        },
+        {
+          "text": "Jean Renoir",
+          "correct": false
+        },
+        {
+          "text": "Claude Chabrol",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Truffaut was daarvoor een scherpe criticus bij het blad Cahiers du Cinéma. De film is opgedragen aan zijn mentor André Bazin, die stierf toen de opnames begonnen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_057",
+      "question": "Welke film was de eerste niet-Engelstalige die de Oscar voor beste film won?",
+      "answers": [
+        {
+          "text": "Parasite",
+          "correct": true
+        },
+        {
+          "text": "Roma",
+          "correct": false
+        },
+        {
+          "text": "Crouching Tiger, Hidden Dragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Zuid-Koreaanse film van Bong Joon-ho won ook de Gouden Palm in Cannes. Roma en Crouching Tiger waren genomineerd, maar wonnen niet.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_058",
+      "question": "Welke Japanse regisseur stond erom bekend de camera heel laag te zetten, ongeveer op ooghoogte van iemand die op een tatami zit?",
+      "answers": [
+        {
+          "text": "Yasujirō Ozu",
+          "correct": true
+        },
+        {
+          "text": "Kenji Mizoguchi",
+          "correct": false
+        },
+        {
+          "text": "Akira Kurosawa",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn Tokyo Story (1953) stond in 2012 bovenaan de peiling onder regisseurs van het blad Sight & Sound.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_059",
+      "question": "Welke Indiase film uit 1957 was de eerste uit dat land die werd genomineerd voor de Oscar voor beste buitenlandse film?",
+      "answers": [
+        {
+          "text": "Mother India",
+          "correct": true
+        },
+        {
+          "text": "Pather Panchali",
+          "correct": false
+        },
+        {
+          "text": "Sholay",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het was een remake van regisseur Mehboob Khans eigen film Aurat uit 1940.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_060",
+      "question": "Hoe hield Satyajit Ray zijn debuut Pather Panchali gaande toen het geld op was?",
+      "answers": [
+        {
+          "text": "Hij verpandde de sieraden van zijn vrouw",
+          "correct": true
+        },
+        {
+          "text": "Hij won de loterij",
+          "correct": false
+        },
+        {
+          "text": "Hij verkocht de filmstudio van de familie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Uiteindelijk betaalde de regering van West-Bengalen het laatste stuk. De film won in 1956 in Cannes de prijs voor 'beste menselijk document'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_061",
+      "question": "Welk klassiek stuk fluit de kindermoordenaar in M (1931) van Fritz Lang?",
+      "answers": [
+        {
+          "text": "'In de hal van de bergkoning'",
+          "correct": true
+        },
+        {
+          "text": "'Ode aan de vreugde'",
+          "correct": false
+        },
+        {
+          "text": "'De vlucht van de hommel'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Peter Lorre kon niet fluiten; volgens de overlevering floot Lang het zelf.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_062",
+      "question": "Tot welk spel daagt de ridder in Ingmar Bergmans The Seventh Seal (1957) de Dood uit?",
+      "answers": [
+        {
+          "text": "Schaken",
+          "correct": true
+        },
+        {
+          "text": "Dobbelen",
+          "correct": false
+        },
+        {
+          "text": "Backgammon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bergman haalde het beeld uit middeleeuwse kerkschilderingen van de Dood die schaak speelt.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_063",
+      "question": "Welke film van Bruce Lee ging in Hongkong in première, enkele dagen na zijn dood in 1973?",
+      "answers": [
+        {
+          "text": "Enter the Dragon",
+          "correct": true
+        },
+        {
+          "text": "Fist of Fury",
+          "correct": false
+        },
+        {
+          "text": "The Way of the Dragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lee heeft de voltooide film nooit gezien, en zijn project Game of Death bleef onaf.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_064",
+      "question": "Van welk land heeft de filmindustrie de bijnaam 'Nollywood'?",
+      "answers": [
+        {
+          "text": "Nigeria",
+          "correct": true
+        },
+        {
+          "text": "Namibië",
+          "correct": false
+        },
+        {
+          "text": "Nepal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De direct op video uitgebrachte film Living in Bondage uit 1992 geldt vaak als het begin van de videofilmgolf.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_065",
+      "question": "De bijnaam 'Bollywood' combineert Hollywood met de vroegere naam van welke stad?",
+      "answers": [
+        {
+          "text": "Bombay",
+          "correct": true
+        },
+        {
+          "text": "Calcutta",
+          "correct": false
+        },
+        {
+          "text": "Madras",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Andere Indiase filmindustrieën kregen soortgelijke namen: Tollywood begon in de wijk Tollygunge in Calcutta, en Kollywood komt van Kodambakkam in Chennai.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_066",
+      "question": "Welke van deze zaken was verboden volgens de 'kuisheidsgelofte' van de Deense Dogma 95-beweging?",
+      "answers": [
+        {
+          "text": "Toegevoegde muziek die niet bij de scène hoort",
+          "correct": true
+        },
+        {
+          "text": "Camera's uit de hand",
+          "correct": false
+        },
+        {
+          "text": "Filmen op locatie",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Lars von Trier en Thomas Vinterberg schreven de regels; Festen (1998) van Vinterberg was de eerste Dogmafilm.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_067",
+      "question": "In de woestijn van Almería werden veel 'spaghettiwesterns' opgenomen. In welk land ligt die?",
+      "answers": [
+        {
+          "text": "Spanje",
+          "correct": true
+        },
+        {
+          "text": "Griekenland",
+          "correct": false
+        },
+        {
+          "text": "Marokko",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hetzelfde landschap stond in Indiana Jones and the Last Crusade voor het Midden-Oosten door.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_068",
+      "question": "In welke toestand zou Gene Kelly zijn geweest toen hij het titelnummer van Singin' in the Rain filmde?",
+      "answers": [
+        {
+          "text": "Hij had koorts",
+          "correct": true
+        },
+        {
+          "text": "Hij had een verstuikte enkel",
+          "correct": false
+        },
+        {
+          "text": "Hij was dronken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tegenspeelster Debbie Reynolds was 19 en had nauwelijks gedanst. Kelly regisseerde de film samen met Stanley Donen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_069",
+      "question": "Waarom werd Some Like It Hot (1959) in zwart-wit gedraaid?",
+      "answers": [
+        {
+          "text": "Bij kleurtests zag de make-up van de twee hoofdrolspelers er groen uit",
+          "correct": true
+        },
+        {
+          "text": "Om geld te besparen",
+          "correct": false
+        },
+        {
+          "text": "De studio had geen kleurenfilm meer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Billy Wilders komedie eindigt met de zin 'Nobody's perfect'. Tony Curtis en Jack Lemmon zijn het grootste deel van de film als vrouw verkleed.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_070",
+      "question": "Welk instrument speelt het onmiskenbare thema van The Third Man (1949)?",
+      "answers": [
+        {
+          "text": "De citer",
+          "correct": true
+        },
+        {
+          "text": "De accordeon",
+          "correct": false
+        },
+        {
+          "text": "De mondharmonica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Componist Anton Karas werd ontdekt in een Weense wijnherberg. Orson Welles schreef zelf zijn beroemde koekoeksklokmonoloog, die de Zwitserse geschiedenis fout heeft.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_071",
+      "question": "Waar werd Casablanca (1942) eigenlijk opgenomen?",
+      "answers": [
+        {
+          "text": "In een studio in Burbank, Californië",
+          "correct": true
+        },
+        {
+          "text": "In Casablanca, Marokko",
+          "correct": false
+        },
+        {
+          "text": "In Algiers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Niemand van cast of ploeg reisde naar Afrika. De vliegveldscène werd in een studiohal gedraaid, met een nagebouwd vliegtuig.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_072",
+      "question": "Welke film haalde Stanley Kubrick in 1973 zelf uit de Britse bioscopen, waarna hij tientallen jaren niet in Groot-Brittannië te zien was?",
+      "answers": [
+        {
+          "text": "A Clockwork Orange",
+          "correct": true
+        },
+        {
+          "text": "Lolita",
+          "correct": false
+        },
+        {
+          "text": "The Shining",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pas in 2000, na Kubricks dood, kwam de film terug in de Britse bioscopen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_073",
+      "question": "In welk Scandinavisch land werd Monty Pythons Life of Brian (1979) verboden, waarop Zweden adverteerde met 'zo grappig dat hij daar verboden is'?",
+      "answers": [
+        {
+          "text": "Noorwegen",
+          "correct": true
+        },
+        {
+          "text": "Denemarken",
+          "correct": false
+        },
+        {
+          "text": "IJsland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook verschillende Britse gemeenten verboden de film. HandMade Films van George Harrison financierde hem nadat de eerste geldschieter was afgehaakt.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_074",
+      "question": "Welk nummer uit The Sound of Music wordt vaak voor een Oostenrijks volkslied aangezien?",
+      "answers": [
+        {
+          "text": "'Edelweiss'",
+          "correct": true
+        },
+        {
+          "text": "'Do-Re-Mi'",
+          "correct": false
+        },
+        {
+          "text": "'My Favorite Things'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rodgers en Hammerstein schreven het voor de musical uit 1959. Het was het laatste lied dat tekstschrijver Oscar Hammerstein voor zijn dood schreef.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_075",
+      "question": "Martin Scorsese kreeg zijn eerste Oscar voor beste regie voor een remake van welke thriller uit Hongkong?",
+      "answers": [
+        {
+          "text": "Infernal Affairs",
+          "correct": true
+        },
+        {
+          "text": "Hard Boiled",
+          "correct": false
+        },
+        {
+          "text": "Chungking Express",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij was daarvoor vijf keer genomineerd zonder te winnen. De film werd ook beste film.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_076",
+      "question": "Waarvoor stond het monster in de oorspronkelijke Japanse Godzilla uit 1954?",
+      "answers": [
+        {
+          "text": "Kernwapens",
+          "correct": true
+        },
+        {
+          "text": "Tyfoons",
+          "correct": false
+        },
+        {
+          "text": "Industriële vervuiling",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Aanleiding was het incident met de Daigo Fukuryū Maru, een Japanse vissersboot die besmet raakte door een Amerikaanse waterstofbomproef.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_077",
+      "question": "Van wie leende Ian Fleming de naam 'James Bond'?",
+      "answers": [
+        {
+          "text": "Een Amerikaanse ornitholoog",
+          "correct": true
+        },
+        {
+          "text": "Een Britse spion",
+          "correct": false
+        },
+        {
+          "text": "Een Jamaicaanse cricketer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De echte James Bond schreef 'Birds of the West Indies', een boek dat Fleming op Jamaica had. Later stuurde Fleming hem een roman met de opdracht 'aan de echte James Bond, van de dief van zijn identiteit'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_078",
+      "question": "Hoe noemden insiders in Hollywood vóór 1937 Disneys plan voor een lange animatiefilm van Sneeuwwitje?",
+      "answers": [
+        {
+          "text": "Disneys dwaasheid",
+          "correct": true
+        },
+        {
+          "text": "De gok van de muis",
+          "correct": false
+        },
+        {
+          "text": "Walts Waterloo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De film werd een daverend succes. De Academy gaf Walt Disney één grote Oscar en zeven kleintjes.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_079",
+      "question": "Wat voegde Disneys multiplaancamera aan animatiefilms toe?",
+      "answers": [
+        {
+          "text": "Diepte, door door glasplaten boven elkaar te filmen",
+          "correct": true
+        },
+        {
+          "text": "Vloeiendere beweging, door dubbel zoveel beeldjes",
+          "correct": false
+        },
+        {
+          "text": "Levensechte huidtinten, door gekleurd glas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij werd voor het eerst gebruikt in het korte filmpje The Old Mill (1937). De tekeningen lagen op glazen lagen die apart konden schuiven.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_080",
+      "question": "Welke techniek, in 1915 uitgevonden door Max Fleischer, laat animators filmbeelden van echte mensen beeldje voor beeldje overtekenen?",
+      "answers": [
+        {
+          "text": "Rotoscopie",
+          "correct": true
+        },
+        {
+          "text": "De zoötroop",
+          "correct": false
+        },
+        {
+          "text": "De pantograaf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fleischer gebruikte het eerst voor zijn tekenfilms met Koko de Clown. Disney liet later acteurs filmen als voorbeeld voor de mensen in Sneeuwwitje.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_081",
+      "question": "Welk huishoudelijk voorwerp huppelt over het scherm in de logo-animatie van Pixar?",
+      "answers": [
+        {
+          "text": "Een bureaulamp",
+          "correct": true
+        },
+        {
+          "text": "Een wekker",
+          "correct": false
+        },
+        {
+          "text": "Een broodrooster",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De lamp is Luxo Jr. uit het gelijknamige korte filmpje van 1986, de eerste computeranimatie die voor een Oscar werd genomineerd.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_082",
+      "question": "De naam 'Studio Ghibli' komt van het Italiaanse woord voor wat?",
+      "answers": [
+        {
+          "text": "Een hete woestijnwind",
+          "correct": true
+        },
+        {
+          "text": "Een mythische bosgeest",
+          "correct": false
+        },
+        {
+          "text": "Een kersenbloesem",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vliegtuigliefhebber Hayao Miyazaki nam de naam van het Italiaanse verkenningsvliegtuig Caproni Ca.309 Ghibli, dat naar de Libische woestijnwind was genoemd.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_083",
+      "question": "Welke film van Miyazaki won in 2003 de Oscar voor beste animatiefilm?",
+      "answers": [
+        {
+          "text": "Spirited Away",
+          "correct": true
+        },
+        {
+          "text": "Princess Mononoke",
+          "correct": false
+        },
+        {
+          "text": "My Neighbor Totoro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Miyazaki kwam niet naar de uitreiking. Hij zei later dat hij toen niet naar de VS wilde reizen vanwege de oorlog in Irak.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_084",
+      "question": "Wie werd 'The Man of a Thousand Voices' genoemd en sprak Bugs Bunny, Daffy Duck en Porky Pig in?",
+      "answers": [
+        {
+          "text": "Mel Blanc",
+          "correct": true
+        },
+        {
+          "text": "Paul Frees",
+          "correct": false
+        },
+        {
+          "text": "Don Messick",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Blanc kauwde echte wortels en spuugde ze weer uit, omdat doorslikken te veel tijd kostte. Op zijn grafsteen staat 'That's all, folks'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_085",
+      "question": "Van welk materiaal zijn Wallace en Gromit van Aardman gemaakt?",
+      "answers": [
+        {
+          "text": "Plasticine",
+          "correct": true
+        },
+        {
+          "text": "Was",
+          "correct": false
+        },
+        {
+          "text": "Siliconen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hond Gromit heeft geen mond en drukt zich uit met zijn ogen en wenkbrauwen. De eerste film, A Grand Day Out (1989), begon als studieproject van Nick Park.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_086",
+      "question": "Tim Burton bedacht en produceerde The Nightmare Before Christmas (1993). Wie regisseerde hem?",
+      "answers": [
+        {
+          "text": "Henry Selick",
+          "correct": true
+        },
+        {
+          "text": "Nick Park",
+          "correct": false
+        },
+        {
+          "text": "Brad Bird",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het gezicht van Jack Skellington werd beeld voor beeld verwisseld met honderden losse hoofden.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_087",
+      "question": "Welke geheimzinnige code duikt als easter egg op in bijna elke Pixarfilm?",
+      "answers": [
+        {
+          "text": "A113",
+          "correct": true
+        },
+        {
+          "text": "B52",
+          "correct": false
+        },
+        {
+          "text": "K9",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is het nummer van een leslokaal op het California Institute of the Arts, waar veel Pixar-animators studeerden. In Toy Story staat het op een nummerbord.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_088",
+      "question": "Op welk gebied van het filmgeluid was Disneys Fantasia (1940) een pionier?",
+      "answers": [
+        {
+          "text": "Meerkanaals stereogeluid",
+          "correct": true
+        },
+        {
+          "text": "Dolby-ruisonderdrukking",
+          "correct": false
+        },
+        {
+          "text": "Optische geluidssporen op film",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het systeem heette Fantasound. In de film schudt Mickey Mouse de hand van dirigent Leopold Stokowski.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_089",
+      "question": "In welke film uit 1988 houden Donald Duck en Daffy Duck samen een pianoduel?",
+      "answers": [
+        {
+          "text": "Who Framed Roger Rabbit",
+          "correct": true
+        },
+        {
+          "text": "Space Jam",
+          "correct": false
+        },
+        {
+          "text": "Looney Tunes: Back in Action",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Disney en Warner Bros. spraken af dat hun tekenfilmsterren gelijk behandeld werden, zodat geen van beide meer in beeld kwam.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_090",
+      "question": "Welk kat-en-muisduo, bedacht door Hanna en Barbera, won zeven Oscars voor korte animatiefilms?",
+      "answers": [
+        {
+          "text": "Tom en Jerry",
+          "correct": true
+        },
+        {
+          "text": "Sylvester en Tweety",
+          "correct": false
+        },
+        {
+          "text": "Itchy en Scratchy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hun werktitels waren oorspronkelijk 'Jasper en Jinx'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_091",
+      "question": "Welke geluidsontwerper gaf WALL-E zijn stem en R2-D2 zijn piepjes?",
+      "answers": [
+        {
+          "text": "Ben Burtt",
+          "correct": true
+        },
+        {
+          "text": "Gary Rydstrom",
+          "correct": false
+        },
+        {
+          "text": "Walter Murch",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Burtt sprak WALL-E zelf in en bewerkte het geluid. Ook de mechanische ademhaling van Darth Vader is van hem, naar verluidt via een duikregelaar.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_092",
+      "question": "Welke Disneyfilm was de eerste animatiefilm die voor de Oscar voor beste film werd genomineerd?",
+      "answers": [
+        {
+          "text": "Belle en het Beest",
+          "correct": true
+        },
+        {
+          "text": "De Leeuwenkoning",
+          "correct": false
+        },
+        {
+          "text": "Aladdin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een ruwe versie in wording werd al op het filmfestival van New York vertoond.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_093",
+      "question": "Wie sprak Mickey Mouse de eerste twintig jaar in?",
+      "answers": [
+        {
+          "text": "Walt Disney zelf",
+          "correct": true
+        },
+        {
+          "text": "Mel Blanc",
+          "correct": false
+        },
+        {
+          "text": "Clarence Nash",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Walt stopte in 1947 omdat hij het te druk had. Geluidsman Jimmy MacDonald nam het over.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_094",
+      "question": "Hoe presenteerde striptekenaar Winsor McCay Gertie the Dinosaur (1914) in variététheaters?",
+      "answers": [
+        {
+          "text": "Hij stond op het toneel en gaf de dinosaurus op het doek 'bevelen'",
+          "correct": true
+        },
+        {
+          "text": "Hij las het verhaal voor in het donker",
+          "correct": false
+        },
+        {
+          "text": "Een liveorkest speelde de muziek bij de tekenfilm",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "McCay maakte zo'n 10.000 tekeningen voor het korte filmpje. Aan het einde leek hij zelf in beeld te stappen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_095",
+      "question": "Welke tekenfilmkat werd in 1928 gebruikt als testbeeld voor televisie?",
+      "answers": [
+        {
+          "text": "Felix de Kat",
+          "correct": true
+        },
+        {
+          "text": "Krazy Kat",
+          "correct": false
+        },
+        {
+          "text": "De Gelaarsde Kat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "RCA zette een Felixpop op een draaischijf voor een experimentele tv-camera, omdat zijn zwart-witte contrast goed zichtbaar was op het primitieve systeem.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_096",
+      "question": "Welke Japanse serie van Osamu Tezuka uit 1963 introduceerde de goedkope 'beperkte animatie' in tv-anime?",
+      "answers": [
+        {
+          "text": "Astro Boy",
+          "correct": true
+        },
+        {
+          "text": "Speed Racer",
+          "correct": false
+        },
+        {
+          "text": "Doraemon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tezuka, de 'god van de manga', hield de animatie bewust sober om het weekschema en het krappe budget te halen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_097",
+      "question": "Welke sitcom uit de jaren vijftig was een pionier in het filmen met meerdere camera's, voor publiek, op 35mm-film, wat herhalingen makkelijk maakte?",
+      "answers": [
+        {
+          "text": "I Love Lucy",
+          "correct": true
+        },
+        {
+          "text": "Leave It to Beaver",
+          "correct": false
+        },
+        {
+          "text": "Our Miss Brooks",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De echte zwangerschap van Lucille Ball werd in de serie verwerkt, en Lucy en Desi Arnaz stonden erop in Los Angeles te filmen in plaats van New York.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_098",
+      "question": "Wat was de werktitel van de pilot van Seinfeld uit 1989?",
+      "answers": [
+        {
+          "text": "The Seinfeld Chronicles",
+          "correct": true
+        },
+        {
+          "text": "Stand-Up Nights",
+          "correct": false
+        },
+        {
+          "text": "Four on the Floor",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elaine zat niet in de pilot; ze werd toegevoegd toen de zender om een vrouwelijke hoofdrol vroeg.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_099",
+      "question": "De bar in Boston waarvan je in de opening van Cheers de gevel ziet, bestaat echt. Hoe heette die voordat het een toeristische trekpleister werd?",
+      "answers": [
+        {
+          "text": "The Bull & Finch Pub",
+          "correct": true
+        },
+        {
+          "text": "The Beacon Arms",
+          "correct": false
+        },
+        {
+          "text": "The Salty Dog",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Binnen is niet gefilmd: het decor van de bar stond in een studio in Los Angeles. Later werd de kroeg naar de serie omgedoopt.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_100",
+      "question": "Hoe kwam decorman Frank Silva aan de rol van moordenaar BOB in Twin Peaks?",
+      "answers": [
+        {
+          "text": "David Lynch zag zijn weerspiegeling in een spiegel en castte hem",
+          "correct": true
+        },
+        {
+          "text": "Hij won een auditie in een plaatselijk eethuis",
+          "correct": false
+        },
+        {
+          "text": "Hij werd door fans gekozen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Silva had geen acteursachtergrond, maar speelde BOB in de serie en nog eens in de film Twin Peaks: Fire Walk with Me (1992). Hij overleed in 1995.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_101",
+      "question": "Wie overtuigde Nichelle Nichols naar verluidt om in Star Trek te blijven toen ze wilde vertrekken?",
+      "answers": [
+        {
+          "text": "Martin Luther King jr.",
+          "correct": true
+        },
+        {
+          "text": "Rosa Parks",
+          "correct": false
+        },
+        {
+          "text": "Malcolm X",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mae Jemison, de eerste zwarte vrouw in de ruimte, zei dat Nichols' Uhura haar inspireerde. Later speelde ze zelf in Star Trek: The Next Generation.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_102",
+      "question": "Het Britse Doctor Who werd in 1963 voor het eerst uitgezonden, een dag na welke wereldgebeurtenis?",
+      "answers": [
+        {
+          "text": "De moord op John F. Kennedy",
+          "correct": true
+        },
+        {
+          "text": "De grote treinroof",
+          "correct": false
+        },
+        {
+          "text": "De Cubacrisis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Omdat de nieuwsuitzendingen het kijken hadden verstoord, herhaalde de BBC de eerste aflevering een week later.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_103",
+      "question": "Welk van de zes leden van Monty Python werd in de Verenigde Staten geboren?",
+      "answers": [
+        {
+          "text": "Terry Gilliam",
+          "correct": true
+        },
+        {
+          "text": "Graham Chapman",
+          "correct": false
+        },
+        {
+          "text": "John Cleese",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gilliam maakte de uitknipanimaties van de show, samengesteld uit victoriaanse gravures en foto's.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_104",
+      "question": "Hoeveel afleveringen van Fawlty Towers zijn er gemaakt?",
+      "answers": [
+        {
+          "text": "12",
+          "correct": true
+        },
+        {
+          "text": "6",
+          "correct": false
+        },
+        {
+          "text": "24",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "John Cleese baseerde hoteleigenaar Basil op een echte onbeschofte hotelbaas in Torquay, waar het Monty Python-team verbleef.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_105",
+      "question": "Welke kleur had Oscar the Grouch in het eerste seizoen van Sesame Street?",
+      "answers": [
+        {
+          "text": "Oranje",
+          "correct": true
+        },
+        {
+          "text": "Paars",
+          "correct": false
+        },
+        {
+          "text": "Bruin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Poppenspeler Caroll Spinney, die Oscar speelde, deed ook Pino (Big Bird).",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_106",
+      "question": "De uitdrukking 'jump the shark' voor een serie over zijn hoogtepunt komt uit welke sitcom?",
+      "answers": [
+        {
+          "text": "Happy Days",
+          "correct": true
+        },
+        {
+          "text": "Laverne & Shirley",
+          "correct": false
+        },
+        {
+          "text": "Mork & Mindy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In de aflevering uit 1977 waterskiet de Fonz over een haai, met zijn leren jas aan. De term werd in 1985 bedacht door student Sean J. Connolly en later populair via de website van Jon Hein.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_107",
+      "question": "In de aflevering 'To Serve Man' van The Twilight Zone blijkt het boek met die titel wat te zijn?",
+      "answers": [
+        {
+          "text": "Een kookboek",
+          "correct": true
+        },
+        {
+          "text": "Een vredesverdrag",
+          "correct": false
+        },
+        {
+          "text": "Een dagboek",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De buitenaardse Kanamit werd gespeeld door Richard Kiel, later de schurk Jaws in twee James Bondfilms.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_108",
+      "question": "Welke HBO-dramaserie, die in 2008 eindigde, werd bedacht door een voormalige misdaadverslaggever van een krant?",
+      "answers": [
+        {
+          "text": "The Wire",
+          "correct": true
+        },
+        {
+          "text": "The Sopranos",
+          "correct": false
+        },
+        {
+          "text": "Oz",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Misdaadschrijvers als George Pelecanos, Richard Price en Dennis Lehane schreven afleveringen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_109",
+      "question": "Wie vond de 'laff box' uit, een machine die ingeblikt gelach aan tv-komedies uit de jaren vijftig toevoegde?",
+      "answers": [
+        {
+          "text": "Charley Douglass",
+          "correct": true
+        },
+        {
+          "text": "Norman Lear",
+          "correct": false
+        },
+        {
+          "text": "Ernie Kovacs",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Veel van het gelach in zijn verzameling was in de jaren vijftig opgenomen, dus latere series lachten deels mee met publiek van tientallen jaren eerder.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_110",
+      "question": "Welke videoclip was op 1 augustus 1981 de eerste die op MTV te zien was?",
+      "answers": [
+        {
+          "text": "'Video Killed the Radio Star'",
+          "correct": true
+        },
+        {
+          "text": "'Money for Nothing'",
+          "correct": false
+        },
+        {
+          "text": "'Thriller'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hans Zimmer, later filmcomponist, is in de clip te zien als toetsenist van The Buggles.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_111",
+      "question": "Waarom heten dagelijkse televisiedrama's 'soaps'?",
+      "answers": [
+        {
+          "text": "Ze werden oorspronkelijk gesponsord door zeepfabrikanten",
+          "correct": true
+        },
+        {
+          "text": "Ze werden het eerst in badhuizen vertoond",
+          "correct": false
+        },
+        {
+          "text": "De begintunes werden door operazangers gezongen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bedrijven als Procter & Gamble en Colgate-Palmolive sponsorden de eerste radioseries om huisvrouwen te bereiken.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_112",
+      "question": "Welke tv-serie maakte in 1980 van 'Wie heeft J.R. neergeschoten?' een wereldwijde vraag?",
+      "answers": [
+        {
+          "text": "Dallas",
+          "correct": true
+        },
+        {
+          "text": "Dynasty",
+          "correct": false
+        },
+        {
+          "text": "Knots Landing",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Britse bookmakers namen weddenschappen aan op het antwoord.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_113",
+      "question": "Waarmee werd de serie Thunderbirds van Gerry Anderson uit de jaren zestig gemaakt?",
+      "answers": [
+        {
+          "text": "Marionetten",
+          "correct": true
+        },
+        {
+          "text": "Kleifiguren",
+          "correct": false
+        },
+        {
+          "text": "Uitknipanimatie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elektronica in de hoofden van de poppen liet de monden bewegen op de opgenomen stem, een systeem dat 'Supermarionation' werd genoemd.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_114",
+      "question": "Het realityformat Survivor is gebaseerd op een serie uit 1997 uit welk land?",
+      "answers": [
+        {
+          "text": "Zweden",
+          "correct": true
+        },
+        {
+          "text": "Australië",
+          "correct": false
+        },
+        {
+          "text": "Denemarken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Zweedse origineel heette Expedition Robinson, in Nederland bekend als Expeditie Robinson. Mark Burnett maakte in 2000 de Amerikaanse versie.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_115",
+      "question": "Welke Colombiaanse telenovela inspireerde Ugly Betty?",
+      "answers": [
+        {
+          "text": "Yo soy Betty, la fea",
+          "correct": true
+        },
+        {
+          "text": "La Reina del Sur",
+          "correct": false
+        },
+        {
+          "text": "Rubí",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het format is in veel landen bewerkt, onder meer in Nederland (Lotte), Duitsland en Rusland.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_116",
+      "question": "Van welke kleurentelevisiestandaard werd grappend gezegd dat hij stond voor 'Never Twice the Same Color'?",
+      "answers": [
+        {
+          "text": "NTSC",
+          "correct": true
+        },
+        {
+          "text": "PAL",
+          "correct": false
+        },
+        {
+          "text": "SECAM",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Franse SECAM kreeg zijn eigen grap: 'Something Essentially Contrary to the American Method'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_117",
+      "question": "Het meisje op het BBC-testbeeld Test Card F is de dochter van wie?",
+      "answers": [
+        {
+          "text": "De ontwerper van het testbeeld",
+          "correct": true
+        },
+        {
+          "text": "Een nieuwslezer van de BBC",
+          "correct": false
+        },
+        {
+          "text": "Een premier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Carole Hersee poseerde met een speelgoedclown genaamd Bubbles. Het beeld verscheen tijdens gaten in de programmering.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_118",
+      "question": "Wie breide de vesten die Fred Rogers droeg in Mister Rogers' Neighborhood?",
+      "answers": [
+        {
+          "text": "Zijn moeder",
+          "correct": true
+        },
+        {
+          "text": "Zijn vrouw",
+          "correct": false
+        },
+        {
+          "text": "Een fanclub",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rogers was een gewijde presbyteriaanse dominee, en de serie liep 33 jaar.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_119",
+      "question": "Wie was kapitein van de Enterprise in de afgewezen eerste pilot van Star Trek, 'The Cage'?",
+      "answers": [
+        {
+          "text": "Christopher Pike",
+          "correct": true
+        },
+        {
+          "text": "Jean-Luc Picard",
+          "correct": false
+        },
+        {
+          "text": "Jonathan Archer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "NBC vond de pilot 'te intellectueel' en bestelde een tweede. De vrouwelijke eerste officier verdween bij het herschrijven.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_120",
+      "question": "Wat was de werktitel van Stranger Things voordat het verhaal naar Indiana verhuisde?",
+      "answers": [
+        {
+          "text": "Montauk",
+          "correct": true
+        },
+        {
+          "text": "Hawkins",
+          "correct": false
+        },
+        {
+          "text": "Roanoke",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bedenkers werden door meer dan een dozijn zenders afgewezen voordat Netflix ja zei.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_121",
+      "question": "In welk sketchprogramma verschenen The Simpsons in 1987 voor het eerst, als korte filmpjes?",
+      "answers": [
+        {
+          "text": "The Tracey Ullman Show",
+          "correct": true
+        },
+        {
+          "text": "Saturday Night Live",
+          "correct": false
+        },
+        {
+          "text": "In Living Color",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bedenker Matt Groening noemde de gezinsleden naar zijn eigen familie: Homer, Marge, Lisa en Maggie zijn zijn vader, moeder en zussen. Bart is een anagram van 'brat' (rotjoch).",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_122",
+      "question": "Over welk personage in de oorspronkelijke serie Frasier wordt veel gepraat, maar dat zie je nooit?",
+      "answers": [
+        {
+          "text": "Maris",
+          "correct": true
+        },
+        {
+          "text": "Lilith",
+          "correct": false
+        },
+        {
+          "text": "Daphne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Maris wordt omschreven als extreem mager en ziekelijk; de schrijvers lieten haar de hele oorspronkelijke serie buiten beeld.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_123",
+      "question": "In welke sitcom over een krijgsgevangenkamp in de Tweede Wereldoorlog speelden meerdere acteurs die voor de nazi's waren gevlucht of de vervolging hadden overleefd?",
+      "answers": [
+        {
+          "text": "Hogan's Heroes",
+          "correct": true
+        },
+        {
+          "text": "M*A*S*H",
+          "correct": false
+        },
+        {
+          "text": "McHale's Navy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Robert Clary, die korporaal LeBeau speelde, overleefde de Holocaust. Werner Klemperer, die kolonel Klink speelde, vluchtte als kind uit Duitsland.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_124",
+      "question": "Welke stad stond in de eerste seizoenen van The X-Files voor Washington D.C. door?",
+      "answers": [
+        {
+          "text": "Vancouver",
+          "correct": true
+        },
+        {
+          "text": "Toronto",
+          "correct": false
+        },
+        {
+          "text": "Seattle",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Na het vijfde seizoen verhuisde de productie naar Los Angeles.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_125",
+      "question": "De collie Lassie is een teefje, maar de rol werd gespeeld door honden van welk geslacht?",
+      "answers": [
+        {
+          "text": "Reuen",
+          "correct": true
+        },
+        {
+          "text": "Teven",
+          "correct": false
+        },
+        {
+          "text": "Beide, om de beurt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Reuen houden een vollere vacht en zijn groter. Generaties nakomelingen van de eerste hond, Pal, speelden de rol.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_126",
+      "question": "Welk nummer van Journey klinkt in de slotscène in het eethuisje van The Sopranos?",
+      "answers": [
+        {
+          "text": "'Don't Stop Believin''",
+          "correct": true
+        },
+        {
+          "text": "'Faithfully'",
+          "correct": false
+        },
+        {
+          "text": "'Open Arms'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Midden in het nummer gaat het beeld op zwart, en veel kijkers dachten dat hun tv stuk was.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_127",
+      "question": "Wie presenteerde in 1975 de allereerste aflevering van Saturday Night Live?",
+      "answers": [
+        {
+          "text": "George Carlin",
+          "correct": true
+        },
+        {
+          "text": "Richard Pryor",
+          "correct": false
+        },
+        {
+          "text": "Steve Martin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Andy Kaufman deed in die aflevering zijn playbackact bij 'Mighty Mouse'. Carlin droeg een T-shirt onder zijn pak.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_128",
+      "question": "Welke tekenfilmserie, gestart in 1960, was de eerste animatiesitcom op primetime in de VS?",
+      "answers": [
+        {
+          "text": "The Flintstones",
+          "correct": true
+        },
+        {
+          "text": "The Jetsons",
+          "correct": false
+        },
+        {
+          "text": "Top Cat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het gezin zou eerst de Flagstones heten.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_129",
+      "question": "Hoe noemde Bob Ross fouten in zijn schilderijen?",
+      "answers": [
+        {
+          "text": "Happy accidents, gelukkige ongelukjes",
+          "correct": true
+        },
+        {
+          "text": "Zachte correcties",
+          "correct": false
+        },
+        {
+          "text": "Bonusstreken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Voor elke aflevering schilderde hij het schilderij drie keer: vooraf als voorbeeld, live en erna voor zijn boeken. Zijn krullen waren een permanent, om kappersbezoeken te besparen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_130",
+      "question": "Over welke tv-mijlpaal had David Attenborough in 1967 als BBC-baas de leiding, vóór zijn natuurseries?",
+      "answers": [
+        {
+          "text": "De start van kleurenuitzendingen in Groot-Brittannië",
+          "correct": true
+        },
+        {
+          "text": "De eerste live satellietverbinding",
+          "correct": false
+        },
+        {
+          "text": "De start van ITV",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tot de eerste kleurenuitzendingen op BBC Two hoorde het tennistoernooi van Wimbledon.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_131",
+      "question": "Waarvan was het eerste lijf van Kermit de Kikker gemaakt?",
+      "answers": [
+        {
+          "text": "Een oude jas van de moeder van zijn bedenker",
+          "correct": true
+        },
+        {
+          "text": "Een groene sok",
+          "correct": false
+        },
+        {
+          "text": "Een paar handschoenen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Jim Henson sneed de ogen uit een pingpongbal. Kermit verscheen in 1955 voor het eerst in de lokale show Sam and Friends.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_132",
+      "question": "Uit welk metaal bestaat de kern van een modern Oscarbeeldje voordat het verguld wordt?",
+      "answers": [
+        {
+          "text": "Brons",
+          "correct": true
+        },
+        {
+          "text": "Massief goud",
+          "correct": false
+        },
+        {
+          "text": "Zilver",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De ridder op een filmrol is ontworpen door Cedric Gibbons. De vijf spaken staan voor de oorspronkelijke afdelingen: acteurs, regisseurs, producenten, technici en schrijvers.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_133",
+      "question": "Wie was de eerste Afro-Amerikaanse die een Oscar won, voor Gone with the Wind?",
+      "answers": [
+        {
+          "text": "Hattie McDaniel",
+          "correct": true
+        },
+        {
+          "text": "Dorothy Dandridge",
+          "correct": false
+        },
+        {
+          "text": "Lena Horne",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bij de uitreiking zat ze door de regels van rassenscheiding aan een apart tafeltje bij de muur van het hotel.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_134",
+      "question": "Welke acteur weigerde in 1973 zijn Oscar voor beste acteur door Sacheen Littlefeather te sturen?",
+      "answers": [
+        {
+          "text": "Marlon Brando",
+          "correct": true
+        },
+        {
+          "text": "Jack Nicholson",
+          "correct": false
+        },
+        {
+          "text": "Dustin Hoffman",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Academy bood Littlefeather in 2022 publiekelijk excuses aan.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_135",
+      "question": "Welke film werd bij de Oscars van 2017 per ongeluk als beste film omgeroepen, voordat de fout werd rechtgezet?",
+      "answers": [
+        {
+          "text": "La La Land",
+          "correct": true
+        },
+        {
+          "text": "Arrival",
+          "correct": false
+        },
+        {
+          "text": "Manchester by the Sea",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Warren Beatty had de verkeerde envelop gekregen: die voor beste actrice.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_136",
+      "question": "De 'Razzies' eren het slechtste in de film. Wat is de volledige naam van de prijs?",
+      "answers": [
+        {
+          "text": "Golden Raspberry Award",
+          "correct": true
+        },
+        {
+          "text": "Golden Turkey Award",
+          "correct": false
+        },
+        {
+          "text": "Leaden Globe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste Razzies werden in 1981 in de woonkamer van oprichter John Wilson gehouden, op de avond van de Oscars.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_137",
+      "question": "Welke film uit 1960 werd vertoond met 'Smell-O-Vision', een systeem dat geuren naar de stoelen blies?",
+      "answers": [
+        {
+          "text": "Scent of Mystery",
+          "correct": true
+        },
+        {
+          "text": "Behind the Great Wall",
+          "correct": false
+        },
+        {
+          "text": "House of Wax",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het bleef bij deze ene film; de geuren sisten door buizen en kwamen te laat aan.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_138",
+      "question": "Wat liet regisseur William Castle bij de horrorfilm The Tingler (1959) met sommige bioscoopstoelen doen?",
+      "answers": [
+        {
+          "text": "Kijkers een lichte trilling geven",
+          "correct": true
+        },
+        {
+          "text": "Warm worden",
+          "correct": false
+        },
+        {
+          "text": "Achterover kantelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Voor een eerdere film sloot Castle bij Lloyd's een verzekering af die uitkeerde als een bezoeker van angst zou sterven.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_139",
+      "question": "Welk epos uit 1963 bracht 20th Century Fox bijna failliet?",
+      "answers": [
+        {
+          "text": "Cleopatra",
+          "correct": true
+        },
+        {
+          "text": "Ben-Hur",
+          "correct": false
+        },
+        {
+          "text": "The Ten Commandments",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elizabeth Taylor was de eerste actrice die een miljoen dollar voor een film kreeg.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_140",
+      "question": "De flop van welke western uit 1980 wordt gezien als het einde van United Artists als onafhankelijke studio?",
+      "answers": [
+        {
+          "text": "Heaven's Gate",
+          "correct": true
+        },
+        {
+          "text": "Once Upon a Time in the West",
+          "correct": false
+        },
+        {
+          "text": "Shane",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het budget liep op tot meer dan drie keer de schatting. Regisseur Michael Cimino had twee jaar eerder de regie-Oscar gewonnen voor The Deer Hunter.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_141",
+      "question": "Hoe is de laatst bekende kopie van Lon Chaneys vampierthriller London After Midnight (1927) vermoedelijk verloren gegaan?",
+      "answers": [
+        {
+          "text": "Bij een brand in een MGM-kluis in de jaren zestig",
+          "correct": true
+        },
+        {
+          "text": "Ze werd uit een trein gestolen",
+          "correct": false
+        },
+        {
+          "text": "Ze werd omgesmolten om het zilver",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het is een van de meest gezochte verloren films. Alleen foto's en een reconstructie daarvan zijn over.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_142",
+      "question": "Om nieuwsgierige fans op afstand te houden werd Return of the Jedi onder welke valse werktitel opgenomen?",
+      "answers": [
+        {
+          "text": "Blue Harvest",
+          "correct": true
+        },
+        {
+          "text": "Night Falls",
+          "correct": false
+        },
+        {
+          "text": "Silent Orbit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Op de pasjes en petjes van de zogenaamde horrorfilm stond de slogan 'Horror beyond imagination'.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_143",
+      "question": "Waarom werd It's a Wonderful Life in de jaren tachtig een kerstklassieker op de Amerikaanse tv?",
+      "answers": [
+        {
+          "text": "Het auteursrecht was verlopen, dus zenders konden hem gratis uitzenden",
+          "correct": true
+        },
+        {
+          "text": "Frank Capra schonk hem aan de zenders",
+          "correct": false
+        },
+        {
+          "text": "Hij werd via een loterij toegewezen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De film flopte bij de première in 1946. De rechthebbende kreeg later de controle terug en nu is hij streng gelicenseerd.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_144",
+      "question": "Welke regisseur werd vijf keer genomineerd voor de Oscar voor beste regie maar won die prijs nooit?",
+      "answers": [
+        {
+          "text": "Alfred Hitchcock",
+          "correct": true
+        },
+        {
+          "text": "Orson Welles",
+          "correct": false
+        },
+        {
+          "text": "Frank Capra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 1968 kreeg hij de Irving G. Thalberg Memorial Award en hield hij het bij een heel kort dankwoord.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_145",
+      "question": "Welke Indiana Jones-film hielp samen met Gremlins de Amerikaanse keuring PG-13 ontstaan?",
+      "answers": [
+        {
+          "text": "Indiana Jones and the Temple of Doom",
+          "correct": true
+        },
+        {
+          "text": "Raiders of the Lost Ark",
+          "correct": false
+        },
+        {
+          "text": "Indiana Jones and the Last Crusade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Steven Spielberg stelde een klasse tussen PG en R voor. De eerste film die met PG-13 uitkwam was Red Dawn.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_146",
+      "question": "Critici van welke nationaliteit gebruikten in 1946 voor het eerst de term 'film noir' voor donkere Amerikaanse misdaadfilms?",
+      "answers": [
+        {
+          "text": "Franse",
+          "correct": true
+        },
+        {
+          "text": "Duitse",
+          "correct": false
+        },
+        {
+          "text": "Italiaanse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Franse critici zagen in 1946 ineens een vloedgolf aan Amerikaanse films, nadat het verbod erop in bezet Frankrijk was opgeheven.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_147",
+      "question": "Welke term, door Alfred Hitchcock populair gemaakt, staat voor een voorwerp of doel dat de personages drijft maar het publiek weinig kan schelen?",
+      "answers": [
+        {
+          "text": "MacGuffin",
+          "correct": true
+        },
+        {
+          "text": "Red herring",
+          "correct": false
+        },
+        {
+          "text": "Het geweer van Tsjechov",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hitchcock schreef de term toe aan scenarist Angus MacPhail.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_148",
+      "question": "Wat betekent 'Mickey Mousing' bij filmmuziek?",
+      "answers": [
+        {
+          "text": "Muziek die de actie op het scherm tel voor tel volgt",
+          "correct": true
+        },
+        {
+          "text": "Muziek die alleen voor tekenfilms is geschreven",
+          "correct": false
+        },
+        {
+          "text": "Muziek die de personages fluiten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De term komt uit vroege tekenfilms. Componist Max Steiner van King Kong stond om de stijl bekend.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_149",
+      "question": "Wat houdt de gevleugelde vrouw op het Emmy-beeldje vast?",
+      "answers": [
+        {
+          "text": "Een atoom",
+          "correct": true
+        },
+        {
+          "text": "Een cameralens",
+          "correct": false
+        },
+        {
+          "text": "Een bliksemschicht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De naam 'Emmy' komt van 'Immy', een bijnaam voor de image-orthicon-camerabuis, in een vrouwelijke vorm gegoten die bij het beeldje paste.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_150",
+      "question": "Wat betekent het Latijnse motto 'Ars Gratia Artis' in het MGM-logo?",
+      "answers": [
+        {
+          "text": "Kunst omwille van de kunst",
+          "correct": true
+        },
+        {
+          "text": "Kunst door strijd",
+          "correct": false
+        },
+        {
+          "text": "Schoonheid heeft geen lens nodig",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste leeuw in het logo, Slats, zat in stomme films. Zijn opvolger Jackie was de eerste die in een geluidsfilm van MGM brulde.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_151",
+      "question": "Hoe heet het effect dat kijkers in hetzelfde neutrale gezicht verschillende emoties lezen, afhankelijk van het beeld dat erna volgt?",
+      "answers": [
+        {
+          "text": "Het Koelesjov-effect",
+          "correct": true
+        },
+        {
+          "text": "Het Griffith-effect",
+          "correct": false
+        },
+        {
+          "text": "Het Méliès-effect",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Russische filmmaker Lev Koelesjov testte het in de jaren 1910 en 1920 met het uitdrukkingsloze gezicht van een acteur.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_152",
+      "question": "Wat deden de Verenigde Staten in 1952 met Charlie Chaplin terwijl hij naar Londen voer voor een première?",
+      "answers": [
+        {
+          "text": "Ze trokken zijn terugkeervergunning in",
+          "correct": true
+        },
+        {
+          "text": "Ze sloegen hem tot ridder",
+          "correct": false
+        },
+        {
+          "text": "Ze namen zijn studio in beslag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pas in 1972 keerde hij terug naar de VS, om een ere-Oscar te ontvangen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_153",
+      "question": "Welke avonturenserie uit de jaren dertig inspireerde de lopende openingstekst van Star Wars?",
+      "answers": [
+        {
+          "text": "Flash Gordon",
+          "correct": true
+        },
+        {
+          "text": "The Lone Ranger",
+          "correct": false
+        },
+        {
+          "text": "Captain Marvel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "George Lucas wilde de serie opnieuw maken, kreeg de rechten niet en verzon zijn eigen verhaal.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_154",
+      "question": "Welke zangeres was de ongenoemde zangstem van Natalie Wood in West Side Story en van Audrey Hepburn in My Fair Lady?",
+      "answers": [
+        {
+          "text": "Marni Nixon",
+          "correct": true
+        },
+        {
+          "text": "Julie Andrews",
+          "correct": false
+        },
+        {
+          "text": "Ella Fitzgerald",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze zong ook voor Deborah Kerr in The King and I en was later zelf te zien in The Sound of Music als zuster Sophia.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_155",
+      "question": "Wat vertellen de korte ronde vlekjes in de hoek van een filmkopie, in Fight Club 'cigarette burns' genoemd, de operateur?",
+      "answers": [
+        {
+          "text": "Dat hij naar de volgende rol moet schakelen",
+          "correct": true
+        },
+        {
+          "text": "Dat de film bijna afgelopen is",
+          "correct": false
+        },
+        {
+          "text": "Dat er een keuringswaarschuwing komt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een rol bevat zo'n 20 minuten film, dus een speelfilm vraagt meerdere projectoren of een snelle wissel. Er verschijnen twee vlekjes: een waarschuwing en het wisselmoment.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_156",
+      "question": "Hoeveel afleveringen telt The Sopranos in totaal?",
+      "type": "estimate",
+      "answer": 86,
+      "min": 10,
+      "max": 300,
+      "unit": "afleveringen",
+      "difficulty": "medium",
+      "fun_fact": "Bedenker David Chase zag het verhaal eerst voor zich als een speelfilm over een gangster in therapie.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_157",
+      "question": "Hoeveel afleveringen telt Game of Thrones in totaal?",
+      "type": "estimate",
+      "answer": 73,
+      "min": 10,
+      "max": 300,
+      "unit": "afleveringen",
+      "difficulty": "medium",
+      "fun_fact": "De eerste zes seizoenen hadden elk tien afleveringen. Het laatste seizoen had er maar zes, de meeste bijna zo lang als een film.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_158",
+      "question": "Hoeveel afleveringen telt de serie Breaking Bad in totaal?",
+      "type": "estimate",
+      "answer": 62,
+      "min": 10,
+      "max": 200,
+      "unit": "afleveringen",
+      "difficulty": "medium",
+      "fun_fact": "Bedenker Vince Gilligan situeerde de serie eerst in Riverside, Californië, en verplaatste haar naar Albuquerque vanwege de belastingvoordelen voor films in New Mexico.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_159",
+      "question": "Hoe hoog is een Oscarbeeldje, in centimeters?",
+      "type": "estimate",
+      "answer": 34,
+      "min": 5,
+      "max": 100,
+      "unit": "cm",
+      "difficulty": "medium",
+      "fun_fact": "Dat is dertien en een halve inch. Sinds de jaren vijftig moeten winnaars het beeldje eerst voor één dollar aan de Academy aanbieden voordat ze het verkopen.",
+      "category": "Film en tv"
+    },
+    {
+      "id": "film_nl_160",
+      "question": "Met hoeveel beelden per seconde loopt gewone bioscoopfilm?",
+      "type": "estimate",
+      "answer": 24,
+      "min": 5,
+      "max": 120,
+      "unit": "beelden per seconde",
+      "difficulty": "easy",
+      "fun_fact": "Stomme films liepen langzamer, meestal tussen 16 en 20 beelden per seconde. Voor geluidsfilm werd de snelheid vastgelegd, omdat dat een stabiele toonhoogte gaf.",
+      "category": "Film en tv"
+    }
+  ]
+}
