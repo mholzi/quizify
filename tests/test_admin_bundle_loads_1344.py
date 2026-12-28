@@ -177,6 +177,47 @@ def test_service_worker_precaches_the_bundle_the_page_loads() -> None:
 
 
 @_NEEDS_NODE
+def test_party_lights_remain_editable_after_loading_with_effects_off():
+    script = r"""
+require(process.argv[1]);
+const assert = require('node:assert/strict');
+QZ.els(['house-enable-toggle', 'house-light-list']);
+QZ.load(process.argv[2]);
+const house = window.QuizifyAdminHouse;
+let saved;
+house.bind({
+    on: (el, event, fn) => el.addEventListener(event, fn),
+    _sendLobbyPush: (key, cfg) => { saved = cfg; },
+    _t: key => key
+});
+house.run1();
+house._populateHouseEntities({lights:[{entity_id:'light.desk'}]}, house._readHouseConfig());
+const {enable, lightList} = house._houseEls;
+const cb = lightList.children[0].children[0];
+// The DOM stub supports attribute selectors but not input[type=checkbox].
+lightList.querySelectorAll = () => [cb];
+assert.equal(enable.checked, false);
+assert.ok(!cb.disabled);
+cb.checked = true;
+cb.dispatch('change');
+assert.equal(saved.enabled, false);
+assert.deepEqual(saved.light_entities, ['light.desk']);
+enable.checked = true;
+enable.dispatch('change');
+assert.ok(!cb.disabled);
+cb.checked = false;
+cb.dispatch('change');
+assert.equal(saved.enabled, true);
+assert.deepEqual(saved.light_entities, []);
+"""
+    result = subprocess.run(
+        ["node", "-e", script, str(_SMOKE.parent / "dom_stub.js"), str(_JS / "admin" / "house.js")],
+        capture_output=True, text=True, check=False,
+    )
+    assert result.returncode == 0, result.stderr
+
+
+@_NEEDS_NODE
 def test_setup_bind_checks_its_context_and_guards_calls_before_bind() -> None:
     """#1503: setup.js takes one context object. A missing collaborator is named
     at bind() time, and a public function called before bind() fails with a
