@@ -1,7 +1,7 @@
 {
   "name": "Film & TV",
   "language": "en",
-  "version": "1.0",
+  "version": "1.1",
   "theme": "popculture",
   "questions": [
     {
@@ -1009,7 +1009,7 @@
         {"text": "Don Messick", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Blanc reportedly disliked carrots and had to chew and spit them out while voicing Bugs Bunny. His gravestone reads 'That's all, folks'.",
+      "fun_fact": "Blanc chewed real carrots for Bugs Bunny and spat them out, because swallowing them would have held up the recording. His gravestone reads 'That's all, folks'.",
       "category": "Film & TV"
     },
     {
@@ -1633,7 +1633,7 @@
         {"text": "Leaden Globe", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "The first Razzies were held in founder John Wilson's living room in 1981, the night before the Oscars.",
+      "fun_fact": "The first Razzies were held in founder John Wilson's living room in 1981, on Oscar night.",
       "category": "Film & TV"
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "Popkultur",
   "language": "de",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "popculture",
   "questions": [
     {
@@ -13,7 +13,7 @@
         {"text": "Titanic", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "James Camerons Avatar spielte über 2,9 Milliarden Dollar ein und ist damit der erfolgreichste Film aller Zeiten — Cameron hält auch Platz 3 mit Titanic.",
+      "fun_fact": "James Camerons Avatar spielte über 2,9 Milliarden Dollar ein und ist damit der erfolgreichste Film aller Zeiten. Auch sein Avatar: The Way of Water und Titanic stehen in den Top vier.",
       "category": "Popkultur"
     },
     {
@@ -37,7 +37,7 @@
         {"text": "Despacito — Luis Fonsi", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Gangnam Style knackte 2012 die Milliarden-Marke und überlastete sogar YouTubes Zähler, der damals nur bis 2,1 Milliarden zählen konnte.",
+      "fun_fact": "Gangnam Style knackte 2012 die Milliarden-Marke. 2014 übertraf das Video rund 2,1 Milliarden Aufrufe, mehr konnte YouTubes alter Zähler nicht anzeigen, und YouTube stellte auf einen größeren um.",
       "category": "Popkultur"
     },
     {
@@ -253,7 +253,7 @@
         {"text": "Drake mit 'One Dance'", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Blinding Lights verbrachte über 90 Wochen in den Billboard Hot 100 — ein absoluter Rekord. The Weeknd ließ sich für den Sound von 80er-Jahre-Synthie-Pop inspirieren.",
+      "fun_fact": "Blinding Lights verbrachte 90 Wochen in den Billboard Hot 100, damals ein Rekord. The Weeknd ließ sich für den Sound von 80er-Jahre-Synthie-Pop inspirieren.",
       "category": "Popkultur"
     },
     {
@@ -270,14 +270,14 @@
     },
     {
       "id": "pop_028",
-      "question": "Welcher Superheld wurde ursprünglich als Schurke konzipiert?",
+      "question": "Welcher Superheld trat erstmals als Gegner des Hulk auf?",
       "answers": [
         {"text": "Wolverine", "correct": true},
         {"text": "Deadpool", "correct": false},
         {"text": "Venom", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Wolverine trat 1974 erstmals als Gegner des Hulk auf. Er sollte nur ein einmaliger Antagonist sein, wurde aber so beliebt, dass er zum Helden und schließlich zum bekanntesten X-Men-Mitglied wurde.",
+      "fun_fact": "Wolverine debütierte 1974 als kanadischer Regierungsagent, der es mit dem Hulk aufnimmt. Er wurde so beliebt, dass er zu den X-Men kam und heute deren bekanntestes Mitglied ist.",
       "category": "Popkultur"
     },
     {
@@ -306,7 +306,7 @@
     },
     {
       "id": "pop_031",
-      "question": "Welche Schauspielerin spielte in den meisten Folgen einer einzigen TV-Serie mit?",
+      "question": "Welche dieser Schauspielerinnen spielte in den meisten Folgen einer einzigen TV-Serie mit?",
       "answers": [
         {"text": "Mariska Hargitay (Law & Order: SVU)", "correct": true},
         {"text": "Ellen Pompeo (Grey's Anatomy)", "correct": false},
@@ -342,14 +342,14 @@
     },
     {
       "id": "pop_034",
-      "question": "Welche Figur aus 'Der Herr der Ringe' sollte ursprünglich im Kampf vor dem Schwarzen Tor sterben?",
+      "question": "Welche Figur aus 'Der Herr der Ringe' sollte ursprünglich am Schwarzen Tor selbst gegen Sauron kämpfen?",
       "answers": [
         {"text": "Legolas", "correct": false},
         {"text": "Aragorn", "correct": true},
         {"text": "Gimli", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Peter Jackson drehte sogar Szenen, in denen Aragorn gegen Sauron kämpft und stirbt. Die Szene wurde gestrichen, weil sie Tolkiens Geschichte zu sehr verändert hätte.",
+      "fun_fact": "Peter Jackson drehte Material für ein Duell zwischen Aragorn und Sauron. Es wurde gestrichen, weil es sich zu weit von Tolkien entfernte, und Sauron wurde im Schnitt durch einen Troll ersetzt.",
       "category": "Popkultur"
     },
     {
@@ -409,7 +409,7 @@
         {"text": "Nyan Cat", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Grumpy Cat (bürgerlich Tardar Sauce) hatte felinen Zwergwuchs, der ihren grimmigen Gesichtsausdruck verursachte. Ihre Besitzerin verdiente mit der Katze schätzungsweise über 100 Millionen Dollar.",
+      "fun_fact": "Grumpy Cat (bürgerlich Tardar Sauce) hatte felinen Zwergwuchs, der ihren grimmigen Gesichtsausdruck verursachte. Berichte über 100 Millionen Dollar Einnahmen nannte ihre Besitzerin unzutreffend.",
       "category": "Popkultur"
     },
     {
@@ -421,7 +421,7 @@
         {"text": "8", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "J.K. Rowling wurde von 12 Verlagen abgelehnt, bevor Bloomsbury Harry Potter veröffentlichte. Der Verleger stimmte nur zu, weil seine achtjährige Tochter das erste Kapitel liebte.",
+      "fun_fact": "J.K. Rowling wurde von 12 Verlagen abgelehnt, bevor Bloomsbury Harry Potter veröffentlichte. Die achtjährige Tochter des Bloomsbury-Chefs war von der Leseprobe begeistert.",
       "category": "Popkultur"
     },
     {
@@ -433,19 +433,19 @@
         {"text": "Samuel L. Jackson", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "Samuel L. Jackson erschien als Nick Fury in über 11 MCU-Filmen. Er unterschrieb einen beispiellosen Neun-Filme-Vertrag mit Marvel — der längste Schauspielervertrag in Hollywood-Geschichte.",
+      "fun_fact": "Samuel L. Jackson erschien als Nick Fury in über 11 MCU-Filmen. 2009 unterschrieb er bei den Marvel Studios einen Vertrag über neun Filme.",
       "category": "Popkultur"
     },
     {
       "id": "pop_042",
-      "question": "Welches war das erste Emoji, das jemals erstellt wurde?",
+      "question": "Was trifft auf die Emojis zu, die Shigetaka Kurita 1999 entwarf?",
       "answers": [
-        {"text": "Das Herz-Emoji", "correct": false},
-        {"text": "Das Smiley-Emoji", "correct": false},
-        {"text": "Es war Teil eines Sets von 176 Emojis", "correct": true}
+        {"text": "Es war ein einzelnes Herz", "correct": false},
+        {"text": "Es war ein einzelner Smiley", "correct": false},
+        {"text": "Es war ein Set von 176 Emojis", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "Die ersten 176 Emojis wurden 1999 vom Japaner Shigetaka Kurita für den Mobilfunkanbieter NTT DoCoMo entworfen. Jedes Emoji war nur 12x12 Pixel groß. Die Originale sind heute im MoMA in New York ausgestellt.",
+      "fun_fact": "Kurita entwarf die 176 Emojis mit je 12×12 Pixeln für den japanischen Mobilfunkanbieter NTT DoCoMo, heute sind sie im MoMA in New York. SoftBank hatte schon 1997 ein eigenes Emoji-Set.",
       "category": "Popkultur"
     },
     {
@@ -1900,12 +1900,12 @@
       "id": "pop_169",
       "question": "Wie alt war Macaulay Culkin bei den Dreharbeiten zu „Kevin — Allein zu Haus“?",
       "type": "estimate",
-      "answer": 10,
+      "answer": 9,
       "min": 1,
       "max": 40,
       "unit": "Jahre",
       "difficulty": "medium",
-      "fun_fact": "Zehn. Der Film spielte weltweit fast eine halbe Milliarde Dollar ein und steht bis heute als erfolgreichste Live-Action-Komödie in den Büchern.",
+      "fun_fact": "Neun: Er wurde im August 1980 geboren, gedreht wurde von Februar bis Mai 1990. Bis 2011 blieb der Film die erfolgreichste Live-Action-Komödie.",
       "category": "Popkultur"
     },
     {

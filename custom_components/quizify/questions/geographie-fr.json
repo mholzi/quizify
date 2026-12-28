@@ -1,7 +1,7 @@
 {
   "name": "Géographie",
   "language": "fr",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "geography",
   "questions": [
     {
@@ -3282,7 +3282,7 @@
         {"text": "Philadelphie", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "La statue de la Liberté a traversé l'Atlantique depuis la France en 1885, dans 214 caisses, et n'a été assemblée que sur l'île. Sa peau de cuivre mesure à peine deux millimètres d'épaisseur : c'est l'armature de fer à l'intérieur qui porte toute la figure.",
+      "fun_fact": "La statue de la Liberté a traversé l'Atlantique depuis la France en 1885, dans 214 caisses, et n'a été assemblée que sur l'île. Sa peau de cuivre mesure environ 2,4 millimètres d'épaisseur : c'est l'armature de fer à l'intérieur qui porte toute la figure.",
       "category": "Géographie",
       "image_url": "/quizify/static/img/packs/geography/statue-of-liberty.webp",
       "reveal_style": "progressive"

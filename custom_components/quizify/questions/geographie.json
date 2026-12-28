@@ -1,7 +1,7 @@
 {
   "name": "Geographie",
   "language": "de",
-  "version": "1.2",
+  "version": "1.3",
   "theme": "geography",
   "questions": [
     {
@@ -205,7 +205,7 @@
         {"text": "Australien", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Kanadas Küstenlinie ist über 202.000 km lang. Wenn man sie abschreiten würde, bräuchte man bei 8 Stunden Gehen pro Tag über 19 Jahre.",
+      "fun_fact": "Kanadas Küstenlinie ist über 202.000 km lang. Wer sie bei 4 km/h und 8 Stunden Gehen pro Tag abschreiten wollte, wäre rund 17 Jahre unterwegs.",
       "category": "Geographie"
     },
     {
@@ -253,7 +253,7 @@
         {"text": "Maine", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Die USA kauften Alaska 1867 von Russland für 7,2 Millionen Dollar — umgerechnet etwa 2 Cent pro Hektar. Kritiker nannten es damals ‚Seward's Eisbox'.",
+      "fun_fact": "Die USA kauften Alaska 1867 von Russland für 7,2 Millionen Dollar — umgerechnet etwa 5 Cent pro Hektar. Kritiker nannten es damals ‚Seward's Eisbox'.",
       "category": "Geographie"
     },
     {
@@ -330,7 +330,7 @@
     },
     {
       "id": "geo_030",
-      "question": "Welches Land hat die größte Nord-Süd-Ausdehnung auf seinem Festland?",
+      "question": "Welches Land ist von Nord nach Süd mehr als 4.000 km lang, aber im Schnitt weniger als 200 km breit?",
       "answers": [
         {"text": "Chile", "correct": true},
         {"text": "Brasilien", "correct": false},
@@ -414,14 +414,14 @@
     },
     {
       "id": "geo_037",
-      "question": "Welche Stadt hat die meisten Einwohner der Welt (Metropolregion)?",
+      "question": "Welche dieser Städte hat, mit dem ganzen Ballungsraum gerechnet, die meisten Einwohner?",
       "answers": [
         {"text": "Tokio", "correct": true},
         {"text": "Shanghai", "correct": false},
         {"text": "Delhi", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Die Metropolregion Tokio hat über 37 Millionen Einwohner — mehr als ganz Kanada. Das Bahnsystem dort transportiert täglich rund 40 Millionen Passagiere.",
+      "fun_fact": "Im Großraum Tokio leben Dutzende Millionen Menschen, auch wenn die UN seit 2025 Jakarta als noch größer führt. Das Bahnsystem dort transportiert täglich rund 40 Millionen Passagiere.",
       "category": "Geographie"
     },
     {

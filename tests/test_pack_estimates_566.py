@@ -102,7 +102,13 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="pop-culture",
-        packs=("popkultur", "pop-culture", "cultura-pop-es", "culture-pop-fr"),
+        packs=(
+            "popkultur",
+            "pop-culture",
+            "cultura-pop-es",
+            "culture-pop-fr",
+            "popcultuur-nl",
+        ),
     ),
     EstimateSet(
         theme="film",
@@ -184,11 +190,6 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="k-pop-en", packs=("k-pop-en",)),
     EstimateSet(theme="k-pop-es", packs=("k-pop-es",)),
     EstimateSet(theme="k-pop-fr", packs=("k-pop-fr",)),
-    # Dutch pop culture pack: a set of its own because one estimate differs on
-    # purpose. pop_nl_169 (Macaulay Culkin's age while filming Home Alone)
-    # answers 9, the other languages 10. The four remaining estimates match the
-    # English pack.
-    EstimateSet(theme="pop-culture-nl", packs=("popcultuur-nl",)),
     # Dutch music and sport packs: written on their own, with Dutch estimates
     # (Wilhelmus couplets, Elfstedentocht, Alpe d'Huez), so each is its own set.
     EstimateSet(theme="music-nl", packs=("muziek-nl",)),

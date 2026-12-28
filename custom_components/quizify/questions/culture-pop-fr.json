@@ -1,7 +1,7 @@
 {
   "name": "Culture pop",
   "language": "fr",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "popculture",
   "questions": [
     {
@@ -2849,14 +2849,14 @@
     },
     {
       "id": "pop_fr_135",
-      "question": "Quel âge avait Macaulay Culkin à la sortie de « Maman, j'ai raté l'avion ! » aux États-Unis ?",
+      "question": "Quel âge avait Macaulay Culkin pendant le tournage de « Maman, j'ai raté l'avion ! » ?",
       "type": "estimate",
-      "answer": 10,
+      "answer": 9,
       "min": 1,
       "max": 40,
       "unit": "ans",
       "difficulty": "medium",
-      "fun_fact": "Dix ans. Le film a rapporté près d'un demi-milliard de dollars dans le monde.",
+      "fun_fact": "Neuf ans : né en août 1980, il a tourné entre février et mai 1990. Le film a rapporté près d'un demi-milliard de dollars dans le monde.",
       "category": "Culture pop"
     },
     {
