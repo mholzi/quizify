@@ -39,9 +39,11 @@ Two invariants the whole integration now shares:
 from __future__ import annotations
 
 import contextlib
+import itertools
 import json
 import logging
 import os
+import time
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Literal
 
@@ -65,10 +67,76 @@ OnCorrupt = Literal["warn_and_default", "raise"]
 #: stats already asked for; the umask narrows it further on most hosts.
 DIR_MODE = 0o755
 
+#: How many container levels :func:`encode_json` splits before handing a value
+#: to the C encoder whole. Two reaches the per-record level of every store:
+#: ``{"questions": {id: record}}``, ``{"games": [record]}``, ``{id: timestamp}``.
+SPLIT_DEPTH = 2
+
+#: :func:`encode_json` sleeps once per this many records, for this long. A sleep
+#: releases the GIL for certain; waiting for the interpreter to take it away
+#: from a busy thread proved unreliable on a loaded host (#1605).
+YIELD_EVERY = 250
+YIELD_SECONDS = 0.001
+
 
 def _describe(path: Path, label: str | None) -> str:
     """Human-readable name for log lines — the label if given, else the file."""
     return label or path.name
+
+
+# ---------------------------------------------------------------------------
+# Encoding
+# ---------------------------------------------------------------------------
+
+
+def encode_json(data: Any) -> str:
+    """``json.dumps(data)``, without holding the GIL for the whole payload.
+
+    MUST NOT run on the event loop: it sleeps.
+
+    The C encoder never lets go of the GIL while it runs, so one call on a
+    large store freezes the event loop even from an executor thread (#1605).
+    Here the top :data:`SPLIT_DEPTH` levels are walked in Python, each record
+    gets its own ``json.dumps`` call, and every :data:`YIELD_EVERY` records the
+    thread sleeps so the loop can run. The output is byte-for-byte what
+    ``json.dumps(data)`` returns.
+
+    Each split container is copied in one C call before it is walked, so the
+    loop adding a record mid-encode cannot raise "changed size during
+    iteration" here. A record is still encoded in one piece.
+    """
+    parts: list[str] = []
+    _encode_into(parts, data, SPLIT_DEPTH, itertools.count(1))
+    return "".join(parts)
+
+
+def _encode_into(
+    parts: list[str], value: Any, depth: int, records: itertools.count[int]
+) -> None:
+    """Append the JSON for *value* to *parts*, splitting *depth* levels."""
+    if depth and isinstance(value, dict):
+        items = list(value.items())
+        # ``json.dumps`` converts int/bool/None keys; leave those to it.
+        if all(isinstance(key, str) for key, _ in items):
+            separator = "{"
+            for key, item in items:
+                parts.append(f"{separator}{json.dumps(key)}: ")
+                _encode_into(parts, item, depth - 1, records)
+                separator = ", "
+            parts.append("}" if items else "{}")
+            return
+    elif depth and isinstance(value, list):
+        entries = list(value)
+        separator = "["
+        for item in entries:
+            parts.append(separator)
+            _encode_into(parts, item, depth - 1, records)
+            separator = ", "
+        parts.append("]" if entries else "[]")
+        return
+    parts.append(json.dumps(value))
+    if next(records) % YIELD_EVERY == 0:
+        time.sleep(YIELD_SECONDS)
 
 
 # ---------------------------------------------------------------------------
@@ -117,15 +185,16 @@ def write_json(path: Path, data: Any, *, label: str | None = None) -> bool:
     Serialisation happens here rather than at the call site so it lands in the
     executor thread with the write (#304): a full evening of analytics is a
     megabyte or so, and ``json.dumps`` on the event loop stalls every
-    connected phone for the length of the serialise.
+    connected phone for the length of the serialise. The executor alone is not
+    enough for a large store, hence :func:`encode_json` (#1605).
 
-    Compact separators, no ``indent``: these files are machine-read, never
+    Default separators, no ``indent``: these files are machine-read, never
     hand-edited, and pretty-printing roughly doubles both the payload and the
     serialise cost.
     """
     tmp = path.with_suffix(".tmp")
     try:
-        content = json.dumps(data)
+        content = encode_json(data)
     except (TypeError, ValueError) as err:
         _LOGGER.error("Failed to serialise %s: %s", _describe(path, label), err)
         return False
