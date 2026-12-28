@@ -263,20 +263,31 @@ from tests.ha_harness import MockConfigEntry  # noqa: E402
 pytestmark = pytest.mark.usefixtures("enable_custom_integrations")
 
 
-async def test_options_flow_lists_avoid_recent_repeats(hass: HomeAssistant) -> None:
+@pytest.fixture
+def options_entry(hass: HomeAssistant) -> MockConfigEntry:
+    """Exercise the options manager without starting an unrelated HTTP server."""
+    # The HA 2024.12 HTTP startup task schedules a delayed store write and
+    # can finish during teardown. These schema tests never serve requests.
+    hass.config.components.add("http")
     entry = MockConfigEntry(domain=DOMAIN, unique_id=DOMAIN)
     entry.add_to_hass(hass)
+    return entry
 
-    result = await hass.config_entries.options.async_init(entry.entry_id)
+
+async def test_options_flow_lists_avoid_recent_repeats(
+    hass: HomeAssistant, options_entry: MockConfigEntry,
+) -> None:
+    result = await hass.config_entries.options.async_init(options_entry.entry_id)
+    hass.config_entries.options.async_abort(result["flow_id"])
     schema_keys = {str(marker) for marker in result["data_schema"].schema}
     assert CONF_AVOID_RECENT_REPEATS in schema_keys
 
 
-async def test_options_flow_default_is_on(hass: HomeAssistant) -> None:
-    entry = MockConfigEntry(domain=DOMAIN, unique_id=DOMAIN)
-    entry.add_to_hass(hass)
-
-    result = await hass.config_entries.options.async_init(entry.entry_id)
+async def test_options_flow_default_is_on(
+    hass: HomeAssistant, options_entry: MockConfigEntry,
+) -> None:
+    result = await hass.config_entries.options.async_init(options_entry.entry_id)
+    hass.config_entries.options.async_abort(result["flow_id"])
     for marker in result["data_schema"].schema:
         if str(marker) == CONF_AVOID_RECENT_REPEATS:
             assert marker.default() is DEFAULT_AVOID_RECENT_REPEATS
@@ -286,12 +297,9 @@ async def test_options_flow_default_is_on(hass: HomeAssistant) -> None:
 
 
 async def test_options_flow_round_trips_avoid_recent_repeats(
-    hass: HomeAssistant,
+    hass: HomeAssistant, options_entry: MockConfigEntry,
 ) -> None:
-    entry = MockConfigEntry(domain=DOMAIN, unique_id=DOMAIN)
-    entry.add_to_hass(hass)
-
-    result = await hass.config_entries.options.async_init(entry.entry_id)
+    result = await hass.config_entries.options.async_init(options_entry.entry_id)
     user_input = {
         CONF_PARTY_LIGHT_ENTITIES: [],
         CONF_TTS_ENTITY: "tts.test",
@@ -307,4 +315,4 @@ async def test_options_flow_round_trips_avoid_recent_repeats(
     )
     assert result2["type"] == data_entry_flow.FlowResultType.CREATE_ENTRY
     assert result2["data"][CONF_AVOID_RECENT_REPEATS] is False
-    assert entry.options[CONF_AVOID_RECENT_REPEATS] is False
+    assert options_entry.options[CONF_AVOID_RECENT_REPEATS] is False
