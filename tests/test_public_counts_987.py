@@ -78,7 +78,7 @@ def test_the_theme_table_adds_up_to_the_total() -> None:
     number, or the page contradicts itself in two places at once."""
     s = _load().summary()
     table_total = sum(
-        row["de"] + row["en"] + row["es"] + row["fr"] for row in s["per_theme"]
+        row["de"] + row["en"] + row["es"] + row["fr"] + row["nl"] for row in s["per_theme"]
     )
     assert table_total == s["questions"]
 
