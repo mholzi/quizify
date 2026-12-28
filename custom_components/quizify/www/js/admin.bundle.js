@@ -2697,7 +2697,6 @@
         var box = _houseEls.lightList;
         if (!box) return;
         var selected = savedValue || [];
-        var on_ = _houseEls.enable ? !!_houseEls.enable.checked : false;
         box.textContent = '';
         if (lights === null) {
             var failed = document.createElement('div');
@@ -2739,7 +2738,6 @@
             cb.id = cbId;
             cb.value = ent.entity_id;
             cb.checked = selected.indexOf(ent.entity_id) !== -1;
-            cb.disabled = !on_;
             var sw = document.createElement('span');
             sw.className = 'toggle-switch-compact';
             sw.setAttribute('aria-hidden', 'true');
