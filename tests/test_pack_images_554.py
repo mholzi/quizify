@@ -81,6 +81,7 @@ PACK_SETS = (
             "geography.json",
             "geografia-es.json",
             "geographie-fr.json",
+            "geografie-nl.json",
         ),
         149,
     ),
@@ -177,6 +178,7 @@ PACK_SETS = (
             "pop-culture.json",
             "cultura-pop-es.json",
             "culture-pop-fr.json",
+            "popcultuur-nl.json",
         ),
         # 149 -> 144 -> 132: twelve English questions that duplicate a fact
         # already asked in a fitting pack, then twelve more off-topic ones,

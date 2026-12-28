@@ -59,7 +59,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="geography",
-        packs=("geographie", "geography", "geografia-es", "geographie-fr"),
+        packs=("geographie", "geography", "geografia-es", "geographie-fr", "geografie-nl"),
     ),
     EstimateSet(
         theme="history",
@@ -100,7 +100,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="film",
-        packs=("film-serien-de", "film-tv-en", "cine-series-es", "cinema-series-fr"),
+        packs=("film-serien-de", "film-tv-en", "cine-series-es", "cinema-series-fr", "film-tv-nl"),
     ),
     EstimateSet(
         theme="art-literature",
@@ -182,6 +182,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     # nat_nl_164 (longest reliably measured blue whale) answers 30 m, the other
     # languages 33 m. The four remaining estimates match the English pack.
     EstimateSet(theme="nature-nl", packs=("dieren-natuur-nl",)),
+    # Dutch pop culture pack: a set of its own for the same reason. pop_nl_169
+    # (Macaulay Culkin's age while filming Home Alone) answers 9, the other
+    # languages 10. The four remaining estimates match the English pack.
+    EstimateSet(theme="pop-culture-nl", packs=("popcultuur-nl",)),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
