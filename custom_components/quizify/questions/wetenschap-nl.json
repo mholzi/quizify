@@ -1,0 +1,3312 @@
+{
+  "name": "Wetenschap",
+  "language": "nl",
+  "theme": "science",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "science_nl_001",
+      "question": "Op welke planeet regent het diamanten?",
+      "answers": [
+        {
+          "text": "Neptunus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        },
+        {
+          "text": "Mercurius",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op Neptunus en Uranus breekt enorme druk methaan uit elkaar. De koolstof kristalliseert tot diamanten die door de atmosfeer vallen — sommige zouden zo groot als hagelstenen zijn.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_002",
+      "question": "Hoe verhoudt een dag op Venus zich tot een jaar op Venus?",
+      "answers": [
+        {
+          "text": "De dag is langer dan het jaar",
+          "correct": true
+        },
+        {
+          "text": "Ze zijn even lang",
+          "correct": false
+        },
+        {
+          "text": "De dag is korter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Venus draait zo langzaam dat één Venusdag (243 aardse dagen) langer duurt dan één Venusjaar (225 aardse dagen). Hij draait ook achterstevoren ten opzichte van de meeste planeten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_003",
+      "question": "Wat zou er met je bloed gebeuren in de ruimte zonder ruimtepak?",
+      "answers": [
+        {
+          "text": "Het zou niet koken en niet bevriezen",
+          "correct": true
+        },
+        {
+          "text": "Het zou meteen koken",
+          "correct": false
+        },
+        {
+          "text": "Het zou meteen bevriezen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een bekende misvatting: bloed kookt in vacuüm NIET, omdat je bloedvaten genoeg interne druk behouden. Je valt na ongeveer 15 seconden flauw, maar je bloed blijft vloeibaar.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_004",
+      "question": "Wat is de grootste bekende vulkaan in het zonnestelsel?",
+      "answers": [
+        {
+          "text": "Olympus Mons op Mars",
+          "correct": true
+        },
+        {
+          "text": "Mauna Loa op aarde",
+          "correct": false
+        },
+        {
+          "text": "Een vulkaan op Venus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Olympus Mons rijst zo'n 22 km op — bijna drie keer de hoogte van de Mount Everest — en zijn basis is zo groot als de staat Arizona.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_005",
+      "question": "Welke kleur heeft de zonsondergang op Mars?",
+      "answers": [
+        {
+          "text": "Blauw",
+          "correct": true
+        },
+        {
+          "text": "Rood",
+          "correct": false
+        },
+        {
+          "text": "Groen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mars heeft overdag een rode hemel maar blauwe zonsondergangen. Het fijne stof verstrooit rood licht naar voren en laat blauw licht door in de buurt van de zon — precies andersom dan op aarde.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_006",
+      "question": "Wat gebeurt er als je met je voeten voorop in een zwart gat valt?",
+      "answers": [
+        {
+          "text": "Je wordt uitgerekt tot een dunne draad",
+          "correct": true
+        },
+        {
+          "text": "Je stuitert terug van de waarnemingshorizon",
+          "correct": false
+        },
+        {
+          "text": "Je verbrandt meteen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Natuurkundigen noemen het 'spaghettificatie': de zwaartekracht trekt veel harder aan je voeten dan aan je hoofd, waardoor je lang voor de singulariteit tot een lange dunne vorm wordt uitgerekt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_007",
+      "question": "Welke is de enige maan in het zonnestelsel met een dikke atmosfeer?",
+      "answers": [
+        {
+          "text": "Titan",
+          "correct": true
+        },
+        {
+          "text": "Europa",
+          "correct": false
+        },
+        {
+          "text": "Ganymedes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Saturnusmaan Titan heeft een dichtere atmosfeer dan de aarde, met meren en rivieren van vloeibaar methaan. Het is naast de aarde de enige plek met stabiele vloeistof aan het oppervlak.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_008",
+      "question": "Wat is de temperatuur op de nachtkant van Mercurius?",
+      "answers": [
+        {
+          "text": "Rond −170 °C — ijskoud",
+          "correct": true
+        },
+        {
+          "text": "Rond 400 °C — smeltend heet",
+          "correct": false
+        },
+        {
+          "text": "Rond 20 °C — als een milde nacht",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hoewel Mercurius de planeet het dichtst bij de zon is, heeft hij bijna geen atmosfeer om warmte vast te houden. Aan de dagkant loopt de temperatuur op tot 430 °C, maar aan de nachtkant zakt hij tot ongeveer −170 °C.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_009",
+      "question": "Hoeveel zou een theelepel neutronensterrenmateriaal op aarde wegen?",
+      "answers": [
+        {
+          "text": "Ongeveer 6 miljard ton",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 6 ton",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 60 kilogram",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Neutronensterren proppen meer massa dan de zon in een bol van zo'n 20 km doorsnede. Eén suikerklontje van dat spul zou ongeveer evenveel wegen als een hele berg.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_010",
+      "question": "Waar in het zonnestelsel sneeuwt het waarschijnlijk metaal?",
+      "answers": [
+        {
+          "text": "Op de bergen van Venus",
+          "correct": true
+        },
+        {
+          "text": "Op de polen van Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Op de ringen van Saturnus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De hoogste toppen van Venus zijn bedekt met een reflecterende 'rijp' die vermoedelijk bestaat uit metaalverbindingen zoals bismut of loodsulfide, die op hoogte uit de verzengende atmosfeer condenseren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_011",
+      "question": "Als je in een perfect wrijvingsloze tunnel dwars door de aarde zou vallen, hoe lang duurt de reis naar de andere kant dan?",
+      "answers": [
+        {
+          "text": "Ongeveer 42 minuten",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 2 uur",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 10 minuten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zonder lucht en wrijving trekt de zwaartekracht je in een eenvoudige harmonische beweging. Elke rechte tunnel door de aarde — van pool tot pool of anders — duurt even lang, ongeveer 42 minuten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_012",
+      "question": "Verstrijkt de tijd sneller op de top van een berg of op zeeniveau?",
+      "answers": [
+        {
+          "text": "Sneller op de top",
+          "correct": true
+        },
+        {
+          "text": "Sneller op zeeniveau",
+          "correct": false
+        },
+        {
+          "text": "Precies gelijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Algemene relativiteitstheorie: klokken tikken sneller waar de zwaartekracht zwakker is. Je hoofd veroudert heel iets sneller dan je voeten — meetbaar met moderne atoomklokken.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_013",
+      "question": "Kan één foton op twee plaatsen tegelijk zijn?",
+      "answers": [
+        {
+          "text": "Ja, tot het gemeten wordt",
+          "correct": true
+        },
+        {
+          "text": "Nee, nooit",
+          "correct": false
+        },
+        {
+          "text": "Alleen in een zwart gat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de kwantummechanica bestaan deeltjes in superpositie tot ze worden gemeten. Het dubbelspletenexperiment laat zien dat één foton met zichzelf interfereert, alsof het beide wegen nam.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_014",
+      "question": "Wat gebeurt er met glas in de loop van eeuwen — stroomt het langzaam als een vloeistof?",
+      "answers": [
+        {
+          "text": "Nee, het blijft vast",
+          "correct": true
+        },
+        {
+          "text": "Ja, heel langzaam",
+          "correct": false
+        },
+        {
+          "text": "Alleen gebrandschilderd glas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het oude verhaal dat 'middeleeuwse ruiten onderaan dikker zijn omdat glas stroomt' is een mythe. Glas is een amorfe vaste stof — de dikte kwam gewoon door de manier waarop het gemaakt werd.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_015",
+      "question": "Wat gebeurt er met het kookpunt van water op de top van de Mount Everest?",
+      "answers": [
+        {
+          "text": "Het daalt naar ongeveer 70 °C",
+          "correct": true
+        },
+        {
+          "text": "Het blijft 100 °C",
+          "correct": false
+        },
+        {
+          "text": "Het stijgt boven 100 °C",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lagere luchtdruk betekent dat water eerder kookt. Op de top van de Everest kookt het bij ongeveer 70 °C — te koel om eten goed te koken of water te steriliseren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_016",
+      "question": "Waarom is de lucht blauw?",
+      "answers": [
+        {
+          "text": "Luchtmoleculen verstrooien blauw licht sterker dan rood",
+          "correct": true
+        },
+        {
+          "text": "Zonlicht weerkaatst op de oceanen",
+          "correct": false
+        },
+        {
+          "text": "De atmosfeer bestaat uit een blauw gas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Rayleigh-verstrooiing: kortere (blauwere) golflengten kaatsen veel sterker terug op luchtmoleculen dan langere (roodere). Bij zonsondergang reist het licht door meer lucht, waardoor het meeste blauw wegverstrooid wordt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_017",
+      "question": "Als je geluid in de ruimte kon horen, hoe luid zou de zon dan zijn op aarde?",
+      "answers": [
+        {
+          "text": "Ongeveer zo luid als een straalmotor",
+          "correct": true
+        },
+        {
+          "text": "Nauwelijks hoorbaar",
+          "correct": false
+        },
+        {
+          "text": "Volledig stil",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het oppervlak van de zon pulseert voortdurend. Als de ruimte geluid zou voortplanten, zou het lawaai op aarde zo'n 100 decibel zijn — alsof je bij een opstijgend straalvliegtuig staat.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_018",
+      "question": "Hoe voelt het om het absolute nulpunt aan te raken?",
+      "answers": [
+        {
+          "text": "Onmogelijk — je kunt het nooit echt bereiken",
+          "correct": true
+        },
+        {
+          "text": "Brandend koud als droogijs",
+          "correct": false
+        },
+        {
+          "text": "Gewoon heel, heel koud",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De derde hoofdwet van de thermodynamica zegt dat je willekeurig dicht bij het absolute nulpunt (−273,15 °C) kunt komen, maar het nooit echt kunt bereiken. Laboratoria zijn een paar miljardste graad erboven gekomen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_019",
+      "question": "Welke is de enige kracht die sterker wordt naarmate voorwerpen verder uit elkaar gaan?",
+      "answers": [
+        {
+          "text": "De sterke kernkracht tussen quarks",
+          "correct": true
+        },
+        {
+          "text": "Zwaartekracht",
+          "correct": false
+        },
+        {
+          "text": "Elektromagnetisme",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Quarks worden bijeengehouden door gluonen op een manier die met de afstand sterker wordt — als een elastiekje. Daarom kun je nooit één enkel quark isoleren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_020",
+      "question": "Waarom klinkt je stem hoog na een ballon met helium?",
+      "answers": [
+        {
+          "text": "Geluid reist sneller door helium",
+          "correct": true
+        },
+        {
+          "text": "Helium laat je stembanden krimpen",
+          "correct": false
+        },
+        {
+          "text": "Helium verandert de toonhoogte waarop je stembanden trillen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je stembanden trillen met dezelfde frequentie, maar geluid reist in helium bijna drie keer zo snel. Dat verschuift de resonantie van je stemkanaal omhoog en verandert zo de klankkleur.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_021",
+      "question": "Welk metaal is vloeibaar bij kamertemperatuur?",
+      "answers": [
+        {
+          "text": "Kwik",
+          "correct": true
+        },
+        {
+          "text": "Lood",
+          "correct": false
+        },
+        {
+          "text": "Aluminium",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Kwik smelt bij −39 °C en is daarmee het enige metaal dat bij normale kamertemperatuur vloeibaar is. Gallium smelt in je hand (29 °C) maar is vast in een koele kamer.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_022",
+      "question": "Wat gebeurt er als je een stukje cesium in water gooit?",
+      "answers": [
+        {
+          "text": "Het ontploft hevig",
+          "correct": true
+        },
+        {
+          "text": "Het lost stilletjes op",
+          "correct": false
+        },
+        {
+          "text": "Het drijft en roest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Alkalimetalen worden reactiever naarmate je lager in de groep komt. Cesium reageert zo snel met water dat het vrijgekomen waterstof meteen ontbrandt — zelfs ijs veroorzaakt een explosie.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_023",
+      "question": "Welk element vormt ongeveer 75% van alle zichtbare materie in het heelal?",
+      "answers": [
+        {
+          "text": "Waterstof",
+          "correct": true
+        },
+        {
+          "text": "Zuurstof",
+          "correct": false
+        },
+        {
+          "text": "IJzer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De meeste materie die in de eerste minuten na de oerknal ontstond, was waterstof. Zwaardere elementen zoals zuurstof en ijzer werden later gesmeed in sterren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_024",
+      "question": "Welke stof zet uit als hij bevriest — en is daarmee ongewoon onder materialen?",
+      "answers": [
+        {
+          "text": "Water",
+          "correct": true
+        },
+        {
+          "text": "Kwik",
+          "correct": false
+        },
+        {
+          "text": "Olijfolie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bijna alle stoffen krimpen als ze stollen, maar water zet ongeveer 9% uit — daarom drijft ijs en zijn gesprongen leidingen een wintergevaar.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_025",
+      "question": "Waarom is glas doorzichtig voor zichtbaar licht maar niet voor ultraviolet?",
+      "answers": [
+        {
+          "text": "Zijn elektronen absorberen uv-fotonen maar geen zichtbare",
+          "correct": true
+        },
+        {
+          "text": "Glas heeft kleine gaatjes die uv blokkeren",
+          "correct": false
+        },
+        {
+          "text": "Uv-licht is te klein om door glas te passen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Fotonen van zichtbaar licht hebben niet genoeg energie om de elektronen in silicaatglas aan te slaan, dus ze gaan er doorheen. Uv-fotonen wel — die worden geabsorbeerd, daarom houdt raamglas de zonnebrand veroorzakende uv-B tegen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_026",
+      "question": "Wat is bijzonder aan het edelgas helium bij extreem lage temperaturen?",
+      "answers": [
+        {
+          "text": "Het wordt een supervloeistof die langs wanden klimt",
+          "correct": true
+        },
+        {
+          "text": "Het wordt knalgroen",
+          "correct": false
+        },
+        {
+          "text": "Het wordt magnetisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Beneden 2,17 K wordt helium-4 een supervloeistof zonder viscositeit. Het kan door piepkleine poriën stromen, een dunne kruipende film vormen en zichzelf zelfs uit een open vat hevelen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_027",
+      "question": "Welk zuur is sterk genoeg om glas op te lossen?",
+      "answers": [
+        {
+          "text": "Fluorwaterstofzuur",
+          "correct": true
+        },
+        {
+          "text": "Zwavelzuur",
+          "correct": false
+        },
+        {
+          "text": "Zoutzuur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fluorwaterstofzuur is qua pH eigenlijk een zwak zuur, maar het reageert met siliciumdioxide. Het wordt in plastic flessen bewaard, omdat het dwars door glazen houders heen zou vreten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_028",
+      "question": "Wat is vreemd aan de dichtheid van gewoon kraanwater bij 4 °C?",
+      "answers": [
+        {
+          "text": "Water is het dichtst bij 4 °C, niet bij 0 °C",
+          "correct": true
+        },
+        {
+          "text": "Water is het minst dicht bij 4 °C",
+          "correct": false
+        },
+        {
+          "text": "De dichtheid van water verandert niet met de temperatuur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Water bereikt zijn maximale dichtheid bij ongeveer 4 °C. Daarom bevriezen meren van boven naar beneden: het dichtste water zakt, waardoor kouder water en vervolgens ijs op het oppervlak blijft drijven — en vissen eronder in leven blijven.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_029",
+      "question": "Waarom moet je huilen als je een ui snijdt?",
+      "answers": [
+        {
+          "text": "Er komt een gas vrij dat in je ogen verandert in mild zwavelzuur",
+          "correct": true
+        },
+        {
+          "text": "Uien bevatten capsaïcine zoals chilipepers",
+          "correct": false
+        },
+        {
+          "text": "De geur veroorzaakt een traanreflex",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Beschadigde uiencellen geven een enzym vrij dat syn-propanethial-S-oxide produceert. Het vluchtige gas reageert met het vocht in je ogen tot een klein beetje zwavelzuur.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_030",
+      "question": "Wat gebeurt er met een elastiekje als je het snel uitrekt?",
+      "answers": [
+        {
+          "text": "Het warmt op",
+          "correct": true
+        },
+        {
+          "text": "Het koelt af",
+          "correct": false
+        },
+        {
+          "text": "De temperatuur verandert niet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tegen de intuïtie in warmt rubber op als het wordt uitgerekt en koelt het af als het wordt losgelaten — andersom dan de meeste materialen. Houd een dik elastiekje tegen je lip terwijl je het uitrekt om de warmte te voelen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_031",
+      "question": "Welk huishoudelijk apparaat werd uitgevonden nadat een reep chocolade smolt in de zak van een ingenieur?",
+      "answers": [
+        {
+          "text": "De magnetron",
+          "correct": true
+        },
+        {
+          "text": "De föhn",
+          "correct": false
+        },
+        {
+          "text": "De waterkoker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 1945 zag Percy Spencer een reep chocolade smelten terwijl hij bij een radarmagnetron stond. Hij testte popcorn, daarna een ei (dat ontplofte) en patenteerde de magnetronoven.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_032",
+      "question": "Welk medicijn werd ontdekt nadat een wetenschapper na zijn vakantie terugkwam bij een beschimmeld laboratoriumschaaltje?",
+      "answers": [
+        {
+          "text": "Penicilline",
+          "correct": true
+        },
+        {
+          "text": "Aspirine",
+          "correct": false
+        },
+        {
+          "text": "Insuline",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alexander Fleming kwam in 1928 terug en zag een petrischaaltje dat besmet was met Penicillium-schimmel — en de bacteriën eromheen dood. De ontdekking luidde het tijdperk van antibiotica in.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_033",
+      "question": "Waar kreeg de uitvinder van klittenband het idee vandaan?",
+      "answers": [
+        {
+          "text": "Klissen die aan de vacht van zijn hond bleven hangen",
+          "correct": true
+        },
+        {
+          "text": "Een spinnenweb",
+          "correct": false
+        },
+        {
+          "text": "Vissenschubben",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Zwitserse ingenieur George de Mestral bekeek na een wandeling in 1941 klissen onder een microscoop, zag hun kleine haakjes en besteedde jaren aan het namaken van het ontwerp met synthetische vezels.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_034",
+      "question": "Welk alledaags product werd oorspronkelijk uitgevonden om roet van behang te vegen?",
+      "answers": [
+        {
+          "text": "Play-Doh",
+          "correct": true
+        },
+        {
+          "text": "Silly Putty",
+          "correct": false
+        },
+        {
+          "text": "Plakband",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Play-Doh begon in de jaren dertig als behangreiniger. Toen kolenverwarming afnam en vinylbehang opkwam, bracht het bedrijf de kneedbare klei opnieuw uit als kinderspeelgoed.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_035",
+      "question": "Post-its ontstonden door welk laboratoriumongeluk?",
+      "answers": [
+        {
+          "text": "Een wetenschapper maakte een lijm die niet sterk genoeg plakte",
+          "correct": true
+        },
+        {
+          "text": "Een wetenschapper morste lijm op een notitieboekje",
+          "correct": false
+        },
+        {
+          "text": "Een wetenschapper mengde per ongeluk twee lijmen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spencer Silver van 3M vond in 1968 een zwakke, herbruikbare lijm uit. Die lag jarenlang ongebruikt tot een collega hem gebruikte om bladwijzers in zijn kerkelijke liedboek vast te zetten — de Post-it was geboren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_036",
+      "question": "Hoe werd de kunstmatige zoetstof sacharine ontdekt?",
+      "answers": [
+        {
+          "text": "Een chemicus vergat zijn handen te wassen en merkte dat zijn avondeten zoet smaakte",
+          "correct": true
+        },
+        {
+          "text": "Een chemicus testte systematisch derivaten van rietsuiker",
+          "correct": false
+        },
+        {
+          "text": "Een chemicus analyseerde honing",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In 1879 at Constantin Fahlberg thuis brood, merkte dat het zoet was en herleidde de smaak tot een stof waarmee hij in het lab had gewerkt — 's werelds eerste kunstmatige zoetstof.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_037",
+      "question": "Veiligheidsglas werd uitgevonden nadat een chemicus wat deed?",
+      "answers": [
+        {
+          "text": "Een gecoate kolf liet vallen en zag dat die barstte maar niet versplinterde",
+          "correct": true
+        },
+        {
+          "text": "Zand verhitte tot een nieuwe temperatuur",
+          "correct": false
+        },
+        {
+          "text": "Plastic op een ruit smolt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Édouard Bénédictus liet in 1903 een kolf vallen die was bedekt met gedroogd cellulosenitraat en zag dat die zijn vorm behield. Hij patenteerde gelaagd veiligheidsglas — nu gebruikt in autoruiten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_038",
+      "question": "Wat is het ontstaansverhaal van het speelgoed Slinky?",
+      "answers": [
+        {
+          "text": "Een scheepsingenieur stootte een spanveer van een plank",
+          "correct": true
+        },
+        {
+          "text": "Een kind rekte een kerstversiering uit",
+          "correct": false
+        },
+        {
+          "text": "Een klokkenmaker bouwde een defect mechanisme",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 1943 ontwikkelde Richard James veren om scheepsinstrumenten te stabiliseren. Eén viel van een plank en 'liep' naar beneden naar de vloer. Zijn vrouw vond de naam 'Slinky' in een woordenboek.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_039",
+      "question": "Door welk foutje kwam Wilson Greatbatch op het idee voor de implanteerbare pacemaker?",
+      "answers": [
+        {
+          "text": "Hij pakte een weerstand met de verkeerde waarde",
+          "correct": true
+        },
+        {
+          "text": "Hij sloot een batterij verkeerd om aan",
+          "correct": false
+        },
+        {
+          "text": "Hij liet een klokveer in de schakeling vallen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Wilson Greatbatch pakte in 1956 een weerstand met de verkeerde waarde en bouwde een schakeling die pulseerde als een hart. De implanteerbare pacemaker die daaruit voortkwam, heeft miljoenen levens gered.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_040",
+      "question": "Secondelijm werd ontdekt terwijl onderzoekers probeerden wat te maken?",
+      "answers": [
+        {
+          "text": "Doorzichtige plastic geweerkijkers voor de Tweede Wereldoorlog",
+          "correct": true
+        },
+        {
+          "text": "Een nieuw soort verf",
+          "correct": false
+        },
+        {
+          "text": "Een waterdicht verband",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Harry Coover stuitte in 1942 op cyanoacrylaat terwijl hij doorzichtige plastic richtkijkers ontwikkelde. Het plakte aan alles en werd afgekeurd — tot hij het jaren later opnieuw bekeek als lijm.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_041",
+      "question": "Met hoeveel botten wordt een baby geboren vergeleken met een volwassene?",
+      "answers": [
+        {
+          "text": "Meer — ongeveer 300 tegen 206",
+          "correct": true
+        },
+        {
+          "text": "Minder — ongeveer 100 tegen 206",
+          "correct": false
+        },
+        {
+          "text": "Precies evenveel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Baby's hebben zo'n 300 afzonderlijke botten; veel ervan groeien aaneen tijdens de groei, waardoor volwassenen er 206 overhouden. Alleen al de schedel begint als meerdere stukken die door soepel kraakbeen zijn verbonden.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_042",
+      "question": "Hoeveel wegen alle bacteriën in je lichaam samen ongeveer?",
+      "answers": [
+        {
+          "text": "Ongeveer 200 gram",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 2 kilogram",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 10 kilogram",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je draagt ongeveer evenveel bacteriën als menselijke cellen, maar ze zijn veel kleiner. De vaak genoemde 1 à 2 kilo is achterhaald: een berekening uit 2016 kwam uit op zo'n 200 gram, vooral in je dikke darm.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_043",
+      "question": "Welk orgaan in het menselijk lichaam kan zichzelf laten aangroeien, zelfs nadat het grootste deel is verwijderd?",
+      "answers": [
+        {
+          "text": "De lever",
+          "correct": true
+        },
+        {
+          "text": "De alvleesklier",
+          "correct": false
+        },
+        {
+          "text": "De nier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Verwijder tot 70% van een gezonde lever en de rest kan binnen enkele maanden weer bijna tot zijn oorspronkelijke grootte aangroeien — uniek onder de grote menselijke organen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_045",
+      "question": "Waarom kun je jezelf niet kietelen?",
+      "answers": [
+        {
+          "text": "Je hersenen voorspellen het gevoel en heffen het op",
+          "correct": true
+        },
+        {
+          "text": "De zenuwen in je huid schakelen uit als je jezelf aanraakt",
+          "correct": false
+        },
+        {
+          "text": "Kietelen werkt alleen met koude vingers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De kleine hersenen voorspellen de aanraking van je eigen hand en dempen de reactie. Mensen met bepaalde neurologische aandoeningen, zoals schizofrenie, kunnen zichzelf soms wel kietelen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_046",
+      "question": "Hoe lang duurt het ongeveer voordat al het bloed in je lichaam één keer door je hart is gegaan?",
+      "answers": [
+        {
+          "text": "Ongeveer een minuut",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer een uur",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer een seconde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je hart pompt in rust zo'n 5 liter per minuut — ongeveer je totale bloedvolume. Elke druppel van jou gaat ongeveer eens per minuut door het hart.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_047",
+      "question": "Wat verrassends gebeurt er overdag met je lengte?",
+      "answers": [
+        {
+          "text": "Je krimpt ongeveer 1–2 cm",
+          "correct": true
+        },
+        {
+          "text": "Je groeit ongeveer 1 cm",
+          "correct": false
+        },
+        {
+          "text": "Je lengte blijft precies gelijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zwaartekracht drukt overdag de tussenwervelschijven samen, dus 's avonds meet je korter. Een nacht slapen laat de schijven weer vocht opnemen en herstelt je lengte.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_048",
+      "question": "Welk zintuig is zo 'aangesloten' op je hersenen dat verlies ervan het geheugen kan verstoren?",
+      "answers": [
+        {
+          "text": "Reuk",
+          "correct": true
+        },
+        {
+          "text": "Gehoor",
+          "correct": false
+        },
+        {
+          "text": "Tastzin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Reuk is het enige zintuig dat rechtstreeks naar het limbisch systeem loopt, dat geheugen en emoties regelt. Reukverlies is soms een vroege waarschuwing voor alzheimer of parkinson.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_049",
+      "question": "Waar werd het vroege verdovingsmiddel chloroform eerst beroemd mee?",
+      "answers": [
+        {
+          "text": "Koningin Victoria die het gebruikte tijdens een bevalling",
+          "correct": true
+        },
+        {
+          "text": "Een olifant in een circus verdoven",
+          "correct": false
+        },
+        {
+          "text": "Een ballonmotor aandrijven",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chloroform was omstreden omdat sommigen vonden dat pijn bij een bevalling 'natuurlijk' was. Koningin Victoria gebruikte het in 1853 bij de geboorte van prins Leopold, waardoor het maatschappelijk geaccepteerd werd.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_050",
+      "question": "Welke gangbare ingreep werd vroeger door barbiers gedaan als bijverdienste naast het knippen?",
+      "answers": [
+        {
+          "text": "Chirurgie — inclusief tanden trekken en aderlaten",
+          "correct": true
+        },
+        {
+          "text": "Oogonderzoeken",
+          "correct": false
+        },
+        {
+          "text": "Vaccinaties",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Middeleeuwse barbier-chirurgijns deden van alles, van scheren tot amputaties. De rood-wit gestreepte barberspaal staat voor bloed en verband uit die tijd van aderlaten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_051",
+      "question": "Wat gebeurt er met de klokken van gps-satellieten als je geen rekening houdt met relativiteit?",
+      "answers": [
+        {
+          "text": "Gps-posities zouden per dag zo'n 10 km afwijken",
+          "correct": true
+        },
+        {
+          "text": "Gps zou het signaal helemaal verliezen",
+          "correct": false
+        },
+        {
+          "text": "Niets — het effect is te klein om uit te maken",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gps-klokken lopen ongeveer 38 microseconden per dag sneller dan klokken op de grond (zwaartekracht- en snelheidseffecten samen). Ingenieurs stellen de klokken aan boord van de satellieten vóór de lancering vooraf af, zodat ze vanaf de grond juist lijken te lopen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_052",
+      "question": "Als je een voorwerp hard genoeg duwt, kan het dan ooit de lichtsnelheid bereiken?",
+      "answers": [
+        {
+          "text": "Nee — zijn massa groeit in feite zonder grens",
+          "correct": true
+        },
+        {
+          "text": "Ja, met genoeg energie",
+          "correct": false
+        },
+        {
+          "text": "Alleen in een vacuüm",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Naarmate de snelheid van een voorwerp c nadert, stijgt de energie die nodig is om verder te versnellen naar oneindig. Alleen massaloze deeltjes zoals fotonen reizen met lichtsnelheid — en zij reizen altijd precies met die snelheid.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_053",
+      "question": "Wat is bijzonder aan de rustmassa van een foton?",
+      "answers": [
+        {
+          "text": "Die is nul",
+          "correct": true
+        },
+        {
+          "text": "Die hangt af van de kleur van het licht",
+          "correct": false
+        },
+        {
+          "text": "Die is gelijk aan die van een elektron",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fotonen hebben geen rustmassa — daarom kunnen ze met de lichtsnelheid reizen. Ze dragen wel energie en impuls, waardoor zonnezeilen werken.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_054",
+      "question": "Welk alledaags voorwerp werkt rechtstreeks dankzij quantumtunneling?",
+      "answers": [
+        {
+          "text": "Flashgeheugen in een usb-stick",
+          "correct": true
+        },
+        {
+          "text": "Een gloeilamp",
+          "correct": false
+        },
+        {
+          "text": "Een mechanisch horloge",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Flashgeheugen slaat bits op door elektronen vast te houden die door een dunne isolator tunnelen. Zonder quantumtunneling zouden usb-sticks, ssd's en moderne smartphones geen gegevens kunnen opslaan.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_055",
+      "question": "Als je een gas afkoelt, wat gebeurt er dan volgens de derde hoofdwet van de thermodynamica met zijn entropie?",
+      "answers": [
+        {
+          "text": "Die nadert een minimum als de temperatuur het absolute nulpunt nadert",
+          "correct": true
+        },
+        {
+          "text": "Die stijgt zonder grens",
+          "correct": false
+        },
+        {
+          "text": "Die blijft constant, ongeacht de temperatuur",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bij het absolute nulpunt zou een perfect kristal nul entropie hebben — slechts één mogelijke microtoestand. Echte materialen hebben altijd wat restwanorde, maar naderen die grens asymptotisch.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_056",
+      "question": "Welk fundamenteel deeltje geeft andere deeltjes massa?",
+      "answers": [
+        {
+          "text": "Het higgsboson",
+          "correct": true
+        },
+        {
+          "text": "Het neutrino",
+          "correct": false
+        },
+        {
+          "text": "Het gluon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het higgsveld doordringt de hele ruimte. Deeltjes werken er in verschillende mate mee samen — sterke wisselwerking levert zware deeltjes op, geen wisselwerking levert massaloze op zoals fotonen. CERN bevestigde het higgsdeeltje in 2012.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_057",
+      "question": "Wat gebeurt er met de waargenomen toonhoogte van een sirene als een ambulance op je af komt razen?",
+      "answers": [
+        {
+          "text": "De toon wordt hoger",
+          "correct": true
+        },
+        {
+          "text": "De toon wordt lager",
+          "correct": false
+        },
+        {
+          "text": "De toon blijft gelijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het dopplereffect perst geluidsgolven vóór een bewegende bron samen en rekt ze erachter uit. Hetzelfde effect bij licht vertelt astronomen of sterrenstelsels naderen (blauwverschuiving) of zich verwijderen (roodverschuiving).",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_058",
+      "question": "Waarom voelt ijs op een bevroren meer glad onder je voeten?",
+      "answers": [
+        {
+          "text": "Er vormt zich een dun vloeistofachtig laagje op het oppervlak, ook onder het vriespunt",
+          "correct": true
+        },
+        {
+          "text": "IJs heeft een van nature wrijvingsloos kristalvlak",
+          "correct": false
+        },
+        {
+          "text": "De druk van je schoen smelt het ijs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het oude verhaal dat 'druk het ijs onder je schaatsen laat smelten' is grotendeels ontkracht. Moderne metingen laten zien dat ijs van nature een quasi-vloeibare oppervlaktelaag heeft tot ongeveer −20 °C — dat maakt het glad.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_059",
+      "question": "Welke verrassende eigenschap heeft het element gallium bij lichaamstemperatuur?",
+      "answers": [
+        {
+          "text": "Het smelt in je hand",
+          "correct": true
+        },
+        {
+          "text": "Het gloeit rood",
+          "correct": false
+        },
+        {
+          "text": "Het wordt magnetisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gallium smelt bij ongeveer 29,8 °C — onder de menselijke lichaamstemperatuur. Goochelaars gebruiken het voor de truc van de 'lepel die in je thee smelt', omdat het bij kamertemperatuur vast blijft maar vloeibaar wordt bij contact met warme huid.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_060",
+      "question": "Welk gas, dat zo'n 78% van de atmosfeer van de aarde uitmaakt, is onder normale omstandigheden vrijwel chemisch inert?",
+      "answers": [
+        {
+          "text": "Stikstof",
+          "correct": true
+        },
+        {
+          "text": "Koolstofdioxide",
+          "correct": false
+        },
+        {
+          "text": "Argon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De drievoudige binding in N2 is een van de sterkste in de chemie — om hem te breken is enorm veel energie nodig. Daarom is de landbouw afhankelijk van het Haber-Boschproces, dat met hoge hitte en druk stikstof uit de lucht omzet in kunstmest.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_061",
+      "question": "Puur goud is te zacht voor sieraden — wat wordt er meestal aan toegevoegd om het harder te maken?",
+      "answers": [
+        {
+          "text": "Koper of zilver",
+          "correct": true
+        },
+        {
+          "text": "IJzer",
+          "correct": false
+        },
+        {
+          "text": "Aluminium",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Goud van 24 karaat is zo zacht dat je het met je nagel kunt krassen. De meeste sieraden zijn 18 of 14 karaat — gelegeerd met koper (voor roségoud), zilver (voor bleker goud) of palladium (witgoud) voor duurzaamheid.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_062",
+      "question": "Waarom verschillen diamant en grafiet zo sterk, terwijl beide uit zuivere koolstof bestaan?",
+      "answers": [
+        {
+          "text": "Hun koolstofatomen zijn in verschillende kristalstructuren gerangschikt",
+          "correct": true
+        },
+        {
+          "text": "Diamant bevat sporen stikstof, grafiet niet",
+          "correct": false
+        },
+        {
+          "text": "Grafiet is een verbinding, geen zuivere koolstof",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De koolstofatomen van diamant vormen een stevig driedimensionaal tetraëderrooster (extreem hard). Die van grafiet vormen zwak gebonden lagen die langs elkaar glijden — daarom schrijft een potlood en is grafiet een goed smeermiddel.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_063",
+      "question": "Welk alledaags metaal is de beste elektrische geleider van alle elementen?",
+      "answers": [
+        {
+          "text": "Zilver",
+          "correct": true
+        },
+        {
+          "text": "Koper",
+          "correct": false
+        },
+        {
+          "text": "Goud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zilver geleidt iets beter dan koper, maar koper wordt voor de meeste bedrading gebruikt omdat het veel goedkoper is en niet op dezelfde broze manier aanslaat. Goud wordt gebruikt voor het verguld van connectoren omdat het nooit oxideert.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_064",
+      "question": "Wat voor aggregatietoestand heeft een kaarsvlam?",
+      "answers": [
+        {
+          "text": "Vooral gas, plus kleine gloeiende deeltjes",
+          "correct": true
+        },
+        {
+          "text": "Plasma",
+          "correct": false
+        },
+        {
+          "text": "Een vaste suspensie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De meeste kaarsvlammen zijn niet heet genoeg om lucht tot plasma te ioniseren. Het is heet gas met gloeiende roetdeeltjes (gloeiende koolstof) die de gele kleur geven. Een veel hetere vlam van een brander kan wel in de buurt van plasma komen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_065",
+      "question": "Uit hoeveel delen bestaat de maag van een koe?",
+      "answers": [
+        {
+          "text": "Vier",
+          "correct": true
+        },
+        {
+          "text": "Twee",
+          "correct": false
+        },
+        {
+          "text": "Zes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Koeien zijn herkauwers: pens, netmaag, boekmaag en lebmaag spelen elk een rol bij het afbreken van taaie plantenvezels. Koeien braken gedeeltelijk verteerd voedsel op en kauwen het opnieuw als 'herkauw'.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_066",
+      "question": "Wat is bijzonder aan het DNA in je mitochondriën?",
+      "answers": [
+        {
+          "text": "Het erf je alleen van je moeder",
+          "correct": true
+        },
+        {
+          "text": "Het verandert om de paar jaar",
+          "correct": false
+        },
+        {
+          "text": "Het is identiek aan dat van je vader",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mitochondriën dragen hun eigen ringvormige DNA — een overblijfsel van een eeuwenoude bacterie die door vroege cellen werd opgenomen. De mitochondriën van zaadcellen worden na de bevruchting afgebroken, dus alleen die van de moeder worden doorgegeven.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_067",
+      "question": "Hoeveel cellen in het menselijk lichaam worden ongeveer in een mensenleven vervangen?",
+      "answers": [
+        {
+          "text": "De meeste celtypen worden voortdurend vervangen — maar niet de neuronen in de hersenschors",
+          "correct": true
+        },
+        {
+          "text": "Alle cellen worden elke zeven jaar vervangen",
+          "correct": false
+        },
+        {
+          "text": "Cellen worden na de kindertijd nooit meer vervangen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cellen van de darmwand worden in dagen vervangen, huidcellen in weken, rode bloedcellen in maanden en bot in jaren. Maar de meeste neuronen in je hersenschors zijn vóór de geboorte gemaakt en blijven je leven lang bij je.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_068",
+      "question": "Wat doet een beerdiertje als de omstandigheden ondraaglijk worden?",
+      "answers": [
+        {
+          "text": "Het gaat in een bijna uitgedroogde 'tun'-toestand en kan vacuüm overleven",
+          "correct": true
+        },
+        {
+          "text": "Het sterft vrijwel meteen",
+          "correct": false
+        },
+        {
+          "text": "Het laat een harde schaal groeien en graaft zich ondergronds in",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Beerdiertjes (waterberen) overleven koken, bevriezen, straling en zelfs de open ruimte. Ze stoten bijna al hun water uit en krullen zich op tot een 'tun' — de stofwisseling valt bijna stil en jaren later nemen ze weer vocht op.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_069",
+      "question": "Hoe 'ziet' een octopus kleur ondanks dat hij kleurenblind is?",
+      "answers": [
+        {
+          "text": "Hij voelt kleur mogelijk via pigmentgevoelige cellen in zijn huid",
+          "correct": true
+        },
+        {
+          "text": "Hij onthoudt kleuren via chemische signalen",
+          "correct": false
+        },
+        {
+          "text": "Octopussen kunnen helemaal geen kleur waarnemen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Octopusogen hebben slechts één type lichtgevoelige cel — toch camoufleren ze zich levendig. Eén hypothese: opsine-eiwitten in hun huid laten het hele dier golflengten bemonsteren via een verspreid 'huidzicht'-systeem.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_070",
+      "question": "Welk zeedier wordt biologisch gezien onder de juiste omstandigheden als vrijwel onsterfelijk beschouwd?",
+      "answers": [
+        {
+          "text": "Turritopsis dohrnii — een kleine kwal",
+          "correct": true
+        },
+        {
+          "text": "De reuzenmossel",
+          "correct": false
+        },
+        {
+          "text": "De zeekomkommer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bij stress kan Turritopsis dohrnii van zijn volwassen medusavorm terugkeren naar een poliep en zijn levenscyclus opnieuw beginnen. In het lab is gezien dat hij dit herhaaldelijk doet — al krijgen roofdieren in het wild de meeste alsnog.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_071",
+      "question": "Waarom verkleuren bladeren in de herfst?",
+      "answers": [
+        {
+          "text": "Bladgroen breekt af en laat andere pigmenten zien die er al waren",
+          "correct": true
+        },
+        {
+          "text": "Bladeren maken in de herfst nieuwe rode en gele pigmenten",
+          "correct": false
+        },
+        {
+          "text": "Dalende temperaturen bleken de bladeren chemisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Carotenoïden (geel/oranje) zijn de hele zomer aanwezig maar worden gemaskeerd door groen bladgroen. Als de dagen korter worden, recyclen bomen het bladgroen en worden de onderliggende pigmenten zichtbaar. Rode (anthocyanen) worden vaak in de herfst vers aangemaakt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_072",
+      "question": "Wat verrassends doet je maagwand om de paar dagen?",
+      "answers": [
+        {
+          "text": "Hij herbouwt zichzelf om niet door zijn eigen zuur verteerd te worden",
+          "correct": true
+        },
+        {
+          "text": "Hij verandert van zuur naar basisch",
+          "correct": false
+        },
+        {
+          "text": "Hij neemt het meeste voedsel op dat je eet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Maagzuur is sterk genoeg om metaal op te lossen. Een dikke slijmlaag beschermt de wand — en de cellen eronder worden om de paar dagen vervangen, sneller dan bijna elk ander weefsel.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_073",
+      "question": "Hoe geven bijen de locatie van voedsel door aan de korf?",
+      "answers": [
+        {
+          "text": "Door een 'kwispeldans' uit te voeren die hoek en afstand codeert",
+          "correct": true
+        },
+        {
+          "text": "Door een geursporen af te geven waar andere bijen op volgen",
+          "correct": false
+        },
+        {
+          "text": "Door verkenners één voor één terug te leiden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Karl von Frisch ontcijferde de dans in de jaren veertig — de hoek ten opzichte van verticaal is gelijk aan de hoek naar het voedsel ten opzichte van de zon, en de duur van de dans codeert de afstand. Hij won in 1973 een Nobelprijs voor de ontdekking.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_075",
+      "question": "Welke planeet in ons zonnestelsel heeft de snelste winden?",
+      "answers": [
+        {
+          "text": "Neptunus",
+          "correct": true
+        },
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Saturnus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De winden op Neptunus kunnen boven de 2000 km/u komen — sneller dan de geluidssnelheid op aarde. De oorzaak is nog steeds omstreden, omdat Neptunus nauwelijks zonlicht ontvangt om het weer aan te drijven.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_076",
+      "question": "Hoeveel planeten in ons zonnestelsel zouden kunnen drijven in een voldoende grote hoeveelheid water?",
+      "answers": [
+        {
+          "text": "Eén — Saturnus, omdat hij minder dicht is dan water",
+          "correct": true
+        },
+        {
+          "text": "Geen — alle planeten zinken",
+          "correct": false
+        },
+        {
+          "text": "Alle gasreuzen drijven",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De gemiddelde dichtheid van Saturnus is ongeveer 0,69 g/cm³ — lager dan water (1 g/cm³). In een voldoende grote oceaan zou hij drijven, al zou hij een kolossaal ringenspoor achterlaten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_077",
+      "question": "Waar in het zonnestelsel ligt de grootste bekende canyon?",
+      "answers": [
+        {
+          "text": "Op Mars — Valles Marineris",
+          "correct": true
+        },
+        {
+          "text": "Op aarde — de Grand Canyon",
+          "correct": false
+        },
+        {
+          "text": "Op Mercurius",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Valles Marineris strekt zich over meer dan 4000 km uit over Mars — ongeveer zo lang als de Verenigde Staten breed zijn — en is op sommige plekken 7 km diep. De Grand Canyon zou daarbij een zijtak zijn.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_078",
+      "question": "Wat gebeurt er met een ster ongeveer zo groot als onze zon aan het einde van zijn leven?",
+      "answers": [
+        {
+          "text": "Hij stoot zijn buitenste lagen af en wordt een witte dwerg",
+          "correct": true
+        },
+        {
+          "text": "Hij stort direct in tot een zwart gat",
+          "correct": false
+        },
+        {
+          "text": "Hij explodeert als supernova",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sterren ter grootte van de zon zwellen op tot rode reuzen en blazen dan een gloeiende planetaire nevel af, waarbij een witte dwerg ter grootte van de aarde in het midden overblijft. Alleen sterren van ruwweg 8 zonsmassa's of meer eindigen als supernova.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_079",
+      "question": "Hoeveel sterren zijn er naar schatting ongeveer in het waarneembare heelal?",
+      "answers": [
+        {
+          "text": "Meer dan de zandkorrels op alle stranden van de aarde",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer evenveel als de wereldbevolking",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 100 miljoen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Astronomen schatten dat er minstens 10^22 sterren in het waarneembare heelal zijn — veel meer dan de ongeveer 10^18 zandkorrels op aarde. Elk groot sterrenstelsel bevat alleen al honderden miljarden sterren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_080",
+      "question": "Wat is bijzonder aan de baan van Mercurius?",
+      "answers": [
+        {
+          "text": "Zijn baan draait langzaam mee (precessie) — een klein verschil dat de algemene relativiteitstheorie bevestigde",
+          "correct": true
+        },
+        {
+          "text": "Hij draait achterstevoren om de zon",
+          "correct": false
+        },
+        {
+          "text": "Zijn baan is een perfecte cirkel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het perihelium van Mercurius verschuift ongeveer 43 boogseconden per eeuw meer dan de newtoniaanse zwaartekracht voorspelt. Einsteins algemene relativiteitstheorie verklaarde het verschil precies — een van de eerste waarnemingsbevestigingen in 1915.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_081",
+      "question": "Wat is de kosmische achtergrondstraling?",
+      "answers": [
+        {
+          "text": "Overgebleven licht van ongeveer 380.000 jaar na de oerknal",
+          "correct": true
+        },
+        {
+          "text": "Straling van verre supernova's",
+          "correct": false
+        },
+        {
+          "text": "Microgolven die ons eigen sterrenstelsel uitzendt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De kosmische achtergrondstraling vult het heelal in alle richtingen met ongeveer 2,7 K. Ongeveer 1% van de ruis op oude analoge tv's die tussen zenders in stonden afgestemd, bestond eigenlijk uit fotonen van deze straling, die hun reis begonnen toen het heelal voor het eerst doorzichtig werd.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_082",
+      "question": "Hoe groot is in een kamer met slechts 23 mensen de kans dat minstens twee dezelfde verjaardag hebben?",
+      "answers": [
+        {
+          "text": "Meer dan 50%",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 6%",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 23%",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De 'verjaardagsparadox' is tegenintuïtief omdat we ons voorstellen dat onze eigen verjaardag met iemand overeenkomt, terwijl de vraag is of welk paar dan ook overeenkomt — het aantal mogelijke paren groeit snel (23 mensen = 253 paren).",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_083",
+      "question": "Wat is bijzonder aan het getal 1 als het gaat om beginnende cijfers van gegevens uit de echte wereld?",
+      "answers": [
+        {
+          "text": "Het is in ongeveer 30% van de gevallen het eerste cijfer",
+          "correct": true
+        },
+        {
+          "text": "Het komt bijna nooit als eerste cijfer voor",
+          "correct": false
+        },
+        {
+          "text": "Het komt precies 11% van de tijd voor, net als elk ander cijfer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De wet van Benford: in veel datasets — bevolkingsaantallen, financiële cijfers, natuurconstanten — volgen beginnende cijfers een logaritmische verdeling waarbij 1 in ~30% voorkomt, 2 in ~17% en 9 nog maar ~5%. Accountants gebruiken dit om fraude op te sporen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_084",
+      "question": "Als je een vel papier 42 keer dubbelvouwt, hoe dik zou het dan ongeveer zijn?",
+      "answers": [
+        {
+          "text": "Dik genoeg om de maan te bereiken",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer een meter",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer zo hoog als een wolkenkrabber",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "42 keer verdubbelen vermenigvuldigt de dikte met 2^42 ≈ 4,4 biljoen. Een vel van 0,1 mm wordt zo'n 440.000 km dik — voorbij de afstand tot de maan. In de praktijk kun je papier meestal maar 7–8 keer vouwen voordat het niet meer te vouwen is.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_085",
+      "question": "Hoeveel gaten heeft een standaard rietje?",
+      "answers": [
+        {
+          "text": "Eén — topologisch is het één buis",
+          "correct": true
+        },
+        {
+          "text": "Twee — een aan elk uiteinde",
+          "correct": false
+        },
+        {
+          "text": "Nul — beide uiteinden zijn openingen, geen gaten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Topologen tellen aan de hand van het geslacht (genus) — het aantal 'handvatten' van een oppervlak. Een rietje is topologisch gelijk aan een donut (torus), die één gat heeft. Een koffiemok heeft er ook precies één — het oor.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_086",
+      "question": "Waarom loopt je neus als je heel pittig eet?",
+      "answers": [
+        {
+          "text": "Capsaïcine activeert zenuwen die irritatie signaleren, waardoor slijm wordt aangemaakt",
+          "correct": true
+        },
+        {
+          "text": "Pittige moleculen duwen het slijm fysiek naar buiten",
+          "correct": false
+        },
+        {
+          "text": "Maagzuur stijgt op en bereikt de neus",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Capsaïcine bindt aan TRPV1-receptoren — dezelfde zenuwen die fysieke hitte en schade waarnemen. Je hersenen lezen het als een brandwond, en reflexen zoals een lopende neus en zweten komen op gang om de gevoelde verwonding te 'koelen'.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_087",
+      "question": "Hoeveel bloed bevat een gemiddelde volwassen mens ongeveer?",
+      "answers": [
+        {
+          "text": "Ongeveer 5 liter",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 15 liter",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 1 liter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gemiddelde volwassenen hebben zo'n 4,5–5,5 liter bloed, ongeveer 7% van het lichaamsgewicht. Alleen al het bloedplasma bestaat voor ongeveer 90% uit water — daarom houdt voldoende drinken de bloedsomloop efficiënt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_088",
+      "question": "Welk type vaccin was de allereerste inenting tegen een ziekte?",
+      "answers": [
+        {
+          "text": "Een pokkenvaccin met koepokmateriaal",
+          "correct": true
+        },
+        {
+          "text": "Een poliovaccin",
+          "correct": false
+        },
+        {
+          "text": "Een mazelenvaccin",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 1796 entte Edward Jenner een jongen in met koepokmateriaal en liet zien dat het beschermde tegen pokken. Het Latijnse woord voor koe ('vacca') gaf ons 'vaccin'. Pokken is de enige menselijke ziekte die wereldwijd is uitgeroeid.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_089",
+      "question": "Waarom raken je ogen niet moe, hoewel ze de hele dag voortdurend bewegen?",
+      "answers": [
+        {
+          "text": "Oogspieren zijn de snelste en meest efficiënte van het lichaam",
+          "correct": true
+        },
+        {
+          "text": "Je ogen bewegen nauwelijks als je focust",
+          "correct": false
+        },
+        {
+          "text": "Ogen gebruiken ATP dat door knipperen wordt gerecycled",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Oogspieren kunnen dagelijks meer dan 100.000 bewegingen maken en raken zelden vermoeid. Ze hebben een zeer hoge dichtheid aan mitochondriën en snelle spiervezels die zijn geoptimaliseerd voor kleine, precieze correcties — je ogen zijn nooit helemaal stil, zelfs niet als ze op één punt 'gefixeerd' zijn.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_090",
+      "question": "Wat bijzonders gebeurt er met je bloedvaten als je bloost?",
+      "answers": [
+        {
+          "text": "Aderen in het gezicht verwijden als reactie op een sociaal-emotioneel signaal",
+          "correct": true
+        },
+        {
+          "text": "De bloeddruk daalt sterk",
+          "correct": false
+        },
+        {
+          "text": "Bloedvaten trekken samen om bloed naar het gezicht te duwen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Blozen is uniek omdat het een vaatreactie is op emotie alleen — geen enkele andere soort vertoont dezelfde bewuste blos. Darwin noemde het 'de meest eigenaardige en meest menselijke van alle uitdrukkingen'.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_091",
+      "question": "Waar verwees het woord 'bug' in de informatica oorspronkelijk naar?",
+      "answers": [
+        {
+          "text": "Een echte mot die in 1947 in een relaiscomputer werd gevonden",
+          "correct": true
+        },
+        {
+          "text": "Verwarde code van een vroege programmeur",
+          "correct": false
+        },
+        {
+          "text": "Een verkeerd gelezen binaire instructie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het team van Grace Hopper plakte in 1947 een mot in het logboek van de Harvard Mark II, met de opmerking 'eerste echte geval van een bug gevonden'. De metafoor van 'bugs' voor technische storingen bestond al — maar dit zette de term in de informatica vast.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_092",
+      "question": "Wie wordt over het algemeen gezien als de eerste computerprogrammeur?",
+      "answers": [
+        {
+          "text": "Ada Lovelace",
+          "correct": true
+        },
+        {
+          "text": "Alan Turing",
+          "correct": false
+        },
+        {
+          "text": "Grace Hopper",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In de jaren 1840 schreef Ada Lovelace een algoritme voor Charles Babbages nooit gebouwde Analytical Engine — om Bernoulli-getallen te berekenen. Ze speculeerde ook dat machines ooit muziek zouden kunnen componeren, vooruitlopend op algemeen inzetbare computers.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_093",
+      "question": "Hoe heette Alan Turings beroemde voorgestelde test voor machine-intelligentie oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Het imitatiespel",
+          "correct": true
+        },
+        {
+          "text": "Het AI-proces",
+          "correct": false
+        },
+        {
+          "text": "De denktest",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In zijn artikel uit 1950 stelde Turing een 'imitatiespel' voor, waarin een rechter via tekst chat met een mens en een machine en ze uit elkaar moet houden. De term 'Turingtest' kwam later van andere onderzoekers.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_094",
+      "question": "Hoe vaak verdubbelt het aantal transistors op een chip ongeveer, zoals Gordon Moore waarnam?",
+      "answers": [
+        {
+          "text": "Ongeveer elke twee jaar",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer elke zes maanden",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer elke tien jaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Moores waarneming uit 1965 voorspelde ruwweg elk jaar een verdubbeling, later bijgesteld naar ongeveer elke twee jaar. Het stuurde de chipindustrie tientallen jaren — al vertragen fysieke grenzen het tempo nu.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_095",
+      "question": "Welke oorspronkelijke functie had het @-teken voordat e-mail het beroemd maakte?",
+      "answers": [
+        {
+          "text": "Het betekende 'tegen de prijs van' in boekhouding en handel",
+          "correct": true
+        },
+        {
+          "text": "Het werd uitgevonden voor e-mail en had daarvoor geen gebruik",
+          "correct": false
+        },
+        {
+          "text": "Het markeerde voetnoten in middeleeuwse manuscripten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het @-teken betekende eeuwenlang 'tegen de prijs van' (bijv. '5 appels @ 10 cent'). Ray Tomlinson koos het in 1971 om gebruiker en machine in vroege e-mail te scheiden, omdat het ondubbelzinnig was en niet in namen voorkwam.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_096",
+      "question": "Welke zoetstof werd ontdekt toen een onderzoeker zijn vinger likte na het werken met chemicaliën in het lab?",
+      "answers": [
+        {
+          "text": "Aspartaam",
+          "correct": true
+        },
+        {
+          "text": "Stevia",
+          "correct": false
+        },
+        {
+          "text": "Sucralose",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "James Schlatter ontdekte aspartaam in 1965 terwijl hij een medicijn tegen maagzweren ontwikkelde. Hij likte aan zijn vinger om papier te pakken, proefde een intense zoetheid en herleidde die tot de tussenstof — nu in duizenden light-producten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_097",
+      "question": "Hoe werd röntgenfotografie voor het eerst ontdekt?",
+      "answers": [
+        {
+          "text": "Wilhelm Röntgen zag een fluorescerend scherm aan de andere kant van de kamer oplichten",
+          "correct": true
+        },
+        {
+          "text": "Marie Curie isoleerde ze uit uraniumerts",
+          "correct": false
+        },
+        {
+          "text": "Edisons lab patenteerde ze",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 1895 experimenteerde Röntgen met kathodestraalbuizen toen hij zag dat een met barium bedekt scherm fluoresceerde, ondanks dat het was afgeschermd. Weken later maakte hij de eerste röntgenfoto — van de hand van zijn vrouw met haar trouwring.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_098",
+      "question": "Gevulkaniseerd rubber werd uitgevonden nadat Charles Goodyear per ongeluk wat deed?",
+      "answers": [
+        {
+          "text": "Een rubber-zwavelmengsel op een hete kachel liet vallen",
+          "correct": true
+        },
+        {
+          "text": "Rubber begroef in een zwavelmijn",
+          "correct": false
+        },
+        {
+          "text": "Rubber kookte met zeewater",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Goodyear probeerde al jaren te voorkomen dat natuurrubber in de zomer smolt en in de winter barstte. Het kachelongeluk van 1839 liet zien dat zwavel + hitte een taai, elastisch materiaal opleverde — moderne banden stammen af van dat misverstand.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_099",
+      "question": "Welke verrassende eigenschap heeft grafeen — een enkele laag koolstofatomen?",
+      "answers": [
+        {
+          "text": "Het is per gewicht sterker dan staal, maar toch flexibel en geleidend",
+          "correct": true
+        },
+        {
+          "text": "Het is het zwaarste bekende materiaal",
+          "correct": false
+        },
+        {
+          "text": "Het is een perfecte elektrische isolator",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een enkele laag grafeen is ongeveer 200 keer sterker dan staal van dezelfde dikte. Andre Geim en Konstantin Novoselov isoleerden het in 2004 met plakband op grafiet — en wonnen in 2010 de Nobelprijs.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_100",
+      "question": "Hoe wekt een sidderaal zijn schok eigenlijk op?",
+      "answers": [
+        {
+          "text": "Gespecialiseerde cellen, gestapeld als batterijen, vuren tegelijk",
+          "correct": true
+        },
+        {
+          "text": "Wrijving van snel zwemmen wekt stroom op",
+          "correct": false
+        },
+        {
+          "text": "Hij neemt statische elektriciteit uit het water op",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elektrocyten — omgebouwde spiercellen — bekleden het lichaam van de aal. Als ze gelijktijdig vuren, produceren ze pulsen tot 600 volt. Hetzelfde principe inspireerde Alessandro Volta's eerste batterijontwerp in 1800.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_101",
+      "question": "Waarom maakt het kraken van je knokkels een knappend geluid?",
+      "answers": [
+        {
+          "text": "Gasbelletjes in het gewrichtsvocht ontstaan of klappen razendsnel in elkaar",
+          "correct": true
+        },
+        {
+          "text": "Botten schuren kort tegen elkaar",
+          "correct": false
+        },
+        {
+          "text": "Pezen springen terug op hun plek",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Synoviaal vocht bevat opgeloste gassen. Als je het gewricht uitrekt, daalt de druk en ontstaat een klein holletje — de knal is dat holletje dat inklapt of ontstaat. Langlopend onderzoek laat zien dat knokkels kraken GEEN artritis veroorzaakt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_102",
+      "question": "Waarom kan heet water soms sneller bevriezen dan koud water?",
+      "answers": [
+        {
+          "text": "Het is een echt maar nog steeds omstreden effect, het Mpemba-effect",
+          "correct": true
+        },
+        {
+          "text": "Dat gebeurt nooit — het is puur een mythe",
+          "correct": false
+        },
+        {
+          "text": "Heet water bevat minder zuurstof, wat het vriespunt verlaagt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Mpemba-effect, vernoemd naar een Tanzaniaanse schooljongen die merkte dat zijn hete ijsmengsel eerst bevroor, is vele malen gereproduceerd. Voorgestelde oorzaken zijn verdamping, convectie en opgeloste gassen — maar geen enkele verklaring staat helemaal vast.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_103",
+      "question": "Waarom verwarmt een magnetron eten maar wordt het keramische bord eronder nauwelijks warm?",
+      "answers": [
+        {
+          "text": "Microgolven brengen watermoleculen in beweging en het bord bevat er bijna geen",
+          "correct": true
+        },
+        {
+          "text": "Het bord kaatst microgolven van zichzelf af",
+          "correct": false
+        },
+        {
+          "text": "Keramiek is te dicht voor microgolven om door te dringen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Microgolven zijn afgestemd om water- (en vet- en suiker-)moleculen miljarden keren per seconde heen en weer te laten klappen, en de wrijving maakt warmte. Een droog keramisch bord voelt alleen heet aan omdat het eten het door contact opwarmt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_104",
+      "question": "Waarom rimpelen je vingertoppen na een lang bad?",
+      "answers": [
+        {
+          "text": "Je zenuwstelsel laat bloedvaten actief samentrekken waardoor de huid plooit",
+          "correct": true
+        },
+        {
+          "text": "De buitenste huid zuigt gewoon water op en zwelt",
+          "correct": false
+        },
+        {
+          "text": "Zeep onttrekt oliën, waardoor de huid krimpt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lang werd gedacht dat het passief opzwellen was, maar de rimpeling is een gecontroleerde reactie van het zenuwstelsel — mensen met bepaalde zenuwschade krijgen geen rimpels. De groeven verbeteren mogelijk de grip op natte voorwerpen, zoals het profiel van een regenband.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_105",
+      "question": "Waarom gaat een draaiende kunstschaatser sneller draaien als hij zijn armen intrekt?",
+      "answers": [
+        {
+          "text": "Behoud van impulsmoment dwingt hem sneller te draaien",
+          "correct": true
+        },
+        {
+          "text": "Intrekken vermindert de luchtweerstand tegen zijn armen",
+          "correct": false
+        },
+        {
+          "text": "Zijn spieren leveren een extra draaikracht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het impulsmoment blijft constant tenzij er iets is dat het stopt. Breng de massa dichter bij de draaias en het toerental moet stijgen om dat te compenseren — dezelfde natuurkunde waardoor een instortende ster verandert in een snel pulserend object.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_106",
+      "question": "Waarom smaakt eten flauw als je een verstopte neus hebt?",
+      "answers": [
+        {
+          "text": "Het meeste van wat we 'smaak' noemen is eigenlijk geur vanuit de achterkant van de mond",
+          "correct": true
+        },
+        {
+          "text": "Een verstopte neus verdooft de smaakpapillen op de tong",
+          "correct": false
+        },
+        {
+          "text": "Verstopping verandert de samenstelling van speeksel, waardoor smaken worden gemaskeerd",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De tong proeft maar ongeveer vijf basissmaken. Al het andere — koffie, aardbei, gebraden vlees — is aroma dat tijdens het kauwen vanuit je mond naar je neus stijgt, een proces dat retronasale reuk heet.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_107",
+      "question": "Waarom hebben bruggen en gebouwen openingen in hun voegen?",
+      "answers": [
+        {
+          "text": "Zodat materialen kunnen uitzetten en krimpen met de temperatuur",
+          "correct": true
+        },
+        {
+          "text": "Om regenwater van de constructie af te voeren",
+          "correct": false
+        },
+        {
+          "text": "Om de constructie te laten meebuigen bij harde wind",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Staal en beton zetten uit als het warm is. Een lange brug kan op een zomerse dag een meter of meer langer worden; zonder dilatatievoegen zouden de delen tegen elkaar duwen en knikken. De Eiffeltoren wordt in de zomer ongeveer 15 cm hoger.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_108",
+      "question": "Waardoor gaat een lichtstaafje (glowstick) branden als je het buigt?",
+      "answers": [
+        {
+          "text": "Door te knakken mengen twee stoffen die reageren en licht afgeven",
+          "correct": true
+        },
+        {
+          "text": "Buigen wekt elektriciteit op die een klein lampje voedt",
+          "correct": false
+        },
+        {
+          "text": "Een gloeiend poeder komt in contact met zuurstof uit de lucht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een glazen buisje binnenin breekt, waardoor waterstofperoxide met een andere stof mengt. De reactie wekt een kleurstof op die licht uitzendt — zonder warmte. Een lichtstaafje in de koelkast leggen maakt het zwakker maar laat het veel langer branden.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_109",
+      "question": "Waarom blijft een gietijzeren pan eten laten sissen, ook nadat je het vuur hebt uitgezet?",
+      "answers": [
+        {
+          "text": "De grote thermische massa slaat veel warmte op en geeft die langzaam af",
+          "correct": true
+        },
+        {
+          "text": "IJzer blijft warmte opwekken door langzame oxidatie",
+          "correct": false
+        },
+        {
+          "text": "De inbrandlaag houdt warmte vast als een isolator",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gietijzer is zwaar en houdt warmte veel langer vast dan dun aluminium. Die opgeslagen energie houdt het oppervlak ook zonder vuur zo heet dat je kunt dichtschroeien, daarom blijft een biefstuk sissen — en daarom blijft de steel gevaarlijk heet.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_110",
+      "question": "Waarom zie je je adem op een koude dag?",
+      "answers": [
+        {
+          "text": "Warme, vochtige adem koelt af en de waterdamp condenseert tot druppeltjes",
+          "correct": true
+        },
+        {
+          "text": "Koolstofdioxide die je uitademt wordt zichtbaar in de kou",
+          "correct": false
+        },
+        {
+          "text": "Koude lucht bevriest de adem meteen tot kleine ijskristallen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je adem is warm en verzadigd met waterdamp. Als hij koude lucht raakt, kan hij dat vocht niet vasthouden en condenseert hij tot een mist van kleine druppeltjes — hetzelfde proces dat wolken vormt, maar dan op persoonlijke schaal.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_111",
+      "question": "Waarom blijft een naald of paperclip op water drijven als je hem voorzichtig neerlegt?",
+      "answers": [
+        {
+          "text": "Oppervlaktespanning vormt een 'huid' die sterk genoeg is om hem te dragen",
+          "correct": true
+        },
+        {
+          "text": "Staal is eigenlijk minder dicht dan water",
+          "correct": false
+        },
+        {
+          "text": "Ingesloten luchtbellen houden hem drijvend",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Watermoleculen kleven sterk aan elkaar en vormen een flexibel oppervlaktevlies. De naald, die dichter is dan water, drukt het vlies in maar breekt het niet — dezelfde spanning laat schaatsenrijders over water lopen. Een druppel zeep breekt het en de naald zinkt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_112",
+      "question": "Waarom blijft een aangeslagen stemvork doorklinken terwijl een kussen waarop je slaat geen geluid maakt?",
+      "answers": [
+        {
+          "text": "De vork trilt vrij met een constante frequentie; het kussen absorbeert de energie",
+          "correct": true
+        },
+        {
+          "text": "Metaal slaat elektriciteit op die de trilling aandrijft",
+          "correct": false
+        },
+        {
+          "text": "Het kussen is te licht om lucht in beweging te brengen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een stemvork is zo gevormd dat hij zuiver op één frequentie trilt met weinig energieverlies, dus hij klinkt door. Zachte materialen zetten de botsingsenergie door interne wrijving bijna meteen om in warmte — precies daarom zijn ze goede geluidsisolatie.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_113",
+      "question": "Waarom schuimt een warm koolzuurhoudend drankje meer over als je het opent dan een koud?",
+      "answers": [
+        {
+          "text": "Warme vloeistof houdt minder opgelost gas vast, dus het ontsnapt sneller",
+          "correct": true
+        },
+        {
+          "text": "Hitte verhoogt de druk van het gas erin",
+          "correct": false
+        },
+        {
+          "text": "Warme belletjes zijn groter en stijgen heftiger",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gassen lossen beter op in koude vloeistoffen dan in warme — het tegenovergestelde van de meeste vaste stoffen. Een warm frisdrankje zit al 'te vol' met koolstofdioxide, dus zodra je de druk laat ontsnappen, stort het zich schuimend naar buiten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_114",
+      "question": "Wat gebeurt er eigenlijk als ijzer 'roest'?",
+      "answers": [
+        {
+          "text": "IJzer verbindt zich met zuurstof en water tot een nieuwe stof",
+          "correct": true
+        },
+        {
+          "text": "Het metaal verdampt langzaam in de lucht",
+          "correct": false
+        },
+        {
+          "text": "Bacteriën vreten het ijzeroppervlak weg",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Roest is ijzeroxide — ijzer dat zich chemisch aan zuurstof bindt, versneld door water. In tegenstelling tot de dichte oxidelaag van aluminium is roest bladderig en legt het steeds vers metaal bloot, zodat een ijzeren voorwerp helemaal door kan roesten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_115",
+      "question": "Waarom worden koptelefoons met ruisonderdrukking stil door méér geluid te maken?",
+      "answers": [
+        {
+          "text": "Ze zenden een geluidsgolf uit die het exacte spiegelbeeld van het lawaai is",
+          "correct": true
+        },
+        {
+          "text": "Ze blazen zo luid witte ruis dat alles gemaskeerd wordt",
+          "correct": false
+        },
+        {
+          "text": "Ze trillen om het trommelvlies fysiek af te sluiten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een microfoon meet het binnenkomende lawaai en de koptelefoon speelt een spiegelbeeldgolf af. Waar de ene golf duwt, trekt de andere, en ze heffen elkaar op — destructieve interferentie. Het werkt het best bij constant laag gebrom zoals straalmotoren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_116",
+      "question": "Waarom voelt een passagier in een vlot en snel kruisend vliegtuig niet dat hij beweegt?",
+      "answers": [
+        {
+          "text": "We voelen versnelling, geen constante snelheid",
+          "correct": true
+        },
+        {
+          "text": "De cabinedruk heft het gevoel van snelheid op",
+          "correct": false
+        },
+        {
+          "text": "Het vliegtuig gaat te snel voor onze zintuigen om het te registreren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je binnenoor merkt veranderingen in snelheid en richting, geen gelijkmatige beweging. Kruisen op 900 km/u voelt als stilzitten, maar de kleinste hobbel of bocht merk je direct — dezelfde reden waarom je de aarde niet door de ruimte voelt razen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_117",
+      "question": "Waarom is roestvrij staal bestand tegen roest en gewoon staal niet?",
+      "answers": [
+        {
+          "text": "Chroom vormt een onzichtbare, zelfherstellende beschermlaag",
+          "correct": true
+        },
+        {
+          "text": "Roestvrij staal bevat helemaal geen ijzer",
+          "correct": false
+        },
+        {
+          "text": "Het is bedekt met een dun laagje heldere kunststof",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Voeg genoeg chroom toe en het reageert met zuurstof tot een microscopisch dun oxidevlies dat het oppervlak afsluit. Kras je het, dan vormt de laag zich meteen opnieuw — daarom schudt roestvrijstalen bestek krassen af die gewoon ijzer zouden laten roesten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_118",
+      "question": "Waarom kan een klein led-lampje jaren op een knoopcel draaien terwijl een gloeilamp hem in minuten leegtrekt?",
+      "answers": [
+        {
+          "text": "Leds zetten het grootste deel van hun energie om in licht, niet in warmte",
+          "correct": true
+        },
+        {
+          "text": "Leds laden zichzelf op met omgevingslicht",
+          "correct": false
+        },
+        {
+          "text": "Leds branden maar een deel van de tijd, te snel om te zien",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een oude gloeilamp verspilt zo'n 90% van zijn energie als warmte en gloeit als bijproduct. Een led maakt licht rechtstreeks doordat elektronen in een halfgeleider een energieniveau zakken, dus hij verbruikt weinig en wordt nauwelijks warm.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_119",
+      "question": "Waarom zakt een met helium gevulde ballon of luchtschip uiteindelijk, ook zonder lek?",
+      "answers": [
+        {
+          "text": "Heliumatomen zijn klein genoeg om door het materiaal zelf te sijpelen",
+          "correct": true
+        },
+        {
+          "text": "Helium verandert geleidelijk in een zwaarder gas",
+          "correct": false
+        },
+        {
+          "text": "Afkoelen 's nachts perst het helium blijvend samen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Helium is één klein atoom dat rechtstreeks door de microscopische gaatjes in rubber en veel kunststoffen diffundeert. Daarom hangen feestballonnen na een dag of twee slap — het gas ontsnapt letterlijk door wanden die er volkomen dicht uitzien.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_120",
+      "question": "Waarom komt een geworpen boemerang terug?",
+      "answers": [
+        {
+          "text": "Draaiing plus zijn vleugelvorm geeft een ongelijke kracht die zijn baan buigt",
+          "correct": true
+        },
+        {
+          "text": "Lucht duwt even hard op beide armen en kaatst hem terug",
+          "correct": false
+        },
+        {
+          "text": "Het gewicht aan één kant trekt hem in een cirkel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elke arm heeft de vorm van een vliegtuigvleugel. Terwijl hij draait, beweegt de bovenste arm sneller door de lucht dan de onderste, waardoor er bovenaan meer lift ontstaat. Samen met de gyroscopische draaiing kantelt dit de vliegbaan gestaag tot een terugkerende boog.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_121",
+      "question": "Waarom verandert een kameleon van kleur?",
+      "answers": [
+        {
+          "text": "Hij herschikt kleine kristallen in zijn huid die ander licht terugkaatsen",
+          "correct": true
+        },
+        {
+          "text": "Hij pompt gekleurde pigmenten uit zijn bloedbaan naar binnen",
+          "correct": false
+        },
+        {
+          "text": "Hij laat snel gekleurde schubben groeien en afwerpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Onder de huid liggen lagen nanokristallen. Door cellen uit te rekken of te ontspannen verandert de kameleon de onderlinge afstand van deze kristallen, waardoor verandert welke golflengten terugkaatsen — een structuurkleur, geen verf. Stemming en temperatuur sturen het meer aan dan camouflage.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_122",
+      "question": "Waarom lijkt een gevallen boterham met boter altijd met de boterkant naar beneden te landen?",
+      "answers": [
+        {
+          "text": "De hoogte van een tafel geeft net genoeg tijd voor een halve draai",
+          "correct": true
+        },
+        {
+          "text": "De boter maakt die kant zwaarder, waardoor hij eerst valt",
+          "correct": false
+        },
+        {
+          "text": "Het is puur bijgeloof zonder natuurkundige basis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een boterham glijdt met een lichte draaiing van een tafel. De gebruikelijke hoogte van een eettafel geeft hem net genoeg tijd om ongeveer een halve slag te draaien voor hij de vloer raakt — dus de kant die bovenaan begon, landt meestal onderaan. Vanaf een hoge ladder zou hij helemaal omslaan.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_123",
+      "question": "Waarom smelten twee zeepbellen samen tot één grotere bel in plaats van gescheiden te blijven?",
+      "answers": [
+        {
+          "text": "Samensmelten verkleint het totale oppervlak, wat hun energie verlaagt",
+          "correct": true
+        },
+        {
+          "text": "Statische elektriciteit trekt de vliezen naar elkaar toe",
+          "correct": false
+        },
+        {
+          "text": "De luchtdruk buiten perst ze tot één",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oppervlaktespanning probeert altijd de oppervlakte te minimaliseren. Eén grote bel heeft minder oppervlak dan twee kleine met samen hetzelfde volume, dus samensmelten verlaagt de energie — hetzelfde principe waardoor regendruppels bolvormig zijn, de vorm met het kleinste oppervlak voor zijn volume.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_124",
+      "question": "Waarom glinstert een natte weg als een plas in de verte op een hete dag?",
+      "answers": [
+        {
+          "text": "Hete lucht buigt licht, waardoor een luchtspiegeling de lucht weerkaatst",
+          "correct": true
+        },
+        {
+          "text": "Hitte maakt het wegdek tijdelijk reflecterend",
+          "correct": false
+        },
+        {
+          "text": "Opstijgende waterdamp vormt een echt dun waterlaagje",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een laag zeer hete lucht vlak boven de weg buigt licht omhoog als het vanuit koelere lucht erboven komt. Je hersenen lezen het gebogen licht van de lucht als een reflecterende plas. Dezelfde lichtbuiging boven hete woestijnen veroorzaakt de klassieke woestijnluchtspiegelingen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_125",
+      "question": "Waarom mengen olie en water als je de fles schudt, maar scheiden ze weer als hij stilstaat?",
+      "answers": [
+        {
+          "text": "Water- en oliemoleculen trekken hun eigen soort veel sterker aan",
+          "correct": true
+        },
+        {
+          "text": "Olie is lichter dan lucht en stijgt uit het water op",
+          "correct": false
+        },
+        {
+          "text": "De twee vloeistoffen stoten elkaar chemisch af en duwen uit elkaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Watermoleculen zijn polair en kleven aan elkaar; oliemoleculen zijn apolair en mengen er niet in. Schudden breekt de olie alleen in druppels, die snel samensmelten en bovenop drijven. Zeep werkt als brug tussen beide, waardoor het vet losmaakt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_126",
+      "question": "Wat betekent het woord 'oxygen' (zuurstof) letterlijk in het Grieks?",
+      "answers": [
+        {
+          "text": "Zuurvormer",
+          "correct": true
+        },
+        {
+          "text": "Levengever",
+          "correct": false
+        },
+        {
+          "text": "Luchtbreker",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lavoisier bedacht het uit het Grieks voor 'zuurproducerend', in de verkeerde veronderstelling dat zuurstof voor alle zuren essentieel was. Hij had het mis — veel zuren bevatten helemaal geen zuurstof — maar de naam bleef voorgoed hangen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_127",
+      "question": "Naar wat is het element kobalt vernoemd?",
+      "answers": [
+        {
+          "text": "Een kobold uit Duits mijnwerkersvolksgeloof",
+          "correct": true
+        },
+        {
+          "text": "Een blauwe bloem",
+          "correct": false
+        },
+        {
+          "text": "Een Griekse zeegod",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mijnwerkers gaven 'kobolds' — ondeugende geesten — de schuld van erts dat geen bruikbaar metaal opleverde en giftige arseendampen afgaf bij het smelten. Dat waardeloos ogende erts bleek kobalt te bevatten.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_128",
+      "question": "Welk gas was decennialang een populair feest- en kermisvermaak voordat artsen het als verdoving gebruikten?",
+      "answers": [
+        {
+          "text": "Lachgas (distikstofmonoxide)",
+          "correct": true
+        },
+        {
+          "text": "Ether",
+          "correct": false
+        },
+        {
+          "text": "Chloroform",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lachgas was decennialang een vermaak voor de betere kringen en op de kermis voordat iemand het voor operaties probeerde. In 1844 zag tandarts Horace Wells een 'lachgasshow', merkte dat een man geen pijn voelde nadat hij zijn been had bezeerd, en ging het gas als chirurgisch verdovingsmiddel onderzoeken.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_129",
+      "question": "Het woord 'gas' werd bewust bedacht door een 17e-eeuwse chemicus, gebaseerd op welk bestaand woord?",
+      "answers": [
+        {
+          "text": "Het Griekse woord voor 'chaos'",
+          "correct": true
+        },
+        {
+          "text": "Het Latijnse woord voor 'adem'",
+          "correct": false
+        },
+        {
+          "text": "Het Nederlandse woord voor 'rook'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jan Baptist van Helmont bedacht 'gas' rond 1640 en baseerde het op 'chaos' om de vormloze, ruimtevullende dampen te beschrijven die hij maakte. Het is een van de weinige wetenschappelijke woorden die helemaal uit het niets door één persoon zijn verzonnen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_130",
+      "question": "Waar dankt het scheikundige element 'nikkel' zijn naam aan?",
+      "answers": [
+        {
+          "text": "Een duivelachtige kabouter die de schuld kreeg van nep-kopererts",
+          "correct": true
+        },
+        {
+          "text": "Een Zweedse zilveren munt",
+          "correct": false
+        },
+        {
+          "text": "De chemicus die het isoleerde",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Duitse mijnwerkers noemden het roodachtige erts 'Kupfernickel' — 'koper van Old Nick' — omdat het op kopererts leek maar er geen opleverde. De schelmennaam bleef bestaan toen het echte nieuwe metaal eruit werd gewonnen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_131",
+      "question": "Het pasteuriseren dat melk veilig houdt, werd oorspronkelijk door Louis Pasteur ontwikkeld om wat te redden?",
+      "answers": [
+        {
+          "text": "Wijn en bier",
+          "correct": true
+        },
+        {
+          "text": "Kaas",
+          "correct": false
+        },
+        {
+          "text": "Drinkwater",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Franse wijnmakers verloren fortuinen aan wijn die op mysterieuze wijze zuur werd. Pasteur liet zien dat zacht verhitten de verantwoordelijke microben doodde. Pas later werd dezelfde truc op melk toegepast, die nu zijn naam draagt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_132",
+      "question": "Waarom noemen we een zwakke elektrische reactie van de huid een 'galvanische' reactie?",
+      "answers": [
+        {
+          "text": "Een wetenschapper liet kikkerpoten met elektriciteit trekken",
+          "correct": true
+        },
+        {
+          "text": "Het is vernoemd naar een Franse rivier",
+          "correct": false
+        },
+        {
+          "text": "Het komt van het Latijnse woord voor 'bliksem'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Luigi Galvani merkte in de jaren 1780 dat een vonk de poot van een gedissecteerde kikker liet schoppen. Hij dacht 'dierlijke elektriciteit' te hebben gevonden. Hij had het mis over de oorzaak, maar zijn naam leeft voort in galvaniseren, galvanometers en de galvanische huidreactie.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_133",
+      "question": "Het woord 'salaris' komt van een stof die zo waardevol was dat ze deels als Romeins loon werd gebruikt. Welke?",
+      "answers": [
+        {
+          "text": "Zout",
+          "correct": true
+        },
+        {
+          "text": "IJzer",
+          "correct": false
+        },
+        {
+          "text": "Olijfolie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "'Salaris' komt van het Latijnse 'salarium', verbonden met zout. De rol van zout bij het conserveren van voedsel vóór de koelkast maakte het een strategisch goed — en gaf ons de uitdrukking 'zijn zout waard zijn'.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_134",
+      "question": "Het metaal 'palladium' is vernoemd naar welk nieuw ontdekt object aan de hemel?",
+      "answers": [
+        {
+          "text": "De asteroïde Pallas",
+          "correct": true
+        },
+        {
+          "text": "De komeet van Halley",
+          "correct": false
+        },
+        {
+          "text": "Een nieuwe maan van Saturnus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "William Hyde Wollaston noemde palladium in 1802 naar Pallas, een asteroïde die pas maanden eerder was ontdekt. Sterrenkunde was zo in de mode dat een metaal vernoemen naar een verse ontdekking aan de hemel een bewuste knipoog naar het moment was.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_135",
+      "question": "De petrischaal die in elk biologielab wordt gebruikt, is vernoemd naar een man die werkte als wat?",
+      "answers": [
+        {
+          "text": "Assistent van Robert Koch",
+          "correct": true
+        },
+        {
+          "text": "Glasblazer",
+          "correct": false
+        },
+        {
+          "text": "Apotheker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Julius Petri was Robert Kochs assistent toen hij in de jaren 1880 de ondiepe schaal met deksel ontwierp, zodat culturen konden groeien zonder besmetting. Een simpele aanpassing van bestaand laboratoriummateriaal maakte zijn naam blijvend.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_136",
+      "question": "Waarom is de Celsiusschaal het omgekeerde van hoe de bedenker hem oorspronkelijk definieerde?",
+      "answers": [
+        {
+          "text": "Hij stelde oorspronkelijk 0 in als kookpunt en 100 als vriespunt",
+          "correct": true
+        },
+        {
+          "text": "Hij maakte de schaal nooit af voordat hij stierf",
+          "correct": false
+        },
+        {
+          "text": "Een drukfout draaide de getallen om",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De schaal van Anders Celsius uit 1742 plaatste 0 op het kookpunt van water en 100 op het vriespunt. De schaal werd kort na zijn dood omgedraaid naar de huidige vertrouwde richting, mogelijk door Carl Linnaeus.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_137",
+      "question": "Het woord 'quarantaine' komt van een gebruik met welk specifiek getal?",
+      "answers": [
+        {
+          "text": "Veertig dagen isolatie voor schepen",
+          "correct": true
+        },
+        {
+          "text": "Vier weken in een ziekenhuis",
+          "correct": false
+        },
+        {
+          "text": "Veertien dagen op zee",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tijdens pestuitbraken dwong Venetië aankomende schepen om 'quaranta giorni' — veertig dagen — voor de kust te wachten voordat ze mochten aanmeren. Het Italiaanse woord voor veertig gaf ons 'quarantaine', lang voordat iemand de kiemtheorie begreep.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_138",
+      "question": "De bunsenbrander uit schoollabs werd door Robert Bunsen vooral ontworpen om wat te doen?",
+      "answers": [
+        {
+          "text": "De kleuren bestuderen die elementen aan een vlam geven",
+          "correct": true
+        },
+        {
+          "text": "Water sneller verhitten dan een kaars",
+          "correct": false
+        },
+        {
+          "text": "Licht leveren voor avondcolleges",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bunsen wilde een schone, bijna kleurloze vlam zodat het licht van verhitte elementen niet werd gemaskeerd. Die zoektocht leidde hem en Kirchhoff naar de spectroscopie — en naar de ontdekking van cesium en rubidium via hun vlamkleuren.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_139",
+      "question": "Het woord 'algoritme' is afgeleid van wat?",
+      "answers": [
+        {
+          "text": "De naam van een Perzische wiskundige",
+          "correct": true
+        },
+        {
+          "text": "Het Griekse woord voor 'getalsregel'",
+          "correct": false
+        },
+        {
+          "text": "Een vroege mechanische rekenmachine",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het komt van al-Chwarizmi, een geleerde uit de 9e eeuw wiens naam werd gelatiniseerd tot 'Algoritmi'. Zijn werk gaf ons ook het woord 'algebra', van 'al-jabr', wat het herenigen van gebroken delen betekent.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_140",
+      "question": "Welk bekend laboratoriumgereedschap kreeg zijn naam omdat vroege versies de vorm hadden van de nek van een dier?",
+      "answers": [
+        {
+          "text": "Dat is een truc — 'retort' komt van 'teruggedraaid', niet van een dier",
+          "correct": true
+        },
+        {
+          "text": "De kolf, vernoemd naar een zwaan",
+          "correct": false
+        },
+        {
+          "text": "De pipet, vernoemd naar een ooievaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De retort, een bol met een lange naar beneden buigende hals, ontleent zijn naam aan het Latijnse 'retortus', 'teruggedraaid' — dat beschrijft de gebogen buis, geen enkel dier. Alchemisten gebruikten hem om dampen te destilleren en op te vangen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_141",
+      "question": "De temperatuureenheid 'Fahrenheit' legde zijn nulpunt vast met welk mengsel?",
+      "answers": [
+        {
+          "text": "IJs, water en zout",
+          "correct": true
+        },
+        {
+          "text": "Smeltende kaarsenwas",
+          "correct": false
+        },
+        {
+          "text": "Kokende azijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fahrenheit stelde 0° vast op de laagste temperatuur die hij betrouwbaar kon reproduceren — een pekel van ijs, water en ammoniumchloride. Daarom lijken zijn getallen voor het vriespunt en de lichaamstemperatuur nu zo willekeurig.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_142",
+      "question": "Waarom staat nitroglycerine, het belangrijkste ingrediënt van dynamiet, ook in de medicijnkast van sommige hartpatiënten?",
+      "answers": [
+        {
+          "text": "Het ontspant bloedvaten en verlicht pijn op de borst",
+          "correct": true
+        },
+        {
+          "text": "Het verdunt het bloed zoals aspirine",
+          "correct": false
+        },
+        {
+          "text": "Het stabiliseert de hartslag elektrisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Fabrieksarbeiders die met nitroglycerine werkten, merkten dat hun pijn op de borst op werkdagen afnam en in het weekend terugkwam. Dezelfde explosieve stof verwijdt in minuscule doses bloedvaten en wordt nog steeds voorgeschreven bij angina pectoris.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_143",
+      "question": "De symbolen Na (Engels: sodium) en K (Engels: potassium) komen van namen uit welke taal?",
+      "answers": [
+        {
+          "text": "Latijn — 'natrium' en 'kalium'",
+          "correct": true
+        },
+        {
+          "text": "Grieks — van hun vlamkleuren",
+          "correct": false
+        },
+        {
+          "text": "Duits — van hun moderne labnamen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Veel elementsymbolen verbergen hun oude Latijnse namen: 'natrium' voor natrium, 'kalium' voor kalium, 'ferrum' voor ijzer, 'aurum' voor goud. Het Nederlands gebruikt natrium en kalium nog steeds, het Engels niet.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_144",
+      "question": "Het woord 'laser' is een acroniem. Waar staat de eerste letter, de 'L', voor?",
+      "answers": [
+        {
+          "text": "Light (licht)",
+          "correct": true
+        },
+        {
+          "text": "Linear (lineair)",
+          "correct": false
+        },
+        {
+          "text": "Laminar (laminair)",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het staat voor 'Light Amplification by Stimulated Emission of Radiation'. De microgolfvoorganger, de maser, kwam eerst — en Einstein voorspelde gestimuleerde emissie, het kernprincipe, al in 1917.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_145",
+      "question": "De eenheid van elektrische weerstand, de 'ohm', is vernoemd naar een man wiens beroemde wet aanvankelijk wat was?",
+      "answers": [
+        {
+          "text": "Belachelijk gemaakt en genegeerd",
+          "correct": true
+        },
+        {
+          "text": "Meteen gevierd",
+          "correct": false
+        },
+        {
+          "text": "Gestolen van een rivaal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Georg Ohms verband tussen spanning, stroom en weerstand werd in de jaren 1820 door Duitse academici afgedaan, wat hem zijn docentenpost kostte. Erkenning kwam tientallen jaren later — de weerstandseenheid draagt nu zijn naam.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_146",
+      "question": "Wat was het oorspronkelijke doel van de noppenfolie die vandaag pakketten beschermt?",
+      "answers": [
+        {
+          "text": "Gestructureerd behang",
+          "correct": true
+        },
+        {
+          "text": "Een isolatiemiddel voor kassen",
+          "correct": false
+        },
+        {
+          "text": "Een zwembadafdekking",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Uitvinders lasten in 1957 twee douchegordijnen aan elkaar in de hoop trendy 3D-behang te verkopen. Het flopte. Ze schakelden over op kasisolatie, wat ook mislukte — tot IBM het gebruikte om een verzonden computer te beschermen.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_147",
+      "question": "Het woord 'penseel' (Engels: pencil, potlood) deelt een stam met een woord voor welk lichaamsdeel van welk dier?",
+      "answers": [
+        {
+          "text": "Een kleine staart of haarbosje",
+          "correct": true
+        },
+        {
+          "text": "De snavel van een vogel",
+          "correct": false
+        },
+        {
+          "text": "De hoef van een paard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Pencil' stamt van het Latijnse 'penicillus', 'staartje' — oorspronkelijk een fijn penseel. Dezelfde stam gaf ons 'penicilline', zo genoemd omdat de sporenstructuren van de schimmel onder een microscoop op penselen leken.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_148",
+      "question": "Welk element, dat werd gebruikt om oude gaslampen helderwit te laten gloeien, is vernoemd naar een Noorse god?",
+      "answers": [
+        {
+          "text": "Thorium, vernoemd naar Thor, liet gaskousjes helder gloeien",
+          "correct": true
+        },
+        {
+          "text": "Scandium dreef vroege straatverlichting aan",
+          "correct": false
+        },
+        {
+          "text": "Holmium werd verbrand voor licht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vóór elektrische lampen gebruikten gaslampen kousjes doordrenkt met thoriumverbindingen, die briljant wit gloeien als ze worden verhit. Thorium is vernoemd naar Thor — een passend krachtige naam voor het element dat steden 's nachts verlichtte.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_149",
+      "question": "De eenheid 'decibel' voor geluidssterkte is vernoemd ter ere van welke uitvinder?",
+      "answers": [
+        {
+          "text": "Alexander Graham Bell",
+          "correct": true
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": false
+        },
+        {
+          "text": "Heinrich Hertz",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De 'bel' eert Bell voor zijn werk aan telefoons en gehoor; een decibel is een tiende van een bel. De schaal is logaritmisch, dus een stijging van 10 decibel is ongeveer een tienvoudige sprong in geluidsintensiteit.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_150",
+      "question": "Uit hoeveel atomen bestaat een menselijk lichaam ongeveer?",
+      "answers": [
+        {
+          "text": "Ongeveer 7 quadriljard (7 × 10²⁷)",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 7 miljard (7 × 10⁹)",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 7 biljard (7 × 10¹⁵)",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dat is een 7 gevolgd door 27 nullen. Als je je eigen atomen zou proberen te tellen met één per seconde, zou dat ruim tien miljard keer langer duren dan de huidige leeftijd van het heelal.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_151",
+      "question": "Hoeveel moleculen adem je ongeveer in met één ademteug?",
+      "answers": [
+        {
+          "text": "Rond 10²² (tientallen triljarden)",
+          "correct": true
+        },
+        {
+          "text": "Rond 10 miljard",
+          "correct": false
+        },
+        {
+          "text": "Rond 10 miljoen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Eén ademteug bevat ongeveer 25 triljard (2,5×10²²) moleculen. Statistisch gezien adem je bij elke teug een paar moleculen in die ooit door Julius Caesar zijn uitgeademd, omdat lucht over de eeuwen wereldwijd mengt.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_161",
+      "question": "Welke techniek leverde in 1895 deze afbeelding van een hand op?",
+      "answers": [
+        {
+          "text": "Echografie",
+          "correct": false
+        },
+        {
+          "text": "Röntgenstralen",
+          "correct": true
+        },
+        {
+          "text": "Magnetische resonantie",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wilhelm Conrad Röntgen fotografeerde de hand van zijn vrouw Anna Bertha — de donkere vlek is haar trouwring. Ze zou hebben gezegd: „Ik heb mijn dood gezien.” Röntgen patenteerde de methode nooit.",
+      "category": "Wetenschap",
+      "image_url": "/quizify/static/img/packs/science/first-x-ray.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "science_nl_162",
+      "question": "Welke natuurkundige is hier te zien?",
+      "answers": [
+        {
+          "text": "Niels Bohr",
+          "correct": false
+        },
+        {
+          "text": "Max Planck",
+          "correct": false
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Einsteins Nobelprijs van 1921 was niet voor de relativiteitstheorie maar voor de verklaring van het foto-elektrisch effect — de commissie vond relativiteit nog te onzeker.",
+      "category": "Wetenschap",
+      "image_url": "/quizify/static/img/packs/science/einstein-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "science_nl_163",
+      "question": "Welke wetenschapper is hier te zien?",
+      "answers": [
+        {
+          "text": "Marie Curie",
+          "correct": true
+        },
+        {
+          "text": "Lise Meitner",
+          "correct": false
+        },
+        {
+          "text": "Rosalind Franklin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Marie Curie is nog steeds de enige persoon met Nobelprijzen in twee verschillende wetenschappen — natuurkunde in 1903, scheikunde in 1911. Haar notitieboeken zijn nog steeds radioactief genoeg om in loden dozen te worden bewaard.",
+      "category": "Wetenschap",
+      "image_url": "/quizify/static/img/packs/science/marie-curie.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "science_nl_164",
+      "question": "Welke telescoop maakte deze foto in de Adelaarsnevel?",
+      "answers": [
+        {
+          "text": "De James Webb-ruimtetelescoop",
+          "correct": false
+        },
+        {
+          "text": "De Hubble-ruimtetelescoop",
+          "correct": true
+        },
+        {
+          "text": "De Very Large Telescope",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Pilaren van de Schepping zijn torens van gas en stof waarin nieuwe sterren ontstaan. De hoogste is ongeveer vier lichtjaar hoog — ruwweg de afstand van de zon tot de volgende ster.",
+      "category": "Wetenschap",
+      "image_url": "/quizify/static/img/packs/science/pillars-of-creation.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "science_nl_165",
+      "question": "Welk instrument maakte deze tekening uit 1665 mogelijk?",
+      "answers": [
+        {
+          "text": "De telescoop",
+          "correct": false
+        },
+        {
+          "text": "De camera obscura",
+          "correct": false
+        },
+        {
+          "text": "De microscoop",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Robert Hookes „Micrographia” toonde een vlo op een formaat dat niemand eerder had gezien. In hetzelfde boek noemde hij de compartimenten die hij in kurk vond 'cellen', naar de kamertjes van een klooster.",
+      "category": "Wetenschap",
+      "image_url": "/quizify/static/img/packs/science/hooke-flea.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "science_nl_166",
+      "question": "Hoeveel kilometer legt licht af in één seconde?",
+      "type": "estimate",
+      "answer": 299792,
+      "min": 0,
+      "max": 500000,
+      "unit": "kilometer",
+      "difficulty": "medium",
+      "fun_fact": "299.792,458 km/s — en dat is geen meting meer maar een definitie: sinds 1983 wordt de meter door dat getal gedefinieerd.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_167",
+      "question": "Hoeveel chromosomen heeft een menselijke lichaamscel?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 2,
+      "max": 200,
+      "unit": "chromosomen",
+      "difficulty": "easy",
+      "fun_fact": "23 paren. De varen Ophioglossum reticulatum heeft er meer dan 1.200 — meer dan enig ander bekend organisme.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_168",
+      "question": "Hoeveel minuten doet zonlicht erover om de aarde te bereiken?",
+      "type": "estimate",
+      "answer": 8,
+      "min": 1,
+      "max": 60,
+      "unit": "minuten",
+      "difficulty": "medium",
+      "fun_fact": "Ongeveer 8 minuten en 20 seconden. De energie erin had al tienduizenden jaren gedaan over de weg van de kern van de zon naar zijn oppervlak.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_169",
+      "question": "Hoe heet is het oppervlak van de zon?",
+      "type": "estimate",
+      "answer": 5500,
+      "min": 1000,
+      "max": 20000,
+      "unit": "graden Celsius",
+      "difficulty": "medium",
+      "fun_fact": "De corona erboven is veel heter, met meer dan een miljoen graden, en waarom dat zo is, is nog onopgelost.",
+      "category": "Wetenschap"
+    },
+    {
+      "id": "science_nl_170",
+      "question": "Bij welke temperatuur kookt water op de top van de Mount Everest?",
+      "type": "estimate",
+      "answer": 70,
+      "min": 0,
+      "max": 100,
+      "unit": "graden Celsius",
+      "difficulty": "hard",
+      "fun_fact": "Rond 70 °C, omdat de luchtdruk daar tot een derde is gedaald. Een ei wordt er nooit hard — de hitte is er gewoon niet.",
+      "category": "Wetenschap"
+    }
+  ]
+}

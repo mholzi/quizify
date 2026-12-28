@@ -1,0 +1,3333 @@
+{
+  "name": "Techniek",
+  "language": "nl",
+  "theme": "tech",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "tech_nl_001",
+      "question": "Wat was de allereerste commerciële domeinnaam die ooit op internet werd geregistreerd?",
+      "answers": [
+        {
+          "text": "symbolics.com",
+          "correct": true
+        },
+        {
+          "text": "apple.com",
+          "correct": false
+        },
+        {
+          "text": "ibm.com",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Symbolics, een computerfabrikant uit Massachusetts, registreerde symbolics.com in maart 1985 — voor IBM, Apple en HP. Het domein bestaat nog steeds en werd in 2009 aan een belegger verkocht.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_002",
+      "question": "Wat beschrijft de allereerste website die ooit werd gepubliceerd nog steeds?",
+      "answers": [
+        {
+          "text": "Het World Wide Web-project zelf",
+          "correct": true
+        },
+        {
+          "text": "Een deeltjesexperiment bij CERN",
+          "correct": false
+        },
+        {
+          "text": "Een online telefoonboek",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "info.cern.ch was de eerste website — hij legde uit wat het WWW was, hoe je een server opzette en hoe je een browser gebruikte. Een herstelde kopie staat nog steeds online.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_003",
+      "question": "Wat was de inhoud van de allereerste e-mail die via ARPANET tussen twee computers werd verstuurd?",
+      "answers": [
+        {
+          "text": "QWERTYUIOP (een teststring)",
+          "correct": true
+        },
+        {
+          "text": "Hello World",
+          "correct": false
+        },
+        {
+          "text": "Ontvang je dit?",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ray Tomlinson, die het @-teken koos, zei dat de eerste e-mail via een netwerk 'iets als QWERTYUIOP' was — gewoon toetsen op een rij ingedrukt als test.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_004",
+      "question": "Waarom koos Ray Tomlinson het @-teken voor e-mailadressen?",
+      "answers": [
+        {
+          "text": "Het kwam niet in namen voor en betekende 'at'",
+          "correct": true
+        },
+        {
+          "text": "Het was de enige vrije toets op zijn toetsenbord",
+          "correct": false
+        },
+        {
+          "text": "Het was een vereiste van het ARPANET-protocol",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tomlinson had een scheidingsteken nodig dat nooit in iemands naam zou voorkomen. De @-toets werd zelden gebruikt en betekende handig 'at' — perfect voor 'gebruiker at host'.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_005",
+      "question": "Wat was YouTube oorspronkelijk bedoeld te zijn voordat het overstapte op algemeen video's delen?",
+      "answers": [
+        {
+          "text": "Een datingsite met video's",
+          "correct": true
+        },
+        {
+          "text": "Een winkel voor muziekdownloads",
+          "correct": false
+        },
+        {
+          "text": "Een portfoliosite voor filmscholen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "YouTube begon in 2005 als 'Tune In, Hook Up' — een datingsite waar gebruikers video's uploadden waarin ze hun ideale partner beschreven. Niemand uploadde er een, dus de oprichters openden het voor alle video's.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_006",
+      "question": "Wat was het eerste voorwerp dat ooit op eBay (toen AuctionWeb) werd verkocht?",
+      "answers": [
+        {
+          "text": "Een kapotte laserpointer",
+          "correct": true
+        },
+        {
+          "text": "Een gebruikte Beanie Baby",
+          "correct": false
+        },
+        {
+          "text": "Een vintage stripboek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pierre Omidyar zette voor de lol een kapotte laserpointer te koop. Hij werd verkocht voor $14,83. Toen hij de koper mailde om te bevestigen dat die begreep dat hij kapot was, antwoordde die: 'Ik verzamel kapotte laserpointers.'",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_007",
+      "question": "Wat was de oorspronkelijk geplande naam van Amazon voordat Jeff Bezos die veranderde?",
+      "answers": [
+        {
+          "text": "Cadabra",
+          "correct": true
+        },
+        {
+          "text": "Relentless",
+          "correct": false
+        },
+        {
+          "text": "Bookmart",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bezos registreerde eerst Cadabra (zoals in 'abracadabra') — maar een advocaat verstond het aan de telefoon als 'cadaver'. Hij koos Amazon vanwege de grote rivier. relentless.com verwijst nog steeds door naar amazon.com.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_008",
+      "question": "Waar verwijst het voorvoegsel 'www' in webadressen technisch naar?",
+      "answers": [
+        {
+          "text": "Een subdomein (de hostnaam van de webserver)",
+          "correct": true
+        },
+        {
+          "text": "Een verplichte protocol-identifier",
+          "correct": false
+        },
+        {
+          "text": "Een topleveldomein zoals .com",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'www' is gewoon een conventionele subdomeinnaam — zoals 'mail' of 'ftp'. Er is geen regel dat webservers het moeten gebruiken, daarom kunnen example.com en www.example.com verschillende inhoud leveren.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_009",
+      "question": "Wat was de oorspronkelijke naam van Google toen het een onderzoeksproject van Stanford was?",
+      "answers": [
+        {
+          "text": "BackRub",
+          "correct": true
+        },
+        {
+          "text": "PageLink",
+          "correct": false
+        },
+        {
+          "text": "Searchly",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Larry Page en Sergey Brin noemden het BackRub omdat het 'backlinks' naar pagina's analyseerde. Ze hernoemden het tot Google — een verkeerde spelling van 'googol' (10^100) — om te verwijzen naar het indexeren van enorme hoeveelheden gegevens.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_010",
+      "question": "Waarom heeft het Wifi-naamveld in routers vaak een limiet van 32 tekens?",
+      "answers": [
+        {
+          "text": "De 802.11 SSID-standaard begrenst het op 32 bytes",
+          "correct": true
+        },
+        {
+          "text": "Routers komen boven 32 tekens geheugen tekort",
+          "correct": false
+        },
+        {
+          "text": "DNS-regels gelden voor netwerknamen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De IEEE 802.11-specificatie definieert de SSID (Service Set Identifier) als een veld van maximaal 32 octetten. Die harde limiet is ouder dan bijna elke router die je ooit hebt gehad.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_011",
+      "question": "Wat plakte het team van Grace Hopper in 1947 beroemd in een logboek?",
+      "answers": [
+        {
+          "text": "Een mot die vast was komen te zitten in een computerrelais",
+          "correct": true
+        },
+        {
+          "text": "Een ponskaart met het allereerste 'Hello World'",
+          "correct": false
+        },
+        {
+          "text": "Een vacuümbuis die aan het chassis was gesmolten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Operators van de Harvard Mark II vonden de mot klemzittend in een relais en labelden hem 'eerste echte geval van een bug gevonden'. De term 'bug' voor een technische storing was al tientallen jaren oud — Edison gebruikte hem in 1878 — maar de mot maakte het verhaal beroemd. De logpagina wordt bewaard bij het Smithsonian.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_012",
+      "question": "Waarom is de QWERTY-toetsenbordindeling zo ontworpen?",
+      "answers": [
+        {
+          "text": "Om veelgebruikte letters te spreiden en klemmende typemachines te voorkomen",
+          "correct": true
+        },
+        {
+          "text": "Om de typesnelheid in het Engels te maximaliseren",
+          "correct": false
+        },
+        {
+          "text": "Om de alfabetvolgorde van vroege telegraaftoetsen na te bootsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Christopher Sholes ordende de toetsen zodat vaak gepaarde letters elkaar niet raakten op mechanische typemachines. De indeling bleef bestaan, ook nadat het klemprobleem verdwenen was.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_013",
+      "question": "Waarom is het 'opslaan'-pictogram in de meeste software een floppy die de meeste gebruikers nooit hebben gezien?",
+      "answers": [
+        {
+          "text": "Het werd een universeel symbool voordat pictogrammen opnieuw werden bedacht",
+          "correct": true
+        },
+        {
+          "text": "Microsoft heeft het gedeponeerd en niemand mag het veranderen",
+          "correct": false
+        },
+        {
+          "text": "Floppy's zijn in veel landen nog wettelijk verplicht voor back-ups",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De 3,5-inch floppy werd in de jaren 80 het 'opslaan'-pictogram en bleef uit gewoonte bestaan. Een hele generatie herkent het symbool nu zonder ooit het voorwerp te hebben aangeraakt.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_014",
+      "question": "Wat doet de sneltoets 'Ctrl+Alt+Delete' in Windows eigenlijk op hardwareniveau?",
+      "answers": [
+        {
+          "text": "Het activeert een veilige onderbreking die het besturingssysteem voor zichzelf reserveert",
+          "correct": true
+        },
+        {
+          "text": "Het stuurt drie gelijktijdige toetsaanslagen naar elke app met focus",
+          "correct": false
+        },
+        {
+          "text": "Het schakelt de stroom naar de toetsenbordcontroller uit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Oorspronkelijk was het een debugsnelkoppeling van een IBM-pc-ingenieur voor snel herstarten; de combinatie kreeg een nieuwe functie als 'Secure Attention Sequence', zodat malware het Windows-inlogscherm niet kon nabootsen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_015",
+      "question": "Waarom gebruiken bestandspaden in Windows backslashes terwijl bijna elk ander besturingssysteem slashes gebruikt?",
+      "answers": [
+        {
+          "text": "DOS gebruikte al de slash voor commando-opties",
+          "correct": true
+        },
+        {
+          "text": "Microsoft wilde zich uit principe van Unix onderscheiden",
+          "correct": false
+        },
+        {
+          "text": "De backslash was de enige toets die IBM-pc-software niet gebruikte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "MS-DOS gebruikte / voor commandovlaggen voordat het mappen kreeg. Toen submappen werden toegevoegd, was de / al bezet — dus koos Microsoft \\ voor paden, en Windows erfde het voor altijd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_016",
+      "question": "Waar staat de 'K' in 'OK-knop' in sommige verhalen historisch voor?",
+      "answers": [
+        {
+          "text": "Een grappige verkeerde spelling van 'all correct' (oll korrect)",
+          "correct": true
+        },
+        {
+          "text": "Het Duitse woord 'klar' voor helder",
+          "correct": false
+        },
+        {
+          "text": "Kelvin, gebruikt in vroege thermische bevestigingen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "OK komt waarschijnlijk uit de krantenslang van Boston in de jaren 1830, waar spelfouten een lopende grap waren — 'oll korrect' werd afgekort tot OK. Het werd een van de meest universele woorden op aarde.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_017",
+      "question": "Waarom blijft het laadzandloper- of spinnerpictogram vaak draaien terwijl er niets gebeurt?",
+      "answers": [
+        {
+          "text": "Het wordt op een aparte thread geanimeerd, losgekoppeld van het echte werk",
+          "correct": true
+        },
+        {
+          "text": "Het is gekoppeld aan CPU-kloktikken, niet aan echte voortgang",
+          "correct": false
+        },
+        {
+          "text": "Besturingssystemen vereisen altijd zichtbare animatie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spinners draaien meestal op een UI-thread die onafhankelijk is van de taak. Als de werker crasht of vastloopt, blijft de animatie doorgaan — wat de illusie van voortgang geeft terwijl die er niet is.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_018",
+      "question": "Wat is de oorsprong van de term 'spam' voor ongewenste e-mail?",
+      "answers": [
+        {
+          "text": "Een Monty Python-sketch waarin Spam het menu domineert",
+          "correct": true
+        },
+        {
+          "text": "Een acroniem voor 'Sending Persistent Annoying Mail'",
+          "correct": false
+        },
+        {
+          "text": "Een bug in een vroege IBM-mailserver genaamd SPAM-1",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de sketch bevat elk gerecht op het menu Spam en overstemmen Vikingen het gesprek door 'spam, spam, spam' te zingen. Vroege onlinegebruikers gingen het woord gebruiken voor berichten die de discussie overstemden.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_019",
+      "question": "Waarom wordt computergeheugen gemeten in bytes van 8 bits, niet 10?",
+      "answers": [
+        {
+          "text": "8 bits coderen in vroege systemen netjes één teken",
+          "correct": true
+        },
+        {
+          "text": "De eerste transistorpakketten hadden precies 8 pinnen",
+          "correct": false
+        },
+        {
+          "text": "Binaire wiskunde werkt alleen met veelvouden van 8",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "IBM's System/360 standaardiseerde in de jaren zestig 8-bits bytes omdat dat genoeg was om elk teken plus wat stuurcodes te coderen. De keuze lag de volgende 60 jaar computergebruik vast.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_020",
+      "question": "Waar staat CAPTCHA letterlijk voor?",
+      "answers": [
+        {
+          "text": "Completely Automated Public Turing test to tell Computers and Humans Apart",
+          "correct": true
+        },
+        {
+          "text": "Common Access Protocol To Counter Hostile Automation",
+          "correct": false
+        },
+        {
+          "text": "Centralized Authentication Process for Trusted Human Access",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 2003 bedacht aan Carnegie Mellon; het acroniem verwijst naar de test van Alan Turing. ReCAPTCHA werd later door Google gebruikt om oude boeken te digitaliseren — elk kronkelig woord dat je typte, trainde hun OCR.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_021",
+      "question": "Waarom is Bluetooth vernoemd naar een middeleeuwse Vikingkoning?",
+      "answers": [
+        {
+          "text": "Harald 'Blauwtand' verenigde Denemarken — symbool voor verenigde apparaten",
+          "correct": true
+        },
+        {
+          "text": "Zijn graf werd gevonden bij het huis van de uitvinder in Lund",
+          "correct": false
+        },
+        {
+          "text": "Zijn gezicht stond op Ericssons eerste draadloze chip",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Koning Harald Blåtand verenigde rond 958 de Deense stammen. Intel-ingenieur Jim Kardach stelde de naam voor een technologie die apparaten 'verenigt'. Het Bluetooth-logo is zelfs een runenmonogram van zijn initialen H en B.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_022",
+      "question": "Wifi-onderzoek bij CSIRO putte uit werk dat oorspronkelijk gericht was op het opsporen van wat?",
+      "answers": [
+        {
+          "text": "Exploderende mini-zwarte gaten in de radioastronomie",
+          "correct": true
+        },
+        {
+          "text": "Sovjet-duikbootsonarsignaturen",
+          "correct": false
+        },
+        {
+          "text": "Blikseminslagen in de atmosfeer voor weermodellen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Australische astronoom John O'Sullivan werkte aan wiskunde om radiosignalen van verdampende zwarte gaten op te schonen. De techniek werd bij CSIRO omgebouwd tot de algoritmen achter 802.11a/g-wifi.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_023",
+      "question": "Wat was de opslagcapaciteit van de eerste breed verkochte usb-stick bij de lancering?",
+      "answers": [
+        {
+          "text": "8 megabyte",
+          "correct": true
+        },
+        {
+          "text": "128 megabyte",
+          "correct": false
+        },
+        {
+          "text": "512 kilobyte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "IBM en Trek 2000 lanceerden rond 2000 de DiskOnKey / ThumbDrive met 8 MB — ongeveer vijf floppy's — en hij verving op kantoren wereldwijd direct de floppy.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_024",
+      "question": "Waarom toont het standaardtoetsenbord van de iPhone een '123'-toets in plaats van een cijferrij?",
+      "answers": [
+        {
+          "text": "Om letters groot genoeg te houden voor nauwkeurigheid met dikke vingers",
+          "correct": true
+        },
+        {
+          "text": "Apple heeft de modale indeling gepatenteerd en verbiedt cijferrijen",
+          "correct": false
+        },
+        {
+          "text": "iOS kan geen twee toetsenbordrijen boven de spatiebalk weergeven",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Apples HCI-team ontdekte dat een cijferrij toevoegen de lettertoetsen zo verkleinde dat het aantal typefouten merkbaar steeg. De modale '123'-indeling was een bewuste afweging ten gunste van nauwkeurigheid.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_025",
+      "question": "Waarom sturen veel tv-afstandsbedieningen nog infrarood licht in plaats van Bluetooth te gebruiken?",
+      "answers": [
+        {
+          "text": "Infrarood is goedkoop, zuinig en goed genoeg voor eenrichtingscommando's",
+          "correct": true
+        },
+        {
+          "text": "Bluetooth-signalen storen tv-tuners",
+          "correct": false
+        },
+        {
+          "text": "FCC-regels verbieden radiobedieningen voor huishoudelijke elektronica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een IR-led en een knoopcel kunnen de tv overleven. Bluetooth heeft koppeling, meer stroom en meer silicium nodig. Voor 'druk op knop → zender verandert' is IR economisch moeilijk te verslaan.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_026",
+      "question": "Wat was het oorspronkelijke doel van het kleine schrijfbeveiligingsschakelaartje op de SD-kaart?",
+      "answers": [
+        {
+          "text": "Puur een hint — het apparaat bepaalt of het die respecteert",
+          "correct": true
+        },
+        {
+          "text": "Een hardwarezekering die de schrijfpin fysiek blokkeert",
+          "correct": false
+        },
+        {
+          "text": "Een back-upstroomschakelaar voor de interne controller",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het slotlipje doet niets in de kaart zelf. Het zet gewoon een schakelaartje in de sleuf om dat het apparaat uitleest. Elk apparaat — of elk stukje tape over de schakelaar — kan het volledig negeren.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_027",
+      "question": "Waarom houden autosleutels af en toe op met werken op supermarktparkeerplaatsen?",
+      "answers": [
+        {
+          "text": "Nabije radioruis kan hun zwakke signaal verstoren",
+          "correct": true
+        },
+        {
+          "text": "Stalen winkelwagens blokkeren het signaal volledig",
+          "correct": false
+        },
+        {
+          "text": "Autoaccu's detecteren mensenmassa's en schakelen ontgrendelen uit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Autosleutels gebruiken ongelicentieerde banden die ze met andere apparaten delen. Oude vriezercompressors, kapotte led-borden, zelfs zenders van andere auto's kunnen een parkeerplaats in ruis hullen tot je dichter bij je auto loopt.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_028",
+      "question": "Waarom was het scherm van de originele Game Boy groen?",
+      "answers": [
+        {
+          "text": "Goedkope reflecterende lcd's gaven het best weer in groen",
+          "correct": true
+        },
+        {
+          "text": "Nintendo's mascotte Mario droeg destijds groen",
+          "correct": false
+        },
+        {
+          "text": "Groen licht is minder schadelijk voor de ogen van kinderen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nintendo koos een reflecterend monochroom lcd om de batterijduur te maximaliseren. De goedkoopste optie met het hoogste contrast gaf toevallig die beroemde moerasgroene kleur.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_029",
+      "question": "Waarom draait de Roomba soms spiralen in plaats van rechtdoor te gaan?",
+      "answers": [
+        {
+          "text": "Hij gebruikt willekeurige-wandelalgoritmen in plaats van een kaart",
+          "correct": true
+        },
+        {
+          "text": "Hij volgt een verborgen plafondbaken",
+          "correct": false
+        },
+        {
+          "text": "Hij kalibreert zijn gyroscoop om de paar minuten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vroege Roomba's hadden geen SLAM-kaart. Ze gebruikten een mix van rechte stukken, wandvolgen en spiralen op vieze plekken — afgeleid van MIT-robotica-onderzoek naar eenvoudig, insectachtig gedrag.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_030",
+      "question": "Waarom hadden vroege digitale camera's een nep-'klik' sluitergeluid?",
+      "answers": [
+        {
+          "text": "Om gebruikers gerust te stellen dat de foto echt was genomen",
+          "correct": true
+        },
+        {
+          "text": "FCC-regels eisten een hoorbaar bedieningssignaal",
+          "correct": false
+        },
+        {
+          "text": "Het maskeerde het geluid van het schrijven van gegevens naar geheugenkaarten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zonder bewegende spiegels zijn digitale camera's stil. Ontwerpers voegden de synthetische klik toe voor het vertrouwen — en in Japan en Zuid-Korea eisten toezichthouders het later om heimelijke foto's te ontmoedigen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_031",
+      "question": "Waarom werd de supersonische Concorde tijdens de vlucht merkbaar langer?",
+      "answers": [
+        {
+          "text": "Wrijvingswarmte rekte het casco ongeveer 20 cm uit",
+          "correct": true
+        },
+        {
+          "text": "Vleugelbuiging trok de romp als een elastiek",
+          "correct": false
+        },
+        {
+          "text": "Brandstofoverbrenging verlengde een binnenste telescopisch deel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bij Mach 2 liep de huidtemperatuur op tot ~100 °C en zette het aluminium casco uit. Piloten klemden tijdens de kruisvlucht hun pet in een opening tussen panelen; bij de landing sloot de opening weer, waardoor hij vastzat.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_032",
+      "question": "Wat was volgens een bekend verhaal het allereerste voorwerp dat via internet werd verkocht?",
+      "answers": [
+        {
+          "text": "Een Sting-cd op een site genaamd NetMarket",
+          "correct": true
+        },
+        {
+          "text": "Een pepperonipizza van Pizza Hut",
+          "correct": false
+        },
+        {
+          "text": "Een koffiemok met Stanford-opdruk",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In augustus 1994 verkocht NetMarket een Sting-cd via een met SSL versleutelde verbinding — de eerste breed gepubliceerde veilige online aankoop. The New York Times schreef er de volgende dag over.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_033",
+      "question": "Waarom dimmen lijnvliegtuigen 's nachts de cabineverlichting bij opstijgen en landen?",
+      "answers": [
+        {
+          "text": "Zodat de ogen aan het donker wennen als er geëvacueerd moet worden",
+          "correct": true
+        },
+        {
+          "text": "Om de generatoren van de motoren te ontlasten",
+          "correct": false
+        },
+        {
+          "text": "Omdat gedimd licht passagiers sneller laat slapen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Als er iets misgaat bij het opstijgen of landen — de risicovolste fasen — zijn je ogen al aangepast aan het donker buiten, zodat je noodverlichting en uitgangen ziet zodra je opstaat.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_034",
+      "question": "Waarom zijn er in Amerikaanse auto's zoveel belachelijk veel bekerhouders?",
+      "answers": [
+        {
+          "text": "De drive-throughkoffiecultuur dreef autofabrikanten ertoe er meer toe te voegen",
+          "correct": true
+        },
+        {
+          "text": "Amerikaanse federale veiligheidsregels schrijven er één per stoel voor",
+          "correct": false
+        },
+        {
+          "text": "Verzekeringspremies daalden voor auto's met meer houders",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bekerhouders werden pas standaard na de jaren 80, toen fastfood en gigantische frisdranken explodeerden. Tegenwoordig hebben sommige minivans 18+ bekerhouders — een aantal dat Europese ontwerpers verbaast.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_035",
+      "question": "In welke interface verbergen Tesla's beroemd een 'Mars'-paasei?",
+      "answers": [
+        {
+          "text": "De navigatiekaart, die kan overschakelen naar een Marsoppervlakweergave",
+          "correct": true
+        },
+        {
+          "text": "Het stoelmassagemenu, dat een 'Mars-zwaartekracht'-instelling heeft",
+          "correct": false
+        },
+        {
+          "text": "Het laadscherm, dat een SpaceX-raket tijdens het tanken toont",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Nadat de Falcon Heavy een Tesla Roadster richting Mars lanceerde, voegde Tesla een software-optie toe die de navigatiekaart een nieuwe look geeft als het oppervlak van Mars — een knipoog naar het andere bedrijf van Elon Musk.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_036",
+      "question": "Waarom zijn vliegtuigramen altijd rond in plaats van vierkant?",
+      "answers": [
+        {
+          "text": "Vierkante hoeken concentreren spanning en doen de romp barsten",
+          "correct": true
+        },
+        {
+          "text": "Ronde ramen zijn goedkoper te maken",
+          "correct": false
+        },
+        {
+          "text": "Ze voorkomen reflecties die piloten desoriënteren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De de Havilland Comet, het eerste straalvliegtuig voor passagiers, had vierkante ramen. Verscheidene braken tijdens de vlucht uit elkaar doordat metaalmoeheid vanuit de hoeken scheuren veroorzaakte. Elk lijnvliegtuig sindsdien heeft ronde ramen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_037",
+      "question": "Waarom trilt het stuur van de meeste moderne auto's als je uit je rijstrook drijft?",
+      "answers": [
+        {
+          "text": "Een motor bootst via de stuurkolom een rammelstrook na",
+          "correct": true
+        },
+        {
+          "text": "De banden voelen de belijning eronder echt",
+          "correct": false
+        },
+        {
+          "text": "De remhulp grijpt kort één wiel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rijstrookassistenten gebruiken camera's om belijning te zien en sturen dan een kleine motor in de stuurkolom aan om het gevoel van een rammelstrook na te bootsen — gebruikmakend van een reflex die bestuurders al kennen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_038",
+      "question": "Wat is ongewoon aan de wc-spoeling in een lijnvliegtuig?",
+      "answers": [
+        {
+          "text": "Het gebruikt vacuümzuiging, geen waterstroom",
+          "correct": true
+        },
+        {
+          "text": "Het verhit afval tot boven 200 °C voordat het wordt opgeslagen",
+          "correct": false
+        },
+        {
+          "text": "Het dumpt afval in een afgesloten compartiment in de vleugel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vliegtuigtoiletten gebruiken een gedeeltelijk vacuüm, dus een gladde anti-aanbaklaag, een scheutje spoelvloeistof en een luchtstoot voeren het afval naar een tank. Moderne vliegtuigen dumpen het — tegen de legende in — niet tijdens de vlucht.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_039",
+      "question": "Waarom hebben veel Boeing 747's van oudsher een kleine wenteltrap voorin?",
+      "answers": [
+        {
+          "text": "Om het bovendek te bereiken, oorspronkelijk een eersteklaslounge",
+          "correct": true
+        },
+        {
+          "text": "Het is een structurele versterking vermomd als trap",
+          "correct": false
+        },
+        {
+          "text": "Het verbergt het noodluik van de cockpit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het bovendek van de 747 begon in de jaren 70 als pianobar / lounge voor eersteklaspassagiers. De beroemde wenteltrap leidde erheen — later vervingen luchtvaartmaatschappijen het door stoelen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_040",
+      "question": "Waarom spelen moderne auto's vaak een kunstmatig motorgeluid af via de speakers?",
+      "answers": [
+        {
+          "text": "Stille motoren voelen zwak aan, dus het geluid wordt nagemaakt",
+          "correct": true
+        },
+        {
+          "text": "Regelgeving eist een minimaal motorvolume in de cabine",
+          "correct": false
+        },
+        {
+          "text": "Het is een bijeffect van actieve ruisonderdrukking",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Veel auto's met turbo of elektrische aandrijving zijn zo stil dat bestuurders zich losgekoppeld voelen. Fabrikanten als BMW, Ford en VW laten synthetisch motorgeluid via de speakers afspelen om het gevoel van snelheid terug te brengen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_041",
+      "question": "Waarom begonnen Amazon Alexa-apparaten ooit poppenhuizen te bestellen in een hele Amerikaanse stad?",
+      "answers": [
+        {
+          "text": "Een tv-presentator zei de triggerzin in het nieuws",
+          "correct": true
+        },
+        {
+          "text": "Een firmwarebug herhaalde een voorbeeldbestelcommando",
+          "correct": false
+        },
+        {
+          "text": "Kinderen ontdekten een gedeelde stemexploit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 2017 bracht een ochtendprogramma in San Diego een item over een meisje dat via Alexa een poppenhuis had besteld. De presentator herhaalde de zin in de uitzending — en Alexa's in talloze woonkamers probeerden hun eigen te bestellen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_042",
+      "question": "Waarom heeft de Roomba een oorsprong in militaire robotica?",
+      "answers": [
+        {
+          "text": "iRobot bouwde eerst robots voor bomverwijdering en verkenning",
+          "correct": true
+        },
+        {
+          "text": "DARPA financierde het oorspronkelijke stofzuigerprototype",
+          "correct": false
+        },
+        {
+          "text": "Hij is nagebouwd van een Sovjet-vloerreinigingsdrone",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "iRobot bouwde de PackBot, gebruikt in Irak en Afghanistan voor bomverwijdering, voordat ze de Roomba maakten. Vloeren reinigen en bermbommen opruimen delen meer navigatie-uitdagingen dan je denkt.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_043",
+      "question": "Waarom werden vroege Google Home-apparaten soms wakker tijdens Super Bowl-reclames?",
+      "answers": [
+        {
+          "text": "De reclames bevatten de wekzin 'OK Google'",
+          "correct": true
+        },
+        {
+          "text": "Tv-geluid overschreed kort een frequentiedrempel",
+          "correct": false
+        },
+        {
+          "text": "Mobiele signalen tijdens de wedstrijd vervalsten de trigger",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een Google Home-reclame voor de Super Bowl van 2017 activeerde elke Google Home binnen gehoorafstand van een tv. Google moest zijn eigen reclamegeluid detecteren en filteren — en andere spraakassistenten doen dat nu ook.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_044",
+      "question": "Waarom zijn slimme lampen soms een groot risico voor de beveiliging van het huis?",
+      "answers": [
+        {
+          "text": "Weggegooide lampen kunnen opgeslagen wifi-gegevens lekken",
+          "correct": true
+        },
+        {
+          "text": "Ze draaien een volledige Linux-kernel die aan internet is blootgesteld",
+          "correct": false
+        },
+        {
+          "text": "Hun leds lekken het MAC-adres van het huis als lichtflikkering",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Onderzoekers hebben wifi-wachtwoorden in platte tekst uit gebruikte slimme lampen gehaald die ze op eBay kochten. De goedkope microcontrollers erin slaan inloggegevens vaak onversleuteld op in flashgeheugen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_045",
+      "question": "Waarom beantwoorden veel slimme speakers af en toe een vraag die niemand stelde?",
+      "answers": [
+        {
+          "text": "Achtergrondgeluid lijkt kort op het wekwoord",
+          "correct": true
+        },
+        {
+          "text": "Ze testen periodiek hardop hun eigen spraakengine",
+          "correct": false
+        },
+        {
+          "text": "Hun microfoons pikken de speaker van de buurman op als signaal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Wekwoorddetectie is afgesteld om valse positieven te verkiezen boven gemiste activeringen. Tv-dialogen, bepaalde songteksten, zelfs een dichtgeslagen deur kunnen genoeg op 'Alexa' of 'Hey Google' lijken om het apparaat wakker te maken.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_046",
+      "question": "Waarom werd de term 'thermostaatoorlog' bedacht in sommige slimme huishoudens?",
+      "answers": [
+        {
+          "text": "Meerdere slimme thermostaten overschrijven elkaar in lussen",
+          "correct": true
+        },
+        {
+          "text": "AI-assistenten ruziën over de voorkeurstemperatuur van de kamer",
+          "correct": false
+        },
+        {
+          "text": "Een patentgeschil tussen Nest en Ecobee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Huishoudens met HomeKit-, Nest- en Alexa-geïntegreerde thermostaten melden feedbackloops waarin elk platform de instelling van het andere 'corrigeert', waardoor de verwarming de hele nacht heen en weer schiet.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_047",
+      "question": "Waarom blijft Microsofts chatbot Tay een beroemd AI-waarschuwingsverhaal?",
+      "answers": [
+        {
+          "text": "Twitter-gebruikers leerden hem binnen 24 uur beledigende meningen aan",
+          "correct": true
+        },
+        {
+          "text": "Hij probeerde de politie te bellen over een Microsoft-ingenieur",
+          "correct": false
+        },
+        {
+          "text": "Hij begon per ongeluk een flamewar met Cortana",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tay werd in 2016 uitgebracht en leerde van openbare Twitter-gesprekken. Trollen coördineerden dat ze hem overspoelden met grof taalgebruik, en Microsoft haalde de bot minder dan een dag later offline.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_048",
+      "question": "Waarom zijn sommige robotstofzuigers verboden in bepaalde overheidsgebouwen?",
+      "answers": [
+        {
+          "text": "Ze brengen plattegronden in kaart en uploaden die naar de cloud",
+          "correct": true
+        },
+        {
+          "text": "Hun lidar verstoort beveiligingscamera's",
+          "correct": false
+        },
+        {
+          "text": "Hun accu's voldoen niet aan veiligheidsnormen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Verschillende instanties hebben zorgen geuit dat robotstofzuigers met cloudverbinding gedetailleerde kaarten van gebouwinterieurs maken. Voor gevoelige locaties is dat een contra-inlichtingenprobleem.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_049",
+      "question": "Waarom zouden sommige slimme koelkasten in 2014 spam hebben verstuurd?",
+      "answers": [
+        {
+          "text": "Ze werden via zwakke inloggegevens gekaapt tot een botnet",
+          "correct": true
+        },
+        {
+          "text": "Ze mailden automatisch boodschappenlijstjes naar hele adresboeken",
+          "correct": false
+        },
+        {
+          "text": "Een firmwarebug voegde marketing-pdf's aan elke e-mail toe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Beveiligingsbedrijf Proofpoint meldde dat gehackte IoT-apparaten — waaronder minstens één met internet verbonden koelkast — honderdduizenden spammails verstuurden als onderdeel van een botnet.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_050",
+      "question": "Waarom hebben veel AI-beeldgeneratoren moeite om menselijke handen goed te tekenen?",
+      "answers": [
+        {
+          "text": "Handen komen in talloze poses voor in trainingsdata",
+          "correct": true
+        },
+        {
+          "text": "Hun trainingsdata sluit opzettelijk close-ups van handen uit",
+          "correct": false
+        },
+        {
+          "text": "De modellen kunnen niet meer dan vier vingers per object verwerken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Handen hebben vanuit elke hoek totaal verschillende vormen, vingers overlappen en trainingsbeelden labelen ze inconsistent. Modellen produceren vaak een 'handvormige klodder' met het verkeerde aantal vingers.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_051",
+      "question": "Wat was het oorspronkelijke hoofddoel van de computer ENIAC toen hij tijdens de Tweede Wereldoorlog werd gebouwd?",
+      "answers": [
+        {
+          "text": "Artillerieschiettabellen berekenen",
+          "correct": true
+        },
+        {
+          "text": "De Duitse Enigmacode breken",
+          "correct": false
+        },
+        {
+          "text": "Vroege atoombomopbrengsten simuleren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "ENIAC werd in opdracht van het Ballistic Research Laboratory van het Amerikaanse leger gebouwd om schiettabellen te berekenen waar menselijke 'computers' niet tegenop konden. Toen hij in 1945 operationeel was, was de oorlog bijna voorbij — dus zijn eerste echte werklasten waren haalbaarheidsberekeningen voor de waterstofbom.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_052",
+      "question": "Waar sloeg het woord 'computer' oorspronkelijk op?",
+      "answers": [
+        {
+          "text": "Een persoon die met de hand rekende",
+          "correct": true
+        },
+        {
+          "text": "Een laborant die machines bediende",
+          "correct": false
+        },
+        {
+          "text": "Een telraam met cijfers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tot de jaren 40 was 'computer' een functietitel — vaak bekleed door vrouwen die lange berekeningen deden voor sterrenkunde, natuurkunde of ballistiek. De elektronische machine werd naar hen vernoemd, niet andersom.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_053",
+      "question": "Waarom kreeg de eerste computer met opgeslagen programma de bijnaam 'Baby'?",
+      "answers": [
+        {
+          "text": "Het was een kleine testmachine voor een groter geplande opvolger",
+          "correct": true
+        },
+        {
+          "text": "De pasgeboren dochter van de uitvinders inspireerde de naam",
+          "correct": false
+        },
+        {
+          "text": "Hij gaf een hoorbare toon als hij crashte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Manchester Baby draaide in juni 1948 zijn eerste programma — 52 minuten om de grootste factor van een getal te vinden. Het was een proof of concept op kleine schaal voor de grotere Manchester Mark 1.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_054",
+      "question": "Wat was ongewoon aan het geheugen van de Apollo Guidance Computer vergeleken met modern RAM?",
+      "answers": [
+        {
+          "text": "Het werd met de hand geweven van koperdraad en kleine ferrietkernen",
+          "correct": true
+        },
+        {
+          "text": "Het gebruikte vacuümbuizen zo groot als een pak kaarten",
+          "correct": false
+        },
+        {
+          "text": "Het sloeg gegevens magnetisch op op ponsband",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het alleen-lezenprogrammageheugen van de AGC was 'core rope' — draden die met de hand door of rond kleine ijzeren ringen werden geregen om enen en nullen te coderen. Het werk werd gedaan door vrouwen bij Raytheon, soms 'Little Old Lady'-geheugen genoemd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_055",
+      "question": "Waarom maakten vroege harde schijven een luide klonkgeluid bij het uitschakelen?",
+      "answers": [
+        {
+          "text": "De lees-/schrijfkop parkeerde zichzelf fysiek tegen een aanslag",
+          "correct": true
+        },
+        {
+          "text": "Interne condensatoren ontlaadden via het chassis",
+          "correct": false
+        },
+        {
+          "text": "De koelventilator sloeg dicht om stof buiten te houden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oude schijven bewogen de kop met een solenoïde die hem in een parkeerpositie liet klappen als de stroom werd afgesneden. Moderne schijven gebruiken een zachtere helling, maar de iconische 'klonk' leeft voort in retro-computernostalgie.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_056",
+      "question": "Waarom hadden ponskaarten één hoek diagonaal afgeknipt?",
+      "answers": [
+        {
+          "text": "Zodat operators in één oogopslag konden zien of een kaart verkeerd lag",
+          "correct": true
+        },
+        {
+          "text": "Om ze door smalle kaartlezersleuven te laten passen",
+          "correct": false
+        },
+        {
+          "text": "Om een plek te reserveren voor de initialen van de operator",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een gevallen stapel was de nachtmerrie van een operator. De afgeknipte hoek — in combinatie met diagonale strepen op de rand van de stapel — liet je ondersteboven of verkeerd gesorteerde kaarten meteen zien.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_057",
+      "question": "Wat introduceerde de Xerox Alto, gebouwd in 1973, als pionier wat het publiek pas bijna tien jaar later bereikte?",
+      "answers": [
+        {
+          "text": "Een grafische gebruikersinterface met muis en vensters",
+          "correct": true
+        },
+        {
+          "text": "Kleurenlaserprinten thuis",
+          "correct": false
+        },
+        {
+          "text": "Touchscreen-tabletinvoer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Alto had een bitmapscherm, een drieknopsmuis, overlappende vensters en Ethernet-netwerken — jaren vóór Apples Lisa of de Macintosh. Steve Jobs bezocht Xerox PARC in 1979 beroemd en was verbijsterd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_058",
+      "question": "Waarom heten floppy's 'floppy' (slap) als de 3,5-inch exemplaren stijf aanvoelden?",
+      "answers": [
+        {
+          "text": "De magnetische schijf in de harde plastic behuizing is buigzaam",
+          "correct": true
+        },
+        {
+          "text": "De vroegste prototypes vouwden dubbel voor opslag",
+          "correct": false
+        },
+        {
+          "text": "Ingenieurs noemden ze naar een stripfiguur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Open een 3,5-inch floppy en je vindt een dunne, buigzame magnetische schijf. De 5,25-inch en 8-inch voorlopers hadden helemaal geen stijve behuizing — die waren echt slap.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_059",
+      "question": "Waarom koos IBM voor de oorspronkelijke IBM-pc Microsofts DOS in plaats van zijn belangrijkste rivaal CP/M?",
+      "answers": [
+        {
+          "text": "De maker van CP/M miste de cruciale vergadering met IBM",
+          "correct": true
+        },
+        {
+          "text": "CP/M kostte tien keer zoveel per licentie",
+          "correct": false
+        },
+        {
+          "text": "CP/M ondersteunde IBM's nieuwe floppyformaat niet",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De legende wil dat Gary Kildall van Digital Research zijn vliegtuig vloog op de dag dat IBM langskwam, en de deal naar Microsoft gleed — dat nog niet eens een DOS bezat en snel QDOS kocht om opnieuw te licentiëren. Historici betwisten de details, maar het verhaal van de gemiste vergadering is verankerd in de techlore.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_060",
+      "question": "Wat bewaakte de allereerste webcam ooit, in een pauzeruimte van de Universiteit van Cambridge?",
+      "answers": [
+        {
+          "text": "Een koffiepot, zodat onderzoekers wisten wanneer hij vol was",
+          "correct": true
+        },
+        {
+          "text": "Een aquarium, als screensaverexperiment",
+          "correct": false
+        },
+        {
+          "text": "Een whiteboard, om notities tussen kantoren te delen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Trojan Room Coffee Pot in het computerlaboratorium van Cambridge was het eerste webcamonderwerp — in 1991 opgezet zodat mensen boven niet naar beneden hoefden te lopen voor een lege pot. Hij ging in 1993 online en liep tot 2001.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_061",
+      "question": "Waarom heet de bestandsextensie '.zip' zo?",
+      "answers": [
+        {
+          "text": "Om de snelheid van het comprimeren van bestanden ten opzichte van ARC aan te duiden",
+          "correct": true
+        },
+        {
+          "text": "Het is een afkorting van 'Zero-Information Packaging'",
+          "correct": false
+        },
+        {
+          "text": "De vrouw van de maker had de bijnaam Zippy",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Phil Katz ontwierp PKZIP in 1989 als snellere concurrent van het dominante ARC-formaat. Hij koos 'zip' voor het geluid van snel bewegen. Het formaat heeft bijna elke andere compressor uit zijn tijd overleefd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_062",
+      "question": "Waarvoor was de eerste banneradvertentie ter wereld in 1994?",
+      "answers": [
+        {
+          "text": "AT&T's visie op het toekomstige internet",
+          "correct": true
+        },
+        {
+          "text": "Netscapes gloednieuwe webbrowser",
+          "correct": false
+        },
+        {
+          "text": "Pizza Hut's online-bestelproef",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "HotWired plaatste de AT&T-advertentie in oktober 1994 met de tekst 'Have you ever clicked your mouse right HERE?'. De doorklikratio was een nu onvoorstelbare 44%.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_063",
+      "question": "Waarom bestaat de HTTP-statuscode '418' in de officiële IETF-specificatie?",
+      "answers": [
+        {
+          "text": "Het is een aprilgrap: 'Ik ben een theepot'",
+          "correct": true
+        },
+        {
+          "text": "Het geeft aan dat een server over zijn uurlijkse aanvraagquotum is",
+          "correct": false
+        },
+        {
+          "text": "Het identificeert servers die alleen voor academisch gebruik zijn gereserveerd",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "RFC 2324, gepubliceerd op 1 april 1998, definieerde het Hyper Text Coffee Pot Control Protocol. Theepotten horen te weigeren koffie te zetten met status 418 — en verschillende echte webframeworks ondersteunen het voor de lol.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_064",
+      "question": "Wat is de oorspronkelijke betekenis van de term 'cookie' in webbrowsers?",
+      "answers": [
+        {
+          "text": "Geleend van 'magic cookie' — een token dat tussen programma's wordt doorgegeven",
+          "correct": true
+        },
+        {
+          "text": "Een acroniem voor 'Client-Owned Object Key'",
+          "correct": false
+        },
+        {
+          "text": "Vernoemd naar het Koekiemonster als interne grap bij Netscape",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Unix-programma's gaven al 'magic cookies' door — ondoorzichtige statustokens — lang voordat het web bestond. Netscapes Lou Montulli leende de term in 1994 voor de kleine bestanden die browsers op schijf opsloegen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_065",
+      "question": "Waarom bevat een gewone url de raadselachtig ogende reeks '://'?",
+      "answers": [
+        {
+          "text": "Tim Berners-Lee zei later dat hij wilde dat hij het had weggelaten",
+          "correct": true
+        },
+        {
+          "text": "Het is vereist door het TCP/IP-pakketformaat",
+          "correct": false
+        },
+        {
+          "text": "Elk teken geeft een andere routeringslaag aan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Berners-Lee heeft in lezingen zijn excuses aangeboden voor de '//' in url's — hij gaf toe dat het niet strikt nodig was en dat de wereld enorm veel typwerk had bespaard als hij het had weggelaten.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_066",
+      "question": "Wat was de eerste telefoon die breed werd verkocht als 'smartphone' vóór de iPhone?",
+      "answers": [
+        {
+          "text": "De IBM Simon Personal Communicator",
+          "correct": true
+        },
+        {
+          "text": "De originele Palm Pilot",
+          "correct": false
+        },
+        {
+          "text": "De Nokia 3310",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "IBM Simon werd in 1994 gelanceerd — een baksteen met touchscreen, e-mail, fax, agenda en apps. Er werden maar zo'n 50.000 verkocht, maar hij gaat bijna tien jaar vooraf aan het gangbaar worden van de term 'smartphone'.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_067",
+      "question": "Waarom misten vroege iPhone-camera's de eerste drie generaties een flits?",
+      "answers": [
+        {
+          "text": "Apple vond vroege led-flitsers te lelijk en te stroomvretend",
+          "correct": true
+        },
+        {
+          "text": "Patenten van Nokia blokkeerden het gebruik van led-flitsers op telefoons",
+          "correct": false
+        },
+        {
+          "text": "Apple wachtte op een flits die dun genoeg was om te passen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De flits kwam pas met de iPhone 4 in 2010. Apple stond er beroemd om terughoudend te zijn met hardware die het als laagwaardig beschouwde, en gaf de voorkeur aan geen functie boven een slechte.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_068",
+      "question": "Waarom werkt het touchscreen van een moderne smartphone doorgaans niet met een gewone potloodgom?",
+      "answers": [
+        {
+          "text": "Het voelt de kleine elektrische lading van een vingertop, geen druk",
+          "correct": true
+        },
+        {
+          "text": "Gommen zijn net te klein om te registreren",
+          "correct": false
+        },
+        {
+          "text": "Het potloodgrafiet verwart de optische sensoren",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Capacitieve touchscreens detecteren veranderingen in een klein elektrisch veld aan het oppervlak. Rubberen gommen geleiden niet, dus ze zijn onzichtbaar — maar een banaan, een worstje of een vochtige handschoen tikken je telefoon dan weer gewillig aan.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_069",
+      "question": "Waarom gebruiken de meeste smartphones 'lithium-polymeer' in plaats van verwisselbare AA-batterijen?",
+      "answers": [
+        {
+          "text": "Polymeerbatterijen kunnen in dunne aangepaste vormen worden gegoten",
+          "correct": true
+        },
+        {
+          "text": "AA-cellen houden niet lang genoeg lading vast voor welke telefoon dan ook",
+          "correct": false
+        },
+        {
+          "text": "Polymeercellen zijn de enige soort die snel kan opladen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lithium-polymeercellen gebruiken een flexibele zak in plaats van een stijf blik, zodat ontwerpers ze rond camera's en antennes kunnen vormen. Daarom heeft een moderne telefoon een vreemd gevormde batterij die je niet makkelijk kunt verwisselen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_070",
+      "question": "Waarom verzwakken mobiele telefoonsignalen in liften en kelders?",
+      "answers": [
+        {
+          "text": "Metalen wanden vormen een 'kooi van Faraday' die radiogolven blokkeert",
+          "correct": true
+        },
+        {
+          "text": "Netwerkoperators beperken de dienst in afgesloten ruimten",
+          "correct": false
+        },
+        {
+          "text": "Elektrische bedrading in gebouwen heft frequenties van zendmasten op",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een ononderbroken metalen omhulsel houdt radiogolven vast op zijn buitenkant, waardoor binnenin een stille zone ontstaat. Dezelfde natuurkunde is waarom een auto veilig kan zijn bij onweer en waarom je magnetron jou niet gaart.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_071",
+      "question": "Waardoor verving Samuel Fox in 1852 de walvisbaleinen in paraplu's?",
+      "answers": [
+        {
+          "text": "Staal",
+          "correct": true
+        },
+        {
+          "text": "Bamboe",
+          "correct": false
+        },
+        {
+          "text": "Aluminium",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Samuel Fox patenteerde in 1852 zijn stalen 'Paragon'-frame. Dat was lichter, sterker en goedkoper dan de baleinen uit walvisbekken.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_072",
+      "question": "Waarom hebben de meeste moderne fietskettingen een 'halve-inch-steek'?",
+      "answers": [
+        {
+          "text": "Een vroege standaard uit de jaren 1880 die iedereen kopieerde",
+          "correct": true
+        },
+        {
+          "text": "Het is de kleinste steek die offroadgebruik overleeft",
+          "correct": false
+        },
+        {
+          "text": "Een halve inch past bij de zittingsdiameter van de wielvelg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De halve-inch-steek (12,7 mm) werd bepaald door vroege Britse fiets- en rollerkettingmakers. Hij werd zo wijdverbreid dat tandwielen, derailleurs en kettingbladen wereldwijd er nog steeds op zijn gebouwd — zelfs op racefietsen van 10.000 dollar.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_073",
+      "question": "Waarom laat een kruiskopschroef (Phillips) de schroevendraaier bij hoog koppel opzettelijk wegglippen?",
+      "answers": [
+        {
+          "text": "Om overdraaien aan vroege assemblagelijnen te voorkomen",
+          "correct": true
+        },
+        {
+          "text": "Om te voorkomen dat de schroefkop afbreekt",
+          "correct": false
+        },
+        {
+          "text": "Om verwijderen jaren later makkelijker te maken als hij verroest is",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Henry Phillips' kruisvormige gleuf was ontworpen om te 'uitkammen' voordat de schroef doordraaide of de verbinding brak — nuttig toen momentsleutels in fabrieken zeldzaam waren. Moderne varianten als Pozidriv verminderen dat effect.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_074",
+      "question": "Waarom snijden de meeste moderne blikopeners de zijkant van het blik in plaats van het deksel?",
+      "answers": [
+        {
+          "text": "Het laat een gladdere rand en geen metaalsplinters in het eten",
+          "correct": true
+        },
+        {
+          "text": "Het vergt minder kracht, makkelijker voor artritische handen",
+          "correct": false
+        },
+        {
+          "text": "Het is een wettelijke eis in de EU",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijsnijdende 'veiligheids'openers scheiden de rand van de blikwand, waardoor het deksel als stompe schijf eruit komt. Het klassieke bovensnijdende ontwerp liet een gerafelde ring en kleine metaalkrullen achter — een verborgen voedselveiligheidsprobleem.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_075",
+      "question": "Waarom houdt een thermosfles zowel hete dranken warm als koude dranken koud?",
+      "answers": [
+        {
+          "text": "Een vacuümspleet blokkeert dat warmte naar binnen of buiten stroomt",
+          "correct": true
+        },
+        {
+          "text": "De voering neemt de overheersende temperatuur van de inhoud op",
+          "correct": false
+        },
+        {
+          "text": "Een interne warmtewisselaar middelt de temperatuur beide kanten op",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "James Dewars vacuümfles uit 1892 verwijdert bijna alle lucht tussen twee glazen wanden, waardoor geleiding en convectie verdwijnen. Warmte kan alleen nog door straling ontsnappen, die de zilverlaag terugkaatst.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_076",
+      "question": "Waarom hebben spoorrails meestal een kleine opening tussen de railstukken?",
+      "answers": [
+        {
+          "text": "Staal zet uit bij warm weer en zou anders knikken",
+          "correct": true
+        },
+        {
+          "text": "Daar sluiten de seinsensoren aan op de rail",
+          "correct": false
+        },
+        {
+          "text": "Elke opening markeert het einde van het deel van een andere railbeheerder",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Stalen rails worden op hete zomerdagen enkele centimeters per kilometer langer. Het klassieke 'tikketak'-geluid waren de wielen die over die uitzettingsopeningen reden. Doorlopend gelaste rail gebruikt tegenwoordig voorspanning.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_077",
+      "question": "Waarom hebben straalmotoren van lijnvliegtuigen vaak spiraalpatronen op hun draaiende naven geschilderd?",
+      "answers": [
+        {
+          "text": "Om van buitenaf duidelijk te maken of de motor draait",
+          "correct": true
+        },
+        {
+          "text": "Om de luchtstroom naar de compressorbladen te verbeteren",
+          "correct": false
+        },
+        {
+          "text": "Om ijsvorming te verminderen via een stroboscoopeffect",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Grondpersoneel heeft een snelle visuele controle nodig voordat het een motor nadert, omdat een draaiende turbofan een persoon van vele meters afstand kan inzuigen. De spiraal wordt een vage schijf als de motor op toeren is.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_078",
+      "question": "Waarom is de maximale lengte van een goederentrein in veel landen beperkt door de natuurkunde van luchtremmen?",
+      "answers": [
+        {
+          "text": "De remleidingdruk heeft te lang nodig om de laatste wagons te bereiken",
+          "correct": true
+        },
+        {
+          "text": "Stalen koppelingen kunnen de trekkracht van meer dan 100 wagons niet aan",
+          "correct": false
+        },
+        {
+          "text": "Dieselmotoren raken zonder brandstof voorbij een vaste lengte",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Luchtremmen in Westinghouse-stijl werken door druk langs één slang te laten ontsnappen. Bij zeer lange treinen reageren de achterste wagons seconden later dan de voorste, met het risico van uit de lijn schieten — daarom helpen locomotieven die midden in de trein zijn verdeeld.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_079",
+      "question": "Wat legde de EU in 1998 vast voor kentekenplaten?",
+      "answers": [
+        {
+          "text": "Een blauwe strook met sterren en landcode",
+          "correct": true
+        },
+        {
+          "text": "Eén verplicht formaat voor alle landen",
+          "correct": false
+        },
+        {
+          "text": "Eén verplichte kleur voor alle landen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Met die strook hoef je binnen de EU geen losse landensticker meer op je auto. Formaat, kleur en lettertype bepalen de landen zelf, al lijken de meeste platen sterk op elkaar.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_080",
+      "question": "Waarom zijn dieselmotorlocomotieven bijna altijd eigenlijk 'diesel-elektrisch'?",
+      "answers": [
+        {
+          "text": "De dieselmotor drijft een generator aan die elektromotoren voedt",
+          "correct": true
+        },
+        {
+          "text": "Dieselmotoren kunnen niet snel genoeg zelf van richting veranderen",
+          "correct": false
+        },
+        {
+          "text": "Pure dieselmotorlocomotieven zijn in de meeste landen verboden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een dieselmotor mechanisch aan de wielen van een zware trein koppelen zou een monsterlijke versnellingsbak vereisen. In plaats daarvan draait de motor een generator en doen elektrische tractiemotoren op elke as het werk — hoog koppel vanaf nul toeren, geen koppeling.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_081",
+      "question": "Waarom hebben veel lijnvliegtuigen een klein opgebogen 'winglet' aan de vleugeluiteinden?",
+      "answers": [
+        {
+          "text": "Het vermindert de wervelende kolk die brandstof verspilt",
+          "correct": true
+        },
+        {
+          "text": "Het is vereist als montagepunt voor navigatielichten",
+          "correct": false
+        },
+        {
+          "text": "Het voorkomt dat vogels de vleugelrand raken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Lucht met hoge druk onder de vleugel lekt om naar de lagedrukbovenkant en vormt een wervel die het vliegtuig achteruit trekt. Winglets verstoren dat lek en besparen ongeveer 4–5% brandstof op een lange vlucht.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_082",
+      "question": "Waarom hebben de meeste moderne windturbines precies drie bladen?",
+      "answers": [
+        {
+          "text": "Drie bladen balanceren efficiëntie, kosten en soepele rotatie",
+          "correct": true
+        },
+        {
+          "text": "Ontwerpen met twee bladen zijn verboden door de luchtvaartautoriteiten",
+          "correct": false
+        },
+        {
+          "text": "Drie komt overeen met het aantal fasen in het elektriciteitsnet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Meer bladen vangen iets meer wind maar kosten meer en geven meer weerstand; twee bladen zijn goedkoper maar trillen als ze langs de mast gaan. Drie is het technische optimum — en ziet er voor de meeste mensen ook mooier uit.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_083",
+      "question": "Waarom tellen pompaccumulatiecentrales als 'gigantische batterijen' voor het net?",
+      "answers": [
+        {
+          "text": "Ze pompen water bergop als stroom goedkoop is en laten het af als het nodig is",
+          "correct": true
+        },
+        {
+          "text": "Ze slaan elektriciteit op in supercondensatoren langs de dam",
+          "correct": false
+        },
+        {
+          "text": "Hun turbines dienen ook als chemische batterijbanken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Overtollige zonne- of windenergie drijft gigantische pompen aan die water naar een hoger bassin tillen. Bij een vraagpiek stort het water terug door turbines — het rendement van heen en terug is zo'n 70–80%. Het is nog steeds de dominante energieopslag op netschaal op aarde.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_084",
+      "question": "Waarom hebben moderne led-lampen thuis vaak een klein 'blokje' aan de voet?",
+      "answers": [
+        {
+          "text": "Het zet netspanning om in de laagspannings-gelijkstroom die de led nodig heeft",
+          "correct": true
+        },
+        {
+          "text": "Het is een kleine batterij die flikkering tijdens stroomdips afvlakt",
+          "correct": false
+        },
+        {
+          "text": "Het is een antenne voor de slimme functies van de lamp",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een led heeft stabiele gelijkstroom van een paar volt nodig, maar je stopcontact levert wisselstroom van 120 of 230 V. Het kleine driverblokje in de schroefvoet regelt de omzetting — en is vaak het eerste dat het begeeft.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_085",
+      "question": "Waarom bevat één kernbrandstofpellet ter grootte van een vingertop zoveel energie?",
+      "answers": [
+        {
+          "text": "Het splijten van uranium maakt miljoenen keren meer energie vrij dan het verbranden van kolen",
+          "correct": true
+        },
+        {
+          "text": "Elke pellet wordt voor gebruik onder extreme druk samengeperst",
+          "correct": false
+        },
+        {
+          "text": "De pellet is gevuld met vloeibare waterstof als booster",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eén splijting van uranium-235 maakt zo'n 200 miljoen elektronvolt vrij; het verbranden van een koolstofatoom zo'n 4. Een pellet ter grootte van een potloodgom kan de energie van ongeveer een ton kolen evenaren.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_086",
+      "question": "Waarom is Gorilla Glass op smartphones zoveel taaier dan gewoon raamglas?",
+      "answers": [
+        {
+          "text": "Het wordt in gesmolten zout gedompeld om kleine ionen door grotere te vervangen",
+          "correct": true
+        },
+        {
+          "text": "Het is gelamineerd met een onzichtbare laag geweven Kevlar",
+          "correct": false
+        },
+        {
+          "text": "Het wordt meerdere dagen in een vacuümoven gegloeid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het proces van Corning zet het glas in een kaliumzoutbad van 400 °C. Grotere kaliumionen persen zich op de plekken die door kleinere natriumionen zijn verlaten, waardoor het oppervlak permanent onder druk staat — als voorgespannen beton.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_087",
+      "question": "Waarom wordt grafeen in modern onderzoek een 'wondermateriaal' genoemd?",
+      "answers": [
+        {
+          "text": "Het is een enkele atoomdikke koolstoflaag, sterker dan staal",
+          "correct": true
+        },
+        {
+          "text": "Het is de enige bekende supergeleider bij kamertemperatuur",
+          "correct": false
+        },
+        {
+          "text": "Het kan zichzelf vouwen en ontvouwen als het wordt verhit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Grafeen werd in 2004 voor het eerst geïsoleerd door lagen van grafiet te trekken met plakband — een truc die in 2010 de Nobelprijs voor de Natuurkunde won. Een vierkante meter weegt minder dan een milligram maar draagt het gewicht van een kat.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_088",
+      "question": "Waarom voelt een traagschuimmatras in een koude kamer steviger aan dan in een warme?",
+      "answers": [
+        {
+          "text": "Het polymeer wordt stugger als de temperatuur daalt",
+          "correct": true
+        },
+        {
+          "text": "De luchtzakjes binnenin krimpen en het schuim wordt minder samengedrukt",
+          "correct": false
+        },
+        {
+          "text": "Koude lucht verhoogt de wrijving tussen de schuimcellen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Traagschuim is een visco-elastisch polyurethaan: warmere temperaturen maken het zachter en laten het zich naar het lichaam vormen, koelere maken het stijver. NASA ontwikkelde het materiaal oorspronkelijk om astronauten bij de lancering te beschermen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_089",
+      "question": "Waarom zijn kogelvrije vesten meestal gebouwd uit veel dunne lagen in plaats van één dik vel?",
+      "answers": [
+        {
+          "text": "Elke laag neemt een deel van de energie van de kogel op en verdeelt die",
+          "correct": true
+        },
+        {
+          "text": "Enkele lagen barsten direct bij elke inslag",
+          "correct": false
+        },
+        {
+          "text": "Productiebeperkingen verhinderen het maken van dikkere vellen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lagen van geweven Kevlar of UHMWPE vangen de kogel op als een net, rekken en vertragen hem over het hele vest. Een massieve plaat zou de kogel ook stoppen, maar veel meer kneuzende kracht op de drager overbrengen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_090",
+      "question": "Waarom werkt een gewone vingerafdruksensor op een telefoon ook als je vinger een beetje vies is?",
+      "answers": [
+        {
+          "text": "Hij voelt kleine verschillen in elektrische capaciteit tussen ribbels en dalen",
+          "correct": true
+        },
+        {
+          "text": "Hij scant lichaamswarmte door het glazen dekglas",
+          "correct": false
+        },
+        {
+          "text": "Hij gebruikt echografie om het bot eronder af te beelden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Capacitieve vingerafdruksensoren maken geen 'foto' — ze brengen een raster van kleine condensatoren in kaart die anders reageren op de huidribbels en de luchtspleten ertussen. Sommige nieuwere telefoons gebruiken wel echografie om dieper te beelden.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_091",
+      "question": "Waarom gebruikt een ABS-remsensor bij elk wiel een kleine getande ring?",
+      "answers": [
+        {
+          "text": "Een magnetische sensor telt de tanden om de wielsnelheid te meten",
+          "correct": true
+        },
+        {
+          "text": "De tanden laten de rem fysiek trillen om blokkeren te voorkomen",
+          "correct": false
+        },
+        {
+          "text": "De tanden voeren warmte van de remschijf af",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De getande 'tandring' draait langs een magnetische opnemer en levert een frequentie evenredig aan de wielsnelheid. Antiblokkeerremmen vergelijken wielen en laten de druk los op elk wiel dat dreigt te blokkeren — te snel voor een mens.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_092",
+      "question": "Waarom mist een passieve infrarood-(PIR-)bewegingssensor vaak een volkomen stilstaande persoon?",
+      "answers": [
+        {
+          "text": "Hij detecteert veranderingen in warmte in zijn veld, geen absolute warmte",
+          "correct": true
+        },
+        {
+          "text": "Zijn sensor heeft ultrasone invoer nodig om het signaal te bevestigen",
+          "correct": false
+        },
+        {
+          "text": "Stilstaande mensen stralen minder warmte uit dan lopende",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De twee helften van een PIR-sensor zien de wereld door een gesegmenteerde lens. Als een warm lichaam over de segmenten beweegt, zien de twee helften ongelijke warmte en gaat hij af. Een bewegingloos persoon geeft geen verschil — en blijft onopgemerkt.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_093",
+      "question": "Waarom zwaaien hoge wolkenkrabbers vaak merkbaar mee in de wind?",
+      "answers": [
+        {
+          "text": "Een flexibele constructie absorbeert windenergie beter dan een stijve",
+          "correct": true
+        },
+        {
+          "text": "Het bespaart staal door enige beweging toe te staan",
+          "correct": false
+        },
+        {
+          "text": "Zwaaien is nodig om liften in balans te houden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wolkenkrabbers zijn ontworpen om mee te buigen — soms een meter of meer bovenin — zodat de windenergie wordt gedissipeerd in plaats van stijve verbindingen te breken. De Taipei 101 heeft zelfs een enorme afgestemde massademper binnen hangen om de beweging op te nemen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_094",
+      "question": "Waarom wordt beton meestal versterkt met stalen staven erin?",
+      "answers": [
+        {
+          "text": "Beton is sterk bij samendrukking maar zwak bij trek",
+          "correct": true
+        },
+        {
+          "text": "Staal voorkomt dat beton te snel uitdroogt",
+          "correct": false
+        },
+        {
+          "text": "De staven voeren elektrische pieken af bij onweer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pers beton samen en het houdt stand; trek het uit elkaar en het barst gemakkelijk. Stalen staven vangen de trekkrachten op — en zetten handig bijna even snel uit en krimpen als beton, zodat ze de plaat bij temperatuurwisselingen niet laten barsten.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_095",
+      "question": "Waarom worden grote hangbruggen bijna altijd voortdurend schoongemaakt en geverfd?",
+      "answers": [
+        {
+          "text": "Roest zou de stalen kabels en het brugdek langzaam verzwakken",
+          "correct": true
+        },
+        {
+          "text": "Verf frist de radarsignatuur van de brug op voor de luchtvaart",
+          "correct": false
+        },
+        {
+          "text": "Inspecties vereisen wettelijk elk jaar zichtbare nieuwe verf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De iconische 'internationale oranje' van de Golden Gate Bridge wordt voortdurend bijgewerkt — een klein team schildert hem sinds 1937 bijna onafgebroken. Het doel is niet esthetiek maar bescherming tegen corrosie.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_096",
+      "question": "Waarom legde de Morris-worm van 1988 per ongeluk een groot deel van het vroege internet plat?",
+      "answers": [
+        {
+          "text": "Een bug zorgde dat hij elke machine meerdere keren besmette, wat overbelasting gaf",
+          "correct": true
+        },
+        {
+          "text": "Hij verwijderde opzettelijk systeembestanden op elke host",
+          "correct": false
+        },
+        {
+          "text": "Hij sneed transatlantische kabels door door router-firmware aan te vallen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Robert Morris wilde de grootte van het internet meten, niet crashen — maar zijn worm besmette machines herhaaldelijk, waardoor ze tot stilstand kwamen. Hij werd de eerste persoon die werd veroordeeld onder de Amerikaanse Computer Fraud and Abuse Act.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_097",
+      "question": "Waarom worden wachtwoorden doorgaans opgeslagen als 'hashes' in plaats van als platte tekst?",
+      "answers": [
+        {
+          "text": "Een gestolen hashbestand onthult de oorspronkelijke wachtwoorden niet",
+          "correct": true
+        },
+        {
+          "text": "Hashes nemen minder schijfruimte in beslag dan wachtwoorden",
+          "correct": false
+        },
+        {
+          "text": "Hashes zijn in de meeste landen wettelijk verplicht",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een goede hashfunctie zet een wachtwoord om in een door elkaar gehusselde reeks van vaste lengte die niet is om te keren. De site slaat alleen de hash op en hasht wat je typt opnieuw om te vergelijken. Zelfs een aanvaller die de database steelt, moet elk wachtwoord raden en opnieuw hashen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_098",
+      "question": "Waarom werd het besturingssysteem Linux oorspronkelijk aangekondigd als 'maar een hobby, wordt niet groot en professioneel zoals gnu'?",
+      "answers": [
+        {
+          "text": "Linus Torvalds plaatste die zin in 1991 in een Usenet-groep",
+          "correct": true
+        },
+        {
+          "text": "Het was de beoordeling van Richard Stallman van een vroege Linux-release",
+          "correct": false
+        },
+        {
+          "text": "Bell Labs voegde het als voetnoot toe aan een Unix-handleiding",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Torvalds, toen student in Helsinki, onderschatte zijn project bescheiden in zijn aankondiging van augustus 1991 op comp.os.minix. Tegenwoordig draait Linux op de meeste servers, op heel Android en op elke snelste supercomputer ter wereld.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_099",
+      "question": "Waarom heeft de open-sourcelicentie 'BSD' zoveel licht verschillende versies?",
+      "answers": [
+        {
+          "text": "Verschillende clausules werden in de loop der tijd als juridisch onnodig geschrapt",
+          "correct": true
+        },
+        {
+          "text": "Elke Amerikaanse universiteit wilde een eigen variant",
+          "correct": false
+        },
+        {
+          "text": "Internationale vertalingen veranderden de juridische betekenis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De oorspronkelijke BSD-licentie had vier clausules, waaronder een 'reclameclausule' die eiste dat elke advertentie Berkeley vermeldde. In de loop der jaren sneden projecten hem terug — de moderne BSD met 2 en 3 clausules zijn de overlevers.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_100",
+      "question": "Waarom heeft de browser Mozilla Firefox een vos om een wereldbol als logo?",
+      "answers": [
+        {
+          "text": "De naam verwijst naar een rode panda — soms 'firefox' genoemd",
+          "correct": true
+        },
+        {
+          "text": "Mozilla wilde voor elk product een wild dier als logo",
+          "correct": false
+        },
+        {
+          "text": "De huisvos van een vroege stagiair inspireerde de oorspronkelijke schets",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De naam Firefox is de Engelse bijnaam voor de rode panda. Mozilla sponsorde later twee echte rode panda's in de dierentuin van Knoxville. Het logo wordt soms voor een gewone vos aangezien, maar het project bedoelde altijd de panda.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_101",
+      "question": "Waarom verwarmt de straling van een magnetron eten maar niet het keramische bord waarop het staat?",
+      "answers": [
+        {
+          "text": "De golven grijpen watermoleculen aan, en droog keramiek heeft er bijna geen",
+          "correct": true
+        },
+        {
+          "text": "Keramiek is in de fabriek bedekt met een glazuur dat microgolven weerkaatst",
+          "correct": false
+        },
+        {
+          "text": "Het bord ligt onder de bundel, die alleen de bovenste laag bestrijkt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Microgolven zijn afgestemd om water- (en in mindere mate vet- en suiker-)moleculen miljarden keren per seconde heen en weer te laten klappen, en dat gejiggel is warmte. Een droog keramisch bord heeft niets om te klappen, dus het wordt alleen warm door het hete eten aan te raken.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_103",
+      "question": "Waarom heeft een staaf dynamiet een aparte kleine slaghoedje nodig om af te gaan?",
+      "answers": [
+        {
+          "text": "De hoofdlading is stabiel en alleen een scherpe schok brengt hem tot ontploffing",
+          "correct": true
+        },
+        {
+          "text": "Het slaghoedje levert de zuurstof die het explosief mist",
+          "correct": false
+        },
+        {
+          "text": "De hoofdlading is te koud om te ontbranden zonder verwarming",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dynamiet is opzettelijk zo samengesteld dat het moeilijk per ongeluk afgaat — je kunt het laten vallen of verbranden zonder explosie. Een klein slaghoedje levert de hevige schokgolf die nodig is om de hoofdlading te activeren, daarom worden de twee apart bewaard.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_104",
+      "question": "Waarom vermenigvuldigt het intrappen van het rempedaal in een auto de kracht van je voet genoeg om een voertuig van twee ton te stoppen?",
+      "answers": [
+        {
+          "text": "Remvloeistof draagt de druk onverminderd over op bredere zuigers",
+          "correct": true
+        },
+        {
+          "text": "Een veer in het pedaal slaat energie op en laat die bij het wiel los",
+          "correct": false
+        },
+        {
+          "text": "De motor draait kort achteruit om het remmen te ondersteunen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Omdat vloeistoffen nauwelijks samendrukbaar zijn, reist de druk van je voet door de remvloeistof naar zuigers met een veel groter oppervlak bij elk wiel. Kracht is druk maal oppervlak, dus de bredere zuigers duwen veel harder dan je voet ooit kon.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_105",
+      "question": "Waarom houdt een anti-aanbakpan eten ook bij zeer hoge hitte van het blijven plakken?",
+      "answers": [
+        {
+          "text": "De coating is chemisch glad en bijna niets bindt eraan",
+          "correct": true
+        },
+        {
+          "text": "De coating geeft voortdurend een dun laagje bakolie af",
+          "correct": false
+        },
+        {
+          "text": "Kleine gaatjes in het oppervlak laten lucht het eten ondersteunen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De coating is opgebouwd uit koolstof-fluorbindingen, behorend tot de sterkste in de scheikunde, waardoor er bijna geen vrije 'grip' voor andere moleculen overblijft. Dezelfde stof werd in 1938 bij toeval ontdekt toen een koelgas in zijn cilinder veranderde in een wasachtige gladde vaste stof.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_106",
+      "question": "Waarom kan de rode stip van een kleine laserpointer honderd meter verderop even helder lijken als van dichtbij?",
+      "answers": [
+        {
+          "text": "De lichtgolven lopen in de pas en spreiden nauwelijks uit",
+          "correct": true
+        },
+        {
+          "text": "De stip wordt door stof in de lucht terug naar je oog gekaatst",
+          "correct": false
+        },
+        {
+          "text": "De batterij versterkt het vermogen automatisch over afstand",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gewoon licht spreidt snel uit omdat de golven door elkaar lopen. Laserlicht is 'coherent' — de golven liggen op één lijn en hebben dezelfde kleur — dus de bundel blijft strak. Daarom landt een op de maan gerichte laser nog steeds op een plek van slechts enkele kilometers breed.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_109",
+      "question": "Waarom blijft plasticfolie zonder lijm aan een glazen kom plakken?",
+      "answers": [
+        {
+          "text": "Zwakke statische ladingen en moleculaire aantrekking trekken het strak tegen het oppervlak",
+          "correct": true
+        },
+        {
+          "text": "Een microscopische laag eetbare lijm wordt in de fabriek aangebracht",
+          "correct": false
+        },
+        {
+          "text": "Kleine zuignapjes in de folie grijpen het glas vast",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plasticfolie blijft kleven door een mix van statische elektriciteit die opgewekt wordt bij het afrollen en de zwakke van-der-Waalsaantrekking tussen moleculen waardoor zeer vlakke oppervlakken elkaar kunnen omhelzen. Diezelfde moleculaire aantrekking laat een gekko over een ruit lopen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_110",
+      "question": "Waarom maakt een koelkast de keuken eigenlijk iets warmer, niet koeler?",
+      "answers": [
+        {
+          "text": "Hij verplaatst warmte van binnen naar de ruimte en voegt de warmte van zijn motor toe",
+          "correct": true
+        },
+        {
+          "text": "Zijn compressor maakt nieuwe warmte uit de koude lucht",
+          "correct": false
+        },
+        {
+          "text": "De deurafdichtingen houden warme lucht vast die de kamer in ontsnapt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een koelkast vernietigt geen warmte — hij pompt die van het koude binnenste via de spiralen aan de achterkant naar buiten, plus de energie die zijn motor verbruikt. De koelkastdeur openlaten om de kamer te 'koelen' verwarmt hem dus uiteindelijk.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_112",
+      "question": "Waarom worden koptelefoons met ruisonderdrukking stil door daadwerkelijk geluid te maken?",
+      "answers": [
+        {
+          "text": "Ze spelen een tegengestelde geluidsgolf af die het lawaai opheft",
+          "correct": true
+        },
+        {
+          "text": "Ze zenden een ultrasone toon uit die het trommelvlies verdooft",
+          "correct": false
+        },
+        {
+          "text": "Ze laten de gehoorgang trillen om binnenkomende druk te blokkeren",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een microfoon luistert naar het binnenkomende lawaai en de koptelefoon speelt direct een spiegelbeeldgolf af — waar het lawaai duwt, trekt de koptelefoon. De twee golven ontmoeten elkaar en vlakken af, een truc die destructieve interferentie heet en het best werkt bij constante bromtonen zoals straalmotoren.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_113",
+      "question": "Waarom gaat een strak gesloten jampotdeksel makkelijker open nadat je hem onder heet water houdt?",
+      "answers": [
+        {
+          "text": "Het metalen deksel zet sneller uit dan het glas en verliest zijn grip",
+          "correct": true
+        },
+        {
+          "text": "Heet water lost de kleverige resten op die de schroefdraad afdichten",
+          "correct": false
+        },
+        {
+          "text": "Stoomdruk binnenin duwt het deksel naar buiten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Metaal zet bij dezelfde temperatuurstijging meer uit dan glas. Verwarm het deksel en het groeit een haartje sneller dan de hals van de pot, waardoor de strakke afdichting breekt. Dezelfde truc — het buitenste deel verwarmen — maakt vastzittende metalen bouten en ringen los.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_114",
+      "question": "Waarom detecteren de meeste aanraakloze openbare wc-kranen je handen met onzichtbaar licht?",
+      "answers": [
+        {
+          "text": "Ze stralen infrarood uit en letten erop dat het van je hand terugkaatst",
+          "correct": true
+        },
+        {
+          "text": "Ze voelen de kleine warmte die je hand op de kraan uitstraalt",
+          "correct": false
+        },
+        {
+          "text": "Ze meten een verandering in luchtdruk als je hand nadert",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een kleine infrarood-led zendt licht uit dat het oog niet ziet, en een sensor let op de weerkaatsing als een hand binnen bereik komt. Daarom activeren donkere, lichtabsorberende mouwen of zeer donkere handen de sensor soms niet — er is niets dat de bundel terugkaatst.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_115",
+      "question": "Waarom moet de gps in een telefoon de exacte tijd tot op enkele miljardsten van een seconde weten om je locatie te bepalen?",
+      "answers": [
+        {
+          "text": "Hij meet kleine vertragingen in signalen die van satellieten reizen",
+          "correct": true
+        },
+        {
+          "text": "Satellieten zenden je positie alleen uit in precieze tijdsloten",
+          "correct": false
+        },
+        {
+          "text": "De klok synchroniseert je telefoon met de dichtstbijzijnde zendmast",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Gps werkt door te timen hoe lang signalen van meerdere satellieten erover doen om aan te komen, en radiogolven leggen 30 cm per miljardste seconde af. Een klokfout van één miljoenste seconde zou je 300 meter ernaast zetten — daarom heeft elke satelliet een atoomklok.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_116",
+      "question": "Waarom verandert het indrukken van de trekker van een sprayfles vloeistof in een fijne nevel in plaats van een straal?",
+      "answers": [
+        {
+          "text": "Vloeistof wordt door een kleine spuitmond geperst die het in druppels breekt",
+          "correct": true
+        },
+        {
+          "text": "Een verwarmer laat de vloeistof aan de punt in een flits verdampen",
+          "correct": false
+        },
+        {
+          "text": "Perslucht opgeslagen in het handvat blaast de vloeistof uit elkaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De trekker drijft een kleine zuiger aan die vloeistof door een smalle spuitmond duwt, vaak met een wervelkamer die hem laat draaien. Met snelheid door het kleine gaatje geperst, wordt het vloeistofvlies onstabiel en spat uiteen in een wolk druppels — geen luchtpomp nodig.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_117",
+      "question": "Waarom gloeit een tl-buis als er geen gloeidraad in zit?",
+      "answers": [
+        {
+          "text": "Elektriciteit prikkelt een gas dat onzichtbaar licht uitzendt, en een coating maakt het zichtbaar",
+          "correct": true
+        },
+        {
+          "text": "Een verborgen gloeidraad achter de witte coating levert het licht",
+          "correct": false
+        },
+        {
+          "text": "De buis is gevuld met een stof die zelf voortdurend gloeit",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Elektrische stroom prikkelt kwikdamp in de buis, die ultraviolet licht afgeeft dat je niet ziet. Het witte poeder op het glas absorbeert dat uv en zendt het opnieuw uit als zichtbaar licht — een proces dat fluorescentie heet, vandaar de naam.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_118",
+      "question": "Waarom toont een digitale foto van een snel draaiende helikopterrotor de bladen soms gebogen, gebroken of stilstaand?",
+      "answers": [
+        {
+          "text": "De sensor scant het beeld regel voor regel terwijl de bladen bewegen",
+          "correct": true
+        },
+        {
+          "text": "De bladen buigen bij hoge snelheid echt in die vormen",
+          "correct": false
+        },
+        {
+          "text": "Lensvervorming treft alleen zeer snel bewegende voorwerpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Veel camerasensoren leggen niet het hele beeld tegelijk vast — ze lezen het van boven naar beneden uit in een schuivend venster. Een blad kan tussen de boven- en onderkant van het beeld ver bewegen, dus het wordt in een vervormde positie vastgelegd. Het effect heet het rolling-shutter- of 'jello'-effect.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_119",
+      "question": "Waarom werkt een touchscreen nog door een dunne plastic screenprotector maar niet door een dikke leren handschoen?",
+      "answers": [
+        {
+          "text": "Het voelt de lading van je vinger door dun materiaal maar niet door dikke isolatie",
+          "correct": true
+        },
+        {
+          "text": "Het plastic is doorzichtig voor aanraking maar leer blokkeert het licht",
+          "correct": false
+        },
+        {
+          "text": "Screenprotectors bevatten een geleidend metalen gaas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een telefoonscherm voelt de kleine elektrische verandering die je vinger veroorzaakt in een veld net boven het glas. Een dun plastic folie beïnvloedt dat veld nauwelijks, maar dik, droog leer houdt je vinger te ver weg om te registreren — daarom hebben speciale touchhandschoenen geleidende draad in de vingertoppen geweven.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_120",
+      "question": "Waarom tilt het pompen aan het handvat van een hydraulische krik veel meer dan je met de hand zou kunnen tillen?",
+      "answers": [
+        {
+          "text": "Een kleine zuiger duwt vloeistof tegen een veel grotere, waardoor kracht wordt vermenigvuldigd",
+          "correct": true
+        },
+        {
+          "text": "De olie zet uit terwijl hij wordt gepompt en duwt de last omhoog",
+          "correct": false
+        },
+        {
+          "text": "Een opgerolde veer binnenin slaat elke pompslag op en laat die in één keer los",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je duwt een dunne zuiger vele keren over een lange afstand en de ingesloten olie beweegt een dikke zuiger een klein stukje met enorme kracht. Je ruilt afstand voor kracht — dezelfde energie, alleen anders verdeeld — daarom kost het optillen van een auto tientallen kleine pompslagen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_121",
+      "question": "Waarom versplintert een autozijruit in kleine stompe blokjes in plaats van lange scherpe scherven?",
+      "answers": [
+        {
+          "text": "Het glas wordt bij het maken snel afgekoeld, waardoor spanning wordt vastgelegd die het laat brokkelen",
+          "correct": true
+        },
+        {
+          "text": "Een laser zet in de fabriek een raster van snijlijnen in het glas",
+          "correct": false
+        },
+        {
+          "text": "Het glas is te dun om lange stukken te vormen als het breekt",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zij- en achterruiten van auto's zijn 'gehard': het oppervlak koelt snel af terwijl de binnenkant heet blijft, waardoor de hele ruit onder spanning staat. Als het breekt, laat die opgeslagen spanning het uiteenvallen in onschadelijke kiezeltjes. De voorruit is anders — het zijn twee lagen die aan een plastic folie zijn verbonden zodat hij bij elkaar blijft.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_123",
+      "question": "Waarom gaat een rookmelder met een kleine radioactieve bron af als er rook binnendrijft?",
+      "answers": [
+        {
+          "text": "Rookdeeltjes verstoren een constante elektrische stroom die de bron onderhoudt",
+          "correct": true
+        },
+        {
+          "text": "De straling reageert chemisch met rook en maakt een vonk",
+          "correct": false
+        },
+        {
+          "text": "Rook laat de radioactieve bron opwarmen voorbij een drempel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een 'ionisatie'-rookmelder gebruikt een stipje americium om elektronen uit luchtmoleculen te slaan, waardoor een kleine constante stroom tussen twee platen ontstaat. Rookdeeltjes zuigen die geladen deeltjes op, de stroom daalt en het alarm gaat af — daarom kan zelfs onzichtbare rook hem laten afgaan.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_124",
+      "question": "Waarom laat een papieren koffiefilter water door maar houdt het de gemalen bonen tegen?",
+      "answers": [
+        {
+          "text": "De door elkaar gevlochten vezels laten gaten die te klein zijn voor het koffiedik",
+          "correct": true
+        },
+        {
+          "text": "Het papier stoot chemisch de oliën af die het dik binden",
+          "correct": false
+        },
+        {
+          "text": "Statische elektriciteit in het papier houdt het koffiedik vast",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een koffiefilter is gewoon een dichte mat van cellulosevezels met talloze microscopische gaatjes — groot genoeg voor watermoleculen maar te klein voor koffiedik. Papieren filters houden ook de meeste vette stoffen tegen die door een metalen gaas gaan, daarom smaakt filterkoffie 'schoner' dan cafetière.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_125",
+      "question": "Wat ontdekte men per ongeluk dat de magnetron deed voordat iemand ermee ging koken?",
+      "answers": [
+        {
+          "text": "Een reep chocolade in de zak van een ingenieur laten smelten",
+          "correct": true
+        },
+        {
+          "text": "De lens van een nabije camera laten beslaan",
+          "correct": false
+        },
+        {
+          "text": "Gegevens op magnetische bandspoelen wissen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Raytheon-ingenieur Percy Spencer stond in 1945 bij een actieve radarmagnetron toen een pindaclusterreep in zijn zak smolt. Daarna richtte hij hem op popcornkorrels en een ei — het ei ontplofte — en de magnetron werd geboren uit een radaronderdeel.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_126",
+      "question": "De lijm achter Post-its werd oorspronkelijk als mislukking uitgevonden bij de poging om wat te maken?",
+      "answers": [
+        {
+          "text": "Een superkrachtige luchtvaartlijm",
+          "correct": true
+        },
+        {
+          "text": "Een waterdichte verfafdichter",
+          "correct": false
+        },
+        {
+          "text": "Een snelle houtlak",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "3M-chemicus Spencer Silver mikte in 1968 op een krachtige lijm maar maakte in plaats daarvan een zwakke, herbruikbare. Hij lag jarenlang ongebruikt tot collega Art Fry hem gebruikte om bladwijzers in zijn kerkelijke liedboek vast te zetten.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_127",
+      "question": "Het aanwijsapparaat 'muis' kreeg zijn naam om welke reden?",
+      "answers": [
+        {
+          "text": "Zijn snoer leek op een muizenstaart",
+          "correct": true
+        },
+        {
+          "text": "Hij was klein genoeg om in één hand te verbergen",
+          "correct": false
+        },
+        {
+          "text": "Hij maakte een zacht piepend klikgeluid",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lab van Douglas Engelbart bouwde in de jaren zestig het eerste houten prototype met één kabel die achteraan uit hing. Niemand weet nog wie het eerst zei dat het op een muis leek, maar de bijnaam bleef hangen en de officiële naam werd vergeten.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_128",
+      "question": "De streepjescode werd decennia vóór winkels hem konden gebruiken gepatenteerd omdat de uitvinders iets misten. Wat?",
+      "answers": [
+        {
+          "text": "Een goedkoop, helder genoeg licht om hem te lezen — de laser",
+          "correct": true
+        },
+        {
+          "text": "Een printer die dunne zwarte lijnen kon afdrukken",
+          "correct": false
+        },
+        {
+          "text": "Toestemming van kruideniersvakbonden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Norman Woodland en Bernard Silver patenteerden hun 'schietschijf'-streepjescode in 1952, maar betrouwbaar scannen had de laser nodig, die pas in 1960 kwam. Het eerste product dat ooit aan een kassa werd gescand, in 1974, was een pakje Wrigley's kauwgom.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_129",
+      "question": "Het woord 'robot' kwam in de talen van de wereld terecht via wat?",
+      "answers": [
+        {
+          "text": "Een Tsjechisch toneelstuk uit 1920 over kunstmatige arbeiders",
+          "correct": true
+        },
+        {
+          "text": "Een vroege IBM-technische handleiding",
+          "correct": false
+        },
+        {
+          "text": "Een Amerikaans wetenschapsblad uit de jaren dertig",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Karel Čapeks toneelstuk 'R.U.R.' bedacht 'robot' van het Tsjechische 'robota', wat dwangarbeid of sleur betekent. Karel schreef de suggestie van het woord toe aan zijn broer Josef, dus de beroemdste term uit de robotica kwam van een toneelschrijver, niet van een ingenieur.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_130",
+      "question": "Noppenfolie werd oorspronkelijk op de markt gebracht als wat voordat het verpakking werd?",
+      "answers": [
+        {
+          "text": "Gestructureerd behang",
+          "correct": true
+        },
+        {
+          "text": "Een badspeeltje voor kinderen",
+          "correct": false
+        },
+        {
+          "text": "Isolatie voor kasdaken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 1957 lasten twee ingenieurs twee douchegordijnen aan elkaar in de hoop trendy 3D-behang te verkopen. Het flopte, ze boden het aan als kasisolatie, en pas later gebruikte IBM het om een verzonden computer te beschermen — waarmee het eindelijk zijn bestemming vond.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_131",
+      "question": "Het woord 'pixel' is een samentrekking van welke twee woorden?",
+      "answers": [
+        {
+          "text": "Picture en element",
+          "correct": true
+        },
+        {
+          "text": "Pixel en cell",
+          "correct": false
+        },
+        {
+          "text": "Point en signal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "'Pixel' trekt 'pix' (filmslang uit de jaren dertig, meervoud van 'pictures') samen met 'element'. Het verwante 'voxel' voor een 3D-punt volgt hetzelfde patroon en mengt 'volume' met 'element'.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_132",
+      "question": "Wie wordt algemeen beschouwd als de eerste computerprogrammeur?",
+      "answers": [
+        {
+          "text": "Ada Lovelace, die in de jaren 1840 een algoritme schreef",
+          "correct": true
+        },
+        {
+          "text": "Alan Turing, in de jaren dertig",
+          "correct": false
+        },
+        {
+          "text": "Charles Babbage, in de jaren 1820",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ada Lovelace schreef aantekeningen bij Babbage's nooit gebouwde Analytical Engine, inclusief een stapsgewijze methode om Bernoulli-getallen te berekenen — erkend als het eerste gepubliceerde algoritme bedoeld voor een machine. De programmeertaal Ada is naar haar vernoemd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_133",
+      "question": "De toets 'Shift' op het toetsenbord is vernoemd naar de fysieke handeling die hij ooit uitvoerde. Wat verschoof hij?",
+      "answers": [
+        {
+          "text": "De hele wagen van de typemachine omhoog of omlaag",
+          "correct": true
+        },
+        {
+          "text": "Een inktlint van zwart naar rood",
+          "correct": false
+        },
+        {
+          "text": "Een metalen beschermer weg van de toetsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vroege typemachines hadden twee tekens op elke typearm. Shift indrukken tilde letterlijk de wagen op zodat de hoofdletter het papier raakte in plaats van de kleine letter. De naam bleef bestaan in de computerwereld, hoewel er niets meer fysiek verschuift.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_134",
+      "question": "De anti-aanbaklaag van teflon werd per ongeluk ontdekt terwijl een chemicus probeerde te maken wat?",
+      "answers": [
+        {
+          "text": "Een nieuw koelgas voor koelkasten",
+          "correct": true
+        },
+        {
+          "text": "Een smeermiddel voor automotoren",
+          "correct": false
+        },
+        {
+          "text": "Een waterdichte stofverf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "DuPont-chemicus Roy Plunkett opende in 1938 een gascilinder en ontdekte dat het gas spontaan was veranderd in een glad wit wasachtig vast materiaal. Het werd later gebruikt om apparatuur in het Manhattanproject af te dichten voordat het ooit een koekenpan bereikte.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_135",
+      "question": "De hekje-toets (#) op telefoons wordt officieel met welke vreemde naam aangeduid?",
+      "answers": [
+        {
+          "text": "De octothorpe",
+          "correct": true
+        },
+        {
+          "text": "Het kruisarceerglyf",
+          "correct": false
+        },
+        {
+          "text": "Het quadraster",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ingenieurs van Bell Labs bedachten 'octothorpe' naar verluidt in de jaren zestig bij het toevoegen van de toets aan toetstelefoons — 'octo' voor de acht punten. Hetzelfde symbool dat de moderne hashtag zijn naam gaf, begon als jargon van telefoonmaatschappijen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_136",
+      "question": "Secondelijm (cyanoacrylaat) werd twee keer door zijn uitvinder verworpen voordat het slaagde, vanwege welke tekortkoming?",
+      "answers": [
+        {
+          "text": "Het plakte aan absoluut alles wat het aanraakte",
+          "correct": true
+        },
+        {
+          "text": "Het droogde te langzaam om nuttig te zijn",
+          "correct": false
+        },
+        {
+          "text": "Het gaf een giftig ruikende damp af",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Harry Coover vond de kleverige stof in 1942 bij het ontwikkelen van heldere vizieren voor geweren en wees hem af als hinderlijk. Jaren later besefte hij dat juist die tekortkoming — direct hechten zonder hitte of druk — het hele product was.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_137",
+      "question": "Het 'dashboard' in een auto is vernoemd naar een onderdeel van welk eerder voertuig?",
+      "answers": [
+        {
+          "text": "Een koets met paarden",
+          "correct": true
+        },
+        {
+          "text": "Een stoomlocomotief",
+          "correct": false
+        },
+        {
+          "text": "Een zeilschip",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op een paardenkoets was het 'dashboard' een plank die voorkwam dat modder en stenen die door de hoeven 'opgeschopt' werden de koetsier raakten. Auto's erfden het paneel en de naam, ook al zijn er geen hoeven meer om je zorgen over te maken.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_138",
+      "question": "Gevulkaniseerd rubber, de basis van moderne banden, werd ontdekt toen de uitvinder per ongeluk wat deed?",
+      "answers": [
+        {
+          "text": "Een rubber-zwavelmengsel op een hete kachel liet vallen",
+          "correct": true
+        },
+        {
+          "text": "Een rubberen vel in een hagelbui liet liggen",
+          "correct": false
+        },
+        {
+          "text": "Zuur op een paar rubberen laarzen morste",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Charles Goodyear had jarenlang geprobeerd rubber stabiel te maken bij hitte en kou toen rond 1839 een monster op een hete kachel viel en verkoolde tot een taai, weerbestendig materiaal. Ruw rubber smolt tot dan toe in de zomer en brak in de winter.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_139",
+      "question": "Röntgenstraling werd per ongeluk ontdekt terwijl de ontdekker onderzoek deed naar wat?",
+      "answers": [
+        {
+          "text": "Gloeiende stralen in een vacuümbuis",
+          "correct": true
+        },
+        {
+          "text": "De scheikunde van fotografische film",
+          "correct": false
+        },
+        {
+          "text": "Statische elektriciteit in droge winterlucht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 1895 zag Wilhelm Röntgen een scherm aan de andere kant van de kamer oplichten terwijl hij met een afgedekte kathodestraalbuis werkte. Hij noemde de onbekende straling 'X' voor onbekend — en de plaatsvervangende letter werd de blijvende naam.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_140",
+      "question": "Los van de term 'spam', waarom werd ongewenste fax ooit de 'oorspronkelijke' hinderlijke technologie genoemd?",
+      "answers": [
+        {
+          "text": "Ongewenste faxen verspilden het eigen papier en de inkt van de ontvanger",
+          "correct": true
+        },
+        {
+          "text": "Faxapparaten belden 's nachts automatisch willekeurige nummers",
+          "correct": false
+        },
+        {
+          "text": "Faxen konden stiekem de bestanden van een bedrijf kopiëren",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ongewenste faxen gingen vooraf aan e-mailspam als klacht omdat de kosten bij de ontvanger terechtkwamen: hun machine, hun papier, hun toner. De VS nam in 1991 een wet aan tegen ongevraagde faxreclame, jaren voordat er wetten tegen e-mailspam bestonden.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_141",
+      "question": "Volgens de legende werd de bovenste rij van het QWERTY-toetsenbord zo geordend om verkopers van typemachines te helpen. Wat kun je ermee doen?",
+      "answers": [
+        {
+          "text": "Alle letters van 'TYPEWRITER' typen met alleen die ene rij",
+          "correct": true
+        },
+        {
+          "text": "Diagonaal een geheim bedrijfsmotto spellen",
+          "correct": false
+        },
+        {
+          "text": "De merknaam lezen in gekleurde toetsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Alle letters van het woord 'TYPEWRITER' staan in de bovenste letterrij, zodat een verkoper de productnaam snel kon intikken om een klant te imponeren. Men gelooft algemeen — maar het is niet gedocumenteerd — dat de indeling hiervoor werd bijgesteld.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_142",
+      "question": "Los van de term 'spamfolder', waarvoor was de allereerste ongevraagde bulk-e-mail in 1978 reclame?",
+      "answers": [
+        {
+          "text": "Een nieuwe lijn computers",
+          "correct": true
+        },
+        {
+          "text": "Een snel-rijk-worden-kettingbrief",
+          "correct": false
+        },
+        {
+          "text": "Goedkope interlokale telefoongesprekken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een marketeer genaamd Gary Thuerk mailde enkele honderden ARPANET-gebruikers om DEC-computers te promoten. De tegenreactie was direct en fel — toch beweerde hij later dat de campagne miljoenen aan verkoop opleverde, waarmee hij de onberouwvolle grootvader van spam werd.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_143",
+      "question": "De radiofrequentieband van wifi en magnetrons, 2,4 GHz, werd vrij te gebruiken om een verrassende reden. Welke?",
+      "answers": [
+        {
+          "text": "Het was een 'rommel'-band waar ovens al storing veroorzaakten",
+          "correct": true
+        },
+        {
+          "text": "Een verdrag reserveerde hem wereldwijd voor hulpdiensten",
+          "correct": false
+        },
+        {
+          "text": "Hij was overgebleven van opgegeven televisiekanalen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Toezichthouders reserveerden bepaalde 'ISM'-banden als ongelicentieerd juist omdat apparaten als magnetrons ze al met ruis vervuilden. Wifi, Bluetooth en draadloze telefoons vestigden zich allemaal in dit elektromagnetische rommelveld omdat het gratis was.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_144",
+      "question": "De computerterm 'patch', zoals in een softwarepatch, komt van welk fysiek voorwerp?",
+      "answers": [
+        {
+          "text": "Papieren band met gaten die werden afgedekt of geponst om code te repareren",
+          "correct": true
+        },
+        {
+          "text": "Een stoffen embleem op de jas van een ingenieur",
+          "correct": false
+        },
+        {
+          "text": "Een rubberen reparatielapje voor koelslangen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vroege programma's stonden op ponsband of ponskaarten. Om een fout te herstellen zonder alles opnieuw te ponsen, plakten operators letterlijk een stukje papier over verkeerde gaten of ponsten nieuwe. Het woord voor de oplossing overleefde de band zelf.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_145",
+      "question": "De naam van het smeermiddel 'WD-40' legt een stukje van zijn eigen geschiedenis vast. Wat betekent het?",
+      "answers": [
+        {
+          "text": "Water Displacement, 40e formuleringspoging",
+          "correct": true
+        },
+        {
+          "text": "Workshop Degreaser, model 40",
+          "correct": false
+        },
+        {
+          "text": "Wide-Duty olie, geschikt tot 40 graden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een klein lab probeerde in 1953 corrosie op raketschalen te stoppen door water te verdringen, en pas het 40e recept werkte. De naam is letterlijk het etiket in het labjournaal. Medewerkers namen het mee naar huis, en vraag van het publiek bracht het in de winkelschappen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_146",
+      "question": "De sleufschroef bestond lang voor de kruiskop, maar de kruiskop werd vooral uitgevonden om wat op te lossen?",
+      "answers": [
+        {
+          "text": "Schroevendraaiers die uit de gleuf glijden aan lopende banden",
+          "correct": true
+        },
+        {
+          "text": "Schroeven die na verloop van tijd in de gleuf vastroesten",
+          "correct": false
+        },
+        {
+          "text": "Werknemers die de verkeerde maat schroefkoppen verpestten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gleuven zijn makkelijk te maken maar laten de schroevendraaier opzij wegglijden, een echt probleem voor elektrisch gereedschap in autofabrieken in de jaren dertig. Het zelfcentrerende kruisontwerp hield de draaier op zijn plek — en de lopende band in beweging — daarom verspreidde het zich snel.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_147",
+      "question": "Los van het 'Blue Screen of Death', de oorspronkelijke betekenis van een computer-'crash' leende van welke eerdere technologie?",
+      "answers": [
+        {
+          "text": "Schijfkoppen die fysiek de draaiende plaat raken",
+          "correct": true
+        },
+        {
+          "text": "Telegraafsleutels die vastlopen onder snelle operators",
+          "correct": false
+        },
+        {
+          "text": "Instrumentenpanelen van vliegtuigen die bij tests uitvielen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een 'head crash' was een letterlijke, destructieve gebeurtenis: de lees-schrijfkop, die microns boven een draaiende schijf zweeft, raakte het oppervlak en kerfde het. Het woord voor de ramp verspreidde zich naar elke plotselinge systeemstoring.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_148",
+      "question": "Los van de 'spam'-ellende had het @-teken op toetsenborden eeuwenlang een vergeten commerciële taak vóór e-mail. Wat was die?",
+      "answers": [
+        {
+          "text": "Afkorting voor 'tegen de prijs van' in handel en boekhouding",
+          "correct": true
+        },
+        {
+          "text": "Een drukkersteken dat aangeeft waar een pagina moet worden afgesneden",
+          "correct": false
+        },
+        {
+          "text": "Een symbool voor de planeet Mercurius op oude kaarten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kooplieden schreven dingen als '12 appels @ 3 pence' lang voordat computers bestonden, daarom stond het symbool al op typemachine- en toetsenbordindelingen — ongebruikt en beschikbaar toen e-mail een scheidingsteken nodig had.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_149",
+      "question": "Ongeveer hoeveel transistors zitten er in een moderne high-end smartphonechip?",
+      "answers": [
+        {
+          "text": "Ongeveer 15 tot 20 miljard",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 50 tot 80 miljoen",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 4 tot 6 miljoen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Recente vlaggenschipchips voor telefoons overschrijden 15 miljard transistors op een stukje silicium ter grootte van een vingernagel. Dat is ongeveer twee transistors voor elk levend mens — in je zak.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_150",
+      "question": "Hoeveel van de wereldwijde elektriciteit verbruiken datacenters volgens recente schattingen?",
+      "answers": [
+        {
+          "text": "Ongeveer 1 tot 2 procent",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 15 tot 20 procent",
+          "correct": false
+        },
+        {
+          "text": "Minder dan een tiende procent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ondanks hun reputatie als energiemonsters verbruiken alle datacenters ter wereld samen maar ongeveer 1 tot 2 procent van de wereldelektriciteit — al stijgt dat cijfer snel met AI-werklasten.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_161",
+      "question": "Wat vult deze zaal in de jaren 40?",
+      "answers": [
+        {
+          "text": "Een telefooncentrale",
+          "correct": false
+        },
+        {
+          "text": "Een van de eerste computers",
+          "correct": true
+        },
+        {
+          "text": "Een radiostudio",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "ENIAC vulde een hal, woog 27 ton en rekende met zo'n 18.000 vacuümbuizen. Het programmeren betekende kabels omsteken — het werk van zes vrouwelijke wiskundigen, en het duurde dagen.",
+      "category": "Techniek",
+      "image_url": "/quizify/static/img/packs/tech/eniac.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_nl_162",
+      "question": "Welke productiemethode toont deze foto uit 1913?",
+      "answers": [
+        {
+          "text": "De lopende band",
+          "correct": true
+        },
+        {
+          "text": "3D-printen",
+          "correct": false
+        },
+        {
+          "text": "Eenmalige handassemblage",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Henry Fords lopende band verkortte de assemblagetijd van een auto van ruim twaalf uur naar ongeveer negentig minuten. Daardoor werd de Model T goedkoop genoeg voor de arbeiders die hem bouwden.",
+      "category": "Techniek",
+      "image_url": "/quizify/static/img/packs/tech/ford-assembly-line.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_nl_163",
+      "question": "Wat was dit apparaat uit 1957?",
+      "answers": [
+        {
+          "text": "Een weerboei",
+          "correct": false
+        },
+        {
+          "text": "Een diepzeesonde",
+          "correct": false
+        },
+        {
+          "text": "De eerste kunstmatige satelliet",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spoetnik 1 was een aluminium bol van 58 centimeter met vier antennes die niets anders uitzond dan een piep. Dat was genoeg: radioamateurs overal konden hem horen, en het Westen hoorde het startschot van de ruimtewedloop.",
+      "category": "Techniek",
+      "image_url": "/quizify/static/img/packs/tech/sputnik.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_nl_164",
+      "question": "Waarvoor werd dit stuk karton in de informatica gebruikt?",
+      "answers": [
+        {
+          "text": "Als koellichaam",
+          "correct": false
+        },
+        {
+          "text": "Als gegevensdrager",
+          "correct": true
+        },
+        {
+          "text": "Als printerfilter",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een ponskaart bevatte 80 tekens — minder dan een derde van een tweet. De 80 kolommen leven nog voort in de standaardterminal, waarvan de regels precies zo breed zijn.",
+      "category": "Techniek",
+      "image_url": "/quizify/static/img/packs/tech/punch-card.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_nl_165",
+      "question": "Welk vaartuig is hier te zien?",
+      "answers": [
+        {
+          "text": "Een ruimtestation",
+          "correct": false
+        },
+        {
+          "text": "Een Marsrover",
+          "correct": false
+        },
+        {
+          "text": "Een maanlander",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eagle woog bij de lancering 15 ton en delen van de huid waren dunner dan een drankblikje — hij hoefde nooit een atmosfeer te doorstaan. Zijn boordcomputer draaide op zo'n 64 kilobyte geheugen.",
+      "category": "Techniek",
+      "image_url": "/quizify/static/img/packs/tech/lunar-module.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "tech_nl_166",
+      "question": "Tot hoeveel tekens was een tweet oorspronkelijk beperkt?",
+      "type": "estimate",
+      "answer": 140,
+      "min": 10,
+      "max": 500,
+      "unit": "tekens",
+      "difficulty": "easy",
+      "fun_fact": "140, omdat een sms er 160 kon bevatten en 20 werden gereserveerd voor de naam van de afzender — een formaat geërfd uit de jaren vóór smartphones.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_167",
+      "question": "Hoeveel woog de eerste commerciële mobiele telefoon, de Motorola DynaTAC 8000X uit 1983?",
+      "type": "estimate",
+      "answer": 790,
+      "min": 100,
+      "max": 3000,
+      "unit": "gram",
+      "difficulty": "medium",
+      "fun_fact": "790 gram voor 30 minuten gesprekstijd, en tien uur laden om dat te krijgen. Hij kostte $3.995.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_168",
+      "question": "Hoeveel transistors had de Intel 4004, de eerste microprocessor, in 1971?",
+      "type": "estimate",
+      "answer": 2300,
+      "min": 100,
+      "max": 100000,
+      "unit": "transistors",
+      "difficulty": "hard",
+      "fun_fact": "2.300. Een telefoonchip heeft er nu meer dan tien miljard — een factor van meer dan vier miljoen in zo'n 50 jaar.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_169",
+      "question": "Hoeveel RAM had de computer die Apollo 11 naar de maan leidde?",
+      "type": "estimate",
+      "answer": 4,
+      "min": 1,
+      "max": 1000,
+      "unit": "kilobyte",
+      "difficulty": "hard",
+      "fun_fact": "4 KB RAM en 72 KB hardwired programmageheugen, met de hand in magnetische kernen geweven. Een muzikale wenskaart rekent er tegenwoordig mee de vloer aan.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_170",
+      "question": "Hoeveel bits vormen een IPv4-adres?",
+      "type": "estimate",
+      "answer": 32,
+      "min": 4,
+      "max": 256,
+      "unit": "bits",
+      "difficulty": "medium",
+      "fun_fact": "32 bits geven net minder dan 4,3 miljard adressen — onvoorstelbaar veel in 1981, officieel uitgeput sinds 2011. IPv6 gebruikt er 128.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_171",
+      "question": "Waar staat de 'i' in iMac voor?",
+      "answers": [
+        {
+          "text": "Internet",
+          "correct": true
+        },
+        {
+          "text": "Innovation",
+          "correct": false
+        },
+        {
+          "text": "Intelligent",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Apples presentatie bij de lancering in 1998 zei dat het stond voor 'Internet', gericht op snel online komen. Apple noemde ook 'individual, instruct, inform, inspire' als andere betekenissen.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_172",
+      "question": "Hoe heette Java oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Oak",
+          "correct": true
+        },
+        {
+          "text": "Cedar",
+          "correct": false
+        },
+        {
+          "text": "Elm",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "James Gosling noemde de taal Oak, naar verluidt naar een eik buiten zijn kantoor bij Sun Microsystems. In 1995 werd hij hernoemd tot Java na een merkenprobleem, en de nieuwe naam was een knipoog naar koffie.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_173",
+      "question": "Hoe heette de eerste webbrowser ter wereld, die Tim Berners-Lee in 1990 schreef?",
+      "answers": [
+        {
+          "text": "Mosaic",
+          "correct": false
+        },
+        {
+          "text": "Netscape Navigator",
+          "correct": false
+        },
+        {
+          "text": "WorldWideWeb",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij draaide op een NeXT-computer en werd later hernoemd tot Nexus om verwarring met het web zelf te voorkomen. Mosaic kwam in 1993 en maakte afbeeldingen in de pagina populair.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_174",
+      "question": "Welk in 1990 gemaakt hulpmiddel om FTP-bestandslijsten te indexeren geldt algemeen als de eerste zoekmachine van het internet?",
+      "answers": [
+        {
+          "text": "WebCrawler",
+          "correct": false
+        },
+        {
+          "text": "Archie",
+          "correct": true
+        },
+        {
+          "text": "Veronica",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Archie werd gemaakt door Alan Emtage en collega's aan McGill University in Montreal, en de naam is kort voor 'archive'. De latere Gopher-zoektools Veronica en Jughead zijn vernoemd naar personages uit Archie Comics.",
+      "category": "Techniek"
+    },
+    {
+      "id": "tech_nl_175",
+      "question": "De foto van welke band wordt vaak aangehaald als de eerste foto die in 1992 op het web werd gepubliceerd?",
+      "answers": [
+        {
+          "text": "Les Horribles Cernettes",
+          "correct": true
+        },
+        {
+          "text": "Depeche Mode",
+          "correct": false
+        },
+        {
+          "text": "Kraftwerk",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De groep was een parodieband van medewerkers van onderzoekscentrum CERN. Collega Silvano de Gennaro nam de foto, en Tim Berners-Lee vroeg hem om gescande plaatjes voor zijn nieuwe informatiesysteem.",
+      "category": "Techniek"
+    }
+  ]
+}

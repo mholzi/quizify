@@ -1,0 +1,3333 @@
+{
+  "name": "Geschiedenis",
+  "language": "nl",
+  "theme": "history",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "history_nl_001",
+      "question": "Welke Romeinse keizer probeerde zijn paard consul te maken?",
+      "answers": [
+        {
+          "text": "Caligula",
+          "correct": true
+        },
+        {
+          "text": "Nero",
+          "correct": false
+        },
+        {
+          "text": "Commodus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Caligula zou van plan zijn geweest zijn geliefde paard Incitatus tot consul te benoemen — historici betwisten of hij het meende of de senaat bespotte.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_002",
+      "question": "Wat gebruikten de oude Romeinen als mondwater?",
+      "answers": [
+        {
+          "text": "Urine",
+          "correct": true
+        },
+        {
+          "text": "Azijn",
+          "correct": false
+        },
+        {
+          "text": "Olijfolie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Portugese urine was bijzonder gewild — de ammoniak maakte de tanden wit. Rome belastte de urinehandel zelfs onder keizer Vespasianus.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_003",
+      "question": "Welk ongewoon voorwerp loste Cleopatra naar verluidt op om een weddenschap met Marcus Antonius te winnen?",
+      "answers": [
+        {
+          "text": "Een parel-oorbel",
+          "correct": true
+        },
+        {
+          "text": "Een gouden munt",
+          "correct": false
+        },
+        {
+          "text": "Een smaragd",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plinius de Oudere schreef dat Cleopatra een onbetaalbare parel in azijn oploste en opdronk om de weddenschap te winnen over het duurste diner ooit.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_004",
+      "question": "Welke oud-Griekse filosoof zou zijn gestorven van het lachen om zijn eigen grap?",
+      "answers": [
+        {
+          "text": "Chrysippus",
+          "correct": true
+        },
+        {
+          "text": "Socrates",
+          "correct": false
+        },
+        {
+          "text": "Diogenes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Chrysippus van Soli zou zijn gestorven van het lachen toen hij een ezel zijn vijgen zag eten en grapte dat die wijn nodig had om ze weg te spoelen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_005",
+      "question": "Wat moesten Spartaanse jongens doen om af te studeren van hun opleiding?",
+      "answers": [
+        {
+          "text": "Eten stelen zonder gepakt te worden",
+          "correct": true
+        },
+        {
+          "text": "De Ilias uit het hoofd leren",
+          "correct": false
+        },
+        {
+          "text": "Hun eigen harnas maken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De agoge liet jongens opzettelijk ondervoed om hen tot stelen te dwingen. Gepakt worden betekende een pak slaag — niet voor het stelen, maar omdat je onhandig genoeg was om gezien te worden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_006",
+      "question": "Waarom schoren de oude Egyptenaren hun wenkbrauwen af?",
+      "answers": [
+        {
+          "text": "Om een gestorven kat te rouwen",
+          "correct": true
+        },
+        {
+          "text": "Ter ere van de verjaardag van de farao",
+          "correct": false
+        },
+        {
+          "text": "Ter voorbereiding op de strijd",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Herodotus meldde dat Egyptische families hun wenkbrauwen afschoren als er een huiskat stierf, omdat katten heilig waren voor de godin Bastet.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_007",
+      "question": "Hoe kwam de Griekse toneelschrijver Aeschylus volgens de overlevering om het leven?",
+      "answers": [
+        {
+          "text": "Een schildpad die een arend op zijn hoofd liet vallen",
+          "correct": true
+        },
+        {
+          "text": "Vergiftigde wijn",
+          "correct": false
+        },
+        {
+          "text": "Verdrinking in een fontein",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Antieke bronnen beweren dat een arend de kale kop van Aeschylus voor een rots aanzag en er een schildpad op liet vallen om het pantser te breken.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_008",
+      "question": "Waarin kregen Romeinse soldaten volgens de overlevering een deel van hun soldij?",
+      "answers": [
+        {
+          "text": "Zout",
+          "correct": true
+        },
+        {
+          "text": "Olijfolie",
+          "correct": false
+        },
+        {
+          "text": "Wijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Latijnse 'salarium' hangt samen met zout — de wortel van het moderne woord 'salaris'. Zout conserveerde voedsel en was echt waardevol.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_009",
+      "question": "Hoe doodde de Romeinse keizer Elagabalus volgens de overlevering dinergasten tijdens een banket?",
+      "answers": [
+        {
+          "text": "Hij liet ze stikken in bloemblaadjes",
+          "correct": true
+        },
+        {
+          "text": "Hij liet leeuwen los in de eetzaal",
+          "correct": false
+        },
+        {
+          "text": "Hij serveerde vergiftigde wijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Historia Augusta beschrijft hoe Elagabalus zoveel rozenblaadjes van het plafond liet vallen dat gasten eronder stikten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_010",
+      "question": "Wat verbood Pythagoras zijn volgelingen beroemd te eten?",
+      "answers": [
+        {
+          "text": "Bonen",
+          "correct": true
+        },
+        {
+          "text": "Vis",
+          "correct": false
+        },
+        {
+          "text": "Brood",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Pythagoreeërs beschouwden bonen als onrein en mogelijk een verblijfplaats van mensenzielen. Volgens de legende liet Pythagoras zich liever door sluipmoordenaars doden dan door een bonenveld te vluchten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_011",
+      "question": "Wat gebruikten middeleeuwse monniken om manuscripten aan elkaar te lijmen dat wij vreemd zouden vinden?",
+      "answers": [
+        {
+          "text": "Gekookte dierenhuiden en visblazen",
+          "correct": true
+        },
+        {
+          "text": "Bijenwas vermengd met honing",
+          "correct": false
+        },
+        {
+          "text": "Boomhars en eidooiers",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vislijm — gemaakt van zwemblazen van vissen — was een gewild middeleeuws kleefmiddel en wordt nog steeds gebruikt bij sommige restauratiewerkzaamheden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_012",
+      "question": "Waarom droeg Tycho Brahe een metalen neusprothese?",
+      "answers": [
+        {
+          "text": "Hij verloor zijn echte in een duel over een wiskundige formule",
+          "correct": true
+        },
+        {
+          "text": "Een paard beet hem eraf tijdens een experiment",
+          "correct": false
+        },
+        {
+          "text": "Hij raakte als kind misvormd door pokken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brahe verloor in 1566 de punt van zijn neus in een zwaardduel met zijn neef over wie de betere wiskundige was. Hij droeg de rest van zijn leven een koperen vervanger.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_013",
+      "question": "Welk ongewoon beroep bestond er in het middeleeuwse Engeland, de 'gong farmer'?",
+      "answers": [
+        {
+          "text": "Beerputten en latrines leegmaken",
+          "correct": true
+        },
+        {
+          "text": "De hele nacht kerkklokken luiden",
+          "correct": false
+        },
+        {
+          "text": "Valken africhten voor de adel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gong farmers mochten alleen 's nachts werken en woonden in afgezonderde wijken — maar ze werden extreem goed betaald en verdienden soms meer dan ambachtslieden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_014",
+      "question": "Welk vreemd verschijnsel trok in 1518 door Straatsburg?",
+      "answers": [
+        {
+          "text": "Honderden mensen dansten weken onbedaarlijk door",
+          "correct": true
+        },
+        {
+          "text": "Een kikkerplaag vulde de straten",
+          "correct": false
+        },
+        {
+          "text": "Alle klokken in de stad stonden tegelijk stil",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De dansplaag van 1518 zag zo'n 400 mensen onophoudelijk dansen. Sommigen stortten uitgeput in en stierven naar verluidt. De oorzaak blijft omstreden — moederkorenvergiftiging, massahysterie of allebei.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_015",
+      "question": "In welk schrift schreef Leonardo da Vinci zijn privénotitieboeken om ze geheim te houden?",
+      "answers": [
+        {
+          "text": "Spiegelschrift",
+          "correct": true
+        },
+        {
+          "text": "Oud-Fenicisch",
+          "correct": false
+        },
+        {
+          "text": "Een cijfer gebaseerd op vogeltekeningen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Leonardo schreef van rechts naar links in spiegelschrift, alleen leesbaar door de pagina voor een spiegel te houden. Hij was linkshandig, wat het mogelijk ook natuurlijker maakte.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_016",
+      "question": "Wat schreven middeleeuwse artsen voor om de Zwarte Dood te genezen?",
+      "answers": [
+        {
+          "text": "In een riool zitten om de slechte lucht te ruiken",
+          "correct": true
+        },
+        {
+          "text": "Zuiver bronwater drinken",
+          "correct": false
+        },
+        {
+          "text": "Veertig dagen vasten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De middeleeuwse geneeskunde geloofde dat de pest zich verspreidde via 'miasma' of slechte lucht, dus sommige behandelingen bestonden eruit het lichaam te overspoelen met nog ergere geuren om de ziekte te verdrijven.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_017",
+      "question": "Wat veroordeelde kardinaal Petrus Damianus in 1061 tegenover paus Alexander II?",
+      "answers": [
+        {
+          "text": "Schaken",
+          "correct": true
+        },
+        {
+          "text": "Griekse poëzie lezen",
+          "correct": false
+        },
+        {
+          "text": "Pauw eten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Damianus veroordeelde schaken als een frivole afleiding die de geestelijkheid onwaardig was. De afkeuring werd breed genegeerd, zelfs door bisschoppen die bleven spelen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_018",
+      "question": "Waarom draaien veel kasteeltrappen met de klok mee, volgens een populaire theorie?",
+      "answers": [
+        {
+          "text": "Om rechtshandige verdedigers te bevoordelen",
+          "correct": true
+        },
+        {
+          "text": "Om indringers duizelig te maken",
+          "correct": false
+        },
+        {
+          "text": "Omdat dat minder steen kostte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rechtsom draaiende wenteltrappen gaven rechtshandige verdedigers die naar beneden kwamen ruimte om uit te halen, terwijl rechtshandige aanvallers die omhoog kwamen de middenzuil in de weg hadden. Historici betwijfelen of dat echt de reden was.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_019",
+      "question": "Wat zou de paus volgens een hardnekkige legende in 1456 met de komeet van Halley hebben gedaan?",
+      "answers": [
+        {
+          "text": "Hem geëxcommuniceerd",
+          "correct": true
+        },
+        {
+          "text": "Hem gezegend voor een veilige doortocht",
+          "correct": false
+        },
+        {
+          "text": "Hem tot achtste wereldwonder verklaard",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Paus Calixtus III beval naar verluidt gebeden tegen de komeet, die de schuld kreeg van pest en Ottomaanse overwinningen. Moderne historici betwisten of er een formele excommunicatie plaatsvond.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_020",
+      "question": "Welk ongewone beroep had de 'Groom of the Stool' aan het Engelse hof?",
+      "answers": [
+        {
+          "text": "De koning helpen op het toilet",
+          "correct": true
+        },
+        {
+          "text": "Zorgen voor de jachthonden van de koning",
+          "correct": false
+        },
+        {
+          "text": "Elke ochtend de troon poetsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ondanks de taak was het een gewilde positie — Grooms of the Stool kregen enorme politieke invloed dankzij hun dagelijkse intieme toegang tot de vorst.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_021",
+      "question": "Voor wat kon één zeldzame tulpenbol op het hoogtepunt van de Nederlandse tulpenmanie worden geruild?",
+      "answers": [
+        {
+          "text": "Een huis aan een Amsterdamse gracht",
+          "correct": true
+        },
+        {
+          "text": "Een kleine vissersvloot",
+          "correct": false
+        },
+        {
+          "text": "Een vat goudstof",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op het hoogtepunt in 1637 werd één Semper Augustus-bol voor zo'n 10.000 gulden verhandeld — ongeveer de prijs van een fraai Amsterdams huis. De markt stortte binnen weken in.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_022",
+      "question": "Hoe lang was Napoleon werkelijk in moderne maten?",
+      "answers": [
+        {
+          "text": "Ongeveer 1,69 m, gemiddeld voor zijn tijd",
+          "correct": true
+        },
+        {
+          "text": "Slechts 1,55 m, opvallend klein",
+          "correct": false
+        },
+        {
+          "text": "Meer dan 1,85 m, opvallend lang",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De mythe van de 'kleine Napoleon' kwam voort uit verwarring tussen Franse en Engelse duimen. Zijn lengte van 5 voet 2 duim in Franse maten kwam overeen met ongeveer 5 voet 7 duim Engels — volkomen normaal.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_024",
+      "question": "Waaraan besteedde Isaac Newton meer tijd dan aan natuurkunde?",
+      "answers": [
+        {
+          "text": "Alchemie en bijbelse profetie",
+          "correct": true
+        },
+        {
+          "text": "Muziektheorie en opera",
+          "correct": false
+        },
+        {
+          "text": "Paardenfokkerij en stalontwerp",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Newton schreef meer dan een miljoen woorden over alchemie en bijbelse chronologie. Econoom John Maynard Keynes noemde hem 'de laatste der magiërs' na het lezen van de papieren.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_025",
+      "question": "Wat gebeurde er volgens de legende in één nacht met het haar van Marie Antoinette?",
+      "answers": [
+        {
+          "text": "Het zou van stress wit zijn geworden",
+          "correct": true
+        },
+        {
+          "text": "Het vloog in brand door een kroonluchter",
+          "correct": false
+        },
+        {
+          "text": "Ratten knaagden eraan tijdens haar slaap",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De legende dat haar haar wit werd in de nacht voor haar executie is medisch onmogelijk — haar verandert niet zo snel van kleur — maar het verhaal bleef eeuwenlang hangen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_027",
+      "question": "Als wat voor vreemd product werd Coca-Cola oorspronkelijk verkocht?",
+      "answers": [
+        {
+          "text": "Een medicinale tonic met cocaïne",
+          "correct": true
+        },
+        {
+          "text": "Een schoonmaakmiddel voor koper",
+          "correct": false
+        },
+        {
+          "text": "Een aftershave voor kappers",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het werd in 1886 uitgevonden door apotheker John Pemberton en het oorspronkelijke recept bevatte cocabladextract. Rond 1903 werd de cocaïne verwijderd, al worden de bladeren nog steeds gebruikt zonder cocaïne.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_028",
+      "question": "Wat was ongewoon aan de manier waarop Catharina de Grote van Rusland daadwerkelijk stierf?",
+      "answers": [
+        {
+          "text": "Ze kreeg een beroerte op het toilet",
+          "correct": true
+        },
+        {
+          "text": "Ze werd verpletterd door een paard",
+          "correct": false
+        },
+        {
+          "text": "Ze verdronk in een bad",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Catharina stierf in 1796 aan een beroerte nadat ze in haar toilet was ingestort. Het beruchte 'paard'-gerucht was anti-Russische propaganda van haar vijanden in Europa.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_029",
+      "question": "Wat liet de Londense bierramp van 1814 los op de straten?",
+      "answers": [
+        {
+          "text": "Zo'n 1,5 miljoen liter bier",
+          "correct": true
+        },
+        {
+          "text": "Een wolk brouwerijrook die de zon blokkeerde",
+          "correct": false
+        },
+        {
+          "text": "Duizenden ontsnapte brouwerijratten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een gebarsten vat bij de Meux-brouwerij stuurde een golf porter door de wijk St Giles. Minstens 8 mensen verdronken in bier in hun kelders en souterrains.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_030",
+      "question": "Wat hield Thomas Jefferson in het Witte Huis tentoongesteld van de expeditie van Zebulon Pike?",
+      "answers": [
+        {
+          "text": "Twee levende grizzlyberenwelpen",
+          "correct": true
+        },
+        {
+          "text": "Een kudde bizons",
+          "correct": false
+        },
+        {
+          "text": "Een buitgemaakte Britse marinevlag",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pike stuurde de welpen in 1807 als geschenk. Jefferson hield ze in kooien op het gazon van het Witte Huis voordat hij ze naar het museum van Charles Willson Peale stuurde toen ze onhandelbaar werden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_031",
+      "question": "Wat probeerde de CIA jarenlang Fidel Castro aan te doen met een vergiftigd voorwerp?",
+      "answers": [
+        {
+          "text": "Zijn baard laten uitvallen met thallium",
+          "correct": true
+        },
+        {
+          "text": "Zijn sigaren vervangen door chocolade",
+          "correct": false
+        },
+        {
+          "text": "Zijn schoenen stelen voor forensisch onderzoek",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Operatie Mongoose bevatte een plan om Castro's schoenen met thalliumzouten te bestrooien zodat zijn baard zou uitvallen en hij vernederd zou worden voor een toespraak bij de VN. Het is nooit gebeurd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_032",
+      "question": "Welke ongewone lading stuurde het Sovjet-ruimteprogramma in 1957 een baan om de aarde in?",
+      "answers": [
+        {
+          "text": "Een zwerfhond uit Moskou genaamd Laika",
+          "correct": true
+        },
+        {
+          "text": "Een afgerichte chimpansee uit Cuba",
+          "correct": false
+        },
+        {
+          "text": "Een levende kip om voortplanting te testen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Laika stierf binnen enkele uren na de lancering aan oververhitting — de Sovjets gaven dit pas tientallen jaren later toe. De missie had geen plan om haar veilig terug te brengen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_033",
+      "question": "Wat gebruikten de Britten in de Eerste Wereldoorlog werkelijk om schepen te camoufleren?",
+      "answers": [
+        {
+          "text": "Geschilderde dazzle-patronen geïnspireerd door het kubisme",
+          "correct": true
+        },
+        {
+          "text": "Echte boomtakken op de romp geplakt",
+          "correct": false
+        },
+        {
+          "text": "Platen gepolijst spiegelglas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dazzle-camouflage verborg schepen niet — het maakte het voor bemanningen van onderzeeboten moeilijk om hun snelheid en richting in te schatten. Marinekunstenaar Norman Wilkinson ontwierp de patronen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_034",
+      "question": "Welk raar voorwerp probeerde de CIA in de jaren zestig te bewapenen onder Project Acoustic Kitty?",
+      "answers": [
+        {
+          "text": "Een operatief ingeplante kat",
+          "correct": true
+        },
+        {
+          "text": "Een afgerichte duif met een piepkleine camera",
+          "correct": false
+        },
+        {
+          "text": "Een robot-eekhoorn",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De CIA gaf ongeveer 20 miljoen dollar uit aan het inplanten van een microfoon in een kat om Sovjetdiplomaten af te luisteren. Tijdens haar eerste missie werd de kat naar verluidt door een taxi aangereden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_035",
+      "question": "Wat ontwierp Salvador Dalí in 1969 voor een beroemd merk dat we nog steeds zien?",
+      "answers": [
+        {
+          "text": "Het logo van Chupa Chups",
+          "correct": true
+        },
+        {
+          "text": "De contourfles van Coca-Cola",
+          "correct": false
+        },
+        {
+          "text": "Het Michelinmannetje",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dalí ontwierp het madeliefjevormige Chupa Chups-logo in één middag op een servet. Hij stond erop dat het bovenop de lolly kwam, zodat het altijd zichtbaar zou zijn.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_036",
+      "question": "Welk vreemd verschijnsel meldde de BBC op 1 april 1957?",
+      "answers": [
+        {
+          "text": "Een Zwitserse spaghettioogst van bomen",
+          "correct": true
+        },
+        {
+          "text": "Een prototype van een vliegende auto boven Londen",
+          "correct": false
+        },
+        {
+          "text": "Een walvistrek de Theems op",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Panorama-item toonde boeren die spaghetti van bomen plukten. Honderden kijkers belden om te vragen hoe ze hun eigen spaghetti konden kweken — ze kregen te horen een takje in tomatensaus te zetten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_038",
+      "question": "Welk vreemd nevenproject had Wernher von Braun naast raketwetenschap?",
+      "answers": [
+        {
+          "text": "Een sciencefictionroman over Marskolonies schrijven",
+          "correct": true
+        },
+        {
+          "text": "Minigolfbanen ontwerpen",
+          "correct": false
+        },
+        {
+          "text": "Sierkoikarpers fokken",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In zijn roman 'Project Mars', geschreven rond 1949 en pas in 2006 uitgegeven, beschreef hij een Marsmissie tot in detail. De leider van de Marsbewoners draagt er de titel 'Elon'. Ja, echt.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_039",
+      "question": "Welk ongewoon bedrog gebruikten de geallieerden in Operatie Mincemeat in 1943?",
+      "answers": [
+        {
+          "text": "Een lijk met valse invasieplannen",
+          "correct": true
+        },
+        {
+          "text": "Opblaasbare rubberen tanks in Kent",
+          "correct": false
+        },
+        {
+          "text": "Radio-uitzendingen in nep-Duits",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Britse inlichtingendienst kleedde het lijk van een dakloze als officier van de Royal Marines en liet het voor de kust van Spanje drijven met documenten die op een invasie van Griekenland wezen in plaats van Sicilië. De Duitsers geloofden het.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_040",
+      "question": "Wat overwoog de Verenigde Staten in 1958 serieus met de maan te doen?",
+      "answers": [
+        {
+          "text": "Een kernbom op het oppervlak laten ontploffen",
+          "correct": true
+        },
+        {
+          "text": "Een gigantische Amerikaanse vlag schilderen die vanaf de aarde zichtbaar is",
+          "correct": false
+        },
+        {
+          "text": "Mount Rushmore in een krater uithouwen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Project A119 plande een zichtbare kernflits op de maan als Koude Oorlog-machtsvertoon. Carl Sagan werkte er als jonge wetenschapper aan mee. Het project werd afgeblazen uit angst voor publieke weerstand.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_041",
+      "question": "Hoe eindigde de Emoeoorlog in Australië in 1932?",
+      "answers": [
+        {
+          "text": "Australië verloor van de vogels",
+          "correct": true
+        },
+        {
+          "text": "Er werd een vredesverdrag getekend met emoevoorstanders",
+          "correct": false
+        },
+        {
+          "text": "Alle emoes werden gevangen en naar dierentuinen gebracht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Australische leger vuurde duizenden kogels af op emoes die gewassen beschadigden, maar wist slechts een paar honderd te doden. De emoes verspreidden zich in kleine groepen en liepen sneller dan de soldaten. Het leger trok zich terug.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_042",
+      "question": "Hoe lang duurde de kortste oorlog uit de geschiedenis, tussen Groot-Brittannië en Zanzibar in 1896?",
+      "answers": [
+        {
+          "text": "Ongeveer 38 minuten",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 6 uur",
+          "correct": false
+        },
+        {
+          "text": "Net geen 3 dagen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Brits-Zanzibaarse oorlog eindigde nadat Britse oorlogsschepen het paleis beschoten. Schattingen lopen uiteen van 38 tot 45 minuten — zo snel dat niemand het precieze getal zeker weet.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_043",
+      "question": "Welke belachelijke gebeurtenis veroorzaakte de Oorlog van de Zwerfhond (1925–1926) tussen Griekenland en Bulgarije?",
+      "answers": [
+        {
+          "text": "Een soldaat achtervolgde zijn hond over de grens",
+          "correct": true
+        },
+        {
+          "text": "Bulgarije weigerde een koninklijk huisdier terug te geven",
+          "correct": false
+        },
+        {
+          "text": "Een roedel honden at de lunch van een diplomaat op",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een Griekse soldaat stak de grens met Bulgarije over achter zijn hond aan en werd neergeschoten. Griekenland viel binnen. De Volkenbond greep in en dwong binnen enkele dagen een terugtrekking af.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_044",
+      "question": "Welk onwaarschijnlijke wapen ontwikkelde de VS in de Tweede Wereldoorlog, de 'Bat Bomb'?",
+      "answers": [
+        {
+          "text": "Vleermuizen met kleine brandbommetjes",
+          "correct": true
+        },
+        {
+          "text": "Dieptebommen in de vorm van honkbalknuppels",
+          "correct": false
+        },
+        {
+          "text": "Sonar die echte vleermuisroepen nabootst",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Duizenden Mexicaanse bulvleermuizen kregen capsules met napalm op een timer om in Japanse gebouwen te gaan rusten voordat ze ontbrandden. Bij een test brandde per ongeluk een vliegveld van het Amerikaanse leger af.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_045",
+      "question": "Welk ongewoon plan tegen Hitler zouden Britse spionnen hebben bedacht?",
+      "answers": [
+        {
+          "text": "Vrouwelijke hormonen in zijn eten doen",
+          "correct": true
+        },
+        {
+          "text": "Een bom verstoppen in een Oscarbeeldje",
+          "correct": false
+        },
+        {
+          "text": "Zijn snorwas vervangen door explosieve pasta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Volgens historicus Brian Ford wilden Britse spionnen oestrogeen in Hitlers eten smokkelen om hem minder agressief te maken. Het werkt langzaam en zou voorproevers niet opvallen. Het plan is nooit uitgevoerd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_046",
+      "question": "Welk vreemd voorwerp veroorzaakte de Varkensoorlog van 1859 tussen Groot-Brittannië en de VS?",
+      "answers": [
+        {
+          "text": "Een varken dat aardappelen at",
+          "correct": true
+        },
+        {
+          "text": "Een gestolen zeug die een fortuin waard was",
+          "correct": false
+        },
+        {
+          "text": "Een misgelopen varkensparade",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een Amerikaanse boer schoot op San Juan Island een varken dood dat van een Brit was. Beide kanten stuurden troepen. Ondanks weken van patstelling was het enige slachtoffer het varken zelf.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_047",
+      "question": "Wat was bijzonder aan de soldaten die in mei 1945 vochten in de slag om Kasteel Itter?",
+      "answers": [
+        {
+          "text": "Amerikanen en Duitsers vochten zij aan zij",
+          "correct": true
+        },
+        {
+          "text": "Er werd uitsluitend op sneeuwschoenen gevochten",
+          "correct": false
+        },
+        {
+          "text": "Beide kanten gebruikten houten geweren",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Amerikaanse troepen en overgelopen Wehrmacht-soldaten verdedigden samen Franse VIP-gevangenen tegen de SS. Het is de enige bekende slag in de Tweede Wereldoorlog waarin Amerikanen en Duitsers samen vochten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_048",
+      "question": "Welke vreemde uitkomst had de Voetbaloorlog van 1969 tussen El Salvador en Honduras?",
+      "answers": [
+        {
+          "text": "Hij duurde maar 100 uur",
+          "correct": true
+        },
+        {
+          "text": "Hij werd beslist met strafschoppen",
+          "correct": false
+        },
+        {
+          "text": "Beide partijen claimden als winnaar FIFA-lidmaatschap",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Spanningen rond WK-kwalificatiewedstrijden deden diepere geschillen over land en migratie oplaaien. De gevechten duurden vier dagen, kostten zo'n 3.000 mensen het leven en ontwrichtten de regio jarenlang.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_049",
+      "question": "Wat deden Sovjet-tankbemanningen om hun motoren de winter van 1941-42 draaiende te houden?",
+      "answers": [
+        {
+          "text": "Parfum op tanks spuiten om diesel te maskeren",
+          "correct": false
+        },
+        {
+          "text": "Motoren in hondenbont van sledeteams wikkelen",
+          "correct": false
+        },
+        {
+          "text": "Kerosine door de motorolie mengen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Sovjetbemanningen verdunden hun olie met kerosine om hem bij −40 °C vloeibaar te houden. Het werkte — Duitse motoren bevroren gewoon en maakten hele pantserdivisies onbeweeglijk.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_050",
+      "question": "Welke belachelijke reden gaf Paraguay voor zijn oorlogsverklaring aan de geallieerden in februari 1945?",
+      "answers": [
+        {
+          "text": "Om zich te kwalificeren voor het oprichtingslidmaatschap van de VN",
+          "correct": true
+        },
+        {
+          "text": "Om een oud koloniaal verdrag na te komen",
+          "correct": false
+        },
+        {
+          "text": "Om een gestolen presidentiële koets terug te halen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Verschillende Latijns-Amerikaanse landen verklaarden Duitsland de oorlog enkele weken voor het einde van de oorlog, specifiek om te worden uitgenodigd voor de oprichtingsconferentie van de VN in San Francisco. Paraguay stuurde geen troepen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_051",
+      "question": "Wat gebruikten de oude Romeinen om hun toga's wit te maken?",
+      "answers": [
+        {
+          "text": "Oude urine uit openbare latrines",
+          "correct": true
+        },
+        {
+          "text": "Een pasta van fijngemaakte schelpen",
+          "correct": false
+        },
+        {
+          "text": "Sap van cederbomen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vollers (wolbewerkers) gebruikten ammoniak uit gerijpte urine om wol te bleken. Op Romeinse straathoeken stonden potten waar burgers iets in konden doen — en de wassers betaalden de stad voor het voorrecht.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_052",
+      "question": "Waarvoor gebruikten de oude Azteken cacaobonen behalve om te drinken?",
+      "answers": [
+        {
+          "text": "Als betaalmiddel om goederen te kopen",
+          "correct": true
+        },
+        {
+          "text": "Als munitie in katapulten",
+          "correct": false
+        },
+        {
+          "text": "Als decoratieve kralen in sieraden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een kalkoen kon zo'n 100 cacaobonen kosten en een verse avocado slechts drie. Valse bonen van klei waren een bekend probleem op Azteekse markten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_053",
+      "question": "Van welk verrassend materiaal waren de eerste tandenborstels met haren gemaakt?",
+      "answers": [
+        {
+          "text": "Varkenshaar in bamboe of been",
+          "correct": true
+        },
+        {
+          "text": "Gevlochten zijden draden in was gedoopt",
+          "correct": false
+        },
+        {
+          "text": "Fijn koperdraad in linnen gewikkeld",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tandenborstels met borstels verschenen in China ten tijde van de Tang-dynastie en gebruikten stugge haren uit de nekken van varkens uit koude streken. Europese reizigers kopieerden het ontwerp later en gebruikten paardenhaar.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_054",
+      "question": "Welke ongewone munteenheid gebruikten de mensen van het eiland Yap eeuwenlang?",
+      "answers": [
+        {
+          "text": "Reusachtige stenen wielen van meer dan drie meter breed",
+          "correct": true
+        },
+        {
+          "text": "Gepolijste walvistanden aan koorden",
+          "correct": false
+        },
+        {
+          "text": "Snoeren gedroogde kokosnootdoppen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sommige Rai-stenen waren te zwaar om te verplaatsen, dus eigendom werd gewoon mondeling overgedragen — iedereen op het eiland onthield wie welke steen bezat. Eén beroemde steen lag op de bodem van de zee en telde nog steeds als rijkdom.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_056",
+      "question": "Welk vreemd materiaal gebruikten de oude Egyptenaren om de organen van mummies te conserveren?",
+      "answers": [
+        {
+          "text": "Natronzout uit woestijnmeren geschept",
+          "correct": true
+        },
+        {
+          "text": "Pasta van fijngemalen lapis lazuli",
+          "correct": false
+        },
+        {
+          "text": "Krokodillenvet gekookt met mirre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Natron is een van nature voorkomend mengsel van natriumcarbonaat en -bicarbonaat. Balsemers pakten lichamen er zo'n 40 dagen in om al het vocht eruit te trekken voordat ze werden ingewikkeld.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_057",
+      "question": "Wat droegen Vikingen in de strijd eigenlijk op hun hoofd?",
+      "answers": [
+        {
+          "text": "Eenvoudige ijzeren of leren kappen zonder hoorns",
+          "correct": true
+        },
+        {
+          "text": "Bronzen helmen in de vorm van dierenschedels",
+          "correct": false
+        },
+        {
+          "text": "Kappen van zeehondenhuid met bont gevoerd",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het beeld van de gehoornde helm kwam van 19e-eeuwse operakostuums voor Wagners Ring-cyclus. Archeologie heeft slechts twee vrijwel complete Vikinghelmen opgeleverd — die van Gjermundbu uit Noorwegen en de Yarm-helm uit Yorkshire — en geen van beide heeft hoorns.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_058",
+      "question": "Wat dronken middeleeuwse Europese boeren bij de meeste maaltijden in plaats van water?",
+      "answers": [
+        {
+          "text": "Zwak bier, 'small beer' genoemd",
+          "correct": true
+        },
+        {
+          "text": "Gekookte geitenmelk met kruiden",
+          "correct": false
+        },
+        {
+          "text": "Thee gezet van bladeren uit de heg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Small beer was zo dun dat zelfs kinderen het dronken. Het brouwproces doodde ziekteverwekkers uit water, waardoor het in steden veiliger was dan rivierwater.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_059",
+      "question": "Welk vreemd ding verbood de stad Parijs in 1530 om veiligheidsredenen?",
+      "answers": [
+        {
+          "text": "De inhoud van po's uit het raam gooien",
+          "correct": true
+        },
+        {
+          "text": "Na zonsondergang houten klompen dragen",
+          "correct": false
+        },
+        {
+          "text": "Paard rijden over de Pont Neuf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wie ze leegde, moest 'gardez l'eau' roepen — 'pas op voor het water' — voordat hij de potten leegde. De uitdrukking is een van de theorieën over de herkomst van het Engelse woord 'loo'.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_060",
+      "question": "Wat deed de Bibliotheek van Alexandrië naar verluidt met elk schip dat in de haven aanmeerde?",
+      "answers": [
+        {
+          "text": "Alle boeken aan boord in beslag nemen en kopiëren",
+          "correct": true
+        },
+        {
+          "text": "Een geschreven gedicht eisen als aanmeergeld",
+          "correct": false
+        },
+        {
+          "text": "De bemanning fouilleren op verborgen kaarten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ptolemeïsche ambtenaren hielden de originelen en gaven de kopieën terug, waarmee ze een van de grootste collecties van de oudheid opbouwden. De eigenaren waren zelden gecharmeerd maar hadden weinig keus.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_061",
+      "question": "Wat droegen Mongoolse krijgers onder hun zadels tijdens lange veldtochten?",
+      "answers": [
+        {
+          "text": "Rauw vlees dat mals werd terwijl ze reden",
+          "correct": true
+        },
+        {
+          "text": "Reservebooggpezen in zijde gewikkeld",
+          "correct": false
+        },
+        {
+          "text": "Zakken gefermenteerde gierst als betaalmiddel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De wrijving en het zweet maakten taaie stukken overdag zacht. Of dit de ware oorsprong van steak tartare is, is omstreden, maar de gewoonte zelf werd door reizigers veelvuldig opgetekend.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_062",
+      "question": "Welk ongewoon voordeel werd het zweet van Romeinse gladiatoren naar verluidt?",
+      "answers": [
+        {
+          "text": "Een gewild ingrediënt in gezichtscrèmes",
+          "correct": true
+        },
+        {
+          "text": "Een offer dat op tempelaltaren werd verbrand",
+          "correct": false
+        },
+        {
+          "text": "Een smaakmaker die over keizerlijk brood werd gestrooid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Verkopers schraapten het mengsel van zweet, olie en arenastof met een strigilis van de huid van een gladiator en bottelden het als schoonheidsproduct. Rijke Romeinse vrouwen betaalden er goed voor.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_063",
+      "question": "Wat dronken zeelieden traditioneel in plaats van water op lange reizen met de Royal Navy?",
+      "answers": [
+        {
+          "text": "Een dagelijkse rantsoen rum gemengd met water",
+          "correct": true
+        },
+        {
+          "text": "Azijn verdund met citroensap",
+          "correct": false
+        },
+        {
+          "text": "Sterke thee gekookt met gember",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De verdunde rum heette 'grog', naar de bijnaam 'Old Grog' van admiraal Edward Vernon. Het dagelijkse rantsoen werd door de Royal Navy uiteindelijk in 1970 afgeschaft.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_064",
+      "question": "Wat riepen inwoners van Edinburgh uit hun ramen voordat ze afval naar buiten gooiden?",
+      "answers": [
+        {
+          "text": "'Gardyloo!'",
+          "correct": true
+        },
+        {
+          "text": "'Hoofden omlaag!'",
+          "correct": false
+        },
+        {
+          "text": "'Pas op voor de beek!'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De kreet was een verbastering van het Franse 'gardez l'eau'. Bewoners van huurkazernes gaven slechts een moment waarschuwing voordat po's op de High Street werden leeggegooid.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_065",
+      "question": "Door welk verrassend materiaal werden Romeinse betonnen zeemuren sterker gemaakt?",
+      "answers": [
+        {
+          "text": "Vulkanische as die met zeewater reageerde",
+          "correct": true
+        },
+        {
+          "text": "Fijngemaakte schelpen van oesterkwekerijen",
+          "correct": false
+        },
+        {
+          "text": "IJzervijlsel uit smederijen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pozzolana-as uit de omgeving van de Vesuvius reageert met calcium en zeewater en vormt kristallen die in de loop van eeuwen daadwerkelijk groeien — daarom staan Romeinse havenruïnes nog steeds overeind.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_066",
+      "question": "Voor welke taak stelden middeleeuwse Europese koningen vaak een speciaal persoon aan bij maaltijden?",
+      "answers": [
+        {
+          "text": "Elk gerecht proeven voordat zij aten",
+          "correct": true
+        },
+        {
+          "text": "Tussen de gangen een gedicht voordragen",
+          "correct": false
+        },
+        {
+          "text": "Elk stuk bestek zichtbaar oppoetsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Voorproevers controleerden op gif en hadden verrassend lange loopbanen — veel vorsten vertrouwden liever bekenden dan steeds nieuwe mensen in te zetten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_067",
+      "question": "Welk ongewoon bouwwerk liet de Perzische koning Xerxes in 480 v.Chr. over de Hellespont bouwen?",
+      "answers": [
+        {
+          "text": "Een drijvende brug van aan elkaar gesnoerde schepen",
+          "correct": true
+        },
+        {
+          "text": "Een stenen dam door slaven aangelegd",
+          "correct": false
+        },
+        {
+          "text": "Een keten van vlotten getrokken door olifanten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Toen een storm de eerste brug vernielde, beval Xerxes de zee zelf 300 keer te geselen als straf. De ingenieurs werden onthoofd; de herbouwde brug hield stand.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_068",
+      "question": "Wat gebruikten Incaboden, chasqui's genoemd, om informatie door het rijk te dragen?",
+      "answers": [
+        {
+          "text": "Geknoopte koorden, quipu's genoemd",
+          "correct": true
+        },
+        {
+          "text": "In de zon gebakken beschilderde kleitabletten",
+          "correct": false
+        },
+        {
+          "text": "Gesneden houten stokken gekleurd per regio",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een estafette van getrainde lopers kon quipu's van Cusco naar Quito — meer dan 2.000 km — in ongeveer een week verplaatsen. De knooppatronen codeerden getallen en waarschijnlijk ook verhalende inhoud.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_069",
+      "question": "Wat deed Hendrik VIII beroemd genoeg met zijn luitsnaren tussen de maaltijden door?",
+      "answers": [
+        {
+          "text": "Zijn eigen muziek spelen en componeren",
+          "correct": true
+        },
+        {
+          "text": "Ze dragen als decoratieve polsbanden",
+          "correct": false
+        },
+        {
+          "text": "Ze aan hofdames verkopen als amuletten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hendrik was een bekwaam muzikant en schreef tientallen stukken. Het lied 'Greensleeves' wordt hem al lang toegeschreven, hoewel musicologen die toeschrijving nu twijfelachtig vinden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_070",
+      "question": "Wat was de verrassende hoofdbrandstof in de keukens van middeleeuwse Europese kastelen?",
+      "answers": [
+        {
+          "text": "Hout, waarvoor enorme bosreserves nodig waren",
+          "correct": true
+        },
+        {
+          "text": "Turf uit kloosterveentjes",
+          "correct": false
+        },
+        {
+          "text": "Walvisolie uit het noorden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een groot huishouden kon honderden karladingen hout per jaar verstoken. Sommige koningen hielden hele bossen gereserveerd, puur om de koninklijke keukens en haarden te voeden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_071",
+      "question": "Wat lieten de inwoners van Pompeji achter dat 18e-eeuwse opgravers verraste?",
+      "answers": [
+        {
+          "text": "Beschilderde reclames en grove graffiti",
+          "correct": true
+        },
+        {
+          "text": "Gedetailleerde sterrenkaarten op elke muur",
+          "correct": false
+        },
+        {
+          "text": "Houten borden met de dagelijkse loterijwinnaars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op muren staan verkiezingsposters, bordeeladvertenties en beledigingen als 'Successus was hier'. De ingekraste berichten zijn een van de rijkste vensters op alledaagse spraak in de oudheid.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_072",
+      "question": "Waaraan had de Romeinse keizer Claudius beroemd zijn stotteren en mankheid te danken?",
+      "answers": [
+        {
+          "text": "Een waarschijnlijke ziekte in zijn kindertijd",
+          "correct": true
+        },
+        {
+          "text": "Een speerwond door een trainingsongeluk",
+          "correct": false
+        },
+        {
+          "text": "Jaren van schoppen door paleispaarden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Claudius' familie hield hem verborgen omdat ze hem een schande vonden. Die minachting heeft zijn leven waarschijnlijk gered tijdens de zuiveringen van Caligula — en hij werd uiteindelijk keizer.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_073",
+      "question": "Welk verrassend beroep gaf het Incarijk officieel een 'quipucamayoc'?",
+      "answers": [
+        {
+          "text": "Lezer van geknoopte-koordregisters",
+          "correct": true
+        },
+        {
+          "text": "Teller van lama's op bergpassen",
+          "correct": false
+        },
+        {
+          "text": "Schilder van zonsymbolen in tempels",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Quipucamayocs waren vertrouwde boekhouders en historici wier vaardigheid in het lezen van knopen jaren kostte om onder de knie te krijgen. Na de Spaanse verovering werden overlevende quipucamayocs vaak geraadpleegd als levende archieven.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_074",
+      "question": "Wat deden de rijke burgers van het Florence van de renaissance met hun huisvalken?",
+      "answers": [
+        {
+          "text": "Ze als waardevol bezit in hun testament opnemen",
+          "correct": true
+        },
+        {
+          "text": "Ze africhten om geparfumeerde brieven te bezorgen",
+          "correct": false
+        },
+        {
+          "text": "Ze bij begrafenissen vrijlaten als statusvertoon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een getrainde jachtvalk kon meer waard zijn dan een paard. Eigenaren vermeldden individuele vogels bij naam in testamenten en inventarissen, naast zilverwerk en juwelen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_075",
+      "question": "Welke ongewone eigenschap had de zuil van keizer Trajanus in Rome oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Een spiraalvormige binnentrap naar de top",
+          "correct": true
+        },
+        {
+          "text": "Holle kamers die als keizerlijke wijnkelders dienden",
+          "correct": false
+        },
+        {
+          "text": "Bronzen platen die in de wind rinkelden",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Bijna 200 smalle treden kronkelen binnenin de zuil omhoog. Verlicht door kleine spleten eindigt hij op een platform waar ooit Trajanus' standbeeld stond — in 1588 vervangen door een beeld van Sint-Petrus.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_076",
+      "question": "Wat gebruikten de bewoners van middeleeuws IJsland in plaats van steen voor belangrijke gebouwen?",
+      "answers": [
+        {
+          "text": "Gestapelde graszoden en drijfhout",
+          "correct": true
+        },
+        {
+          "text": "Geraamtes van walvisbotten met kelp als dakbedekking",
+          "correct": false
+        },
+        {
+          "text": "Met de hand gesneden platen vulkanisch glas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "IJsland had bijna geen eigen bomen en weinig bewerkbare steen. Meters dikke zodenmuren hielden huizen warm in de winter — en moesten om de paar decennia worden herbouwd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_077",
+      "question": "Wat hield koning Karel II van Engeland aan zijn paleis naast zijn hovelingen?",
+      "answers": [
+        {
+          "text": "Een kudde huisspaniëls met vrij toegang tot de kamers",
+          "correct": true
+        },
+        {
+          "text": "Een collectie getrainde zakkenrollers",
+          "correct": false
+        },
+        {
+          "text": "Een werkende smidse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De honden sliepen in het bed van de koning en volgden hem naar raadsvergaderingen. Het ras dat we nu de King Charles spaniël noemen draagt zijn naam en heeft hetzelfde uiterlijk.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_078",
+      "question": "Wat eisten de oude Olympische Spelen van alle mannelijke atleten tijdens de wedstrijden?",
+      "answers": [
+        {
+          "text": "Volledig naakt strijden",
+          "correct": true
+        },
+        {
+          "text": "Alleen in rijmende tweeregelige verzen praten",
+          "correct": false
+        },
+        {
+          "text": "Een krans van laurier en brons dragen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Griekse woord 'gymnos' betekent naakt — de wortel van 'gymnasium'. Eén reden waarom getrouwde vrouwen op straffe van de dood als toeschouwer werden geweerd, hoewel ongetrouwde meisjes wel mochten kijken.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_079",
+      "question": "Wat had de Azteekse hoofdstad Tenochtitlan dat de aankomende Spanjaarden in 1519 verbaasde?",
+      "answers": [
+        {
+          "text": "Straten zo schoon dat ze dagelijks werden geveegd",
+          "correct": true
+        },
+        {
+          "text": "Een kanalenstelsel langer dan heel Venetië samen",
+          "correct": false
+        },
+        {
+          "text": "Openbare stadions met plaats voor 100.000 mensen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Honderden gemeentewerkers veegden de straten en leegden openbare latrines in boten voor ophaling van afval. Spaanse kroniekschrijvers vergeleken de stad gunstig met overal in Europa.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_080",
+      "question": "Wat legden middeleeuwse heren als strategische voorraad aan in hun kelders?",
+      "answers": [
+        {
+          "text": "Vaten gezouten haring",
+          "correct": true
+        },
+        {
+          "text": "Blokken geperste theebladeren",
+          "correct": false
+        },
+        {
+          "text": "Dozen gedroogde saffraandraden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gezouten haring bleef maanden goed en voedde maaltijden op vastendagen in heel katholiek Europa. De Hanze groeide grotendeels rijk op de Oostzeeharinghandel.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_081",
+      "question": "Welk vreemd apparaat bouwde de Griekse uitvinder Heron van Alexandrië naar verluidt in de eerste eeuw?",
+      "answers": [
+        {
+          "text": "Een werkend speelgoedje op stoom",
+          "correct": true
+        },
+        {
+          "text": "Een zichzelf ladende kruisboog",
+          "correct": false
+        },
+        {
+          "text": "Een mechanische schrijfarm",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn aeolipile was een holle bol die ronddraaide toen verhit water erin in een stomende straal veranderde. Als curiositeit behandeld ontwikkelde het zich bijna 1.700 jaar lang niet tot iets praktisch.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_082",
+      "question": "Welke verrassende dienst verleenden middeleeuwse Europese kloosters veel reizigers?",
+      "answers": [
+        {
+          "text": "Gratis overnachting en maaltijden",
+          "correct": true
+        },
+        {
+          "text": "Geldwissel tussen lokale munthuizen",
+          "correct": false
+        },
+        {
+          "text": "Getrainde honden om hen naar de volgende stad te leiden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De regel van Benedictus verplichtte kloosters gasten te ontvangen 'als Christus'. De herbergtraditie creëerde een continentwijd netwerk lang voordat er formele herbergen bestonden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_083",
+      "question": "Wat deden Londenaren vroeger soms als de Theems helemaal bevroor?",
+      "answers": [
+        {
+          "text": "Volledige markten en vreugdevuren op het ijs houden",
+          "correct": true
+        },
+        {
+          "text": "Tijdelijke kapellen in het oppervlak uithouwen",
+          "correct": false
+        },
+        {
+          "text": "Houten sleden laten racen voor geldprijzen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De 'Frost Fairs' hadden drukpersen, kermisattracties en geroosterde os. De laatste grote was in 1814 — daarna liet een nieuwe London Bridge het water sneller stromen en bevroor de Theems niet meer helemaal.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_084",
+      "question": "Welk vreemd diplomatiek geschenk stuurde sultan Harun al-Rashid rond 802 n.Chr. aan Karel de Grote?",
+      "answers": [
+        {
+          "text": "Een levende olifant genaamd Abul-Abbas",
+          "correct": true
+        },
+        {
+          "text": "Een bibliotheek van duizend gebonden boeken",
+          "correct": false
+        },
+        {
+          "text": "Een massief zilveren model van Bagdad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De olifant liep van Bagdad naar Aken via Noord-Afrika en Italië. Karel de Grote liet Abul-Abbas aan het hof en op militaire expedities paraderen tot het dier rond 810 stierf.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_085",
+      "question": "Wat eisten middeleeuwse Europese universiteiten soms van studenten tijdens examens?",
+      "answers": [
+        {
+          "text": "Uren hardop hun stelling verdedigen tegen elke uitdager",
+          "correct": true
+        },
+        {
+          "text": "Staand een sonnet in het Latijn componeren",
+          "correct": false
+        },
+        {
+          "text": "Jongleren als bewijs van behendigheid",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De 'disputatio' kon een hele dag duren. Een student moest in realtime bezwaren van docenten en elke toeschouwer afhandelen — training en rituele vernedering ineen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_086",
+      "question": "Wat bezorgde het Romeinse aquaductenstelsel de stad behalve drinkwater?",
+      "answers": [
+        {
+          "text": "Water voor openbare fonteinen, baden en toiletten",
+          "correct": true
+        },
+        {
+          "text": "Een dagelijks rantsoen ingevoerd smeltwater",
+          "correct": false
+        },
+        {
+          "text": "Verwarmd water uit natuurlijke warmwaterbronnen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Op zijn hoogtepunt had Rome 11 aquaducten die zo'n 1.000 openbare fonteinen, honderden baden en de beroemde Cloaca Maxima-riool voedden — dat nog steeds functioneert als onderdeel van de afwatering van het moderne Rome.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_087",
+      "question": "Welk ongewoon gebruik hanteerden de Hettieten rond 1259 v.Chr. in de diplomatie?",
+      "answers": [
+        {
+          "text": "Ze tekenden een van de vroegste geschreven vredesverdragen uit de geschiedenis",
+          "correct": true
+        },
+        {
+          "text": "Ze wisselden kindgijzelaars uit, verkleed als priesters",
+          "correct": false
+        },
+        {
+          "text": "Ze eisten dat gezanten over hete kolen liepen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het verdrag van Kadesj tussen Hettieten en Egyptenaren bestaat nog in spijkerschrift- en hiërogliefenversies. Een kopie hangt in het hoofdkwartier van de VN in New York als symbool van vroege diplomatie.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_088",
+      "question": "Welk verrassend materiaal gebruikten Byzantijnse keizers om hun belangrijkste documenten te verzegelen?",
+      "answers": [
+        {
+          "text": "Loden schijven met keizerlijke insignes",
+          "correct": true
+        },
+        {
+          "text": "Bijenwas vermengd met gepoederde saffieren",
+          "correct": false
+        },
+        {
+          "text": "Hars van Libanese ceder gekookt met goud",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De 'bulla' gaf ons het woord 'bul', zoals in 'pauselijke bul'. Zware loden zegels schrikten vervalsing af en bleven meer dan een millennium in archieven bewaard.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_089",
+      "question": "Wat kregen middeleeuwse gildeleerlingen doorgaans in plaats van een gewoon loon?",
+      "answers": [
+        {
+          "text": "Alleen kost, inwoning, opleiding en kleding",
+          "correct": true
+        },
+        {
+          "text": "Een dagelijks rantsoen zilveren munten van het gilde",
+          "correct": false
+        },
+        {
+          "text": "Gratis toegang tot alle stadsfeesten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een leertijd kon zeven jaar duren. Pas nadat hij een door het gilde beoordeeld 'meesterstuk' had gemaakt, kon een gezel zijn eigen werkplaats beginnen en klanten rekenen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_090",
+      "question": "Welke functionaris lieten oude Chinese keizers iets proeven voordat het werd opgediend?",
+      "answers": [
+        {
+          "text": "Elk gerecht en elke beker wijn",
+          "correct": true
+        },
+        {
+          "text": "Elk snuifje wierook dat op altaren werd verbrand",
+          "correct": false
+        },
+        {
+          "text": "Elke penseelstreek inkt voor proclamaties",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De rol van 'voorproever' bestond aan keizerlijke hoven vanaf de Han-dynastie. Zilveren eetstokjes werden ook gebruikt omdat men geloofde dat sommige gifstoffen zilver doen aanslaan.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_091",
+      "question": "Wat bouwden de Romeinen in Bath in Engeland specifiek voor de lokale warmwaterbronnen?",
+      "answers": [
+        {
+          "text": "Een uitgestrekt badcomplex rond een tempel voor Sulis Minerva",
+          "correct": true
+        },
+        {
+          "text": "Een militaire gevangenis met stoomverwarmde muren",
+          "correct": false
+        },
+        {
+          "text": "Een drijvende markt op palen boven het water",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bezoekers gooiden vloektabletten — ingekraste loden plaatjes — in de bron en vroegen de godin dieven te straffen. Meer dan 130 zijn teruggevonden, met verdachten uit verrassend kleinzielige geschillen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_092",
+      "question": "Wat deden middeleeuwse Venetiaanse glasmakers om hun bedrijfsgeheimen veilig te houden?",
+      "answers": [
+        {
+          "text": "Ze werden onder doodstraf op het eiland Murano vastgehouden",
+          "correct": true
+        },
+        {
+          "text": "Ze werkten alleen bij kaarslicht met gesloten gordijnen",
+          "correct": false
+        },
+        {
+          "text": "Ze spraken een gecodeerd dialect in de werkplaats",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Muranoambachtslieden genoten een hoge status en mochten in de adel trouwen — maar Venetië verlaten om elders werkplaatsen te beginnen gold als landverraad en er werden huurmoordenaars achter overlopers aan gestuurd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_093",
+      "question": "Wat deed de Egyptische farao Hatsjepsoet dat ongewoon was voor een regerende koningin?",
+      "answers": [
+        {
+          "text": "Ze droeg een valse ceremoniële baard",
+          "correct": true
+        },
+        {
+          "text": "Ze sprak alleen via mannelijke vertalers",
+          "correct": false
+        },
+        {
+          "text": "Ze weigerde in welk kunstwerk dan ook te worden afgebeeld",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Standbeelden tonen Hatsjepsoet met de traditionele farao-baard en mannelijke regalia. Haar stiefzoon Thoetmosis III liet later veel van haar afbeeldingen onherkenbaar maken — historici twisten nog of uit kwaadaardigheid of politiek.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_094",
+      "question": "Wat was de Tower Subway, die in 1870 in Londen openging?",
+      "answers": [
+        {
+          "text": "Een tunnel onder water met een klein door kabels aangedreven wagentje",
+          "correct": true
+        },
+        {
+          "text": "Een drijvend restaurant aan kettingen over de Theems",
+          "correct": false
+        },
+        {
+          "text": "Een glazen koepel met een gigantisch uurwerkmodel van Big Ben",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De in 1870 geopende kabelbaan vervoerde een dozijn mensen tegelijk. Hij was zo traag en krap dat hij binnen maanden een voetgangerstunnel werd — en vandaag nog steeds bestaat als nutsgang.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_095",
+      "question": "Wat noteerden middeleeuwse Scandinavische sagen als gebruikt juridisch bewijs?",
+      "answers": [
+        {
+          "text": "Gezworen eden, ondersteund door genoemde getuigen",
+          "correct": true
+        },
+        {
+          "text": "Patronen van vogelvluchten bij zonsopgang",
+          "correct": false
+        },
+        {
+          "text": "Dromen uitgelegd door aangestelde zieners",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De IJslandse 'Thing'-vergaderingen steunden op uit het hoofd geleerde eden en getuigennetwerken. Zaken konden worden beslist door het aantal en de status van degenen die bereid waren namens jou te zweren.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_096",
+      "question": "Wat schreven oude Griekse artsen vaak voor bij een breed scala aan kwalen?",
+      "answers": [
+        {
+          "text": "Een lange wandeling of een gecontroleerde vastenperiode",
+          "correct": true
+        },
+        {
+          "text": "Rook inademen van brandende olijfpitten",
+          "correct": false
+        },
+        {
+          "text": "Naast een tamme slang slapen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De hippocratische geneeskunde legde meer nadruk op dieet, beweging en rust dan op ingrijpende behandelingen — een filosofie die vreemd modern aandoet vergeleken met de aderlatenrijke geneeskunde van veel latere eeuwen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_097",
+      "question": "Wat liet de stad Pompeji achter op haar trottoirs dat opgravers verraste?",
+      "answers": [
+        {
+          "text": "Ingebouwde verhoogde stapstenen om overstroomde straten over te steken",
+          "correct": true
+        },
+        {
+          "text": "Gekleurde tegels die de belastingdistricten van de stad markeerden",
+          "correct": false
+        },
+        {
+          "text": "IJzeren ringen om exotische huisdieren aan vast te maken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Straten dienden bij storm ook als afvoer. Op afstand geplaatste stenen lieten voetgangers droog oversteken, terwijl karrenwielen door de tussenruimtes reden — een slimme stedelijke ingenieurskunst.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_098",
+      "question": "Welke ongewone rol spelen de katten van het Hermitage-museum in Sint-Petersburg traditioneel?",
+      "answers": [
+        {
+          "text": "Officiële knaagdierbestrijding op de loonlijst van het paleis",
+          "correct": true
+        },
+        {
+          "text": "Modellen voor beeldhouwers in huis",
+          "correct": false
+        },
+        {
+          "text": "Levende thermometers voor het klimaat in de galerijen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Keizerin Elizabeth haalde in de jaren 1740 katten in huis om muizen aan te pakken. Hun nakomelingen wonen nog steeds in de kelders, met eigen personeel, voedselbudget en een jaarlijkse publieke 'Dag van de Kat'.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_099",
+      "question": "Wat geloofden 19e-eeuwse Europese artsen over de nieuwe gewoonte van fietsen?",
+      "answers": [
+        {
+          "text": "Het veroorzaakte een gevaarlijke aandoening, 'fietsgezicht' genoemd",
+          "correct": true
+        },
+        {
+          "text": "Het magnetiseerde het bloed van de berijder na lange ritten",
+          "correct": false
+        },
+        {
+          "text": "Het genas stotteren door de keel te schudden",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Kranten waarschuwden dat gespannen gezichtsuitdrukkingen en zwaar ademen tijdens het fietsen het gezicht — vooral dat van vrouwen — blijvend konden vervormen. De 'aandoening' verdween stilletjes toen fietsen gewoon werd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_100",
+      "question": "Welk ongewoon product exporteerde de stad Keulen vanaf de 18e eeuw naar de wereld?",
+      "answers": [
+        {
+          "text": "Een geparfumeerd water, eau de Cologne",
+          "correct": true
+        },
+        {
+          "text": "Met de hand beschilderde porseleinen poppen in paren",
+          "correct": false
+        },
+        {
+          "text": "Mechanische zingende vogels in verguld kooien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De in Italië geboren Giovanni Maria Farina mengde in 1709 in Keulen een citrusgeur en noemde die naar zijn nieuwe stad. Het recept wordt nog steeds gemaakt door zijn nakomelingen op het oorspronkelijke adres.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_101",
+      "question": "Waartegen vaardigde paus Gregorius IX in 1233 verrassend een pauselijke bul uit?",
+      "answers": [
+        {
+          "text": "Katten, vooral zwarte",
+          "correct": true
+        },
+        {
+          "text": "Het dragen van puntschoenen in de kerk",
+          "correct": false
+        },
+        {
+          "text": "Eten na zonsondergang",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De bul 'Vox in Rama' koppelde katten aan duivelaanbidding en hielp katdodingscampagnes aan te wakkeren. Sommige historici stellen dat minder katten meer ratten betekende — wat ertoe deed toen de Zwarte Dood een eeuw later arriveerde.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_102",
+      "question": "Wat stuurden de Azteken in 1519 als diplomatiek aanbod aan de Spanjaarden?",
+      "answers": [
+        {
+          "text": "Gouden sieraden, vederkapmantels en cacao",
+          "correct": true
+        },
+        {
+          "text": "Een getrainde jaguar in een kar met wielen",
+          "correct": false
+        },
+        {
+          "text": "Een boek met sterrenbeeldkaarten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Moctezuma's geschenken waren bedoeld om indruk te maken en de bezoekers misschien beleefd weg te sturen. Ze hadden het tegenovergestelde effect — Cortés zag het goud als bewijs van rijkere schatten in het binnenland.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_103",
+      "question": "Welke vreemde gewoonte vertoonden de Perzische Achaemenidische koningen naar verluidt vóór grote beslissingen?",
+      "answers": [
+        {
+          "text": "Elk plan eenmaal dronken en eenmaal nuchter bespreken",
+          "correct": true
+        },
+        {
+          "text": "Drie nachten op het paleisdak slapen",
+          "correct": false
+        },
+        {
+          "text": "Een hele dag in geitenmelk baden",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Herodotus meldt de gewoonte: elke beslissing die zowel dronken als nuchter werd goedgekeurd, gold als van beide kanten getest. De moderne gedragswetenschap heeft de achterliggende logica af en toe geprezen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_104",
+      "question": "Welke alledaagse uitvinding is eigenlijk ouder dan de telefoon?",
+      "answers": [
+        {
+          "text": "De faxmachine",
+          "correct": true
+        },
+        {
+          "text": "De televisie",
+          "correct": false
+        },
+        {
+          "text": "De gloeilamp",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alexander Bain patenteerde in 1843 een faxachtig apparaat, tientallen jaren vóór Bells telefoon van 1876. Het scande een bericht met een slinger en reproduceerde het als tekens aan de andere kant.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_105",
+      "question": "Waarom ziet oud glas in middeleeuwse kathedraalramen er onderaan dikker uit?",
+      "answers": [
+        {
+          "text": "Het werd ongelijkmatig gemaakt en met de dikke kant naar beneden geplaatst",
+          "correct": true
+        },
+        {
+          "text": "Glas stroomt in eeuwen langzaam naar beneden als een vloeistof",
+          "correct": false
+        },
+        {
+          "text": "Eeuwen regen sleten de bovenrand dunner",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oud kroonglas werd tot ongelijkmatige schijven gedraaid, dus glaszetters plaatsten de zwaardere rand logischerwijs onderaan. De mythe dat 'glas stroomt' is onjuist — glas is een amorfe vaste stof die bij kamertemperatuur op menselijke tijdschalen niet doorzakt.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_106",
+      "question": "Waarom vergiftigden Romeinse loden waterleidingen niet iedereen zo erg als je zou verwachten?",
+      "answers": [
+        {
+          "text": "Hard water bedekte de buizen met een beschermende kalklaag",
+          "correct": true
+        },
+        {
+          "text": "Het lood werd gemengd met neutraliserend tin",
+          "correct": false
+        },
+        {
+          "text": "Romeinen kookten al het water voor ze het dronken",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Romes water was rijk aan calciumcarbonaat, dat de buizen snel van een kalklaag voorzag en het lood van het stromende water afsloot. Constant stromend water beperkte ook hoe lang water het metaal raakte.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_107",
+      "question": "Hoe verscheepten ijshandelaren ijs over oceanen zonder dat het wegsmolt?",
+      "answers": [
+        {
+          "text": "Door het in zaagsel te verpakken, dat de blokken isoleerde",
+          "correct": true
+        },
+        {
+          "text": "Door elk blok in een dikke laag bijenwas te hullen",
+          "correct": false
+        },
+        {
+          "text": "Door alleen 's nachts te varen en het onder de waterlijn op te slaan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In de 19e eeuw verscheepte Frederic Tudor ijs uit New England tot in India. Zaagsel — een afvalproduct van zagerijen — hield lucht zo goed vast dat verliezen op lange reizen verrassend klein waren.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_108",
+      "question": "Waarom liepen zeelieden in het tijdperk van de zeilvaart levensgevaar zonder limoenen of citroenen?",
+      "answers": [
+        {
+          "text": "Hun lichaam kan geen vitamine C maken en collageen valt uit elkaar",
+          "correct": true
+        },
+        {
+          "text": "Citrus was het enige wat zeewaterbacteriën doodde",
+          "correct": false
+        },
+        {
+          "text": "Het zuur was nodig om gezouten vlees te verteren",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Scheurbuik is het falen van collageen: zonder vitamine C kan het lichaam bindweefsel niet aanmaken, waardoor oude wonden weer opengaan en het tandvlees rot. Mensen behoren tot de weinige zoogdieren die het gen verloren om zelf vitamine C aan te maken.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_109",
+      "question": "Waarom waren middeleeuwse harnassen verrassend makkelijk om in te bewegen en te vechten?",
+      "answers": [
+        {
+          "text": "Het gewicht was over het hele lichaam verdeeld, niet in de armen gedragen",
+          "correct": true
+        },
+        {
+          "text": "Het staal was hol om gewicht te besparen",
+          "correct": false
+        },
+        {
+          "text": "Ridders werden op paarden gehesen omdat ze niet konden lopen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een volledig veldharnas woog ongeveer evenveel als de uitrusting van een moderne soldaat, maar verdeeld over elk lidmaat. Fitte ridders konden rennen, zonder hulp opstijgen en zelfs radslagen maken — het beeld van de kraan en de onbeweeglijke ridder is een Hollywoodmythe.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_110",
+      "question": "Waarom kwam rode lippenstift van acteurs in oude zwart-witfilms zwart over?",
+      "answers": [
+        {
+          "text": "Vroege film was blind voor rood licht en zag het als donker",
+          "correct": true
+        },
+        {
+          "text": "Studio's gebruikten speciale zwarte lippenstift voor contrast",
+          "correct": false
+        },
+        {
+          "text": "Hete studiolampen verkleurden de make-up chemisch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Orthochromatisch filmmateriaal was gevoelig voor blauw en groen maar nauwelijks voor rood, dus rode lippen, sproeten en roze huid kwamen donker uit. Visagisten moesten acteurs in onnatuurlijke kleuren schminken om er op het scherm goed uit te zien.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_111",
+      "question": "Waarom sliepen mensen in vroegere eeuwen vaak in twee aparte periodes per nacht?",
+      "answers": [
+        {
+          "text": "Zonder kunstlicht splitst het lichaam de slaap van nature in twee",
+          "correct": true
+        },
+        {
+          "text": "Wetten eisten dat huishoudens om middernacht wakker werden om het vuur te controleren",
+          "correct": false
+        },
+        {
+          "text": "Bedden waren te kort om in één keer helemaal uit te strekken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Verwijzingen naar 'eerste slaap' en 'tweede slaap' vullen preïndustrieel geschrift, met een wakker uur ertussen voor gebed, gesprek of seks. Goedkoop licht perste de slaap in één blok — en slaaplabs hebben het tweefasenpatroon nagebootst bij mensen die in het donker werden gehouden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_112",
+      "question": "Waarom voedde zuurdesembrood eeuwenlang steden voordat iemand begreep waarom het rees?",
+      "answers": [
+        {
+          "text": "Wilde gist en bacteriën die het deeg laten gisten, geven gas af",
+          "correct": true
+        },
+        {
+          "text": "Het deeg kloppen sloeg fysiek luchtbellen erin",
+          "correct": false
+        },
+        {
+          "text": "De hitte van de oven kookte water tot uitzettende stoomzakken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bakkers hielden generaties lang een 'zuurdesem' in leven zonder te weten dat die wemelde van de microben. De gist eet suikers en ademt koolstofdioxide uit, dat in het gluten blijft zitten en het brood laat rijzen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_113",
+      "question": "Waarom koelden middeleeuwse smeden roodgloeiende klingen in vloeistof af om ze te harden?",
+      "answers": [
+        {
+          "text": "Snelle afkoeling zet het staal vast in een harde kristalstructuur",
+          "correct": true
+        },
+        {
+          "text": "Het water spoelde onzuiverheden uit het metaal",
+          "correct": false
+        },
+        {
+          "text": "Stoomdruk perste het oppervlak van het lemmet samen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Plotselinge afkoeling vangt koolstof in een brosse, harde opstelling, martensiet genoemd. Smeden ontdekten dit al proefondervindelijk eeuwen vóór metallurgie bestond — en sommige overleveringen zwoeren dat klingen afgeschrikt in bloed of urine beter waren.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_114",
+      "question": "Waarom overleefden gouden munten scheepswrakken als nieuw terwijl zilveren corrodeerden?",
+      "answers": [
+        {
+          "text": "Goud reageert bijna met niets, ook niet met zeewater",
+          "correct": true
+        },
+        {
+          "text": "Goud is zwaarder en zonk sneller in beschermend zand",
+          "correct": false
+        },
+        {
+          "text": "Gouden munten waren altijd bedekt met een afsluitende lak",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Goud is een van de minst reactieve metalen, dus gezonken schatten glanzen na eeuwen onder water. Zilver loopt aan omdat het gemakkelijk reageert met zwavelverbindingen in zeewater, waardoor het oppervlak zwart wordt.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_115",
+      "question": "Waarom werd de kalkmortel in oude gebouwen in de loop van de tijd juist sterker?",
+      "answers": [
+        {
+          "text": "Hij neemt langzaam koolstofdioxide op en verandert terug in steen",
+          "correct": true
+        },
+        {
+          "text": "Plantenwortels groeiden erdoorheen en bonden hem samen",
+          "correct": false
+        },
+        {
+          "text": "Herhaalde regen perste de deeltjes strakker samen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Kalkmortel carboniseert: hij trekt CO2 uit de lucht en verandert in jaren tot eeuwen terug in calciumcarbonaat — in feite kalksteen. Sommige Romeinse muren harden vandaag nog steeds langzaam uit.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_116",
+      "question": "Waarom behielden oude Egyptische muurschilderingen duizenden jaren hun heldere blauwe kleur?",
+      "answers": [
+        {
+          "text": "Ze gebruikten een door mensen gemaakt pigment dat chemisch extreem stabiel is",
+          "correct": true
+        },
+        {
+          "text": "De graftombes waren gevuld met een conserverend gas",
+          "correct": false
+        },
+        {
+          "text": "Ze verfden de verf opnieuw tijdens jaarlijkse feesten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Egyptisch blauw, gemaakt door zand, koper en natron te verhitten, is een van de oudste synthetische pigmenten. Het is zo stabiel dat het onder infrarood licht nog steeds oplicht — een eigenschap die moderne wetenschappers nu gebruiken om voor het oog onzichtbare oude sporen op te sporen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_117",
+      "question": "Waarom ontvlamde één aangestreken lucifer pas nadat in de 19e eeuw een chemische stof werd toegevoegd?",
+      "answers": [
+        {
+          "text": "Wrijvingswarmte moest een fosforverbinding op de kop ontsteken",
+          "correct": true
+        },
+        {
+          "text": "Lucifers hadden een verborgen vonk statische elektriciteit nodig",
+          "correct": false
+        },
+        {
+          "text": "Het hout moest eerst in alcohol worden gedrenkt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vroege wrijvingslucifers gebruikten witte fosfor, die bij lage temperatuur ontbrandt maar fabrieksarbeiders vergiftigde en hun kaken liet rotten — 'phossy jaw'. Veiliger rode fosfor, gescheiden op een aparte strijkstrip, gaf ons de moderne veiligheidslucifer.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_118",
+      "question": "Waarom deden mensen vroeger een zilveren munt in melk om het niet te laten bederven?",
+      "answers": [
+        {
+          "text": "Zilverionen remmen de groei van bacteriën echt",
+          "correct": true
+        },
+        {
+          "text": "Het gewicht van de munt duwde de room naar de bodem",
+          "correct": false
+        },
+        {
+          "text": "Zilver koelde de melk sneller af dan de kan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zilver heeft echte antimicrobiële eigenschappen — oude volken bekleedden water- en wijnvaten ermee. Het effect is bescheiden, maar de onderliggende scheikunde is echt en wordt nog steeds gebruikt in moderne wondverbanden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_119",
+      "question": "Waarom waren oude vuurtorens ver op zee zichtbaar vóór elektrische lampen?",
+      "answers": [
+        {
+          "text": "Gebogen lenzen en spiegels bundelden een vlam tot een lichtbundel",
+          "correct": true
+        },
+        {
+          "text": "De vlammen werden gevoed met zuivere zuurstof om feller te branden",
+          "correct": false
+        },
+        {
+          "text": "De torens waren geverfd met gloeiende fosforescerende verf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Fresnellens, uitgevonden in 1822, gebruikte concentrische glasringen om verstrooid licht te buigen tot één krachtige bundel, waardoor een bescheiden olievlam tientallen kilometers ver te zien was. Hetzelfde principe zit nu in autokoplampen en verkeerslichten.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_120",
+      "question": "Wat liet de tanden van mensen eigenlijk rotten voordat tandartsen cariës begrepen?",
+      "answers": [
+        {
+          "text": "Bacteriën die suiker eten en zuur maken dat het glazuur oplost",
+          "correct": true
+        },
+        {
+          "text": "Tanden die vanzelf oplossen zonder zout in het dieet",
+          "correct": false
+        },
+        {
+          "text": "Koude zeelucht die het glazuur van binnenuit laat barsten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Gaatjes zijn een infectie: bacteriën in de mond fermenteren suikers en scheiden zuur uit dat het glazuur oplost. Daarom nam tandbederf pas explosief toe nadat goedkope suiker arriveerde — skeletten van vóór de suikerhandel hebben opvallend minder gaatjes.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_121",
+      "question": "Waarom bleven lichamen in veenmoerassen zo intact dat ze lijken te zijn onlangs gestorven?",
+      "answers": [
+        {
+          "text": "Zuur, zuurstofvrij veenwater looit de huid en stopt ontbinding",
+          "correct": true
+        },
+        {
+          "text": "De kou van noordelijke venen bevroor ze permanent",
+          "correct": false
+        },
+        {
+          "text": "Mineralen uit het veen veranderden de lichamen langzaam in steen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Veenzuren en gebrek aan zuurstof stoppen de bacteriën die rot veroorzaken, terwijl tannines de huid als leer looien. Sommige veenlijken zijn 2.000 jaar oud en laten toch nog vingerafdrukken, baardstoppels en de inhoud van hun laatste maaltijd zien.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_122",
+      "question": "Waarom klonken Stradivarius-violen volgens één toonaangevende theorie zo goed?",
+      "answers": [
+        {
+          "text": "Een koude groeiperiode leverde ongewoon dicht, gelijkmatig hout op",
+          "correct": true
+        },
+        {
+          "text": "De maker verzegelde ze met een geheime gouden lak",
+          "correct": false
+        },
+        {
+          "text": "De snaren waren gesponnen van een inmiddels uitgestorven zijderups",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Eén theorie koppelt de instrumenten aan de 'Kleine IJstijd', toen lange koude winters langzame, dichte, gelijkmatige boomgroei opleverden. De werkelijke oorzaak is nog omstreden, en blindtests laten zien dat experts een Stradivarius vaak niet betrouwbaar van een moderne viool kunnen onderscheiden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_123",
+      "question": "Hoe koelden mensen vroeger gebouwen in hete klimaten zonder elektriciteit?",
+      "answers": [
+        {
+          "text": "Windtorens leidden briesjes naar binnen en verdampend water koelde de lucht",
+          "correct": true
+        },
+        {
+          "text": "Dikke muren werden volgestopt met blokken ingevoerd ijs",
+          "correct": false
+        },
+        {
+          "text": "Ondergrondse vuren veroorzaakten een trek die warmte naar buiten zoog",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Perzische 'badgirs' vingen wind en leidden die naar beneden over bassins of vochtige oppervlakken; terwijl het water verdampte, onttrok het warmte en koelde zo de binnenkomende lucht. Dezelfde verdampingskoeling zit in moderne verdampingskoelers.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_124",
+      "question": "Waarom hielden zout en suiker voedsel eeuwenlang goed voordat er koelkasten bestonden?",
+      "answers": [
+        {
+          "text": "Ze trekken water uit microben en laten ze uitdrogen",
+          "correct": true
+        },
+        {
+          "text": "Ze bedekken het voedsel met een luchtdichte kristalschil",
+          "correct": false
+        },
+        {
+          "text": "Ze verlagen de temperatuur van het voedsel terwijl ze oplossen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Veel zout of suiker maakt het omringende water zo geconcentreerd dat osmose vocht uit bacteriën zuigt en ze doet verschrompelen. Daarom blijven gezouten vis, ham en jam maanden goed bij kamertemperatuur.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_125",
+      "question": "Waarom liet een kompas middeleeuwse zeelieden het noorden vinden lang voordat iemand wist wat magnetisme was?",
+      "answers": [
+        {
+          "text": "Een gemagnetiseerde naald richt zich naar het magnetisch veld van de aarde",
+          "correct": true
+        },
+        {
+          "text": "De naald werd aangetrokken door de heldere Poolster",
+          "correct": false
+        },
+        {
+          "text": "Zeestromingen duwden de drijvende naald naar het noorden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De aarde gedraagt zich als een gigantische magneet, dus een vrij draaiende gemagnetiseerde naald wijst ruwweg naar het noorden. Chinese navigators gebruikten drijvende magneetsteenkompassen eeuwen vóór Europeanen, zonder theorie over waarom het werkte.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_126",
+      "question": "Waarom hielden oude Romeinse wegen tweeduizend jaar verkeer en weer stand?",
+      "answers": [
+        {
+          "text": "Gelaagde steen en grind lieten water afvloeien en verdeelden belasting",
+          "correct": true
+        },
+        {
+          "text": "De stenen waren aan elkaar gesmolten met gesmolten ijzer",
+          "correct": false
+        },
+        {
+          "text": "Ze waren uit enkele gigantische platen gesteente gehouwen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Romeinse ingenieurs bouwden meerdere lagen op — een diepe puinbasis, grind en dan strak sluitende plaveistenen — en gaven het oppervlak een bolling zodat regenwater in zijsloten afliep. Water uit de fundering houden is precies waarom ze zo lang meegingen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_127",
+      "question": "Waarom voegden glasmakers goud toe om een diepe rode kleur te krijgen?",
+      "answers": [
+        {
+          "text": "Piepkleine goudpartikels verstrooien licht tot robijnrood",
+          "correct": true
+        },
+        {
+          "text": "Goud was het enige pigment dat de oven overleefde",
+          "correct": false
+        },
+        {
+          "text": "Goud kaatste zonlicht terug om het hele raam op te lichten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "'Robijngoud'-glas dankt zijn kleur aan goudnanodeeltjes in de smelt, die licht naar rood verstrooien — een toevallig contact met nanotechnologie eeuwen te vroeg. Hetzelfde effect kleurt de beroemde Romeinse Lycurgusbeker, die groen of rood gloeit afhankelijk van het licht.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_128",
+      "question": "Waarom moesten vroege duikbootbemanningen vóór moderne luchtsystemen zo vaak bovenkomen?",
+      "answers": [
+        {
+          "text": "Uitgeademd koolstofdioxide hoopte zich op en vergiftigde de lucht",
+          "correct": true
+        },
+        {
+          "text": "De romp lekte te veel om lang onder water te blijven",
+          "correct": false
+        },
+        {
+          "text": "Koud diep water bevroor de motoren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zonder zuurstof komen te zitten is in een afgesloten ruimte zelden het eerste gevaar — stijgend CO2 is dat wel. Het maakt bemanningen slaperig en kortademig lang voordat de zuurstof op is, daarom doken vroege duikboten vaak op om te ventileren en de lucht te verversen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_129",
+      "question": "Waarom werd de moderne das oorspronkelijk gedragen, volgens zijn Franse naamsoorsprong?",
+      "answers": [
+        {
+          "text": "Hij kopieerde sjaals die Kroatische soldaten droegen",
+          "correct": true
+        },
+        {
+          "text": "Hij markeerde de rang van een zeeman op zee",
+          "correct": false
+        },
+        {
+          "text": "Hij hield de kraag van een edelman dicht bij koud weer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het Franse woord 'cravate' komt van 'Croate' (Kroaat), nadat Kroatische huurlingen in het Parijs van de 17e eeuw geknoopte halsdoeken droegen die Parijzenaren als mode kopieerden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_130",
+      "question": "Waarom worden gerechten met spinazie vaak 'Florentine' genoemd?",
+      "answers": [
+        {
+          "text": "Een Franse koningin uit Florence was dol op spinazie",
+          "correct": true
+        },
+        {
+          "text": "Spinazie werd voor het eerst bij Florence geteeld",
+          "correct": false
+        },
+        {
+          "text": "Een Florentijnse schilder at alleen groen eten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Catharina de' Medici verliet Florence om met het Franse koningshuis te trouwen en eiste naar verluidt bij elke maaltijd spinazie, dus Franse koks gaven spinaziegerechten haar ter ere de naam 'à la florentine'.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_131",
+      "question": "Los van 'salaris', welk gewoon woord komt van de Romeinse dag waarop maandelijkse schulden vervielen?",
+      "answers": [
+        {
+          "text": "'Kandidaat', van de witte toga's van sollicitanten naar een ambt",
+          "correct": false
+        },
+        {
+          "text": "'Kalender' zelf, van 'kalenden', de dag waarop schulden werden opgeëist",
+          "correct": true
+        },
+        {
+          "text": "'Census', van het tellen van hoofden tijdens festivals",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Kalender' komt van het Latijnse 'kalendae', de eerste dag van elke maand waarop schulden verschuldigd waren en de rekeningboeken — het 'calendarium' — werden vereffend.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_132",
+      "question": "Waarom noemen we ongewenste bulkmail 'spam'?",
+      "answers": [
+        {
+          "text": "Naar een Monty Python-sketch waarin een merk ingeblikt vlees steeds wordt herhaald",
+          "correct": true
+        },
+        {
+          "text": "Het is een acroniem voor 'sales promotion and marketing'",
+          "correct": false
+        },
+        {
+          "text": "Vernoemd naar een programmeur genaamd Sam P. Ackerman",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In een sketch van Monty Python's Flying Circus uit 1970 verdrinkt het menu van een café in herhalingen van 'Spam', dus vroege internetgebruikers namen het woord over voor berichten die al het andere verdringen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_133",
+      "question": "Wat is de werkelijke reden waarom ketchup oorspronkelijk werd gebotteld en verkocht?",
+      "answers": [
+        {
+          "text": "Als medicijn dat in pilvorm werd verkocht",
+          "correct": true
+        },
+        {
+          "text": "Als houtbeits voor meubels",
+          "correct": false
+        },
+        {
+          "text": "Als brandstofadditief voor lampen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de jaren 1830 maakte een Amerikaanse arts reclame voor tomatenketchup als middel tegen indigestie en verkocht hem zelfs als geconcentreerde 'tomatenpillen' voordat het een saus werd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_134",
+      "question": "Waarom heeft de ontbijtbroodjes-croissant volgens de populaire legende de vorm van een halve maan?",
+      "answers": [
+        {
+          "text": "Om een overwinning op Ottomaanse troepen te vieren",
+          "correct": true
+        },
+        {
+          "text": "Om netjes om een koffiekopje te passen",
+          "correct": false
+        },
+        {
+          "text": "Om de vorm van de ovendeur van een bakker na te bootsen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De legende koppelt de halvemaanvorm aan bakkers die de Ottomaanse halve maan bespotten na het beleg van Wenen in 1683, hoewel de boterige Franse croissant zoals wij hem kennen veel later in Parijs werd geperfectioneerd en de ware oorsprong onzeker is.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_135",
+      "question": "Wat was het oorspronkelijke doel van het kleine 'vijfde zakje' in het rechter voorzakje van een spijkerbroek?",
+      "answers": [
+        {
+          "text": "Om een zakhorloge in te bewaren",
+          "correct": true
+        },
+        {
+          "text": "Om reservenagels in op te bergen",
+          "correct": false
+        },
+        {
+          "text": "Om lucifers droog in te dragen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Levi's voegde het kleine zakje in de jaren 1870 toe, specifiek zodat werkende mannen er een zakhorloge in konden stoppen; het heeft het apparaat waarvoor het was ontworpen allang overleefd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_136",
+      "question": "Waarom doet het woord 'quarantaine' specifiek denken aan een periode van veertig?",
+      "answers": [
+        {
+          "text": "Schepen werden tijdens de pest veertig dagen geïsoleerd",
+          "correct": true
+        },
+        {
+          "text": "Veertig was de Romeinse wettelijke limiet voor elke gevangenhouding",
+          "correct": false
+        },
+        {
+          "text": "Artsen geloofden dat ziekte piekte op het veertigste uur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Venetiaanse autoriteiten lieten aankomende schepen tijdens pestuitbraken 'quaranta giorni' — veertig dagen — wachten voordat ze mochten aanmeren, en het Italiaanse woord voor veertig gaf ons het woord.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_137",
+      "question": "Waarom is de radionoodkreet 'Mayday' juist dat woord?",
+      "answers": [
+        {
+          "text": "Van het Franse 'm'aidez', wat 'help me' betekent",
+          "correct": true
+        },
+        {
+          "text": "Vernoemd naar een schip dat in mei zonk",
+          "correct": false
+        },
+        {
+          "text": "Van een kapitein genaamd Matthew Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een Londense radiotelegrafist bedacht het in 1923 uit het Frans 'venez m'aider' ('kom me helpen'), omdat veel luchtverkeer toen tussen Engeland en Frankrijk was.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_138",
+      "question": "Welke toevallige ontdekking leidde tot de uitvinding van de magnetron?",
+      "answers": [
+        {
+          "text": "Een reep chocolade smolt in de zak van een ingenieur",
+          "correct": true
+        },
+        {
+          "text": "Een radarschotel oververhitte een kopje thee",
+          "correct": false
+        },
+        {
+          "text": "Een blikseminslag kookte een opgeslagen kip",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ingenieur Percy Spencer zag in 1945 een reep chocolade smelten in de buurt van een actieve radarmagnetron; daarna liet hij bewust popcorn poppen en een ei ontploffen om het kookeffect te bevestigen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_139",
+      "question": "Waarom hebben Britse agenten de bijnaam 'bobbies'?",
+      "answers": [
+        {
+          "text": "Naar de politicus die de politiemacht oprichtte, Robert Peel",
+          "correct": true
+        },
+        {
+          "text": "Van de wiebelende helmen die ze ooit droegen",
+          "correct": false
+        },
+        {
+          "text": "Naar een beroemde eerste agent genaamd Bob",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Robert Peel richtte in 1829 de Metropolitan Police van Londen op, dus agenten kregen de bijnaam 'bobbies' (en eerder 'peelers') naar zijn voor- en achternaam.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_140",
+      "question": "Wat was het oorspronkelijke, niet-muzikale doel van de uitvinder van de saxofoon bij het maken ervan?",
+      "answers": [
+        {
+          "text": "De kloof overbruggen tussen koper en hout in militaire orkesten",
+          "correct": true
+        },
+        {
+          "text": "Misthoorns voor havenschepen versterken",
+          "correct": false
+        },
+        {
+          "text": "De akoestiek van operahuizen testen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Adolphe Sax patenteerde de saxofoon in de jaren 1840 met als doel marcherende militaire orkesten een instrument te geven dat buiten beter doordrong dan snaren en toch het vermogen van koper met de behendigheid van hout combineerde.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_141",
+      "question": "Waarom heet een sandwich een 'sandwich'?",
+      "answers": [
+        {
+          "text": "Naar een graaf die wilde eten zonder zijn kaarttafel te verlaten",
+          "correct": true
+        },
+        {
+          "text": "Naar een badplaats waar hij voor het eerst werd verkocht",
+          "correct": false
+        },
+        {
+          "text": "Van een oud woord voor 'geperst brood'",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De 4e graaf van Sandwich vroeg naar verluidt om vlees tussen brood zodat hij met één hand kon blijven gokken, en metgezellen begonnen 'hetzelfde als Sandwich' te bestellen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_142",
+      "question": "Waarvoor werd de Slinky oorspronkelijk ontwikkeld?",
+      "answers": [
+        {
+          "text": "Gevoelige instrumenten stabiliseren op schommelende schepen",
+          "correct": true
+        },
+        {
+          "text": "Aardbevingen meten in afgelegen dalen",
+          "correct": false
+        },
+        {
+          "text": "Telefoondraden automatisch ontwarren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Scheepsingenieur Richard James experimenteerde in 1943 met spanveren om scheepsapparatuur stabiel te houden toen er een van een plank tuimelde en 'liep' — wat het speelgoed inspireerde.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_143",
+      "question": "Waarom verwijst het woord 'cappuccino' naar een koffiedrank?",
+      "answers": [
+        {
+          "text": "De kleur leek op de bruine pijen van kapucijner monniken",
+          "correct": true
+        },
+        {
+          "text": "Hij werd voor het eerst gezet in een stadje genaamd Cappucci",
+          "correct": false
+        },
+        {
+          "text": "Hij werd vernoemd naar een barista, Carlo Cappuccini",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De lichtbruine tint van de drank kwam overeen met de kappen van kapucijner monniken, wiens orde om dezelfde reden ook haar naam leende aan het kapucijnenaapje.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_144",
+      "question": "Wat was ongewoon aan de route van de autorace 'New York–Parijs' in 1908?",
+      "answers": [
+        {
+          "text": "Ze werd grotendeels westwaarts over drie continenten gereden",
+          "correct": true
+        },
+        {
+          "text": "Er werden de hele weg alleen elektrische auto's gebruikt",
+          "correct": false
+        },
+        {
+          "text": "Ze werd volledig zonder bijtanken voltooid",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Deelnemers reden vanuit New York westwaarts door de Verenigde Staten, werden naar Azië verscheept en staken daarna Siberië en Europa over naar Parijs — een route van ongeveer 35.000 kilometer die de winnaar 169 dagen kostte.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_145",
+      "question": "Waarom zijn de brede leren stoelen in kapperszaken historisch verbonden met chirurgie?",
+      "answers": [
+        {
+          "text": "Barbiers deden vroeger aderlatingen en kleine operaties",
+          "correct": true
+        },
+        {
+          "text": "Chirurgen leenden de stoelen van barbiers voor operaties",
+          "correct": false
+        },
+        {
+          "text": "Kapperszaken dienden ook als herstelafdelingen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eeuwenlang knipten 'barbier-chirurgijns' haar en trokken ze ook tanden, zetten botten en lieten bloed af; de rood-wit gestreepte barberspaal staat voor bloed en het verband om de arm.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_146",
+      "question": "Wat is de werkelijke oorsprong van de uitdrukking 'the whole nine yards'?",
+      "answers": [
+        {
+          "text": "Die is werkelijk onbekend ondanks vele beweringen",
+          "correct": true
+        },
+        {
+          "text": "Het verwijst naar een standaardrol stof voor een kilt",
+          "correct": false
+        },
+        {
+          "text": "Het verwijst naar machinegeweerbanden van jachtvliegtuigen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Etymologen zoeken er al tientallen jaren naar, en de populaire verhalen over munitiebanden en kleermakers zijn onbewezen; in vroege gedrukte versies staat zelfs soms 'six yards', waardoor dit een beroemde onopgeloste oorsprong is.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_147",
+      "question": "Waarom heeft een marathon precies die afstand, gekoppeld aan het oude Griekenland?",
+      "answers": [
+        {
+          "text": "Naar de ren van een bode vanuit het stadje Marathon",
+          "correct": true
+        },
+        {
+          "text": "Het was de lengte van een Olympische stadionbaan maal veertig",
+          "correct": false
+        },
+        {
+          "text": "Het kwam overeen met de dagmars van een Spartaans leger",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De wedstrijd eert de legende van een loper die het nieuws van de overwinning van Marathon naar Athene bracht; de moderne afstand van 42,195 km gaat terug op de Olympische Spelen van Londen in 1908 en werd in 1921 officieel gestandaardiseerd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_148",
+      "question": "Wat was het verrassende oorspronkelijke gebruik van noppenfolie toen het in 1957 werd uitgevonden?",
+      "answers": [
+        {
+          "text": "Gestructureerd behang voor woningen",
+          "correct": true
+        },
+        {
+          "text": "Isolatie voor kasdaken",
+          "correct": false
+        },
+        {
+          "text": "Vulling voor sportschoenen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Twee ingenieurs lasten twee douchegordijnen aan elkaar in de hoop trendy driedimensionaal behang te verkopen; het flopte en pas later boden ze de luchtkamertjes aan als beschermende verpakking.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_149",
+      "question": "Waarom verwijst het woord 'denim', de stof van spijkerbroeken, naar een Franse stad?",
+      "answers": [
+        {
+          "text": "Het komt van 'de Nîmes', wat 'uit Nîmes' betekent",
+          "correct": true
+        },
+        {
+          "text": "Het is vernoemd naar een kleermaker, Henri Denim",
+          "correct": false
+        },
+        {
+          "text": "Het komt van het Franse woord voor 'duurzaam'",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De stevige keper was 'serge de Nîmes' — serge uit het stadje Nîmes — terwijl 'jeans' los daarvan afkomstig is van Genua, de Italiaanse haven waarvan de zeelieden de katoenen stof droegen.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_150",
+      "question": "Waarvan werd de concurrent van Coca-Cola, 7 Up, oorspronkelijk aangeprezen dat hij het bevatte?",
+      "answers": [
+        {
+          "text": "Een stemmingsstabiliserend middel, lithium",
+          "correct": true
+        },
+        {
+          "text": "Fijngemalen citruspitten voor vitaminen",
+          "correct": false
+        },
+        {
+          "text": "Sporen echte goudvlokjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In 1929 gelanceerd als 'Bib-Label Lithiated Lemon-Lime Soda', bevatte het lithiumcitraat, een stof die later werd gebruikt voor stemmingsstoornissen; het lithium werd in 1948 verwijderd.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_151",
+      "question": "Waarom noemen we een onhandige blunder een 'blooper', een woord dat in de vroege omroep is ontstaan?",
+      "answers": [
+        {
+          "text": "Van het 'bloep'-geluid van een opnamefout",
+          "correct": true
+        },
+        {
+          "text": "Naar een komiek genaamd Sid Blooper",
+          "correct": false
+        },
+        {
+          "text": "Van een Nederlands woord voor 'rood gezicht'",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vroege radio- en tv-ingenieurs noemden het lage 'bloep'-geluid dat ontstond als een geluidsopname verkeerd werd geknipt of gesplitst een 'blooper', en de term verspreidde zich voor elke blunder in de uitzending.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_152",
+      "question": "Wat was het oorspronkelijke doel van schoenen met hoge hakken, eeuwen vóór de mode?",
+      "answers": [
+        {
+          "text": "Cavaleristen helpen hun stijgbeugels vast te houden",
+          "correct": true
+        },
+        {
+          "text": "De voeten boven overstroomde stadsstraten houden",
+          "correct": false
+        },
+        {
+          "text": "Soldaten er in formatie langer laten uitzien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Perzische ruiters droegen rijlaarzen met hakken zodat hun voeten in de stijgbeugels vastklikten terwijl ze met bogen schoten; Europese aristocraten namen hakken later over als mannelijk statussymbool voordat de damesmode ze claimde.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_153",
+      "question": "Hoe lang geleden liepen de laatste wolharige mammoeten ongeveer nog rond op aarde?",
+      "answers": [
+        {
+          "text": "Ze leefden nog toen de Egyptische piramiden er al stonden",
+          "correct": true
+        },
+        {
+          "text": "Ze stierven een miljoen jaar voor enige menselijke beschaving uit",
+          "correct": false
+        },
+        {
+          "text": "Ze verdwenen precies toen de dinosauriërs verdwenen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een kleine populatie overleefde op Wrangeleiland voor de kust van Siberië tot ongeveer 2000 v.Chr. De Grote Piramide van Gizeh was al zo'n 500 jaar oud toen de allerlaatste mammoeten uitstierven.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_154",
+      "question": "Hoeveel jaar liggen er tussen Cleopatra en de bouw van de Grote Piramide van Gizeh?",
+      "answers": [
+        {
+          "text": "Ongeveer 2.500 jaar",
+          "correct": true
+        },
+        {
+          "text": "Ongeveer 500 jaar",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 5.000 jaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cleopatra leefde qua tijd dichter bij de maanlanding dan bij de bouw van de piramiden. De piramiden waren al eeuwenoude toeristische attracties toen zij koningin was.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_161",
+      "question": "Wie maakte in 1903 de eerste gemotoriseerde vlucht met deze machine?",
+      "answers": [
+        {
+          "text": "Otto Lilienthal",
+          "correct": false
+        },
+        {
+          "text": "De gebroeders Wright",
+          "correct": true
+        },
+        {
+          "text": "Louis Blériot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste vlucht op 17 december 1903 duurde 12 seconden en legde 36 meter af — minder dan de spanwijdte van een moderne Boeing 747. De vierde poging diezelfde dag haalde 260 meter.",
+      "category": "Geschiedenis",
+      "image_url": "/quizify/static/img/packs/history/wright-first-flight.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "history_nl_162",
+      "question": "Bij welke crisis hoort deze beroemde foto uit 1936?",
+      "answers": [
+        {
+          "text": "De Grote Depressie",
+          "correct": true
+        },
+        {
+          "text": "De Eerste Wereldoorlog",
+          "correct": false
+        },
+        {
+          "text": "De oliecrisis",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dorothea Lange fotografeerde Florence Owens Thompson in een kamp van erwtenplukkers in Californië — zes opnamen in tien minuten. De overheid stuurde daarna voedsel naar het kamp; het gezin was toen al verder getrokken.",
+      "category": "Geschiedenis",
+      "image_url": "/quizify/static/img/packs/history/migrant-mother.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "history_nl_163",
+      "question": "Welke Amerikaanse president is hier te zien?",
+      "answers": [
+        {
+          "text": "Ulysses S. Grant",
+          "correct": false
+        },
+        {
+          "text": "Andrew Jackson",
+          "correct": false
+        },
+        {
+          "text": "Abraham Lincoln",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alexander Gardner maakte dit portret in november 1863, dagen vóór de Gettysburg Address. Lincoln was de eerste Amerikaanse president die door de fotografie op de voet werd gevolgd — er zijn meer dan 130 foto's van hem bewaard gebleven.",
+      "category": "Geschiedenis",
+      "image_url": "/quizify/static/img/packs/history/lincoln-portrait.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "history_nl_164",
+      "question": "Welk schip vertrekt hier op 10 april 1912 uit Southampton?",
+      "answers": [
+        {
+          "text": "De Lusitania",
+          "correct": false
+        },
+        {
+          "text": "De Titanic",
+          "correct": true
+        },
+        {
+          "text": "De Britannic",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vijf dagen later lag ze op de zeebodem. Slechts drie van de vier schoorstenen waren echt — de achterste diende voor ventilatie, en voor de indruk die vier schoorstenen maakten.",
+      "category": "Geschiedenis",
+      "image_url": "/quizify/static/img/packs/history/titanic-southampton.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "history_nl_165",
+      "question": "Welke gebeurtenis in 1989 bracht deze menigte naar de Brandenburger Tor?",
+      "answers": [
+        {
+          "text": "De opstand van 17 juni 1953",
+          "correct": false
+        },
+        {
+          "text": "De Berlijnse Blokkade",
+          "correct": false
+        },
+        {
+          "text": "De val van de Berlijnse Muur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De muur ging open op 9 november 1989, maar de Brandenburger Tor zelf pas op 22 december — zes weken lang stond het bekendste herkenningspunt van de stad nog in het afgesloten gebied terwijl er naast gevierd werd.",
+      "category": "Geschiedenis",
+      "image_url": "/quizify/static/img/packs/history/brandenburg-gate-1989.webp",
+      "reveal_style": "progressive"
+    },
+    {
+      "id": "history_nl_166",
+      "question": "Hoeveel jaar duurde de Honderdjarige Oorlog tussen Engeland en Frankrijk?",
+      "type": "estimate",
+      "answer": 116,
+      "min": 50,
+      "max": 200,
+      "unit": "jaar",
+      "difficulty": "hard",
+      "fun_fact": "116 jaar, met lange wapenstilstanden ertussen. De naam werd pas in de 19e eeuw gebruikt door historici die de afzonderlijke oorlogen tot één bundelden.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_167",
+      "question": "Hoeveel jaar stond de Berlijnse Muur overeind?",
+      "type": "estimate",
+      "answer": 28,
+      "min": 1,
+      "max": 100,
+      "unit": "jaar",
+      "difficulty": "medium",
+      "fun_fact": "Van 13 augustus 1961 tot 9 november 1989. Hij is nu al langer weg dan hij heeft gestaan.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_168",
+      "question": "Hoe hoog was de Grote Piramide van Gizeh oorspronkelijk?",
+      "type": "estimate",
+      "answer": 146,
+      "min": 20,
+      "max": 300,
+      "unit": "meter",
+      "difficulty": "medium",
+      "fun_fact": "Het was zo'n 3.800 jaar lang het hoogste bouwwerk ter wereld. Hij is nu ongeveer 8 m lager omdat de gladde bekleding als bouwmateriaal is weggehaald.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_169",
+      "question": "Hoe lang is de Chinese Muur als je elk deel meetelt?",
+      "type": "estimate",
+      "answer": 21196,
+      "min": 1000,
+      "max": 50000,
+      "unit": "kilometer",
+      "difficulty": "hard",
+      "fun_fact": "De 21.196 km komt uit een onderzoek uit 2012, het eerste dat elke bouwfase meetelde. Hij is nog steeds niet zichtbaar vanaf de maan — hij is lang, maar slechts enkele meters breed.",
+      "category": "Geschiedenis"
+    },
+    {
+      "id": "history_nl_170",
+      "question": "Hoeveel dagen duurde Apollo 11 van lancering tot landing in zee?",
+      "type": "estimate",
+      "answer": 8,
+      "min": 1,
+      "max": 60,
+      "unit": "dagen",
+      "difficulty": "easy",
+      "fun_fact": "Acht dagen en drie uur. Armstrong en Aldrin waren zelf nauwelijks 22 uur op de maan, en ongeveer tweeënhalf uur daarbuiten.",
+      "category": "Geschiedenis"
+    }
+  ]
+}

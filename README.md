@@ -56,7 +56,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-Seven Themes, Four Languages** — 13,945 questions across 96 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, K-Pop). Mix them, filter them, swap mid-session.
+**Twenty-Seven Themes, Five Languages** — 14,903 questions across 102 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, K-Pop) and six Dutch packs (Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -345,41 +345,43 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **13,945 questions across 96 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop packs.
+Quizify ships with **14,903 questions across 102 themed packs in 27 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop packs, and Dutch Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family packs.
 
-| Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français |
-|-------|-------------|-------------|-------------|-------------|
-| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 165 |
-| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | 165 |
-| 🎬 **Popkultur / Pop Culture / Cultura Pop / Culture pop** | 159 | 160 | 160 | 164 |
-| ⚽ **Sport / Deportes** | 158 | 160 | 159 | 164 |
-| 🎵 **Musik / Music / Música** | 158 | 158 | 160 | 165 |
-| 🔬 **Wissenschaft / Science / Ciencia** | 159 | 159 | 159 | 165 |
-| 📜 **Geschichte / History / Historia** | 159 | 160 | 160 | 165 |
-| 🍔 **Essen & Trinken / Food & Drink / Comida** | 160 | 159 | 160 | 165 |
-| 💡 **Technik / Technology / Tecnología** | 158 | 160 | 159 | 165 |
-| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 | 160 |
-| 🎨 **Kunst & Literatur / Art & Literature / Arte y literatura** | 160 | 160 | 160 | 160 |
-| 🐉 **Mythologie & Sagen / Mythology & Legends / Mitología y leyendas** | 160 | 160 | 160 | 160 |
-| 🎮 **Videospiele / Video Games / Videojuegos** | 160 | 160 | 160 | 160 |
-| 🧸 **Kinder & Familie / Kids & Family / Niños y familia** | 160 | 160 | 160 | 160 |
-| 🏆 **Weltmeisterschaft / World Cup / Copa Mundial / Coupe du Monde** | 157 | 159 | 160 | 161 |
-| 🎯 **Schätzfragen / Estimation / Estimación** | 40 | 40 | 40 | 40 |
-| 🖼️ **Bilderrätsel / Picture Round / Ronda de Imágenes** | 40 | 40 | 40 | 40 |
-| 🎄 **Weihnachten / Christmas / Navidad / Noël** | 160 | 160 | 160 | 160 |
-| 🎆 **Silvester / New Year's Eve / Nochevieja / Nouvel An** | 160 | 160 | 160 | 160 |
-| 🎃 **Halloween** | 101 | 101 | 101 | 101 |
-| 💘 **Valentinstag / Valentine's Day / San Valentín / Saint-Valentin** | 160 | 160 | 160 | 160 |
-| 🏮 **Sankt Martin** | 54 | – | – | – |
-| 🎭 **Karneval / Mardi Gras / Carnaval** | 160 | 160 | 160 | 160 |
-| 🎤 **K-Pop** | 165 | 161 | 160 | 160 |
-| 👑 **Royal Gossip** | 144 | – | – | – |
-| 🦃 **Thanksgiving** | – | 100 | – | – |
-| 🏈 **Super Bowl** | – | 100 | – | – |
+| Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français | 🇳🇱 Nederlands |
+|-------|-------------|-------------|-------------|-------------|-------------|
+| 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 165 | – |
+| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | 165 | 160 |
+| 🎬 **Popkultur / Pop Culture / Cultura Pop / Culture pop** | 159 | 160 | 160 | 164 | – |
+| ⚽ **Sport / Deportes** | 158 | 160 | 159 | 164 | – |
+| 🎵 **Musik / Music / Música** | 158 | 158 | 160 | 165 | – |
+| 🔬 **Wissenschaft / Science / Ciencia** | 159 | 159 | 159 | 165 | 159 |
+| 📜 **Geschichte / History / Historia** | 159 | 160 | 160 | 165 | 160 |
+| 🍔 **Essen & Trinken / Food & Drink / Comida** | 160 | 159 | 160 | 165 | 159 |
+| 💡 **Technik / Technology / Tecnología** | 158 | 160 | 159 | 165 | 160 |
+| 🎬 **Film & Serien / Film & TV / Cine y series** | 159 | 160 | 159 | 160 | – |
+| 🎨 **Kunst & Literatur / Art & Literature / Arte y literatura** | 160 | 160 | 160 | 160 | – |
+| 🐉 **Mythologie & Sagen / Mythology & Legends / Mitología y leyendas** | 160 | 160 | 160 | 160 | – |
+| 🎮 **Videospiele / Video Games / Videojuegos** | 160 | 160 | 160 | 160 | – |
+| 🧸 **Kinder & Familie / Kids & Family / Niños y familia** | 160 | 160 | 160 | 160 | 160 |
+| 🏆 **Weltmeisterschaft / World Cup / Copa Mundial / Coupe du Monde** | 157 | 159 | 160 | 161 | – |
+| 🎯 **Schätzfragen / Estimation / Estimación** | 40 | 40 | 40 | 40 | – |
+| 🖼️ **Bilderrätsel / Picture Round / Ronda de Imágenes** | 40 | 40 | 40 | 40 | – |
+| 🎄 **Weihnachten / Christmas / Navidad / Noël** | 160 | 160 | 160 | 160 | – |
+| 🎆 **Silvester / New Year's Eve / Nochevieja / Nouvel An** | 160 | 160 | 160 | 160 | – |
+| 🎃 **Halloween** | 101 | 101 | 101 | 101 | – |
+| 💘 **Valentinstag / Valentine's Day / San Valentín / Saint-Valentin** | 160 | 160 | 160 | 160 | – |
+| 🏮 **Sankt Martin** | 54 | – | – | – | – |
+| 🎭 **Karneval / Mardi Gras / Carnaval** | 160 | 160 | 160 | 160 | – |
+| 🎤 **K-Pop** | 165 | 161 | 160 | 160 | – |
+| 👑 **Royal Gossip** | 144 | – | – | – | – |
+| 🦃 **Thanksgiving** | – | 100 | – | – | – |
+| 🏈 **Super Bowl** | – | 100 | – | – | – |
 
 Spanish arrived in 1.3.0, reached every written theme in 1.9.0 and was completed in 1.10.0 — every row in the table above ships in all three languages, World Cup, Estimation, Picture Round and the two holiday packs included. The Estimation packs hold slider questions rather than multiple choice — see [How to Play](#the-experience); every themed pack now carries five slider questions of its own (#566) on top of its written ones.
 
 French has twenty-two packs so far. Geography (`geographie-fr`, 165 questions), History (`histoire-fr`, 165 questions), Animals & Nature (`animaux-nature-fr`, 165 questions), Technology (`technologie-fr`, 165 questions), Music (`musique-fr`, 165 questions), Food & Drink (`cuisine-fr`, 165 questions), Science (`sciences-fr`, 165 questions), Film & TV (`cinema-series-fr`, 160 questions), Kids & Family (`enfants-famille-fr`, 160 questions), Pop Culture (`culture-pop-fr`, 164 questions), Sport (`sport-fr`, 164 questions), Art & Literature (`arts-litterature-fr`, 160 questions), Mythology & Legends (`mythologie-legendes-fr`, 160 questions), Video Games (`jeux-video-fr`, 160 questions), Estimation (`estimation-fr`, 40 slider questions), Picture Round (`images-fr`, 40 picture questions that share the images of the other Picture Round packs), World Cup (`coupe-du-monde-fr`, 161 questions, with the same 1 June to 31 July season window as the other World Cup packs), Christmas (`noel-fr`, 160 questions, with the same 1 to 26 December season window as the other Christmas packs), New Year's Eve (`nouvel-an-fr`, 160 questions, with the same 27 December to 6 January window as the other New Year's Eve packs), Halloween (`halloween-fr`, 101 questions, with the same October window as the other Halloween packs), Valentine's Day (`saint-valentin-fr`, 160 questions, with the same 1 to 14 February window as the other Valentine's Day packs) and Carnaval (`carnaval-fr`, 160 questions, with the same 29 January to 10 March window as the other carnival packs) are written in French rather than translated, with Belgian, Swiss, Québécois and African angles next to French ones; the other themes follow, and the admin offers French as a game language as soon as a French pack is loaded.
+
+Dutch has six packs so far: Animals & Nature (`dieren-natuur-nl`, 160 questions), Science (`wetenschap-nl`, 159 questions), History (`geschiedenis-nl`, 160 questions), Food & Drink (`eten-drinken-nl`, 159 questions), Technology (`techniek-nl`, 160 questions) and Kids & Family (`kinderen-gezin-nl`, 160 questions). They follow the English packs question by question, with facts corrected where a check turned up something outdated or wrong.
 
 Some rows only show up when they are due. The **Halloween** packs carry a season window for all of October, the **Sankt Martin** pack (German only) one from 4 to 11 November, the English **Thanksgiving** pack one from 19 to 28 November, the English **Super Bowl** pack one from 8 to 14 February (Super Bowl week), the **Valentine's Day** packs one from 1 to 14 February, the **Karneval**, **Mardi Gras** and **Carnaval** packs one from 29 January to 10 March (Ash Wednesday moves between 4 February and 10 March, so the window covers Weiberfastnacht to Ash Wednesday in every year), the **Christmas** packs one from 1 to 26 December and the **New Year's Eve** packs one from 27 December to 6 January; inside its window a seasonal pack is pinned as the featured pack on the setup screen and its card in the picker gets a badge. Outside it, the pack is still selectable like any other — it simply stops asking for attention. The World Cup packs use the same mechanism for June and July.
 
@@ -592,7 +594,7 @@ Yes — see <a href="#custom-question-packs">Custom Question Packs</a>. Drop a J
 <details>
 <summary><strong>What languages are supported?</strong></summary>
 <br>
-German (🇩🇪), English (🇬🇧), Spanish (🇪🇸) and French (🇫🇷) for the UI; question packs come in German, English and Spanish, with twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all four languages.
+German (🇩🇪), English (🇬🇧), Spanish (🇪🇸), French (🇫🇷) and Dutch (🇳🇱) for the UI; question packs come in German, English and Spanish, with twenty-three French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval and K-Pop) and six Dutch packs (Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). The UI follows the game language: pick German and the entire admin + player + dashboard + analytics surface flips to German. v1.1.24 closed the last hardcoded-locale leaks; Spanish landed in v1.3.0 and reached 6 packs in v1.6.1. Spoken narration (v1.4.0) covers all four languages.
 </details>
 
 <details>

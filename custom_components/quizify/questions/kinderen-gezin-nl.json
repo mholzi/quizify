@@ -1,0 +1,3324 @@
+{
+  "name": "Kinderen en gezin",
+  "language": "nl",
+  "theme": "trivia",
+  "version": "1.0",
+  "questions": [
+    {
+      "id": "kids_nl_001",
+      "question": "In welk land staat de Eiffeltoren?",
+      "answers": [
+        {
+          "text": "Italië",
+          "correct": false
+        },
+        {
+          "text": "Frankrijk",
+          "correct": true
+        },
+        {
+          "text": "Spanje",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij staat in Parijs en werd gebouwd voor een grote wereldtentoonstelling in 1889.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_002",
+      "question": "Naar welke Amerikaanse president is de teddybeer vernoemd?",
+      "answers": [
+        {
+          "text": "Abraham Lincoln",
+          "correct": false
+        },
+        {
+          "text": "Theodore Roosevelt",
+          "correct": true
+        },
+        {
+          "text": "George Washington",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn bijnaam was Teddy. Een speelgoedwinkel maakte een beer naar een beroemd verhaal over hem.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_003",
+      "question": "In welke bergen woont Heidi?",
+      "answers": [
+        {
+          "text": "De Rocky Mountains",
+          "correct": false
+        },
+        {
+          "text": "De Andes",
+          "correct": false
+        },
+        {
+          "text": "De Alpen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Heidi woont met haar opa hoog op een berg in Zwitserland.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_004",
+      "question": "Hoe lang doet de aarde over één rondje om de zon?",
+      "answers": [
+        {
+          "text": "Eén maand",
+          "correct": false
+        },
+        {
+          "text": "Eén dag",
+          "correct": false
+        },
+        {
+          "text": "Eén jaar",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Juist daarom hebben we een jaar.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_005",
+      "question": "Wie heeft meer botten, een baby of een volwassene?",
+      "answers": [
+        {
+          "text": "Een baby",
+          "correct": true
+        },
+        {
+          "text": "Een volwassene",
+          "correct": false
+        },
+        {
+          "text": "Allebei evenveel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Baby's hebben ongeveer 300 botten. Veel groeien aan elkaar, dus volwassenen hebben er 206.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_006",
+      "question": "Wat zijn rozijnen?",
+      "answers": [
+        {
+          "text": "Gedroogde pruimen",
+          "correct": false
+        },
+        {
+          "text": "Gedroogde druiven",
+          "correct": true
+        },
+        {
+          "text": "Gedroogde vijgen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Haal het water uit een druif en je krijgt een rozijn.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_007",
+      "question": "Hoe vaak worden de Olympische Zomerspelen gehouden?",
+      "answers": [
+        {
+          "text": "Om de vier jaar",
+          "correct": true
+        },
+        {
+          "text": "Elk jaar",
+          "correct": false
+        },
+        {
+          "text": "Om de tien jaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Atleten trainen jarenlang om mee te doen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_008",
+      "question": "Welke kracht trekt dingen naar de grond?",
+      "answers": [
+        {
+          "text": "Zwaartekracht",
+          "correct": true
+        },
+        {
+          "text": "Magnetisme",
+          "correct": false
+        },
+        {
+          "text": "Wrijving",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zonder zwaartekracht zweef je van de vloer weg.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_009",
+      "question": "Hoe noem je een groep flamingo's in het Engels?",
+      "answers": [
+        {
+          "text": "Een parade",
+          "correct": false
+        },
+        {
+          "text": "Een troep",
+          "correct": false
+        },
+        {
+          "text": "Een flamboyance",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Passend voor roze vogels! Een groep flamingo's kan ook een 'stand' heten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_010",
+      "question": "Wat is de diepste plek in de oceaan?",
+      "answers": [
+        {
+          "text": "Het Great Barrier Reef",
+          "correct": false
+        },
+        {
+          "text": "De Bermudadriehoek",
+          "correct": false
+        },
+        {
+          "text": "De Marianentrog",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij is zo diep dat de Mount Everest er ruim in zou passen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_011",
+      "question": "Welke kleur is GEEN kleur van de regenboog?",
+      "answers": [
+        {
+          "text": "Oranje",
+          "correct": false
+        },
+        {
+          "text": "Bruin",
+          "correct": true
+        },
+        {
+          "text": "Violet",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een regenboog heeft rood, oranje, geel, groen, blauw, indigo en violet.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_012",
+      "question": "Hoeveel harten heeft een octopus?",
+      "type": "estimate",
+      "answer": 3,
+      "min": 0,
+      "max": 20,
+      "unit": "hartjes",
+      "difficulty": "easy",
+      "fun_fact": "Twee harten pompen bloed door de kieuwen en één pompt het door de rest van het lichaam. Het bloed van een octopus is blauw.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_013",
+      "question": "Hoeveel poten heeft een spin?",
+      "answers": [
+        {
+          "text": "Zes",
+          "correct": false
+        },
+        {
+          "text": "Acht",
+          "correct": true
+        },
+        {
+          "text": "Tien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Insecten hebben zes poten, dus spinnen zijn helemaal geen insecten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_014",
+      "question": "Wat meet een thermometer?",
+      "answers": [
+        {
+          "text": "Gewicht",
+          "correct": false
+        },
+        {
+          "text": "Temperatuur",
+          "correct": true
+        },
+        {
+          "text": "Snelheid",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij vertelt je hoe warm of koud iets is.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_015",
+      "question": "Welke vitamine kan je huid maken van zonlicht?",
+      "answers": [
+        {
+          "text": "Vitamine C",
+          "correct": false
+        },
+        {
+          "text": "Vitamine A",
+          "correct": false
+        },
+        {
+          "text": "Vitamine D",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vitamine D houdt je botten sterk.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_016",
+      "question": "In welk land staat de Taj Mahal?",
+      "answers": [
+        {
+          "text": "Turkije",
+          "correct": false
+        },
+        {
+          "text": "India",
+          "correct": true
+        },
+        {
+          "text": "Egypte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is een wit, paleisachtig graf waar zo'n 20 jaar aan werd gebouwd.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_017",
+      "question": "Hoe heet de gebruikelijke volgorde van letters op het toetsenbord?",
+      "answers": [
+        {
+          "text": "LMNOPQ",
+          "correct": false
+        },
+        {
+          "text": "QWERTY",
+          "correct": true
+        },
+        {
+          "text": "ABCDEF",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bovenste rij letters begint met Q, W, E, R, T, Y.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_018",
+      "question": "Welk voedsel kan duizenden jaren goed blijven?",
+      "answers": [
+        {
+          "text": "Honing",
+          "correct": true
+        },
+        {
+          "text": "Melk",
+          "correct": false
+        },
+        {
+          "text": "Brood",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Honing uit oude Egyptische graven was nog steeds veilig om te eten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_019",
+      "question": "Wat spint Repelsteeltje?",
+      "answers": [
+        {
+          "text": "Stro tot goud",
+          "correct": true
+        },
+        {
+          "text": "Zand tot glas",
+          "correct": false
+        },
+        {
+          "text": "Wol tot zijde",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij geeft pas op als iemand zijn naam raadt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_020",
+      "question": "Hoe heet de Japanse kunst van het papiervouwen?",
+      "answers": [
+        {
+          "text": "Bonsai",
+          "correct": false
+        },
+        {
+          "text": "Haiku",
+          "correct": false
+        },
+        {
+          "text": "Origami",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Van één vel papier kun je een kraanvogel of een kikker vouwen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_021",
+      "question": "Hoeveel planeten heeft ons zonnestelsel?",
+      "answers": [
+        {
+          "text": "Acht",
+          "correct": true
+        },
+        {
+          "text": "Negen",
+          "correct": false
+        },
+        {
+          "text": "Zeven",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pluto gold vroeger als de negende, maar heet nu een dwergplaneet.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_022",
+      "question": "Waar groeien aardappelen?",
+      "answers": [
+        {
+          "text": "Onder de grond",
+          "correct": true
+        },
+        {
+          "text": "Aan struiken",
+          "correct": false
+        },
+        {
+          "text": "Aan bomen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Aardappelen zijn knollen die onder de grond zwellen. Je graaft ze op.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_023",
+      "question": "Wat is de dichtstbijzijnde ster bij de aarde?",
+      "answers": [
+        {
+          "text": "Sirius",
+          "correct": false
+        },
+        {
+          "text": "De zon",
+          "correct": true
+        },
+        {
+          "text": "De Poolster",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De zon is een ster. De volgende is zo ver weg dat zijn licht meer dan vier jaar onderweg is.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_024",
+      "question": "Wat gebeurt er met je pupillen in het donker?",
+      "answers": [
+        {
+          "text": "Ze worden kleiner",
+          "correct": false
+        },
+        {
+          "text": "Ze worden groter",
+          "correct": true
+        },
+        {
+          "text": "Ze verdwijnen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Grotere pupillen laten meer licht binnen, dus je ziet in het donker een beetje beter.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_025",
+      "question": "Welk zeedier heeft geen hersenen?",
+      "answers": [
+        {
+          "text": "Octopus",
+          "correct": false
+        },
+        {
+          "text": "Kwal",
+          "correct": true
+        },
+        {
+          "text": "Dolfijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een kwal heeft een eenvoudig netwerk van zenuwen in plaats van hersenen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_026",
+      "question": "Wat verliest Assepoester op het bal?",
+      "answers": [
+        {
+          "text": "Een ketting",
+          "correct": false
+        },
+        {
+          "text": "Een glazen muiltje",
+          "correct": true
+        },
+        {
+          "text": "Een kroon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De prins zoekt het hele koninkrijk af naar de voet waar het muiltje bij past.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_027",
+      "question": "Welk blad staat op de vlag van Canada?",
+      "answers": [
+        {
+          "text": "Eik",
+          "correct": false
+        },
+        {
+          "text": "Esdoorn",
+          "correct": true
+        },
+        {
+          "text": "Palm",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook ahornsiroop komt uit Canada.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_028",
+      "question": "Hoe heet het rustige midden van een orkaan?",
+      "answers": [
+        {
+          "text": "Het hart",
+          "correct": false
+        },
+        {
+          "text": "De kern",
+          "correct": false
+        },
+        {
+          "text": "Het oog",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In het oog is het kalm, maar de stormmuur eromheen is heel sterk.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_029",
+      "question": "In welk ding gooi je de bal bij basketbal?",
+      "answers": [
+        {
+          "text": "Een gat",
+          "correct": false
+        },
+        {
+          "text": "Een doel",
+          "correct": false
+        },
+        {
+          "text": "Een basket",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De basket hangt 3,05 meter boven de vloer.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_030",
+      "question": "Wie is beroemd omdat hij de gloeilamp bruikbaar maakte?",
+      "answers": [
+        {
+          "text": "Isaac Newton",
+          "correct": false
+        },
+        {
+          "text": "Thomas Edison",
+          "correct": true
+        },
+        {
+          "text": "Albert Einstein",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij en zijn team probeerden duizenden materialen uit voor de gloeidraad.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_031",
+      "question": "Welke kleur heeft de 'zwarte doos' in een vliegtuig?",
+      "answers": [
+        {
+          "text": "Zwart",
+          "correct": false
+        },
+        {
+          "text": "Fel oranje",
+          "correct": true
+        },
+        {
+          "text": "Wit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De felle kleur maakt hem makkelijk te vinden. Hij legt gegevens over de vlucht vast.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_032",
+      "question": "Wat is de grootste maan in ons zonnestelsel?",
+      "answers": [
+        {
+          "text": "Ganymedes",
+          "correct": true
+        },
+        {
+          "text": "Onze Maan",
+          "correct": false
+        },
+        {
+          "text": "Titan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ganymedes draait om Jupiter en is zelfs groter dan de planeet Mercurius.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_033",
+      "question": "Hoe heet de feeënvriendin van Peter Pan?",
+      "answers": [
+        {
+          "text": "Duimelijntje",
+          "correct": false
+        },
+        {
+          "text": "Belle",
+          "correct": false
+        },
+        {
+          "text": "Tinkelbel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tinkelbel is piepklein en praat door te rinkelen als een belletje.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_034",
+      "question": "Wat maakt frisdrank bruisend?",
+      "answers": [
+        {
+          "text": "Zuurstof",
+          "correct": false
+        },
+        {
+          "text": "Helium",
+          "correct": false
+        },
+        {
+          "text": "Koolstofdioxidegas",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Koolstofdioxide wordt in het drankje geperst. Het borrelt eruit als je de fles opent.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_035",
+      "question": "Hoe zeg je 'tot ziens' in het Italiaans?",
+      "answers": [
+        {
+          "text": "Auf Wiedersehen",
+          "correct": false
+        },
+        {
+          "text": "Arrivederci",
+          "correct": true
+        },
+        {
+          "text": "Adiós",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Italianen zeggen ook 'ciao' voor zowel hallo als tot ziens.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_036",
+      "question": "Hoeveel ringen staan er op de Olympische vlag?",
+      "answers": [
+        {
+          "text": "Zeven",
+          "correct": false
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Vijf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De vijf ringen staan voor de vijf werelddelen die meedoen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_037",
+      "question": "Waar wordt papier van gemaakt?",
+      "answers": [
+        {
+          "text": "Steen",
+          "correct": false
+        },
+        {
+          "text": "Hout",
+          "correct": true
+        },
+        {
+          "text": "Plastic",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het meeste papier wordt van bomen gemaakt. Sommig is gemaakt van oud papier.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_038",
+      "question": "Welke kant wijst een kompasnaald op?",
+      "answers": [
+        {
+          "text": "Omhoog",
+          "correct": false
+        },
+        {
+          "text": "Oost",
+          "correct": false
+        },
+        {
+          "text": "Noord",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naald is een piepkleine magneet die het magnetische veld van de aarde volgt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_039",
+      "question": "Wat is het langste bot in je lichaam?",
+      "answers": [
+        {
+          "text": "Het opperarmbeen",
+          "correct": false
+        },
+        {
+          "text": "Het dijbeen",
+          "correct": true
+        },
+        {
+          "text": "Het scheenbeen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het dijbeen is ook een van de sterkste botten die je hebt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_040",
+      "question": "Welke plant klapt dicht om vliegen te vangen?",
+      "answers": [
+        {
+          "text": "Venusvliegenvanger",
+          "correct": true
+        },
+        {
+          "text": "Cactus",
+          "correct": false
+        },
+        {
+          "text": "Zonnebloem",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij klapt in een fractie van een seconde dicht als een insect zijn kleine haartjes aanraakt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_041",
+      "question": "Welk dier heeft de langste nek?",
+      "answers": [
+        {
+          "text": "Giraffe",
+          "correct": true
+        },
+        {
+          "text": "Paard",
+          "correct": false
+        },
+        {
+          "text": "Kameel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een giraf heeft evenveel nekwervels als jij: zeven. Ze zijn alleen veel langer.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_042",
+      "question": "Wat is het grootste continent?",
+      "answers": [
+        {
+          "text": "Afrika",
+          "correct": false
+        },
+        {
+          "text": "Azië",
+          "correct": true
+        },
+        {
+          "text": "Europa",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Meer dan de helft van alle mensen woont in Azië.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_043",
+      "question": "Hoeveel spelers van één voetbalteam staan er op het veld?",
+      "answers": [
+        {
+          "text": "11",
+          "correct": true
+        },
+        {
+          "text": "9",
+          "correct": false
+        },
+        {
+          "text": "13",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elk team heeft ook een keeper, die een van de elf is.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_044",
+      "question": "Hoeveel ogen heeft een honingbij?",
+      "type": "estimate",
+      "answer": 5,
+      "min": 0,
+      "max": 20,
+      "unit": "ogen",
+      "difficulty": "easy",
+      "fun_fact": "Een bij heeft twee grote ogen aan de zijkanten van haar kop en drie kleine bovenop.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_045",
+      "question": "Wat hebben planten nodig om hun voedsel te maken?",
+      "answers": [
+        {
+          "text": "Muziek",
+          "correct": false
+        },
+        {
+          "text": "Zonlicht",
+          "correct": true
+        },
+        {
+          "text": "Zand",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Planten gebruiken licht, water en lucht om suiker te maken. Dat heet fotosynthese.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_046",
+      "question": "Hoeveel dwergen wonen er bij Sneeuwwitje?",
+      "answers": [
+        {
+          "text": "Negen",
+          "correct": false
+        },
+        {
+          "text": "Zeven",
+          "correct": true
+        },
+        {
+          "text": "Vijf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In het verhaal van de gebroeders Grimm wonen ze in een huisje in het bos.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_047",
+      "question": "Hoe heet de voorkant van een schip?",
+      "answers": [
+        {
+          "text": "Het dek",
+          "correct": false
+        },
+        {
+          "text": "De boeg",
+          "correct": true
+        },
+        {
+          "text": "De achtersteven",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De achterkant van het schip heet de achtersteven.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_048",
+      "question": "Wat doet een vergrootglas?",
+      "answers": [
+        {
+          "text": "Dingen groter laten lijken",
+          "correct": true
+        },
+        {
+          "text": "Dingen heet maken",
+          "correct": false
+        },
+        {
+          "text": "Dingen laten verdwijnen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het gebogen glas buigt het licht, zodat kleine dingen groot lijken.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_049",
+      "question": "Welke van deze is een vrucht en geen groente?",
+      "answers": [
+        {
+          "text": "Aardappel",
+          "correct": false
+        },
+        {
+          "text": "Tomaat",
+          "correct": true
+        },
+        {
+          "text": "Wortel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een vrucht heeft zaadjes binnenin. Tomaten ook, dus wetenschappers noemen ze fruit.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_050",
+      "question": "Welke planeet draait op zijn zij?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Uranus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Uranus rolt bijna als een bal rond de zon.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_051",
+      "question": "Welke kleur heeft de huid van een ijsbeer onder zijn vacht?",
+      "answers": [
+        {
+          "text": "Wit",
+          "correct": false
+        },
+        {
+          "text": "Zwart",
+          "correct": true
+        },
+        {
+          "text": "Roze",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Onder de vacht is een ijsbeer zwart. Zijn haren zijn doorzichtig en hol; ze lijken alleen wit.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_052",
+      "question": "Hoeveel zintuigen tellen mensen gewoonlijk?",
+      "answers": [
+        {
+          "text": "Zeven",
+          "correct": false
+        },
+        {
+          "text": "Drie",
+          "correct": false
+        },
+        {
+          "text": "Vijf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zien, horen, ruiken, proeven en voelen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_053",
+      "question": "Welke van deze vruchten is voor wetenschappers een bes?",
+      "answers": [
+        {
+          "text": "Aardbei",
+          "correct": false
+        },
+        {
+          "text": "Framboos",
+          "correct": false
+        },
+        {
+          "text": "Banaan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Aardbeien en frambozen zijn geen echte bessen. Bananen wel.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_054",
+      "question": "Welk dier slaapt ondersteboven hangend?",
+      "answers": [
+        {
+          "text": "Vleermuis",
+          "correct": true
+        },
+        {
+          "text": "Koala",
+          "correct": false
+        },
+        {
+          "text": "Aap",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vleermuizen hangen aan hun voeten, dus ze hoeven alleen maar los te laten om weg te vliegen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_055",
+      "question": "Wat vervoert zuurstof door je bloed?",
+      "answers": [
+        {
+          "text": "Bloedplaatjes",
+          "correct": false
+        },
+        {
+          "text": "Witte bloedcellen",
+          "correct": false
+        },
+        {
+          "text": "Rode bloedcellen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Rode bloedcellen maken je bloed rood.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_056",
+      "question": "Wat doe je in deeg om brood te laten rijzen?",
+      "answers": [
+        {
+          "text": "Suiker",
+          "correct": false
+        },
+        {
+          "text": "Zout",
+          "correct": false
+        },
+        {
+          "text": "Gist",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Gist maakt kleine gasbelletjes die het deeg opblazen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_057",
+      "question": "Welk schrift gebruikt verhoogde stipjes die je met je vingers voelt?",
+      "answers": [
+        {
+          "text": "Morsecode",
+          "correct": false
+        },
+        {
+          "text": "Gebarentaal",
+          "correct": false
+        },
+        {
+          "text": "Braille",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Blinde mensen lezen door de stipjes aan te raken.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_058",
+      "question": "Hoe heet de linkerkant van een schip?",
+      "answers": [
+        {
+          "text": "Bakboord",
+          "correct": true
+        },
+        {
+          "text": "Achtersteven",
+          "correct": false
+        },
+        {
+          "text": "Stuurboord",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De rechterkant heet stuurboord.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_059",
+      "question": "Wie schreef Peter Pan?",
+      "answers": [
+        {
+          "text": "Lewis Carroll",
+          "correct": false
+        },
+        {
+          "text": "Rudyard Kipling",
+          "correct": false
+        },
+        {
+          "text": "J. M. Barrie",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hij schreef het voor de zoons van een vriend. De rechten op het verhaal schonk hij aan een kinderziekenhuis.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_060",
+      "question": "Hoe lang doet zonlicht erover om de aarde te bereiken?",
+      "answers": [
+        {
+          "text": "Ongeveer 8 uur",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 8 seconden",
+          "correct": false
+        },
+        {
+          "text": "Ongeveer 8 minuten",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zon die je aan de hemel ziet, is dus de zon van 8 minuten geleden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_061",
+      "question": "In welk bordspel klim je ladders op en glij je slangen af?",
+      "answers": [
+        {
+          "text": "Slangen en ladders",
+          "correct": true
+        },
+        {
+          "text": "Schaken",
+          "correct": false
+        },
+        {
+          "text": "Dammen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het spel komt uit India, waar het kinderen leerde over goede en slechte daden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_062",
+      "question": "Wat is de hoogste berg op aarde?",
+      "answers": [
+        {
+          "text": "Mount Everest",
+          "correct": true
+        },
+        {
+          "text": "Fuji",
+          "correct": false
+        },
+        {
+          "text": "Mont Blanc",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De top ligt bijna negen kilometer boven de zee.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_063",
+      "question": "Hoe zeg je 'dank je wel' in het Frans?",
+      "answers": [
+        {
+          "text": "Danke",
+          "correct": false
+        },
+        {
+          "text": "Gracias",
+          "correct": false
+        },
+        {
+          "text": "Merci",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Fransen zeggen 'merci beaucoup' voor 'heel erg bedankt'.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_064",
+      "question": "Waar wordt kaas van gemaakt?",
+      "answers": [
+        {
+          "text": "Meel",
+          "correct": false
+        },
+        {
+          "text": "Melk",
+          "correct": true
+        },
+        {
+          "text": "Eieren",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er is ongeveer tien liter melk nodig voor één kilo kaas.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_065",
+      "question": "In welke stad woont de Tovenaar van Oz?",
+      "answers": [
+        {
+          "text": "Smaragdstad",
+          "correct": true
+        },
+        {
+          "text": "Gouden Stad",
+          "correct": false
+        },
+        {
+          "text": "Kristalkasteel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De hele stad schittert groen en bezoekers dragen zelfs groene brillen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_066",
+      "question": "Vlinders kunnen proeven met hun...?",
+      "answers": [
+        {
+          "text": "Ogen",
+          "correct": false
+        },
+        {
+          "text": "Vleugels",
+          "correct": false
+        },
+        {
+          "text": "Voeten",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een vlinder landt op een blad en proeft het met zijn voeten om te kijken of het goed is voor zijn eitjes.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_067",
+      "question": "Wie was de eerste persoon die op de maan liep?",
+      "answers": [
+        {
+          "text": "Neil Armstrong",
+          "correct": true
+        },
+        {
+          "text": "Buzz Aldrin",
+          "correct": false
+        },
+        {
+          "text": "Joeri Gagarin",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij stapte in 1969 op de maan. Buzz Aldrin volgde ongeveer twintig minuten later.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_068",
+      "question": "In welke sport sla je een puck?",
+      "answers": [
+        {
+          "text": "Golf",
+          "correct": false
+        },
+        {
+          "text": "IJshockey",
+          "correct": true
+        },
+        {
+          "text": "Tennis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Spelers glijden op schaatsen over het ijs.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_069",
+      "question": "Waardoor zijn bladeren groen?",
+      "answers": [
+        {
+          "text": "Bladgroen",
+          "correct": true
+        },
+        {
+          "text": "Stuifmeel",
+          "correct": false
+        },
+        {
+          "text": "Sap",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In de herfst verdwijnt het groen en komen het geel en oranje tevoorschijn.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_070",
+      "question": "Van welke koude lekkernij wordt gezegd dat een 11-jarige haar uitvond?",
+      "answers": [
+        {
+          "text": "De ijslolly",
+          "correct": true
+        },
+        {
+          "text": "De ijshoorn",
+          "correct": false
+        },
+        {
+          "text": "Frozen yoghurt",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een jongen liet 's nachts een drankje met een roerstokje buiten staan in de vrieskou.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_071",
+      "question": "Wat laten schepen zakken om op één plek te blijven?",
+      "answers": [
+        {
+          "text": "Een zeil",
+          "correct": false
+        },
+        {
+          "text": "Een anker",
+          "correct": true
+        },
+        {
+          "text": "Een touw",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het zware anker graaft zich in de zeebodem.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_072",
+      "question": "Wat is het grootste orgaan van je lichaam?",
+      "answers": [
+        {
+          "text": "Hersenen",
+          "correct": false
+        },
+        {
+          "text": "Maag",
+          "correct": false
+        },
+        {
+          "text": "Huid",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je huid bedekt je hele lichaam en houdt kiemen buiten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_073",
+      "question": "Welke planeet is zo licht dat hij in een gigantisch bad zou drijven?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": false
+        },
+        {
+          "text": "Mercurius",
+          "correct": false
+        },
+        {
+          "text": "Saturnus",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Saturnus bestaat vooral uit gas. Gemiddeld is hij lichter dan water.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_074",
+      "question": "Wat vond Johannes Gutenberg in de 15e eeuw uit?",
+      "answers": [
+        {
+          "text": "De drukpers",
+          "correct": true
+        },
+        {
+          "text": "De klok",
+          "correct": false
+        },
+        {
+          "text": "De telescoop",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dankzij zijn pers werden boeken goedkoper en leerden meer mensen lezen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_075",
+      "question": "Wat is de grootste oceaan op aarde?",
+      "answers": [
+        {
+          "text": "Atlantische Oceaan",
+          "correct": false
+        },
+        {
+          "text": "Indische Oceaan",
+          "correct": false
+        },
+        {
+          "text": "Grote Oceaan",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Grote Oceaan is groter dan al het land op aarde bij elkaar.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_076",
+      "question": "Welk dier is het snelst op het land?",
+      "answers": [
+        {
+          "text": "Paard",
+          "correct": false
+        },
+        {
+          "text": "Jachtluipaard",
+          "correct": true
+        },
+        {
+          "text": "Leeuw",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een jachtluipaard haalt in een korte sprint ongeveer 100 km/u, maar raakt snel moe.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_077",
+      "question": "Hoeveel manen heeft Mars?",
+      "type": "estimate",
+      "answer": 2,
+      "min": 0,
+      "max": 20,
+      "unit": "manen",
+      "difficulty": "medium",
+      "fun_fact": "Ze heten Phobos en Deimos, en zijn klein en aardappelvormig.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_078",
+      "question": "Met welk orgaan denk je?",
+      "answers": [
+        {
+          "text": "Hersenen",
+          "correct": true
+        },
+        {
+          "text": "Lever",
+          "correct": false
+        },
+        {
+          "text": "Hart",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je hersenen gebruiken ongeveer een vijfde van alle energie die je lichaam maakt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_079",
+      "question": "Wat is de hoofdstad van Australië?",
+      "answers": [
+        {
+          "text": "Melbourne",
+          "correct": false
+        },
+        {
+          "text": "Canberra",
+          "correct": true
+        },
+        {
+          "text": "Sydney",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Veel mensen raden Sydney, maar Canberra werd speciaal gebouwd om hoofdstad te zijn.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_080",
+      "question": "Hoeveel spelers van één team staan er bij basketbal op het veld?",
+      "answers": [
+        {
+          "text": "Vijf",
+          "correct": true
+        },
+        {
+          "text": "Zeven",
+          "correct": false
+        },
+        {
+          "text": "Elf",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Teams hebben ook spelers die op de bank wachten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_081",
+      "question": "Waarop rollen de wielen van een trein?",
+      "answers": [
+        {
+          "text": "Rails",
+          "correct": true
+        },
+        {
+          "text": "Draden",
+          "correct": false
+        },
+        {
+          "text": "Kabels",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Twee stalen rails geleiden de trein, dus hij hoeft niet gestuurd te worden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_082",
+      "question": "Wat betekent de pastanaam 'vermicelli' in het Italiaans?",
+      "answers": [
+        {
+          "text": "Kleine stokjes",
+          "correct": false
+        },
+        {
+          "text": "Dun haar",
+          "correct": false
+        },
+        {
+          "text": "Kleine wormpjes",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De lange dunne slierten pasta deden mensen denken aan kleine wormpjes.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_083",
+      "question": "Wie blaast de huisjes omver in De Drie Biggetjes?",
+      "answers": [
+        {
+          "text": "De beer",
+          "correct": false
+        },
+        {
+          "text": "De vos",
+          "correct": false
+        },
+        {
+          "text": "De wolf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het derde biggetje bouwt een huis van stenen, en dat blijft staan.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_084",
+      "question": "Hoe heet een jonge kikker?",
+      "answers": [
+        {
+          "text": "Pup",
+          "correct": false
+        },
+        {
+          "text": "Kikkervisje",
+          "correct": true
+        },
+        {
+          "text": "Rups",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een kikkervisje ademt met kieuwen en heeft een staart. Later krijgt het poten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_085",
+      "question": "Hoeveel kamers heeft een menselijk hart?",
+      "answers": [
+        {
+          "text": "Drie",
+          "correct": false
+        },
+        {
+          "text": "Vier",
+          "correct": true
+        },
+        {
+          "text": "Twee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Twee kleine kamers boven en twee grote eronder.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_086",
+      "question": "Wie is de jongen die door wolven wordt opgevoed in Het Jungleboek?",
+      "answers": [
+        {
+          "text": "Tarzan",
+          "correct": false
+        },
+        {
+          "text": "Mowgli",
+          "correct": true
+        },
+        {
+          "text": "Peter",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zijn vrienden in de jungle zijn Baloe de beer en Bagheera de panter.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_087",
+      "question": "Welke twee broers bouwden het eerste succesvolle vliegtuig?",
+      "answers": [
+        {
+          "text": "De gebroeders Grimm",
+          "correct": false
+        },
+        {
+          "text": "De gebroeders Wright",
+          "correct": true
+        },
+        {
+          "text": "De gebroeders Marx",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hun eerste vlucht in 1903 duurde maar twaalf seconden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_088",
+      "question": "Hoeveel continenten zijn er?",
+      "answers": [
+        {
+          "text": "Vijf",
+          "correct": false
+        },
+        {
+          "text": "Zeven",
+          "correct": true
+        },
+        {
+          "text": "Negen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dat zijn Afrika, Antarctica, Azië, Australië, Europa, Noord-Amerika en Zuid-Amerika.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_089",
+      "question": "Welke groente kan je laten huilen als je hem snijdt?",
+      "answers": [
+        {
+          "text": "Aardappel",
+          "correct": false
+        },
+        {
+          "text": "Wortel",
+          "correct": false
+        },
+        {
+          "text": "Ui",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Uien geven een gas af dat in je ogen prikt. Een koude ui prikt minder.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_090",
+      "question": "Hoeveel zijden heeft een dobbelsteen?",
+      "answers": [
+        {
+          "text": "Acht",
+          "correct": false
+        },
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Zes",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dobbelstenen met een ander aantal zijden worden in sommige bordspellen gebruikt.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_091",
+      "question": "Welke vogel legt het grootste ei?",
+      "answers": [
+        {
+          "text": "Zwaan",
+          "correct": false
+        },
+        {
+          "text": "Adelaar",
+          "correct": false
+        },
+        {
+          "text": "Struisvogel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eén struisvogelei weegt evenveel als ongeveer 20 kippeneieren.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_092",
+      "question": "In welk land werd papier uitgevonden?",
+      "answers": [
+        {
+          "text": "China",
+          "correct": true
+        },
+        {
+          "text": "Egypte",
+          "correct": false
+        },
+        {
+          "text": "Griekenland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mensen in China maakten ongeveer 2000 jaar geleden papier.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_093",
+      "question": "Welke planeet heeft een dag die langer is dan zijn jaar?",
+      "answers": [
+        {
+          "text": "Neptunus",
+          "correct": false
+        },
+        {
+          "text": "Venus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Venus draait zo langzaam dat één draai langer duurt dan één rondje om de zon.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_094",
+      "question": "Welke taal spreken mensen in Brazilië?",
+      "answers": [
+        {
+          "text": "Spaans",
+          "correct": false
+        },
+        {
+          "text": "Engels",
+          "correct": false
+        },
+        {
+          "text": "Portugees",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Brazilië is het grootste land van Zuid-Amerika.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_095",
+      "question": "Welke vogel kan niet vliegen maar is een geweldige zwemmer?",
+      "answers": [
+        {
+          "text": "Papegaai",
+          "correct": false
+        },
+        {
+          "text": "Roodborstje",
+          "correct": false
+        },
+        {
+          "text": "Pinguïn",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pinguïns gebruiken hun vleugels als vinnen om door het water te flitsen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_096",
+      "question": "Wat is de hoogste boomsoort ter wereld?",
+      "answers": [
+        {
+          "text": "Palm",
+          "correct": false
+        },
+        {
+          "text": "Sequoia",
+          "correct": true
+        },
+        {
+          "text": "Eik",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sommige sequoia's worden hoger dan 100 meter.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_097",
+      "question": "Hoe ver is een marathon, ongeveer?",
+      "answers": [
+        {
+          "text": "26 kilometer",
+          "correct": false
+        },
+        {
+          "text": "100 kilometer",
+          "correct": false
+        },
+        {
+          "text": "42 kilometer",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De afstand is precies 42,195 km. In mijlen is het ongeveer 26.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_098",
+      "question": "Waar wordt chocolade van gemaakt?",
+      "answers": [
+        {
+          "text": "Cacaobonen",
+          "correct": true
+        },
+        {
+          "text": "Pinda's",
+          "correct": false
+        },
+        {
+          "text": "Koffiebonen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Cacaobonen groeien in grote vruchten aan cacaobomen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_099",
+      "question": "Waar zit het kleinste bot van je lichaam?",
+      "answers": [
+        {
+          "text": "In je vinger",
+          "correct": false
+        },
+        {
+          "text": "In je oor",
+          "correct": true
+        },
+        {
+          "text": "In je neus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het stijgbeugeltje is ongeveer zo groot als een rijstkorrel.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_100",
+      "question": "Welk luchtvaartuig heeft bovenop bladen die ronddraaien?",
+      "answers": [
+        {
+          "text": "Helikopter",
+          "correct": true
+        },
+        {
+          "text": "Ballon",
+          "correct": false
+        },
+        {
+          "text": "Straaljager",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De draaiende bladen tillen hem recht omhoog. Hij kan op één plek blijven hangen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_101",
+      "question": "Wat veroorzaakt eb en vloed in de oceanen?",
+      "answers": [
+        {
+          "text": "Sterke wind",
+          "correct": false
+        },
+        {
+          "text": "De aantrekkingskracht van de maan",
+          "correct": true
+        },
+        {
+          "text": "Zwemmende walvissen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De maan trekt aan het water, dus de zee stijgt en daalt twee keer per dag.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_102",
+      "question": "Welk dier wint de wedstrijd van de haas?",
+      "answers": [
+        {
+          "text": "De schildpad",
+          "correct": true
+        },
+        {
+          "text": "De kikker",
+          "correct": false
+        },
+        {
+          "text": "De slak",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De haas doet een dutje midden in de race. Langzaam maar zeker wint.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_103",
+      "question": "Welk gereedschap gebruik je om verre sterren beter te zien?",
+      "answers": [
+        {
+          "text": "Een periscoop",
+          "correct": false
+        },
+        {
+          "text": "Een microscoop",
+          "correct": false
+        },
+        {
+          "text": "Een telescoop",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Galileo gebruikte er een om manen rond Jupiter te ontdekken.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_104",
+      "question": "Welk van deze dieren heeft rechthoekige pupillen?",
+      "answers": [
+        {
+          "text": "Kat",
+          "correct": false
+        },
+        {
+          "text": "Uil",
+          "correct": false
+        },
+        {
+          "text": "Geit",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Liggende pupillen geven geiten een breed zicht, zodat ze gevaar van ver kunnen zien.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_105",
+      "question": "Wie schreef De kleine zeemeermin en Het lelijke eendje?",
+      "answers": [
+        {
+          "text": "De gebroeders Grimm",
+          "correct": false
+        },
+        {
+          "text": "Roald Dahl",
+          "correct": false
+        },
+        {
+          "text": "Hans Christian Andersen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij werd geboren in Denemarken en schreef meer dan 150 sprookjes.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_106",
+      "question": "Welke planeet is de grootste?",
+      "answers": [
+        {
+          "text": "Jupiter",
+          "correct": true
+        },
+        {
+          "text": "Saturnus",
+          "correct": false
+        },
+        {
+          "text": "Aarde",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Er passen meer dan 1000 aardes in Jupiter.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_107",
+      "question": "Hoe noem je iemand die geen vlees eet?",
+      "answers": [
+        {
+          "text": "Kok",
+          "correct": false
+        },
+        {
+          "text": "Carnivoor",
+          "correct": false
+        },
+        {
+          "text": "Vegetariër",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vegetariërs eten nog wel dingen als groente, fruit en kaas.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_108",
+      "question": "Welk orgaan pompt bloed door je lichaam?",
+      "answers": [
+        {
+          "text": "Maag",
+          "correct": false
+        },
+        {
+          "text": "Longen",
+          "correct": false
+        },
+        {
+          "text": "Hart",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je hart is ongeveer zo groot als je vuist en klopt dag en nacht.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_109",
+      "question": "Wie bestuurt een vliegtuig?",
+      "answers": [
+        {
+          "text": "Een piloot",
+          "correct": true
+        },
+        {
+          "text": "Een conducteur",
+          "correct": false
+        },
+        {
+          "text": "Een chauffeur",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Grote vliegtuigen hebben meestal twee piloten in de cockpit.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_110",
+      "question": "Hoeveel toetsen heeft een standaardpiano?",
+      "type": "estimate",
+      "answer": 88,
+      "min": 20,
+      "max": 150,
+      "unit": "toetsen",
+      "difficulty": "medium",
+      "fun_fact": "52 van de toetsen zijn wit en 36 zijn zwart.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_111",
+      "question": "Hoeveel zijn de getallen op tegenoverliggende zijden van een dobbelsteen bij elkaar opgeteld?",
+      "answers": [
+        {
+          "text": "Zeven",
+          "correct": true
+        },
+        {
+          "text": "Zes",
+          "correct": false
+        },
+        {
+          "text": "Tien",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Eén ligt tegenover zes, twee tegenover vijf en drie tegenover vier.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_112",
+      "question": "Wat geeft de kleine wijzer van een klok aan?",
+      "answers": [
+        {
+          "text": "Het uur",
+          "correct": true
+        },
+        {
+          "text": "De minuut",
+          "correct": false
+        },
+        {
+          "text": "De seconde",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De grote wijzer geeft de minuten aan.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_113",
+      "question": "Wat is de grootste woestijn ter wereld?",
+      "answers": [
+        {
+          "text": "Sahara",
+          "correct": false
+        },
+        {
+          "text": "Antarctica",
+          "correct": true
+        },
+        {
+          "text": "Gobi",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een woestijn is een plek met heel weinig regen. Antarctica is een koude woestijn.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_114",
+      "question": "Welk land lijkt op de kaart op een laars?",
+      "answers": [
+        {
+          "text": "Spanje",
+          "correct": false
+        },
+        {
+          "text": "Griekenland",
+          "correct": false
+        },
+        {
+          "text": "Italië",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lijkt zelfs tegen het eiland Sicilië aan te schoppen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_115",
+      "question": "Uit welk land komt pizza?",
+      "answers": [
+        {
+          "text": "Frankrijk",
+          "correct": false
+        },
+        {
+          "text": "Spanje",
+          "correct": false
+        },
+        {
+          "text": "Italië",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste pizza's werden gebakken in de Italiaanse stad Napels.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_116",
+      "question": "Hoeveel melktanden hebben kinderen meestal?",
+      "answers": [
+        {
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "10",
+          "correct": false
+        },
+        {
+          "text": "32",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Volwassenen hebben 32 tanden. Melktanden vallen uit om plaats te maken voor de grotere.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_117",
+      "question": "Waarom stijgt een luchtballon?",
+      "answers": [
+        {
+          "text": "Hij heeft een motor",
+          "correct": false
+        },
+        {
+          "text": "Hij heeft vleugels",
+          "correct": false
+        },
+        {
+          "text": "Hete lucht is lichter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De lucht binnenin wordt verwarmd door een brander en is daardoor lichter dan de koele lucht buiten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_118",
+      "question": "Welk land heeft een vlag die geen rechthoek is?",
+      "answers": [
+        {
+          "text": "Peru",
+          "correct": false
+        },
+        {
+          "text": "Chili",
+          "correct": false
+        },
+        {
+          "text": "Nepal",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De vlag bestaat uit twee op elkaar gestapelde driehoeken.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_119",
+      "question": "Welke plant kan bijna een meter per dag groeien?",
+      "answers": [
+        {
+          "text": "Bamboe",
+          "correct": true
+        },
+        {
+          "text": "Roos",
+          "correct": false
+        },
+        {
+          "text": "Cactus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sommige bamboe groeit zo snel dat je het bijna kunt zien groeien.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_120",
+      "question": "Hoe heet ons sterrenstelsel?",
+      "answers": [
+        {
+          "text": "Orion",
+          "correct": false
+        },
+        {
+          "text": "Melkweg",
+          "correct": true
+        },
+        {
+          "text": "Andromeda",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het bevat honderden miljarden sterren, en onze zon is er maar één van.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_121",
+      "question": "Welk schaakstuk beweegt in een L-vorm?",
+      "answers": [
+        {
+          "text": "De loper",
+          "correct": false
+        },
+        {
+          "text": "De toren",
+          "correct": false
+        },
+        {
+          "text": "Het paard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is het enige stuk dat over andere heen kan springen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_122",
+      "question": "Welke uitvinding laat je praten met een vriend ver weg?",
+      "answers": [
+        {
+          "text": "De telefoon",
+          "correct": true
+        },
+        {
+          "text": "De typemachine",
+          "correct": false
+        },
+        {
+          "text": "De radio",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alexander Graham Bell maakte in 1876 de eerste werkende.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_123",
+      "question": "Welk dier slaapt tot 20 uur per dag?",
+      "answers": [
+        {
+          "text": "Koala",
+          "correct": true
+        },
+        {
+          "text": "Giraffe",
+          "correct": false
+        },
+        {
+          "text": "Paard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eucalyptusbladeren geven weinig energie, dus koala's rusten veel. Giraffen slapen maar een paar uur.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_124",
+      "question": "Wat kreeg Jack voor zijn koe?",
+      "answers": [
+        {
+          "text": "Gouden munten",
+          "correct": false
+        },
+        {
+          "text": "Magische bonen",
+          "correct": true
+        },
+        {
+          "text": "Een paard",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De bonen groeiden 's nachts uit tot een gigantische bonenstaak.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_125",
+      "question": "Welke planeet heet de Rode Planeet?",
+      "answers": [
+        {
+          "text": "Mars",
+          "correct": true
+        },
+        {
+          "text": "Venus",
+          "correct": false
+        },
+        {
+          "text": "Mercurius",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Mars is bedekt met stof dat roestig ijzer bevat.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_126",
+      "question": "Waar wordt guacamole vooral van gemaakt?",
+      "answers": [
+        {
+          "text": "Limoen",
+          "correct": false
+        },
+        {
+          "text": "Komkommer",
+          "correct": false
+        },
+        {
+          "text": "Avocado",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Guacamole komt uit Mexico. Het is heerlijk met tortillachips.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_127",
+      "question": "Hoeveel armen heeft een gewone sneeuwvlok?",
+      "answers": [
+        {
+          "text": "Vier",
+          "correct": false
+        },
+        {
+          "text": "Acht",
+          "correct": false
+        },
+        {
+          "text": "Zes",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Sneeuwvlokken hebben allemaal zes zijden, maar geen twee zien er precies hetzelfde uit.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_128",
+      "question": "Welk land heeft de piramides van Gizeh?",
+      "answers": [
+        {
+          "text": "Egypte",
+          "correct": true
+        },
+        {
+          "text": "Griekenland",
+          "correct": false
+        },
+        {
+          "text": "Mexico",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De grootste is meer dan 4500 jaar oud.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_129",
+      "question": "In welk land werden de eerste Olympische Spelen gehouden?",
+      "answers": [
+        {
+          "text": "Egypte",
+          "correct": false
+        },
+        {
+          "text": "Italië",
+          "correct": false
+        },
+        {
+          "text": "Griekenland",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze begonnen meer dan 2700 jaar geleden op een plek genaamd Olympia.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_130",
+      "question": "Wat is het hardste deel van je lichaam?",
+      "answers": [
+        {
+          "text": "Tandglazuur",
+          "correct": true
+        },
+        {
+          "text": "Schedel",
+          "correct": false
+        },
+        {
+          "text": "Vingernagel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Glazuur is zelfs harder dan bot. Daarom moet je je tanden poetsen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_131",
+      "question": "Waar groeit een jonge kangoeroe de eerste maanden op?",
+      "answers": [
+        {
+          "text": "In de buidel van zijn moeder",
+          "correct": true
+        },
+        {
+          "text": "In een nest",
+          "correct": false
+        },
+        {
+          "text": "In een hol",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een pasgeboren jong is piepklein, ongeveer zo groot als een jelly bean. Het kruipt zelf in de buidel.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_132",
+      "question": "Waar was de allereerste computermuis van gemaakt?",
+      "answers": [
+        {
+          "text": "Metaal",
+          "correct": false
+        },
+        {
+          "text": "Rubber",
+          "correct": false
+        },
+        {
+          "text": "Hout",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Douglas Engelbart bouwde hem in de jaren zestig. Hij had twee wieltjes en een houten behuizing.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_133",
+      "question": "Wie schreef Pippi Langkous?",
+      "answers": [
+        {
+          "text": "Enid Blyton",
+          "correct": false
+        },
+        {
+          "text": "Astrid Lindgren",
+          "correct": true
+        },
+        {
+          "text": "Roald Dahl",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pippi is het sterkste meisje ter wereld en woont met een paard en een aapje.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_134",
+      "question": "Wat toont een snelheidsmeter?",
+      "answers": [
+        {
+          "text": "Hoe laat het is",
+          "correct": false
+        },
+        {
+          "text": "Hoe snel je gaat",
+          "correct": true
+        },
+        {
+          "text": "Hoe vol de tank is",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De meeste auto's tonen het met een naald of een getal.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_135",
+      "question": "Hoe zeg je 'hallo' in het Spaans?",
+      "answers": [
+        {
+          "text": "Bonjour",
+          "correct": false
+        },
+        {
+          "text": "Ciao",
+          "correct": false
+        },
+        {
+          "text": "Hola",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Spaans wordt gesproken in Spanje en in het grootste deel van Latijns-Amerika.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_136",
+      "question": "Waarom kun je in de ruimte geen geluid horen?",
+      "answers": [
+        {
+          "text": "De sterren zijn te ver weg",
+          "correct": false
+        },
+        {
+          "text": "Er is geen lucht",
+          "correct": true
+        },
+        {
+          "text": "Het is te heet",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Geluid heeft lucht nodig om zich te verplaatsen, en de ruimte is bijna leeg.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_137",
+      "question": "Waarmee helpt een periscoop je?",
+      "answers": [
+        {
+          "text": "Boven water kijken",
+          "correct": true
+        },
+        {
+          "text": "Ver weg horen",
+          "correct": false
+        },
+        {
+          "text": "Dieper duiken",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Duikboten gebruiken hem om rond te kijken terwijl ze onder water blijven.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_138",
+      "question": "Welk van deze dieren kan staand slapen?",
+      "answers": [
+        {
+          "text": "Krokodil",
+          "correct": false
+        },
+        {
+          "text": "Paard",
+          "correct": true
+        },
+        {
+          "text": "Kikker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Paarden kunnen hun pootgewrichten vergrendelen, zodat ze kunnen doezelen zonder om te vallen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_139",
+      "question": "Wat laat popcorn knallen?",
+      "answers": [
+        {
+          "text": "Koude lucht",
+          "correct": false
+        },
+        {
+          "text": "Boter",
+          "correct": false
+        },
+        {
+          "text": "Stoom in de korrel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het kleine druppeltje water in de korrel verandert in stoom tot de korrel openbarst.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_140",
+      "question": "Aan welke boom groeien eikels?",
+      "answers": [
+        {
+          "text": "Berk",
+          "correct": false
+        },
+        {
+          "text": "Den",
+          "correct": false
+        },
+        {
+          "text": "Eik",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Eekhoorns begraven eikels en vergeten er sommige, waardoor nieuwe eiken ontkiemen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_141",
+      "question": "Welke kleur heeft je bloed in je aderen?",
+      "answers": [
+        {
+          "text": "Blauw",
+          "correct": false
+        },
+        {
+          "text": "Paars",
+          "correct": false
+        },
+        {
+          "text": "Rood",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Aderen zien er alleen blauw uit door je huid. Het bloed erin is donkerrood.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_142",
+      "question": "Welke jongen kan vliegen en wordt nooit groot?",
+      "answers": [
+        {
+          "text": "Pinokkio",
+          "correct": false
+        },
+        {
+          "text": "Peter Pan",
+          "correct": true
+        },
+        {
+          "text": "Tom Sawyer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij woont in Nooitgedachtland bij de Verloren Jongens.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_143",
+      "question": "Hoeveel velden heeft een schaakbord?",
+      "type": "estimate",
+      "answer": 64,
+      "min": 10,
+      "max": 120,
+      "unit": "velden",
+      "difficulty": "hard",
+      "fun_fact": "Het bord heeft acht rijen van acht velden. Elke speler begint met 16 stukken erop.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_144",
+      "question": "Hoe noemen we dieren die alleen planten eten?",
+      "answers": [
+        {
+          "text": "Roofdieren",
+          "correct": false
+        },
+        {
+          "text": "Planteneters",
+          "correct": true
+        },
+        {
+          "text": "Vleeseters",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Koeien, konijnen en olifanten zijn allemaal planteneters.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_145",
+      "question": "Waar is het huis van de heks in Hans en Grietje van gemaakt?",
+      "answers": [
+        {
+          "text": "Snoep en peperkoek",
+          "correct": true
+        },
+        {
+          "text": "IJs",
+          "correct": false
+        },
+        {
+          "text": "Stro",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De kinderen knabbelen aan de muren zonder het te vragen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_146",
+      "question": "Welke planeet is het heetst?",
+      "answers": [
+        {
+          "text": "Mercurius",
+          "correct": false
+        },
+        {
+          "text": "Venus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Venus is gehuld in dikke lucht die warmte vasthoudt, dus hij is heter dan Mercurius.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_147",
+      "question": "Waaraan blijft een magneet plakken?",
+      "answers": [
+        {
+          "text": "Hout",
+          "correct": false
+        },
+        {
+          "text": "Plastic",
+          "correct": false
+        },
+        {
+          "text": "IJzer",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Staal is gemaakt van ijzer, dus magneten blijven eraan plakken.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_148",
+      "question": "Hoe heet een jonge hond?",
+      "answers": [
+        {
+          "text": "Een puppy",
+          "correct": true
+        },
+        {
+          "text": "Een kitten",
+          "correct": false
+        },
+        {
+          "text": "Een welp",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Puppy's worden geboren met gesloten ogen en doen ze na ongeveer twee weken open.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_149",
+      "question": "Welke woestijn is de grootste hete woestijn?",
+      "answers": [
+        {
+          "text": "Sahara",
+          "correct": true
+        },
+        {
+          "text": "Kalahari",
+          "correct": false
+        },
+        {
+          "text": "Gobi",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Sahara is ongeveer zo groot als de hele Verenigde Staten.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_150",
+      "question": "Welk is het enige zoogdier dat echt kan vliegen?",
+      "answers": [
+        {
+          "text": "Suikereekhoorn",
+          "correct": false
+        },
+        {
+          "text": "Vliegende eekhoorn",
+          "correct": false
+        },
+        {
+          "text": "Vleermuis",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vliegende eekhoorns en zweefdieren glijden alleen. Vleermuizen slaan met hun vleugels zoals vogels.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_151",
+      "question": "Wat doet Pinokkio's neus als hij liegt?",
+      "answers": [
+        {
+          "text": "Hij wordt rood",
+          "correct": false
+        },
+        {
+          "text": "Hij wordt langer",
+          "correct": true
+        },
+        {
+          "text": "Hij wordt kleiner",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Pinokkio is een houten pop die een echte jongen wil worden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_152",
+      "question": "Wat is het kleinste land ter wereld?",
+      "answers": [
+        {
+          "text": "Malta",
+          "correct": false
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Vaticaanstad",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je zou er in minder dan een half uur overheen kunnen lopen.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_153",
+      "question": "Waar draait de maan omheen?",
+      "answers": [
+        {
+          "text": "De zon",
+          "correct": false
+        },
+        {
+          "text": "De aarde",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De maan doet ongeveer een maand over één rondje om de aarde.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_154",
+      "question": "In welke eenheid meten schepen hun snelheid?",
+      "answers": [
+        {
+          "text": "Mijlen",
+          "correct": false
+        },
+        {
+          "text": "Knopen",
+          "correct": true
+        },
+        {
+          "text": "Knooppunten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Eén knoop is ongeveer 1,85 kilometer per uur.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_155",
+      "question": "Achter wie gaat Alice aan, het konijnenhol in?",
+      "answers": [
+        {
+          "text": "De Cheshire Kat",
+          "correct": false
+        },
+        {
+          "text": "Het Witte Konijn",
+          "correct": true
+        },
+        {
+          "text": "De Gekke Hoedenmaker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het konijn is altijd bang dat hij te laat is.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_156",
+      "question": "Wat is een vallende ster eigenlijk?",
+      "answers": [
+        {
+          "text": "Een piepkleine ster",
+          "correct": false
+        },
+        {
+          "text": "Een verre planeet",
+          "correct": false
+        },
+        {
+          "text": "Een stukje ruimtesteen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het verbrandt als het onze lucht in raast. De meeste zijn niet groter dan een kiezelsteentje.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_157",
+      "question": "Hoe heet een jonge koe?",
+      "answers": [
+        {
+          "text": "Veulen",
+          "correct": false
+        },
+        {
+          "text": "Lam",
+          "correct": false
+        },
+        {
+          "text": "Kalf",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een jong paard is een veulen en een jong schaap is een lam.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_158",
+      "question": "Welk dier heeft vingerafdrukken die bijna op de onze lijken?",
+      "answers": [
+        {
+          "text": "Koala",
+          "correct": true
+        },
+        {
+          "text": "Panda",
+          "correct": false
+        },
+        {
+          "text": "Luiaard",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vingerafdrukken van koala's lijken zo veel op die van mensen dat ze moeilijk te onderscheiden zijn.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_159",
+      "question": "Wat wordt het Lelijke Eendje als hij groot is?",
+      "answers": [
+        {
+          "text": "Een reiger",
+          "correct": false
+        },
+        {
+          "text": "Een gans",
+          "correct": false
+        },
+        {
+          "text": "Een zwaan",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij was nooit lelijk. Hij was gewoon een zwaan tussen de eenden.",
+      "category": "Kinderen en gezin"
+    },
+    {
+      "id": "kids_nl_160",
+      "question": "Welke planeet staat bekend om zijn grote ringen?",
+      "answers": [
+        {
+          "text": "Aarde",
+          "correct": false
+        },
+        {
+          "text": "Saturnus",
+          "correct": true
+        },
+        {
+          "text": "Mars",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ringen bestaan uit talloze brokken ijs en steen.",
+      "category": "Kinderen en gezin"
+    }
+  ],
+  "icon": "kid"
+}

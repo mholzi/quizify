@@ -63,19 +63,19 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     ),
     EstimateSet(
         theme="history",
-        packs=("geschichte-de", "history-en", "historia-es", "histoire-fr"),
+        packs=("geschichte-de", "history-en", "historia-es", "histoire-fr", "geschiedenis-nl"),
     ),
     EstimateSet(
         theme="science",
-        packs=("wissenschaft-de", "science-en", "ciencia-es", "sciences-fr"),
+        packs=("wissenschaft-de", "science-en", "ciencia-es", "sciences-fr", "wetenschap-nl"),
     ),
     EstimateSet(
         theme="technology",
-        packs=("technik-de", "tech-en", "tecnologia-es", "technologie-fr"),
+        packs=("technik-de", "tech-en", "tecnologia-es", "technologie-fr", "techniek-nl"),
     ),
     EstimateSet(
         theme="food",
-        packs=("essen-de", "food-en", "comida-es", "cuisine-fr"),
+        packs=("essen-de", "food-en", "comida-es", "cuisine-fr", "eten-drinken-nl"),
     ),
     EstimateSet(
         theme="sport",
@@ -131,6 +131,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
             "kids-family-en",
             "ninos-familia-es",
             "enfants-famille-fr",
+            "kinderen-gezin-nl",
         ),
     ),
     # The holiday packs of #663. They carry no pictures, so they appear here
@@ -177,6 +178,10 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="k-pop-en", packs=("k-pop-en",)),
     EstimateSet(theme="k-pop-es", packs=("k-pop-es",)),
     EstimateSet(theme="k-pop-fr", packs=("k-pop-fr",)),
+    # Dutch nature pack: a set of its own because one estimate differs on purpose.
+    # nat_nl_164 (longest reliably measured blue whale) answers 30 m, the other
+    # languages 33 m. The four remaining estimates match the English pack.
+    EstimateSet(theme="nature-nl", packs=("dieren-natuur-nl",)),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
