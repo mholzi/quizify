@@ -29,6 +29,12 @@
     <header class="admin-header">
         <h1 class="wordmark"><span class="wordmark-quiz">Quiz</span><span class="wordmark-ify">ify</span></h1>
         <div class="admin-header-actions">
+            <button type="button" id="admin-tv-btn" class="admin-header-btn btn-ghost"
+                    aria-haspopup="dialog" aria-controls="cast-tv-modal"
+                    data-i18n-aria-label="dashboard.castToTv" data-i18n-title="dashboard.castToTv"
+                    aria-label="Open on the TV" title="Open on the TV">
+                <span class="qz-icon" data-ui-icon="tv" aria-hidden="true">📺</span>
+            </button>
             <!-- PWA Install Button — hidden by default, shown via JS when
                  beforeinstallprompt fires (Android Chrome/Edge) or when
                  iOS Safari is detected (where the prompt API doesn't
@@ -1257,15 +1263,29 @@
         </div>
     </div>
 
-    <!-- #622: "Cast to TV" never cast anything — it opened /quizify/dashboard
-         in a tab on the host's own phone. Renaming the button stops the false
-         promise; this sheet answers the question the button raises, namely how
-         the address is supposed to reach the television. The direct open stays
-         for a host who IS on the TV device. -->
+    <!-- Native Cast for signed-in administrators, browser fallback for everyone. -->
     <div id="cast-tv-modal" class="modal qz-modal hidden" role="dialog" aria-modal="true" aria-labelledby="cast-tv-modal-title">
         <div class="modal-backdrop qz-modal-backdrop"></div>
         <div class="modal-content qz-modal-card">
             <h2 id="cast-tv-modal-title" data-i18n="dashboard.castModalTitle">Get Quizify onto the TV</h2>
+            <div id="native-cast" hidden>
+                <select id="cast-display" aria-label="TV or display" data-i18n-aria-label="dashboard.castDisplay"></select>
+                <div id="cast-zoom" hidden>
+                    <label for="cast-zoom-range" data-i18n="dashboard.zoom">Zoom</label>
+                    <output for="cast-zoom-range" id="cast-zoom-value">100%</output>
+                    <button type="button" class="btn btn-secondary" id="cast-zoom-reset" data-i18n="dashboard.zoomReset">Reset</button>
+                    <input type="range" min="70" max="120" step="1" value="100" id="cast-zoom-range" aria-describedby="cast-zoom-hint">
+                    <small id="cast-zoom-hint" hidden data-i18n="dashboard.zoomHint">Above 100%, the edges may be cropped.</small>
+                    <small id="cast-zoom-error" role="alert" hidden data-i18n="dashboard.zoomError">Could not save TV zoom.</small>
+                </div>
+                <div id="cast-controls" hidden>
+                    <button type="button" class="btn btn-primary" id="cast-start" data-cast="start" data-i18n="dashboard.cast_start">Start</button>
+                    <button type="button" class="btn btn-secondary" data-cast="stop" data-i18n="dashboard.cast_stop">Stop</button>
+                    <button type="button" class="btn btn-secondary" data-cast="on" data-i18n="dashboard.cast_on">On</button>
+                    <button type="button" class="btn btn-secondary" data-cast="off" data-i18n="dashboard.cast_off">Off</button>
+                </div>
+                <p id="cast-status" role="status"></p>
+            </div>
             <p data-i18n="dashboard.castModalBody">Open this address in the browser on your TV.</p>
             <div id="cast-tv-url" class="cast-tv-url"></div>
             <div class="modal-actions">

@@ -291,6 +291,16 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         # Only a registration this setup made (or confirmed) is undone on unload.
         entry.async_on_unload(partial(async_unregister_card_resource, hass))
 
+    # Optional on older cores and installations without Lovelace.
+    try:
+        from .cast import QuizifyTV  # noqa: PLC0415
+
+        tv = QuizifyTV(hass)
+        entry.async_on_unload(tv.unregister)
+        await tv.register(ctx.version)
+    except Exception:
+        _LOGGER.warning("Quizify TV registration failed", exc_info=True)
+
     # Register sidebar panel.
     async_register_built_in_panel(
         hass,

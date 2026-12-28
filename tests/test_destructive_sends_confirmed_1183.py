@@ -273,7 +273,9 @@ def test_every_host_step_goes_through_a_lock() -> None:
     for path in _sources():
         rel = path.relative_to(_WWW).as_posix()
         code, _blank = _strip(path.read_text("utf-8"))
-        table = _card_phase_map_lines(code) if rel.startswith("cards/") else set()
+        table = (
+            _card_phase_map_lines(code) if rel == "cards/quizify-host-card.js" else set()
+        )
         for m in _HOST_STEP.finditer(code):
             line = _line_of(code, m.start()).strip()
             if any(call in line for call in _LOCK_CALLS) or line in table:

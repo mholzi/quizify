@@ -123,6 +123,15 @@
             -webkit-tap-highlight-color: transparent;
         }
 
+        .btn.embedded {
+            margin-top: var(--space-md);
+            padding: calc(var(--space-sm) + var(--space-xs)) calc(var(--space-md) + var(--space-xs));
+            color: var(--color-text-primary);
+            background: transparent;
+            border: 1px solid var(--color-text-muted);
+            box-shadow: none;
+        }
+
         .btn:hover {
             transform: translateY(-1px);
             box-shadow: 0 6px 22px rgba(232, 138, 127, 0.42);
@@ -183,6 +192,9 @@
         <span class="btn-icon">🧠</span>
         <span id="openLabel" data-i18n="launcher.openQuizify">Open Quizify</span>
     </a>
+    <a class="btn embedded" id="embeddedBtn" href="/quizify/admin" target="_self">
+        <span id="embeddedLabel" data-i18n="launcher.openEmbedded">Open in Home Assistant</span>
+    </a>
     <p class="hint" id="hint"></p>
 
     <script src="/quizify/static/js/i18n.js?v={{ASSET_VER}}"></script>
@@ -224,26 +236,26 @@
             ? QuizifyUtils.pairAdmin()
             : Promise.resolve(null);
         window.addEventListener('load', async function () {
-            var openBtn = document.getElementById('openBtn');
-            if (openBtn) openBtn.addEventListener('click', function (evt) {
-                // Android Companion: bypass the dead target="_blank" —
-                // navigate the current iframe so Quizify actually loads,
-                // once the pairing has settled.
-                if (isAndroidCompanion()) {
+            function wireLaunch(buttonId, labelId, embedded) {
+                var openBtn = document.getElementById(buttonId);
+                if (!openBtn) return;
+                openBtn.addEventListener('click', function (evt) {
+                    if (!embedded && !isAndroidCompanion()) return;
                     evt.preventDefault();
                     if (openBtn.classList.contains('opening')) return;
                     // #1448: the wait can take a few seconds; say so on the
                     // button (the pulse class is in the stylesheet already).
                     openBtn.classList.add('opening');
                     openBtn.setAttribute('aria-busy', 'true');
-                    var label = document.getElementById('openLabel');
+                    var label = document.getElementById(labelId);
                     if (label) label.textContent = QuizifyI18n.t('launcher.opening');
                     var go = function () { window.location.href = '/quizify/admin'; };
                     Promise.race([pairing, new Promise(function (r) { setTimeout(r, 5000); })])
                         .then(go, go);
-                }
-                // Every other context lets target="_blank" do its job.
-            });
+                });
+            }
+            wireLaunch('openBtn', 'openLabel', false);
+            wireLaunch('embeddedBtn', 'embeddedLabel', true);
 
             await QuizifyI18n.init(QuizifyI18n.getPreferredLanguage());
             QuizifyI18n.initPageTranslations();

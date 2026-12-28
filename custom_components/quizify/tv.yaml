@@ -1,0 +1,6 @@
+views:
+  - title: Quizify TV
+    path: game
+    type: panel
+    cards:
+      - type: custom:quizify-tv

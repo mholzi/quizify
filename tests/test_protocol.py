@@ -168,6 +168,12 @@ def _scan_module(path: Path, module: str) -> list[_FrameSite]:
                         type_expr = ast.unparse(value_node)
             if not has_type:
                 continue
+            # Home Assistant command schemas and the Lovelace resource are
+            # not frames on Quizify's game socket.
+            if module == "cast.py" and type_name in {
+                "quizify/tv_mount", "quizify/tv_ready", "quizify/tv_zoom", "module"
+            }:
+                continue
             seen.add(id(node))
             literal_keys = set(keys)
             holder = holder_of.get(id(node))

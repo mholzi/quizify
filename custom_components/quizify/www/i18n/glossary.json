@@ -69,7 +69,7 @@
       {"pattern": "televisor", "use": "tele"},
       {"pattern": "\\bHagan\\b|\\bustedes\\b", "use": "vosotros (es-ES)"},
       {"pattern": "\\b[Pp]acks?\\b", "use": "paquete"},
-      {"pattern": "[Aa]dministra", "use": "anfitrión", "except": ["notHost.hostHint", "notHost.reasonNotAdmin"]},
+      {"pattern": "[Aa]dministra", "use": "anfitrión", "except": ["notHost.hostHint", "notHost.reasonNotAdmin", "dashboard.cast_signin"]},
       {"pattern": "\\bTTS\\b", "use": "voz / presentador"},
       {"pattern": "\\bseg\\.", "use": "s"},
       {"pattern": "\\bPts\\.", "use": "pts"},
@@ -79,7 +79,7 @@
     "fr": [
       {"pattern": "\\b[Pp]ower-?ups?\\b", "use": "bonus"},
       {"pattern": "[Ee]xpuls|[Vv]irer|[Kk]ick", "use": "retirer"},
-      {"pattern": "\\b[Ee]ntra[iî]neur\\b|\\b[Aa]dmin(istrateur)?\\b|\\b[Hh]ôte\\b", "use": "animateur", "except": ["notHost.hostHint", "notHost.reasonNotAdmin"]},
+      {"pattern": "\\b[Ee]ntra[iî]neur\\b|\\b[Aa]dmin(istrateur)?\\b|\\b[Hh]ôte\\b", "use": "animateur", "except": ["notHost.hostHint", "notHost.reasonNotAdmin", "dashboard.cast_signin"]},
       {"pattern": "\\b[Ll]obby\\b|[Ss]alle d’attente", "use": "salon"},
       {"pattern": "\\b[Ss]treak\\b", "use": "série"},
       {"pattern": "\\b[Hh]ot [Ss]eat\\b", "use": "fauteuil chaud"},
@@ -121,7 +121,7 @@
       "lobby.marqueeWaiting", "game.paused", "leaderboard.title"
     ]}
   },
-  "acronyms": ["QR", "HA", "TV", "JSON", "URL", "ID", "IDs", "README", "WLAN", "TTS", "SFX", "DJ", "OK"],
+  "acronyms": ["QR", "HA", "TV", "JSON", "URL", "ID", "IDs", "README", "WLAN", "TTS", "SFX", "DJ", "OK", "HTTPS", "CORS"],
   "properNouns": ["Quizify", "Home Assistant", "Home", "Assistant", "GitHub", "Joker", "Wi-Fi", "Comodín", "World", "Cup", "German", "Sofa"],
   "punctuationExceptions": ["packSubmit.placeholder"],
   "hardcodedAllow": {

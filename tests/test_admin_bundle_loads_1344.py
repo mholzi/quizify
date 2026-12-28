@@ -39,6 +39,7 @@ PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
     "admin/not-host.js": "QuizifyAdminNotHost",
     "admin/setup.js": "QuizifyAdminSetup",
+    "admin/cast.js": "QuizifyAdminCast",
     "admin/house.js": "QuizifyAdminHouse",
     "admin/live-control.js": "QuizifyAdminLiveControl",
     "admin/kick-undo.js": "QuizifyAdminKickUndo",
@@ -59,6 +60,14 @@ def _load() -> dict:
     )
     assert res.returncode == 0, res.stderr
     return json.loads(res.stdout)
+
+
+@_NEEDS_NODE
+def test_cast_cancel_closes_the_tv_dialog():
+    report = _load()
+    assert report.get("castOpened")
+    assert report.get("castClosed")
+    assert report.get("castFocusRestored")
 
 
 def test_every_panel_is_listed_in_the_bundle_before_the_core() -> None:
@@ -174,6 +183,47 @@ def test_service_worker_precaches_the_bundle_the_page_loads() -> None:
     sw = (_WWW / "sw.js").read_text("utf-8")
     assert "js/admin.bundle.js?v={{ASSET_VER}}" in sw
     assert "js/admin.js?" not in sw
+
+
+@_NEEDS_NODE
+def test_party_lights_remain_editable_after_loading_with_effects_off():
+    script = r"""
+require(process.argv[1]);
+const assert = require('node:assert/strict');
+QZ.els(['house-enable-toggle', 'house-light-list']);
+QZ.load(process.argv[2]);
+const house = window.QuizifyAdminHouse;
+let saved;
+house.bind({
+    on: (el, event, fn) => el.addEventListener(event, fn),
+    _sendLobbyPush: (key, cfg) => { saved = cfg; },
+    _t: key => key
+});
+house.run1();
+house._populateHouseEntities({lights:[{entity_id:'light.desk'}]}, house._readHouseConfig());
+const {enable, lightList} = house._houseEls;
+const cb = lightList.children[0].children[0];
+// The DOM stub supports attribute selectors but not input[type=checkbox].
+lightList.querySelectorAll = () => [cb];
+assert.equal(enable.checked, false);
+assert.ok(!cb.disabled);
+cb.checked = true;
+cb.dispatch('change');
+assert.equal(saved.enabled, false);
+assert.deepEqual(saved.light_entities, ['light.desk']);
+enable.checked = true;
+enable.dispatch('change');
+assert.ok(!cb.disabled);
+cb.checked = false;
+cb.dispatch('change');
+assert.equal(saved.enabled, true);
+assert.deepEqual(saved.light_entities, []);
+"""
+    result = subprocess.run(
+        ["node", "-e", script, str(_SMOKE.parent / "dom_stub.js"), str(_JS / "admin" / "house.js")],
+        capture_output=True, text=True, check=False,
+    )
+    assert result.returncode == 0, result.stderr
 
 
 @_NEEDS_NODE

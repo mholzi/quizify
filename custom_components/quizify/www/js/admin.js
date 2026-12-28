@@ -260,6 +260,9 @@
         adminCancelBtn: document.getElementById('admin-cancel-btn'),
     };
     // Hand the shared state and helpers to the panels (#1344).
+    window.QuizifyAdminCast.bind({
+        _t: _t,
+    });
     window.QuizifyAdminHouse.bind({
         _sendLobbyPush: _sendLobbyPush,
         _t: _t,
@@ -454,6 +457,8 @@
         if (_redirecting) return;
         Object.values(views).forEach(function (v) { if (v) v.classList.remove('active'); });
         if (views[name]) views[name].classList.add('active');
+        var tvButton = document.getElementById('admin-tv-btn');
+        if (tvButton) tvButton.classList.toggle('hidden', name === 'notHost');
         // Header reset button: only useful once a game exists. Hide it on
         // the setup screen (nothing to reset) and reveal it everywhere
         // else. handleGameReset returns us to 'setup', re-hiding it.
@@ -1088,6 +1093,12 @@
 
     // ---- Event listeners ----
 
+    // The HA panel already sits below the phone's system and HA headers.
+    if (window.parent && window.parent !== window) document.body.classList.add('host-embedded');
+    on('admin-tv-btn', 'click', function () {
+        openCastModal(window.location.origin + '/quizify/dashboard', this);
+    });
+
     // Setup screen → Lobby screen (shows QR, waits for players)
     on(els.startGameBtn, 'click', function () {
         showView('lobby');
@@ -1349,7 +1360,7 @@
             closeAdminJoinModal();
             _closeVoidModal(false);
             // Restore focus to the trigger for whichever confirm dialog is open.
-            var confirmIds = ['end-game-modal', 'reset-game-modal'];
+            var confirmIds = ['end-game-modal', 'reset-game-modal', 'cast-tv-modal'];
             for (var i = 0; i < confirmIds.length; i++) {
                 var m = document.getElementById(confirmIds[i]);
                 if (m && !m.classList.contains('hidden')) {
@@ -1452,24 +1463,23 @@
     function initJoinUrl() {
         var joinUrl = window.location.origin + '/quizify/player';
         generateQR(joinUrl);
-        if (els.dashboardLink) {
+        if (els.dashboardLink && !els.dashboardLink._castWired) {
+            els.dashboardLink._castWired = true;
             var dashboardUrl = window.location.origin + '/quizify/dashboard';
             els.dashboardLink.href = dashboardUrl;
-            // #622: the button never cast anything — it opened this URL in a
-            // tab on the host's own phone. A first-time host tapped it, got the
-            // TV view at 390px in their hand, and no hint how it reaches the
-            // television. (The one external bug report we have, #586, said
-            // exactly this and it was filed as an unexplained symptom.)
-            //
-            // Tapping now explains the actual mechanic and offers the address
-            // to type on the TV. The direct open survives as the secondary
-            // action, for a host who IS sitting at the TV device.
+            // Preserve a direct browser link for hosts without Cast.
             els.dashboardLink.addEventListener('click', function (evt) {
                 evt.preventDefault();
                 openCastModal(dashboardUrl, els.dashboardLink);
             });
         }
     }
+
+    function dismissCastModal() {
+        closeConfirmModal('cast-tv-modal');
+    }
+    on('cast-tv-cancel-btn', 'click', dismissCastModal);
+    on(document.querySelector('#cast-tv-modal .modal-backdrop'), 'click', dismissCastModal);
 
     function openCastModal(dashboardUrl, triggerEl) {
         var urlEl = document.getElementById('cast-tv-url');
@@ -1503,6 +1513,7 @@
             }
             return;
         }
+        window.QuizifyAdminCast.initCastPicker();
         openConfirmModal('cast-tv-modal', 'cast-tv-cancel-btn', triggerEl);
     }
 
