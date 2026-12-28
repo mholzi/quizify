@@ -737,7 +737,6 @@
         var box = _houseEls.lightList;
         if (!box) return;
         var selected = savedValue || [];
-        var on_ = _houseEls.enable ? !!_houseEls.enable.checked : false;
         box.textContent = '';
         if (lights === null) {
             // #1182 L6: the fetch failed. Say so, with a way to try again,
@@ -784,7 +783,8 @@
             cb.id = cbId;
             cb.value = ent.entity_id;
             cb.checked = selected.indexOf(ent.entity_id) !== -1;
-            cb.disabled = !on_;
+            // The preset controls whether effects run. The host can choose
+            // lights even when Off was active as the entity list arrived.
             var sw = document.createElement('span');
             sw.className = 'toggle-switch-compact';
             sw.setAttribute('aria-hidden', 'true');
