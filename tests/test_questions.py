@@ -88,7 +88,11 @@ class TestLoadCategory:
         }
         # One-day occasion packs (#1110) hold only what is genuinely about the
         # occasion: a 30-question floor, no filler to reach the themed 95.
-        occasion_packs = {"sankt-martin-de"}
+        occasion_packs = {
+            "sankt-martin-de",
+            "mondneujahr-de", "lunar-new-year-en",     # Lunar New Year (#1629)
+            "ano-nuevo-lunar-es", "nouvel-an-lunaire-fr",
+        }
         for cat in bank.get_categories():
             if cat.startswith("community-"):
                 continue

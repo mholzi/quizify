@@ -30,7 +30,12 @@ LOCALES = ("en", "de", "fr", "es")
 #: kid, palette, gamepad; picture and estimation packs keep fitting icons.
 EXPECTED = {
     "christmas": {"christmas-en", "weihnachten-de", "navidad-es", "noel-fr"},
-    "fireworks": {"new-years-eve-en", "silvester-de", "nochevieja-es", "nouvel-an-fr"},
+    "fireworks": {
+        "new-years-eve-en", "silvester-de", "nochevieja-es", "nouvel-an-fr",
+        # Lunar New Year (#1629) reuses the fireworks glyph.
+        "mondneujahr-de", "lunar-new-year-en", "ano-nuevo-lunar-es",
+        "nouvel-an-lunaire-fr",
+    },
     # Carnival got its own mask instead of borrowing the fireworks (#1517).
     "mask": {"karneval-de", "mardi-gras-en", "carnaval-es", "carnaval-fr"},
     "trident": {

@@ -34,6 +34,13 @@ PACKS = {
 WINDOW = ((2, 1), (2, 14))
 
 
+LUNAR_NEW_YEAR = (
+    "mondneujahr-de",
+    "lunar-new-year-en",
+    "ano-nuevo-lunar-es",
+    "nouvel-an-lunaire-fr",
+)
+
 def _load(slug: str) -> dict:
     return json.loads((QUESTIONS / f"{slug}.json").read_text(encoding="utf-8"))
 
@@ -74,6 +81,9 @@ def test_picker_pins_the_pack_in_its_window_only() -> None:
             and not s.startswith(
                 ("karneval-", "mardi-gras-", "carnaval-", "super-bowl-")
             )
+            # Lunar New Year (21 Jan - 20 Feb, #1629) ends later, so it never
+            # takes a Valentine's day; arbitration: its own test file.
+            and s not in LUNAR_NEW_YEAR
         }
         assert pick_active_season(library, date(2027, 2, 1)) == slug
         assert pick_active_season(library, date(2027, 2, 14)) == slug
@@ -116,7 +126,10 @@ def test_carnival_beats_valentines_from_weiberfastnacht_to_ash_wednesday(
     # Valentine's keeps the rest of its window, carnival the tail after.
     assert pick_active_season(library, date(2027, 2, 11)) == valentine
     assert pick_active_season(library, date(2027, 2, 14)) == valentine
-    assert pick_active_season(library, date(2027, 2, 15)) == carnival
+    # After the carnival days the sooner-ending Lunar New Year (#1629) leads
+    # until 20 February, then carnival has its tail.
+    assert pick_active_season(library, date(2027, 2, 15)) in LUNAR_NEW_YEAR
+    assert pick_active_season(library, date(2027, 2, 21)) == carnival
     # Late Easter 2038 (25 Apr): carnival priority is 5-11 Mar, no Valentine overlap.
     assert pick_active_season(library, date(2038, 3, 8)) == carnival
     assert pick_active_season(library, date(2038, 2, 10)) == valentine
@@ -152,6 +165,10 @@ def test_window_overlaps_no_other_seasonal_pack() -> None:
         # and the Super Bowl pack wins that week. Valentine's is still pinned
         # 1-7 Feb; tests/test_super_bowl_pack.py pins the arbitration.
         if path.stem == "super-bowl-en":
+            continue
+        # Lunar New Year spans the whole stretch the holiday can fall in
+        # (#1629); it ends later than 14 February, so Valentine's stays pinned.
+        if path.stem in LUNAR_NEW_YEAR:
             continue
         other = parse_season(json.loads(path.read_text("utf-8")).get("season"))
         if other is None:

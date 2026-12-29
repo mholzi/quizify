@@ -1,0 +1,977 @@
+{
+  "name": "Año Nuevo Lunar",
+  "language": "es",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "fireworks",
+  "season": {
+    "start": "01-21",
+    "end": "02-20",
+    "label": "🏮 Año Nuevo Lunar"
+  },
+  "questions": [
+    {
+      "id": "ano_nuevo_lunar_es_001",
+      "question": "¿Entre qué fechas del calendario occidental cae siempre el Año Nuevo chino?",
+      "answers": [
+        {
+          "text": "Entre el 21 de enero y el 20 de febrero",
+          "correct": true
+        },
+        {
+          "text": "Entre el 1 y el 15 de marzo",
+          "correct": false
+        },
+        {
+          "text": "Entre el 20 de diciembre y el 10 de enero",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La fecha cambia cada año porque la fiesta sigue a la luna nueva y no a un día fijo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_002",
+      "question": "¿Qué tipo de calendario marca la fecha del Año Nuevo Lunar?",
+      "answers": [
+        {
+          "text": "Un calendario lunisolar",
+          "correct": true
+        },
+        {
+          "text": "El calendario juliano",
+          "correct": false
+        },
+        {
+          "text": "Un calendario puramente solar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los meses siguen a la luna y de vez en cuando se añade un mes extra para no perder el ritmo del sol.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_003",
+      "question": "¿Con qué otro nombre se conoce el Año Nuevo Lunar en China?",
+      "answers": [
+        {
+          "text": "Fiesta de la Primavera",
+          "correct": true
+        },
+        {
+          "text": "Fiesta de la Cosecha",
+          "correct": false
+        },
+        {
+          "text": "Fiesta del Bote del Dragón",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En chino se llama Chunjie, aunque en muchas regiones todavía haga un frío tremendo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_004",
+      "question": "¿Cómo se llama la fiesta de Año Nuevo en Vietnam?",
+      "answers": [
+        {
+          "text": "Tết",
+          "correct": true
+        },
+        {
+          "text": "Obon",
+          "correct": false
+        },
+        {
+          "text": "Songkran",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Su nombre completo, Tết Nguyên Đán, viene a significar la fiesta de la primera mañana.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_005",
+      "question": "¿Cómo se llama el Año Nuevo Lunar en Corea?",
+      "answers": [
+        {
+          "text": "Seollal",
+          "correct": true
+        },
+        {
+          "text": "Chuseok",
+          "correct": false
+        },
+        {
+          "text": "Día del Hangul",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En Corea del Sur son varios días festivos y mucha gente regresa a su pueblo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_006",
+      "question": "El Año Nuevo mongol se llama Tsagaan Sar. ¿Qué significa literalmente el nombre?",
+      "answers": [
+        {
+          "text": "Luna Blanca",
+          "correct": true
+        },
+        {
+          "text": "Caballo Rojo",
+          "correct": false
+        },
+        {
+          "text": "Estepa Dorada",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El blanco representa la pureza y las buenas intenciones, y al saludar a los mayores se les sostiene por los codos.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_007",
+      "question": "¿Qué celebración cierra tradicionalmente las fiestas del Año Nuevo chino?",
+      "answers": [
+        {
+          "text": "El Festival de los Faroles",
+          "correct": true
+        },
+        {
+          "text": "La Fiesta del Medio Otoño",
+          "correct": false
+        },
+        {
+          "text": "La Fiesta del Bote del Dragón",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Coincide con la luna llena y muchos faroles llevan acertijos para que la gente los resuelva.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_008",
+      "question": "El Año Nuevo tradicional de Tailandia, Songkran, no se celebra en enero ni febrero. ¿Cuándo es?",
+      "answers": [
+        {
+          "text": "En abril",
+          "correct": true
+        },
+        {
+          "text": "En julio",
+          "correct": false
+        },
+        {
+          "text": "En octubre",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Songkran es famoso por sus enormes guerras de agua en la calle.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_009",
+      "question": "¿Qué día del primer mes lunar terminan tradicionalmente las fiestas del Año Nuevo chino?",
+      "type": "estimate",
+      "answer": 15,
+      "min": 1,
+      "max": 40,
+      "unit": "día",
+      "difficulty": "easy",
+      "fun_fact": "Como el mes empieza con luna nueva, esa noche hay luna llena.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_010",
+      "question": "En el zodiaco chino, ¿el año de qué animal empieza el 6 de febrero de 2027?",
+      "answers": [
+        {
+          "text": "La cabra",
+          "correct": true
+        },
+        {
+          "text": "El mono",
+          "correct": false
+        },
+        {
+          "text": "El caballo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La palabra china es tan amplia que también se traduce como año de la oveja.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_011",
+      "question": "¿Qué animal abre el ciclo de doce años del zodiaco chino?",
+      "answers": [
+        {
+          "text": "La rata",
+          "correct": true
+        },
+        {
+          "text": "El tigre",
+          "correct": false
+        },
+        {
+          "text": "El dragón",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En la leyenda de la gran carrera, uno de los concursantes más pequeños cruzó primero la meta.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_012",
+      "question": "En la leyenda de la gran carrera de animales, ¿cómo cruzó la rata el río?",
+      "answers": [
+        {
+          "text": "A lomos del buey",
+          "correct": true
+        },
+        {
+          "text": "Por un túnel bajo el agua",
+          "correct": false
+        },
+        {
+          "text": "Sobre los hombros del dragón",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En algunas versiones, por el camino además empuja al gato al agua.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_013",
+      "question": "¿Qué animal ocupa el lugar del conejo en el zodiaco vietnamita?",
+      "answers": [
+        {
+          "text": "El gato",
+          "correct": true
+        },
+        {
+          "text": "La ardilla",
+          "correct": false
+        },
+        {
+          "text": "El zorro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En la leyenda china el gato se queda fuera, pero en Vietnam sí tiene su sitio.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_014",
+      "question": "¿Qué animal aparece en el zodiaco vietnamita en el puesto del buey?",
+      "answers": [
+        {
+          "text": "El búfalo de agua",
+          "correct": true
+        },
+        {
+          "text": "El elefante",
+          "correct": false
+        },
+        {
+          "text": "El rinoceronte",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Durante siglos fue el ayudante más valioso de los campesinos en los arrozales.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_015",
+      "question": "¿Qué animal sustituye al cerdo en el zodiaco japonés?",
+      "answers": [
+        {
+          "text": "El jabalí",
+          "correct": true
+        },
+        {
+          "text": "El oso",
+          "correct": false
+        },
+        {
+          "text": "El tejón",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Japón comparte el ciclo de signos, aunque celebra su Año Nuevo el 1 de enero.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_016",
+      "question": "¿Qué animal cierra el zodiaco chino en el duodécimo lugar?",
+      "answers": [
+        {
+          "text": "El cerdo",
+          "correct": true
+        },
+        {
+          "text": "El perro",
+          "correct": false
+        },
+        {
+          "text": "El gallo",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cuando termina su año, el ciclo vuelve a empezar.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_017",
+      "question": "¿Cuál de los doce signos del zodiaco es una criatura mitológica?",
+      "answers": [
+        {
+          "text": "El dragón",
+          "correct": true
+        },
+        {
+          "text": "La serpiente",
+          "correct": false
+        },
+        {
+          "text": "El mono",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Los años de este signo se consideran especialmente afortunados.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_018",
+      "question": "¿Cada cuántos años se repite la misma pareja de animal y elemento en el calendario chino?",
+      "type": "estimate",
+      "answer": 60,
+      "min": 12,
+      "max": 150,
+      "unit": "años",
+      "difficulty": "hard",
+      "fun_fact": "El ciclo combina diez troncos celestes con doce ramas terrestres.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_019",
+      "question": "¿Cuál de los cinco elementos rige el año zodiacal que empieza en 2027?",
+      "answers": [
+        {
+          "text": "El fuego",
+          "correct": true
+        },
+        {
+          "text": "El agua",
+          "correct": false
+        },
+        {
+          "text": "El metal",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Cada año animal se combina además con uno de cinco elementos, así que tiene un doble carácter.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_020",
+      "question": "¿A qué se parecen las empanadillas que muchas familias del norte de China comen en Año Nuevo?",
+      "answers": [
+        {
+          "text": "A antiguos lingotes de plata",
+          "correct": true
+        },
+        {
+          "text": "A la luna llena",
+          "correct": false
+        },
+        {
+          "text": "A faroles de papel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Por esa forma simbolizan la riqueza para el año que empieza.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_021",
+      "question": "¿Por qué no puede faltar el pescado en la cena del Año Nuevo chino?",
+      "answers": [
+        {
+          "text": "Su nombre suena como abundancia",
+          "correct": true
+        },
+        {
+          "text": "Es el plato favorito del dragón",
+          "correct": false
+        },
+        {
+          "text": "Dicen que ahuyenta las pesadillas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "A menudo se deja un poco a propósito, para que la abundancia dure hasta el año siguiente.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_022",
+      "question": "El pastel de arroz glutinoso nian gao trae suerte. ¿Qué juego de palabras lo explica?",
+      "answers": [
+        {
+          "text": "Suena como un año más alto",
+          "correct": true
+        },
+        {
+          "text": "Suena como muchos hijos",
+          "correct": false
+        },
+        {
+          "text": "Suena como casa llena",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Comerlo expresa el deseo de que el nuevo año vaya a más.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_023",
+      "question": "¿Qué conviene evitar con los fideos de la longevidad en Año Nuevo?",
+      "answers": [
+        {
+          "text": "Cortarlos",
+          "correct": true
+        },
+        {
+          "text": "Comerlos con palillos",
+          "correct": false
+        },
+        {
+          "text": "Cocerlos en caldo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Algunas familias los preparan lo más largos que pueden.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_024",
+      "question": "¿Qué dulce se come en la primera luna llena del año chino como símbolo de unión familiar?",
+      "answers": [
+        {
+          "text": "Bolitas redondas de arroz glutinoso",
+          "correct": true
+        },
+        {
+          "text": "Chips de plátano fritos",
+          "correct": false
+        },
+        {
+          "text": "Galletas cuadradas de almendra",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En el sur se llaman tangyuan y en el norte yuanxiao.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_025",
+      "question": "Según la tradición coreana, ¿qué se gana al tomar un cuenco de la sopa tteokguk en Año Nuevo?",
+      "answers": [
+        {
+          "text": "Un año más de edad",
+          "correct": true
+        },
+        {
+          "text": "Una moneda de la suerte",
+          "correct": false
+        },
+        {
+          "text": "Una semana de fortuna",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Corea del Sur dejó oficialmente la antigua forma de contar la edad en 2023, pero la sopa sigue.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_026",
+      "question": "El pastel de arroz vietnamita bánh chưng es cuadrado. ¿Qué representa esa forma?",
+      "answers": [
+        {
+          "text": "La tierra",
+          "correct": true
+        },
+        {
+          "text": "El fuego",
+          "correct": false
+        },
+        {
+          "text": "El mar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Según la leyenda, el príncipe Lang Liêu ganó el trono gracias a él.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_027",
+      "question": "¿Qué día del año nuevo se considera en China el cumpleaños común de todas las personas?",
+      "type": "estimate",
+      "answer": 7,
+      "min": 1,
+      "max": 30,
+      "unit": "día",
+      "difficulty": "medium",
+      "fun_fact": "Se llama renri, el día del ser humano.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_028",
+      "question": "En Singapur y Malasia, ¿qué lanzan juntos al aire los comensales en Año Nuevo?",
+      "answers": [
+        {
+          "text": "Una ensalada de pescado crudo",
+          "correct": true
+        },
+        {
+          "text": "Puñados de arroz",
+          "correct": false
+        },
+        {
+          "text": "Trozos de pastel de luna",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "El ritual se llama lo hei y cuanto más alto se lanza, más fortuna se espera.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_029",
+      "question": "¿Qué plato al vapor no falta en la mesa de Año Nuevo en Mongolia?",
+      "answers": [
+        {
+          "text": "Los buuz",
+          "correct": true
+        },
+        {
+          "text": "El kimbap",
+          "correct": false
+        },
+        {
+          "text": "El phở",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Son empanadillas rellenas que forman parte del banquete festivo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_030",
+      "question": "¿En qué se entrega tradicionalmente el dinero de regalo en Año Nuevo en China y otros países?",
+      "answers": [
+        {
+          "text": "En sobres rojos",
+          "correct": true
+        },
+        {
+          "text": "En cajas negras",
+          "correct": false
+        },
+        {
+          "text": "En pañuelos blancos",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "En Vietnam se llama lì xì y en cantonés lai see.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_031",
+      "question": "¿Qué número se evita en los regalos de dinero de Año Nuevo porque suena como la palabra muerte?",
+      "answers": [
+        {
+          "text": "El cuatro",
+          "correct": true
+        },
+        {
+          "text": "El dos",
+          "correct": false
+        },
+        {
+          "text": "El seis",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Por el mismo motivo algunos edificios se saltan ese piso.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_032",
+      "question": "¿Qué número es muy popular en los regalos de Año Nuevo porque suena a prosperidad?",
+      "answers": [
+        {
+          "text": "El ocho",
+          "correct": true
+        },
+        {
+          "text": "El tres",
+          "correct": false
+        },
+        {
+          "text": "El siete",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Por eso las cantidades de los sobres rojos suelen incluirlo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_033",
+      "question": "¿Qué es mejor no hacer el primer día del año para no perder la buena suerte?",
+      "answers": [
+        {
+          "text": "Barrer el suelo",
+          "correct": true
+        },
+        {
+          "text": "Visitar a los amigos",
+          "correct": false
+        },
+        {
+          "text": "Regalar naranjas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "La limpieza a fondo se hace antes, para echar fuera la mala suerte del año viejo.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_034",
+      "question": "¿Por qué a veces se cuelga boca abajo el carácter chino de la buena suerte?",
+      "answers": [
+        {
+          "text": "Al revés suena como ha llegado",
+          "correct": true
+        },
+        {
+          "text": "Así ahuyenta a los ladrones nocturnos",
+          "correct": false
+        },
+        {
+          "text": "De ese modo parece un dragón",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En las comunidades cantonesas se suele evitar, porque sugiere que la suerte se derrama.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_035",
+      "question": "Según la leyenda, ¿qué asustaba al monstruo Nian?",
+      "answers": [
+        {
+          "text": "El color rojo y el ruido",
+          "correct": true
+        },
+        {
+          "text": "Los espejos y el silencio",
+          "correct": false
+        },
+        {
+          "text": "El agua y la sal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ahí vienen los adornos rojos y los petardos de la fiesta.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_036",
+      "question": "¿En qué año se emitió por primera vez la gran gala televisiva de la Fiesta de la Primavera en China?",
+      "type": "estimate",
+      "answer": 1983,
+      "min": 1950,
+      "max": 2020,
+      "unit": "año",
+      "difficulty": "medium",
+      "fun_fact": "Desde entonces se emite cada Nochevieja lunar.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_037",
+      "question": "Antes de la pólvora, ¿qué hacían estallar para espantar a los malos espíritus?",
+      "answers": [
+        {
+          "text": "Cañas de bambú en el fuego",
+          "correct": true
+        },
+        {
+          "text": "Vasijas de barro contra piedras",
+          "correct": false
+        },
+        {
+          "text": "Hojas secas de loto",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La palabra china para petardo sigue significando bambú que explota.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_038",
+      "question": "¿Cómo se llama la gran oleada de viajes en China alrededor del Año Nuevo?",
+      "answers": [
+        {
+          "text": "Chunyun",
+          "correct": true
+        },
+        {
+          "text": "Guanxi",
+          "correct": false
+        },
+        {
+          "text": "Qingming",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Muchísima gente vuelve a casa con la familia y los billetes de tren vuelan.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_039",
+      "question": "¿Qué se ofrece al Dios de la Cocina para que dé un buen informe en el cielo?",
+      "answers": [
+        {
+          "text": "Dulces",
+          "correct": true
+        },
+        {
+          "text": "Chiles picantes",
+          "correct": false
+        },
+        {
+          "text": "Té frío",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Se cree que cuenta al Emperador de Jade cómo se ha portado la familia.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_040",
+      "question": "En Vietnam los dioses de la cocina suben al cielo antes del Año Nuevo. ¿Sobre qué viajan?",
+      "answers": [
+        {
+          "text": "Sobre carpas",
+          "correct": true
+        },
+        {
+          "text": "Sobre grullas",
+          "correct": false
+        },
+        {
+          "text": "Sobre tortugas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Por eso muchas familias sueltan carpas vivas en estanques y ríos.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_041",
+      "question": "La costumbre vietnamita del xông đất gira en torno a una persona concreta al empezar el año. ¿Quién es?",
+      "answers": [
+        {
+          "text": "El primer visitante de la casa",
+          "correct": true
+        },
+        {
+          "text": "El hijo más pequeño",
+          "correct": false
+        },
+        {
+          "text": "La vecina de más edad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Las familias suelen invitar a alguien con buena reputación y éxito para que les contagie la suerte.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_042",
+      "question": "¿Qué flor adorna las casas del sur de Vietnam en Año Nuevo?",
+      "answers": [
+        {
+          "text": "La flor amarilla mai",
+          "correct": true
+        },
+        {
+          "text": "El tulipán rojo",
+          "correct": false
+        },
+        {
+          "text": "La lavanda morada",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "En el norte, en cambio, se prefiere la flor rosa del melocotonero.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_043",
+      "question": "¿Cómo saludan tradicionalmente los niños coreanos a sus mayores en Año Nuevo?",
+      "answers": [
+        {
+          "text": "Con una profunda reverencia",
+          "correct": true
+        },
+        {
+          "text": "Con tres palmadas",
+          "correct": false
+        },
+        {
+          "text": "Con un tirón de oreja",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "La reverencia se llama sebae y suele premiarse con dinero.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_044",
+      "question": "¿Qué juego de mesa coreano, con palos en lugar de dados, se juega mucho en Año Nuevo?",
+      "answers": [
+        {
+          "text": "El yutnori",
+          "correct": true
+        },
+        {
+          "text": "El mahjong",
+          "correct": false
+        },
+        {
+          "text": "El sugoroku",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vale para todas las edades, así que a menudo juegan tres generaciones juntas.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_045",
+      "question": "¿Desde qué año celebra Japón oficialmente el Año Nuevo el 1 de enero y no según el calendario lunar?",
+      "type": "estimate",
+      "answer": 1873,
+      "min": 1700,
+      "max": 2000,
+      "unit": "año",
+      "difficulty": "hard",
+      "fun_fact": "El cambio formó parte de las reformas tras la Restauración Meiji.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_046",
+      "question": "En la danza del león de Año Nuevo, ¿qué suele «comerse» el león, con un regalo en dinero atado?",
+      "answers": [
+        {
+          "text": "Una lechuga",
+          "correct": true
+        },
+        {
+          "text": "Una rodaja de piña",
+          "correct": false
+        },
+        {
+          "text": "Un abanico",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Arrancar las hojas verdes, cai qing, suena muy parecido a recoger fortuna.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_047",
+      "question": "El desfile Chingay de Singapur nació como espectáculo de Año Nuevo en 1973. ¿Qué venía a sustituir?",
+      "answers": [
+        {
+          "text": "Los petardos prohibidos",
+          "correct": true
+        },
+        {
+          "text": "Una regata cancelada",
+          "correct": false
+        },
+        {
+          "text": "Una antigua muestra de faroles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Allí se prohibieron los petardos en 1972 y el desfile devolvió el ruido y la alegría.",
+      "category": "Año Nuevo Lunar"
+    },
+    {
+      "id": "ano_nuevo_lunar_es_048",
+      "question": "¿Qué fruta se regala mucho en las visitas de Año Nuevo como símbolo de riqueza y suerte?",
+      "answers": [
+        {
+          "text": "Las mandarinas",
+          "correct": true
+        },
+        {
+          "text": "Las grosellas",
+          "correct": false
+        },
+        {
+          "text": "Los membrillos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Su color dorado y su nombre de buen augurio lo explican.",
+      "category": "Año Nuevo Lunar"
+    }
+  ]
+}

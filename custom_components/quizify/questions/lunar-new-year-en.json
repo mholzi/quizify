@@ -1,0 +1,977 @@
+{
+  "name": "Lunar New Year",
+  "language": "en",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "fireworks",
+  "season": {
+    "start": "01-21",
+    "end": "02-20",
+    "label": "🏮 Lunar New Year"
+  },
+  "questions": [
+    {
+      "id": "lunar_new_year_en_001",
+      "question": "Within which stretch of the Western calendar does Chinese New Year always fall?",
+      "answers": [
+        {
+          "text": "21 January to 20 February",
+          "correct": true
+        },
+        {
+          "text": "1 March to 15 March",
+          "correct": false
+        },
+        {
+          "text": "20 December to 10 January",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The date moves every year because the holiday follows the new moon rather than a fixed Western date.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_002",
+      "question": "What kind of calendar sets the date of Lunar New Year?",
+      "answers": [
+        {
+          "text": "A lunisolar calendar",
+          "correct": true
+        },
+        {
+          "text": "The Julian calendar",
+          "correct": false
+        },
+        {
+          "text": "A purely solar calendar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Months follow the moon, and an extra month is slotted in from time to time to stay in step with the sun.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_003",
+      "question": "What is Lunar New Year also widely called in China?",
+      "answers": [
+        {
+          "text": "Spring Festival",
+          "correct": true
+        },
+        {
+          "text": "Harvest Festival",
+          "correct": false
+        },
+        {
+          "text": "Dragon Boat Festival",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The Chinese name is Chunjie, even though parts of the country are still freezing at that time.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_004",
+      "question": "What is the New Year festival called in Vietnam?",
+      "answers": [
+        {
+          "text": "Tết",
+          "correct": true
+        },
+        {
+          "text": "Obon",
+          "correct": false
+        },
+        {
+          "text": "Songkran",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The full name is Tết Nguyên Đán, roughly the feast of the first morning.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_005",
+      "question": "What is Korean Lunar New Year called?",
+      "answers": [
+        {
+          "text": "Seollal",
+          "correct": true
+        },
+        {
+          "text": "Chuseok",
+          "correct": false
+        },
+        {
+          "text": "Hangeul Day",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In South Korea it is a holiday lasting several days, and many people travel back to their hometowns.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_006",
+      "question": "Mongolia's New Year festival is called Tsagaan Sar. What does the name literally mean?",
+      "answers": [
+        {
+          "text": "White Moon",
+          "correct": true
+        },
+        {
+          "text": "Red Horse",
+          "correct": false
+        },
+        {
+          "text": "Golden Steppe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "White stands for purity and good intentions, and younger people greet elders by supporting them at the elbows.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_007",
+      "question": "Which celebration traditionally rounds off the Chinese New Year season?",
+      "answers": [
+        {
+          "text": "The Lantern Festival",
+          "correct": true
+        },
+        {
+          "text": "The Mid-Autumn Festival",
+          "correct": false
+        },
+        {
+          "text": "The Dragon Boat Festival",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "It coincides with a full moon, and many lanterns carry riddles for passers-by to solve.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_008",
+      "question": "Thailand's traditional New Year, Songkran, is not a late-winter affair. When is it celebrated?",
+      "answers": [
+        {
+          "text": "In April",
+          "correct": true
+        },
+        {
+          "text": "In July",
+          "correct": false
+        },
+        {
+          "text": "In October",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Songkran is famous for enormous water fights in the streets.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_009",
+      "question": "On which day of the first lunar month do the Chinese New Year celebrations traditionally end?",
+      "type": "estimate",
+      "answer": 15,
+      "min": 1,
+      "max": 40,
+      "unit": "day",
+      "difficulty": "easy",
+      "fun_fact": "The month starts with a new moon, so the festival lands under a full one.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_010",
+      "question": "In the Chinese zodiac, which animal's year begins on 6 February 2027?",
+      "answers": [
+        {
+          "text": "Goat",
+          "correct": true
+        },
+        {
+          "text": "Monkey",
+          "correct": false
+        },
+        {
+          "text": "Horse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Chinese word is broad enough that you will also see it called the Year of the Sheep.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_011",
+      "question": "Which animal opens the twelve-year Chinese zodiac cycle?",
+      "answers": [
+        {
+          "text": "The Rat",
+          "correct": true
+        },
+        {
+          "text": "The Tiger",
+          "correct": false
+        },
+        {
+          "text": "The Dragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the legend of the great race, one of the smallest contestants crossed the line first.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_012",
+      "question": "In the legend of the great animal race, how did the Rat get across the river?",
+      "answers": [
+        {
+          "text": "On the back of the Ox",
+          "correct": true
+        },
+        {
+          "text": "Through a tunnel under the water",
+          "correct": false
+        },
+        {
+          "text": "On the shoulders of the Dragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In some tellings the Rat also shoves the Cat into the water along the way.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_013",
+      "question": "Which animal takes the Rabbit's place in the Vietnamese zodiac?",
+      "answers": [
+        {
+          "text": "The Cat",
+          "correct": true
+        },
+        {
+          "text": "The Squirrel",
+          "correct": false
+        },
+        {
+          "text": "The Fox",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the Chinese legend the Cat misses out entirely, but Vietnam gives it a seat.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_014",
+      "question": "Which animal stands where the Ox does in the Vietnamese zodiac?",
+      "answers": [
+        {
+          "text": "The Water Buffalo",
+          "correct": true
+        },
+        {
+          "text": "The Elephant",
+          "correct": false
+        },
+        {
+          "text": "The Rhinoceros",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It was long the farmer's most valuable helper in the rice paddies.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_015",
+      "question": "Which animal replaces the Pig in the Japanese zodiac?",
+      "answers": [
+        {
+          "text": "The wild boar",
+          "correct": true
+        },
+        {
+          "text": "The bear",
+          "correct": false
+        },
+        {
+          "text": "The badger",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Japan shares the zodiac cycle, yet celebrates its New Year on 1 January.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_016",
+      "question": "Which animal comes last, twelfth, in the Chinese zodiac?",
+      "answers": [
+        {
+          "text": "The Pig",
+          "correct": true
+        },
+        {
+          "text": "The Dog",
+          "correct": false
+        },
+        {
+          "text": "The Rooster",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Once its year ends, the whole cycle starts over.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_017",
+      "question": "Which of the twelve zodiac signs is a mythical creature?",
+      "answers": [
+        {
+          "text": "The Dragon",
+          "correct": true
+        },
+        {
+          "text": "The Snake",
+          "correct": false
+        },
+        {
+          "text": "The Monkey",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Years under this sign are considered especially auspicious.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_018",
+      "question": "After how many years does the same pairing of animal and element come round in the Chinese calendar?",
+      "type": "estimate",
+      "answer": 60,
+      "min": 12,
+      "max": 150,
+      "unit": "years",
+      "difficulty": "hard",
+      "fun_fact": "The cycle combines ten heavenly stems with twelve earthly branches.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_019",
+      "question": "Which of the five elements governs the zodiac year that starts in 2027?",
+      "answers": [
+        {
+          "text": "Fire",
+          "correct": true
+        },
+        {
+          "text": "Water",
+          "correct": false
+        },
+        {
+          "text": "Metal",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Each animal year is also paired with one of five elements, giving every year a double character.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_020",
+      "question": "The dumplings many northern Chinese families eat at New Year are shaped like what?",
+      "answers": [
+        {
+          "text": "Old silver ingots",
+          "correct": true
+        },
+        {
+          "text": "A full moon",
+          "correct": false
+        },
+        {
+          "text": "Paper lanterns",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "That shape is why they stand for wealth in the coming year.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_021",
+      "question": "Why is fish a fixture at the Chinese New Year table?",
+      "answers": [
+        {
+          "text": "Its name sounds like surplus",
+          "correct": true
+        },
+        {
+          "text": "It is the Dragon's favourite food",
+          "correct": false
+        },
+        {
+          "text": "It is said to chase away bad dreams",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Part of it is often deliberately left over, so the plenty carries into the new year.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_022",
+      "question": "Nian gao, a sticky rice cake, is a lucky New Year food. What wordplay is behind it?",
+      "answers": [
+        {
+          "text": "Its name sounds like a higher year",
+          "correct": true
+        },
+        {
+          "text": "Its name sounds like many children",
+          "correct": false
+        },
+        {
+          "text": "Its name sounds like a full house",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eating it expresses the wish to do better than the year before.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_023",
+      "question": "What should you avoid doing to longevity noodles at New Year?",
+      "answers": [
+        {
+          "text": "Cutting them",
+          "correct": true
+        },
+        {
+          "text": "Eating them with chopsticks",
+          "correct": false
+        },
+        {
+          "text": "Cooking them in broth",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Families may even make the strands as long as they possibly can.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_024",
+      "question": "Which sweet is eaten at the first full moon of the Chinese year as a sign of family togetherness?",
+      "answers": [
+        {
+          "text": "Round glutinous rice balls",
+          "correct": true
+        },
+        {
+          "text": "Fried banana chips",
+          "correct": false
+        },
+        {
+          "text": "Square almond biscuits",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In the south they are called tangyuan, in the north yuanxiao.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_025",
+      "question": "In Korean tradition, what do you gain by eating a bowl of the New Year soup tteokguk?",
+      "answers": [
+        {
+          "text": "Another year of age",
+          "correct": true
+        },
+        {
+          "text": "An extra lucky coin",
+          "correct": false
+        },
+        {
+          "text": "Seven days of good luck",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "South Korea officially dropped the old way of counting ages in 2023, but the soup stayed.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_026",
+      "question": "Vietnam's sticky rice cake bánh chưng is square. What does the shape stand for?",
+      "answers": [
+        {
+          "text": "The Earth",
+          "correct": true
+        },
+        {
+          "text": "Fire",
+          "correct": false
+        },
+        {
+          "text": "The sea",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Legend says Prince Lang Liêu won the throne with it.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_027",
+      "question": "Which day of the new year counts as everybody's shared birthday in Chinese tradition?",
+      "type": "estimate",
+      "answer": 7,
+      "min": 1,
+      "max": 30,
+      "unit": "day",
+      "difficulty": "medium",
+      "fun_fact": "It is called renri, the day of humankind.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_028",
+      "question": "In Singapore and Malaysia, what do diners toss high into the air together at New Year?",
+      "answers": [
+        {
+          "text": "A colourful raw fish salad",
+          "correct": true
+        },
+        {
+          "text": "Handfuls of rice grains",
+          "correct": false
+        },
+        {
+          "text": "Pieces of mooncake",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "The ritual is called lo hei, and higher tosses are said to bring greater fortune.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_029",
+      "question": "Which steamed dish is a staple of the Mongolian New Year table?",
+      "answers": [
+        {
+          "text": "Buuz",
+          "correct": true
+        },
+        {
+          "text": "Kimbap",
+          "correct": false
+        },
+        {
+          "text": "Phở",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "These filled dumplings are part of the festive feast alongside plenty of dairy dishes.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_030",
+      "question": "How is money traditionally given as a New Year present in China and beyond?",
+      "answers": [
+        {
+          "text": "In red envelopes",
+          "correct": true
+        },
+        {
+          "text": "In black boxes",
+          "correct": false
+        },
+        {
+          "text": "In white cloths",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Vietnam it is called lì xì and in Cantonese lai see.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_031",
+      "question": "Which number is avoided in New Year cash gifts because it sounds like death?",
+      "answers": [
+        {
+          "text": "Four",
+          "correct": true
+        },
+        {
+          "text": "Two",
+          "correct": false
+        },
+        {
+          "text": "Six",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "For the same reason some buildings skip that floor number altogether.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_032",
+      "question": "Which number is especially popular in New Year gifts because it sounds like prosperity?",
+      "answers": [
+        {
+          "text": "Eight",
+          "correct": true
+        },
+        {
+          "text": "Three",
+          "correct": false
+        },
+        {
+          "text": "Seven",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "That is why the sums inside red envelopes often feature it.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_033",
+      "question": "What is best avoided on the first day of the year so that good luck is not lost?",
+      "answers": [
+        {
+          "text": "Sweeping the floor",
+          "correct": true
+        },
+        {
+          "text": "Visiting friends",
+          "correct": false
+        },
+        {
+          "text": "Giving oranges",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "The big clean happens beforehand, to get rid of the old year's bad luck.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_034",
+      "question": "Why is the character for good fortune sometimes hung upside down on doors?",
+      "answers": [
+        {
+          "text": "Upside down sounds like arrived",
+          "correct": true
+        },
+        {
+          "text": "It keeps night-time thieves away",
+          "correct": false
+        },
+        {
+          "text": "It then looks like a dragon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Cantonese communities usually avoid it, because it can suggest luck being poured out.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_035",
+      "question": "In the legend, what frightened the monster Nian away?",
+      "answers": [
+        {
+          "text": "Red and loud noises",
+          "correct": true
+        },
+        {
+          "text": "Mirrors and silence",
+          "correct": false
+        },
+        {
+          "text": "Water and salt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "That story is why the festival is full of red decorations and firecrackers.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_036",
+      "question": "In which year was China's televised Spring Festival Gala first broadcast?",
+      "type": "estimate",
+      "answer": 1983,
+      "min": 1950,
+      "max": 2020,
+      "unit": "year",
+      "difficulty": "medium",
+      "fun_fact": "It has been shown on New Year's Eve ever since.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_037",
+      "question": "Before gunpowder, what did people make bang to scare off evil spirits?",
+      "answers": [
+        {
+          "text": "Bamboo stalks in a fire",
+          "correct": true
+        },
+        {
+          "text": "Clay pots on stones",
+          "correct": false
+        },
+        {
+          "text": "Dried lotus leaves",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The Chinese word for firecracker still means exploding bamboo.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_038",
+      "question": "What is China's great travel rush around the New Year called?",
+      "answers": [
+        {
+          "text": "Chunyun",
+          "correct": true
+        },
+        {
+          "text": "Guanxi",
+          "correct": false
+        },
+        {
+          "text": "Qingming",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Huge numbers head home to their families, so train tickets are fiercely sought after.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_039",
+      "question": "What do families offer the Kitchen God to encourage a kind report to heaven?",
+      "answers": [
+        {
+          "text": "Sweet treats",
+          "correct": true
+        },
+        {
+          "text": "Hot chillies",
+          "correct": false
+        },
+        {
+          "text": "Cold tea",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "He is believed to tell the Jade Emperor how the household behaved.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_040",
+      "question": "In Vietnam the Kitchen Gods travel to heaven before the New Year. What do they ride?",
+      "answers": [
+        {
+          "text": "Carp",
+          "correct": true
+        },
+        {
+          "text": "Cranes",
+          "correct": false
+        },
+        {
+          "text": "Turtles",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "That is why many families release live carp into ponds and rivers.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_041",
+      "question": "Vietnam's xông đất custom centres on one particular person in the new year. Who?",
+      "answers": [
+        {
+          "text": "The first visitor to the house",
+          "correct": true
+        },
+        {
+          "text": "The youngest child of the family",
+          "correct": false
+        },
+        {
+          "text": "The oldest woman next door",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Families like to invite someone successful and well-regarded so their luck rubs off.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_042",
+      "question": "Which blossom decorates southern Vietnamese homes at New Year?",
+      "answers": [
+        {
+          "text": "Yellow mai blossom",
+          "correct": true
+        },
+        {
+          "text": "Red tulips",
+          "correct": false
+        },
+        {
+          "text": "Purple lavender",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In the north, pink peach blossom is the usual choice.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_043",
+      "question": "How do Korean children traditionally greet their elders at New Year?",
+      "answers": [
+        {
+          "text": "With a deep bow",
+          "correct": true
+        },
+        {
+          "text": "With three claps",
+          "correct": false
+        },
+        {
+          "text": "With a tug on the ear",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "The bow is called sebae, and it usually earns some pocket money.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_044",
+      "question": "Which Korean board game, played with throwing sticks, is popular at New Year?",
+      "answers": [
+        {
+          "text": "Yutnori",
+          "correct": true
+        },
+        {
+          "text": "Mahjong",
+          "correct": false
+        },
+        {
+          "text": "Sugoroku",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "It suits all ages, so three generations often play together.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_045",
+      "question": "Since which year has Japan officially marked New Year on 1 January instead of by the lunar calendar?",
+      "type": "estimate",
+      "answer": 1873,
+      "min": 1700,
+      "max": 2000,
+      "unit": "year",
+      "difficulty": "hard",
+      "fun_fact": "The switch was one of the reforms that followed the Meiji Restoration.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_046",
+      "question": "In a New Year lion dance, what does the lion often \"eat\" that comes with a cash gift attached?",
+      "answers": [
+        {
+          "text": "A head of lettuce",
+          "correct": true
+        },
+        {
+          "text": "A slice of pineapple",
+          "correct": false
+        },
+        {
+          "text": "A paper fan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Plucking the greens, cai qing, sounds rather like picking fortune.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_047",
+      "question": "Singapore's Chingay parade was launched as a New Year spectacle in 1973. What was it meant to replace?",
+      "answers": [
+        {
+          "text": "Banned firecrackers",
+          "correct": true
+        },
+        {
+          "text": "A cancelled boat race",
+          "correct": false
+        },
+        {
+          "text": "An old lantern show",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Firecrackers were outlawed there in 1972, so the parade brought back noise and cheer.",
+      "category": "Lunar New Year"
+    },
+    {
+      "id": "lunar_new_year_en_048",
+      "question": "Which fruit is a favourite gift on New Year visits as a sign of wealth and luck?",
+      "answers": [
+        {
+          "text": "Mandarin oranges",
+          "correct": true
+        },
+        {
+          "text": "Gooseberries",
+          "correct": false
+        },
+        {
+          "text": "Quinces",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Their golden colour and lucky-sounding name do the work.",
+      "category": "Lunar New Year"
+    }
+  ]
+}

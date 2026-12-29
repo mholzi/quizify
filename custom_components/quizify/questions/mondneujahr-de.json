@@ -1,0 +1,977 @@
+{
+  "name": "Mondneujahr",
+  "language": "de",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "fireworks",
+  "season": {
+    "start": "01-21",
+    "end": "02-20",
+    "label": "🏮 Mondneujahr"
+  },
+  "questions": [
+    {
+      "id": "mondneujahr_de_001",
+      "question": "In welchem Zeitraum des westlichen Kalenders beginnt das chinesische Mondneujahr immer?",
+      "answers": [
+        {
+          "text": "Zwischen dem 21. Januar und dem 20. Februar",
+          "correct": true
+        },
+        {
+          "text": "Zwischen dem 1. und dem 15. März",
+          "correct": false
+        },
+        {
+          "text": "Zwischen dem 20. Dezember und dem 10. Januar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das Datum wandert, weil sich der Festtag nach dem Neumond richtet und nicht nach dem Sonnenkalender allein.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_002",
+      "question": "Nach welcher Art von Kalender wird das Datum des Mondneujahrs bestimmt?",
+      "answers": [
+        {
+          "text": "Nach einem Lunisolarkalender",
+          "correct": true
+        },
+        {
+          "text": "Nach dem julianischen Kalender",
+          "correct": false
+        },
+        {
+          "text": "Nach einem reinen Sonnenkalender",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Kalender folgt den Mondphasen und wird mit eingeschobenen Monaten an das Sonnenjahr angepasst.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_003",
+      "question": "Unter welchem Namen ist das Mondneujahr in China ebenfalls bekannt?",
+      "answers": [
+        {
+          "text": "Frühlingsfest",
+          "correct": true
+        },
+        {
+          "text": "Erntefest",
+          "correct": false
+        },
+        {
+          "text": "Drachenbootfest",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Auf Chinesisch heißt es Chunjie, obwohl es in Teilen des Landes dann noch bitterkalt ist.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_004",
+      "question": "Wie nennt man das Neujahrsfest in Vietnam?",
+      "answers": [
+        {
+          "text": "Tết",
+          "correct": true
+        },
+        {
+          "text": "Obon",
+          "correct": false
+        },
+        {
+          "text": "Songkran",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Die volle Bezeichnung lautet Tết Nguyên Đán, das Fest des ersten Morgens.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_005",
+      "question": "Wie heißt das koreanische Mondneujahr?",
+      "answers": [
+        {
+          "text": "Seollal",
+          "correct": true
+        },
+        {
+          "text": "Chuseok",
+          "correct": false
+        },
+        {
+          "text": "Hangul-Tag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Seollal ist in Südkorea ein mehrtägiger Feiertag, an dem viele in ihre Heimatorte fahren.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_006",
+      "question": "Das mongolische Neujahrsfest heißt Tsagaan Sar. Was bedeutet der Name wörtlich?",
+      "answers": [
+        {
+          "text": "Weißer Mond",
+          "correct": true
+        },
+        {
+          "text": "Rotes Pferd",
+          "correct": false
+        },
+        {
+          "text": "Goldene Steppe",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Weiß steht dabei für Reinheit und gute Absichten, und man begrüßt Ältere, indem man sie an den Ellbogen stützt.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_007",
+      "question": "Welches Fest bildet in China traditionell den Abschluss der Neujahrsfeierlichkeiten?",
+      "answers": [
+        {
+          "text": "Das Laternenfest",
+          "correct": true
+        },
+        {
+          "text": "Das Mondfest",
+          "correct": false
+        },
+        {
+          "text": "Das Drachenbootfest",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dann ist Vollmond, und viele Orte leuchten mit Laternen, an denen manchmal Rätsel zum Lösen hängen.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_008",
+      "question": "Thailand feiert sein traditionelles Neujahrsfest Songkran nicht im Januar oder Februar. Wann dann?",
+      "answers": [
+        {
+          "text": "Im April",
+          "correct": true
+        },
+        {
+          "text": "Im Juli",
+          "correct": false
+        },
+        {
+          "text": "Im Oktober",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Songkran ist berühmt für seine riesigen Wasserschlachten auf den Straßen.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_009",
+      "question": "Am wievielten Tag des ersten Mondmonats enden traditionell die chinesischen Neujahrsfeiern?",
+      "type": "estimate",
+      "answer": 15,
+      "min": 1,
+      "max": 40,
+      "unit": "Tag",
+      "difficulty": "easy",
+      "fun_fact": "Weil der Monat mit Neumond beginnt, steht an diesem Abend ein Vollmond am Himmel.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_010",
+      "question": "Im chinesischen Tierkreis beginnt am 6. Februar 2027 das Jahr welches Tieres?",
+      "answers": [
+        {
+          "text": "Ziege",
+          "correct": true
+        },
+        {
+          "text": "Affe",
+          "correct": false
+        },
+        {
+          "text": "Pferd",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das chinesische Wort „yang“ kann Ziege oder Schaf bedeuten, deshalb liest man auch vom Jahr des Schafs.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_011",
+      "question": "Welches Tier eröffnet den zwölfteiligen chinesischen Tierkreis?",
+      "answers": [
+        {
+          "text": "Die Ratte",
+          "correct": true
+        },
+        {
+          "text": "Der Tiger",
+          "correct": false
+        },
+        {
+          "text": "Der Drache",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Nach der Legende vom Wettrennen erreichte das kleinste Tier als Erstes das Ziel.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_012",
+      "question": "Wie kam die Ratte in der Legende vom großen Tierrennen über den Fluss?",
+      "answers": [
+        {
+          "text": "Auf dem Rücken des Ochsen",
+          "correct": true
+        },
+        {
+          "text": "Durch einen Tunnel unter dem Wasser",
+          "correct": false
+        },
+        {
+          "text": "Auf den Schultern des Drachen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In manchen Versionen stößt sie dabei auch noch die Katze ins Wasser.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_013",
+      "question": "Welches Tier ersetzt im vietnamesischen Tierkreis den Hasen?",
+      "answers": [
+        {
+          "text": "Die Katze",
+          "correct": true
+        },
+        {
+          "text": "Das Eichhörnchen",
+          "correct": false
+        },
+        {
+          "text": "Der Fuchs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In China hat die Katze der Legende nach das große Rennen verpasst, in Vietnam bekam sie trotzdem einen Platz.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_014",
+      "question": "Welches Tier steht im vietnamesischen Tierkreis an der Stelle des Ochsen?",
+      "answers": [
+        {
+          "text": "Der Wasserbüffel",
+          "correct": true
+        },
+        {
+          "text": "Der Elefant",
+          "correct": false
+        },
+        {
+          "text": "Das Nashorn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In den Reisfeldern war er über Jahrhunderte der wichtigste Helfer der Bauern.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_015",
+      "question": "Welches Tier steht im japanischen Tierkreis anstelle des Hausschweins?",
+      "answers": [
+        {
+          "text": "Das Wildschwein",
+          "correct": true
+        },
+        {
+          "text": "Der Bär",
+          "correct": false
+        },
+        {
+          "text": "Der Dachs",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Japan kennt denselben Tierkreis, feiert sein Neujahr aber am 1. Januar.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_016",
+      "question": "Welches Tier beschließt den chinesischen Tierkreis als zwölftes?",
+      "answers": [
+        {
+          "text": "Das Schwein",
+          "correct": true
+        },
+        {
+          "text": "Der Hund",
+          "correct": false
+        },
+        {
+          "text": "Der Hahn",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Danach beginnt der Kreislauf wieder von vorn.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_017",
+      "question": "Welches der zwölf Tierkreiszeichen ist ein Fabelwesen?",
+      "answers": [
+        {
+          "text": "Der Drache",
+          "correct": true
+        },
+        {
+          "text": "Die Schlange",
+          "correct": false
+        },
+        {
+          "text": "Der Affe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Drachenjahre gelten als besonders glückverheißend.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_018",
+      "question": "Nach wie vielen Jahren wiederholt sich dieselbe Kombination aus Tier und Element im chinesischen Kalender?",
+      "type": "estimate",
+      "answer": 60,
+      "min": 12,
+      "max": 150,
+      "unit": "Jahre",
+      "difficulty": "hard",
+      "fun_fact": "Der Zyklus verbindet zehn Himmelsstämme mit zwölf Erdzweigen.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_019",
+      "question": "Welches der fünf Elemente prägt das Tierkreisjahr, das 2027 beginnt?",
+      "answers": [
+        {
+          "text": "Feuer",
+          "correct": true
+        },
+        {
+          "text": "Wasser",
+          "correct": false
+        },
+        {
+          "text": "Metall",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jedes Tierzeichen wird mit einem der fünf Elemente kombiniert, sodass jedes Jahr eine doppelte Prägung hat.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_020",
+      "question": "Woran erinnern die Teigtaschen, die viele Familien in Nordchina zum Neujahr essen?",
+      "answers": [
+        {
+          "text": "An alte Silberbarren",
+          "correct": true
+        },
+        {
+          "text": "An den Vollmond",
+          "correct": false
+        },
+        {
+          "text": "An Laternen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wegen dieser Form stehen sie für Wohlstand im neuen Jahr.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_021",
+      "question": "Warum darf beim chinesischen Neujahrsessen ein Fisch nicht fehlen?",
+      "answers": [
+        {
+          "text": "Das Wort klingt wie Überfluss",
+          "correct": true
+        },
+        {
+          "text": "Er gilt als Lieblingsspeise des Drachen",
+          "correct": false
+        },
+        {
+          "text": "Er soll böse Träume vertreiben",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oft wird bewusst etwas davon übrig gelassen, damit der Überfluss ins nächste Jahr reicht.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_022",
+      "question": "Der Klebreiskuchen Nian Gao gilt als Glücksbringer. Welches Wortspiel steckt dahinter?",
+      "answers": [
+        {
+          "text": "Sein Name klingt wie ein höheres Jahr",
+          "correct": true
+        },
+        {
+          "text": "Sein Name klingt wie viele Kinder",
+          "correct": false
+        },
+        {
+          "text": "Sein Name klingt wie volles Haus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wer ihn isst, wünscht sich, dass es im neuen Jahr aufwärts geht.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_023",
+      "question": "Was sollte man mit den Neujahrs-Nudeln für ein langes Leben möglichst nicht tun?",
+      "answers": [
+        {
+          "text": "Sie durchschneiden",
+          "correct": true
+        },
+        {
+          "text": "Sie mit Stäbchen essen",
+          "correct": false
+        },
+        {
+          "text": "Sie in Brühe kochen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je länger die Nudel, desto länger soll das Leben sein.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_024",
+      "question": "Welche Süßspeise wird beim ersten Vollmond des chinesischen Jahres gegessen und steht für den Zusammenhalt der Familie?",
+      "answers": [
+        {
+          "text": "Runde Klebreisbällchen",
+          "correct": true
+        },
+        {
+          "text": "Gebratene Bananenchips",
+          "correct": false
+        },
+        {
+          "text": "Eckige Mandelkekse",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Im Süden heißen sie Tangyuan, im Norden Yuanxiao.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_025",
+      "question": "Was wächst nach koreanischer Tradition mit jeder Schale der Neujahrssuppe Tteokguk?",
+      "answers": [
+        {
+          "text": "Das Lebensalter um ein Jahr",
+          "correct": true
+        },
+        {
+          "text": "Das Vermögen um eine Münze",
+          "correct": false
+        },
+        {
+          "text": "Die Zahl der Glückstage",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Südkorea hat 2023 die alte Alterszählung offiziell abgeschafft, die Suppe blieb.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_026",
+      "question": "Der vietnamesische Klebreiskuchen Bánh chưng ist quadratisch. Was soll diese Form darstellen?",
+      "answers": [
+        {
+          "text": "Die Erde",
+          "correct": true
+        },
+        {
+          "text": "Das Feuer",
+          "correct": false
+        },
+        {
+          "text": "Das Meer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Der Legende nach gewann Prinz Lang Liêu damit die Nachfolge auf dem Thron.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_027",
+      "question": "Welcher Tag des neuen Jahres gilt in China als gemeinsamer Geburtstag aller Menschen?",
+      "type": "estimate",
+      "answer": 7,
+      "min": 1,
+      "max": 30,
+      "unit": "Tag",
+      "difficulty": "medium",
+      "fun_fact": "Der Tag heißt Renri, Tag des Menschen.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_028",
+      "question": "In Singapur und Malaysia wirft man zum Neujahr gemeinsam etwas in die Höhe. Was?",
+      "answers": [
+        {
+          "text": "Einen bunten Rohfischsalat",
+          "correct": true
+        },
+        {
+          "text": "Eine Handvoll Reiskörner",
+          "correct": false
+        },
+        {
+          "text": "Stücke vom Mondkuchen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Der Brauch heißt Lo Hei: Je höher man den Salat mit den Stäbchen wirft, desto mehr Glück soll es geben.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_029",
+      "question": "Welches gedämpfte Gericht gehört in der Mongolei zum Neujahrstisch?",
+      "answers": [
+        {
+          "text": "Buuz",
+          "correct": true
+        },
+        {
+          "text": "Kimbap",
+          "correct": false
+        },
+        {
+          "text": "Phở",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Es sind gefüllte Teigtaschen, die vor dem Fest in großen Mengen vorbereitet werden.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_030",
+      "question": "In welcher Verpackung wird in China und vielen anderen Ländern Geld zum Neujahr verschenkt?",
+      "answers": [
+        {
+          "text": "In roten Umschlägen",
+          "correct": true
+        },
+        {
+          "text": "In schwarzen Schachteln",
+          "correct": false
+        },
+        {
+          "text": "In weißen Tüchern",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Vietnam heißt das Geschenk Lì xì, auf Kantonesisch Lai see.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_031",
+      "question": "Welche Zahl meidet man bei Geldbeträgen im Neujahrsumschlag, weil sie wie Tod klingt?",
+      "answers": [
+        {
+          "text": "Die Vier",
+          "correct": true
+        },
+        {
+          "text": "Die Zwei",
+          "correct": false
+        },
+        {
+          "text": "Die Sechs",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Manche Gebäude lassen deshalb sogar das entsprechende Stockwerk aus.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_032",
+      "question": "Welche Zahl ist bei Neujahrsgeschenken besonders beliebt, weil sie nach Wohlstand klingt?",
+      "answers": [
+        {
+          "text": "Die Acht",
+          "correct": true
+        },
+        {
+          "text": "Die Drei",
+          "correct": false
+        },
+        {
+          "text": "Die Sieben",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Darum enthalten rote Umschläge gern Beträge mit dieser Ziffer.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_033",
+      "question": "Was sollte man am ersten Tag des neuen Jahres besser nicht tun, um das Glück nicht zu verlieren?",
+      "answers": [
+        {
+          "text": "Den Boden fegen",
+          "correct": true
+        },
+        {
+          "text": "Freunde besuchen",
+          "correct": false
+        },
+        {
+          "text": "Orangen verschenken",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Geputzt wird gründlich vorher, damit das Pech des alten Jahres draußen ist.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_034",
+      "question": "Warum hängt man das Schriftzeichen für Glück an manchen Türen auf den Kopf?",
+      "answers": [
+        {
+          "text": "Umgedreht klingt wie angekommen",
+          "correct": true
+        },
+        {
+          "text": "Es schützt vor nächtlichen Dieben",
+          "correct": false
+        },
+        {
+          "text": "So sieht es wie ein Drache aus",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In kantonesischen Gegenden macht man das meist nicht, weil es nach Ausschütten klingt.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_035",
+      "question": "Wovor hatte das Ungeheuer Nian der Sage nach Angst?",
+      "answers": [
+        {
+          "text": "Vor Rot und lautem Lärm",
+          "correct": true
+        },
+        {
+          "text": "Vor Spiegeln und Stille",
+          "correct": false
+        },
+        {
+          "text": "Vor Wasser und Salz",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Daher stammen viele rote Dekorationen und Feuerwerk zum Fest.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_036",
+      "question": "In welchem Jahr wurde Chinas große Frühlingsfest-Gala erstmals im Fernsehen übertragen?",
+      "type": "estimate",
+      "answer": 1983,
+      "min": 1950,
+      "max": 2020,
+      "unit": "Jahr",
+      "difficulty": "medium",
+      "fun_fact": "Seither läuft sie jedes Jahr am Abend vor Neujahr.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_037",
+      "question": "Was ließ man früher knallen, um Geister zu verjagen, bevor es Schießpulver gab?",
+      "answers": [
+        {
+          "text": "Bambusstangen im Feuer",
+          "correct": true
+        },
+        {
+          "text": "Tontöpfe auf Steinen",
+          "correct": false
+        },
+        {
+          "text": "Trockene Lotusblätter",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Das chinesische Wort für Feuerwerkskörper heißt noch heute wörtlich explodierender Bambus.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_038",
+      "question": "Wie heißt die große chinesische Reisewelle rund um das Neujahrsfest?",
+      "answers": [
+        {
+          "text": "Chunyun",
+          "correct": true
+        },
+        {
+          "text": "Guanxi",
+          "correct": false
+        },
+        {
+          "text": "Qingming",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Millionen Menschen fahren dann heim zur Familie, Zugtickets sind entsprechend begehrt.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_039",
+      "question": "Womit bestechen chinesische Familien traditionell den Küchengott, damit er gut berichtet?",
+      "answers": [
+        {
+          "text": "Mit süßen Speisen",
+          "correct": true
+        },
+        {
+          "text": "Mit scharfem Chili",
+          "correct": false
+        },
+        {
+          "text": "Mit kaltem Tee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Er soll nämlich dem Jadekaiser vom Verhalten des Haushalts berichten.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_040",
+      "question": "In Vietnam reisen die Küchengötter vor dem Neujahrsfest in den Himmel. Worauf reiten sie?",
+      "answers": [
+        {
+          "text": "Auf Karpfen",
+          "correct": true
+        },
+        {
+          "text": "Auf Kranichen",
+          "correct": false
+        },
+        {
+          "text": "Auf Schildkröten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Deshalb setzen viele Familien lebende Karpfen in Teiche und Flüsse frei.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_041",
+      "question": "Der Brauch Xông đất in Vietnam dreht sich um eine bestimmte Person im neuen Jahr. Um wen?",
+      "answers": [
+        {
+          "text": "Den ersten Besucher im Haus",
+          "correct": true
+        },
+        {
+          "text": "Das jüngste Kind der Familie",
+          "correct": false
+        },
+        {
+          "text": "Die älteste Nachbarin",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Man lädt gern jemanden mit gutem Ruf und Erfolg ein, damit sein Glück abfärbt.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_042",
+      "question": "Welche Blüten schmücken zum Neujahrsfest vor allem den Süden Vietnams?",
+      "answers": [
+        {
+          "text": "Gelbe Hoa-mai-Blüten",
+          "correct": true
+        },
+        {
+          "text": "Rote Tulpen",
+          "correct": false
+        },
+        {
+          "text": "Violetter Lavendel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Im Norden des Landes greift man dagegen eher zu rosa Pfirsichblüten.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_043",
+      "question": "Wie begrüßen Kinder in Korea zum Neujahr traditionell die Älteren?",
+      "answers": [
+        {
+          "text": "Mit einer tiefen Verbeugung",
+          "correct": true
+        },
+        {
+          "text": "Mit drei Handklatschern",
+          "correct": false
+        },
+        {
+          "text": "Mit einem Kniff ins Ohr",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Verbeugung heißt Sebae, und dafür gibt es meist Taschengeld.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_044",
+      "question": "Welches Brettspiel mit Wurfstäben wird in Korea gern zum Neujahr gespielt?",
+      "answers": [
+        {
+          "text": "Yutnori",
+          "correct": true
+        },
+        {
+          "text": "Mahjong",
+          "correct": false
+        },
+        {
+          "text": "Sugoroku",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Es eignet sich für alle Altersgruppen, deshalb spielen oft drei Generationen mit.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_045",
+      "question": "Seit welchem Jahr feiert Japan Neujahr offiziell am 1. Januar statt nach dem Mondkalender?",
+      "type": "estimate",
+      "answer": 1873,
+      "min": 1700,
+      "max": 2000,
+      "unit": "Jahr",
+      "difficulty": "hard",
+      "fun_fact": "Die Umstellung gehörte zu den Reformen nach der Meiji-Restauration.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_046",
+      "question": "Beim Löwentanz zum Neujahr holt sich der Löwe etwas, an dem oft ein Geldgeschenk hängt. Was?",
+      "answers": [
+        {
+          "text": "Einen Kopf Salat",
+          "correct": true
+        },
+        {
+          "text": "Eine Ananasscheibe",
+          "correct": false
+        },
+        {
+          "text": "Einen Fächer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Das Pflücken des Grüns heißt Cai Qing, was lautlich an Reichtum erinnert.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_047",
+      "question": "Der Chingay-Umzug in Singapur wurde 1973 als Neujahrsspektakel ins Leben gerufen. Was sollte er ersetzen?",
+      "answers": [
+        {
+          "text": "Das verbotene Feuerwerk",
+          "correct": true
+        },
+        {
+          "text": "Ein abgesagtes Bootsrennen",
+          "correct": false
+        },
+        {
+          "text": "Die alte Laternenschau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Seit 1972 sind Böller dort verboten, der Umzug sollte wieder Lärm und Stimmung bringen.",
+      "category": "Mondneujahr"
+    },
+    {
+      "id": "mondneujahr_de_048",
+      "question": "Welche Frucht verschenkt man beim Neujahrsbesuch gern, weil sie für Glück und Wohlstand steht?",
+      "answers": [
+        {
+          "text": "Mandarinen",
+          "correct": true
+        },
+        {
+          "text": "Stachelbeeren",
+          "correct": false
+        },
+        {
+          "text": "Quitten",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Grund dafür sind die goldene Farbe und der glückverheißende Name.",
+      "category": "Mondneujahr"
+    }
+  ]
+}
