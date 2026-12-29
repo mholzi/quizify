@@ -2,2652 +2,3177 @@
   "name": "Popcultuur",
   "language": "nl",
   "theme": "popculture",
-  "version": "1.1",
+  "version": "2.0",
   "questions": [
     {
-      "id": "pop_nl_001",
-      "question": "Welke film heeft wereldwijd het meeste geld opgebracht (stand 2024)?",
+      "id": "pop_nl_201",
+      "question": "Hoe heet het popje dat Wiske uit Suske en Wiske altijd koestert?",
       "answers": [
         {
-          "text": "Avengers: Endgame",
+          "text": "Annemieke",
           "correct": false
         },
         {
-          "text": "Avatar",
+          "text": "Schanulleke",
           "correct": true
         },
         {
-          "text": "Titanic",
+          "text": "Sofieke",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "James Camerons Avatar bracht meer dan 2,9 miljard dollar op en staat daarmee bovenaan. Ook zijn The Way of Water en Titanic staan in de top vier.",
+      "fun_fact": "Het popje duikt al op in het eerste album van de reeks, Rikki en Wiske in Chocowakije.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_002",
-      "question": "Wat is de best verkochte videogame aller tijden?",
+      "id": "pop_nl_202",
+      "question": "Hoe heet het toestel waarmee professor Barabas Suske en Wiske door de eeuwen flitst?",
       "answers": [
         {
-          "text": "Tetris",
+          "text": "De chronocapsule",
           "correct": false
         },
         {
-          "text": "GTA V",
-          "correct": false
-        },
-        {
-          "text": "Minecraft",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Van Minecraft zijn meer dan 300 miljoen exemplaren verkocht. De Zweed Markus 'Notch' Persson ontwikkelde het oorspronkelijk in zijn eentje.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_003",
-      "question": "Welke video was op YouTube de eerste die een miljard keer werd bekeken?",
-      "answers": [
-        {
-          "text": "Baby van Justin Bieber",
-          "correct": false
-        },
-        {
-          "text": "Gangnam Style van PSY",
+          "text": "De teletijdmachine",
           "correct": true
         },
         {
-          "text": "Despacito van Luis Fonsi",
+          "text": "De tijdtunnel",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Gangnam Style haalde het miljard in 2012. Twee jaar later naderde de teller de grens van 2,1 miljard, waarna YouTube zijn teller moest vergroten.",
+      "fun_fact": "De professor blijft meestal zelf veilig thuis achter het bedieningspaneel en het scherm.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_004",
-      "question": "Wat was de eerste volledig met de computer geanimeerde speelfilm?",
+      "id": "pop_nl_203",
+      "question": "Welk huisdier van Jommeke kan praten?",
       "answers": [
         {
-          "text": "Shrek",
+          "text": "Pekkie, een poedel",
           "correct": false
         },
         {
-          "text": "Toy Story",
-          "correct": true
-        },
-        {
-          "text": "Finding Nemo",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Toy Story kwam in 1995 uit en was van Pixar. Steve Jobs financierde de studio en redde die meerdere keren van het faillissement, tot de film een enorme hit werd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_005",
-      "question": "Welke band heeft wereldwijd de meeste albums verkocht?",
-      "answers": [
-        {
-          "text": "The Rolling Stones",
+          "text": "Choco, een chimpansee",
           "correct": false
         },
         {
-          "text": "Led Zeppelin",
-          "correct": false
-        },
-        {
-          "text": "The Beatles",
+          "text": "Flip, een papegaai",
           "correct": true
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "The Beatles hebben naar schatting 600 miljoen platen verkocht, terwijl ze maar zo'n acht jaar actief waren, van 1962 tot 1970.",
+      "fun_fact": "Flip babbelt graag en veel, en heeft meestal zijn eigen mening over wat er gebeurt.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_006",
-      "question": "Welke dramaserie heeft de meeste Emmy's gewonnen?",
+      "id": "pop_nl_204",
+      "question": "Wat voor hond is Bobbie, de trouwe metgezel van Kuifje?",
       "answers": [
         {
-          "text": "Breaking Bad",
+          "text": "Een ruwharige teckel",
           "correct": false
         },
         {
-          "text": "Game of Thrones",
+          "text": "Een draadharige foxterriër",
           "correct": true
         },
         {
-          "text": "The Sopranos",
+          "text": "Een West Highland-terriër",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In het Frans heet hij Milou, de troetelnaam van een jeugdliefde van tekenaar Hergé.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_205",
+      "question": "Op welke echte geleerde is het uiterlijk van professor Zonnebloem uit Kuifje gebaseerd?",
+      "answers": [
+        {
+          "text": "Albert Einstein",
+          "correct": false
+        },
+        {
+          "text": "Georges Lemaître",
+          "correct": false
+        },
+        {
+          "text": "Auguste Piccard",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De echte Piccard was juist erg lang, terwijl Zonnebloem klein van stuk is.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_206",
+      "question": "Wat kreeg Lucky Luke in zijn mondhoek toen zijn eeuwige sigaret moest verdwijnen?",
+      "answers": [
+        {
+          "text": "Een grassprietje",
+          "correct": true
+        },
+        {
+          "text": "Een lolly",
+          "correct": false
+        },
+        {
+          "text": "Een tandenstoker van zilver",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De sigaret verdween om jongeren niet tot roken aan te zetten.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_207",
+      "question": "Wat was Robbedoes oorspronkelijk voor hij als reporter op avontuur ging?",
+      "answers": [
+        {
+          "text": "Krantenjongen op straat",
+          "correct": false
+        },
+        {
+          "text": "Matroos op een vrachtschip",
+          "correct": false
+        },
+        {
+          "text": "Piccolo in een hotel",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In sommige vroege bladen heette de strip daarom Pit en Piccolo.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_208",
+      "question": "Waar werkt de stripfiguur Guust Flater, waar hij de ene ramp na de andere veroorzaakt?",
+      "answers": [
+        {
+          "text": "Op de redactie van een stripblad",
+          "correct": true
+        },
+        {
+          "text": "Op een postkantoor",
+          "correct": false
+        },
+        {
+          "text": "In een speelgoedfabriek",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Guust was in 1957 eigenlijk alleen bedoeld als tekeningetje bij de rubrieken van het blad Robbedoes.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_209",
+      "question": "Wat draagt de Vlaamse stripheld Nero achter zijn oren?",
+      "answers": [
+        {
+          "text": "Ganzenveren",
+          "correct": false
+        },
+        {
+          "text": "Blaadjes laurier",
+          "correct": true
+        },
+        {
+          "text": "Potloden",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Game of Thrones won in totaal 59 Emmy's. Ondanks het omstreden laatste seizoen is het de meest bekroonde dramaserie in de geschiedenis van de Emmy's.",
+      "fun_fact": "Daarmee verwijst tekenaar Marc Sleen naar de Romeinse keizer aan wie zijn held zijn naam dankt.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_007",
-      "question": "Welke acteur kreeg postuum een Oscar voor zijn rol als de Joker?",
+      "id": "pop_nl_210",
+      "question": "Wie bedacht de naam van Tom Poes, de stripheld van Marten Toonder?",
       "answers": [
         {
-          "text": "Jack Nicholson",
-          "correct": false
-        },
-        {
-          "text": "Joaquin Phoenix",
-          "correct": false
-        },
-        {
-          "text": "Heath Ledger",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Heath Ledger overleed in januari 2008, zes maanden voor de première van The Dark Knight. Ter voorbereiding sloot hij zich wekenlang op in een hotelkamer.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_008",
-      "question": "Wat deed Nintendo voordat het videogames ging maken?",
-      "answers": [
-        {
-          "text": "Speelkaarten maken",
+          "text": "Zijn vrouw Phiny Dick",
           "correct": true
         },
         {
-          "text": "Elektronica produceren",
+          "text": "Zijn broer Jan Gerhard",
           "correct": false
         },
         {
-          "text": "Speelgoed maken",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Nintendo werd in 1889 opgericht en maakte traditionele Japanse hanafuda-speelkaarten. Het duurde bijna een eeuw voor het een gamegigant werd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_009",
-      "question": "Hoe werd bijna de hele film Toy Story 2 van per ongeluk wissen gered?",
-      "answers": [
-        {
-          "text": "Een back-up op de computer van een medewerker thuis redde de film",
-          "correct": true
-        },
-        {
-          "text": "De film moest volledig opnieuw geanimeerd worden",
-          "correct": false
-        },
-        {
-          "text": "Een IT-specialist haalde de data terug",
+          "text": "Zijn uitgever bij de krant",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Een verkeerd getypt commando wiste 90% van de film. Technisch leider Galyn Susman had toevallig een kopie thuis, omdat ze na de geboorte van haar kind vanuit huis werkte.",
+      "fun_fact": "Ze kwam op het idee toen ze met tompoezen thuiskwam, een uur voor Toonder naar De Telegraaf moest.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_010",
-      "question": "Welke streamingdienst maakte de eerste serie die de Emmy voor beste drama won?",
+      "id": "pop_nl_211",
+      "question": "Welk woord, nu gewoon Nederlands, werd bekend door de Bommelstrips van Marten Toonder?",
       "answers": [
         {
-          "text": "Amazon Prime Video",
+          "text": "Flierefluiter",
           "correct": false
         },
         {
-          "text": "Netflix",
-          "correct": false
-        },
-        {
-          "text": "Hulu",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "The Handmaid's Tale van Hulu won in 2017 als eerste streamingserie de Emmy voor beste drama. Netflix volgde pas later met The Crown.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_011",
-      "question": "Welke artiest heeft de meeste nummer 1-hits in de Amerikaanse Billboard-hitlijsten?",
-      "answers": [
-        {
-          "text": "Elvis Presley",
-          "correct": false
-        },
-        {
-          "text": "The Beatles",
+          "text": "Minkukel",
           "correct": true
         },
         {
-          "text": "Michael Jackson",
+          "text": "Kwajongen",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "The Beatles houden het record met 20 nummer 1-hits in de VS. Op één dag in april 1964 bezetten ze tegelijk de hele top vijf van de Hot 100.",
+      "fun_fact": "Ook woorden als denkraam, bovenbaas en zielknijper komen uit zijn verhalen.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_013",
-      "question": "In welk land is Tetris uitgevonden?",
+      "id": "pop_nl_212",
+      "question": "In welke stripreeks van Peyo doken de Smurfen voor het eerst op als bijfiguren?",
       "answers": [
         {
-          "text": "De Sovjet-Unie",
+          "text": "Steven Sterk",
+          "correct": false
+        },
+        {
+          "text": "Poesje Poe",
+          "correct": false
+        },
+        {
+          "text": "Johan en Pirrewiet",
           "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hun eerste verschijning was in 1958 in het blad Robbedoes, in een verhaal over een toverfluit.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_213",
+      "question": "In wat voor gebouw, ontworpen door Victor Horta, zit het Belgisch Stripcentrum in Brussel?",
+      "answers": [
+        {
+          "text": "Een vroeger postkantoor",
+          "correct": false
+        },
+        {
+          "text": "Een vroeger stoffenwarenhuis",
+          "correct": true
+        },
+        {
+          "text": "Een vroegere chocoladefabriek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het art-nouveaupand uit 1905 werd gebouwd voor stoffenhandelaar Charles Waucquez.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_214",
+      "question": "Onder welk codenummer werkt Hendrik IJzerbroot, de geheim agent uit de Nederlandse strip van Martin Lodewijk?",
+      "answers": [
+        {
+          "text": "707",
+          "correct": false
+        },
+        {
+          "text": "144",
+          "correct": false
+        },
+        {
+          "text": "327",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "IJzerbroot werkt voor de Nederlandse Geheime Dienst.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_215",
+      "question": "In welk damesblad verscheen de strip Jan, Jans en de kinderen van Jan Kruis voor het eerst?",
+      "answers": [
+        {
+          "text": "Libelle",
+          "correct": true
+        },
+        {
+          "text": "Margriet",
+          "correct": false
+        },
+        {
+          "text": "Flair",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De eerste aflevering verscheen eind 1970. Een rode kater hoort bij het vaste gezin.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_216",
+      "question": "In welk Frans stripblad beleefde Asterix zijn allereerste avontuur?",
+      "answers": [
+        {
+          "text": "Spirou",
+          "correct": false
+        },
+        {
+          "text": "Vaillant",
+          "correct": false
+        },
+        {
+          "text": "Pilote",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het eerste album heette Astérix le Gaulois, in het Nederlands Asterix de Galliër.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_217",
+      "question": "Welke Gentse gamestudio maakte het bekroonde rollenspel Baldur's Gate 3?",
+      "answers": [
+        {
+          "text": "Larian Studios",
+          "correct": true
+        },
+        {
+          "text": "Guerrilla Games",
+          "correct": false
+        },
+        {
+          "text": "Vlambeer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De studio werd in Gent opgericht en groeide uit tot een internationaal bedrijf.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_218",
+      "question": "In welke stad zit Guerrilla Games, de studio achter Killzone en Horizon?",
+      "answers": [
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Utrecht",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Horizon Zero Dawn uit 2017 leverde de makers een Gouden Kalf op.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_219",
+      "question": "Waarop baseerde bedenker Toru Iwatani mede de vorm van Pac-Man?",
+      "answers": [
+        {
+          "text": "Een pizza met een punt eruit",
+          "correct": true
+        },
+        {
+          "text": "Een maan in het eerste kwartier",
+          "correct": false
+        },
+        {
+          "text": "Een geopende zak chips",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zelf zei hij dat hij ook het Japanse teken voor mond ronder had gemaakt.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_220",
+      "question": "Onder welke naam ging Mario door het leven in de oorspronkelijke arcadegame Donkey Kong?",
+      "answers": [
+        {
+          "text": "Carpenter Joe",
+          "correct": false
+        },
+        {
+          "text": "Jumpman",
+          "correct": true
+        },
+        {
+          "text": "Mister Mustache",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In die eerste game was hij nog timmerman, geen loodgieter.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_221",
+      "question": "Waarom gaan de aliens in Space Invaders steeds sneller naarmate je er meer neerschiet?",
+      "answers": [
+        {
+          "text": "De speelautomaat werd steeds warmer",
+          "correct": false
+        },
+        {
+          "text": "De maker wilde kortere speelbeurten",
+          "correct": false
+        },
+        {
+          "text": "De processor kreeg minder te tekenen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Maker Tomohiro Nishikado merkte dat effect tijdens het programmeren en liet het erin.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_222",
+      "question": "Naar wie is het roze Nintendofiguurtje Kirby mede vernoemd?",
+      "answers": [
+        {
+          "text": "Een Japanse tekenaar",
+          "correct": false
+        },
+        {
+          "text": "Een Amerikaanse advocaat",
+          "correct": true
+        },
+        {
+          "text": "Een Engelse astronaut",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Advocaat John Kirby had Nintendo verdedigd in een rechtszaak over Donkey Kong.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_223",
+      "question": "Hoe heet de brabbeltaal die de poppetjes in The Sims spreken?",
+      "answers": [
+        {
+          "text": "Simspeak",
+          "correct": false
+        },
+        {
+          "text": "Simperanto",
+          "correct": false
+        },
+        {
+          "text": "Simlish",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De speler stuurt de Sims aan en regelt hun huis, werk en relaties.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_224",
+      "question": "Door welke fout ontstond de Creeper, het ontploffende monster uit Minecraft?",
+      "answers": [
+        {
+          "text": "Een mislukt model van een varken",
+          "correct": true
+        },
+        {
+          "text": "Een omgevallen model van een boom",
+          "correct": false
+        },
+        {
+          "text": "Een verkleurd model van een zombie",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Lengte en hoogte van het varken waren verwisseld, en maker Markus Persson vond het resultaat mooi griezelig.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_225",
+      "question": "Naar wie is prinses Zelda uit de Nintendogames vernoemd?",
+      "answers": [
+        {
+          "text": "De dochter van componist Koji Kondo",
+          "correct": false
+        },
+        {
+          "text": "De moeder van ontwerper Shigeru Miyamoto",
+          "correct": false
+        },
+        {
+          "text": "De vrouw van schrijver F. Scott Fitzgerald",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zelda Fitzgerald was zelf schrijfster en schilderes. Miyamoto vond de naam prettig en gewichtig klinken.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_226",
+      "question": "Waarvoor stonden de letters van de Nederlandse winkelketen HEMA oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Hollandsche Eenheidsprijzen Maatschappij Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Hollandse Eerste Magazijnen Associatie",
+          "correct": false
+        },
+        {
+          "text": "Handelshuis voor Eenvoudige Moderne Artikelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bij de opening in 1926 ging het om vaste lage prijzen: alles kostte 25 of 50 cent.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_227",
+      "question": "Welke beroemde Nederlandse reclamekreet hoort bij verzekeraar Centraal Beheer?",
+      "answers": [
+        {
+          "text": "Daar plukt u de vruchten van",
+          "correct": false
+        },
+        {
+          "text": "Even Apeldoorn bellen",
+          "correct": true
+        },
+        {
+          "text": "Wij regelen het wel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De slogan wordt al sinds 1985 gebruikt en bij het kantoor in Apeldoorn staat zelfs een reusachtige telefoon.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_228",
+      "question": "Welke naam ontbreekt in de bekende slogan 'Wij van ... adviseren ...'?",
+      "answers": [
+        {
+          "text": "WC-eend",
+          "correct": true
+        },
+        {
+          "text": "Glassex",
+          "correct": false
+        },
+        {
+          "text": "Biotex",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De slagzin dateert van 1989 en wordt nog altijd gebruikt om partijdig advies te bespotten.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_229",
+      "question": "Wat was de vaste uitroep van Loeki de Leeuw, het figuurtje tussen de Nederlandse tv-reclames?",
+      "answers": [
+        {
+          "text": "Potverdorie",
+          "correct": false
+        },
+        {
+          "text": "Asjemenou",
+          "correct": true
+        },
+        {
+          "text": "Sapperloot",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Loeki kwam uit de studio van Joop Geesink en zei verder nauwelijks iets.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_230",
+      "question": "Welke drank maakte van Joris Driepinter in oude reclames een krachtpatser die een olifant kon optillen?",
+      "answers": [
+        {
+          "text": "Limonade",
+          "correct": false
+        },
+        {
+          "text": "Appelsap",
+          "correct": false
+        },
+        {
+          "text": "Melk",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Later bleek de campagne vooral bedoeld om iets te doen aan de Europese melkplas.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_231",
+      "question": "Met welke zin prijst Chocomel zich al heel lang aan op de verpakking?",
+      "answers": [
+        {
+          "text": "De lekkerste van het land",
+          "correct": false
+        },
+        {
+          "text": "De enige echte",
+          "correct": true
+        },
+        {
+          "text": "Zo van de koe",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het merk werd in 1932 geregistreerd en was lange tijd in handen van Nutricia.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_232",
+      "question": "Wat staat er op het klassieke cacaoblik dat beroemd werd om het plaatje-in-een-plaatje?",
+      "answers": [
+        {
+          "text": "Een bakker met een grote pan",
+          "correct": false
+        },
+        {
+          "text": "Een jongen met een melkkan",
+          "correct": false
+        },
+        {
+          "text": "Een verpleegster met een dienblad",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ze houdt een blad met hetzelfde blik, waarop ze weer staat. Dit heet het droste-effect.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_233",
+      "question": "In welke stad wordt KING pepermunt van oudsher gemaakt?",
+      "answers": [
+        {
+          "text": "Sneek",
+          "correct": true
+        },
+        {
+          "text": "Deventer",
+          "correct": false
+        },
+        {
+          "text": "Zwolle",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Tonnemafabriek daar maakte ook de RANG-rollen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_234",
+      "question": "In welke stad wordt de stroopwafel volgens de overlevering voor het eerst gebakken?",
+      "answers": [
+        {
+          "text": "Delft",
+          "correct": false
+        },
+        {
+          "text": "Alkmaar",
+          "correct": false
+        },
+        {
+          "text": "Gouda",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dat gebeurde in de negentiende eeuw. De afgesneden randjes zijn als snippers apart te koop.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_235",
+      "question": "Welk programma bracht de misstanden in de cacao-industrie aan het licht die leidden tot Tony's Chocolonely?",
+      "answers": [
+        {
+          "text": "Keuringsdienst van Waarde",
+          "correct": true
+        },
+        {
+          "text": "Kassa",
+          "correct": false
+        },
+        {
+          "text": "Radar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Journalist Teun van de Keuken deed daarna zelfs aangifte tegen zichzelf omdat hij chocolade had gegeten.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_236",
+      "question": "Met welke Amerikaanse tekenfilmfiguren waren de flippo's uit de zakken chips van Smiths versierd?",
+      "answers": [
+        {
+          "text": "De Flintstones",
+          "correct": false
+        },
+        {
+          "text": "De Looney Tunes",
+          "correct": true
+        },
+        {
+          "text": "De Muppets",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De rage barstte in 1995 los in Nederland en België.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_237",
+      "question": "Welk dier is al sinds jaar en dag het embleem van het Belgische bier Jupiler?",
+      "answers": [
+        {
+          "text": "Een stier",
+          "correct": true
+        },
+        {
+          "text": "Een hert",
+          "correct": false
+        },
+        {
+          "text": "Een everzwijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het bier wordt gebrouwen in Jupille-sur-Meuse, bij Luik.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_238",
+      "question": "Welk dier diende als embleem toen de gebroeders Delhaize hun Belgische winkelbedrijf begonnen?",
+      "answers": [
+        {
+          "text": "Een olifant",
+          "correct": false
+        },
+        {
+          "text": "Een leeuw",
+          "correct": true
+        },
+        {
+          "text": "Een haan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Belgische Leeuw zit nog altijd in het logo van de supermarktketen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_239",
+      "question": "Onder welke naam kennen veel landen het speculaasje van het Belgische Lotus?",
+      "answers": [
+        {
+          "text": "Speculoo",
+          "correct": false
+        },
+        {
+          "text": "Lotella",
+          "correct": false
+        },
+        {
+          "text": "Biscoff",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam is een samentrekking van 'biscuit' en 'coffee'.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_240",
+      "question": "Welk diertje hangt traditioneel als sleutelhanger aan de tassen van het Antwerpse merk Kipling?",
+      "answers": [
+        {
+          "text": "Een wollig schaapje",
+          "correct": false
+        },
+        {
+          "text": "Een harig aapje",
+          "correct": true
+        },
+        {
+          "text": "Een pluchen koala",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het merk werd in 1987 in Antwerpen opgericht.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_241",
+      "question": "Wat maakt het Brusselse huis Delvaux, opgericht in 1829, vooral?",
+      "answers": [
+        {
+          "text": "Kristallen glazen",
+          "correct": false
+        },
+        {
+          "text": "Kanten tafellinnen",
+          "correct": false
+        },
+        {
+          "text": "Luxe leren handtassen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het geldt als het oudste luxehuis voor fijn leerwerk ter wereld.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_242",
+      "question": "Hoe zag de eerste versie van Rietvelds beroemde Rood-blauwe stoel er rond 1918 uit?",
+      "answers": [
+        {
+          "text": "Onbeschilderd hout",
+          "correct": true
+        },
+        {
+          "text": "Helemaal wit gelakt",
+          "correct": false
+        },
+        {
+          "text": "Zwart met gouden randen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De bekende kleuren rood, blauw, geel en zwart werden pas omstreeks 1923 aangebracht.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_243",
+      "question": "Met welke behandeling van klassieke meubels werd de Nederlandse ontwerper Maarten Baas in 2002 beroemd?",
+      "answers": [
+        {
+          "text": "Hij bevroor ze",
+          "correct": false
+        },
+        {
+          "text": "Hij liet ze roesten",
+          "correct": false
+        },
+        {
+          "text": "Hij verbrandde ze",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Voor zijn project Where There's Smoke ging zelfs een stoel van Rietveld in de vlammen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_244",
+      "question": "Het Atomium in Brussel stelt een sterk vergroot kristalrooster voor. Van welk metaal?",
+      "answers": [
+        {
+          "text": "IJzer",
+          "correct": true
+        },
+        {
+          "text": "Koper",
+          "correct": false
+        },
+        {
+          "text": "Aluminium",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bollen en buizen zijn een vergroting van 165 miljard keer, gebouwd voor Expo 58.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_245",
+      "question": "Met welke techniek zorgde de Nederlandse modeontwerpster Iris van Herpen voor een primeur op de catwalk?",
+      "answers": [
+        {
+          "text": "Lasergravure op leer",
+          "correct": false
+        },
+        {
+          "text": "3D-printen",
+          "correct": true
+        },
+        {
+          "text": "Weven met glasvezel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook zangeres Björk droeg jurken uit haar collecties.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_246",
+      "question": "Met welk kledingstuk uit 1974 werd de in Brussel geboren Diane von Fürstenberg vooral beroemd?",
+      "answers": [
+        {
+          "text": "De wikkeljurk",
+          "correct": true
+        },
+        {
+          "text": "De minirok",
+          "correct": false
+        },
+        {
+          "text": "De trenchcoat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar eerste echtgenoot was een Duitse prins, Egon von Fürstenberg, en zijn naam bleef aan haar merk verbonden.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_247",
+      "question": "Naar welke stad trokken de Antwerpse Zes in 1986 voor hun internationale doorbraak?",
+      "answers": [
+        {
+          "text": "Milaan",
+          "correct": false
+        },
+        {
+          "text": "Londen",
+          "correct": true
+        },
+        {
+          "text": "New York",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zes studeerden aan de Koninklijke Academie voor Schone Kunsten in Antwerpen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_248",
+      "question": "Hoe wordt kleding van de Belgische ontwerper Martin Margiela vaak herkend, terwijl zijn naam er niet op staat?",
+      "answers": [
+        {
+          "text": "Aan een geel knoopje op de kraag",
+          "correct": false
+        },
+        {
+          "text": "Aan een rode rits onderaan",
+          "correct": false
+        },
+        {
+          "text": "Aan vier steken op de rug",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Anonimiteit was zijn handelsmerk: het modehuis gebruikte witte labels en cijfers.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_249",
+      "question": "Hoe heet het bekende damesparfum van het Nederlandse modeduo Viktor & Rolf?",
+      "answers": [
+        {
+          "text": "Petal Storm",
+          "correct": false
+        },
+        {
+          "text": "Flowerbomb",
+          "correct": true
+        },
+        {
+          "text": "Rose Rocket",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Viktor Horsting en Rolf Snoeren ontmoetten elkaar op de kunsthogeschool in Arnhem.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_250",
+      "question": "Wat wilde de Nederlandse bedenker van Kapla oorspronkelijk bouwen toen hij zijn houten plankjes ontwierp?",
+      "answers": [
+        {
+          "text": "Een brug voor zijn modeltrein",
+          "correct": false
+        },
+        {
+          "text": "Een vogelhuis met torens",
+          "correct": false
+        },
+        {
+          "text": "Een kasteel op schaal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De naam komt van 'kabouterplankjes' en alle plankjes hebben precies dezelfde vorm.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_251",
+      "question": "In welke omstandigheid bedacht Jacques Mogendorff in 1942 de Nederlandse versie van Stratego?",
+      "answers": [
+        {
+          "text": "Als Joodse onderduiker",
+          "correct": true
+        },
+        {
+          "text": "Als soldaat aan het front",
+          "correct": false
+        },
+        {
+          "text": "Als matroos op zee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In 1958 verkocht hij het spel aan de voorloper van Jumbo.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_252",
+      "question": "Wat gooien de Gilles tijdens het carnaval van Binche naar het publiek?",
+      "answers": [
+        {
+          "text": "Appels",
+          "correct": false
+        },
+        {
+          "text": "Broodjes",
+          "correct": false
+        },
+        {
+          "text": "Sinaasappels",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Gilles vallen op door hun kleurrijke pak, houten schoeisel en wassen maskers.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_253",
+      "question": "Hoe heten de slonzig als vrouw verklede mannen die op carnavalsdinsdag door Aalst trekken?",
+      "answers": [
+        {
+          "text": "Voil Jeanetten",
+          "correct": true
+        },
+        {
+          "text": "Vuile Mietjes",
+          "correct": false
+        },
+        {
+          "text": "Sjieke Madammen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op maandag hoort bij het Aalsterse feest ook de ajuinenworp, een regen van uien.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_254",
+      "question": "Welke naam krijgt 's-Hertogenbosch tijdens carnaval?",
+      "answers": [
+        {
+          "text": "Lampegat",
+          "correct": false
+        },
+        {
+          "text": "Oeteldonk",
+          "correct": true
+        },
+        {
+          "text": "Kruikenstad",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De stad doet dan alsof ze een dorp is, met een eigen prins die Amadeiro heet.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_255",
+      "question": "Welke badplaats is te zien op het reusachtige ronde schilderij Panorama Mesdag in Den Haag?",
+      "answers": [
+        {
+          "text": "Scheveningen",
+          "correct": true
+        },
+        {
+          "text": "Zandvoort",
+          "correct": false
+        },
+        {
+          "text": "Domburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Schilder Hendrik Willem Mesdag huurde er vaak een kamer met uitzicht op zee.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_256",
+      "question": "Waar verwijst de naam van het Terschellingse festival Oerol naar?",
+      "answers": [
+        {
+          "text": "Een oude vissersboot",
+          "correct": false
+        },
+        {
+          "text": "Vee dat overal mag grazen",
+          "correct": true
+        },
+        {
+          "text": "Een lied over de zee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Oerol is Terschellings voor 'overal': de tijd dat het vee vrij over het eiland liep.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_257",
+      "question": "Met welke soort bloemen worden de praalwagens van het corso in Zundert versierd?",
+      "answers": [
+        {
+          "text": "Tulpen",
+          "correct": false
+        },
+        {
+          "text": "Rozen",
+          "correct": false
+        },
+        {
+          "text": "Dahlia's",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het corso ontstond in de jaren dertig; in het begin reden er vooral versierde fietsen en steppen mee.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_258",
+      "question": "Wat wordt er tijdens de Kattenstoet in Ieper van het Belfort gegooid?",
+      "answers": [
+        {
+          "text": "Zakjes snoep",
+          "correct": false
+        },
+        {
+          "text": "Pluchen katten",
+          "correct": true
+        },
+        {
+          "text": "Papieren vogels",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vroeger ging het om levende dieren, een gebruik dat tot 1817 doorging.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_259",
+      "question": "Wat moeten de burgemeester en schepenen van Geraardsbergen drinken voor de krakelingenworp?",
+      "answers": [
+        {
+          "text": "Bier met een rauw ei",
+          "correct": false
+        },
+        {
+          "text": "Jenever met peper",
+          "correct": false
+        },
+        {
+          "text": "Wijn met een levend visje",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze drinken uit een eeuwenoude zilveren coupe; daarna worden duizenden krakelingen gegooid.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_260",
+      "question": "Tegen welk monster vecht Sint-Joris tijdens de Doudou in Bergen?",
+      "answers": [
+        {
+          "text": "Een draak",
+          "correct": true
+        },
+        {
+          "text": "Een reuzenslang",
+          "correct": false
+        },
+        {
+          "text": "Een weerwolf",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het schouwspel heet de Lumeçon en hoort bij het feest op Drievuldigheidszondag.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_261",
+      "question": "In welke Belgische stad trekt het Ros Beiaard met de Vier Heemskinderen door de straten?",
+      "answers": [
+        {
+          "text": "Sint-Niklaas",
+          "correct": false
+        },
+        {
+          "text": "Tongeren",
+          "correct": false
+        },
+        {
+          "text": "Dendermonde",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het paard uit de sage is daar het middelpunt van een ommegang die maar om de tien jaar plaatsvindt.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_262",
+      "question": "Wat doen de deelnemers aan het vlöggeln, een paasgebruik in het Twentse Ootmarsum?",
+      "answers": [
+        {
+          "text": "Hand in hand door het stadje slingeren",
+          "correct": true
+        },
+        {
+          "text": "Eieren van een heuvel laten rollen",
+          "correct": false
+        },
+        {
+          "text": "Met fakkels om het meer varen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De sliert trekt onder paasliederen zelfs dwars door huizen en cafés.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_263",
+      "question": "Wie begon in 1977 op Prinsjesdag met opvallende hoeden, waarmee de hoedjesparade ontstond?",
+      "answers": [
+        {
+          "text": "Neelie Kroes",
+          "correct": false
+        },
+        {
+          "text": "Erica Terpstra",
+          "correct": true
+        },
+        {
+          "text": "Els Borst",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze zei dat ze de grijze massa in de Ridderzaal wilde veranderen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_264",
+      "question": "Welke kleur muts krijgen deelnemers aan de door Unox gesponsorde nieuwjaarsduiken?",
+      "answers": [
+        {
+          "text": "Oranje",
+          "correct": true
+        },
+        {
+          "text": "Blauw",
+          "correct": false
+        },
+        {
+          "text": "Geel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De muts helpt ook de redders: blijft er eentje eenzaam drijven, dan is dat alarm.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_265",
+      "question": "Wat voor zaadjes zitten er onder het suikerlaagje van de muisjes op de geboortebeschuit?",
+      "answers": [
+        {
+          "text": "Venkelzaadjes",
+          "correct": false
+        },
+        {
+          "text": "Anijszaadjes",
+          "correct": true
+        },
+        {
+          "text": "Komijnzaadjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bij de geboorte van een jongen zijn blauwe muisjes gebruikelijk.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_266",
+      "question": "Welke leeftijd bereik je in de Lage Landen als je 'Abraham of Sara ziet'?",
+      "answers": [
+        {
+          "text": "40 jaar",
+          "correct": false
+        },
+        {
+          "text": "65 jaar",
+          "correct": false
+        },
+        {
+          "text": "50 jaar",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De uitdrukking gaat terug op een Bijbelpassage in het evangelie van Johannes. Soms komt er een pop voor het huis.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_267",
+      "question": "Wat wordt er in het koningsbrood van Driekoningen verstopt om de 'koning' van de dag aan te wijzen?",
+      "answers": [
+        {
+          "text": "Een knikker",
+          "correct": false
+        },
+        {
+          "text": "Een boon",
+          "correct": true
+        },
+        {
+          "text": "Een kruidnagel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Soms wordt in plaats daarvan een muntstuk gebruikt.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_268",
+      "question": "Uit welke Jiddische en Hebreeuwse bron komt het Nederlandse woord 'mazzel' voort?",
+      "answers": [
+        {
+          "text": "Een woord voor brood en welvaart",
+          "correct": false
+        },
+        {
+          "text": "Een woord voor handdruk en afspraak",
+          "correct": false
+        },
+        {
+          "text": "Een woord voor sterrenbeeld en geluk",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Via 'mazzal', gesternte, kwam het bij ons als woord voor geluk en later ook als groet.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_269",
+      "question": "Wat heeft Vlaanderen in 2014 officieel als cultureel erfgoed erkend?",
+      "answers": [
+        {
+          "text": "Het frietkot",
+          "correct": true
+        },
+        {
+          "text": "De wafelkraam",
+          "correct": false
+        },
+        {
+          "text": "De ijskar",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In 2016 erkende ook de Franstalige Gemeenschap de Belgische frietcultuur als meesterwerk van haar immaterieel erfgoed.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_270",
+      "question": "Welk gebruik was typisch voor Hyves, het Nederlandse sociale netwerk dat rond 2010 enorm populair was?",
+      "answers": [
+        {
+          "text": "Elkaar porren geven",
+          "correct": false
+        },
+        {
+          "text": "Elkaar sterren toekennen",
+          "correct": false
+        },
+        {
+          "text": "Elkaar krabbels sturen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hyves ging in 2004 van start; eind 2013 werd het eerst een spelletjesplatform.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_271",
+      "question": "Uit welk land komt de maker van Wordfeud, het woordspel dat ook hier massaal op telefoons werd gespeeld?",
+      "answers": [
+        {
+          "text": "Noorwegen",
+          "correct": true
+        },
+        {
+          "text": "Estland",
+          "correct": false
+        },
+        {
+          "text": "IJsland",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De spelregels lijken sterk op Scrabble, maar de letterwaarden verschillen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_272",
+      "question": "Volgens de sage hakte Brabo de hand van de reus Antigoon af. Wat deed hij daarna met die hand?",
+      "answers": [
+        {
+          "text": "Hij begroef ze onder een eik",
+          "correct": false
+        },
+        {
+          "text": "Hij wierp ze in de Schelde",
+          "correct": true
+        },
+        {
+          "text": "Hij schonk ze aan de keizer",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Antigoon zou zelf de handen hebben afgehakt van wie weigerde hem te betalen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_273",
+      "question": "Over welke periode spelen de gebeurtenissen in De avonden van Gerard Reve zich af?",
+      "answers": [
+        {
+          "text": "Tien winterdagen",
+          "correct": true
+        },
+        {
+          "text": "Eén zomermaand",
+          "correct": false
+        },
+        {
+          "text": "Een heel schooljaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "We volgen kantoorklerk Frits van Egters in december 1946, van dag tot dag.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_274",
+      "question": "In welke handel doet Droogstoppel, de beroemde zelfingenomen verteller uit Max Havelaar?",
+      "answers": [
+        {
+          "text": "Tabak",
+          "correct": false
+        },
+        {
+          "text": "Koffie",
+          "correct": true
+        },
+        {
+          "text": "Suiker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De volledige titel van het boek verwijst naar de veilingen van de Nederlandsche Handel-Maatschappij.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_275",
+      "question": "Waarin moet de kantoorklerk Laarmans handelen in de novelle van Willem Elsschot?",
+      "answers": [
+        {
+          "text": "Franse wijn",
+          "correct": false
+        },
+        {
+          "text": "Deense boter",
+          "correct": false
+        },
+        {
+          "text": "Edammer kaas",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Elsschot, echte naam Alfons de Ridder, was zelf reclameman.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_276",
+      "question": "Welk beroep heeft de naamloze verteller in Turks fruit van Jan Wolkers?",
+      "answers": [
+        {
+          "text": "Fotograaf",
+          "correct": false
+        },
+        {
+          "text": "Beeldhouwer",
+          "correct": true
+        },
+        {
+          "text": "Leraar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De roman uit 1969 draait om zijn stormachtige relatie met Olga.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_277",
+      "question": "Waar vindt het grootste deel van de gesprekken in de roman Het diner van Herman Koch plaats?",
+      "answers": [
+        {
+          "text": "Op een zeilboot",
+          "correct": false
+        },
+        {
+          "text": "In een vakantiehuis",
+          "correct": false
+        },
+        {
+          "text": "In een chic restaurant",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Twee broers en hun vrouwen praten er over een misdaad van hun kinderen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_278",
+      "question": "Waarnaar gaat de hoofdpersoon van Nooit meer slapen van W.F. Hermans op zoek in het hoge noorden van Noorwegen?",
+      "answers": [
+        {
+          "text": "Meteorietkraters",
+          "correct": true
+        },
+        {
+          "text": "Een scheepswrak",
+          "correct": false
+        },
+        {
+          "text": "Een verdwenen dorp",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Alfred Issendorf trekt door Finnmark, waar de zon 's zomers niet ondergaat.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_279",
+      "question": "Welke Vlaamse schrijver werkte de herinneringen van zijn grootvader aan de Eerste Wereldoorlog uit in Oorlog en terpentijn?",
+      "answers": [
+        {
+          "text": "Erwin Mortier",
+          "correct": false
+        },
+        {
+          "text": "Tom Lanoye",
+          "correct": false
+        },
+        {
+          "text": "Stefan Hertmans",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De grootvader in kwestie heette Urbain Martien.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_280",
+      "question": "Van welke Vlaamse schrijver wordt gezegd dat 'hij zijn volk leerde lezen'?",
+      "answers": [
+        {
+          "text": "Hendrik Conscience",
+          "correct": true
+        },
+        {
+          "text": "Stijn Streuvels",
+          "correct": false
+        },
+        {
+          "text": "Ernest Claes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijn bekendste roman is De leeuw van Vlaanderen, over de Guldensporenslag.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_281",
+      "question": "Wie won in 2020 als eerste Nederlandse auteur de International Booker Prize, met de vertaling van De avond is ongemak?",
+      "answers": [
+        {
+          "text": "Tommy Wieringa",
+          "correct": false
+        },
+        {
+          "text": "Marieke Lucas Rijneveld",
+          "correct": true
+        },
+        {
+          "text": "Arnon Grunberg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Engelse vertaling was van Michele Hutchison, die de prijs mee ontving.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_282",
+      "question": "In welk Zeeuws-Vlaams stadje woonde de onderwijzer Van Dale, naamgever van het dikke woordenboek?",
+      "answers": [
+        {
+          "text": "Sluis",
+          "correct": true
+        },
+        {
+          "text": "Hulst",
+          "correct": false
+        },
+        {
+          "text": "Aardenburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hij was daar ook archivaris, en zijn vader was er peperkoekbakker.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_283",
+      "question": "In welke stad werd de wereldberoemde danseres en vermeende spionne Mata Hari geboren?",
+      "answers": [
+        {
+          "text": "Groningen",
+          "correct": false
+        },
+        {
+          "text": "Leeuwarden",
+          "correct": true
+        },
+        {
+          "text": "Zwolle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Als Margaretha Zelle woonde ze later enkele jaren op Java en Sumatra.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_284",
+      "question": "In welke Brusselse gemeente werd filmster Audrey Hepburn geboren?",
+      "answers": [
+        {
+          "text": "Ukkel",
+          "correct": false
+        },
+        {
+          "text": "Schaarbeek",
+          "correct": false
+        },
+        {
+          "text": "Elsene",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Haar moeder was een Nederlandse barones, Ella van Heemstra.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_285",
+      "question": "Voor welke reeks pockets ontwierp Dick Bruna, de vader van nijntje, honderden omslagen?",
+      "answers": [
+        {
+          "text": "Salamander",
+          "correct": false
+        },
+        {
+          "text": "Zwarte Beertjes",
+          "correct": true
+        },
+        {
+          "text": "Prisma Juniores",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij tekende onder meer omslagen voor thrillers van Havank en Simenon.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_286",
+      "question": "Wat betekent 'leg godt', de Deense woorden waaruit de naam Lego is samengesteld?",
+      "answers": [
+        {
+          "text": "Bouw hoog",
+          "correct": false
+        },
+        {
+          "text": "Klik vast",
+          "correct": false
+        },
+        {
+          "text": "Speel goed",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het bedrijf begon in de werkplaats van een timmerman in Billund, die houten speelgoed maakte.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_287",
+      "question": "Wat is de volledige naam van de pop Barbie volgens fabrikant Mattel?",
+      "answers": [
+        {
+          "text": "Barbara Millicent Roberts",
+          "correct": true
+        },
+        {
+          "text": "Barbara Jane Sullivan",
+          "correct": false
+        },
+        {
+          "text": "Barbette Louise Carter",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De pop werd bedacht door Ruth Handler en in 1959 op de markt gebracht.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_288",
+      "question": "Naar welke Amerikaanse president is de teddybeer vernoemd?",
+      "answers": [
+        {
+          "text": "Abraham Lincoln",
+          "correct": false
+        },
+        {
+          "text": "Woodrow Wilson",
+          "correct": false
+        },
+        {
+          "text": "Theodore Roosevelt",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam gaat terug op een berenjacht in de staat Mississippi in 1902.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_289",
+      "question": "Met welk doel ontwierp Elizabeth Magie de voorloper van Monopoly?",
+      "answers": [
+        {
+          "text": "Waarschuwen voor de gevaren van monopolies",
+          "correct": true
+        },
+        {
+          "text": "Kinderen leren hoofdrekenen",
+          "correct": false
+        },
+        {
+          "text": "Reclame maken voor een spoorwegmaatschappij",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Haar spel heette The Landlord's Game en was geïnspireerd op het gedachtegoed van econoom Henry George.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_290",
+      "question": "In welke omstandigheden bedacht de Brit Anthony Pratt het detectivespel Cluedo?",
+      "answers": [
+        {
+          "text": "Tijdens een lange zeereis",
+          "correct": false
+        },
+        {
+          "text": "Tijdens luchtaanvallen in de oorlog",
+          "correct": true
+        },
+        {
+          "text": "Tijdens een verblijf in de gevangenis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Pratt woonde toen in Birmingham.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_291",
+      "question": "Waaraan dankt de frisbee zijn naam?",
+      "answers": [
+        {
+          "text": "Aan een taartenbakker",
+          "correct": true
+        },
+        {
+          "text": "Aan een surfstrand",
+          "correct": false
+        },
+        {
+          "text": "Aan een hondenras",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Studenten gooiden met blikken van de Frisbie Pie Company uit Connecticut.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_292",
+      "question": "Waar waren onderzoekers naar op zoek toen per ongeluk de stuiterende klei Silly Putty ontstond?",
+      "answers": [
+        {
+          "text": "Een nieuwe soort kauwgom",
+          "correct": false
+        },
+        {
+          "text": "Een vervanger voor rubber",
+          "correct": true
+        },
+        {
+          "text": "Een lijm voor vliegtuigen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dat was in de Tweede Wereldoorlog. Het speelgoed wordt verkocht in een plastic ei.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_293",
+      "question": "Uit welke taal komt de naam van het blokkenspel Jenga?",
+      "answers": [
+        {
+          "text": "Japans",
+          "correct": false
+        },
+        {
+          "text": "Hongaars",
+          "correct": false
+        },
+        {
+          "text": "Swahili",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "'Kujenga' betekent bouwen; bedenkster Leslie Scott groeide in Oost-Afrika op met die taal.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_294",
+      "question": "Welke wereldwijde crisis maakte dat Playmobil in Duitsland een kansrijk product werd?",
+      "answers": [
+        {
+          "text": "De beurskrach van 1929",
+          "correct": false
+        },
+        {
+          "text": "De oliecrisis van 1973",
+          "correct": true
+        },
+        {
+          "text": "De bankencrisis van 2008",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kleine figuurtjes vroegen veel minder plastic dan groot speelgoed.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_295",
+      "question": "In welk land mag de klassieke Kinder Surprise, met speelgoed in het chocolade-ei, niet worden ingevoerd?",
+      "answers": [
+        {
+          "text": "Japan",
+          "correct": false
+        },
+        {
+          "text": "Canada",
+          "correct": false
         },
         {
           "text": "De Verenigde Staten",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De toezichthouder vindt dat het ei niet voldoet aan de regels over kleine onderdelen bij kinderproducten.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_296",
+      "question": "Naar welke plek zijn de straten van het klassieke Amerikaanse Monopolybord vernoemd?",
+      "answers": [
+        {
+          "text": "Atlantic City",
+          "correct": true
+        },
+        {
+          "text": "New York",
           "correct": false
         },
         {
-          "text": "Japan",
+          "text": "Chicago",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Tetris werd in 1984 bedacht door Alexej Pazjitnov in het rekencentrum van de Sovjet-Academie van Wetenschappen in Moskou.",
+      "fun_fact": "Die badplaats ligt in de staat New Jersey.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_014",
-      "question": "Welke tekenfilmserie is sinds 1989 onafgebroken op de Amerikaanse tv te zien?",
+      "id": "pop_nl_297",
+      "question": "Waar staan de letters E en A in de naam IKEA voor?",
       "answers": [
         {
-          "text": "South Park",
+          "text": "De twee eerste winkels in Zweden",
           "correct": false
         },
         {
-          "text": "The Simpsons",
+          "text": "De voornamen van zijn kinderen",
+          "correct": false
+        },
+        {
+          "text": "De boerderij en het dorp van de oprichter",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "I en K zijn de initialen van Ingvar Kamprad; E en A staan voor Elmtaryd en Agunnaryd.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_298",
+      "question": "Welk concurrerend sportmerk richtte de broer van Adidas-oprichter Adi Dassler op?",
+      "answers": [
+        {
+          "text": "Puma",
           "correct": true
         },
         {
-          "text": "Family Guy",
+          "text": "Reebok",
+          "correct": false
+        },
+        {
+          "text": "Fila",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "The Simpsons is de langstlopende Amerikaanse animatieserie op primetime. Matt Groening schetste de figuren in een kwartiertje in de wachtkamer van een producent.",
+      "fun_fact": "De broers Dassler hadden eerst samen een schoenfabriek, maar gingen na ruzie ieder hun eigen weg.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_017",
-      "question": "Wat was de titel van de allereerste video die op YouTube werd geplaatst?",
+      "id": "pop_nl_299",
+      "question": "Hoeveel betaalde Nike in 1971 aan de studente die de beroemde 'swoosh' ontwierp?",
       "answers": [
         {
-          "text": "Me at the zoo",
-          "correct": true
-        },
-        {
-          "text": "Lazy Sunday",
+          "text": "3500 dollar",
           "correct": false
         },
         {
-          "text": "Evolution of Dance",
+          "text": "35 dollar",
+          "correct": true
+        },
+        {
+          "text": "35.000 dollar",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "In de video van nog geen 20 seconden staat medeoprichter Jawed Karim voor de olifanten in de dierentuin van San Diego. Hij werd op 23 april 2005 geüpload.",
+      "fun_fact": "Carolyn Davidson had er naar eigen zeggen meer uren in gestoken dan ze rekende.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_018",
-      "question": "Welke beroemde acteur bedankte voor de rol van Gandalf in The Lord of the Rings?",
+      "id": "pop_nl_300",
+      "question": "De snoepnaam Haribo begint met de voornaam en achternaam van de oprichter. Waar staat 'bo' voor?",
       "answers": [
         {
-          "text": "Anthony Hopkins",
-          "correct": false
-        },
-        {
-          "text": "Sean Connery",
+          "text": "Bonn, zijn stad",
           "correct": true
         },
         {
-          "text": "Christopher Lee",
+          "text": "Bonbon, zijn product",
+          "correct": false
+        },
+        {
+          "text": "Bodo, zijn zoon",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Sean Connery zei nee omdat hij het script niet snapte. Hem zou 15% van de kassaopbrengst zijn aangeboden, wat ruim 400 miljoen dollar had opgeleverd.",
+      "fun_fact": "Oprichter Hans Riegel begon het snoepbedrijf in 1920.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_019",
-      "question": "Welk instrument speelt het beroemde thema van twee noten uit Jaws?",
+      "id": "pop_nl_301",
+      "question": "Hoe heet het witte bandenmannetje dat het uithangbord van Michelin is?",
       "answers": [
         {
-          "text": "De contrabas",
-          "correct": true
-        },
-        {
-          "text": "De cello",
+          "text": "Pneumatix",
           "correct": false
         },
         {
-          "text": "De tuba",
+          "text": "Bibendum",
+          "correct": true
+        },
+        {
+          "text": "Rondelle",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "In de originele filmmuziek van John Williams spelen de contrabassen het motiefje van twee noten, gesteund door tuba en ander laag koper.",
+      "fun_fact": "De naam komt van een Latijnse drinkspreuk uit een gedicht van Horatius.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_020",
-      "question": "Welke kleur had de eerste iPhone uit 2007?",
+      "id": "pop_nl_302",
+      "question": "In welk land werd de frisdrank Fanta in 1940 bedacht, omdat de grondstoffen voor cola ontbraken?",
       "answers": [
         {
-          "text": "Zwart met zilver",
-          "correct": true
-        },
-        {
-          "text": "Wit met zilver",
+          "text": "Italië",
           "correct": false
         },
         {
-          "text": "Helemaal zwart",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Steve Jobs onthulde de eerste iPhone in januari 2007. Het prototype op het podium crashte zo vaak dat de demo in een heel precieze volgorde moest worden uitgevoerd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_021",
-      "question": "Wat was de eerste Pixarfilm die wereldwijd meer dan een miljard dollar opbracht?",
-      "answers": [
-        {
-          "text": "Toy Story 3",
-          "correct": true
-        },
-        {
-          "text": "Finding Nemo",
+          "text": "Spanje",
           "correct": false
         },
         {
-          "text": "The Incredibles",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Toy Story 3 (2010) was de eerste Pixarfilm boven het miljard. De eerste film van Disney die dat haalde was Pirates of the Caribbean: Dead Man's Chest in 2006.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_022",
-      "question": "Wat is de beroemde Konami-code die in veel videogames verstopt zit?",
-      "answers": [
-        {
-          "text": "Omhoog, omhoog, omlaag, omlaag, links, rechts, links, rechts, B, A",
-          "correct": true
-        },
-        {
-          "text": "Links, rechts, links, rechts, omhoog, omlaag, omhoog, omlaag, A, B",
-          "correct": false
-        },
-        {
-          "text": "Omhoog, omlaag, omhoog, omlaag, links, rechts, B, A, Start",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Ontwikkelaar Kazuhisa Hashimoto bedacht de code voor Gradius omdat hij het spel te moeilijk vond. Nu zit hij in honderden games en zelfs op websites.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_023",
-      "question": "Welke rapper was balletdanser voor zijn muziekcarrière?",
-      "answers": [
-        {
-          "text": "Tupac Shakur",
-          "correct": true
-        },
-        {
-          "text": "Eminem",
-          "correct": false
-        },
-        {
-          "text": "Jay-Z",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Tupac zat op de Baltimore School for the Arts, waar hij ballet, acteren en poëzie studeerde. Hij danste zelfs de Muizenkoning in De notenkraker.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_026",
-      "question": "Welk nummer is het meest gestreamd op Spotify (stand 2024)?",
-      "answers": [
-        {
-          "text": "Shape of You van Ed Sheeran",
-          "correct": false
-        },
-        {
-          "text": "Blinding Lights van The Weeknd",
-          "correct": true
-        },
-        {
-          "text": "One Dance van Drake",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Blinding Lights stond meer dan 90 weken in de Billboard Hot 100. The Weeknd liet zich voor de sound inspireren door de synthpop uit de jaren tachtig.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_027",
-      "question": "In welk land speelt de Netflixserie Squid Game zich af?",
-      "answers": [
-        {
-          "text": "Japan",
-          "correct": false
-        },
-        {
-          "text": "Zuid-Korea",
-          "correct": true
-        },
-        {
-          "text": "Thailand",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Squid Game werd de best bekeken Netflixserie ooit. Regisseur Hwang Dong-hyuk schreef het script al in 2009, maar vond ruim tien jaar geen studio die het wilde maken.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_028",
-      "question": "Welke superheld dook voor het eerst op als tegenstander van de Hulk?",
-      "answers": [
-        {
-          "text": "Wolverine",
-          "correct": true
-        },
-        {
-          "text": "Deadpool",
-          "correct": false
-        },
-        {
-          "text": "Venom",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Wolverine verscheen in 1974 als een Canadese agent die het tegen de Hulk opnam. Hij werd zo populair dat hij uitgroeide tot het bekendste lid van de X-Men.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_029",
-      "question": "Welke beroemde regisseur maakte de videoclip van Thriller voor Michael Jackson?",
-      "answers": [
-        {
-          "text": "Steven Spielberg",
-          "correct": false
-        },
-        {
-          "text": "John Landis",
-          "correct": true
-        },
-        {
-          "text": "Martin Scorsese",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De clip van Thriller kostte 500.000 dollar, voor die tijd een record. Met 14 minuten was het de eerste videoclip die in het filmarchief van de Library of Congress werd opgenomen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_030",
-      "question": "Welke videogame werd als eerste in de ruimte gespeeld?",
-      "answers": [
-        {
-          "text": "Tetris",
-          "correct": true
-        },
-        {
-          "text": "Pong",
-          "correct": false
-        },
-        {
-          "text": "Super Mario Bros.",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Kosmonaut Alexander Serebrov nam in 1993 een Game Boy met Tetris mee naar ruimtestation Mir. De cassette werd later voor 1.220 dollar geveild.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_031",
-      "question": "Welke van deze actrices speelde in de meeste afleveringen van één tv-serie?",
-      "answers": [
-        {
-          "text": "Mariska Hargitay (Law & Order: SVU)",
-          "correct": true
-        },
-        {
-          "text": "Ellen Pompeo (Grey's Anatomy)",
-          "correct": false
-        },
-        {
-          "text": "Jennifer Aniston (Friends)",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Mariska Hargitay speelt sinds 1999 Olivia Benson in Law & Order: SVU, goed voor meer dan 500 afleveringen. Haar moeder was actrice Jayne Mansfield.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_032",
-      "question": "Wat was het eerste 'woord' dat ooit via het internet werd verstuurd?",
-      "answers": [
-        {
-          "text": "Hello",
-          "correct": false
-        },
-        {
-          "text": "Lo",
-          "correct": true
-        },
-        {
-          "text": "Test",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In 1969 wilde men 'login' sturen, maar de computer crashte na de L en de O. Het eerste bericht was dus per ongeluk 'lo'.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_033",
-      "question": "Welke streamingdienst heeft wereldwijd de meeste abonnees (stand 2024)?",
-      "answers": [
-        {
-          "text": "Disney+",
-          "correct": false
-        },
-        {
-          "text": "Netflix",
-          "correct": true
-        },
-        {
-          "text": "Amazon Prime Video",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Netflix begon in 1997 als verhuurder van dvd's per post. Medeoprichter Reed Hastings zou op het idee zijn gekomen na een boete van 40 dollar voor een te late videoband van Apollo 13.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_034",
-      "question": "Welk personage uit The Lord of the Rings zou bij de Zwarte Poort oorspronkelijk met Sauron zelf vechten?",
-      "answers": [
-        {
-          "text": "Legolas",
-          "correct": false
-        },
-        {
-          "text": "Aragorn",
-          "correct": true
-        },
-        {
-          "text": "Gimli",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Peter Jackson filmde echt een duel tussen Aragorn en Sauron. Het werd geschrapt omdat het te ver van Tolkien afweek; Sauron werd in de montage vervangen door een trol.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_035",
-      "question": "Welke muzikant heeft de meeste Grammy's gewonnen?",
-      "answers": [
-        {
-          "text": "Quincy Jones",
-          "correct": false
-        },
-        {
-          "text": "Beyoncé",
-          "correct": true
-        },
-        {
-          "text": "Georg Solti",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Beyoncé heeft meer dan 30 Grammy's en is daarmee de meest bekroonde artiest ooit bij de Grammy's. Ze deed al als kind aan talentenjachten mee.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_036",
-      "question": "Welk sociaal netwerk haalde als eerste een miljard gebruikers?",
-      "answers": [
-        {
-          "text": "YouTube",
-          "correct": false
-        },
-        {
-          "text": "Facebook",
-          "correct": true
-        },
-        {
-          "text": "WhatsApp",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Facebook haalde in 2012 een miljard actieve gebruikers per maand. Mark Zuckerberg programmeerde de eerste versie in zijn studentenkamer op Harvard.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_037",
-      "question": "Hoe heet de verzonnen taal die voor Game of Thrones is ontwikkeld?",
-      "answers": [
-        {
-          "text": "Elfs",
-          "correct": false
-        },
-        {
-          "text": "Klingon",
-          "correct": false
-        },
-        {
-          "text": "Dothraki",
+          "text": "Duitsland",
           "correct": true
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Taalkundige David J. Peterson maakte Dothraki met ruim 4.000 woorden en een eigen grammatica. Hij won het van zo'n 30 andere kandidaten.",
+      "fun_fact": "De eerste versie werd gemaakt van restproducten zoals wei en appelpulp.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_038",
-      "question": "Welk beroemd personage heeft in de boeken donker haar, maar was in meerdere films blond?",
+      "id": "pop_nl_303",
+      "question": "Welke sport beoefende de man wiens bijnaam 'de Krokodil' het logo van Lacoste opleverde?",
       "answers": [
         {
-          "text": "James Bond",
+          "text": "Golf",
+          "correct": false
+        },
+        {
+          "text": "Tennis",
           "correct": true
         },
         {
-          "text": "Sherlock Holmes",
+          "text": "Schermen",
           "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "René Lacoste liet het dier op de blazer borduren die hij voor zijn wedstrijden droeg.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_304",
+      "question": "Met welk product begon het Finse Nokia in 1865?",
+      "answers": [
+        {
+          "text": "Rubberen autobanden",
+          "correct": false
+        },
+        {
+          "text": "Telefoonkabels van koper",
+          "correct": false
+        },
+        {
+          "text": "Houtpulp voor papier",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Later maakte het concern ook rubberlaarzen en zelfs toiletpapier.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_305",
+      "question": "Waarin handelde het Koreaanse Samsung in zijn beginjaren onder meer?",
+      "answers": [
+        {
+          "text": "Gedroogde vis",
+          "correct": true
+        },
+        {
+          "text": "Zijden stoffen",
+          "correct": false
+        },
+        {
+          "text": "Fietsonderdelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De naam betekent 'drie sterren'.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_306",
+      "question": "Onder welke naam, verwijzend naar een toverspreuk, werd Amazon oorspronkelijk ingeschreven?",
+      "answers": [
+        {
+          "text": "Abracado",
+          "correct": false
+        },
+        {
+          "text": "Simsalabim",
+          "correct": false
+        },
+        {
+          "text": "Cadabra",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jeff Bezos registreerde het bedrijf in 1994 in de staat Washington.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_307",
+      "question": "Wat houdt de ridder die het Oscarbeeldje voorstelt in zijn handen?",
+      "answers": [
+        {
+          "text": "Een zwaard",
+          "correct": true
+        },
+        {
+          "text": "Een fakkel",
+          "correct": false
+        },
+        {
+          "text": "Een lauwerkrans",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De ridder staat op een filmrol met vijf spaken.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_308",
+      "question": "Welk fabelwezen met twee staarten staat in het logo van Starbucks?",
+      "answers": [
+        {
+          "text": "Een draak",
+          "correct": false
+        },
+        {
+          "text": "Een zeemeermin",
+          "correct": true
+        },
+        {
+          "text": "Een eenhoorn",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam van de keten komt van een stuurman uit de roman Moby-Dick.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_309",
+      "question": "Welke Spaanse kunstenaar ontwierp het bloemvormige logo van de lolly's van Chupa Chups?",
+      "answers": [
+        {
+          "text": "Salvador Dalí",
+          "correct": true
+        },
+        {
+          "text": "Pablo Picasso",
+          "correct": false
+        },
+        {
+          "text": "Joan Miró",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dat was in 1969; Dalí is vooral bekend van zijn surrealistische schilderijen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_310",
+      "question": "Welk dier zit als silhouet verborgen in de berg op de verpakking van Toblerone?",
+      "answers": [
+        {
+          "text": "Een adelaar",
+          "correct": false
+        },
+        {
+          "text": "Een beer",
+          "correct": true
+        },
+        {
+          "text": "Een steenbok",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De beer is het symbool van de Zwitserse hoofdstad Bern.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_311",
+      "question": "Aan welke gebeurtenis ontleende de Franse ontwerper Louis Réard de naam van de bikini?",
+      "answers": [
+        {
+          "text": "Een vulkaanuitbarsting",
+          "correct": false
+        },
+        {
+          "text": "Een grote zeilrace",
+          "correct": false
+        },
+        {
+          "text": "Een kernproef op een atol",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kort voor de presentatie in juli 1946 werd de eerste proef op Bikini Atoll uitgevoerd.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_312",
+      "question": "Naar welke zangeres en actrice is de dure Birkin-tas van Hermès vernoemd?",
+      "answers": [
+        {
+          "text": "Françoise Hardy",
+          "correct": false
+        },
+        {
+          "text": "Jane Birkin",
+          "correct": true
+        },
+        {
+          "text": "Brigitte Bardot",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De tas ontstond in 1984 na een toevallige ontmoeting met de topman van Hermès.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_313",
+      "question": "Wat bracht de Duitse dokter Märtens ertoe de laarzen met luchtzool te ontwerpen die later Dr. Martens werden?",
+      "answers": [
+        {
+          "text": "Koude voeten in een loopgraaf",
+          "correct": false
+        },
+        {
+          "text": "Een wandeltocht door de woestijn",
+          "correct": false
+        },
+        {
+          "text": "Een geblesseerde enkel na het skiën",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Klaus Märtens was in de Tweede Wereldoorlog legerarts.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_314",
+      "question": "Op welk soort beurs stelden de makers van Crocs in 2002 hun eerste model voor?",
+      "answers": [
+        {
+          "text": "Een botenbeurs",
+          "correct": true
+        },
+        {
+          "text": "Een horecabeurs",
+          "correct": false
+        },
+        {
+          "text": "Een tuinbeurs",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het eerste model heette Beach en alle 200 meegebrachte paren waren meteen uitverkocht.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_315",
+      "question": "Wie maakte het beroemde schema van de Londense metro, dat niet de echte afstanden toont?",
+      "answers": [
+        {
+          "text": "Milton Glaser",
+          "correct": false
+        },
+        {
+          "text": "Eric Gill",
+          "correct": false
+        },
+        {
+          "text": "Harry Beck",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Zijn ontwerp uit 1931 doet denken aan een elektrisch schema; Beck maakte er later zelf een grapversie van met elektrische symbolen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_316",
+      "question": "Waarop tekende ontwerper Milton Glaser zijn eerste schets van het logo 'I love New York'?",
+      "answers": [
+        {
+          "text": "Kladpapier in een taxi",
+          "correct": true
+        },
+        {
+          "text": "Een servet in een diner",
+          "correct": false
+        },
+        {
+          "text": "Een krant in de metro",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij gebruikte er rood waskrijt voor.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_317",
+      "question": "Hoeveel kreeg reclametekenaar Harvey Ball voor zijn gele smiley uit 1963?",
+      "answers": [
+        {
+          "text": "4500 dollar",
+          "correct": false
+        },
+        {
+          "text": "45 dollar",
+          "correct": true
+        },
+        {
+          "text": "45.000 dollar",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij legde het figuurtje niet meteen vast als merk; toen hij dat in 1971 probeerde, was het te laat.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_318",
+      "question": "Van welk dier kreeg Philippe Starcks beroemde citruspers Juicy Salif zijn vorm?",
+      "answers": [
+        {
+          "text": "Een inktvis",
+          "correct": true
+        },
+        {
+          "text": "Een sprinkhaan",
+          "correct": false
+        },
+        {
+          "text": "Een kwal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Starck zou de eerste schets hebben gemaakt terwijl hij citroen over een bord inktvis kneep.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_319",
+      "question": "Van wie 'leende' Ian Fleming de naam James Bond voor zijn geheim agent?",
+      "answers": [
+        {
+          "text": "Een golfleraar",
+          "correct": false
+        },
+        {
+          "text": "Een vogelkundige",
+          "correct": true
+        },
+        {
+          "text": "Een kleermaker",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Fleming keek zelf graag naar vogels en had een vogelgids van deze Amerikaan in zijn bezit.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_320",
+      "question": "Waarin woont de hobbit in de beroemde openingszin van het boek De Hobbit?",
+      "answers": [
+        {
+          "text": "In een huis in een boom",
+          "correct": false
+        },
+        {
+          "text": "In een hut bij een rivier",
+          "correct": false
+        },
+        {
+          "text": "In een hol in de grond",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tolkien schreef die zin plotseling neer en werkte er daarna een heel verhaal omheen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_321",
+      "question": "Onder welk pseudoniem bracht Stephen King vanaf 1977 een aantal romans uit?",
+      "answers": [
+        {
+          "text": "Robert Galbraith",
+          "correct": false
+        },
+        {
+          "text": "Richard Bachman",
+          "correct": true
+        },
+        {
+          "text": "John Twelve Hawks",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het eerste boek onder die naam was Rage.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_322",
+      "question": "Welke beroemde zin van Sherlock Holmes staat in geen enkel van de oorspronkelijke verhalen van Conan Doyle?",
+      "answers": [
+        {
+          "text": "'Het spel is begonnen'",
+          "correct": false
+        },
+        {
+          "text": "'U kent mijn methoden'",
+          "correct": false
+        },
+        {
+          "text": "'Elementair, mijn beste Watson'",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Holmes noemt zijn conclusies wel vaak elementair en spreekt Watson aan als 'mijn beste', maar nooit in die combinatie.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_323",
+      "question": "Onder wiens naam schreef Agatha Christie zich in toen ze in 1926 elf dagen spoorloos was?",
+      "answers": [
+        {
+          "text": "De minnares van haar man",
+          "correct": true
+        },
+        {
+          "text": "Haar overleden moeder",
+          "correct": false
+        },
+        {
+          "text": "De heldin van haar eerste boek",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze werd gevonden in een kuurhotel in het Engelse Harrogate.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_324",
+      "question": "Waardoor kreeg Dr. Seuss het idee om Green Eggs and Ham met slechts 50 verschillende woorden te schrijven?",
+      "answers": [
+        {
+          "text": "Een opdracht van het ministerie",
+          "correct": false
+        },
+        {
+          "text": "Een kapotte typemachine",
+          "correct": false
+        },
+        {
+          "text": "Een weddenschap met zijn uitgever",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Uitgever Bennett Cerf zette 50 dollar in dat het niet zou lukken.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_325",
+      "question": "Als fanfictie bij welke boekenreeks begon Fifty Shades of Grey?",
+      "answers": [
+        {
+          "text": "Twilight",
+          "correct": true
         },
         {
           "text": "Harry Potter",
           "correct": false
+        },
+        {
+          "text": "The Hunger Games",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De oorspronkelijke titel was Master of the Universe en het verhaal verscheen in afleveringen online.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_326",
+      "question": "In welke woestijn stort de verteller van De kleine prins met zijn vliegtuig neer?",
+      "answers": [
+        {
+          "text": "De Gobi",
+          "correct": false
+        },
+        {
+          "text": "De Sahara",
+          "correct": true
+        },
+        {
+          "text": "De Kalahari",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Schrijver Antoine de Saint-Exupéry was zelf piloot en tekende de illustraties.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_327",
+      "question": "Uit welk land komt het beertje Paddington volgens de boeken?",
+      "answers": [
+        {
+          "text": "Peru",
+          "correct": true
+        },
+        {
+          "text": "Canada",
+          "correct": false
+        },
+        {
+          "text": "Nepal",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zijn tante Lucy stuurde hem als verstekeling naar Engeland.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_328",
+      "question": "Waar zag de jonge Christopher Robin de echte beer Winnie, naar wie zijn knuffel werd vernoemd?",
+      "answers": [
+        {
+          "text": "In een reizend circus",
+          "correct": false
+        },
+        {
+          "text": "In de dierentuin van Londen",
+          "correct": true
+        },
+        {
+          "text": "In de bossen van Schotland",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zwarte berin was uit Canada gekomen en genoemd naar de stad Winnipeg.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_329",
+      "question": "Welk hemelverschijnsel hoorde bij de geboorte van Mark Twain, die voorspelde er ook weer mee te vertrekken?",
+      "answers": [
+        {
+          "text": "Een zonsverduistering",
+          "correct": false
+        },
+        {
+          "text": "Een grote aardbeving",
+          "correct": false
+        },
+        {
+          "text": "De komeet van Halley",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij werd twee weken nadat de komeet in 1835 het dichtstbij was geboren en zei dit in 1909.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_330",
+      "question": "Welk ongewoon huisdier nam Salvador Dalí mee in het openbaar, naast een miereneter?",
+      "answers": [
+        {
+          "text": "Een krokodil",
+          "correct": false
+        },
+        {
+          "text": "Een ocelot",
+          "correct": true
+        },
+        {
+          "text": "Een pauw",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De wilde kat heette Babou.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_331",
+      "question": "Hoe heette filmster Marilyn Monroe bij haar geboorte?",
+      "answers": [
+        {
+          "text": "Greta Lovisa Gustafsson",
+          "correct": false
+        },
+        {
+          "text": "Frances Ethel Gumm",
+          "correct": false
+        },
+        {
+          "text": "Norma Jeane Mortenson",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ze werd later ook bekend als Norma Jeane Baker.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_332",
+      "question": "Welk stuk gereedschap bracht Eric Carle op het idee voor de gaatjes die Rupsje Nooitgenoeg door zijn eten knaagt?",
+      "answers": [
+        {
+          "text": "Een perforator",
+          "correct": true
+        },
+        {
+          "text": "Een soldeerbout",
+          "correct": false
+        },
+        {
+          "text": "Een naaimachine",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het gereedschap lag gewoon in zijn atelier.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_333",
+      "question": "Wie bedacht de naam van Pippi Langkous?",
+      "answers": [
+        {
+          "text": "De buurman van de schrijfster",
+          "correct": false
+        },
+        {
+          "text": "De uitgever van het boek",
+          "correct": false
+        },
+        {
+          "text": "De dochter van de schrijfster",
+          "correct": true
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "In de romans van Ian Fleming heeft James Bond zwart haar. Daniel Craig was in Casino Royale (2006) de eerste blonde filmbond, tot ergernis van veel fans.",
+      "fun_fact": "Karin vroeg haar moeder Astrid Lindgren om een verhaal toen ze ziek thuis lag.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_039",
-      "question": "Welke beroemde meme ontstond uit een foto van een kat die altijd chagrijnig keek?",
+      "id": "pop_nl_334",
+      "question": "Waarmee bekogelen de deelnemers elkaar tijdens het feest in het Spaanse stadje Buñol?",
       "answers": [
         {
-          "text": "Keyboard Cat",
-          "correct": false
-        },
-        {
-          "text": "Grumpy Cat",
+          "text": "Tomaten",
           "correct": true
         },
         {
-          "text": "Nyan Cat",
+          "text": "Sinaasappels",
+          "correct": false
+        },
+        {
+          "text": "Meloenen",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Grumpy Cat (echte naam Tardar Sauce) had dwerggroei, waardoor ze altijd nors keek. Het vaak genoemde bedrag van 100 miljoen dollar aan inkomsten noemde haar eigenaar onjuist.",
+      "fun_fact": "Het feest wordt gehouden op de laatste woensdag van augustus.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_040",
-      "question": "Uit hoeveel boeken bestaat de Harry Potter-reeks?",
+      "id": "pop_nl_335",
+      "question": "Welk dier voorspelt op Groundhog Day in Amerika of de winter nog zes weken duurt?",
       "answers": [
         {
-          "text": "6",
+          "text": "Een wasbeer",
           "correct": false
         },
         {
-          "text": "7",
+          "text": "Een bosmarmot",
           "correct": true
         },
         {
-          "text": "8",
+          "text": "Een egel",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "J.K. Rowling werd door twaalf uitgevers afgewezen voordat Bloomsbury toehapte. De dochter van de baas, acht jaar oud, was dol op het eerste hoofdstuk.",
+      "fun_fact": "Ziet het dier zijn schaduw, dan kruipt het terug en houdt de winter aan.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_041",
-      "question": "Wie duikt na de aftiteling van ‘Iron Man’ (2008) op om Tony Stark over het Avengers-initiatief te vertellen?",
+      "id": "pop_nl_336",
+      "question": "Welke kleur werd vroeger vooral met Sint-Patrick verbonden, vóór het huidige groen?",
       "answers": [
         {
-          "text": "Chris Evans",
-          "correct": false
-        },
-        {
-          "text": "Chris Hemsworth",
-          "correct": false
-        },
-        {
-          "text": "Samuel L. Jackson",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het korte fragment was de eerste hint dat de helden van Marvel in dezelfde wereld leven. De bezoeker is Nick Fury, de baas van S.H.I.E.L.D.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_042",
-      "question": "Wat klopt over de beroemde emoji die Shigetaka Kurita in 1999 ontwierp?",
-      "answers": [
-        {
-          "text": "Het was alleen een hartje",
-          "correct": false
-        },
-        {
-          "text": "Het was alleen een smiley",
-          "correct": false
-        },
-        {
-          "text": "Het was een set van 176 tekeningetjes",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Kurita ontwierp de 176 emoji van 12×12 pixels voor de Japanse provider NTT DoCoMo; ze staan nu in het MoMA in New York. SoftBank had al in 1997 een eigen set.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_043",
-      "question": "Welk legendarisch gamepersonage is vernoemd naar de verhuurder van een Nintendo-magazijn?",
-      "answers": [
-        {
-          "text": "Luigi",
-          "correct": false
-        },
-        {
-          "text": "Mario",
+          "text": "Blauw",
           "correct": true
         },
         {
-          "text": "Donkey Kong",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Mario is genoemd naar Mario Segale, verhuurder van Nintendo's magazijn in de VS. Toen die woedend de achterstallige huur kwam opeisen, leverde hij zo de naam voor het beroemdste gamepersonage.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_044",
-      "question": "Welke film kwam als eerste uit met het geluidssysteem Dolby Atmos?",
-      "answers": [
-        {
-          "text": "Gravity",
+          "text": "Geel",
           "correct": false
         },
         {
-          "text": "Brave",
-          "correct": true
-        },
-        {
-          "text": "The Dark Knight Rises",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Brave van Pixar was in 2012 de eerste bioscoopfilm met Dolby Atmos. Het systeem werkt met tot wel 128 geluidssporen en kan geluid overal in de zaal plaatsen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_045",
-      "question": "Welke beroemde muzikant werkte als bagagesjouwer voordat hij doorbrak?",
-      "answers": [
-        {
-          "text": "Ozzy Osbourne",
-          "correct": false
-        },
-        {
-          "text": "John Lennon",
-          "correct": false
-        },
-        {
-          "text": "Freddie Mercury",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Freddie Mercury werkte als bagagemedewerker op luchthaven Heathrow en verkocht tweedehands kleren op Kensington Market voordat Queen doorbrak.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_046",
-      "question": "Welk woord was in 2013 het 'Word of the Year' van Oxford Dictionaries?",
-      "answers": [
-        {
-          "text": "YOLO",
-          "correct": false
-        },
-        {
-          "text": "Selfie",
-          "correct": true
-        },
-        {
-          "text": "Hashtag",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het gebruik van 'selfie' steeg in 2013 met 17.000%. De oudste bekende selfie is van 1839: een foto die de chemicus Robert Cornelius van zichzelf maakte.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_047",
-      "question": "Hoeveel seizoenen had de oorspronkelijke serie Star Trek?",
-      "answers": [
-        {
-          "text": "3",
-          "correct": true
-        },
-        {
-          "text": "5",
-          "correct": false
-        },
-        {
-          "text": "7",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De serie liep maar drie seizoenen (1966–1969) en werd geschrapt wegens lage kijkcijfers. In herhalingen werd het een cultsucces en het begin van een miljardenfranchise.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_049",
-      "question": "Welke Hollywoodster was bodybuilder en won de titel Mr. Universe voordat hij acteur werd?",
-      "answers": [
-        {
-          "text": "Sylvester Stallone",
-          "correct": false
-        },
-        {
-          "text": "Arnold Schwarzenegger",
-          "correct": true
-        },
-        {
-          "text": "Dwayne 'The Rock' Johnson",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Arnold Schwarzenegger won zijn eerste Mr. Universe-titel al op 20-jarige leeftijd. Soms trainde hij zo hard dat hij flauwviel in de sportschool.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_050",
-      "question": "Welke kleur had de jurk die in 2015 het internet verdeelde (#TheDress)?",
-      "answers": [
-        {
-          "text": "In werkelijkheid blauw met zwart",
-          "correct": true
-        },
-        {
-          "text": "In werkelijkheid wit met goud",
-          "correct": false
-        },
-        {
-          "text": "In werkelijkheid blauw met bruin",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De jurk is door wetenschappers bestudeerd en in vakbladen besproken. Het verschil ontstaat doordat de hersenen op hun eigen manier corrigeren voor het omgevingslicht.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_051",
-      "question": "Welke acteur droeg in Star Wars het pak van Darth Vader, terwijl James Earl Jones de stem deed?",
-      "answers": [
-        {
-          "text": "David Prowse",
-          "correct": true
-        },
-        {
-          "text": "Peter Mayhew",
-          "correct": false
-        },
-        {
-          "text": "Kenny Baker",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Britse bodybuilder David Prowse sprak zijn teksten op de set zelf uit. Volgens het bekende verhaal hoorde hij pas in de bioscoop dat zijn stem was vervangen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_052",
-      "question": "Uit welk alledaags apparaat komt het geluid van de lichtzwaarden in Star Wars?",
-      "answers": [
-        {
-          "text": "Een draaiende filmprojector met tv-storing",
-          "correct": true
-        },
-        {
-          "text": "De motor van een stofzuiger",
-          "correct": false
-        },
-        {
-          "text": "Een scheerapparaat op een metalen plaat",
+          "text": "Paars",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Geluidsontwerper Ben Burtt ontdekte de brom toen zijn microfoon een kapotte tv naast een projector oppikte. Door de microfoon langs een luidspreker te zwaaien kreeg hij de 'zwiep'.",
+      "fun_fact": "Een Anglo-Ierse ridderorde uit 1783 koos die kleur als haar eigen kleur.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_053",
-      "question": "Hoe werden de nieuwe letters van het Hollywood-bord in 1978 betaald?",
+      "id": "pop_nl_337",
+      "question": "Wat wordt er verbrand op het feest Burning Man in de woestijn van Nevada?",
       "answers": [
         {
-          "text": "Elke letter werd gesponsord voor ongeveer 27.000 dollar",
+          "text": "Een nagebouwd piratenschip",
+          "correct": false
+        },
+        {
+          "text": "Een grote houten pop",
           "correct": true
         },
         {
-          "text": "De letters werden gratis weggegeven",
+          "text": "Een berg oude meubels",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het begon in 1986 op een strand in San Francisco en verhuisde later naar de woestijn.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_338",
+      "question": "Welke bloem speelt een grote rol bij de versiering op het Mexicaanse Dodenfeest?",
+      "answers": [
+        {
+          "text": "De lelie",
           "correct": false
         },
         {
-          "text": "Elke letter werd verkocht voor meer dan een miljoen dollar",
+          "text": "De iris",
           "correct": false
+        },
+        {
+          "text": "Het afrikaantje",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mexicanen noemen haar ook wel de bloem van de doden.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_339",
+      "question": "Ter gelegenheid van welke gebeurtenis in 1810 werd in München het allereerste Oktoberfest gehouden?",
+      "answers": [
+        {
+          "text": "Een gewonnen veldslag",
+          "correct": false
+        },
+        {
+          "text": "Een prinselijke bruiloft",
+          "correct": true
+        },
+        {
+          "text": "Een goede hopoogst",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Kroonprins Lodewijk trouwde toen met Therese van Saksen-Hildburghausen.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_340",
+      "question": "Wat wilden de onderzoekers in Cambridge in de gaten houden met de eerste webcam ter wereld?",
+      "answers": [
+        {
+          "text": "Een fietsenstalling",
+          "correct": false
+        },
+        {
+          "text": "Een aquarium",
+          "correct": false
+        },
+        {
+          "text": "Een koffiepot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zo liep niemand meer voor niets naar de koffiekamer.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_341",
+      "question": "Wat stond er in het allereerste sms-bericht, verstuurd in 1992?",
+      "answers": [
+        {
+          "text": "Merry Christmas",
+          "correct": true
+        },
+        {
+          "text": "Hello World",
+          "correct": false
+        },
+        {
+          "text": "Can you hear me",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ingenieur Neil Papworth typte het op een computer en stuurde het naar een collega.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_342",
+      "question": "Waarnaar verwijst de eerste Google Doodle uit 1998?",
+      "answers": [
+        {
+          "text": "De verjaardag van Einstein",
+          "correct": false
+        },
+        {
+          "text": "De start van het millennium",
+          "correct": false
+        },
+        {
+          "text": "Een festival in de woestijn",
+          "correct": true
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Toen het vergane bord uit 1923 werd vervangen, ging elke letter voor 27.777 dollar naar een sponsor. Hugh Hefner nam de Y, Alice Cooper een O ter nagedachtenis aan Groucho Marx en Andy Williams de W.",
+      "fun_fact": "Larry Page en Sergey Brin lieten zo weten dat ze afwezig waren mochten de servers uitvallen.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_054",
-      "question": "Welke beroemde filmzin bedacht regisseur James Cameron pas op de set?",
+      "id": "pop_nl_343",
+      "question": "Voor welke nieuwe functie op Twitter deed Chris Messina in 2007 het voorstel?",
       "answers": [
         {
-          "text": "'I'm the king of the world!' uit Titanic",
+          "text": "De hashtag",
           "correct": true
         },
         {
-          "text": "'May the Force be with you' uit Star Wars",
+          "text": "De retweet",
           "correct": false
         },
         {
-          "text": "'Here's looking at you, kid' uit Casablanca",
+          "text": "De likeknop",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Hij liet zich inspireren door het hekje zoals dat in chatkanalen werd gebruikt.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_344",
+      "question": "Wat stelde informaticus Scott Fahlman in 1982 voor op een digitaal prikbord?",
+      "answers": [
+        {
+          "text": "Het apenstaartje voor e-mail",
+          "correct": false
+        },
+        {
+          "text": "De tekens :-) en :-(",
+          "correct": true
+        },
+        {
+          "text": "De afkorting LOL",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Zo kon men duidelijk maken wanneer iets als grap bedoeld was.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_345",
+      "question": "Wat betekent het Japanse woorddeel waarmee Nintendo de naam 'Mario' omvormde tot 'Wario'?",
+      "answers": [
+        {
+          "text": "Slecht",
+          "correct": true
+        },
+        {
+          "text": "Dik",
+          "correct": false
+        },
+        {
+          "text": "Geel",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De zin stond niet in het script van Titanic. Leonardo DiCaprio vond hem eerst maar suf, maar het werd een van de meest geciteerde regels uit de filmgeschiedenis.",
+      "fun_fact": "De W op zijn pet is ook een omgekeerde M.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_055",
-      "question": "Wat voegde de studio na testvoorstellingen toe aan Blade Runner (1982), en verdween later weer in de Director's Cut?",
+      "id": "pop_nl_346",
+      "question": "Wat bracht een Zwitserse uitvinder op het idee voor klittenband?",
       "answers": [
         {
-          "text": "Een voice-over van Deckard die het verhaal uitlegt",
+          "text": "De poten van een vlieg op het raam",
+          "correct": false
+        },
+        {
+          "text": "Klitten aan zijn hond na een tocht",
           "correct": true
         },
         {
-          "text": "Een scène waarin een replicant Deckard doodt",
+          "text": "Het haakwerk van zijn grootmoeder",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Zwitser bekeek de klitten van de grote klis van dichtbij.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_347",
+      "question": "Waarmee verstevigde kleermaker Jacob Davis werkbroeken, een idee dat de Levi's-jeans opleverde?",
+      "answers": [
+        {
+          "text": "Leren kniestukken",
           "correct": false
         },
         {
-          "text": "De onthulling dat Rachael de schurk is",
+          "text": "Dubbele gouden draad",
           "correct": false
+        },
+        {
+          "text": "Koperen klinknagels",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Omdat hij het patent niet kon betalen, deed hij Levi Strauss een voorstel om samen te werken.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_348",
+      "question": "Uit welk land komt de zogenaamde panamahoed oorspronkelijk?",
+      "answers": [
+        {
+          "text": "Panama",
+          "correct": false
+        },
+        {
+          "text": "Ecuador",
+          "correct": true
+        },
+        {
+          "text": "Cuba",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is een traditionele strohoed met een rand.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_349",
+      "question": "Waaruit bestaat de 'voorspeller' binnenin een Magic 8 Ball?",
+      "answers": [
+        {
+          "text": "Een draaiende schijf met een veer",
+          "correct": false
+        },
+        {
+          "text": "Een rolletje papier met een knop",
+          "correct": false
+        },
+        {
+          "text": "Een twintigvlak in donkere vloeistof",
+          "correct": true
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Harrison Ford had een hekel aan de voice-over; volgens sommigen las hij hem expres slecht voor. In de Director's Cut uit 1992 is hij helemaal verdwenen.",
+      "fun_fact": "De vloeistof is blauw gekleurde alcohol.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_056",
-      "question": "Welke hitfilm heette bijna 'Three Thousand'?",
+      "id": "pop_nl_350",
+      "question": "Voor welke strip werd het grijnzende masker ontworpen dat activisten van Anonymous dragen?",
       "answers": [
         {
-          "text": "Pretty Woman",
+          "text": "V for Vendetta",
           "correct": true
         },
         {
-          "text": "American Beauty",
+          "text": "Watchmen",
           "correct": false
         },
         {
-          "text": "Forrest Gump",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het oorspronkelijke script was een somber drama over een verslaafde sekswerkster die aan het eind wordt gedumpt. Disney maakte er een romantische komedie van; de titel sloeg op haar weekloon.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_057",
-      "question": "Waar haalde Andy Serkis inspiratie voor de stem van Gollem?",
-      "answers": [
-        {
-          "text": "Uit de haarballen die zijn kat uitkotste",
-          "correct": true
-        },
-        {
-          "text": "Uit twee weken vasten",
-          "correct": false
-        },
-        {
-          "text": "Uit een maand wonen in een grot",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Serkis baseerde de rauwe stem deels op het gekokhals van zijn kat. Hij was eerst alleen als stemacteur aangenomen, maar speelde de rol uiteindelijk in motion capture en vernieuwde die techniek.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_059",
-      "question": "Wat was het oorspronkelijke beroep van de acteur die Chewbacca speelde?",
-      "answers": [
-        {
-          "text": "Medewerker in een ziekenhuis",
-          "correct": true
-        },
-        {
-          "text": "Professioneel worstelaar",
-          "correct": false
-        },
-        {
-          "text": "Circusartiest",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Peter Mayhew was 2,21 meter lang en werkte als portier in een Londens ziekenhuis. Volgens het verhaal stond hij op toen George Lucas binnenkwam, en was de keuze meteen gemaakt.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_060",
-      "question": "Wat was er ongewoon aan de opnames van The Blair Witch Project (1999)?",
-      "answers": [
-        {
-          "text": "De acteurs kregen elke dag briefjes waar ze heen moesten, maar geen script",
-          "correct": true
-        },
-        {
-          "text": "Alles werd in een Hollywoodstudio gefilmd",
-          "correct": false
-        },
-        {
-          "text": "Alle dialogen werden achteraf ingesproken",
+          "text": "Sin City",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De acteurs verdwaalden echt in de bossen van Maryland, kregen steeds minder eten en hadden het koud. De film kostte zo'n 60.000 dollar en bracht bijna 250 miljoen op.",
+      "fun_fact": "Tekenaar David Lloyd ontwierp het; Guy Fawkes hoorde bij het Buskruitverraad van 1605.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_061",
-      "question": "Welke slotaflevering van een comedy trok de meeste Amerikaanse live-kijkers van alle fictieafleveringen?",
+      "id": "pop_nl_351",
+      "question": "Welke Zweedse misdaadschrijver maakte het succes van zijn Millennium-trilogie zelf niet meer mee?",
       "answers": [
         {
-          "text": "M*A*S*H",
+          "text": "Henning Mankell",
+          "correct": false
+        },
+        {
+          "text": "Håkan Nesser",
+          "correct": false
+        },
+        {
+          "text": "Stieg Larsson",
           "correct": true
-        },
-        {
-          "text": "Friends",
-          "correct": false
-        },
-        {
-          "text": "Seinfeld",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De finale van M*A*S*H in 1983 trok zo'n 106 miljoen kijkers. New York meldde direct erna een piek in het waterverbruik, omdat miljoenen mensen tegelijk doortrokken.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_062",
-      "question": "Hoeveel verdiende de cast van Friends per aflevering in de laatste twee seizoenen?",
-      "answers": [
-        {
-          "text": "1 miljoen dollar per persoon",
-          "correct": true
-        },
-        {
-          "text": "250.000 dollar per persoon",
-          "correct": false
-        },
-        {
-          "text": "3 miljoen dollar per persoon",
-          "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De zes hoofdrolspelers onderhandelden vanaf seizoen drie als één blok en accepteerden alleen loonsverhoging als iedereen evenveel kreeg.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_063",
-      "question": "Welk hondenras is Scooby-Doo?",
-      "answers": [
-        {
-          "text": "Deense dog",
-          "correct": true
-        },
-        {
-          "text": "Herdershond",
-          "correct": false
-        },
-        {
-          "text": "Labrador",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Scooby's naam komt van de 'doo-be-doo-be-doo' aan het eind van Frank Sinatra's Strangers in the Night. Producent Fred Silverman hoorde het tijdens een vlucht.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_064",
-      "question": "Wat was de allereerste tv-reclame die in de Verenigde Staten werd uitgezonden?",
-      "answers": [
-        {
-          "text": "Een reclame voor Bulova-horloges",
-          "correct": true
-        },
-        {
-          "text": "Een reclame van Coca-Cola",
-          "correct": false
-        },
-        {
-          "text": "Een reclame van Ford",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Het spotje van 10 seconden werd op 1 juli 1941 uitgezonden vóór een honkbalwedstrijd van de Brooklyn Dodgers. Het kostte zo'n 9 dollar.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_065",
-      "question": "Welke serie had een eerste pilot met een heel andere vrouwelijke hoofdrol, die nooit werd uitgezonden?",
-      "answers": [
-        {
-          "text": "The Big Bang Theory",
-          "correct": true
-        },
-        {
-          "text": "Friends",
-          "correct": false
-        },
-        {
-          "text": "Seinfeld",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In de pilot uit 2006 was er geen Penny, maar speelde Amanda Walsh de vrouwelijke hoofdrol Katie. Na een herschreven tweede pilot liep de serie 12 seizoenen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_066",
-      "question": "Welke tv-serie is bekend om een begintune zonder tekst, alleen gefluit?",
-      "answers": [
-        {
-          "text": "The Andy Griffith Show",
-          "correct": true
-        },
-        {
-          "text": "Cheers",
-          "correct": false
-        },
-        {
-          "text": "Seinfeld",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De tune, The Fishin' Hole, heeft wel degelijk een tekst, maar op tv klonk alleen de gefloten versie. Andy Griffith zong de tekst later zelf op een plaat.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_067",
-      "question": "Welke klassieke cocktail werd in de VS weer populair als het vaste drankje van Don Draper in Mad Men?",
-      "answers": [
-        {
-          "text": "De Old Fashioned",
-          "correct": true
-        },
-        {
-          "text": "De Martini",
-          "correct": false
-        },
-        {
-          "text": "De Manhattan",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Door Don Draper werd een drankje voor oude heren een hipsterfavoriet, en barmannen kregen er tijdens de serie flink meer bestellingen voor.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_068",
-      "question": "Van welk tv-personage zag je bijna altijd maar een deel van het gezicht, omdat hij achter een schutting stond?",
-      "answers": [
-        {
-          "text": "Wilson in Home Improvement",
-          "correct": true
-        },
-        {
-          "text": "Maris in Frasier",
-          "correct": false
-        },
-        {
-          "text": "Vera in Cheers",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Buurman Wilson had altijd iets voor zijn gezicht, meestal de schutting. Pas bij het slotapplaus na de laatste aflevering kwam acteur Earl Hindman volledig in beeld.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_069",
-      "question": "Welk album van The Beatles was het eerste met de songteksten op de hoes?",
-      "answers": [
-        {
-          "text": "Sgt. Pepper's Lonely Hearts Club Band",
-          "correct": true
-        },
-        {
-          "text": "Abbey Road",
-          "correct": false
-        },
-        {
-          "text": "Revolver",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Sgt. Pepper's uit 1967 was het eerste grote rockalbum met alle teksten op de achterkant, toen een gewaagd gebaar: popliedjes werden behandeld als poëzie.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_070",
-      "question": "Wat is het langste nummer dat ooit de Billboard Hot 100 aanvoerde?",
-      "answers": [
-        {
-          "text": "'All Too Well (10 Minute Version)' van Taylor Swift",
-          "correct": true
-        },
-        {
-          "text": "'American Pie' van Don McLean",
-          "correct": false
-        },
-        {
-          "text": "'Bohemian Rhapsody' van Queen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Met 10 minuten en 13 seconden verbrak Swift in 2021 het record dat sinds 1972 bij American Pie lag. Haar versie uit 2012 was ongeveer half zo lang.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_071",
-      "question": "Welke gitaar speelde Jimi Hendrix ondersteboven, met de snaren omgezet voor linkshandig spel?",
-      "answers": [
-        {
-          "text": "De Fender Stratocaster",
-          "correct": true
-        },
-        {
-          "text": "De Gibson Les Paul",
-          "correct": false
-        },
-        {
-          "text": "De Rickenbacker 360",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Hendrix was linkshandig en leerde spelen op omgedraaide rechtshandige gitaren. Zo kwamen de knoppen en de tremolo boven de snaren te zitten, en het schuine element gaf zijn Strat een eigen klank.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_072",
-      "question": "Wat was er bijzonder aan 'Bohemian Rhapsody' van Queen bij de release in 1975?",
-      "answers": [
-        {
-          "text": "Met bijna zes minuten vonden radiobazen het veel te lang voor een single",
-          "correct": true
-        },
-        {
-          "text": "Het was het eerste nummer dat volledig a capella werd opgenomen",
-          "correct": false
-        },
-        {
-          "text": "Het kwam alleen op vinyl uit, nooit op cassette",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Platenlabel EMI wilde het inkorten. Freddie Mercury weigerde en gaf een kopie aan dj Kenny Everett, die het in twee dagen 14 keer draaide.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_073",
-      "question": "Welke muzikant speelde alle instrumenten op zijn debuutalbum zelf?",
-      "answers": [
-        {
-          "text": "Prince, op For You uit 1978",
-          "correct": true
-        },
-        {
-          "text": "Phil Collins op Face Value",
-          "correct": false
-        },
-        {
-          "text": "Lenny Kravitz op Let Love Rule",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Prince was 19 toen hij For You zelf produceerde, arrangeerde, schreef en alle 27 instrumenten bespeelde. Dat Warner hem als onbekende artiest zoveel vrijheid gaf, was ongehoord.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_074",
-      "question": "Bij welke gelegenheid voerde ABBA 'Dancing Queen' voor het eerst live op?",
-      "answers": [
-        {
-          "text": "Een gala voor een Zweeds koninklijk huwelijk",
-          "correct": true
-        },
-        {
-          "text": "Het Eurovisiesongfestival",
-          "correct": false
-        },
-        {
-          "text": "Een oudejaarsshow op tv",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "ABBA zong het op 18 juni 1976 op een tv-gala aan de vooravond van het huwelijk van koning Carl XVI Gustaf, nog voor de single in de winkels lag.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_075",
-      "question": "Waar staat de bandnaam ABBA voor?",
-      "answers": [
-        {
-          "text": "De beginletters van de voornamen van de vier leden",
-          "correct": true
-        },
-        {
-          "text": "Een Zweeds woord voor 'vader'",
-          "correct": false
-        },
-        {
-          "text": "Een straat in Stockholm",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "ABBA staat voor Agnetha, Björn, Benny en Anni-Frid. Het was toevallig ook de naam van een Zweedse visconservenfabriek, die toestemming gaf.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_076",
-      "question": "Welke artiest had het eerste commercieel verkrijgbare album op cd?",
-      "answers": [
-        {
-          "text": "Billy Joel met 52nd Street",
-          "correct": true
-        },
-        {
-          "text": "De Bee Gees met Saturday Night Fever",
-          "correct": false
-        },
-        {
-          "text": "ABBA met The Visitors",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "52nd Street van Billy Joel verscheen in oktober 1982 in Japan als eerste commerciële cd. De eerste cd-spelers kostten zo'n 1.000 dollar.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_077",
-      "question": "Hoe heette Pac-Man oorspronkelijk in Japan?",
-      "answers": [
-        {
-          "text": "Puck-Man",
-          "correct": true
-        },
-        {
-          "text": "Maze-Man",
-          "correct": false
-        },
-        {
-          "text": "Chomp",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Namco veranderde de naam voor de VS uit angst dat vandalen de P op de speelautomaten tot iets schunnigs zouden bekrassen. De naam komt van 'paku-paku', het Japanse geluid van happen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_078",
-      "question": "Waarom draagt Mario een pet en een tuinbroek?",
-      "answers": [
-        {
-          "text": "Door technische beperkingen waren haar en mouwen moeilijk te animeren",
-          "correct": true
-        },
-        {
-          "text": "Ontwerper Shigeru Miyamoto vond loodgieters stoer",
-          "correct": false
-        },
-        {
-          "text": "Hij was oorspronkelijk een circusartiest",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In Donkey Kong (1981) waren de figuurtjes piepklein en kon Nintendo geen wapperend haar of bewegende mouwen tekenen. De pet loste het haar op, de tuinbroek maakte de armen zichtbaar.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_079",
-      "question": "Welke spelcomputer had de beruchte storing 'red ring of death'?",
-      "answers": [
-        {
-          "text": "De Xbox 360",
-          "correct": true
-        },
-        {
-          "text": "De PlayStation 3",
-          "correct": false
-        },
-        {
-          "text": "De Nintendo Wii",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Van de eerste modellen ging naar schatting een groot deel stuk. Microsoft reserveerde in 2007 zo'n 1,15 miljard dollar voor garantiereparaties.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_080",
-      "question": "Welke game uit 1993 geldt als grondlegger van de firstpersonshooter zoals we die kennen?",
-      "answers": [
-        {
-          "text": "Doom",
-          "correct": true
-        },
-        {
-          "text": "Half-Life",
-          "correct": false
-        },
-        {
-          "text": "GoldenEye 007",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Doom van id Software bouwde voort op Wolfenstein 3D, met hoogteverschillen en multiplayer-'deathmatches', een term van John Romero. Rond 1995 stond het op meer pc's dan Windows 95.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_081",
-      "question": "Waarom werd de Atari 2600-game E.T. legendarisch?",
-      "answers": [
-        {
-          "text": "Hij was zo slecht dat onverkochte exemplaren in de woestijn van New Mexico werden begraven",
-          "correct": true
-        },
-        {
-          "text": "Het was de eerste videogame die een Oscar won",
-          "correct": false
-        },
-        {
-          "text": "Hij legde alle NASA-computers van de jaren tachtig plat",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het spel werd in zes weken gemaakt om de kerst van 1982 te halen en krijgt vaak de schuld van de gamecrash van 1983. In 2014 groeven archeologen er ruim duizend cassettes op in Alamogordo.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_082",
-      "question": "Welk foutnummer werd berucht op de lanceringsdag van Diablo III in 2012?",
-      "answers": [
-        {
-          "text": "Error 37",
-          "correct": true
-        },
-        {
-          "text": "Error 404",
-          "correct": false
-        },
-        {
-          "text": "Error 500",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "'Error 37' betekende dat de servers vol zaten, waardoor spelers een game die ze hadden gekocht niet in konden. Blizzard moest binnen enkele dagen publiekelijk zijn excuses aanbieden.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_083",
-      "question": "Wat was de eerste arcadevideogame die commercieel werd verkocht?",
-      "answers": [
-        {
-          "text": "Computer Space (1971)",
-          "correct": true
-        },
-        {
-          "text": "Pong (1972)",
-          "correct": false
-        },
-        {
-          "text": "Space Invaders (1978)",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Computer Space was ontworpen door Nolan Bushnell, die daarna Atari oprichtte. Het flopte omdat spelers de besturing te ingewikkeld vonden; met Pong maakte hij het doodsimpel.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_084",
-      "question": "Wat was de vaste uitroep van Stan Lee, te vinden op talloze Marvel-pagina's?",
-      "answers": [
-        {
-          "text": "Excelsior!",
-          "correct": true
-        },
-        {
-          "text": "True Believers!",
-          "correct": false
-        },
-        {
-          "text": "Onward and upward!",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Lee koos 'Excelsior!', Latijn voor 'steeds hoger' en het motto van de staat New York, omdat geen andere schrijver het gebruikte. Hij had cameo's in meer dan 30 Marvelfilms.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_085",
-      "question": "Welke superheldin is geïnspireerd op de vrouw van haar schrijver?",
-      "answers": [
-        {
-          "text": "Wonder Woman",
-          "correct": true
-        },
-        {
-          "text": "Catwoman",
-          "correct": false
-        },
-        {
-          "text": "Storm",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Psycholoog William Moulton Marston bedacht Wonder Woman in 1941, geïnspireerd door zijn vrouw Elizabeth en hun partner Olive Byrne. Hij werkte ook mee aan de leugendetector, die haar Lasso der Waarheid werd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_086",
-      "question": "Welke superheld debuteerde in Detective Comics nr. 27 in 1939?",
-      "answers": [
-        {
-          "text": "Batman",
-          "correct": true
-        },
-        {
-          "text": "Superman",
-          "correct": false
-        },
-        {
-          "text": "Green Lantern",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "DC staat voor Detective Comics, het blad waarin Batman werd geïntroduceerd. Medebedenker Bill Finger kreeg pas in 2015 officieel erkenning van DC.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_087",
-      "question": "In welke tv-serie verscheen het Marvelpersonage X-23 voor het eerst, voordat ze in de films opdook?",
-      "answers": [
-        {
-          "text": "X-Men: Evolution",
-          "correct": true
-        },
-        {
-          "text": "Spider-Man: The Animated Series",
-          "correct": false
-        },
-        {
-          "text": "Wolverine and the X-Men",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "X-23 (Laura Kinney) werd in 2003 voor de animatieserie bedacht als vrouwelijke kloon van Wolverine. In Logan (2017) speelde Dafne Keen haar in het echt.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_088",
-      "question": "Wat was het allereerste dat in 1995 op eBay werd verkocht?",
-      "answers": [
-        {
-          "text": "Een kapotte laserpointer voor 14,83 dollar",
-          "correct": true
-        },
-        {
-          "text": "Een gebruikte Beanie Baby",
-          "correct": false
-        },
-        {
-          "text": "Een gesigneerde honkbal",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Oprichter Pierre Omidyar mailde de koper om te checken of die wist dat hij kapot was. De koper antwoordde dat hij kapotte laserpointers verzamelde.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_089",
-      "question": "Welke dansrage ging viraal door een videoclip van de Zuid-Koreaanse zanger PSY?",
-      "answers": [
-        {
-          "text": "De paardendans uit Gangnam Style",
-          "correct": true
-        },
-        {
-          "text": "De Macarena",
-          "correct": false
-        },
-        {
-          "text": "De Floss",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "PSY bedacht het 'paardrijdansje' als ironische kijk op de rijke wijk Gangnam. De clip uit 2012 was de grote internationale doorbraak van K-pop.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_090",
-      "question": "Waar werd het @-teken voor gebruikt voordat het in e-mailadressen kwam?",
-      "answers": [
-        {
-          "text": "Als handelsafkorting voor 'tegen de prijs van'",
-          "correct": true
-        },
-        {
-          "text": "Het is in 1971 speciaal voor e-mail uitgevonden",
-          "correct": false
-        },
-        {
-          "text": "Als middeleeuwse afkorting voor 'en'",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Handelaren gebruikten @ al eeuwen voordat programmeur Ray Tomlinson het in 1971 koos om de gebruiker van de computer te scheiden: een teken dat in geen enkele naam voorkwam.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_091",
-      "question": "Waar staat 'GIF' voor, en hoe moet je het volgens de maker uitspreken?",
-      "answers": [
-        {
-          "text": "Graphics Interchange Format, volgens de maker uitgesproken als 'dzjif'",
-          "correct": true
-        },
-        {
-          "text": "General Image File, met een harde G",
-          "correct": false
-        },
-        {
-          "text": "Graphical Internet Frame, uitgesproken als 'gif' met een Nederlandse g",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Steve Wilhite, die het formaat in 1987 bij CompuServe bedacht, stond op de zachte uitspraak 'dzjif'. Bijna iedereen zegt het toch anders.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_092",
-      "question": "Met welke website bracht Mark Zuckerberg zichzelf vóór Facebook in de problemen op Harvard?",
-      "answers": [
-        {
-          "text": "Facemash",
-          "correct": true
-        },
-        {
-          "text": "Friendster",
-          "correct": false
-        },
-        {
-          "text": "Hot or Not",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In 2003 haalde Zuckerberg zonder toestemming studentenfoto's van Harvardwebsites en liet bezoekers ze beoordelen op uiterlijk. De site had in een paar uur 22.000 paginaweergaven en ging binnen enkele dagen offline.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_093",
-      "question": "Wat had Reddit oorspronkelijk moeten worden, voordat het plan in de eerste week omging?",
-      "answers": [
-        {
-          "text": "Een app om met je mobiel eten te bestellen",
-          "correct": true
-        },
-        {
-          "text": "Een fotosite zoals Flickr",
-          "correct": false
-        },
-        {
-          "text": "Een online encyclopedie",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Steve Huffman en Alexis Ohanian pitchten in 2005 'My Mobile Menu' bij Y Combinator en werden afgewezen. Paul Graham raadde iets anders aan, en zo ontstond Reddit.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_094",
-      "question": "Welk iconisch kledingstuk was oorspronkelijk sterke werkkleding voor mijnwerkers?",
-      "answers": [
-        {
-          "text": "De spijkerbroek van Levi's",
-          "correct": true
-        },
-        {
-          "text": "Het hawaïhemd",
-          "correct": false
-        },
-        {
-          "text": "De polo",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Levi Strauss en Jacob Davis kregen in 1873 patent op de broek met klinknagels. Het echte nieuwtje in het patent waren de koperen klinknagels, niet de stof.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_095",
-      "question": "Waarom staat er een polospeler in het logo van Ralph Lauren?",
-      "answers": [
-        {
-          "text": "Lauren wilde de sfeer van sportkleding voor de oude elite oproepen",
-          "correct": true
-        },
-        {
-          "text": "Lauren was zelf profpolospeler",
-          "correct": false
-        },
-        {
-          "text": "Het logo is gekocht van een Britse poloclub",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Ralph Lauren (geboren als Ralph Lifshitz) had nooit polo gespeeld. Hij koos de sport omdat die bij de Engelse aristocratie hoorde, precies de wereld die hij verkocht.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_096",
-      "question": "Welk luxemodehuis begon met de verkoop van leren reiskoffers in Parijs?",
-      "answers": [
-        {
-          "text": "Louis Vuitton",
-          "correct": true
-        },
-        {
-          "text": "Chanel",
-          "correct": false
-        },
-        {
-          "text": "Gucci",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Louis Vuitton opende zijn kofferwinkel in 1854. Zijn platte koffers waren een revolutie: koffers met bolle deksels kon je niet stapelen in treinen en schepen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_097",
-      "question": "Wat veranderde Coco Chanel in de jaren twintig in de damesmode?",
-      "answers": [
-        {
-          "text": "Ze maakte broeken, jerseystof en de 'little black dress' populair",
-          "correct": true
-        },
-        {
-          "text": "Ze vond het korset uit",
-          "correct": false
-        },
-        {
-          "text": "Ze ontwierp de eerste witte trouwjurk",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Chanel maakte van jersey, tot dan toe stof voor herenondergoed, comfortabele damesmode. Vogue noemde haar zwarte jurkje uit 1926 de 'Ford van Chanel', zo universeel als de T-Ford.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_098",
-      "question": "Welke vaste gewoonte had Michael Jordan bij elke wedstrijd?",
-      "answers": [
-        {
-          "text": "Elke wedstrijd nieuwe sokken en ondergoed",
-          "correct": false
-        },
-        {
-          "text": "Onder zijn Bulls-tenue de broek van zijn universiteit North Carolina dragen",
-          "correct": true
-        },
-        {
-          "text": "Elk kwart een nieuwe bal eisen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Jordan droeg zijn geluksshort van North Carolina onder elk tenue. Daarom zouden NBA-broekjes in de jaren negentig langer zijn geworden: die van hem moesten eroverheen passen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_099",
-      "question": "In welke bijzondere categorie werden van 1912 tot 1948 olympische medailles uitgereikt?",
-      "answers": [
-        {
-          "text": "Schilderkunst, beeldhouwkunst en andere kunsten",
-          "correct": true
-        },
-        {
-          "text": "Wedstrijdkoken",
-          "correct": false
-        },
-        {
-          "text": "Snellezen",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Pierre de Coubertin, grondlegger van de moderne Spelen, wilde medailles voor schilderen, beeldhouwen, architectuur, literatuur en muziek. Er werden er zo'n 151 uitgereikt op zeven Spelen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_100",
-      "question": "Wat moeten tennissers op Wimbledon traditiegetrouw dragen?",
-      "answers": [
-        {
-          "text": "Overwegend witte kleding",
-          "correct": true
-        },
-        {
-          "text": "Overwegend groene kleding",
-          "correct": false
-        },
-        {
-          "text": "Een speciaal tenue van Wimbledon",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De regel stamt uit de victoriaanse tijd, toen zweetplekken als onbetamelijk golden: op wit vallen ze het minst op. De club houdt er nog streng de hand aan, tot en met de breedte van gekleurde randjes.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_101",
-      "question": "Wat deed Lady Gaga voordat ze zelf een wereldster werd?",
-      "answers": [
-        {
-          "text": "Liedjes schrijven voor andere artiesten bij Interscope",
-          "correct": true
-        },
-        {
-          "text": "Kindactrice op Broadway",
-          "correct": false
-        },
-        {
-          "text": "Wedstrijden kunstschaatsen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Voor haar doorbraak schreef Gaga onder meer voor Britney Spears, de Pussycat Dolls en Fergie. Haar eerste label, Def Jam, liet haar in 2006 na drie maanden vallen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_102",
-      "question": "Welke actrice uit de gouden tijd van Hollywood was mede-uitvinder van een radiotechniek die nu in wifi zit?",
-      "answers": [
-        {
-          "text": "Hedy Lamarr",
-          "correct": true
-        },
-        {
-          "text": "Marilyn Monroe",
-          "correct": false
-        },
-        {
-          "text": "Audrey Hepburn",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Oostenrijks-Amerikaanse actrice kreeg in 1942 patent op een systeem dat van frequentie verspringt, tegen het storen van torpedo's. Het idee ligt aan de basis van wifi, bluetooth en gps.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_103",
-      "question": "Wat deed Keanu Reeves na het succes van de vervolgdelen van The Matrix?",
-      "answers": [
-        {
-          "text": "Hij gaf grote delen van zijn winstdeel aan de makers van effecten en kostuums",
-          "correct": true
-        },
-        {
-          "text": "Hij kocht voor elk castlid een Porsche",
-          "correct": false
-        },
-        {
-          "text": "Hij stopte vijf jaar met acteren",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Reeves zou naar schatting 75 tot 100 miljoen dollar van zijn winstdeel hebben doorgeschoven naar de effecten- en kostuumafdelingen, omdat die de films echt lieten werken.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_104",
-      "question": "Van welke popster is bekend dat haar tourwensenlijst luchtbevochtigers in elke kleedkamer eist voor haar stem?",
-      "answers": [
-        {
-          "text": "Mariah Carey",
-          "correct": true
-        },
-        {
-          "text": "Madonna",
-          "correct": false
-        },
-        {
-          "text": "Christina Aguilera",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Carey eist luchtbevochtigers, een vaste temperatuur en rust voor de show. Ze noemt haar stembanden haar kostbare instrumenten en zou op showdagen weinig praten.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_105",
-      "question": "Welke beroemde acteur was clown voordat hij de filmwereld in ging?",
-      "answers": [
-        {
-          "text": "Pierce Brosnan",
-          "correct": true
-        },
-        {
-          "text": "Robin Williams",
-          "correct": false
-        },
-        {
-          "text": "Steve Carell",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Brosnan leerde als tiener in Londen vuurspuwen en het clownsvak en trad op straat en op kinderfeestjes op om rond te komen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_106",
-      "question": "Welke beroemde talkshowpresentator had 25 jaar lang dezelfde bandleider?",
-      "answers": [
-        {
-          "text": "Johnny Carson, met Doc Severinsen",
-          "correct": true
-        },
-        {
-          "text": "David Letterman, met Paul Shaffer",
-          "correct": false
-        },
-        {
-          "text": "Jay Leno, met Kevin Eubanks",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Severinsen leidde van 1967 tot 1992 het orkest van The Tonight Show. Zijn opvallende pakken werden een vaste grap in de uitzending.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_108",
-      "question": "Waarom lezen cd's en dvd's de gegevens met een laser in plaats van een naald, zoals bij een lp?",
-      "answers": [
-        {
-          "text": "De laser leest piepkleine putjes zonder de schijf aan te raken",
-          "correct": true
-        },
-        {
-          "text": "De laser brandt bij elk afspelen een nieuwe groef",
-          "correct": false
-        },
-        {
-          "text": "De laser magnetiseert het oppervlak om geluid op te slaan",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Een cd slaat gegevens op in een spiraal van putjes en vlakke stukjes. De laser ziet het verschil in weerkaatsing. Doordat niets de schijf raakt, slijt hij niet van het afspelen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_130",
-      "question": "Waarom klinkt een pianosnaar na zolang je de toets ingedrukt houdt?",
-      "answers": [
-        {
-          "text": "Een vilten demper rust op de snaar en gaat alleen omhoog zolang de toets ingedrukt is",
-          "correct": true
-        },
-        {
-          "text": "De vinger geeft een doorlopende trilling door aan de toets",
-          "correct": false
-        },
-        {
-          "text": "De snaar is elektrisch geladen zolang de toets ingedrukt is",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Elke toon heeft een vilten demper die de snaar stil houdt. De toets tilt hamer en demper op; laat je los, dan valt de demper terug. Het rechterpedaal tilt alle dempers tegelijk op.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_132",
-      "question": "Welk liedje speelden de astronauten van Gemini 6 in 1965 als eerste in de ruimte?",
-      "answers": [
-        {
-          "text": "'Jingle Bells'",
-          "correct": true
-        },
-        {
-          "text": "'Happy Birthday to You'",
-          "correct": false
-        },
-        {
-          "text": "'Twinkle, Twinkle, Little Star'",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In december 1965 meldden Wally Schirra en Tom Stafford voor de grap een ufo aan de vluchtleiding en speelden toen 'Jingle Bells' op een mondharmonica en belletjes.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_133",
-      "question": "Op welk nieuws uit die tijd was het telefoonspel Angry Birds mede geïnspireerd?",
-      "answers": [
-        {
-          "text": "Uitbraken van de Mexicaanse griep en de vogelgriep",
-          "correct": true
-        },
-        {
-          "text": "Een beroemde ontsnapping uit een dierentuin",
-          "correct": false
-        },
-        {
-          "text": "Een virale vogelaarsdocumentaire",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Rovio maakte varkens de vijand na de Mexicaanse griep (varkensgriep) van 2009. De ronde vogels zonder vleugels en poten waren gekozen omdat ze als app-icoon direct opvielen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_134",
-      "question": "Waarom is het 'opslaan'-icoon een diskette die veel jongeren nooit hebben gezien?",
-      "answers": [
-        {
-          "text": "Het werd een vaste gewoonte voordat de diskette verdween",
-          "correct": true
-        },
-        {
-          "text": "Microsoft heeft er een merkrecht op dat gebruik verplicht",
-          "correct": false
-        },
-        {
-          "text": "Het was de eerste vorm die een computermuis kon tekenen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het diskette-icoon werd in de jaren negentig universeel, toen je zo je bestanden bewaarde. Toen de diskette verdween, was het symbool te ingeburgerd om te vervangen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_135",
-      "question": "Waar staat de 'M' in het logo van muziekzender MTV officieel voor?",
-      "answers": [
-        {
-          "text": "Music",
-          "correct": true
-        },
-        {
-          "text": "Media",
-          "correct": false
-        },
-        {
-          "text": "Modern",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "MTV staat voor Music Television. De eerste clip die de zender op 1 augustus 1981 uitzond was, toepasselijk, 'Video Killed the Radio Star' van The Buggles.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_136",
-      "question": "Waar komt het woord 'paparazzi' voor roddelfotografen vandaan?",
-      "answers": [
-        {
-          "text": "Van de achternaam van een personage uit een film van Federico Fellini",
-          "correct": true
-        },
-        {
-          "text": "Van een Italiaans woord voor een zwerm insecten",
-          "correct": false
-        },
-        {
-          "text": "Van het merk van een populaire camera uit de jaren vijftig",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In Fellini's La Dolce Vita (1960) heet een opdringerige persfotograaf Paparazzo. De naam sloeg aan en het meervoud werd wereldwijd het woord voor agressieve sterrenfotografen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_137",
-      "question": "Waar komt de term 'spam' voor ongewenste bulkmail vandaan?",
-      "answers": [
-        {
-          "text": "Van een repetitieve sketch van Monty Python",
-          "correct": true
-        },
-        {
-          "text": "Van een afkorting voor 'Sending Persistent Annoying Mail'",
-          "correct": false
-        },
-        {
-          "text": "Van de naam van het eerste e-mailvirus",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "In een sketch uit 1970 zit in elk gerecht van een cafetaria Spam, terwijl Vikingen 'Spam, Spam, Spam' zingen. Vroege internetters namen het over voor berichten die alles overstemmen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_138",
-      "question": "Waarom heet de voorfilm van een nieuwe film een 'trailer'?",
-      "answers": [
-        {
-          "text": "Trailers werden oorspronkelijk na de hoofdfilm vertoond, niet ervoor",
-          "correct": true
-        },
-        {
-          "text": "Ze werden op een aanhangwagen tussen bioscopen vervoerd",
-          "correct": false
-        },
-        {
-          "text": "Ze braken halverwege een scène af om spanning op te bouwen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "In de jaren tien werden reclamefilmpjes achter de voorstelling geplakt. Omdat het publiek dan wegliep, verhuisden ze naar voren, maar de naam 'trailer' (achteraankomer) bleef.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_139",
-      "question": "Welk keukenapparaat werd uitgevonden nadat een ingenieur merkte dat een reep chocola in zijn zak smolt?",
-      "answers": [
-        {
-          "text": "De magnetron",
-          "correct": true
-        },
-        {
-          "text": "De broodrooster",
-          "correct": false
-        },
-        {
-          "text": "De blender",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "In 1945 stond ingenieur Percy Spencer bij een radarbuis toen zijn pindareep smolt. Hij probeerde popcorn en een ei, en de magnetron was geboren; het eerste model was bijna 1,8 meter hoog.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_140",
-      "question": "Waar komt de naam van de chips Pringles volgens het meest gehoorde verhaal vandaan?",
-      "answers": [
-        {
-          "text": "Pringle Drive, een straat in Finneytown, Ohio",
-          "correct": true
-        },
-        {
-          "text": "Een chipsmerk 'Chip-Os'",
-          "correct": false
-        },
-        {
-          "text": "Een chipsmerk 'Stax'",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Medewerkers van Procter & Gamble zouden de naam naar de straat Pringle Drive hebben gekozen omdat die goed klonk. Het bedrijf heeft dat nooit officieel bevestigd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_141",
-      "question": "Als wat werd de boetseerklei Play-Doh oorspronkelijk verkocht?",
-      "answers": [
-        {
-          "text": "Behangreiniger",
-          "correct": true
-        },
-        {
-          "text": "Zeepvervanger",
-          "correct": false
-        },
-        {
-          "text": "Muurvuller",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het spul diende in de jaren dertig en veertig om roet van behang te wrijven. Toen kolenkachels verdwenen, kelderde de verkoop, tot een familielid zag dat kinderen ermee konden kleien.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_142",
-      "question": "Waarom zat er in vroege recepten van de frisdrank 7 Up 'lithium'?",
-      "answers": [
-        {
-          "text": "Er zat lithiumcitraat in, aangeprezen als opkikker voor je humeur",
-          "correct": true
-        },
-        {
-          "text": "Lithium werd gebruikt om het water te laten bruisen",
-          "correct": false
-        },
-        {
-          "text": "Het was een drukfout die nooit is hersteld",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "7 Up verscheen in 1929 als 'Bib-Label Lithiated Lemon-Lime Soda' en werd aanbevolen tegen katers en somberheid. In 1948 verdween het lithium uit het recept.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_144",
-      "question": "Waar komt het woord 'denim', de stof van spijkerbroeken, vandaan?",
-      "answers": [
-        {
-          "text": "Van 'de Nîmes', een stevige stof uit het Franse Nîmes",
-          "correct": true
-        },
-        {
-          "text": "Van een Nederlands woord voor de kleur blauw",
-          "correct": false
-        },
-        {
-          "text": "Van de achternaam van de uitvinder, meneer Denham",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "'Denim' is kort voor 'serge de Nîmes'. Ook 'jeans' heeft een plaatsnaam als oorsprong: Genua (in het Frans Gênes), waar een vergelijkbare stof voor zeelieden werd gemaakt.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_145",
-      "question": "Wat is volgens het meest aangehaalde verhaal de oorsprong van de high five?",
-      "answers": [
-        {
-          "text": "Een spontaan moment tussen twee honkballers in 1977",
-          "correct": true
-        },
-        {
-          "text": "Een groet tussen Romeinse soldaten",
-          "correct": false
-        },
-        {
-          "text": "Een danspasje uit een tv-show in de jaren zestig",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Op 2 oktober 1977 stak Glenn Burke van de Dodgers zijn hand omhoog na een homerun van ploeggenoot Dusty Baker, die ertegen sloeg, en het gebaar ging de wereld over.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_146",
-      "question": "Waarom staan klokken en horloges in reclames bijna altijd op ongeveer 10.10 uur?",
-      "answers": [
-        {
-          "text": "De wijzers omlijsten het logo en lijken op een glimlach",
-          "correct": true
-        },
-        {
-          "text": "Het is het tijdstip waarop het eerste polshorloge werd verkocht",
-          "correct": false
-        },
-        {
-          "text": "Horlogemakers waren dat ooit wettelijk verplicht",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Rond 10.10 uur staan de wijzers symmetrisch, blijft het merk onder de 12 zichtbaar en vormen ze een lachje. Bijna elk horlogemerk doet het.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_147",
-      "question": "Wat betekende het woord 'meme' oorspronkelijk, tientallen jaren vóór internetmemes?",
-      "answers": [
-        {
-          "text": "Een eenheid cultuur die zich verspreidt als een gen",
-          "correct": true
-        },
-        {
-          "text": "Een Frans woord voor een binnenpretje",
-          "correct": false
-        },
-        {
-          "text": "Een vroege term voor een gekopieerd pamflet",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Bioloog Richard Dawkins bedacht het in 1976 in The Selfish Gene voor ideeën, deuntjes en modes die zich door een cultuur verspreiden zoals genen door lichamen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_148",
-      "question": "Waarom zit de trouwring in veel westerse tradities aan de vierde vinger van de linkerhand?",
-      "answers": [
-        {
-          "text": "Een oud geloof in een ader die direct naar het hart loopt",
-          "correct": true
-        },
-        {
-          "text": "De Romeinse wet stond ringen alleen aan die vinger toe",
-          "correct": false
-        },
-        {
-          "text": "Het is de vinger die het minst gebruikt wordt bij landarbeid",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Romeinen geloofden in de 'vena amoris', de liefdesader van de ringvinger naar het hart. Die bestaat niet, maar het romantische idee bleef. In Nederland draag je de ring vaak juist rechts.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_149",
-      "question": "Waarvoor was het speelgoed Slinky oorspronkelijk bedoeld, toen de uitvinder het ontdekte?",
-      "answers": [
-        {
-          "text": "Een veer om instrumenten op schepen stabiel te houden",
-          "correct": true
-        },
-        {
-          "text": "Een matrasveer voor het leger",
-          "correct": false
-        },
-        {
-          "text": "Een onderdeel van de vering van auto's",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Marine-ingenieur Richard James werkte in 1943 aan veren voor gevoelige scheepsinstrumenten toen er een van een plank 'liep'. Zijn vrouw Betty vond de naam in een woordenboek.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_150",
-      "question": "Waarvoor dient het kleine zakje in de rechtervoorzak van de meeste spijkerbroeken?",
-      "answers": [
-        {
-          "text": "Het was oorspronkelijk bedoeld voor een zakhorloge",
-          "correct": true
-        },
-        {
-          "text": "Het was bedoeld voor een muntje om tol te betalen",
-          "correct": false
-        },
-        {
-          "text": "Het verstevigt alleen de naad en heeft geen functie",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het zakje stamt uit de jaren 1870 en beschermde het horloge aan zijn ketting. Levi's noemde het het horlogezakje; later verdwenen er ook munten, lucifers en kaartjes in.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_151",
-      "question": "Waarvoor was Listerine oorspronkelijk bedoeld, eind 19e eeuw?",
-      "answers": [
-        {
-          "text": "Als ontsmettingsmiddel voor chirurgie en vloeren",
-          "correct": true
-        },
-        {
-          "text": "Als hoestsiroop voor kinderen",
-          "correct": false
-        },
-        {
-          "text": "Als parfumbasis voor zeep",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Listerine kwam in 1879 uit als chirurgisch ontsmettingsmiddel en werd ook voor vloeren verkocht. Pas in de jaren twintig werd het mondwater, met het medisch klinkende 'halitose' voor slechte adem.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_152",
-      "question": "Waar dient de harde 'klap' van het filmklapbord aan het begin van een opname voor?",
-      "answers": [
-        {
-          "text": "Om beeld en apart opgenomen geluid gelijk te zetten",
-          "correct": true
-        },
-        {
-          "text": "Om duiven op buitensets te verjagen",
-          "correct": false
-        },
-        {
-          "text": "Om de acteurs te laten beginnen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Beeld en geluid werden meestal apart opgenomen. De klap geeft één piek in het geluid en één beeld waarin de latjes elkaar raken, zodat de monteur beide precies kan uitlijnen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_153",
-      "question": "In welk soort voeding vinden cornflakes hun oorsprong?",
-      "answers": [
-        {
-          "text": "Een sober, flauw dieet in een gezondheidssanatorium",
-          "correct": true
-        },
-        {
-          "text": "Goedkoop voer voor circusdieren",
-          "correct": false
-        },
-        {
-          "text": "Een lang houdbaar rantsoen voor zeelui",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "John Harvey Kellogg leidde een sanatorium en geloofde in eenvoudige kost; in 1894 ontstonden daar de eerste vlokken. Dat ze speciaal tegen masturbatie zijn bedacht, is een hardnekkige mythe.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_154",
-      "question": "Wat is de oorsprong van het woord 'OK'?",
-      "answers": [
-        {
-          "text": "Een grappige krantenafkorting uit de jaren 1830 van 'oll korrect'",
-          "correct": true
-        },
-        {
-          "text": "Een marinevlagsignaal voor 'alles in orde'",
-          "correct": false
-        },
-        {
-          "text": "De initialen van uitvinder Otto Klein",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In Boston was het in de jaren 1830 een rage om expres verkeerd gespelde afkortingen te maken: 'oll korrect' voor 'all correct'. De verkiezingscampagne van Martin Van Buren ('Old Kinderhook') hielp het woord de wereld over.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_155",
-      "question": "Waarom staan de letters op een QWERTY-toetsenbord door elkaar in plaats van op alfabet?",
-      "answers": [
-        {
-          "text": "Om te voorkomen dat de hamertjes van vroege typemachines vastliepen",
-          "correct": true
-        },
-        {
-          "text": "Om aan te sluiten bij de volgorde van de morsecode",
-          "correct": false
-        },
-        {
-          "text": "Zodat de naam van de uitvinder op de bovenste rij te typen is",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De indeling uit de jaren 1870 haalde letters die vaak samen voorkomen uit elkaar, zodat de typehamertjes niet botsten. Het probleem is allang verdwenen, maar de indeling bleef.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_156",
-      "question": "Hoeveel exemplaren zijn er wereldwijd ongeveer verkocht van de gedrukte Harry Potter-reeks?",
-      "answers": [
-        {
-          "text": "Zo'n 600 miljoen",
-          "correct": true
-        },
-        {
-          "text": "Zo'n 200 miljoen",
-          "correct": false
-        },
-        {
-          "text": "Zo'n 90 miljoen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Daarmee is het de best verkochte boekenreeks ooit, vertaald in meer dan 80 talen, waaronder Oudgrieks, de langste tekst in die taal sinds de oudheid.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_157",
-      "question": "Waarom ging de allereerste Pong-automaat kapot tijdens de proef in een café in 1972?",
-      "answers": [
-        {
-          "text": "Hij zat propvol munten",
-          "correct": true
-        },
-        {
-          "text": "Hij raakte oververhit en vloog in brand",
-          "correct": false
-        },
-        {
-          "text": "Een gefrustreerde klant schopte hem om",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De automaat in Andy Capp's Tavern hield ermee op omdat het muntenbakje, een melkpak, overliep. Atari begreep meteen dat de 'storing' bewees hoe groot de vraag was.",
+      "fun_fact": "Hij stierf in 2004 aan een hartaanval; de boeken verschenen vanaf 2005.",
       "category": "Popcultuur"
     },
     {
@@ -2697,27 +3222,6 @@
       "reveal_style": "progressive"
     },
     {
-      "id": "pop_nl_163",
-      "question": "Welk personage brak door in de film 'Steamboat Willie' uit 1928?",
-      "answers": [
-        {
-          "text": "Mickey Mouse",
-          "correct": true
-        },
-        {
-          "text": "Bugs Bunny",
-          "correct": false
-        },
-        {
-          "text": "Donald Duck",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "'Steamboat Willie' was niet de eerste film met Mickey Mouse, maar wel de eerste met synchroon geluid, en daarom kent iedereen juist deze.",
-      "category": "Popcultuur"
-    },
-    {
       "id": "pop_nl_164",
       "question": "Uit welke film uit 1922 komt deze vampier?",
       "answers": [
@@ -2764,567 +3268,63 @@
       "reveal_style": "progressive"
     },
     {
-      "id": "pop_nl_166",
-      "question": "Hoeveel Oscars won Titanic in 1998?",
+      "id": "pop_nl_352",
+      "question": "Hoeveel punten heeft de kroon van het Vrijheidsbeeld in New York?",
       "type": "estimate",
-      "answer": 11,
+      "answer": 7,
       "min": 1,
       "max": 30,
-      "unit": "Oscars",
-      "difficulty": "easy",
-      "fun_fact": "Elf, evenveel als Ben-Hur en The Lord of the Rings: The Return of the King. Geen enkele was voor het acteren.",
+      "unit": "punten",
+      "difficulty": "medium",
+      "fun_fact": "De kroon was na 11 september 2001 jarenlang gesloten voor bezoekers en ging in 2009 weer open.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_167",
-      "question": "Hoeveel afleveringen telt de serie Friends in totaal?",
+      "id": "pop_nl_353",
+      "question": "Hoeveel aliens staan er bij het begin van een golf in het originele Space Invaders?",
       "type": "estimate",
-      "answer": 236,
+      "answer": 55,
       "min": 10,
-      "max": 1000,
-      "unit": "afleveringen",
-      "difficulty": "medium",
-      "fun_fact": "236 afleveringen in tien seizoenen. In het laatste seizoen verdienden de zes hoofdrolspelers elk een miljoen dollar per aflevering, samen uitonderhandeld.",
+      "max": 150,
+      "unit": "aliens",
+      "difficulty": "hard",
+      "fun_fact": "Ze staan in vijf rijen van elf en schuiven bij elke rand een stukje omlaag.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_168",
-      "question": "Hoeveel minuten duurt de eerste Star Wars-film uit 1977?",
+      "id": "pop_nl_354",
+      "question": "Hoeveel detectiveromans (novelles niet meegeteld) schreef Georges Simenon over commissaris Maigret?",
       "type": "estimate",
-      "answer": 121,
-      "min": 30,
-      "max": 300,
-      "unit": "minuten",
-      "difficulty": "medium",
-      "fun_fact": "121 minuten. De studio vond de film niet te redden, tot Marcia Lucas en twee collega's hem opnieuw monteerden; de montage won een Oscar.",
+      "answer": 75,
+      "min": 10,
+      "max": 250,
+      "unit": "romans",
+      "difficulty": "hard",
+      "fun_fact": "Daarnaast schreef hij nog 28 novelles met dezelfde speurder.",
       "category": "Popcultuur"
     },
     {
-      "id": "pop_nl_169",
-      "question": "Hoe oud was Macaulay Culkin toen Home Alone werd gefilmd?",
+      "id": "pop_nl_355",
+      "question": "Uit hoeveel houten blokken bestaat een klassiek Jenga-spel?",
       "type": "estimate",
-      "answer": 9,
-      "min": 1,
-      "max": 40,
+      "answer": 54,
+      "min": 20,
+      "max": 150,
+      "unit": "blokken",
+      "difficulty": "medium",
+      "fun_fact": "Aan het begin worden ze per drie in lagen gestapeld, elke laag dwars op de vorige.",
+      "category": "Popcultuur"
+    },
+    {
+      "id": "pop_nl_356",
+      "question": "Hoeveel jaar oud is de stripheld Jommeke volgens tekenaar Jef Nys (de extra maanden niet meegeteld)?",
+      "type": "estimate",
+      "answer": 10,
+      "min": 4,
+      "max": 30,
       "unit": "jaar",
       "difficulty": "medium",
-      "fun_fact": "Negen: hij was van augustus 1980 en de opnames liepen in het voorjaar van 1990. De film bracht wereldwijd bijna een half miljard dollar op.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_170",
-      "question": "Hoeveel minuten duurt Gone with the Wind?",
-      "type": "estimate",
-      "answer": 238,
-      "min": 30,
-      "max": 500,
-      "unit": "minuten",
-      "difficulty": "hard",
-      "fun_fact": "238 minuten, met ouverture en pauze. Gecorrigeerd voor inflatie is het nog altijd de meest winstgevende bioscoopfilm ooit.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_171",
-      "question": "Wie is de speelbare held van de serie The Legend of Zelda?",
-      "answers": [
-        {
-          "text": "Link",
-          "correct": true
-        },
-        {
-          "text": "Zelda",
-          "correct": false
-        },
-        {
-          "text": "Ganon",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Zelda is de prinses die gered moet worden, vernoemd naar de schrijfster Zelda Fitzgerald. De held in het groen heet Link, al noemen velen hem verkeerd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_172",
-      "question": "Welk monster uit Minecraft sluipt op spelers af en ontploft?",
-      "answers": [
-        {
-          "text": "De zombie",
-          "correct": false
-        },
-        {
-          "text": "De Creeper",
-          "correct": true
-        },
-        {
-          "text": "Het skelet",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Creeper ontstond uit een programmeerfout: bij het maken van een varken verwisselde bedenker Markus Persson hoogte en breedte. Hij vond het resultaat leuk en maakte er een monster van.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_173",
-      "question": "Welke Pokémon heeft nummer 001 in de oorspronkelijke Pokédex?",
-      "answers": [
-        {
-          "text": "Charmander",
-          "correct": false
-        },
-        {
-          "text": "Pikachu",
-          "correct": false
-        },
-        {
-          "text": "Bulbasaur",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Pikachu is nummer 025 en Charmander nummer 004. Bulbasaur, Ivysaur en Venusaur openen de Pokédex als 001 tot en met 003.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_174",
-      "question": "Welke popster bedacht het podiumalter ego 'Sasha Fierce'?",
-      "answers": [
-        {
-          "text": "Lady Gaga",
-          "correct": false
-        },
-        {
-          "text": "Rihanna",
-          "correct": false
-        },
-        {
-          "text": "Beyoncé",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Sasha Fierce nam de tweede schijf van het album I Am... Sasha Fierce (2008) over. Later zei Beyoncé dat ze het alter ego niet meer nodig had omdat ze het met zichzelf had samengevoegd.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_175",
-      "question": "Welke Spice Girl had de bijnaam 'Scary Spice'?",
-      "answers": [
-        {
-          "text": "Mel B",
-          "correct": true
-        },
-        {
-          "text": "Emma Bunton",
-          "correct": false
-        },
-        {
-          "text": "Geri Halliwell",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De bijnamen kwamen midden jaren negentig van een Brits popblad en bleven plakken. Mel B was Scary, Geri Ginger, Emma Baby, Mel C Sporty en Victoria Posh.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_176",
-      "question": "In welk land is de Rubiks kubus uitgevonden?",
-      "answers": [
-        {
-          "text": "Japan",
-          "correct": false
-        },
-        {
-          "text": "Duitsland",
-          "correct": false
-        },
-        {
-          "text": "Hongarije",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Ernő Rubik, architectuurdocent in Boedapest, bouwde in 1974 het eerste prototype om ruimtelijk inzicht te leren. Zelf had hij ruim een maand nodig om zijn kubus op te lossen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_177",
-      "question": "Waarmee begon Netflix voordat het ging streamen?",
-      "answers": [
-        {
-          "text": "Dvd's per post verhuren",
-          "correct": true
-        },
-        {
-          "text": "Een keten videotheken runnen",
-          "correct": false
-        },
-        {
-          "text": "Televisies verkopen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Netflix werd in 1997 opgericht en begon in 1998 met dvd-verhuur per post, eerst per keer met boetes. Het abonnement zonder boetes kwam in 1999, streaming pas in 2007.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_178",
-      "question": "Hoe heten de wandelende paddenstoelvijanden in het eerste level van Super Mario Bros.?",
-      "answers": [
-        {
-          "text": "Boos",
-          "correct": false
-        },
-        {
-          "text": "Koopa's",
-          "correct": false
-        },
-        {
-          "text": "Goomba's",
-          "correct": true
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "In Japan heet de Goomba Kuribo, zoiets als 'kastanjemannetje'. Het is de eerste vijand die je tegenkomt, en één sprong erop is genoeg.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_179",
-      "question": "Met welk doel werden The Monkees in 1965 samengesteld?",
-      "answers": [
-        {
-          "text": "Om in een tv-serie te spelen",
-          "correct": true
-        },
-        {
-          "text": "Om het voorprogramma van The Beatles te doen",
-          "correct": false
-        },
-        {
-          "text": "Om een filmsoundtrack op te nemen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De band werd gecast via een advertentie die vier 'gekke jongens' voor een tv-show zocht. In 1967 dwongen ze af dat ze op hun platen zelf mochten spelen, te beginnen met Headquarters.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_180",
-      "question": "Welk speelgoed was in 1952 als eerste in een tv-reclame in Amerika te zien?",
-      "answers": [
-        {
-          "text": "Mr. Potato Head",
-          "correct": true
-        },
-        {
-          "text": "De Slinky",
-          "correct": false
-        },
-        {
-          "text": "Barbie",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De eerste Mr. Potato Head was een doos met plastic gezichten en oren die je in een echte aardappel prikte. Het plastic aardappellijf kwam pas in 1964.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_181",
-      "question": "Waar gaven The Beatles in januari 1969 hun laatste openbare optreden?",
-      "answers": [
-        {
-          "text": "In de Cavern Club in Liverpool",
-          "correct": false
-        },
-        {
-          "text": "Op het dak van het Apple-gebouw in Londen",
-          "correct": true
-        },
-        {
-          "text": "In Candlestick Park in San Francisco",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het geïmproviseerde optreden van 42 minuten boven Savile Row trok publiek tot op straat, tot de politie vroeg te stoppen. Candlestick Park in 1966 was hun laatste betaalde concert.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_182",
-      "question": "Welke heavymetalzanger maakte de 'duivelshoorns' populair, die hij naar eigen zeggen van zijn Italiaanse oma had?",
-      "answers": [
-        {
-          "text": "Ozzy Osbourne",
-          "correct": false
-        },
-        {
-          "text": "Bruce Dickinson",
-          "correct": false
-        },
-        {
-          "text": "Ronnie James Dio",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Volgens Dio gebruikte zijn oma het gebaar tegen het boze oog. Hij begon het bij concerten te maken toen hij in 1979 bij Black Sabbath kwam, maar beweerde niet het bedacht te hebben.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_183",
-      "question": "Voor welke deugden staan de drie delen van de Triforce in The Legend of Zelda?",
-      "answers": [
-        {
-          "text": "Kracht, eer en hoop",
-          "correct": false
-        },
-        {
-          "text": "Liefde, waarheid en recht",
-          "correct": false
-        },
-        {
-          "text": "Macht, wijsheid en moed",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Ganon heeft de Triforce van Macht, Zelda die van Wijsheid en Link die van Moed. De heilige driehoek komt in bijna elk deel terug.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_184",
-      "question": "Wat was de geboortenaam van Freddie Mercury?",
-      "answers": [
-        {
-          "text": "Farrokh Bulsara",
-          "correct": true
-        },
-        {
-          "text": "Farid Mercurio",
-          "correct": false
-        },
-        {
-          "text": "Frederick Mercer",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Mercury werd in 1946 op Zanzibar geboren in een Parsi-familie. Rond 1970 nam hij zijn artiestennaam aan, geïnspireerd op een regel uit zijn eigen nummer My Fairy King.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_185",
-      "question": "Op welke figuur is het tong-en-lippenlogo van The Rolling Stones uit 1970 geïnspireerd?",
-      "answers": [
-        {
-          "text": "De Griekse gorgoon Medusa",
-          "correct": false
-        },
-        {
-          "text": "De Egyptische godin Sekhmet",
-          "correct": false
-        },
-        {
-          "text": "De hindoegodin Kali",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Student John Pasche kreeg van Mick Jagger een afbeelding van Kali te zien en combineerde haar uitgestoken tong met Jaggers mond. Hij kreeg eerst maar 50 pond, later nog 200 erbij.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_186",
-      "question": "Welke Nintendoconsole had tijdens de ontwikkeling de codenaam 'Revolution'?",
-      "answers": [
-        {
-          "text": "De Wii",
-          "correct": true
-        },
-        {
-          "text": "De Nintendo Switch",
-          "correct": false
-        },
-        {
-          "text": "De Nintendo DS",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De definitieve naam werd in april 2006 bekendgemaakt. 'Wii' moest klinken als het Engelse 'we': een spelcomputer voor iedereen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_187",
-      "question": "De naam 'Tamagotchi' combineert het Japanse woord voor 'ei' met wat?",
-      "answers": [
-        {
-          "text": "Horloge",
-          "correct": true
-        },
-        {
-          "text": "Zak",
-          "correct": false
-        },
-        {
-          "text": "Vriend",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Tamago betekent ei en de tweede helft speelt met het Engelse 'watch', omdat het speelgoed om de pols gedragen moest worden. Bandai lanceerde het in 1996 en verkocht er meer dan 80 miljoen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_188",
-      "question": "Waar is de naam 'Pokémon' een afkorting van?",
-      "answers": [
-        {
-          "text": "Pixel Monsters",
-          "correct": false
-        },
-        {
-          "text": "Power Monsters",
-          "correct": false
-        },
-        {
-          "text": "Pocket Monsters",
-          "correct": true
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Japanse titel is Poketto Monsutā, ingekort tot Pokémon. Bedenker Satoshi Tajiri baseerde het idee op zijn jeugdhobby insecten verzamelen.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_189",
-      "question": "Welke muziekuitgever incasseerde licentiegeld voor 'Happy Birthday to You' tot rechters die claim in 2015 onderuit haalden?",
-      "answers": [
-        {
-          "text": "Universal Music Publishing",
-          "correct": false
-        },
-        {
-          "text": "Warner/Chappell Music",
-          "correct": true
-        },
-        {
-          "text": "Disney Music Group",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Het bedrijf zou er tot zo'n 2 miljoen dollar per jaar aan verdiend hebben. Een Amerikaanse rechter oordeelde in 2015 dat het recht alleen bepaalde pianoarrangementen dekte, niet de tekst.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_190",
-      "question": "Uit welke oudere internetgrap is rickrolling voortgekomen?",
-      "answers": [
-        {
-          "text": "Duckrolling",
-          "correct": true
-        },
-        {
-          "text": "Catfishing",
-          "correct": false
-        },
-        {
-          "text": "Spoofing",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Duckrolling ontstond rond 2006 op een forum waar 'egg' automatisch 'duck' werd, en links leidden naar een foto van een eend op wielen. In 2007 nam de clip van Rick Astley het over.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_191",
-      "question": "In welke Atari 2600-game uit 1980 zat een van de eerste beroemde 'easter eggs' verstopt?",
-      "answers": [
-        {
-          "text": "Pitfall!",
-          "correct": false
-        },
-        {
-          "text": "Adventure",
-          "correct": true
-        },
-        {
-          "text": "Combat",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Programmeur Warren Robinett verstopte zijn eigen naam in een geheime kamer omdat Atari ontwikkelaars niet vermeldde. Een tiener vond het, en bij Atari ontstond de term 'easter egg'.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_192",
-      "question": "De beroemde standaardringtone van Nokia komt uit een klassiek stuk voor welk instrument?",
-      "answers": [
-        {
-          "text": "Viool",
-          "correct": false
-        },
-        {
-          "text": "Piano",
-          "correct": false
-        },
-        {
-          "text": "Gitaar",
-          "correct": true
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De melodie komt uit Gran Vals van de Spaanse gitarist Francisco Tárrega uit 1902. In de hoogtijdagen van Nokia klonk hij naar schatting miljarden keren per dag.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_193",
-      "question": "Wat is in de originele Super Mario Bros. het enige verschil tussen de wolken en de struiken?",
-      "answers": [
-        {
-          "text": "Hun grootte",
-          "correct": false
-        },
-        {
-          "text": "Hun kleur",
-          "correct": true
-        },
-        {
-          "text": "Hun animatiesnelheid",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Dezelfde tekening wordt opnieuw gebruikt, alleen in een andere kleur, om geheugen op de cassette te besparen. Het hele spel past in ongeveer 40 kilobyte.",
-      "category": "Popcultuur"
-    },
-    {
-      "id": "pop_nl_194",
-      "question": "De laarzen op de albumhoes van welke popster inspireerden de schoenen van Sonic the Hedgehog?",
-      "answers": [
-        {
-          "text": "Michael Jackson",
-          "correct": true
-        },
-        {
-          "text": "Elvis Presley",
-          "correct": false
-        },
-        {
-          "text": "Prince",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Ontwerper Naoto Ohshima haalde de vorm van Sonics schoenen uit de laarzen op Michael Jacksons album Bad; het rood-wit kwam volgens hem van de Kerstman.",
+      "fun_fact": "Jef Nys liet zijn held heten naar een oude dorpsfiguur uit Wilrijk, waar hij zelf woonde.",
       "category": "Popcultuur"
     }
   ]

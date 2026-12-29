@@ -2,1845 +2,1908 @@
   "name": "Geografie",
   "language": "nl",
   "theme": "geography",
-  "version": "1.1",
+  "version": "2.0",
   "questions": [
     {
-      "id": "geo_nl_001",
-      "question": "Welk land heeft de meeste tijdzones?",
+      "id": "geo_nl_201",
+      "question": "Welke dijk sloot in 1932 de Zuiderzee af van de Waddenzee?",
       "answers": [
         {
-          "text": "Frankrijk",
+          "text": "De Houtribdijk",
+          "correct": false
+        },
+        {
+          "text": "De Afsluitdijk",
           "correct": true
         },
         {
-          "text": "Rusland",
-          "correct": false
-        },
-        {
-          "text": "De VS",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Dankzij zijn overzeese gebieden heeft Frankrijk 12 tijdzones, meer dan welk land ook, zelfs meer dan de 11 van Rusland.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_002",
-      "question": "In welke stad valt meer regen: Londen of Sydney?",
-      "answers": [
-        {
-          "text": "Sydney",
-          "correct": true
-        },
-        {
-          "text": "Londen",
-          "correct": false
-        },
-        {
-          "text": "Ongeveer evenveel",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In Sydney valt zo'n 1.200 mm regen per jaar, in Londen maar ongeveer 600 mm. De reputatie van Londen als regenstad is flink overdreven.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_003",
-      "question": "Welk land heeft de meeste meren ter wereld?",
-      "answers": [
-        {
-          "text": "Canada",
-          "correct": true
-        },
-        {
-          "text": "Finland",
-          "correct": false
-        },
-        {
-          "text": "Zweden",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Ruim 60% van alle meren op aarde ligt in Canada, meer dan in alle andere landen samen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_004",
-      "question": "Welke bestuurlijke hoofdstad ligt het hoogst boven zeeniveau?",
-      "answers": [
-        {
-          "text": "La Paz, Bolivia",
-          "correct": true
-        },
-        {
-          "text": "Quito, Ecuador",
-          "correct": false
-        },
-        {
-          "text": "Bogotá, Colombia",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "La Paz, de regeringszetel van Bolivia, ligt op zo'n 3.640 meter. Water kookt daar al bij ongeveer 87 °C, dus koken duurt er een stuk langer.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_005",
-      "question": "Welk Afrikaans land is nooit een Europese kolonie geweest?",
-      "answers": [
-        {
-          "text": "Ethiopië",
-          "correct": true
-        },
-        {
-          "text": "Ghana",
-          "correct": false
-        },
-        {
-          "text": "Marokko",
+          "text": "De Westfriese Omringdijk",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Ethiopië versloeg het Italiaanse leger in 1896 bij Adwa. Italië bezette het land van 1936 tot 1941, maar een echte kolonie is het nooit geworden.",
+      "fun_fact": "Vlak bij de plek waar het laatste gat werd gedicht, staat nu het Vlietermonument: een uitkijktoren naar ontwerp van architect Dudok.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_006",
-      "question": "Welk land heeft China onlangs ingehaald als volkrijkste land ter wereld?",
+      "id": "geo_nl_202",
+      "question": "Welk voormalig eiland in de Zuiderzee ligt nu midden in de Noordoostpolder en staat op de Werelderfgoedlijst?",
       "answers": [
         {
-          "text": "India",
-          "correct": true
-        },
-        {
-          "text": "Indonesië",
+          "text": "Marken",
           "correct": false
         },
         {
-          "text": "De Verenigde Staten",
+          "text": "Wieringen",
+          "correct": false
+        },
+        {
+          "text": "Schokland",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bewoners moesten het eiland in 1859 verlaten omdat het te gevaarlijk werd om er te blijven wonen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_203",
+      "question": "Welke vissersplaats was eeuwenlang een eiland en werd door de inpoldering aan het vasteland vastgemaakt?",
+      "answers": [
+        {
+          "text": "Volendam",
+          "correct": false
+        },
+        {
+          "text": "Spakenburg",
+          "correct": false
+        },
+        {
+          "text": "Urk",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Urkers zeggen nog altijd dat ze 'op Urk' wonen, alsof het nog een eiland is.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_204",
+      "question": "Welke Nederlandse provincie bestaat bijna helemaal uit land dat vroeger zeebodem was?",
+      "answers": [
+        {
+          "text": "Zeeland",
+          "correct": false
+        },
+        {
+          "text": "Flevoland",
+          "correct": true
+        },
+        {
+          "text": "Friesland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Flevoland werd pas in 1986 een provincie en is daarmee de jongste van Nederland.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_205",
+      "question": "Op de bodem waarvan ligt luchthaven Schiphol?",
+      "answers": [
+        {
+          "text": "Een drooggemaakt meer",
+          "correct": true
+        },
+        {
+          "text": "Een oude veenkolonie",
+          "correct": false
+        },
+        {
+          "text": "Een verzande zeearm",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "India ging China in 2023 voorbij met meer dan 1,4 miljard inwoners. Alleen al de deelstaat Uttar Pradesh telt meer mensen dan Brazilië.",
+      "fun_fact": "Schiphol ligt in de Haarlemmermeer, die rond 1852 werd drooggemalen. Daardoor ligt de luchthaven een paar meter onder zeeniveau.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_007",
-      "question": "Welke rivier is langer: de Nijl of de Amazone?",
+      "id": "geo_nl_206",
+      "question": "Wat is het hoogste punt van het Europese deel van Nederland?",
       "answers": [
         {
-          "text": "Daarover wordt getwist, ze zijn ongeveer even lang",
-          "correct": true
-        },
-        {
-          "text": "De Nijl, zonder twijfel",
+          "text": "De Sint-Pietersberg",
           "correct": false
         },
         {
-          "text": "De Amazone, zonder twijfel",
+          "text": "De Cauberg",
+          "correct": false
+        },
+        {
+          "text": "De Vaalserberg",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De top ligt ruim 320 meter boven zee, vlak bij het punt waar Nederland, België en Duitsland samenkomen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_207",
+      "question": "Waar ligt het hoogste punt van heel Nederland, als je ook Caribisch Nederland meetelt?",
+      "answers": [
+        {
+          "text": "Op Bonaire",
+          "correct": false
+        },
+        {
+          "text": "Op Aruba",
+          "correct": false
+        },
+        {
+          "text": "Op Saba",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De berg heet Mount Scenery: een vulkaan van 870 meter, waarvan de top vaak in de wolken verdwijnt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_208",
+      "question": "Wat is het hoogste natuurlijke punt van België?",
+      "answers": [
+        {
+          "text": "De Baraque Michel",
+          "correct": false
+        },
+        {
+          "text": "De Kemmelberg",
+          "correct": false
+        },
+        {
+          "text": "Het Signaal van Botrange",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Op de top werd een trap gebouwd zodat je precies op 700 meter hoogte kunt staan.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_209",
+      "question": "Welk Caribisch eiland deelt Nederland met Frankrijk?",
+      "answers": [
+        {
+          "text": "Sint Maarten",
+          "correct": true
+        },
+        {
+          "text": "Sint Eustatius",
+          "correct": false
+        },
+        {
+          "text": "Curaçao",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Franse deel heet Saint-Martin. Daardoor hebben Frankrijk en het Koninkrijk der Nederlanden een landgrens met elkaar.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_210",
+      "question": "Wat is de hoofdstad van Bonaire?",
+      "answers": [
+        {
+          "text": "Oranjestad",
+          "correct": false
+        },
+        {
+          "text": "Philipsburg",
+          "correct": false
+        },
+        {
+          "text": "Kralendijk",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De naam komt van 'koraaldijk', naar het koraalrif waarop de plaats is gebouwd.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_211",
+      "question": "Op welk Caribisch eiland ligt de hoofdstad The Bottom, in een kom tussen de bergen?",
+      "answers": [
+        {
+          "text": "Saba",
+          "correct": true
+        },
+        {
+          "text": "Sint Eustatius",
+          "correct": false
+        },
+        {
+          "text": "Bonaire",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Afhankelijk van de meetmethode en waar je de bron legt, zijn beide al de langste rivier ter wereld genoemd. Nieuwere metingen wijzen naar de Amazone, van oudsher had de Nijl de titel.",
+      "fun_fact": "The Bottom ligt helemaal niet onderaan: de naam komt vermoedelijk van een oud Nederlands woord voor kom of bodem.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_008",
-      "question": "Wat is de hoofdstad van Myanmar?",
+      "id": "geo_nl_212",
+      "question": "Welk bijzonder bouwwerk verbindt sinds 1888 de twee stadsdelen van Willemstad op Curaçao over de Sint Annabaai?",
       "answers": [
         {
-          "text": "Naypyidaw",
-          "correct": true
-        },
-        {
-          "text": "Yangon",
+          "text": "Een ijzeren hangbrug",
           "correct": false
         },
         {
-          "text": "Mandalay",
+          "text": "Een stenen boogbrug",
+          "correct": false
+        },
+        {
+          "text": "Een drijvende pontonbrug",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Koningin Emmabrug scharniert aan één kant en wordt met een motor opengedraaid. Haar bijnaam is 'Swinging Old Lady'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_213",
+      "question": "Welke Belgische provincie heeft Hasselt als hoofdplaats?",
+      "answers": [
+        {
+          "text": "Luik",
+          "correct": false
+        },
+        {
+          "text": "Limburg",
+          "correct": true
+        },
+        {
+          "text": "Antwerpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ook Nederland heeft een provincie Limburg. De twee liggen aan weerszijden van de Maas.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_214",
+      "question": "Van welke Belgische provincie is Aarlen de hoofdplaats?",
+      "answers": [
+        {
+          "text": "Luxemburg",
+          "correct": true
+        },
+        {
+          "text": "Namen",
+          "correct": false
+        },
+        {
+          "text": "Henegouwen",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Naypyidaw werd in 2005 de hoofdstad. Het is een vrijwel uitgestorven planstad met snelwegen van twintig rijstroken waar bijna niemand rijdt.",
+      "fun_fact": "Deze provincie ligt naast het land Luxemburg, waarvan ze tot 1839 deel uitmaakte.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_009",
-      "question": "Welke twee landen delen het record van de meeste buurlanden (elk 14)?",
+      "id": "geo_nl_215",
+      "question": "Welke Vlaamse provincie heeft als enige een kustlijn aan de Noordzee?",
       "answers": [
         {
-          "text": "China en Rusland",
+          "text": "West-Vlaanderen",
           "correct": true
         },
         {
-          "text": "China en India",
+          "text": "Oost-Vlaanderen",
           "correct": false
         },
         {
-          "text": "Rusland en Kazachstan",
+          "text": "Antwerpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Langs die hele kust rijdt de Kusttram, van De Panne tot Knokke.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_216",
+      "question": "Welk dorp in de Belgische provincie Luxemburg staat bekend als boekendorp?",
+      "answers": [
+        {
+          "text": "Torgny",
+          "correct": false
+        },
+        {
+          "text": "Redu",
+          "correct": true
+        },
+        {
+          "text": "Nassogne",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "China en Rusland grenzen elk aan 14 landen. In Zuid-Amerika voert Brazilië de lijst aan met 10 buren.",
+      "fun_fact": "Sinds 1984 zitten er opvallend veel boekhandels, vooral antiquariaten en tweedehandszaken, in een dorp van maar een paar honderd inwoners.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_010",
-      "question": "Wat is het diepste meer ter wereld?",
+      "id": "geo_nl_217",
+      "question": "Hoe heet het Belgische stukje grond dat als enclave in Nederland vlak bij Tilburg ligt?",
+      "answers": [
+        {
+          "text": "Poppel",
+          "correct": false
+        },
+        {
+          "text": "Essen",
+          "correct": false
+        },
+        {
+          "text": "Baarle-Hertog",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Binnen die Belgische enclaves liggen weer Nederlandse stukjes, zodat je op korte afstand steeds van land wisselt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_218",
+      "question": "Door welke spoorlijn, die nu een fietspad is, wordt een aantal Duitse gebieden van de rest van Duitsland afgesneden door Belgisch grondgebied?",
+      "answers": [
+        {
+          "text": "De IJzeren Rijn",
+          "correct": false
+        },
+        {
+          "text": "De Vennbahn",
+          "correct": true
+        },
+        {
+          "text": "De Miljoenenlijn",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De spoorbedding werd na de Eerste Wereldoorlog Belgisch, ook waar ze dwars door Duitsland liep.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_219",
+      "question": "Welke rivier stroomt door Luik, Maastricht en Venlo?",
+      "answers": [
+        {
+          "text": "De Rijn",
+          "correct": false
+        },
+        {
+          "text": "De Schelde",
+          "correct": false
+        },
+        {
+          "text": "De Maas",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Maas ontspringt in Frankrijk, op het plateau van Langres.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_220",
+      "question": "Aan welke rivier ligt de haven van Antwerpen?",
+      "answers": [
+        {
+          "text": "De Maas",
+          "correct": false
+        },
+        {
+          "text": "De Dijle",
+          "correct": false
+        },
+        {
+          "text": "De Schelde",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De monding van de Schelde ligt in Nederland: schepen naar Antwerpen varen eerst door Zeeland.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_221",
+      "question": "Welke rivier werd in het centrum van Brussel grotendeels overkapt?",
+      "answers": [
+        {
+          "text": "De Zenne",
+          "correct": true
+        },
+        {
+          "text": "De Dender",
+          "correct": false
+        },
+        {
+          "text": "De Nete",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De rivier was een open riool geworden en werd in de negentiende eeuw onder de grond gestopt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_222",
+      "question": "Welke stad is de hoofdplaats van de provincie Henegouwen en heeft een aapje als geluksbrengend beeldje?",
+      "answers": [
+        {
+          "text": "Doornik",
+          "correct": false
+        },
+        {
+          "text": "Bergen",
+          "correct": true
+        },
+        {
+          "text": "Charleroi",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het aapje staat bij het stadhuis en zou geluk brengen aan wie zijn kopje aait. In het Frans heet de stad Mons.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_223",
+      "question": "Welke Waalse stad heet in het Frans Tournai en heeft een kathedraal met vijf torens?",
+      "answers": [
+        {
+          "text": "Borgworm",
+          "correct": false
+        },
+        {
+          "text": "Doornik",
+          "correct": true
+        },
+        {
+          "text": "Aat",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De kathedraal staat samen met het belfort op de Werelderfgoedlijst.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_224",
+      "question": "Welke Belgische stad staat bekend om de citadel op de plek waar de Samber in de Maas uitmondt?",
+      "answers": [
+        {
+          "text": "Hoei",
+          "correct": false
+        },
+        {
+          "text": "Dinant",
+          "correct": false
+        },
+        {
+          "text": "Namen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Namen is niet alleen provinciehoofdplaats maar ook de hoofdstad van het Waalse Gewest.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_225",
+      "question": "Waarvoor dient het hellend vlak van Ronquières?",
+      "answers": [
+        {
+          "text": "Schepen over een hoogteverschil brengen",
+          "correct": true
+        },
+        {
+          "text": "Zeewater uit een polder pompen",
+          "correct": false
+        },
+        {
+          "text": "Hoogwater van de Schelde tegenhouden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De schepen rijden in enorme bakken met water over rails de helling op, op het kanaal Charleroi-Brussel.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_226",
+      "question": "Welke stormvloedkering bij Rotterdam bestaat uit twee reusachtige draaiende armen die de Nieuwe Waterweg kunnen afsluiten?",
+      "answers": [
+        {
+          "text": "De Maeslantkering",
+          "correct": true
+        },
+        {
+          "text": "De Hollandsche IJsselkering",
+          "correct": false
+        },
+        {
+          "text": "De Haringvlietsluizen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Elk van de twee stalen armen is ruim 200 meter lang. Bij hoogwater draaien ze vanuit een dok op de oever de rivier op.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_227",
+      "question": "Waarmee kan de Oosterscheldekering het zeegat afsluiten?",
+      "answers": [
+        {
+          "text": "Met stalen schuiven tussen pijlers",
+          "correct": true
+        },
+        {
+          "text": "Met opblaasbare rubberen balgen",
+          "correct": false
+        },
+        {
+          "text": "Met zinkende betonnen pontons",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Eerst zou het zeegat helemaal dichtgaan, maar na massaal protest van vissers, schelpdierkwekers en later milieuorganisaties bleef het halfopen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_228",
+      "question": "Welk Nederlands dorp staat bekend om zijn grote rij van negentien oude molens?",
+      "answers": [
+        {
+          "text": "Kinderdijk",
+          "correct": true
+        },
+        {
+          "text": "Zaanse Schans",
+          "correct": false
+        },
+        {
+          "text": "Schiedam",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De molens maalden water uit de polders van de Alblasserwaard en staan op de Werelderfgoedlijst.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_229",
+      "question": "Welke Europese hoofdstad is gebouwd op zeven heuvels en wordt doorsneden door de Tiber?",
+      "answers": [
+        {
+          "text": "Lissabon",
+          "correct": false
+        },
+        {
+          "text": "Rome",
+          "correct": true
+        },
+        {
+          "text": "Athene",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Midden in de Tiber ligt een eilandje dat al in de oudheid met bruggen met beide oevers was verbonden.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_230",
+      "question": "Welke hoofdstad aan de Donau ontstond in 1873 door de samenvoeging van drie steden?",
+      "answers": [
+        {
+          "text": "Boedapest",
+          "correct": true
+        },
+        {
+          "text": "Bratislava",
+          "correct": false
+        },
+        {
+          "text": "Belgrado",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De drie steden waren Boeda, Pest en Óbuda, wat 'Oud-Boeda' betekent.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_231",
+      "question": "Welk land heeft een vlag waarvan de vorm uit twee boven elkaar geplaatste driehoeken bestaat?",
+      "answers": [
+        {
+          "text": "Bhutan",
+          "correct": false
+        },
+        {
+          "text": "Mongolië",
+          "correct": false
+        },
+        {
+          "text": "Nepal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De maan en de zon in de vlag staan voor de hoop dat Nepal blijft bestaan zolang die twee schijnen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_232",
+      "question": "Welke zoutvlakte in Bolivia is de grootste ter wereld?",
+      "answers": [
+        {
+          "text": "Salar de Uyuni",
+          "correct": true
+        },
+        {
+          "text": "Salar de Atacama",
+          "correct": false
+        },
+        {
+          "text": "Salinas Grandes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zo'n 40.000 jaar geleden was dit deel van een reusachtig meer. Nu zit er een van de grootste lithiumvoorraden ter wereld.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_233",
+      "question": "In welk land ligt de rotsstad Petra?",
+      "answers": [
+        {
+          "text": "Libanon",
+          "correct": false
+        },
+        {
+          "text": "Jordanië",
+          "correct": true
+        },
+        {
+          "text": "Egypte",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Nabateeërs, de bouwers, hakten de gevels uit gekleurde zandsteen. Daardoor heet Petra ook wel 'de roze stad'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_234",
+      "question": "Welke Japanse berg is een vulkaan met een bijna volmaakte kegelvorm die je op heldere dagen vanuit Tokio kunt zien?",
+      "answers": [
+        {
+          "text": "De Aso",
+          "correct": false
+        },
+        {
+          "text": "De Fuji",
+          "correct": true
+        },
+        {
+          "text": "De Ontake",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De laatste uitbarsting dateert van 1707. Sindsdien houdt de vulkaan zich rustig.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_235",
+      "question": "Op welk eiland in de Atlantische Oceaan komt de Mid-Atlantische Rug boven water, zodat je tussen twee platen kunt wandelen?",
+      "answers": [
+        {
+          "text": "Madeira",
+          "correct": false
+        },
+        {
+          "text": "IJsland",
+          "correct": true
+        },
+        {
+          "text": "Bermuda",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In het nationale park Þingvellir kwam al rond het jaar 930 het parlement van IJsland in de open lucht bijeen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_236",
+      "question": "Welk land heeft de Victoriawatervallen op zijn grens met Zimbabwe?",
+      "answers": [
+        {
+          "text": "Botswana",
+          "correct": false
+        },
+        {
+          "text": "Zambia",
+          "correct": true
+        },
+        {
+          "text": "Mozambique",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De plaatselijke naam Mosi-oa-Tunya betekent 'de rook die dondert'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_237",
+      "question": "Welke stad ligt op twee continenten en heette vroeger Constantinopel?",
+      "answers": [
+        {
+          "text": "Izmir",
+          "correct": false
+        },
+        {
+          "text": "Istanboel",
+          "correct": true
+        },
+        {
+          "text": "Ankara",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Onder de Bosporus loopt een spoortunnel, zodat je met de trein van Europa naar Azië kunt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_238",
+      "question": "Welk zeer diep meer in Siberië bevat een eigen zoetwaterzeehond?",
       "answers": [
         {
           "text": "Het Baikalmeer",
           "correct": true
         },
         {
-          "text": "Het Tanganyikameer",
+          "text": "Het Ladogameer",
           "correct": false
         },
         {
-          "text": "De Kaspische Zee",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het Baikalmeer in Siberië is 1.642 meter diep en bevat ongeveer 20% van al het niet-bevroren zoete oppervlaktewater op aarde.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_011",
-      "question": "In welk land ligt de droogste plek op aarde?",
-      "answers": [
-        {
-          "text": "Chili",
-          "correct": true
-        },
-        {
-          "text": "Egypte",
-          "correct": false
-        },
-        {
-          "text": "Namibië",
+          "text": "Het Onegameer",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Op sommige plekken in de Atacamawoestijn is nog nooit regen gemeten. Het lijkt er zo op Mars dat NASA er rovers test.",
+      "fun_fact": "De baikalrob leeft honderden kilometers van de zee; hoe zijn voorouders er kwamen is nog altijd niet helemaal zeker.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_012",
-      "question": "Welke twee landen worden elk helemaal omsloten door Italië?",
+      "id": "geo_nl_239",
+      "question": "Hoe heet de Italiaanse vulkaan die in het jaar 79 Pompeii bedolf?",
       "answers": [
         {
-          "text": "San Marino en Vaticaanstad",
-          "correct": true
-        },
-        {
-          "text": "Monaco en Andorra",
+          "text": "Etna",
           "correct": false
         },
         {
-          "text": "Liechtenstein en Luxemburg",
+          "text": "Stromboli",
+          "correct": false
+        },
+        {
+          "text": "Vesuvius",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Vesuvius barstte in 1944 voor het laatst uit en geldt nog altijd als gevaarlijk.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_240",
+      "question": "Welk Nederlands dorp in Overijssel heeft een oud centrum zonder autoweg, waar je je per boot, fiets of te voet verplaatst?",
+      "answers": [
+        {
+          "text": "Staphorst",
+          "correct": false
+        },
+        {
+          "text": "Ootmarsum",
+          "correct": false
+        },
+        {
+          "text": "Giethoorn",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De vele vaarten ontstonden door het afgraven van turf; de punter is er de traditionele boot.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_241",
+      "question": "Hoe heet het natuurgebied tussen Dordrecht en Geertruidenberg dat ontstond na grote overstromingen in de vijftiende eeuw?",
+      "answers": [
+        {
+          "text": "De Peel",
+          "correct": false
+        },
+        {
+          "text": "De Biesbosch",
+          "correct": true
+        },
+        {
+          "text": "De Weerribben",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Na de Sint-Elisabethsvloed van 1421 werd het een zoetwatergetijdengebied. Tegenwoordig leven er weer bevers.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_242",
+      "question": "Welk Nederlands Waddeneiland ligt het dichtst bij Den Helder?",
+      "answers": [
+        {
+          "text": "Texel",
+          "correct": true
+        },
+        {
+          "text": "Terschelling",
+          "correct": false
+        },
+        {
+          "text": "Ameland",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De veerdienst naar Texel, TESO, is grotendeels in handen van de eilandbewoners zelf.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_243",
+      "question": "Welk bijzonder avontuur kun je bij laag water vanaf de Friese of Groningse kust beleven?",
+      "answers": [
+        {
+          "text": "Wadlopen",
+          "correct": true
+        },
+        {
+          "text": "Kloofduiken",
+          "correct": false
+        },
+        {
+          "text": "Zandboarden",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een wadloopgids is belangrijk: het tij kan sneller opkomen dan je denkt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_244",
+      "question": "Welke Zeeuwse stad heeft een toren die de bijnaam 'Lange Jan' draagt?",
+      "answers": [
+        {
+          "text": "Zierikzee",
+          "correct": false
+        },
+        {
+          "text": "Middelburg",
+          "correct": true
+        },
+        {
+          "text": "Goes",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Lange Jan is de abdijtoren van Middelburg en is ruim 90 meter hoog.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_245",
+      "question": "In welke stad staat een beroemde toren die sinds een storm in 1674 los van zijn kerk staat?",
+      "answers": [
+        {
+          "text": "Utrecht",
+          "correct": true
+        },
+        {
+          "text": "Delft",
+          "correct": false
+        },
+        {
+          "text": "Haarlem",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het schip van de Domkerk stortte in en werd nooit herbouwd. De Domtoren is de hoogste kerktoren van Nederland.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_246",
+      "question": "Welke rivier stroomt langs Zutphen, Deventer en Kampen?",
+      "answers": [
+        {
+          "text": "De Vecht",
+          "correct": false
+        },
+        {
+          "text": "De Linge",
+          "correct": false
+        },
+        {
+          "text": "De IJssel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De IJssel is een aftakking van de Rijn, die bij de IJsselkop ten oosten van Arnhem begint en in het Ketelmeer uitkomt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_247",
+      "question": "In welke twee takken splitst de Rijn zich bij de Pannerdense Kop, kort na de Nederlandse grens?",
+      "answers": [
+        {
+          "text": "De Waal en het Pannerdensch Kanaal",
+          "correct": true
+        },
+        {
+          "text": "De IJssel en de Hollandse Lek",
+          "correct": false
+        },
+        {
+          "text": "De Maas en de Gelderse Linge",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "San Marino en Vaticaanstad liggen allebei volledig binnen Italië. Ook Lesotho is zo'n enclaveland, maar dat ligt in Zuid-Afrika.",
+      "fun_fact": "Bij hoogwater krijgt de Waal daar ongeveer twee derde van al het Rijnwater.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_013",
-      "question": "Welk continent telt de meeste landen?",
+      "id": "geo_nl_248",
+      "question": "Welke Nederlandse stad wordt doorsneden door de Maas en heeft het Vrijthof als bekend plein?",
       "answers": [
         {
-          "text": "Afrika",
-          "correct": true
-        },
-        {
-          "text": "Europa",
+          "text": "Roermond",
           "correct": false
         },
         {
-          "text": "Azië",
+          "text": "Venlo",
+          "correct": false
+        },
+        {
+          "text": "Maastricht",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam Maastricht komt van het Latijnse Mosae Trajectum: de oversteekplaats van de Maas.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_249",
+      "question": "Welke Friese stad is start- en eindpunt van de beroemde tocht langs elf steden en heeft een beroemde scheve toren?",
+      "answers": [
+        {
+          "text": "Sneek",
+          "correct": false
+        },
+        {
+          "text": "Leeuwarden",
+          "correct": true
+        },
+        {
+          "text": "Franeker",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Afrika telt 54 erkende staten, meer dan welk ander continent ook. Veel van die grenzen zijn door koloniale machten met een liniaal getrokken.",
+      "fun_fact": "Die toren, de Oldehove, staat niet alleen scheef maar is ook krom.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_014",
-      "question": "Wat is het grootste eiland ter wereld dat geen eigen continent is?",
+      "id": "geo_nl_250",
+      "question": "Welke Groningse toren is het bekendste baken van de stad en heeft de bijnaam 'd'Olle Grieze'?",
       "answers": [
         {
-          "text": "Groenland",
+          "text": "De Martinitoren",
           "correct": true
         },
         {
-          "text": "Borneo",
+          "text": "De A-toren",
           "correct": false
         },
         {
-          "text": "Madagaskar",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Groenland is 2,16 miljoen km² groot, maar heeft slechts zo'n 56.000 inwoners. Politiek hoort het bij Denemarken, geografisch bij Noord-Amerika.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_015",
-      "question": "Wat is de grootste woestijn ter wereld?",
-      "answers": [
-        {
-          "text": "Antarctica",
-          "correct": true
-        },
-        {
-          "text": "De Sahara",
-          "correct": false
-        },
-        {
-          "text": "De Gobi",
+          "text": "De Peperbus",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Antarctica is officieel een woestijn: er valt minder dan 250 mm neerslag per jaar. Met 14 miljoen km² is het groter dan de Sahara.",
+      "fun_fact": "De Martinitoren is bijna 97 meter hoog.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_016",
-      "question": "Welk Europees land heeft de laagste bevolkingsdichtheid?",
+      "id": "geo_nl_251",
+      "question": "In welke Nederlandse provincie ligt het dorp Marken, dat nu via een dijk met het vasteland is verbonden?",
       "answers": [
         {
-          "text": "IJsland",
-          "correct": true
-        },
-        {
-          "text": "Noorwegen",
+          "text": "Flevoland",
           "correct": false
         },
         {
-          "text": "Finland",
+          "text": "Noord-Holland",
+          "correct": true
+        },
+        {
+          "text": "Friesland",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "IJsland telt maar zo'n 3 à 4 inwoners per vierkante kilometer, een van de laagste dichtheden van Europa.",
+      "fun_fact": "Marken was tot 1957 een eiland en is bekend om zijn karakteristieke houten huizen.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_017",
-      "question": "Welk land heeft de langste kustlijn ter wereld?",
+      "id": "geo_nl_252",
+      "question": "Op welk Caribisch eiland zijn flamingo's en zoutwinning een bekend gezicht?",
       "answers": [
         {
-          "text": "Canada",
+          "text": "Bonaire",
           "correct": true
         },
         {
-          "text": "Indonesië",
+          "text": "Saba",
           "correct": false
         },
         {
-          "text": "Australië",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De kust van Canada is ruim 202.000 km lang. Als je er 8 uur per dag langs wandelt, ben je er meer dan 15 jaar mee bezig.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_019",
-      "question": "Welke berg wordt nog elk jaar hoger?",
-      "answers": [
-        {
-          "text": "De Mount Everest",
-          "correct": true
-        },
-        {
-          "text": "De Mont Blanc",
-          "correct": false
-        },
-        {
-          "text": "De Kilimanjaro",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Mount Everest groeit zo'n 4 mm per jaar doordat de Indische en de Euraziatische plaat tegen elkaar botsen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_020",
-      "question": "Welk land heeft de vorm van een laars?",
-      "answers": [
-        {
-          "text": "Italië",
-          "correct": true
-        },
-        {
-          "text": "Portugal",
-          "correct": false
-        },
-        {
-          "text": "Kroatië",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De laars van Italië is zo herkenbaar dat je het land op elke wereldkaart meteen vindt. Sicilië is de 'bal' waar de laars tegenaan trapt.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_021",
-      "question": "Welk land produceert de meeste koffie ter wereld?",
-      "answers": [
-        {
-          "text": "Brazilië",
-          "correct": true
-        },
-        {
-          "text": "Colombia",
-          "correct": false
-        },
-        {
-          "text": "Vietnam",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Brazilië levert ongeveer een derde van alle koffie. In 2021 vernielde een zeldzame vorst er zoveel koffieplanten dat de prijzen wereldwijd stegen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_023",
-      "question": "Welke Amerikaanse staat is van Rusland gekocht?",
-      "answers": [
-        {
-          "text": "Alaska",
-          "correct": true
-        },
-        {
-          "text": "Hawaï",
-          "correct": false
-        },
-        {
-          "text": "Maine",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De VS kochten Alaska in 1867 van Rusland voor 7,2 miljoen dollar, ongeveer 5 cent per hectare. Critici noemden het destijds 'Sewards ijskast'.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_024",
-      "question": "Welke beroemde sterrenwacht markeert de nulmeridiaan tussen het oostelijk en westelijk halfrond?",
-      "answers": [
-        {
-          "text": "Royal Observatory Greenwich",
-          "correct": true
-        },
-        {
-          "text": "De sterrenwacht van Parijs",
-          "correct": false
-        },
-        {
-          "text": "Mount Wilson Observatory",
+          "text": "Sint Maarten",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De nulmeridiaan werd in 1884 in Greenwich (Londen) vastgelegd. Op de koperen lijn kun je met één voet in het oosten en één in het westen staan.",
+      "fun_fact": "Op Bonaire lopen ook wilde ezels en geiten los rond.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_025",
-      "question": "Welk land heeft de meeste actieve vulkanen?",
+      "id": "geo_nl_253",
+      "question": "Op welk Caribisch eiland staat de Hooiberg, een kegelvormige heuvel die je bijna overal op het eiland ziet?",
       "answers": [
         {
-          "text": "Indonesië",
-          "correct": true
-        },
-        {
-          "text": "Japan",
+          "text": "Bonaire",
           "correct": false
         },
         {
-          "text": "IJsland",
+          "text": "Aruba",
+          "correct": true
+        },
+        {
+          "text": "Sint Eustatius",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Indonesië ligt op de Ring van Vuur en heeft zo'n 130 actieve vulkanen. De uitbarsting van de Krakatau in 1883 was bijna 5.000 km verderop te horen.",
+      "fun_fact": "De heuvel is 165 meter hoog en er lopen gemetselde treden naar de top. Bij helder weer zie je van daar Venezuela.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_026",
-      "question": "Welke twee continenten worden gescheiden door de Bosporus?",
+      "id": "geo_nl_254",
+      "question": "Uit hoeveel landen bestaat het Koninkrijk der Nederlanden?",
       "answers": [
         {
-          "text": "Europa en Azië",
-          "correct": true
-        },
-        {
-          "text": "Europa en Afrika",
+          "text": "Twee",
           "correct": false
         },
         {
-          "text": "Azië en Afrika",
+          "text": "Vier",
+          "correct": true
+        },
+        {
+          "text": "Zes",
           "correct": false
         }
       ],
-      "difficulty": "easy",
-      "fun_fact": "Istanbul is de bekendste stad die op twee continenten ligt. Elke dag pendelen miljoenen mensen heen en weer tussen Europa en Azië, veel van hen met de veerboot.",
+      "difficulty": "medium",
+      "fun_fact": "Het zijn Nederland, Aruba, Curaçao en Sint Maarten. Bonaire, Sint Eustatius en Saba horen bij het land Nederland.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_027",
-      "question": "Welk land veranderde in april 2018 officieel zijn naam?",
+      "id": "geo_nl_255",
+      "question": "Welk Caribisch eiland van het Koninkrijk heeft de bijnaam 'The Golden Rock'?",
       "answers": [
         {
-          "text": "Eswatini (voorheen Swaziland)",
-          "correct": true
-        },
-        {
-          "text": "Noord-Macedonië (voorheen Macedonië)",
+          "text": "Saba",
           "correct": false
         },
         {
-          "text": "Tsjechië (Engels: Czechia)",
+          "text": "Sint Eustatius",
+          "correct": true
+        },
+        {
+          "text": "Curaçao",
           "correct": false
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Koning Mswati III kondigde de naamswijziging aan op de 50e verjaardag van de onafhankelijkheid. Noord-Macedonië volgde pas in februari 2019, en Czechia koos Tsjechië al in 2016 als korte naam.",
+      "fun_fact": "In de zeventiende en achttiende eeuw speelde het eiland een sleutelrol in de wereldhandel, onder meer als vrijhaven.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_028",
-      "question": "Welk land heeft meer dan 17.000 eilanden?",
+      "id": "geo_nl_256",
+      "question": "Welke Vlaamse stad heeft een belfort, veel grachten en de bijnaam 'het Venetië van het Noorden'?",
       "answers": [
         {
-          "text": "Indonesië",
+          "text": "Brugge",
           "correct": true
         },
         {
-          "text": "De Filipijnen",
+          "text": "Mechelen",
           "correct": false
         },
         {
-          "text": "Griekenland",
+          "text": "Kortrijk",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ook de zeehaven van Zeebrugge hoort bij Brugge; het Boudewijnkanaal verbindt die met de stad.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_257",
+      "question": "In welke stad staat het Gravensteen, een middeleeuwse burcht midden in het centrum?",
+      "answers": [
+        {
+          "text": "Antwerpen",
+          "correct": false
+        },
+        {
+          "text": "Gent",
+          "correct": true
+        },
+        {
+          "text": "Leuven",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De burcht werd door de graven van Vlaanderen gebouwd op een zandduin tussen de armen van de Leie.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_258",
+      "question": "Welke stad heeft de Sint-Romboutstoren, met zijn twee beiaarden?",
+      "answers": [
+        {
+          "text": "Lier",
+          "correct": false
+        },
+        {
+          "text": "Aalst",
+          "correct": false
+        },
+        {
+          "text": "Mechelen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een oud verhaal vertelt dat de inwoners ooit een brand wilden blussen die alleen het maanlicht was. Sindsdien heten ze 'Maneblussers'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_259",
+      "question": "Welke stad in Vlaams-Brabant heeft een stadhuis vol beeldjes en een van de oudste universiteiten van de Lage Landen?",
+      "answers": [
+        {
+          "text": "Leuven",
+          "correct": true
+        },
+        {
+          "text": "Vilvoorde",
+          "correct": false
+        },
+        {
+          "text": "Halle",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De universiteit werd in 1425 gesticht.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_260",
+      "question": "Welke stad in Belgisch-Limburg noemt zich vanwege haar Romeinse verleden graag 'de eerste stad van België'?",
+      "answers": [
+        {
+          "text": "Genk",
+          "correct": false
+        },
+        {
+          "text": "Beringen",
+          "correct": false
+        },
+        {
+          "text": "Tongeren",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Tongeren staat een standbeeld van Ambiorix, de Eburonenleider die tegen Julius Caesar in opstand kwam.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_261",
+      "question": "Welke Belgische stad in de Westhoek werd na de Eerste Wereldoorlog herbouwd en heeft een grote lakenhalle?",
+      "answers": [
+        {
+          "text": "Roeselare",
+          "correct": false
+        },
+        {
+          "text": "Waregem",
+          "correct": false
+        },
+        {
+          "text": "Ieper",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bij de Menenpoort wordt elke avond de Last Post geblazen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_262",
+      "question": "Welke Belgische badplaats droeg de bijnaam 'Koningin der Badsteden'?",
+      "answers": [
+        {
+          "text": "Nieuwpoort",
+          "correct": false
+        },
+        {
+          "text": "Blankenberge",
+          "correct": false
+        },
+        {
+          "text": "Oostende",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Onder koning Leopold II bloeide Oostende op tot een chique badplaats. Rond 2000 liet de stad de bijnaam los en koos ze voor 'Stad aan zee'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_263",
+      "question": "Welk bekend grottenstelsel in de Ardennen is uitgesleten door de rivier de Lesse?",
+      "answers": [
+        {
+          "text": "De grotten van Han",
+          "correct": true
+        },
+        {
+          "text": "De grot van Remouchamps",
+          "correct": false
+        },
+        {
+          "text": "De grotten van Hotton",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Indonesië bestaat uit ruim 17.500 eilanden, waarvan er maar zo'n 6.000 bewoond zijn. Het land is breder dan de afstand van Lissabon tot Moskou.",
+      "fun_fact": "Vroeger verlieten bezoekers de grot met een boottochtje; bij de uitgang ligt nu een loopbrug.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_029",
-      "question": "Welk Europees land heeft geen universiteit?",
+      "id": "geo_nl_264",
+      "question": "Welke rivier uit de Ardennen mondt in Luik uit in de Maas?",
       "answers": [
         {
-          "text": "Vaticaanstad",
+          "text": "De Ourthe",
           "correct": true
         },
         {
-          "text": "San Marino",
+          "text": "De Semois",
           "correct": false
+        },
+        {
+          "text": "De Lesse",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Ourthe ontstaat uit een westelijke en een oostelijke tak en neemt onderweg de Amblève en de Vesder op.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_265",
+      "question": "Welke streek in het zuiden van België staat bekend om dichte bossen, diepe rivierdalen en steile hellingen?",
+      "answers": [
+        {
+          "text": "De Ardennen",
+          "correct": true
+        },
+        {
+          "text": "De Kempen",
+          "correct": false
+        },
+        {
+          "text": "De Polders",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Ardennen lopen door tot in Luxemburg en Frankrijk.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_266",
+      "question": "Welke streek in het noordoosten van Vlaanderen bestaat traditioneel uit zandgrond, heide en dennenbossen?",
+      "answers": [
+        {
+          "text": "Het Meetjesland",
+          "correct": false
+        },
+        {
+          "text": "De Westhoek",
+          "correct": false
+        },
+        {
+          "text": "De Kempen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tot rond 1860 waren de Kempen grotendeels bedekt met heide, eikenbos, vennen en veen. Ze lopen door tot in Noord-Brabant.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_267",
+      "question": "Welk kanaal verbindt de haven van Luik met de haven van Antwerpen?",
+      "answers": [
+        {
+          "text": "Het Leopoldkanaal",
+          "correct": false
+        },
+        {
+          "text": "De Willemsvaart",
+          "correct": false
+        },
+        {
+          "text": "Het Albertkanaal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het kanaal werd genoemd naar koning Albert I en opende rond de Wereldtentoonstelling van 1939.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_268",
+      "question": "Waardoor worden de historische scheepsliften op het Centrumkanaal in Henegouwen aangedreven?",
+      "answers": [
+        {
+          "text": "Door stoommachines",
+          "correct": false
+        },
+        {
+          "text": "Door waterdruk",
+          "correct": true
+        },
+        {
+          "text": "Door paardenkracht",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Er zijn er vier, van rond 1900, en ze staan op de Werelderfgoedlijst. De zwaardere bak duwt de andere omhoog.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_269",
+      "question": "In welke Belgische stad staat de middeleeuwse Onze-Lieve-Vrouwekathedraal met een toren die eeuwenlang het hoogste van de Lage Landen was?",
+      "answers": [
+        {
+          "text": "Antwerpen",
+          "correct": true
+        },
+        {
+          "text": "Gent",
+          "correct": false
+        },
+        {
+          "text": "Brugge",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De toren is ruim 120 meter hoog; in de kathedraal hangen meerdere grote werken van Rubens.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_270",
+      "question": "Welk Europees landje ligt ingeklemd tussen België, Duitsland en Frankrijk?",
+      "answers": [
+        {
+          "text": "Luxemburg",
+          "correct": true
         },
         {
           "text": "Liechtenstein",
           "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Vaticaanstad heeft de Vaticaanse Bibliotheek en de Pauselijke Academie van Wetenschappen, maar geen universiteit in de gewone zin. Met zo'n 800 inwoners is het de kleinste staat ter wereld.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_030",
-      "question": "Welk land is ruim 4.000 km lang van noord naar zuid, maar gemiddeld nog geen 200 km breed?",
-      "answers": [
-        {
-          "text": "Chili",
-          "correct": true
         },
         {
-          "text": "Brazilië",
-          "correct": false
-        },
-        {
-          "text": "Rusland",
+          "text": "Andorra",
           "correct": false
         }
       ],
-      "difficulty": "hard",
-      "fun_fact": "Chili is gemiddeld maar 177 km breed en loopt van de Atacamawoestijn in het noorden tot fjorden vlak bij Antarctica in het zuiden.",
+      "difficulty": "easy",
+      "fun_fact": "Luxemburg is een groothertogdom: het staatshoofd draagt de titel groothertog.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_031",
-      "question": "Welke Europese stad is verdeeld en hoofdstad van twee aparte staatkundige gebieden?",
+      "id": "geo_nl_271",
+      "question": "Welke Belgische gemeenschap heeft Eupen als hoofdplaats?",
       "answers": [
         {
-          "text": "Nicosia",
-          "correct": true
-        },
-        {
-          "text": "Belfast",
+          "text": "De Franstalige",
           "correct": false
         },
         {
-          "text": "Bratislava",
+          "text": "De Nederlandstalige",
+          "correct": false
+        },
+        {
+          "text": "De Duitstalige",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Duitstalige gemeenschap heeft een eigen parlement en regering.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_272",
+      "question": "Welk bouwwerk in Brussel stelt een vele malen vergroot ijzerkristal voor?",
+      "answers": [
+        {
+          "text": "De Triomfboog",
+          "correct": false
+        },
+        {
+          "text": "Het Atomium",
+          "correct": true
+        },
+        {
+          "text": "De Heizelpaleizen",
           "correct": false
         }
       ],
-      "difficulty": "hard",
-      "fun_fact": "Nicosia op Cyprus is de laatste gedeelde hoofdstad van Europa. Het noorden is de hoofdstad van de Turkse Republiek Noord-Cyprus, het zuiden die van de Republiek Cyprus.",
+      "difficulty": "easy",
+      "fun_fact": "Het is 165 miljard keer vergroot en werd gebouwd voor de wereldtentoonstelling Expo 58.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_032",
-      "question": "Welk land heeft de meeste piramides?",
+      "id": "geo_nl_273",
+      "question": "Brussel heeft naast Manneken Pis en Jeanneke Pis nog een derde plassend beeld. Wat stelt het voor?",
       "answers": [
         {
-          "text": "Soedan",
+          "text": "Een paard",
+          "correct": false
+        },
+        {
+          "text": "Een kat",
+          "correct": false
+        },
+        {
+          "text": "Een hond",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het beeld heet Het Zinneke, een Brussels woord voor een bastaardhond. Jeanneke Pis zit achter in de Getrouwheidsgang.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_274",
+      "question": "Welke Spaanse stad aan de Marokkaanse kust is een exclave in Afrika?",
+      "answers": [
+        {
+          "text": "Cádiz",
+          "correct": false
+        },
+        {
+          "text": "Ceuta",
           "correct": true
         },
         {
-          "text": "Egypte",
+          "text": "Tarifa",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook Melilla is een Spaanse stad in Noord-Afrika. Daardoor heeft Spanje een landgrens met Marokko.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_275",
+      "question": "Welke Russische exclave ligt aan de Oostzee tussen Polen en Litouwen?",
+      "answers": [
+        {
+          "text": "Moermansk",
+          "correct": false
+        },
+        {
+          "text": "Kaliningrad",
+          "correct": true
+        },
+        {
+          "text": "Pskov",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De stad heette vroeger Koningsbergen; filosoof Immanuel Kant woonde er zijn hele leven.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_276",
+      "question": "In welk land ligt de ruïnestad Machu Picchu?",
+      "answers": [
+        {
+          "text": "Bolivia",
           "correct": false
         },
         {
           "text": "Mexico",
           "correct": false
+        },
+        {
+          "text": "Peru",
+          "correct": true
         }
       ],
-      "difficulty": "medium",
-      "fun_fact": "Soedan telt meer dan 200 piramides, bijna twee keer zoveel als Egypte. De Nubische piramides van Meroë zijn kleiner, veel talrijker en veel minder bekend.",
+      "difficulty": "easy",
+      "fun_fact": "De stad ligt op een bergrug hoog boven de rivier de Urubamba.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_033",
-      "question": "Hoeveel procent van het aardoppervlak is bedekt met water?",
+      "id": "geo_nl_277",
+      "question": "Door welk kanaal kunnen schepen tussen de Atlantische en de Stille Oceaan varen zonder om Zuid-Amerika heen te hoeven?",
       "answers": [
         {
-          "text": "Ongeveer 71%",
-          "correct": true
-        },
-        {
-          "text": "Ongeveer 55%",
+          "text": "Het Suezkanaal",
           "correct": false
         },
         {
-          "text": "Ongeveer 83%",
+          "text": "Het Kielerkanaal",
+          "correct": false
+        },
+        {
+          "text": "Het Panamakanaal",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Schepen worden er met sluizen omhoog gebracht naar het Gatúnmeer.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_278",
+      "question": "Welke twee zeeën verbindt het Suezkanaal?",
+      "answers": [
+        {
+          "text": "De Zwarte Zee en de Kaspische Zee",
+          "correct": false
+        },
+        {
+          "text": "De Rode Zee en de Perzische Golf",
+          "correct": false
+        },
+        {
+          "text": "De Middellandse Zee en de Rode Zee",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het kanaal heeft geen sluizen, omdat de twee zeeën ongeveer even hoog liggen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_279",
+      "question": "Welke Europese hoofdstad heeft de Acropolis op een rotsheuvel in het centrum?",
+      "answers": [
+        {
+          "text": "Athene",
+          "correct": true
+        },
+        {
+          "text": "Rome",
+          "correct": false
+        },
+        {
+          "text": "Valletta",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Hoewel 71% van de aarde onder water staat, is ruim 96% daarvan zout. Slechts een piepklein deel is beschikbaar als zoet drinkwater.",
+      "fun_fact": "Het bekendste gebouw op de Acropolis, het Parthenon, was gewijd aan de godin Athena.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_034",
-      "question": "Wat is qua oppervlakte de grootste eilandstaat ter wereld?",
+      "id": "geo_nl_280",
+      "question": "Welke stad in Brazilië is beroemd om het grote Christusbeeld op de berg Corcovado?",
       "answers": [
+        {
+          "text": "São Paulo",
+          "correct": false
+        },
+        {
+          "text": "Salvador",
+          "correct": false
+        },
+        {
+          "text": "Rio de Janeiro",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het beeld staat op een berg van ruim 700 meter en is met 38 meter hoog al van ver te zien. Het dateert uit 1931.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_281",
+      "question": "In welke stad staat het beroemde operagebouw met daken als witte zeilen, aan de haven?",
+      "answers": [
+        {
+          "text": "Melbourne",
+          "correct": false
+        },
+        {
+          "text": "Auckland",
+          "correct": false
+        },
+        {
+          "text": "Sydney",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De Deense architect Jørn Utzon ontwierp het. Hij haakte tijdens de bouw af en is daarna nooit meer in het gebouw geweest.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_282",
+      "question": "Welke grote rode rots in het midden van Australië is heilig voor de Aboriginals?",
+      "answers": [
+        {
+          "text": "Uluru",
+          "correct": true
+        },
+        {
+          "text": "Mount Kosciuszko",
+          "correct": false
+        },
+        {
+          "text": "Kata Juta",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Sinds 2019 mag je de rots niet meer beklimmen, uit respect voor de oorspronkelijke bewoners.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_283",
+      "question": "Welk land heeft een uitgestrekt koraalrif voor de noordoostkust, het Groot Barrièrerif?",
+      "answers": [
+        {
+          "text": "Australië",
+          "correct": true
+        },
         {
           "text": "Indonesië",
-          "correct": true
-        },
-        {
-          "text": "Madagaskar",
           "correct": false
         },
         {
-          "text": "Japan",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Indonesië beslaat ongeveer 1,9 miljoen km², verspreid over meer dan 17.000 eilanden. Daarmee is het groter dan elk Europees land behalve Rusland.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_035",
-      "question": "Wat is het laagste punt op het land?",
-      "answers": [
-        {
-          "text": "De Dode Zee",
-          "correct": true
-        },
-        {
-          "text": "Death Valley",
-          "correct": false
-        },
-        {
-          "text": "De Turpandepressie",
+          "text": "Filipijnen",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Het oppervlak van de Dode Zee ligt ongeveer 430 meter onder zeeniveau en zakt elk jaar verder. Het water is zo zout dat je er niet in kunt zinken.",
+      "fun_fact": "Het rif is zo'n 2000 kilometer lang en bestaat uit duizenden afzonderlijke riffen.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_036",
-      "question": "Welk land gebruikt maar één tijdzone, terwijl het zich over vijf geografische tijdzones uitstrekt?",
+      "id": "geo_nl_284",
+      "question": "Door welke landen stroomt de Ganges?",
       "answers": [
         {
-          "text": "China",
+          "text": "Pakistan en Iran",
+          "correct": false
+        },
+        {
+          "text": "China en Vietnam",
+          "correct": false
+        },
+        {
+          "text": "India en Bangladesh",
           "correct": true
-        },
-        {
-          "text": "India",
-          "correct": false
-        },
-        {
-          "text": "Rusland",
-          "correct": false
         }
       ],
-      "difficulty": "hard",
-      "fun_fact": "Heel China gebruikt UTC+8, de tijd van Beijing. Aan de grens met Afghanistan verspringt de klok 3,5 uur. Rusland heeft juist 11 tijdzones.",
+      "difficulty": "medium",
+      "fun_fact": "De rivier is zo'n 2500 kilometer lang en komt langs grote steden als Kanpur, Benares en Patna.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_037",
-      "question": "Welke van deze steden heeft, met voorsteden en al, de meeste inwoners?",
+      "id": "geo_nl_285",
+      "question": "Welke Europese hoofdstad is gebouwd rond een groot aantal warme bronnen en heeft een naam die 'rookbaai' betekent?",
       "answers": [
         {
-          "text": "Tokio",
-          "correct": true
-        },
-        {
-          "text": "Shanghai",
+          "text": "Tallinn",
           "correct": false
         },
         {
-          "text": "Delhi",
+          "text": "Reykjavik",
+          "correct": true
+        },
+        {
+          "text": "Vilnius",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "In het stedelijk gebied van Tokio wonen tientallen miljoenen mensen, al noemt de VN sinds 2025 Jakarta nog groter. Het spoornet verwerkt tientallen miljoenen ritten per dag.",
+      "fun_fact": "De eerste bewoners zagen de stoom van de warme bronnen en dachten dat het rook was.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_038",
-      "question": "Welk land ligt op alle vier de halfronden tegelijk?",
+      "id": "geo_nl_286",
+      "question": "Welk Zuid-Europees landje ligt helemaal op een rotsberg en is een van de oudste republieken ter wereld?",
       "answers": [
         {
-          "text": "Kiribati",
+          "text": "San Marino",
           "correct": true
         },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Andorra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Volgens de overlevering werd het in het jaar 301 door een steenhouwer genaamd Marinus gesticht.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_287",
+      "question": "In welk land ligt de stad Timboektoe?",
+      "answers": [
+        {
+          "text": "Niger",
+          "correct": false
+        },
+        {
+          "text": "Tsjaad",
+          "correct": false
+        },
+        {
+          "text": "Mali",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Timboektoe is de hoofdstad van de gelijknamige regio en werd in 2012 ingenomen door rebellen, tot Franse en Malinese troepen de stad in 2013 heroverden.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_288",
+      "question": "Welk Zuid-Amerikaans land heeft een kust aan zowel de Grote Oceaan als de Caribische Zee?",
+      "answers": [
         {
           "text": "Ecuador",
           "correct": false
         },
         {
-          "text": "Indonesië",
+          "text": "Venezuela",
           "correct": false
+        },
+        {
+          "text": "Colombia",
+          "correct": true
         }
       ],
-      "difficulty": "hard",
-      "fun_fact": "De eilandstaat Kiribati ligt aan weerszijden van de evenaar en van de 180e meridiaan, en dus op het noordelijk, zuidelijk, oostelijk en westelijk halfrond.",
+      "difficulty": "medium",
+      "fun_fact": "Meer dan de helft van het land bestaat uit de vlaktes en oerwouden van de Orinoco en de Amazone, waar maar weinig mensen wonen.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_039",
-      "question": "Wat is de langste bergketen op het land?",
+      "id": "geo_nl_289",
+      "question": "Waar ligt het Titicacameer?",
       "answers": [
         {
-          "text": "De Andes",
+          "text": "Op de grens van Peru en Bolivia",
           "correct": true
         },
         {
-          "text": "De Himalaya",
+          "text": "Op de grens van Chili en Argentinië",
           "correct": false
         },
         {
-          "text": "De Rocky Mountains",
+          "text": "Op de grens van Ecuador en Colombia",
           "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op het meer leven mensen op drijvende eilanden van totorariet.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_290",
+      "question": "Welk land heeft de stad Marrakesh met haar grote plein Jemaa el-Fna?",
+      "answers": [
+        {
+          "text": "Tunesië",
+          "correct": false
+        },
+        {
+          "text": "Algerije",
+          "correct": false
+        },
+        {
+          "text": "Marokko",
+          "correct": true
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De Andes lopen meer dan 7.000 km langs de westkust van Zuid-Amerika, door zeven landen. De langste keten van allemaal is de mid-oceanische rug onder water.",
+      "fun_fact": "Op het plein verschijnen 's avonds verhalenvertellers, muzikanten en eetstalletjes.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_040",
-      "question": "Welk Afrikaans land heeft de grootste Engelssprekende bevolking?",
+      "id": "geo_nl_291",
+      "question": "In welk land ligt de Kilimanjaro, een vrijstaande vulkaan met een witte top vlak bij de evenaar?",
       "answers": [
-        {
-          "text": "Nigeria",
-          "correct": true
-        },
-        {
-          "text": "Zuid-Afrika",
-          "correct": false
-        },
         {
           "text": "Kenia",
           "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Nigeria heeft meer dan 220 miljoen inwoners en Engels is er de officiële taal van bestuur, onderwijs en media. Naar schatting spreken 60 tot 100 miljoen mensen er Engels.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_041",
-      "question": "Wat is qua oppervlakte de kleinste van de vijf oceanen?",
-      "answers": [
-        {
-          "text": "De Noordelijke IJszee",
-          "correct": true
-        },
-        {
-          "text": "De Indische Oceaan",
-          "correct": false
-        },
-        {
-          "text": "De Atlantische Oceaan",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Noordelijke IJszee is ongeveer 14 miljoen km², minder dan een tiende van de Grote Oceaan. In de winter ligt hij grotendeels dichtgevroren.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_043",
-      "question": "Welk Europees land heeft per inwoner de meeste sauna's?",
-      "answers": [
-        {
-          "text": "Finland",
-          "correct": true
-        },
-        {
-          "text": "Zweden",
-          "correct": false
-        },
-        {
-          "text": "Estland",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Finland heeft zo'n 3,3 miljoen sauna's op 5,5 miljoen inwoners. Er zijn zelfs sauna's in het parlementsgebouw, en er is er ooit een in een Burger King geopend.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_044",
-      "question": "Welke Duitse deelstaat grenst aan de meeste andere deelstaten?",
-      "answers": [
-        {
-          "text": "Nedersaksen",
-          "correct": true
-        },
-        {
-          "text": "Hessen",
-          "correct": false
-        },
-        {
-          "text": "Beieren",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Nedersaksen grenst aan negen deelstaten: Sleeswijk-Holstein, Hamburg, Bremen, Mecklenburg-Voor-Pommeren, Brandenburg, Saksen-Anhalt, Thüringen, Hessen en Noordrijn-Westfalen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_045",
-      "question": "Welk land schonk het Vrijheidsbeeld aan de VS?",
-      "answers": [
-        {
-          "text": "Frankrijk",
-          "correct": true
-        },
-        {
-          "text": "Het Verenigd Koninkrijk",
-          "correct": false
-        },
-        {
-          "text": "Nederland",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het Vrijheidsbeeld kwam in 1885 in 350 stukken per schip uit Frankrijk. Het hoofd was daarvoor al op een wereldtentoonstelling in Parijs te zien geweest.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_046",
-      "question": "Welk land heeft een vlag die niet rechthoekig is?",
-      "answers": [
-        {
-          "text": "Nepal",
-          "correct": true
-        },
-        {
-          "text": "Bhutan",
-          "correct": false
-        },
-        {
-          "text": "Sri Lanka",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De vlag van Nepal bestaat uit twee driehoeken boven elkaar en is de enige nationale vlag die niet rechthoekig is. De Zwitserse vlag is vierkant, maar heeft nog altijd vier zijden.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_047",
-      "question": "Welk land heeft geen officiële hoofdstad?",
-      "answers": [
-        {
-          "text": "Nauru",
-          "correct": true
-        },
-        {
-          "text": "Tuvalu",
-          "correct": false
-        },
-        {
-          "text": "Monaco",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De eilandstaat Nauru in de Stille Oceaan heeft geen officiële hoofdstad; de regering zit in het district Yaren. Met 21 km² is Nauru het op twee na kleinste land ter wereld.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_048",
-      "question": "Welke Europese hoofdstad is op 14 eilanden gebouwd?",
-      "answers": [
-        {
-          "text": "Stockholm",
-          "correct": true
-        },
-        {
-          "text": "Helsinki",
-          "correct": false
-        },
-        {
-          "text": "Kopenhagen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Stockholm ligt op 14 eilanden die door 57 bruggen verbonden zijn. De oude binnenstad Gamla Stan ligt op Stadsholmen en stamt uit de 13e eeuw.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_049",
-      "question": "Welk land hernoemde in 2019 zijn hoofdstad?",
-      "answers": [
-        {
-          "text": "Kazachstan (Astana → Noer-Sultan → weer Astana)",
-          "correct": true
-        },
-        {
-          "text": "Turkije (Istanbul → Ankara)",
-          "correct": false
-        },
-        {
-          "text": "Myanmar (Yangon → Naypyidaw)",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Kazachstan doopte zijn hoofdstad in 2019 om tot Noer-Sultan, ter ere van de vertrekkende president Nursultan Nazarbajev. In 2022 werd het weer Astana.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_050",
-      "question": "Welke rivier stroomt door de meeste Europese hoofdsteden?",
-      "answers": [
-        {
-          "text": "De Donau",
-          "correct": true
-        },
-        {
-          "text": "De Rijn",
-          "correct": false
-        },
-        {
-          "text": "De Elbe",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Donau stroomt door vier hoofdsteden: Wenen, Bratislava, Boedapest en Belgrado. Geen andere rivier ter wereld verbindt er zoveel.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_051",
-      "question": "Als je vanuit Detroit, Michigan, recht naar het zuiden reist, in welk land kom je dan het eerst?",
-      "answers": [
-        {
-          "text": "Canada",
-          "correct": true
-        },
-        {
-          "text": "Mexico",
-          "correct": false
-        },
-        {
-          "text": "Cuba",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Windsor in Ontario ligt aan de overkant van de Detroit River, tegenover het centrum. Sinds 1930 kun je er met de auto via een tunnel onder het water naartoe.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_052",
-      "question": "De naam van welk Afrikaans land betekent 'leeuwenbergen'?",
-      "answers": [
-        {
-          "text": "Sierra Leone",
-          "correct": true
-        },
-        {
-          "text": "Liberia",
-          "correct": false
-        },
-        {
-          "text": "Kameroen",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Portugese ontdekkingsreiziger Pedro de Sintra noemde de kust in 1462 'Serra Leoa', volgens de overlevering omdat de bergen of het onweer erboven hem aan leeuwen deden denken.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_053",
-      "question": "Wat kun je bij het Drielandenpunt in Vaals met één stap doen?",
-      "answers": [
-        {
-          "text": "In drie landen tegelijk staan",
-          "correct": true
-        },
-        {
-          "text": "Drie tijdzones tegelijk passeren",
-          "correct": false
-        },
-        {
-          "text": "In drie verschillende zeeën zwemmen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Op de Vaalserberg komen Nederland, België en Duitsland samen. Bij het betonnen paaltje kun je in alle drie de landen tegelijk staan.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_055",
-      "question": "Welk Afrikaans land wordt bijna helemaal omsloten door Senegal?",
-      "answers": [
-        {
-          "text": "Gambia",
-          "correct": true
-        },
-        {
-          "text": "Guinee-Bissau",
-          "correct": false
-        },
-        {
-          "text": "Mauritanië",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Gambia is een smalle strook langs de rivier de Gambia, op een korte kust na helemaal omringd door Senegal. Volgens een bekend verhaal bepaalde het bereik van Britse kanonneerboten waar de grens kwam.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_056",
-      "question": "Rusland en welk ander land hebben een zeegrens op nog geen 4 km van elkaar?",
-      "answers": [
-        {
-          "text": "De Verenigde Staten",
-          "correct": true
-        },
-        {
-          "text": "Japan",
-          "correct": false
-        },
-        {
-          "text": "Canada",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Groot Diomedes (Rusland) en Klein Diomedes (VS) liggen in de Beringstraat zo'n 3,8 km uit elkaar, met de datumgrens ertussen. De bijnamen zijn Morgeneiland en Gistereneiland.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_057",
-      "question": "Door welk land is het Duitse dorp Büsingen am Hochrhein volledig omsloten?",
-      "answers": [
-        {
-          "text": "Zwitserland",
-          "correct": true
-        },
-        {
-          "text": "Oostenrijk",
-          "correct": false
-        },
-        {
-          "text": "Liechtenstein",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In Büsingen betaal je met Zwitserse franken, het dorp heeft ook een Zwitserse postcode en de voetbalclub speelt in de Zwitserse competitie. Toch hoort het bij Baden-Württemberg.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_058",
-      "question": "Op welk continent ontspringt de Nijl?",
-      "answers": [
-        {
-          "text": "Afrika",
-          "correct": true
-        },
-        {
-          "text": "Azië",
-          "correct": false
-        },
-        {
-          "text": "Europa",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Nijl wordt gevoed door rivieren die in het Victoriameer in Oost-Afrika uitmonden en stroomt zo'n 6.650 km noordwaarts naar de Middellandse Zee. Weinig grote rivieren stromen naar het noorden.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_059",
-      "question": "In welk Belgisch-Nederlands grensdorp kunnen de voordeur en de keuken van een huis in verschillende landen liggen?",
-      "answers": [
-        {
-          "text": "Baarle-Hertog / Baarle-Nassau",
-          "correct": true
-        },
-        {
-          "text": "Maastricht",
-          "correct": false
-        },
-        {
-          "text": "Eupen",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In Baarle liggen 22 Belgische enclaves in Nederland, sommige met Nederlandse enclaves erin. Witte kruisjes met B en NL geven de grens aan, over straat en soms dwars door huizen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_060",
-      "question": "Wat is de enige zee op aarde zonder kust?",
-      "answers": [
-        {
-          "text": "De Sargassozee",
-          "correct": true
-        },
-        {
-          "text": "De Kaspische Zee",
-          "correct": false
-        },
-        {
-          "text": "De Koraalzee",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Sargassozee in de Atlantische Oceaan wordt begrensd door zeestromingen in plaats van door land en is bekend om de drijvende velden van sargassumwier.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_061",
-      "question": "Van welk land ligt ongeveer een kwart onder zeeniveau?",
-      "answers": [
-        {
-          "text": "Nederland",
-          "correct": true
-        },
-        {
-          "text": "Bangladesh",
-          "correct": false
-        },
-        {
-          "text": "Denemarken",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Zo'n 26% van Nederland ligt onder zeeniveau en bijna 60% is gevoelig voor overstromingen. Eeuwenlang houden dijken, polders en gemalen (vroeger molens) het land droog.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_062",
-      "question": "Wat is de Kaspische Zee eigenlijk?",
-      "answers": [
-        {
-          "text": "Het grootste meer op aarde",
-          "correct": true
-        },
-        {
-          "text": "Een zijarm van de Zwarte Zee",
-          "correct": false
-        },
-        {
-          "text": "Een deel van de Noordelijke IJszee",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Kaspische Zee is volledig door land omsloten en bevat zo'n 78.000 km³ water, meer dan alle Grote Meren van Amerika samen. Over de status 'zee of meer' onderhandelden de oeverstaten vanwege olie- en visrechten.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_063",
-      "question": "Van welk land is Paaseiland?",
-      "answers": [
-        {
-          "text": "Chili",
-          "correct": true
-        },
-        {
-          "text": "Peru",
-          "correct": false
-        },
-        {
-          "text": "Nieuw-Zeeland",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Paaseiland ligt meer dan 3.500 km ten westen van het Chileense vasteland en is een van de meest afgelegen bewoonde eilanden ter wereld. De dichtstbijzijnde bewoonde buur, Pitcairn, ligt ruim 2.000 km verder.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_065",
-      "question": "Van welke berg ligt de top het verst van het middelpunt van de aarde?",
-      "answers": [
-        {
-          "text": "Chimborazo, Ecuador",
-          "correct": true
-        },
-        {
-          "text": "Mount Everest, Nepal",
-          "correct": false
-        },
-        {
-          "text": "Denali, Alaska",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De aarde is bij de evenaar dikker, waardoor de top van de Chimborazo (6.263 m) zo'n 2 km verder van het middelpunt ligt dan die van de Everest. Nergens sta je dichter bij de ruimte.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_066",
-      "question": "Welk Afrikaans meer vormt de grens van vier landen?",
-      "answers": [
-        {
-          "text": "Het Tanganyikameer",
-          "correct": true
-        },
-        {
-          "text": "Het Victoriameer",
-          "correct": false
-        },
-        {
-          "text": "Het Malawimeer",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het Tanganyikameer grenst aan Burundi, Tanzania, Zambia en de Democratische Republiek Congo. Met zo'n 670 km is het ook het langste zoetwatermeer ter wereld.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_067",
-      "question": "Lesotho is bijzonder omdat het helemaal door één ander land wordt omringd. Welk land?",
-      "answers": [
-        {
-          "text": "Zuid-Afrika",
-          "correct": true
-        },
-        {
-          "text": "Botswana",
-          "correct": false
-        },
-        {
-          "text": "Namibië",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Lesotho is de enige onafhankelijke staat die in zijn geheel boven de 1.000 meter ligt, vandaar de bijnaam 'koninkrijk in de hemel'. In de winter sneeuwt het er soms.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_068",
-      "question": "Welk Afrikaans land heeft via het Sinaïschiereiland ook grondgebied in Azië?",
-      "answers": [
-        {
-          "text": "Egypte",
-          "correct": true
-        },
-        {
-          "text": "Jemen",
-          "correct": false
-        },
-        {
-          "text": "Soedan",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De Sinaï ligt aan de Aziatische kant van het Suezkanaal, terwijl Caïro en het grootste deel van het land in Afrika liggen. Egypte is dus een land op twee continenten.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_069",
-      "question": "In welk Aziatisch land rijdt men links?",
-      "answers": [
-        {
-          "text": "Japan",
-          "correct": true
-        },
-        {
-          "text": "Zuid-Korea",
-          "correct": false
-        },
-        {
-          "text": "Vietnam",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Japan koos in de 19e eeuw voor links rijden, mede door de Britse invloed op de eerste spoorwegen. Ongeveer een derde van de wereld rijdt links, vooral voormalige Britse gebieden.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_070",
-      "question": "Welk meer is sinds de jaren zestig dramatisch gekrompen doordat het water werd omgeleid voor irrigatie?",
-      "answers": [
-        {
-          "text": "Het Aralmeer",
-          "correct": true
-        },
-        {
-          "text": "De Zwarte Zee",
-          "correct": false
-        },
-        {
-          "text": "De Witte Zee",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het Aralmeer was ooit het op drie na grootste meer ter wereld. Nadat de Sovjets de aanvoerrivieren naar katoenvelden hadden omgeleid, verloor het meer dan 90% van zijn water en bleven vissersboten achter in een zoutwoestijn.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_071",
-      "question": "IJsland wordt door twee tektonische platen uit elkaar getrokken. Welke twee?",
-      "answers": [
-        {
-          "text": "De Noord-Amerikaanse en de Euraziatische",
-          "correct": true
-        },
-        {
-          "text": "De Afrikaanse en de Euraziatische",
-          "correct": false
-        },
-        {
-          "text": "De Pacifische en de Noord-Amerikaanse",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Mid-Atlantische Rug loopt dwars door IJsland en de platen schuiven zo'n 2 cm per jaar uit elkaar. In Nationaal Park Þingvellir kun je tussen de twee continenten wandelen en zelfs snorkelen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_072",
-      "question": "Welk land is als enige ter wereld naar een vrouw vernoemd?",
-      "answers": [
-        {
-          "text": "Saint Lucia",
-          "correct": true
-        },
-        {
-          "text": "Saint Kitts en Nevis",
-          "correct": false
-        },
-        {
-          "text": "Dominica",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Het Caribische Saint Lucia is vernoemd naar de heilige Lucia van Syracuse. Het wisselde ook maar liefst 14 keer van eigenaar tussen Frankrijk en Groot-Brittannië.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_073",
-      "question": "In welke richting stroomt de Amazone tegenwoordig?",
-      "answers": [
-        {
-          "text": "Naar het oosten",
-          "correct": true
-        },
-        {
-          "text": "Naar het westen",
-          "correct": false
-        },
-        {
-          "text": "Naar het zuiden",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Amazone stroomt nu oostwaarts naar de Atlantische Oceaan, maar geologen denken dat hij de andere kant op stroomde voordat de Andes zo'n 10 miljoen jaar geleden omhoogkwamen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_074",
-      "question": "In welk Europees land ligt de diepste grot op aarde?",
-      "answers": [
-        {
-          "text": "Georgië",
-          "correct": true
-        },
-        {
-          "text": "Slovenië",
-          "correct": false
-        },
-        {
-          "text": "Oostenrijk",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In Abchazië (Georgië) liggen de grotten Krubera en Verjovkina, die allebei ruim 2.200 meter diep zijn, goed voor bijna zeven Eiffeltorens op elkaar.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_075",
-      "question": "Welk eiland is verdeeld over drie landen?",
-      "answers": [
-        {
-          "text": "Borneo",
-          "correct": true
-        },
-        {
-          "text": "Nieuw-Guinea",
-          "correct": false
-        },
-        {
-          "text": "Hispaniola",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Borneo wordt gedeeld door Indonesië (Kalimantan), Maleisië (Sabah en Sarawak) en het kleine sultanaat Brunei. Nieuw-Guinea is maar over twee landen verdeeld.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_077",
-      "question": "Wat is er bijzonder aan het staatshoofd van Andorra?",
-      "answers": [
-        {
-          "text": "Het land heeft twee staatshoofden, en een van hen is de Franse president",
-          "correct": true
-        },
-        {
-          "text": "De vorst wordt voor het leven gekozen",
-          "correct": false
-        },
-        {
-          "text": "De president moet Catalaans en Baskisch spreken",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Andorra is sinds 1278 een co-vorstendom: de Franse president en de bisschop van Urgell in Spanje zijn samen staatshoofd.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_078",
-      "question": "Welk water ligt tussen Saoedi-Arabië en Afrika?",
-      "answers": [
-        {
-          "text": "De Rode Zee",
-          "correct": true
-        },
-        {
-          "text": "De Perzische Golf",
-          "correct": false
-        },
-        {
-          "text": "De Arabische Zee",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Rode Zee wordt langzaam breder doordat de Arabische en de Afrikaanse plaat uit elkaar schuiven. Over miljoenen jaren wordt het waarschijnlijk een echte oceaan.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_079",
-      "question": "In welk land ligt de 'Poort naar de Hel', een gaskrater die sinds 1971 onafgebroken brandt?",
-      "answers": [
-        {
-          "text": "Turkmenistan",
-          "correct": true
-        },
-        {
-          "text": "Azerbeidzjan",
-          "correct": false
-        },
-        {
-          "text": "Iran",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Volgens het bekende verhaal staken Sovjetgeologen de krater van Darvaza aan om methaan te verbranden en verwachtten ze dat het na een paar dagen uit zou zijn. Ruim 50 jaar later brandt hij nog.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_080",
-      "question": "Wat is het grootste land ter wereld dat helemaal ten zuiden van de evenaar ligt?",
-      "answers": [
-        {
-          "text": "Australië",
-          "correct": true
-        },
-        {
-          "text": "Argentinië",
-          "correct": false
-        },
-        {
-          "text": "Zuid-Afrika",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Brazilië is groter, maar ligt aan beide kanten van de evenaar. Australië beslaat zo'n 7,7 miljoen km² op het zuidelijk halfrond en is van oost naar west breder dan de afstand Londen–Moskou.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_081",
-      "question": "Van welk land is de olierijke exclave Cabinda?",
-      "answers": [
-        {
-          "text": "Angola",
-          "correct": true
-        },
-        {
-          "text": "Republiek Congo",
-          "correct": false
-        },
-        {
-          "text": "Gabon",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Cabinda is van de rest van Angola gescheiden door een strook van de Democratische Republiek Congo die tot de oceaan reikt. De exclave levert een groot deel van de Angolese olie.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_083",
-      "question": "Van welk land is een deel over land alleen via een ander land te bereiken?",
-      "answers": [
-        {
-          "text": "De VS (Alaska)",
-          "correct": true
-        },
-        {
-          "text": "Duitsland",
-          "correct": false
-        },
-        {
-          "text": "Frankrijk",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Wie van de aaneengesloten VS naar Alaska rijdt, moet door Canada. Ook Point Roberts in de staat Washington, een schiereilandje onder de 49e breedtegraad, bereik je over land alleen via Canada.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_084",
-      "question": "Van welke Europese stad ligt de oude binnenstad op een eiland in een rivier, omringd door water?",
-      "answers": [
-        {
-          "text": "Straatsburg, Frankrijk",
-          "correct": true
-        },
-        {
-          "text": "Lyon, Frankrijk",
-          "correct": false
-        },
-        {
-          "text": "Antwerpen, België",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Grande Île van Straatsburg wordt gevormd door twee armen van de Ill en is Unesco-werelderfgoed. In de wijk Petite France hangen de vakwerkhuizen over de grachten.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_085",
-      "question": "Wat is er bijzonder aan de Amerikaanse staat Michigan?",
-      "answers": [
-        {
-          "text": "De staat bestaat uit twee aparte schiereilanden",
-          "correct": true
-        },
-        {
-          "text": "Hij heeft meer dan tien smalle uitlopers",
-          "correct": false
-        },
-        {
-          "text": "Zijn grens loopt over een gletsjer",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het Upper en het Lower Peninsula van Michigan zijn alleen verbonden door de Mackinac Bridge. Tot die in 1957 openging, kon je er alleen met de veerboot heen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_086",
-      "question": "Welke rivier vormt een groot deel van de natuurlijke grens tussen de VS en Mexico?",
-      "answers": [
-        {
-          "text": "De Rio Grande",
-          "correct": true
-        },
-        {
-          "text": "De Colorado",
-          "correct": false
-        },
-        {
-          "text": "De Mississippi",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De Rio Grande volgt de grens zo'n 2.000 km lang, van El Paso tot de Golf van Mexico. Als de rivier zijn loop verlegde, wisselden stukjes land soms van land.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_087",
-      "question": "In welk land ligt het westelijkste punt van het Europese vasteland?",
-      "answers": [
-        {
-          "text": "Portugal (Cabo da Roca)",
-          "correct": true
-        },
-        {
-          "text": "Noorwegen",
-          "correct": false
-        },
-        {
-          "text": "IJsland",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Cabo da Roca in Portugal is het westelijkste punt van continentaal Europa. Op een gedenksteen staat een regel van de dichter Camões: 'Hier eindigt het land en begint de zee.'",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_088",
-      "question": "Welk van deze landen ligt het noordelijkst?",
-      "answers": [
-        {
-          "text": "IJsland",
-          "correct": true
-        },
-        {
-          "text": "Estland",
-          "correct": false
-        },
-        {
-          "text": "Schotland (VK)",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Reykjavik ligt op zo'n 64° noorderbreedte, noordelijker dan welke grote Estse of Schotse stad ook. Over het noordelijke eiland Grímsey loopt zelfs de poolcirkel.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_089",
-      "question": "Welk geologisch verschijnsel ontstaat langzaam door de Oost-Afrikaanse Slenk?",
-      "answers": [
-        {
-          "text": "Een toekomstige nieuwe oceaan",
-          "correct": true
-        },
-        {
-          "text": "Een verdwijnende Sahara",
-          "correct": false
-        },
-        {
-          "text": "Een tweede Nijl",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het Afrikaanse continent scheurt open langs een breuk van de Afar-regio tot Mozambique. Over miljoenen jaren drijft de Hoorn van Afrika waarschijnlijk weg en ontstaat er een nieuwe oceaan.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_090",
-      "question": "Op welke eilandengroep in de Stille Oceaan leeft de enige pinguïnsoort van de evenaar?",
-      "answers": [
-        {
-          "text": "De Galapagoseilanden",
-          "correct": true
-        },
-        {
-          "text": "Fiji",
-          "correct": false
-        },
-        {
-          "text": "De Salomonseilanden",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De galapagospinguïn kan op de evenaar leven doordat koude zeestromingen de eilanden omspoelen. Het is de enige pinguïn die van nature op het noordelijk halfrond voorkomt.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_091",
-      "question": "Wat is het meest opvallende aan het Tsjaadmeer?",
-      "answers": [
-        {
-          "text": "Het kromp na de jaren zestig tot wel 90%",
-          "correct": true
-        },
-        {
-          "text": "Het vriest elke winter dicht",
-          "correct": false
-        },
-        {
-          "text": "Het is het diepste tropische meer ter wereld",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Door droogte en irrigatie kromp het Tsjaadmeer van zo'n 25.000 km² in de jaren zestig tot minder dan 2.000 km² in de jaren tachtig. Sindsdien is het deels hersteld.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_092",
-      "question": "Welk land heeft de vorm van een reusachtig vraagteken, met een lange dunne staart?",
-      "answers": [
-        {
-          "text": "Thailand",
-          "correct": true
-        },
-        {
-          "text": "Vietnam",
-          "correct": false
-        },
-        {
-          "text": "Cambodja",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het zuiden van Thailand loopt uit in een smalle strook op het Maleisische schiereiland. Bij de landengte van Kra is die maar zo'n 44 km breed.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_093",
-      "question": "In welk land ligt het grootste deel van het grootste tropische regenwoud ter wereld?",
-      "answers": [
-        {
-          "text": "Brazilië",
-          "correct": true
-        },
-        {
-          "text": "Indonesië",
-          "correct": false
-        },
-        {
-          "text": "De Democratische Republiek Congo",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Zo'n 60% van het Amazonewoud ligt in Brazilië, de rest in zeven andere landen en Frans-Guyana. In het woud leeft naar schatting 10% van alle bekende soorten op aarde.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_094",
-      "question": "Welke hoofdstad van een Amerikaanse staat op het vasteland is niet over de weg met de rest van het land verbonden?",
-      "answers": [
-        {
-          "text": "Alaska (Juneau)",
-          "correct": true
-        },
-        {
-          "text": "Hawaï (Honolulu)",
-          "correct": false
-        },
-        {
-          "text": "Florida (Tallahassee)",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Juneau wordt ingesloten door bergen, ijsvelden en de oceaan. Je komt er alleen per boot of vliegtuig: geen weg verbindt de stad met de rest van Alaska of de VS. Honolulu ligt op een eiland, niet op het vasteland.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_095",
-      "question": "Welk Afrikaans land wordt door de evenaar bijna precies doormidden gedeeld?",
-      "answers": [
-        {
-          "text": "Gabon",
-          "correct": false
         },
         {
-          "text": "Kenia",
+          "text": "Tanzania",
           "correct": true
         },
         {
@@ -1849,1288 +1912,1225 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Kenia loopt van ongeveer 5° noorderbreedte tot bijna 5° zuiderbreedte, met de evenaar vrijwel in het midden. Bij Nanyuki laten gidsen zien hoe je van het ene halfrond in het andere stapt.",
+      "fun_fact": "De hoogste top heet Uhuru, Swahili voor vrijheid.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_096",
-      "question": "Wat maakt de eilandstaat Tuvalu geografisch bijzonder?",
+      "id": "geo_nl_292",
+      "question": "Welk eiland in de Indische Oceaan is het thuis van de lemuren en de baobabs?",
       "answers": [
         {
-          "text": "Het hoogste punt ligt maar zo'n 4,5 meter boven zee",
+          "text": "Sri Lanka",
+          "correct": false
+        },
+        {
+          "text": "Madagaskar",
           "correct": true
         },
         {
-          "text": "Het heeft het langste koraalrif ter wereld",
-          "correct": false
-        },
-        {
-          "text": "Het bevat de diepste oceaantrog",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Tuvalu ligt zo laag dat springvloeden regelmatig de straten van de hoofdplaats Funafuti onder water zetten. Het is een symbool geworden van landen die door de zeespiegelstijging worden bedreigd.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_097",
-      "question": "In welk Europees land ligt het diepste metrostation van Europa?",
-      "answers": [
-        {
-          "text": "Oekraïne",
-          "correct": true
-        },
-        {
-          "text": "Rusland",
-          "correct": false
-        },
-        {
-          "text": "Het Verenigd Koninkrijk",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Station Arsenalna in Kyiv ligt zo'n 105 meter diep, mede omdat het in een steile oever boven de Dnjepr is geboord en ook als schuilkelder kon dienen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_098",
-      "question": "Welke Zuid-Amerikaanse hoofdstad ligt op de evenaar?",
-      "answers": [
-        {
-          "text": "Quito, Ecuador",
-          "correct": true
-        },
-        {
-          "text": "Bogotá, Colombia",
-          "correct": false
-        },
-        {
-          "text": "Lima, Peru",
+          "text": "Mauritius",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Quito ligt dichter bij de evenaar dan bijna elke andere hoofdstad; de lijn loopt net ten noorden van de stad. Ecuador is er zelfs naar vernoemd.",
+      "fun_fact": "Het eiland ligt al tientallen miljoenen jaren afgezonderd. Daardoor leven er veel soorten die je nergens anders vindt.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_099",
-      "question": "Welk land heeft de meeste eilanden ter wereld?",
+      "id": "geo_nl_293",
+      "question": "In welke Turkse streek zie je rotskerken, ondergrondse steden en 'feeënschoorstenen'?",
       "answers": [
         {
-          "text": "Zweden",
+          "text": "Lycië",
+          "correct": false
+        },
+        {
+          "text": "Thracië",
+          "correct": false
+        },
+        {
+          "text": "Cappadocië",
           "correct": true
-        },
-        {
-          "text": "Noorwegen",
-          "correct": false
-        },
-        {
-          "text": "Indonesië",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Zweden heeft zo'n 267.000 eilanden als je de kleine scheren meetelt, veel meer dan de bekendere archipel van Indonesië. De meeste zijn onbewoonde rotsen in de Oostzee.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_100",
-      "question": "Welk land heeft overzeese gebieden in Zuid-Amerika, het Caribisch gebied, de Stille Oceaan én de Indische Oceaan?",
-      "answers": [
-        {
-          "text": "Frankrijk",
-          "correct": true
-        },
-        {
-          "text": "Spanje",
-          "correct": false
-        },
-        {
-          "text": "Portugal",
-          "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Frankrijk heeft gebieden in Zuid-Amerika (Frans-Guyana), het Caribisch gebied (Martinique, Guadeloupe), de Stille Oceaan (Nieuw-Caledonië, Frans-Polynesië), de Indische Oceaan (Mayotte, Réunion) en zelfs Noord-Amerika (Saint-Pierre en Miquelon).",
+      "fun_fact": "De zachte tufsteen ontstond uit vulkanische as en laat zich gemakkelijk uithakken.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_101",
-      "question": "Welk land ligt in zijn geheel boven de 1.000 meter?",
+      "id": "geo_nl_294",
+      "question": "Over welk bouwwerk gaat het hardnekkige fabeltje dat je het met het blote oog vanaf de maan kunt zien?",
       "answers": [
         {
-          "text": "Lesotho",
+          "text": "De Piramide van Cheops",
+          "correct": false
+        },
+        {
+          "text": "De Hooverdam",
+          "correct": false
+        },
+        {
+          "text": "De Chinese Muur",
           "correct": true
-        },
-        {
-          "text": "Bhutan",
-          "correct": false
-        },
-        {
-          "text": "Nepal",
-          "correct": false
         }
       ],
-      "difficulty": "hard",
-      "fun_fact": "Het laagste punt van Lesotho, waar de Oranje en de Makhaleng samenkomen, ligt ongeveer 1.400 meter boven zee. Geen ander onafhankelijk land heeft zo'n hoog laagste punt.",
+      "difficulty": "easy",
+      "fun_fact": "Astronaut Buzz Aldrin, de tweede mens op de maan, zei dat zelfs de continenten daar amper uit elkaar te houden zijn.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_102",
-      "question": "Aan welk meer liggen Zwitserland, Duitsland en Oostenrijk alle drie?",
+      "id": "geo_nl_295",
+      "question": "Welk Noors landschap is bekend om lange, diepe zeearmen tussen steile bergwanden?",
       "answers": [
         {
-          "text": "De Bodensee",
+          "text": "De fjorden",
           "correct": true
         },
         {
-          "text": "Het Meer van Genève",
+          "text": "De delta's",
           "correct": false
         },
         {
-          "text": "Het Meer van Lugano",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Op het open water van de Bodensee is de grens tussen de drie landen nooit bij verdrag vastgelegd, zodat het midden van het meer juridisch een grijs gebied is.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_103",
-      "question": "Als je recht naar het zuiden vaart vanaf de zuidpunt van Afrika, welk continent bereik je dan het eerst?",
-      "answers": [
-        {
-          "text": "Antarctica",
-          "correct": true
-        },
-        {
-          "text": "Zuid-Amerika",
-          "correct": false
-        },
-        {
-          "text": "Australië",
+          "text": "De atollen",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Vanaf Kaap Agulhas, de echte zuidpunt van Afrika, ligt in rechte lijn alleen Antarctica nog, zo'n 3.900 km verderop. Onderweg kom je door de 'Roaring Forties' met hun felle westenwinden.",
+      "fun_fact": "Fjorden zijn door gletsjers uitgeschuurde dalen die later door de zee zijn gevuld.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_104",
-      "question": "Welke stad ligt verder naar het westen: Reno (Nevada) of Los Angeles (Californië)?",
+      "id": "geo_nl_296",
+      "question": "Welk Zwitsers bergtopje met zijn piramidevorm staat vaak op chocolade en ansichtkaarten?",
       "answers": [
         {
-          "text": "Reno, Nevada",
-          "correct": true
-        },
-        {
-          "text": "Los Angeles, Californië",
+          "text": "De Eiger",
           "correct": false
         },
         {
-          "text": "Ze liggen op dezelfde lengtegraad",
+          "text": "De Matterhorn",
+          "correct": true
+        },
+        {
+          "text": "De Jungfrau",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Reno ligt op ongeveer 119,8° WL en Los Angeles op 118,2° WL, dus ruim 140 km oostelijker. De kust van Californië buigt naar het zuiden toe weer terug naar het oosten.",
+      "fun_fact": "De eerste beklimming in 1865 eindigde in een drama toen vier klimmers bij de afdaling omkwamen.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_105",
-      "question": "Door welk land is het Spaanse stadje Llívia volledig omsloten?",
+      "id": "geo_nl_297",
+      "question": "Welk Europees gebergte vormt een natuurlijke grens tussen Spanje en Frankrijk?",
       "answers": [
         {
-          "text": "Frankrijk",
+          "text": "De Alpen",
+          "correct": false
+        },
+        {
+          "text": "De Pyreneeën",
           "correct": true
         },
         {
-          "text": "Andorra",
-          "correct": false
-        },
-        {
-          "text": "Portugal",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Llívia werd een Spaanse exclave door het Verdrag van de Pyreneeën van 1659: Spanje stond 'dorpen' af aan Frankrijk, maar Llívia was juridisch een stad en bleef dus Spaans.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_106",
-      "question": "In welke staat van de 48 aaneengesloten Amerikaanse staten ligt het punt dat het dichtst bij Afrika ligt?",
-      "answers": [
-        {
-          "text": "Maine",
-          "correct": true
-        },
-        {
-          "text": "Florida",
-          "correct": false
-        },
-        {
-          "text": "South Carolina",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Quoddy Head in Maine is het oostelijkste punt van de aaneengesloten VS en ligt dichter bij de noordwestkust van Afrika dan welke plek in Florida ook, hoewel Florida veel zuidelijker ligt.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_107",
-      "question": "Waarom is de oceaan blauw?",
-      "answers": [
-        {
-          "text": "Water zelf neemt rood licht op en verstrooit blauw",
-          "correct": true
-        },
-        {
-          "text": "Hij weerspiegelt gewoon de kleur van de lucht",
-          "correct": false
-        },
-        {
-          "text": "Blauwe algen kleuren het water wereldwijd",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Zuiver water is al een beetje blauw, zelfs in een diep bad. Watermoleculen nemen het langgolvige rode licht op, zodat vooral blauw terugkomt; de weerspiegeling van de lucht voegt maar een beetje toe.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_108",
-      "question": "Waardoor gaan woestijnduinen soms 'zingen' of dreunen?",
-      "answers": [
-        {
-          "text": "Schuivende zandkorrels die samen trillen",
-          "correct": true
-        },
-        {
-          "text": "Wind die door rotsspleten onder het zand fluit",
-          "correct": false
-        },
-        {
-          "text": "Ondergronds gas dat uit de duin ontsnapt",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Als droog zand van precies de juiste korrelgrootte van een duinhelling glijdt, schuiven de korrels in hetzelfde ritme langs elkaar. Dat geeft een lage brom die wel 105 decibel kan halen en kilometers ver te horen is.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_109",
-      "question": "Waarom blijf je in de Dode Zee zo makkelijk drijven?",
-      "answers": [
-        {
-          "text": "Door het extreem hoge zoutgehalte is het water zwaarder dan je lichaam",
-          "correct": true
-        },
-        {
-          "text": "Ondergrondse gasbellen duwen zwemmers omhoog",
-          "correct": false
-        },
-        {
-          "text": "Het ongewoon koude water is veel zwaarder dan warm zeewater",
+          "text": "De Karpaten",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De Dode Zee is ongeveer tien keer zo zout als de oceaan. Daardoor is het water zwaarder dan het menselijk lichaam en dobber je als een kurk.",
+      "fun_fact": "In de Pyreneeën ligt ook het ministaatje Andorra.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_110",
-      "question": "Waardoor werken de zoutvlaktes van Bolivia na regen als een reusachtige spiegel?",
+      "id": "geo_nl_298",
+      "question": "Welke rivier stroomt door Londen?",
       "answers": [
         {
-          "text": "Een dun laagje water op een volkomen vlakke zoutkorst",
-          "correct": true
-        },
-        {
-          "text": "Zoutkristallen die zichzelf glad polijsten",
+          "text": "De Severn",
           "correct": false
         },
         {
-          "text": "Een laag kwik onder het zout",
+          "text": "De Theems",
+          "correct": true
+        },
+        {
+          "text": "De Mersey",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Op de Salar de Uyuni ligt het zout zo vlak dat een dun laagje regenwater nergens heen stroomt of rimpelt. De hele vlakte wordt dan de grootste natuurlijke spiegel ter wereld.",
+      "fun_fact": "Onder de Theems ligt een van de eerste tunnels onder een rivier, gebouwd door Marc Brunel.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_111",
-      "question": "Waarom spuit een geiser als Old Faithful in regelmatige stoten in plaats van gelijkmatig?",
-      "answers": [
-        {
-          "text": "Opgesloten water wordt oververhit, verandert plotseling in stoom en spuit eruit",
-          "correct": true
-        },
-        {
-          "text": "Een ondergrondse pomp zet het water aan en uit",
-          "correct": false
-        },
-        {
-          "text": "Getijden diep onder de grond persen het water omhoog",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In de nauwe gangen van een geiser blijft het water onder druk boven de 100 °C vloeibaar. Als het eindelijk kookt, duwt de stoom de waterkolom erboven eruit; daarna loopt de kamer weer vol.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_112",
-      "question": "Waardoor maakt een regenwoud een groot deel van zijn eigen regen?",
-      "answers": [
-        {
-          "text": "Bomen geven waterdamp af die wolken en regen vormt",
-          "correct": true
-        },
-        {
-          "text": "Het bladerdak is koud genoeg om zeemist te laten condenseren",
-          "correct": false
-        },
-        {
-          "text": "Rivieren verdampen sneller onder het dichte bladerdak",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De bomen van de Amazone pompen via hun bladeren enorme hoeveelheden vocht de lucht in. Zo kan hetzelfde water als regen vallen, door een boom worden uitgeademd en opnieuw vallen, meerdere keren achter elkaar.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_113",
-      "question": "Waarom is verse sneeuw zo helder wit, terwijl ijs doorzichtig is?",
-      "answers": [
-        {
-          "text": "Talloze kleine kristalvlakjes verstrooien alle kleuren licht even sterk",
-          "correct": true
-        },
-        {
-          "text": "Sneeuw bevat microscopisch wit mineraalstof",
-          "correct": false
-        },
-        {
-          "text": "Bevroren luchtbellen gloeien wit op in het zonlicht",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Eén ijskristal is doorzichtig, maar een pak sneeuw bestaat uit miljoenen ervan. Het licht kaatst alle kanten op en geen enkele kleur wordt meer opgenomen dan de andere, dus lijkt het wit.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_114",
-      "question": "Waarom wordt het kouder als je een berg beklimt, terwijl je dichter bij de zon komt?",
-      "answers": [
-        {
-          "text": "De ijle lucht houdt minder warmte vast en koelt af doordat ze uitzet",
-          "correct": true
-        },
-        {
-          "text": "Bergtoppen houden de warme zonnestralen tegen",
-          "correct": false
-        },
-        {
-          "text": "De sneeuw op de top koelt de lucht eromheen af",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De lucht wordt vooral van onderaf door de grond verwarmd, niet rechtstreeks door de zon. Hoger is de lucht dunner, en opstijgende lucht zet uit en koelt af: zo'n 6,5 °C per kilometer.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_115",
-      "question": "Waardoor gloeit het noorderlicht aan de hemel?",
-      "answers": [
-        {
-          "text": "Geladen deeltjes van de zon die atomen hoog in de dampkring raken",
-          "correct": true
-        },
-        {
-          "text": "Zonlicht dat in hoge ijswolken wordt gebroken",
-          "correct": false
-        },
-        {
-          "text": "Weerkaatsing van stadslicht op de ijskap",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "De kleuren verraden welk gas oplicht: zuurstof geeft groen en rood, stikstof blauw en paars. Diezelfde deeltjesstormen kunnen satellieten en stroomnetten verstoren.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_116",
-      "question": "Waarom trekt de maan het zeewater tegelijk aan twee kanten van de aarde omhoog?",
-      "answers": [
-        {
-          "text": "De maan trekt harder aan de oceaan dichtbij, terwijl de verre oceaan achterblijft",
-          "correct": true
-        },
-        {
-          "text": "Het maanlicht warmt de zee aan beide kanten op zodat ze uitzet",
-          "correct": false
-        },
-        {
-          "text": "De zon vult de bult aan de andere kant",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De zwaartekracht trekt de oceaan aan de maankant naar de maan toe, maar trekt ook de aarde weg van de oceaan aan de achterkant, waar zo een tweede bult ontstaat. Daarom hebben de meeste kusten twee keer per dag hoogwater.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_117",
-      "question": "Waarom voelt het op het strand op een warme zomermiddag koeler dan landinwaarts?",
-      "answers": [
-        {
-          "text": "Koele lucht stroomt van zee aan terwijl de warme lucht boven land opstijgt",
-          "correct": true
-        },
-        {
-          "text": "Opspattend zeewater koelt de lucht flink af",
-          "correct": false
-        },
-        {
-          "text": "Zand aan de kust kaatst bijna alle zonnewarmte terug",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Land warmt veel sneller op dan water. De hete lucht boven land stijgt op en koelere lucht van zee neemt de plaats in: de verfrissende zeewind die je rond het middaguur voelt.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_118",
-      "question": "Waarom is drijfzand zo gevaarlijk om in te stappen?",
-      "answers": [
-        {
-          "text": "Met water verzadigd zand verliest zijn stevigheid en kan geen gewicht dragen",
-          "correct": true
-        },
-        {
-          "text": "Het zuigt voorwerpen actief naar het middelpunt van de aarde",
-          "correct": false
-        },
-        {
-          "text": "Verborgen stromingen sleuren alles opzij",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Drijfzand is gewoon zand waarvan de korrels door opwellend water van elkaar loskomen. Helemaal wegzinken doe je niet, want je lichaam is lichter dan de brij; het gevaar is vast komen te zitten terwijl het vloed wordt.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_119",
-      "question": "Waarom smaakt zee-ijs, gemaakt van zout zeewater, maar een beetje zout?",
-      "answers": [
-        {
-          "text": "Het zout wordt eruit geperst terwijl het water bevriest",
-          "correct": true
-        },
-        {
-          "text": "Het zeezout verdampt voordat het ijs ontstaat",
-          "correct": false
-        },
-        {
-          "text": "Alleen zoet rivierwater bevriest op de oceaan",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Bij het bevriezen past het zout niet in de ijskristallen en wordt het in kleine pekelzakjes geduwd die langzaam leeglopen. Oud zee-ijs is zo zoet dat poolreizigers het smolten om te drinken.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_120",
-      "question": "Waarom liggen de meeste grote woestijnen op ongeveer dezelfde breedtegraden ten noorden en zuiden van de evenaar?",
-      "answers": [
-        {
-          "text": "Lucht die bij de evenaar is opgestegen, daalt daar droog en regenloos neer",
-          "correct": true
-        },
-        {
-          "text": "Die zones liggen simpelweg het verst van elke oceaan",
-          "correct": false
-        },
-        {
-          "text": "De zon blijft het langst boven precies die breedtegraden hangen",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Warme lucht bij de evenaar stijgt op, laat daar haar regen vallen en daalt rond 30° noord en zuid weer. Dalende lucht warmt op en droogt uit: daarom liggen de Sahara, de Arabische en de Australische woestijnen daar.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_121",
-      "question": "Waaraan dankt de Grand Canyon de vele kleuren van zijn gesteentelagen?",
-      "answers": [
-        {
-          "text": "Verschillende mineralen, vooral ijzer, in elke laag",
-          "correct": true
-        },
-        {
-          "text": "Zonlicht dat onder wisselende hoeken op de wanden valt",
-          "correct": false
-        },
-        {
-          "text": "Algen die in gekleurde banden op de rotsen groeien",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Elke laag komt uit een ander oeroud landschap. IJzer is de grootste schilder: geoxideerd ijzer geeft rood en oranje, groene en grijze lagen ontstonden waar weinig zuurstof was.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_122",
-      "question": "Waarom gaat een rivier in de loop van de tijd steeds sterker kronkelen?",
-      "answers": [
-        {
-          "text": "Het water vreet de buitenbocht uit en zet zand af in de binnenbocht",
-          "correct": true
-        },
-        {
-          "text": "Rivieren volgen altijd ondergrondse magnetische lijnen",
-          "correct": false
-        },
-        {
-          "text": "De draaiing van de aarde dwingt elke rivier in bochten",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In een bocht stroomt het water aan de buitenkant sneller en vreet het de oever weg, terwijl het aan de binnenkant vertraagt en slib afzet. Zo wordt de bocht steeds groter, tot hij soms wordt afgesneden tot een hoefijzermeer.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_123",
-      "question": "Waarom is het 's nachts onder in een diep dal soms kouder dan hoger op de hellingen?",
-      "answers": [
-        {
-          "text": "Koude, zware lucht zakt naar beneden en blijft in het dal hangen",
-          "correct": true
-        },
-        {
-          "text": "Dalbodems liggen altijd dichter bij ondergronds ijs",
-          "correct": false
-        },
-        {
-          "text": "Zonlicht bereikt de dalbodem helemaal niet",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Op heldere, windstille nachten koelt de grond de lucht erboven af. Koude lucht is zwaarder, glijdt de hellingen af en verzamelt zich beneden. Zulke 'vorstgaten' kunnen graden kouder zijn dan de hellingen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_124",
-      "question": "Wat maakt een warmwaterbron eigenlijk warm?",
-      "answers": [
-        {
-          "text": "Water zakt tot bij heet gesteente en komt verwarmd weer omhoog",
-          "correct": true
-        },
-        {
-          "text": "Lichte rotsen rondom bundelen het zonlicht",
-          "correct": false
-        },
-        {
-          "text": "Wrijving van het water in nauwe spleten",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Regenwater sijpelt diep de grond in, wordt door heet gesteente of magma opgewarmd en stijgt weer op. In vulkanische streken komt het bijna kokend naar boven, met opgeloste mineralen die kleurige terrassen vormen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_125",
-      "question": "Waarom blijven wolken, met tonnen water erin, zweven?",
-      "answers": [
-        {
-          "text": "De druppels zijn piepklein en opstijgende warme lucht houdt ze omhoog",
-          "correct": true
-        },
-        {
-          "text": "Waterdamp is van zichzelf lichter dan de lucht eronder",
-          "correct": false
-        },
-        {
-          "text": "Statische elektriciteit houdt de druppels op hun plek",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Het water in een wolk is verdeeld in zulke kleine druppels dat ze heel langzaam dalen, en een zacht opwaarts windje houdt ze makkelijk tegen. Pas als ze samenklonteren tot regendruppels vallen ze.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_126",
-      "question": "Waarom lijkt de zee bij de horizon een scherpe 'rand' te hebben?",
-      "answers": [
-        {
-          "text": "De aarde buigt na een bepaalde afstand uit zicht",
-          "correct": true
-        },
-        {
-          "text": "Een muur van dichtere lucht blokkeert het uitzicht",
-          "correct": false
-        },
-        {
-          "text": "Zonlicht kan maar een vaste afstand over water afleggen",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Doordat de aarde rond is, zakt het oppervlak uit je zichtlijn. Sta je op het strand, dan is de horizon maar zo'n 5 km ver; vanaf een klif of mast kijk je veel verder.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_127",
-      "question": "Waardoor stroomt een gletsjer als een heel trage rivier bergafwaarts?",
-      "answers": [
-        {
-          "text": "Door zijn eigen gewicht vervormt en glijdt het ijs",
-          "correct": true
-        },
-        {
-          "text": "De wind duwt het ijs gestaag het dal in",
-          "correct": false
-        },
-        {
-          "text": "Smeltwater bevriest erachter en schuift hem vooruit",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Onder de enorme druk van zijn eigen massa gedraagt gletsjerijs zich een beetje als stopverf, terwijl smeltwater onderaan het laat glijden. Sommige gletsjers schuiven maar een paar centimeter per dag.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_128",
-      "question": "Waarom zie je op een hete dag soms een nepplas op een droge weg trillen?",
-      "answers": [
-        {
-          "text": "Licht buigt af in een laag hete lucht vlak boven het wegdek",
-          "correct": true
-        },
-        {
-          "text": "Door de hitte smelt een dun laagje teer dat de lucht weerspiegelt",
-          "correct": false
-        },
-        {
-          "text": "Opstijgende damp van de weg condenseert tot een fata morgana",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Een gloeiend wegdek verhit de lucht erboven en licht dat van koelere in hetere lucht gaat, buigt omhoog. Je ogen zien het als een stukje lucht op de grond, dezelfde fata morgana die woestijnreizigers meren laat zien.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_129",
-      "question": "Waarom is het diep in een grot het hele jaar door ongeveer even warm?",
-      "answers": [
-        {
-          "text": "Dik gesteente isoleert de grot van het weer buiten",
-          "correct": true
-        },
-        {
-          "text": "Grotten worden verwarmd door een gestage stroom warm grondwater",
-          "correct": false
-        },
-        {
-          "text": "Opgesloten lucht kan niet bewegen en verandert dus nooit van temperatuur",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Gesteente geleidt warmte slecht en houdt er veel van vast, zodat diepe grotten dicht bij de gemiddelde jaartemperatuur van de streek blijven. Daarom bewaarde men er eten en liet men er kaas en wijn rijpen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_130",
-      "question": "Waardoor is het water van een tropische lagune zo fel turkoois?",
-      "answers": [
-        {
-          "text": "Ondiep water boven wit zand kaatst blauwgroen licht terug",
-          "correct": true
-        },
-        {
-          "text": "Opgelost koper kleurt het water turkoois",
-          "correct": false
-        },
-        {
-          "text": "Een laagje plankton op het water verstrooit groen licht",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "In ondiep water kaatst de bodem van wit koraalzand het zonlicht terug voordat dieper water het blauwgroen kan opslokken. Boven een donkere of diepe bodem zou dezelfde zee veel donkerder blauw lijken.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_131",
-      "question": "Waaraan dankt Ecuador zijn naam?",
-      "answers": [
-        {
-          "text": "Aan de evenaar die erdoorheen loopt",
-          "correct": true
-        },
-        {
-          "text": "Aan een inheemse koning Equa",
-          "correct": false
-        },
-        {
-          "text": "Aan een Spaans woord voor goud",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "'Ecuador' is gewoon het Spaanse woord voor evenaar. Het land is dus niet naar een persoon of plaats vernoemd, maar naar een lijn op de kaart.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_132",
-      "question": "Hoe kwam de Stille Oceaan aan zijn naam?",
-      "answers": [
-        {
-          "text": "Magellaan vond hem opvallend kalm en vredig",
-          "correct": true
-        },
-        {
-          "text": "Hij is vernoemd naar een Spaans schip, de Pacífica",
-          "correct": false
-        },
-        {
-          "text": "Het komt van een Polynesisch woord voor 'wijds'",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Magellaan noemde hem in 1520 'Mar Pacífico' (vreedzame zee) toen hij na de stormachtige straat bij de zuidpunt van Zuid-Amerika op opvallend rustig water kwam. De naam bleef, ondanks de vele tyfoons.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_133",
-      "question": "Waarnaar zijn de Canarische Eilanden vernoemd?",
-      "answers": [
-        {
-          "text": "Naar honden",
-          "correct": true
-        },
-        {
-          "text": "Naar de kanarie",
-          "correct": false
-        },
-        {
-          "text": "Naar de kleur kanariegeel",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De naam komt van het Latijnse 'Canariae Insulae', 'eilanden van de honden', mogelijk vanwege grote honden die de Romeinen er aantroffen. De kanarie is naar de eilanden vernoemd, niet andersom.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_134",
-      "question": "Waarom heet Groenland 'groen', terwijl het vooral uit ijs bestaat?",
-      "answers": [
-        {
-          "text": "Erik de Rode koos de naam om kolonisten te lokken",
-          "correct": true
-        },
-        {
-          "text": "De zuidkust was vroeger een weelderig oerwoud",
-          "correct": false
-        },
-        {
-          "text": "Het is een verkeerde vertaling van een Oudnoors woord voor ijs",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Erik de Rode, verbannen uit IJsland, noemde het ijzige eiland rond 985 'Groenland' omdat een aantrekkelijke naam kolonisten zou lokken. Misschien wel de oudste vastgelegde vastgoedreclame.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_135",
-      "question": "De naam 'Amerika' eert Amerigo Vespucci. Wat was er bijzonder aan de manier waarop die naam werd gegeven?",
-      "answers": [
-        {
-          "text": "Een kaartenmaker zette hem zonder Vespucci's medeweten bij Zuid-Amerika",
-          "correct": true
-        },
-        {
-          "text": "Vespucci betaalde er zelf voor om het naar hem te vernoemen",
-          "correct": false
-        },
-        {
-          "text": "Het was oorspronkelijk de naam van zijn schip",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De Duitse cartograaf Martin Waldseemüller drukte in 1507 'America' op een kaart, omdat Vespucci het als een nieuw continent had herkend. Later liet hij de naam weg, maar die was al ingeburgerd.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_136",
-      "question": "Welke zee is vernoemd naar een man die er volgens de legende in verdronk?",
-      "answers": [
-        {
-          "text": "De Egeïsche Zee",
-          "correct": true
-        },
-        {
-          "text": "De Adriatische Zee",
-          "correct": false
-        },
-        {
-          "text": "De Ionische Zee",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Volgens de Griekse mythe stortte koning Aegeus zich in zee omdat hij dacht dat zijn zoon Theseus door de Minotaurus was gedood: Theseus was vergeten de zwarte zeilen door witte te vervangen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_137",
-      "question": "Naar wat is de Indische Oceaan als grote oceaan uitzonderlijk genoeg vernoemd?",
-      "answers": [
-        {
-          "text": "Een land",
-          "correct": true
-        },
-        {
-          "text": "Een windrichting",
-          "correct": false
-        },
-        {
-          "text": "Een oude zeegod",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het is de enige oceaan die naar een land is vernoemd: India. De andere dragen namen van een Griekse titaan (Atlantisch), kalmte (Stille), het noorden (Noordelijke IJszee) en het zuiden (Zuidelijke).",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_138",
-      "question": "Op welke manier ontstond in 1933 de landsnaam 'Pakistan'?",
-      "answers": [
-        {
-          "text": "Als afkorting van de namen van de streken",
-          "correct": true
-        },
-        {
-          "text": "Door de vertaling van een oud Sanskriet-gebed",
-          "correct": false
-        },
-        {
-          "text": "Door een stemming onder Britse koloniale ambtenaren",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De student Choudhry Rahmat Ali vormde de naam uit Punjab, Afghania, Kasjmir, Sindh en Beloetsjistan. Toevallig betekent het in het Perzisch en Urdu ook 'land van de zuiveren'.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_139",
-      "question": "Waarom heeft Kameroen een naam die 'garnaal' betekent?",
-      "answers": [
-        {
-          "text": "Portugese zeelieden vonden een rivier vol garnalen",
-          "correct": true
-        },
-        {
-          "text": "De kustlijn heeft de vorm van een garnaal",
-          "correct": false
-        },
-        {
-          "text": "Garnalen waren het belangrijkste exportproduct naar Europa",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "In 1472 noemden Portugezen de monding van de Wouri 'Rio dos Camarões' (garnalenrivier) vanwege de zwermen garnalen die ze zagen. Uiteindelijk kreeg het hele land die naam.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_140",
-      "question": "Met welk Middellandse Zee-eiland is Rhode Island waarschijnlijk vergeleken toen het zijn naam kreeg?",
-      "answers": [
-        {
-          "text": "Rhodos, in Griekenland",
-          "correct": true
-        },
-        {
-          "text": "Sardinië, in Italië",
-          "correct": false
-        },
-        {
-          "text": "Cyprus",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Een ontdekkingsreiziger vergeleek een eiland in Narragansett Bay met Rhodos; dat is een van de gangbare verklaringen. Grappig genoeg is de kleinste staat van de VS zelf grotendeels vasteland.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_141",
-      "question": "Van welke Latijnse uitdrukking komt het woord 'continent'?",
-      "answers": [
-        {
-          "text": "Aaneengesloten land",
-          "correct": true
-        },
-        {
-          "text": "Land van vele volkeren",
-          "correct": false
-        },
-        {
-          "text": "Land aan de overkant van de zee",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Het komt van 'terra continens', 'aaneengesloten land': een stuk land dat zonder onderbreking bij elkaar hoort. Van dezelfde Latijnse stam komt ons woord 'container'.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_142",
-      "question": "Hoe kwam Brazilië aan zijn naam?",
-      "answers": [
-        {
-          "text": "Van een rode verfhoutboom die er werd gekapt",
-          "correct": true
-        },
-        {
-          "text": "Van een Portugese ontdekkingsreiziger Brazão",
-          "correct": false
-        },
-        {
-          "text": "Van een inheems woord voor zonneschijn",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Brazilië is genoemd naar het braziel- of pernambuchout, dat een gewilde rode kleurstof opleverde en het eerste grote exportproduct van de kolonie was.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_143",
-      "question": "De Straat Magellaan is naar de ontdekkingsreiziger vernoemd, maar wie voltooide de eerste reis om de wereld die hij begon?",
-      "answers": [
-        {
-          "text": "Zijn bemanning, nadat Magellaan onderweg was omgekomen",
-          "correct": true
-        },
-        {
-          "text": "Magellaan zelf, die veilig thuiskwam",
-          "correct": false
-        },
-        {
-          "text": "Een rivaliserende kapitein, tientallen jaren later",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Magellaan sneuvelde in 1521 in de Filipijnen en voer dus zelf niet de wereld rond. Juan Sebastián Elcano bracht in 1522 het laatste schip thuis.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_144",
-      "question": "Waarom heet de Dode Zee zo?",
-      "answers": [
-        {
-          "text": "Er kan bijna niets leven in het zoute water",
-          "correct": true
-        },
-        {
-          "text": "Een grote veldslag kleurde het ooit rood van het bloed",
-          "correct": false
-        },
-        {
-          "text": "Een oude stad is eronder verdronken",
-          "correct": false
-        }
-      ],
-      "difficulty": "easy",
-      "fun_fact": "Door het extreme zoutgehalte, bijna tien keer dat van de oceaan, overleven vissen en planten er niet. Alleen een paar taaie micro-organismen redden het.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_145",
-      "question": "Waarnaar is de Caribische Zee vernoemd?",
-      "answers": [
-        {
-          "text": "De Caraïben, een volk dat in de regio woonde",
-          "correct": true
-        },
-        {
-          "text": "Een Spaans woord voor koraal",
-          "correct": false
-        },
-        {
-          "text": "Het vlaggenschip van Columbus",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "De naam verwijst naar de Caraïben, een inheems volk van de Kleine Antillen. Ook het woord 'kannibaal' komt via het Spaans van hun naam, op basis van omstreden koloniale verslagen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_146",
-      "question": "Wat betekent de naam Sahara in het Arabisch eigenlijk?",
-      "answers": [
-        {
-          "text": "Woestijn",
-          "correct": true
-        },
-        {
-          "text": "Eindeloos zand",
-          "correct": false
-        },
-        {
-          "text": "Land van vuur",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "'Sahara' komt van het Arabische woord voor woestijn, dus 'Saharawoestijn' is eigenlijk 'woestijnwoestijn'. Zo'n dubbele naam heb je ook bij 'La Brea Tar Pits', oftewel 'de teer teerputten'.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_147",
-      "question": "Naar wie zijn de Filipijnen vernoemd?",
-      "answers": [
-        {
-          "text": "Koning Filips II van Spanje",
-          "correct": true
-        },
-        {
-          "text": "De ontdekkingsreiziger Magellaan",
-          "correct": false
-        },
-        {
-          "text": "Een heilige genaamd Filippus",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Een Spaanse expeditie noemde de eilanden in 1543 'Las Islas Filipinas' naar de toenmalige kroonprins, de latere Filips II. Naar Magellaan, die er eerder was, is geen land vernoemd.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_148",
-      "question": "Hoe heet het Kanaal tussen Engeland en Frankrijk in het Frans?",
-      "answers": [
-        {
-          "text": "La Manche, 'de mouw'",
-          "correct": true
-        },
-        {
-          "text": "Le Détroit, 'de zeestraat'",
-          "correct": false
-        },
-        {
-          "text": "La Mer Anglaise, 'de Engelse zee'",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "De Franse naam 'La Manche' betekent 'de mouw', naar de lange, taps toelopende vorm. Engelsen en Fransen gaven hetzelfde water dus twee heel verschillende namen.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_149",
-      "question": "Venezuela kreeg zijn naam omdat vroege ontdekkers een dorp aan een meer vonden lijken op welke stad?",
+      "id": "geo_nl_299",
+      "question": "Welke Europese stad staat bekend om de kanalen en gondels, gebouwd op palen in een lagune?",
       "answers": [
         {
           "text": "Venetië",
           "correct": true
         },
         {
+          "text": "Ravenna",
+          "correct": false
+        },
+        {
           "text": "Genua",
-          "correct": false
-        },
-        {
-          "text": "Lissabon",
-          "correct": false
-        }
-      ],
-      "difficulty": "hard",
-      "fun_fact": "Paalwoningen aan het Meer van Maracaibo deden een Spaanse expeditie in 1499 aan Venetië denken, en zo werd het land 'Venezuela', klein Venetië.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_150",
-      "question": "Men zegt wel dat IJsland en Groenland elkaars naam zouden moeten ruilen. Welk van de twee is eigenlijk groener?",
-      "answers": [
-        {
-          "text": "IJsland",
-          "correct": true
-        },
-        {
-          "text": "Groenland",
-          "correct": false
-        },
-        {
-          "text": "Ze zijn even kaal",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "IJsland is dankzij de Golfstroom veel groener en warmer dan de naam doet vermoeden, terwijl Groenland voor zo'n 80% onder een ijskap ligt.",
+      "fun_fact": "Door de drassige ondergrond staan de gebouwen op palen, net als in Amsterdam.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_151",
-      "question": "Waaraan dankt Wall Street in New York zijn naam?",
+      "id": "geo_nl_300",
+      "question": "In welk land ligt de Bay of Fundy, met de grootste getijdenverschillen ter wereld?",
       "answers": [
         {
-          "text": "Een echte verdedigingsmuur van Nederlandse kolonisten",
-          "correct": true
-        },
-        {
-          "text": "Een beroemde bankier genaamd Jan de Waal",
+          "text": "Noorwegen",
           "correct": false
         },
         {
-          "text": "De hoge stenen muren van de eerste bank",
+          "text": "Argentinië",
+          "correct": false
+        },
+        {
+          "text": "Canada",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het water kan er tussen eb en vloed meer dan 15 meter stijgen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_301",
+      "question": "Wat loopt er midden tussen de twee Diomedeseilanden in de Beringstraat?",
+      "answers": [
+        {
+          "text": "De internationale datumgrens",
+          "correct": true
+        },
+        {
+          "text": "De noordpoolcirkel",
+          "correct": false
+        },
+        {
+          "text": "De nulmeridiaan",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Nederlanders bouwden in de jaren 1650 een houten palissade aan de noordrand van Nieuw-Amsterdam. De muur is allang weg, maar de straat erlangs hield de naam.",
+      "fun_fact": "Het ene eiland is Russisch, het andere Amerikaans. Je kijkt er als het ware een dag vooruit of terug.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_152",
-      "question": "De Beringstraat tussen Azië en Noord-Amerika is genoemd naar Vitus Bering. In welk land werd hij geboren?",
+      "id": "geo_nl_302",
+      "question": "In welk land ligt de eeuwenoude tempelstad Angkor?",
       "answers": [
+        {
+          "text": "Thailand",
+          "correct": false
+        },
+        {
+          "text": "Cambodja",
+          "correct": true
+        },
+        {
+          "text": "Laos",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De bekendste tempel van het complex, Angkor Wat, staat afgebeeld op de nationale vlag.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_303",
+      "question": "In welk land liggen de reusachtige Nazcalijnen, figuren die je het best vanuit de lucht ziet?",
+      "answers": [
+        {
+          "text": "Peru",
+          "correct": true
+        },
+        {
+          "text": "Chili",
+          "correct": false
+        },
+        {
+          "text": "Mexico",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een deel van de lijnen stelt dieren voor; onderzoekers ontdekken nog steeds nieuwe figuren, ook met hulp van kunstmatige intelligentie.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_304",
+      "question": "Onder welke naam stond het eiland Sri Lanka vroeger bekend?",
+      "answers": [
+        {
+          "text": "Socotra",
+          "correct": false
+        },
+        {
+          "text": "Sumatra",
+          "correct": false
+        },
+        {
+          "text": "Ceylon",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ceylon-thee draagt nog altijd de oude naam van het eiland.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_305",
+      "question": "Welke hoofdstad van Nieuw-Zeeland staat bekend om zijn harde wind?",
+      "answers": [
+        {
+          "text": "Wellington",
+          "correct": true
+        },
+        {
+          "text": "Auckland",
+          "correct": false
+        },
+        {
+          "text": "Christchurch",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wellington ligt aan de Cook Strait, waar de wind tussen het Noorder- en Zuidereiland door wordt geperst.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_306",
+      "question": "Welk Aziatisch land bestaat uit een lange reeks eilanden waaronder Honshu en Hokkaido?",
+      "answers": [
+        {
+          "text": "Zuid-Korea",
+          "correct": false
+        },
+        {
+          "text": "Japan",
+          "correct": true
+        },
+        {
+          "text": "Taiwan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Japan ligt op de grens van meerdere aardplaten en heeft daarom veel aardbevingen en vulkanen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_307",
+      "question": "In welke hoofdstad zit het beeldje van de Kleine Zeemeermin op een rots aan het water?",
+      "answers": [
+        {
+          "text": "Kopenhagen",
+          "correct": true
+        },
+        {
+          "text": "Stockholm",
+          "correct": false
+        },
+        {
+          "text": "Oslo",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het beeld is geïnspireerd op het sprookje van Hans Christian Andersen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_308",
+      "question": "In welk land ligt de vulkaan Krakatau, die in 1883 explodeerde?",
+      "answers": [
+        {
+          "text": "Filipijnen",
+          "correct": false
+        },
+        {
+          "text": "Indonesië",
+          "correct": true
+        },
+        {
+          "text": "Japan",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het geknal van de uitbarsting was tot in Australië en zelfs op het eiland Rodrigues in de Indische Oceaan te horen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_309",
+      "question": "Welk land bezit de Faeröer?",
+      "answers": [
+        {
+          "text": "Noorwegen",
+          "correct": false
+        },
+        {
+          "text": "IJsland",
+          "correct": false
+        },
         {
           "text": "Denemarken",
           "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De eilanden hebben een eigen taal en een grote mate van zelfbestuur.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_310",
+      "question": "Welk Aziatisch landje in de Himalaya meet geluk naast economische groei?",
+      "answers": [
+        {
+          "text": "Bhutan",
+          "correct": true
         },
         {
-          "text": "Rusland",
+          "text": "Laos",
           "correct": false
         },
         {
-          "text": "Groot-Brittannië",
+          "text": "Kirgizië",
           "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bhutan noemt dat het 'Bruto Nationaal Geluk'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_311",
+      "question": "Bij welke Poolse stad kun je in een oude zoutmijn een kapel bezoeken die uit zout is gehakt?",
+      "answers": [
+        {
+          "text": "Zakopane",
+          "correct": false
+        },
+        {
+          "text": "Gdańsk",
+          "correct": false
+        },
+        {
+          "text": "Wieliczka",
+          "correct": true
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Bering was een Deen in dienst van de Russische tsaar toen hij in 1728 door de straat voer. Later stierf hij door scheurbuik en ontberingen op een eiland dat nu ook zijn naam draagt.",
+      "fun_fact": "In de mijn werd eeuwenlang tafelzout gewonnen; nu staat ze op de Werelderfgoedlijst.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_153",
-      "question": "De naam Argentinië komt van het Latijnse woord voor welk metaal?",
+      "id": "geo_nl_312",
+      "question": "Welke rivier splitst in een enorme delta en mondt via Roemenië uit in de Zwarte Zee?",
       "answers": [
         {
-          "text": "Zilver",
+          "text": "De Donau",
           "correct": true
         },
         {
-          "text": "Goud",
+          "text": "De Dnjepr",
           "correct": false
         },
         {
-          "text": "IJzer",
+          "text": "De Wolga",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "'Argentina' komt van 'argentum', Latijn voor zilver, door een oude legende over een zilverberg, de 'Sierra de la Plata'. Die berg bleek niet te bestaan, maar de hoopvolle naam bleef.",
+      "fun_fact": "De Donaudelta is een van de belangrijkste vogelgebieden van Europa, met onder meer pelikanen.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_154",
-      "question": "Waarnaar is de Atlantische Oceaan vernoemd?",
+      "id": "geo_nl_313",
+      "question": "In welk Europees land ligt het natuurgebied met de Plitvicemeren en hun watervallen?",
       "answers": [
         {
-          "text": "Atlas, een titaan uit de Griekse mythologie",
-          "correct": true
-        },
-        {
-          "text": "De verzonken stad Atlantis",
+          "text": "Slovenië",
           "correct": false
         },
         {
-          "text": "Een oude Fenicische handelshaven",
+          "text": "Kroatië",
+          "correct": true
+        },
+        {
+          "text": "Albanië",
           "correct": false
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De naam betekent 'zee van Atlas', naar de titaan die de hemel moest dragen. De Grieken plaatsten hem bij het Atlasgebergte in Noordwest-Afrika, aan de rand van hun bekende wereld.",
+      "fun_fact": "De meren worden gescheiden door dammen van travertijn, die voortdurend blijven groeien.",
       "category": "Geografie"
     },
     {
-      "id": "geo_nl_155",
-      "question": "Welk deel van al het land op aarde beslaat Rusland ongeveer?",
+      "id": "geo_nl_314",
+      "question": "Welk eiland in de Middellandse Zee heeft de Etna?",
       "answers": [
         {
-          "text": "Ongeveer een negende",
+          "text": "Sicilië",
           "correct": true
         },
         {
-          "text": "Ongeveer een derde",
+          "text": "Sardinië",
           "correct": false
         },
         {
-          "text": "Ongeveer een vijfde",
-          "correct": false
-        }
-      ],
-      "difficulty": "medium",
-      "fun_fact": "Rusland is zo'n 17 miljoen km² groot, ongeveer 11% van het land op aarde. Dat is bijna net zo veel als het hele oppervlak van de dwergplaneet Pluto.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_156",
-      "question": "Afrika is veel groter dan het op de meeste kaarten lijkt: de VS, China en India passen er samen in. Waar of niet waar?",
-      "answers": [
-        {
-          "text": "Waar",
-          "correct": true
-        },
-        {
-          "text": "Niet waar, alleen de VS passen erin",
-          "correct": false
-        },
-        {
-          "text": "Niet waar, Afrika is kleiner dan China",
+          "text": "Corsica",
           "correct": false
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Afrika is ongeveer 30 miljoen km². De VS, China en India samen zijn zo'n 23 miljoen km² en passen er ruim in. De Mercatorprojectie krimpt de tropen en blaast de poolstreken op.",
+      "fun_fact": "De Etna ligt aan de oostkant van het eiland en wordt nog altijd gevormd door het botsen van twee aardplaten.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_315",
+      "question": "Welk land heeft als officiële taal Portugees en ligt aan de oostkust van Afrika?",
+      "answers": [
+        {
+          "text": "Angola",
+          "correct": false
+        },
+        {
+          "text": "Guinee-Bissau",
+          "correct": false
+        },
+        {
+          "text": "Mozambique",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In de vlag van Mozambique staan een boek, een hak en een AK-47.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_316",
+      "question": "Welke stad is de hoofdstad van Canada?",
+      "answers": [
+        {
+          "text": "Toronto",
+          "correct": false
+        },
+        {
+          "text": "Vancouver",
+          "correct": false
+        },
+        {
+          "text": "Ottawa",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Koningin Victoria koos de stad in 1857 als hoofdstad.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_317",
+      "question": "Welke stad is de hoofdstad van Australië?",
+      "answers": [
+        {
+          "text": "Sydney",
+          "correct": false
+        },
+        {
+          "text": "Canberra",
+          "correct": true
+        },
+        {
+          "text": "Melbourne",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Canberra werd speciaal ontworpen als compromis, omdat Sydney en Melbourne allebei hoofdstad wilden zijn.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_318",
+      "question": "Welke stad is de hoofdstad van Turkije?",
+      "answers": [
+        {
+          "text": "Istanboel",
+          "correct": false
+        },
+        {
+          "text": "Ankara",
+          "correct": true
+        },
+        {
+          "text": "Izmir",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ankara werd in 1923 hoofdstad van de nieuwe republiek.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_319",
+      "question": "Welk land heeft Sucre als officiële hoofdstad, maar de regering in een andere stad?",
+      "answers": [
+        {
+          "text": "Bolivia",
+          "correct": true
+        },
+        {
+          "text": "Paraguay",
+          "correct": false
+        },
+        {
+          "text": "Peru",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Na een korte burgeroorlog verhuisde de regering in 1899 naar La Paz; het hooggerechtshof bleef in Sucre.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_320",
+      "question": "Welke stormramp leidde tot de aanleg van de Deltawerken?",
+      "answers": [
+        {
+          "text": "De Watersnoodramp van 1953",
+          "correct": true
+        },
+        {
+          "text": "De Sint-Felixvloed van 1530",
+          "correct": false
+        },
+        {
+          "text": "De Kerstvloed van 1717",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De ramp trof Zeeland, Zuid-Holland en Noord-Brabant in de nacht van 31 januari op 1 februari.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_321",
+      "question": "Welk gemaal bij Lemmer, geopend in 1920, is nog altijd bedrijfsklaar als stoomgemaal en staat op de Werelderfgoedlijst?",
+      "answers": [
+        {
+          "text": "Het Woudagemaal",
+          "correct": true
+        },
+        {
+          "text": "Het gemaal Cruquius",
+          "correct": false
+        },
+        {
+          "text": "Het gemaal Lely",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het is het grootste stoomgemaal dat ooit is gebouwd.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_322",
+      "question": "Welke polder in Noord-Holland uit 1612, met een strak rechthoekig patroon, staat op de Werelderfgoedlijst?",
+      "answers": [
+        {
+          "text": "De Beemster",
+          "correct": true
+        },
+        {
+          "text": "De Schermer",
+          "correct": false
+        },
+        {
+          "text": "De Purmer",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het water werd er met tientallen molens uitgepompt. Het landschap is ingedeeld als een wiskundig raster.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_323",
+      "question": "In welke provincie ligt het Nationale Park De Hoge Veluwe?",
+      "answers": [
+        {
+          "text": "Utrecht",
+          "correct": false
+        },
+        {
+          "text": "Gelderland",
+          "correct": true
+        },
+        {
+          "text": "Overijssel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In het park staat ook het Kröller-Müller Museum met een grote Van Goghcollectie.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_324",
+      "question": "Welk Zeeuws eiland werd in 1953 zo zwaar getroffen dat er een watersnoodmuseum in vier caissons staat?",
+      "answers": [
+        {
+          "text": "Walcheren",
+          "correct": false
+        },
+        {
+          "text": "Schouwen-Duiveland",
+          "correct": true
+        },
+        {
+          "text": "Tholen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het museum zit in de zeedijk bij Ouwerkerk; met die betonnen bakken werd daar het laatste dijkgat gedicht.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_325",
+      "question": "Welke Nederlandse stad heet ook wel 'Mokum', een woord uit het Jiddisch?",
+      "answers": [
+        {
+          "text": "Rotterdam",
+          "correct": false
+        },
+        {
+          "text": "Amsterdam",
+          "correct": true
+        },
+        {
+          "text": "Den Haag",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Mokum betekent eigenlijk gewoon 'plaats' of 'stad'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_326",
+      "question": "Welke Limburgse stad ligt in het Geuldal en heeft een kasteelruïne en kunstmatig uitgehouwen mergelgrotten?",
+      "answers": [
+        {
+          "text": "Weert",
+          "correct": false
+        },
+        {
+          "text": "Sittard",
+          "correct": false
+        },
+        {
+          "text": "Valkenburg",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De mergel werd eeuwenlang als bouwsteen uit de berg gezaagd; zo ontstonden lange gangenstelsels.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_327",
+      "question": "Hoe heet het eerste nationale park van Vlaanderen, in Limburg, dat in 2006 openging?",
+      "answers": [
+        {
+          "text": "Hoge Kempen",
+          "correct": true
+        },
+        {
+          "text": "Zoniënwoud",
+          "correct": false
+        },
+        {
+          "text": "Kalmthoutse Heide",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het park ligt in de Kempen en werd op verzoek van de Vlaamse regering voorbereid door het Regionaal Landschap Kempen en Maasland.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_328",
+      "question": "Welk bos aan de rand van Brussel telt veel oude beuken en hoort deels bij Unesco-werelderfgoed?",
+      "answers": [
+        {
+          "text": "Het Hallerbos",
+          "correct": false
+        },
+        {
+          "text": "Het Meerdaalwoud",
+          "correct": false
+        },
+        {
+          "text": "Het Zoniënwoud",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De beukenbossen kregen die status samen met oude beukenbossen in andere Europese landen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_329",
+      "question": "Welk Vlaams bos wordt elk voorjaar een blauwpaarse zee van wilde hyacinten?",
+      "answers": [
+        {
+          "text": "Het Zoniënwoud",
+          "correct": false
+        },
+        {
+          "text": "Het Hallerbos",
+          "correct": true
+        },
+        {
+          "text": "Het Kravaalbos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het bos ligt bij Halle. De hyacinten bloeien meestal van eind april tot half mei.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_330",
+      "question": "Welke Belgische badstad gaf haar naam aan het Engelse woord voor een kuuroord?",
+      "answers": [
+        {
+          "text": "Spa",
+          "correct": true
+        },
+        {
+          "text": "Chaudfontaine",
+          "correct": false
+        },
+        {
+          "text": "Durbuy",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een ijzerhoudende bron werd er al in de veertiende eeuw beroemd. Spa staat samen met andere Europese kuuroorden op de Werelderfgoedlijst.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_331",
+      "question": "Welk plaatsje in de Ardennen noemt zichzelf graag 'de kleinste stad ter wereld'?",
+      "answers": [
+        {
+          "text": "Bouillon",
+          "correct": false
+        },
+        {
+          "text": "La Roche-en-Ardenne",
+          "correct": false
+        },
+        {
+          "text": "Durbuy",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Durbuy ligt aan de Ourthe. Qua inwoners is niet Durbuy maar het West-Vlaamse Mesen de kleinste stad van België.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_332",
+      "question": "Aan welke rivier ligt de middeleeuwse burcht van Bouillon, op een rotskam in een lus van het water?",
+      "answers": [
+        {
+          "text": "De Ourthe",
+          "correct": false
+        },
+        {
+          "text": "De Lesse",
+          "correct": false
+        },
+        {
+          "text": "De Semois",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Godfried van Bouillon verpandde de burcht in 1096 om aan de Eerste Kruistocht te kunnen deelnemen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_333",
+      "question": "Op welk continent ligt de Atacamawoestijn, een van de droogste gebieden op aarde?",
+      "answers": [
+        {
+          "text": "Afrika",
+          "correct": false
+        },
+        {
+          "text": "Australië",
+          "correct": false
+        },
+        {
+          "text": "Zuid-Amerika",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Door de heldere, droge lucht staan er grote telescopen: het is een paradijs voor sterrenkundigen.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_334",
+      "question": "Welke rivier vormt samen met de Eufraat het oude 'tweestromenland' Mesopotamië?",
+      "answers": [
+        {
+          "text": "De Jordaan",
+          "correct": false
+        },
+        {
+          "text": "De Indus",
+          "correct": false
+        },
+        {
+          "text": "De Tigris",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ten noorden van Basra vloeien de twee samen tot de Sjatt al-Arab, die in de Perzische Golf uitmondt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_335",
+      "question": "Welke rivier stroomt door Midden-Afrika en kruist de evenaar twee keer?",
+      "answers": [
+        {
+          "text": "De Niger",
+          "correct": false
+        },
+        {
+          "text": "De Zambezi",
+          "correct": false
+        },
+        {
+          "text": "De Congo",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Congo is de diepste rivier die ooit is gemeten, met plekken van ruim 200 meter.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_336",
+      "question": "Welk zeer lang gebergte loopt van noord naar zuid door Rusland en wordt vaak als grens tussen Europa en Azië gezien?",
+      "answers": [
+        {
+          "text": "De Kaukasus",
+          "correct": false
+        },
+        {
+          "text": "De Oeral",
+          "correct": true
+        },
+        {
+          "text": "De Altaj",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het gebergte loopt van de steppes bij Kazachstan helemaal tot aan de Noordelijke IJszee.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_337",
+      "question": "Welke zee scheidt Italië van de Balkan?",
+      "answers": [
+        {
+          "text": "De Ionische Zee",
+          "correct": false
+        },
+        {
+          "text": "De Adriatische Zee",
+          "correct": true
+        },
+        {
+          "text": "De Tyrrheense Zee",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zee loopt van de Straat van Otranto in het zuiden tot aan de vlakte van de Po in het noorden.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_338",
+      "question": "Welk smal stuk zee scheidt Sicilië van het Italiaanse vasteland?",
+      "answers": [
+        {
+          "text": "De Straat van Otranto",
+          "correct": false
+        },
+        {
+          "text": "De Straat van Bonifacio",
+          "correct": false
+        },
+        {
+          "text": "De Straat van Messina",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Volgens de sagen woonden aan de ene kant Scylla en aan de andere Charybdis.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_339",
+      "question": "In welke zee tussen Europa en Azië blijven oude scheepswrakken opvallend goed bewaard doordat het diepe water geen zuurstof heeft?",
+      "answers": [
+        {
+          "text": "De Kaspische Zee",
+          "correct": false
+        },
+        {
+          "text": "De Zwarte Zee",
+          "correct": true
+        },
+        {
+          "text": "De Oostzee",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ruim 90 procent van het diepe water is zuurstofloos.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_340",
+      "question": "Welke zeestraat steek je over met de brug-en-tunnelverbinding tussen Kopenhagen en Malmö?",
+      "answers": [
+        {
+          "text": "De Sont",
+          "correct": true
+        },
+        {
+          "text": "De Grote Belt",
+          "correct": false
+        },
+        {
+          "text": "Het Skagerrak",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Halverwege gaat de brug over in een tunnel, via het kunstmatige eilandje Peberholm, 'Pepereiland'.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_341",
+      "question": "Welke Aziatische stadstaat heeft een vlag met een wassende maan en vijf sterren?",
+      "answers": [
+        {
+          "text": "Brunei",
+          "correct": false
+        },
+        {
+          "text": "Singapore",
+          "correct": true
+        },
+        {
+          "text": "Qatar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De vijf sterren staan voor idealen als democratie, vrede, vooruitgang, rechtvaardigheid en gelijkheid.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_342",
+      "question": "Welk land heeft de stad Kyoto met de Gouden Paviljoentempel?",
+      "answers": [
+        {
+          "text": "China",
+          "correct": false
+        },
+        {
+          "text": "Zuid-Korea",
+          "correct": false
+        },
+        {
+          "text": "Japan",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De bovenste verdiepingen van Kinkaku-ji zijn met bladgoud bedekt.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_343",
+      "question": "Welk eiland in de Stille Oceaan is beroemd om zijn reusachtige stenen beelden, de moai?",
+      "answers": [
+        {
+          "text": "Tahiti",
+          "correct": false
+        },
+        {
+          "text": "Paaseiland",
+          "correct": true
+        },
+        {
+          "text": "Fiji",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bijna alle moai zijn uit zacht vulkanisch tufsteen gehakt, uit de krater Rano Raraku.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_344",
+      "question": "Welke stad in Spanje heeft de beroemde basiliek Sagrada Família?",
+      "answers": [
+        {
+          "text": "Barcelona",
+          "correct": true
+        },
+        {
+          "text": "Madrid",
+          "correct": false
+        },
+        {
+          "text": "Valencia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Antoni Gaudí nam het project in 1883 over, werkte er tot zijn dood aan en is in de crypte begraven.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_345",
+      "question": "Welke beroemde berg torent boven Kaapstad uit?",
+      "answers": [
+        {
+          "text": "De Tafelberg",
+          "correct": true
+        },
+        {
+          "text": "De Drakensberg",
+          "correct": false
+        },
+        {
+          "text": "Mount Kenya",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een wolk die over de platte top hangt, wordt het 'tafelkleed' genoemd.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_346",
+      "question": "Welk land heeft de stad Dubrovnik, met dikke middeleeuwse muren aan de Adriatische Zee?",
+      "answers": [
+        {
+          "text": "Montenegro",
+          "correct": false
+        },
+        {
+          "text": "Albanië",
+          "correct": false
+        },
+        {
+          "text": "Kroatië",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Dubrovnik was eeuwenlang een eigen republiek, Ragusa genaamd.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_347",
+      "question": "Welke rivier stroomt door Praag en onder de Karelsbrug?",
+      "answers": [
+        {
+          "text": "De Moldau",
+          "correct": true
+        },
+        {
+          "text": "De Elbe",
+          "correct": false
+        },
+        {
+          "text": "De Morava",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Op de Karelsbrug staan dertig beelden, waaronder dat van de martelaar Johannes van Nepomuk.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_348",
+      "question": "Welk klein vorstendom tussen Zwitserland en Oostenrijk heeft Vaduz als hoofdplaats?",
+      "answers": [
+        {
+          "text": "Liechtenstein",
+          "correct": true
+        },
+        {
+          "text": "Monaco",
+          "correct": false
+        },
+        {
+          "text": "Andorra",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Liechtenstein is een van de twee landen ter wereld die dubbel door land zijn ingesloten; het andere is Oezbekistan.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_349",
+      "question": "Welk eiland in de Middellandse Zee is in een noordelijk en zuidelijk deel verdeeld, met een bufferzone ertussen?",
+      "answers": [
+        {
+          "text": "Kreta",
+          "correct": false
+        },
+        {
+          "text": "Cyprus",
+          "correct": true
+        },
+        {
+          "text": "Malta",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op het eiland liggen ook twee Britse militaire basisgebieden, Akrotiri en Dhekelia, die Brits bleven bij de onafhankelijkheid in 1960.",
       "category": "Geografie"
     },
     {
@@ -3249,63 +3249,63 @@
       "reveal_style": "progressive"
     },
     {
-      "id": "geo_nl_166",
-      "question": "Hoe hoog is de Mount Everest?",
+      "id": "geo_nl_350",
+      "question": "Hoeveel meter lang is de Zeelandbrug over de Oosterschelde, ongeveer?",
       "type": "estimate",
-      "answer": 8849,
-      "min": 5000,
-      "max": 12000,
-      "unit": "meter",
-      "difficulty": "easy",
-      "fun_fact": "De hoogte van 8.849 meter is pas sinds 2020 officieel: China en Nepal ruzieden tientallen jaren over 4 meter, omdat de een de sneeuwkap meemat en de ander niet.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_167",
-      "question": "Hoe lang is de evenaar?",
-      "type": "estimate",
-      "answer": 40075,
-      "min": 10000,
-      "max": 100000,
-      "unit": "kilometer",
-      "difficulty": "easy",
-      "fun_fact": "De omtrek van de aarde ligt aan de basis van de meter: die werd oorspronkelijk gedefinieerd als een tienmiljoenste van de afstand van de Noordpool tot de evenaar.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_168",
-      "question": "Hoe lang is de Nijl?",
-      "type": "estimate",
-      "answer": 6650,
-      "min": 1000,
-      "max": 10000,
-      "unit": "kilometer",
-      "difficulty": "medium",
-      "fun_fact": "Of de Nijl of de Amazone de langste is, hangt ervan af waar je de bron legt; in de Amazonedelta scheelt de meting al een paar honderd kilometer.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_169",
-      "question": "Over hoeveel tijdzones strekt Rusland zich uit?",
-      "type": "estimate",
-      "answer": 11,
-      "min": 1,
-      "max": 24,
-      "unit": "tijdzones",
-      "difficulty": "medium",
-      "fun_fact": "Als in Kaliningrad de ochtend aanbreekt, is het in Kamtsjatka al avond. In 2010 werden twee zones geschrapt, in 2014 kwamen ze terug.",
-      "category": "Geografie"
-    },
-    {
-      "id": "geo_nl_170",
-      "question": "Hoe diep is het diepste punt van de Marianentrog?",
-      "type": "estimate",
-      "answer": 10935,
-      "min": 1000,
+      "answer": 5022,
+      "min": 500,
       "max": 15000,
       "unit": "meter",
       "difficulty": "hard",
-      "fun_fact": "De Mount Everest zou erin passen en dan nog ruim twee kilometer onder water staan.",
+      "fun_fact": "De brug werd in 1965 geopend door koningin Juliana en heeft naast 52 grote overspanningen ook een beweegbaar deel.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_351",
+      "question": "Hoeveel meter hoog is de Euromast in Rotterdam?",
+      "type": "estimate",
+      "answer": 185,
+      "min": 50,
+      "max": 500,
+      "unit": "meter",
+      "difficulty": "medium",
+      "fun_fact": "Tot 1970 was de toren 107 meter hoog; daarna kwam er een mast bovenop.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_352",
+      "question": "Aan hoeveel landen grenst Duitsland?",
+      "type": "estimate",
+      "answer": 9,
+      "min": 1,
+      "max": 30,
+      "unit": "landen",
+      "difficulty": "easy",
+      "fun_fact": "In het noorden grenst het land ook aan de Oostzee en de Noordzee.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_353",
+      "question": "Hoeveel meter hoog is de Kilimanjaro, de hoogste berg van Afrika?",
+      "type": "estimate",
+      "answer": 5895,
+      "min": 2000,
+      "max": 10000,
+      "unit": "meter",
+      "difficulty": "medium",
+      "fun_fact": "De berg bestaat uit drie vulkanen: Kibo, Mawenzi en Shira.",
+      "category": "Geografie"
+    },
+    {
+      "id": "geo_nl_354",
+      "question": "Hoeveel meter hoog is in totaal de Ángelwaterval in Venezuela?",
+      "type": "estimate",
+      "answer": 979,
+      "min": 100,
+      "max": 2500,
+      "unit": "meter",
+      "difficulty": "hard",
+      "fun_fact": "De waterval is genoemd naar de Amerikaanse vlieger Jimmie Angel.",
       "category": "Geografie"
     }
   ]
