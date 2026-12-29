@@ -5,6 +5,34 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.34.0-RC1] — 2026-12-29
+
+**Big Screen, Dutch Treat**
+
+Since 1.33.0 Quizify has grown from 13,945 questions in 96 packs to 15,702 in 107.
+
+### 📺 Cast to the TV
+
+Home Assistant administrators can send the TV screen to a Google Cast display from the lobby or host page and adjust its zoom.
+
+### 🇳🇱 Dutch questions arrive
+
+Eleven new Dutch packs join the Dutch menus, from geography to music and sport.
+
+### 📱 Easier on every screen
+
+Long questions and answers now fit the TV. On phones, the host layout and lightning recap are more compact.
+
+### 🏠 Stay in Home Assistant
+
+The sidebar launcher can now open Quizify inside Home Assistant.
+
+### ✅ Facts put right
+
+Wrong facts in English, German, Spanish and French questions are fixed, thanks to @davosje.
+
+Also: party lights stay selectable with effects off, reconnects after restarts are staggered, and saving large statistics no longer stalls Home Assistant.
+
 ## [1.33.0] — 2026-12-28
 
 **Pause, Undo, Play**
