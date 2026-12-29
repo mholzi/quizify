@@ -876,7 +876,7 @@
         var diffLabel = (_c.els.difficultyChips && _c.els.difficultyChips.querySelector('.chip.active'))
             ? _c.els.difficultyChips.querySelector('.chip.active').textContent.trim()
             : _c._t('difficulties.medium');
-        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸', fr: '🇫🇷' };
+        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸', fr: '🇫🇷', nl: '🇳🇱' };
         var langFlag = LANG_FLAGS[_c.selectedLanguage] || '🌐';
         var parts = [];
         if (preset) parts.push(preset.label);

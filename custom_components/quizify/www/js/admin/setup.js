@@ -870,7 +870,7 @@
         // flag over every Spanish game. An unknown code falls back to the
         // globe rather than to some language's flag — wrong-but-plausible is
         // worse here than visibly neutral.
-        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸', fr: '🇫🇷' };
+        var LANG_FLAGS = { en: '🇬🇧', de: '🇩🇪', es: '🇪🇸', fr: '🇫🇷', nl: '🇳🇱' };
         var langFlag = LANG_FLAGS[_c.selectedLanguage] || '🌐';
         var parts = [];
         if (preset) parts.push(preset.label);

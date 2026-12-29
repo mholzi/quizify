@@ -45,3 +45,17 @@ def test_player_language_picker_offers_dutch() -> None:
 def test_featured_pack_falls_back_to_a_loaded_pack() -> None:
     """There is no built-in Dutch pack yet, so any loaded one must do."""
     assert views._featured_default_slug("nl", {"community-x": {}}) == "community-x"
+
+
+def test_setup_summary_has_dutch_flag_1638():
+    """#1638: the setup summary line shows the Dutch flag, not the globe fallback."""
+    import re
+    from pathlib import Path
+
+    js = (
+        Path(__file__).resolve().parents[1]
+        / "custom_components/quizify/www/js/admin/setup.js"
+    ).read_text(encoding="utf-8")
+    m = re.search(r"var LANG_FLAGS = \{([^}]*)\}", js)
+    assert m, "LANG_FLAGS map not found"
+    assert re.search(r"\bnl:\s*'🇳🇱'", m.group(1))
