@@ -79,6 +79,10 @@
         "reload_packs": {
             "name": "Reload question packs",
             "description": "Re-read every question pack from disk, including the community packs in the quizify/packs folder of your Home Assistant config directory. Use it after adding, editing or removing a pack so it shows up in the picker without restarting Home Assistant. Only works from the lobby."
+        },
+        "grant_powerup": {
+            "name": "Grant power-up",
+            "description": "Hand a player a Freeze or Steal power-up during the current question. A test hook: in a normal game power-ups are dealt at random. Admins only."
         }
     }
 }

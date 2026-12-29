@@ -79,6 +79,10 @@
         "reload_packs": {
             "name": "Recharger les paquets de questions",
             "description": "Relit tous les paquets de questions depuis le disque, y compris les paquets communautaires du dossier quizify/packs de ton répertoire de configuration Home Assistant. À utiliser après avoir ajouté, modifié ou supprimé un paquet pour qu'il apparaisse dans le sélecteur sans redémarrer Home Assistant. Ne fonctionne que depuis le salon."
+        },
+        "grant_powerup": {
+            "name": "Accorder un bonus",
+            "description": "Donne à un joueur un bonus Freeze ou Steal pendant la question en cours. Un accès de test : dans une partie normale, les bonus sont distribués au hasard. Réservé aux administrateurs."
         }
     }
 }

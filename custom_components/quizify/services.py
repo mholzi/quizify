@@ -29,6 +29,8 @@ from .const import (
     MIN_NUM_ROUNDS,
     MIN_TIMER_DURATION,
 )
+from .game.powerup_controller import grant_powerup
+from .game.powerups import PowerUpType
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant, ServiceCall
@@ -66,6 +68,17 @@ START_GAME_SCHEMA = vol.Schema(
         vol.Optional("language"): cv.string,
         vol.Optional("timer_duration"): vol.All(
             vol.Coerce(int), vol.Range(min=MIN_TIMER_DURATION, max=MAX_TIMER_DURATION)
+        ),
+    }
+)
+
+
+#: ``quizify.grant_powerup`` (#1627): only the two power-ups that need a target.
+GRANT_POWERUP_SCHEMA = vol.Schema(
+    {
+        vol.Required("player"): cv.string,
+        vol.Required("type"): vol.In(
+            [PowerUpType.FREEZE.value, PowerUpType.STEAL.value]
         ),
     }
 )
@@ -137,6 +150,7 @@ SERVICE_NAMES: tuple[str, ...] = (
     "resume",
     "end_game",
     "reload_packs",
+    "grant_powerup",
 )
 
 
@@ -273,6 +287,22 @@ def async_register_services(hass: HomeAssistant) -> None:
             len(categories),
         )
 
+    async def grant_powerup_service(call: ServiceCall) -> None:
+        """Hand a named player a targeted power-up (#1627).
+
+        A test hook for the nightly live test: the normal deal is random. The
+        phone gets the same ``powerup_assigned`` message a random deal sends.
+        """
+        handler, game = _require_runtime(hass)
+        powerup = PowerUpType(call.data["type"])
+        try:
+            player = grant_powerup(game, call.data["player"], powerup)
+        except ValueError as err:
+            raise ServiceValidationError(str(err)) from err
+        await handler.conn.send_to_player(
+            player, {"type": "powerup_assigned", "powerup_type": powerup.value}
+        )
+
     # Admin-only (#1311): wiping the token signs the host out, so a non-admin
     # HA user (kid account, shared wall tablet) must get Unauthorized.
     async_register_admin_service(
@@ -286,4 +316,12 @@ def async_register_services(hass: HomeAssistant) -> None:
     hass.services.async_register(DOMAIN, "resume", resume_service)
     hass.services.async_register(DOMAIN, "end_game", end_game_service)
     hass.services.async_register(DOMAIN, "reload_packs", reload_packs_service)
+    # Admin-only (#1627): it changes who can win the running game.
+    async_register_admin_service(
+        hass,
+        DOMAIN,
+        "grant_powerup",
+        grant_powerup_service,
+        schema=GRANT_POWERUP_SCHEMA,
+    )
     _LOGGER.debug("Quizify services registered (#367 / #743 / #744)")

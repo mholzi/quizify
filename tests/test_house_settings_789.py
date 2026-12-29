@@ -203,6 +203,7 @@ _SERVICES = (
     "resume",
     "end_game",
     "reload_packs",
+    "grant_powerup",
 )
 
 
