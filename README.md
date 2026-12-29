@@ -636,6 +636,10 @@ Yes. The QR code uses whatever URL the admin's browser sees, so opening <code>/q
 
 The complete history is in [`CHANGELOG.md`](CHANGELOG.md); longer prose notes for each release are on the [GitHub releases page](https://github.com/mholzi/quizify/releases).
 
+### v1.34.0 — Big Screen, Dutch Treat 📺
+- **Cast the TV screen from Home Assistant**: administrators send the TV view to a Google Cast display and adjust its zoom; the controls only appear when the Cast integration is set up (#1610)
+- Eleven Dutch question packs, long questions that fit the TV, a more compact mobile host layout, opening Quizify inside Home Assistant, and corrected facts across four languages (#1603, #1615, #1614, #1616, #1607, #1621)
+
 ### v1.33.0 — Pause, Undo, Play ⏸️
 - **Pause and hold beyond the question**: wagers, Hot Seat and Lightning rounds can be paused and the reveal countdown held, and hosts can void a wrong question at the reveal and remove reported ones on the statistics page (#1558, #1560, #1559)
 - Menus and narration in Dutch, K-Pop packs in English, Spanish and French, hosts removing lobby guests from their phone with five seconds to undo, and community pack credits (#1567, #1564, #1582, #1561, #1565)
