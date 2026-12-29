@@ -5,6 +5,30 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
+## [1.35.0-RC1] — 2026-12-29
+
+**Lanterns and Lowlands**
+
+Since 1.34.0 Quizify has grown from 15,702 questions in 107 packs to 15,894 in 111, with fresh celebrations and a Dutch library that feels closer to home.
+
+### 🏮 Ring in Lunar New Year
+
+New occasion packs in English, German, Spanish and French bring traditions, zodiac signs, food and history to your party, with multiple-choice and estimate questions.
+
+### 🇳🇱 Dutch, from the ground up
+
+Nine translated Dutch packs have been rewritten as original Dutch content, with subjects chosen for Dutch and Flemish players alongside international topics.
+
+### ✅ Sturdier facts
+
+Two uncertain questions, about Marvel films and a Detroit border claim, have been replaced across affected languages with facts that hold up better.
+
+### 👑 Clearer host resets
+
+When resetting the admin session leaves the room without a host, guest phones now find out right away.
+
+Also: behind-the-scenes groundwork helps nightly live testing cover targeted power-ups.
+
 ## [1.34.0] — 2026-12-29
 
 **Big Screen, Dutch Treat**
