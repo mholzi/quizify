@@ -174,6 +174,12 @@ def async_register_services(hass: HomeAssistant) -> None:
                     demoted = True
                 if demoted:
                     await handler.broadcast_state_projected(game)
+                    # #1630: a crowned phone with no admin tab beside it was
+                    # the room's only host. The admin sockets closing above
+                    # announce nothing in that case, so the guests would keep
+                    # ``host_connected: true`` from the ``host_presence``
+                    # frame until some later edge. Tell them now.
+                    await handler.announce_host_presence()
             _LOGGER.warning(
                 "Quizify admin session token RESET via HA service. Every "
                 "paired device is signed out; open Quizify from the Home "

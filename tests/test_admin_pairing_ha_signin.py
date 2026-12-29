@@ -367,6 +367,72 @@ async def test_reset_demotes_a_player_crowned_with_the_old_token(
     await phone.close()
 
 
+async def test_reset_crowned_player_no_longer_passes_host_checks(
+    hass: HomeAssistant, room, hass_access_token: str, hass_admin_user
+) -> None:
+    """#1630: after the reset the old crown opens no host command.
+
+    The phone crowned with the old token kicks a guest before the reset; after
+    it the same command on the same socket is refused, the guest stays, and the
+    room is told that nobody hosts it any more.
+    """
+    old = (await (await _pair(room, hass_access_token)).json())["admin_session_token"]
+    phone = await room.ws_connect(WS_PATH)
+    await phone.send_json(
+        {"type": "join", "name": "Hostphone", "is_admin": True, "admin_token": old}
+    )
+    await _next_of_type(phone, "joined")
+    game = domain_view(hass)["game"]
+    handler = domain_view(hass)["ws_handler"]
+
+    async def _guest(name: str):  # noqa: ANN202
+        ws = await room.ws_connect(WS_PATH)
+        await ws.send_json({"type": "join", "name": name})
+        await _next_of_type(ws, "joined")
+        return ws
+
+    # Before: the crown passes the host check and the kick lands.
+    first = await _guest("Gina")
+    await phone.send_json({"type": "kick_player", "player_name": "Gina"})
+    for _ in range(50):
+        if game.get_player("Gina") is None:
+            break
+        await asyncio.sleep(0.02)
+    assert game.get_player("Gina") is None
+    await first.close()
+
+    guest = await _guest("Gus")
+    assert handler.host_connected(game) is True
+
+    await hass.services.async_call(
+        DOMAIN,
+        "reset_admin_session",
+        {},
+        blocking=True,
+        context=Context(user_id=hass_admin_user.id),
+    )
+
+    # The guest hears the room has no host now.
+    presence = await _next_of_type(guest, "host_presence")
+    assert presence["host_connected"] is False
+
+    # After: the same socket, the same command, refused.
+    await phone.send_json({"type": "kick_player", "player_name": "Gus"})
+    err = await _next_of_type(phone, "error")
+    assert err["type"] == "error"
+    assert game.get_player("Gus") is not None
+    assert game.get_player("Hostphone").is_admin is False
+
+    # Re-joining with the old token does not crown the slot again.
+    await phone.send_json(
+        {"type": "join", "name": "Hostphone", "is_admin": True, "admin_token": old}
+    )
+    await asyncio.sleep(0.1)
+    assert game.get_admin() is None
+    await guest.close()
+    await phone.close()
+
+
 # ---------------------------------------------------------------------------
 # (e) ?token= is no longer read
 # ---------------------------------------------------------------------------
