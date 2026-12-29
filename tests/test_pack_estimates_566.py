@@ -60,28 +60,27 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
             "animals-nature",
             "naturaleza-es",
             "animaux-nature-fr",
-            "dieren-natuur-nl",
         ),
     ),
     EstimateSet(
         theme="geography",
-        packs=("geographie", "geography", "geografia-es", "geographie-fr", "geografie-nl"),
+        packs=("geographie", "geography", "geografia-es", "geographie-fr"),
     ),
     EstimateSet(
         theme="history",
-        packs=("geschichte-de", "history-en", "historia-es", "histoire-fr", "geschiedenis-nl"),
+        packs=("geschichte-de", "history-en", "historia-es", "histoire-fr"),
     ),
     EstimateSet(
         theme="science",
-        packs=("wissenschaft-de", "science-en", "ciencia-es", "sciences-fr", "wetenschap-nl"),
+        packs=("wissenschaft-de", "science-en", "ciencia-es", "sciences-fr"),
     ),
     EstimateSet(
         theme="technology",
-        packs=("technik-de", "tech-en", "tecnologia-es", "technologie-fr", "techniek-nl"),
+        packs=("technik-de", "tech-en", "tecnologia-es", "technologie-fr"),
     ),
     EstimateSet(
         theme="food",
-        packs=("essen-de", "food-en", "comida-es", "cuisine-fr", "eten-drinken-nl"),
+        packs=("essen-de", "food-en", "comida-es", "cuisine-fr"),
     ),
     EstimateSet(
         theme="sport",
@@ -107,12 +106,11 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
             "pop-culture",
             "cultura-pop-es",
             "culture-pop-fr",
-            "popcultuur-nl",
         ),
     ),
     EstimateSet(
         theme="film",
-        packs=("film-serien-de", "film-tv-en", "cine-series-es", "cinema-series-fr", "film-tv-nl"),
+        packs=("film-serien-de", "film-tv-en", "cine-series-es", "cinema-series-fr"),
     ),
     EstimateSet(
         theme="art-literature",
@@ -143,7 +141,6 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
             "kids-family-en",
             "ninos-familia-es",
             "enfants-famille-fr",
-            "kinderen-gezin-nl",
         ),
     ),
     # The holiday packs of #663. They carry no pictures, so they appear here
@@ -200,10 +197,19 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="k-pop-en", packs=("k-pop-en",)),
     EstimateSet(theme="k-pop-es", packs=("k-pop-es",)),
     EstimateSet(theme="k-pop-fr", packs=("k-pop-fr",)),
-    # Dutch music and sport packs: written on their own, with Dutch estimates
-    # (Wilhelmus couplets, Elfstedentocht, Alpe d'Huez), so each is its own set.
+    # Dutch packs: written on their own with Dutch and Flemish subjects
+    # (#1620, #1628), so their estimates are not shared and each is a set.
     EstimateSet(theme="music-nl", packs=("muziek-nl",)),
     EstimateSet(theme="sport-nl", packs=("sport-nl",)),
+    EstimateSet(theme="nature-nl", packs=("dieren-natuur-nl",)),
+    EstimateSet(theme="food-nl", packs=("eten-drinken-nl",)),
+    EstimateSet(theme="film-nl", packs=("film-tv-nl",)),
+    EstimateSet(theme="geography-nl", packs=("geografie-nl",)),
+    EstimateSet(theme="history-nl", packs=("geschiedenis-nl",)),
+    EstimateSet(theme="kids-family-nl", packs=("kinderen-gezin-nl",)),
+    EstimateSet(theme="pop-culture-nl", packs=("popcultuur-nl",)),
+    EstimateSet(theme="technology-nl", packs=("techniek-nl",)),
+    EstimateSet(theme="science-nl", packs=("wetenschap-nl",)),
     # English-only seasonal pack (#1109): one member, so the cross-language
     # parity checks hold trivially and the per-pack checklist still applies.
     EstimateSet(theme="thanksgiving", packs=("thanksgiving-en",)),
