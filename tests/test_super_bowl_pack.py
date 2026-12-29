@@ -57,7 +57,9 @@ def test_window_is_super_bowl_week() -> None:
         (date(2027, 2, 10), "mardi-gras-en"),
         (date(2027, 2, 11), "super-bowl-en"),
         (date(2027, 2, 14), "super-bowl-en"),
-        (date(2027, 2, 15), "mardi-gras-en"),
+        # Lunar New Year (#1629) ends 20 February, before carnival does.
+        (date(2027, 2, 15), "lunar-new-year-en"),
+        (date(2027, 2, 21), "mardi-gras-en"),
         (date(2027, 3, 11), None),
         # 2028: Ash Wednesday is 1 March, so Super Bowl week is undisturbed.
         (date(2028, 2, 7), "valentines-day-en"),

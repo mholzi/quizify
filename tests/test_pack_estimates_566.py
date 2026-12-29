@@ -184,6 +184,16 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="mardi-gras-en", packs=("mardi-gras-en",)),
     EstimateSet(theme="carnaval-es", packs=("carnaval-es",)),
     EstimateSet(theme="carnaval-fr", packs=("carnaval-fr",)),
+    # Lunar New Year (#1629): same five facts in every language.
+    EstimateSet(
+        theme="lunar-new-year",
+        packs=(
+            "mondneujahr-de",
+            "lunar-new-year-en",
+            "ano-nuevo-lunar-es",
+            "nouvel-an-lunaire-fr",
+        ),
+    ),
     # K-Pop: standing music pack. The English pack is written on its own, not
     # translated, so each language is a set of its own.
     EstimateSet(theme="k-pop-de", packs=("k-pop-de",)),
