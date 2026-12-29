@@ -5,8 +5,6 @@ All notable changes to Quizify are documented here. This project follows
 
 ## [Unreleased]
 
-- **Lunar New Year packs** in German, English, Spanish and French, 48 questions each, in season from 21 January to 20 February (#1629)
-
 ## [1.34.0] — 2026-12-29
 
 **Big Screen, Dutch Treat**
