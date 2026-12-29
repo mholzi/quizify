@@ -548,7 +548,42 @@ async def player_view(request: web.Request) -> web.Response:
 
 async def dashboard_view(request: web.Request) -> web.Response:
     """Serve the dashboard HTML page."""
-    return await _serve_html(request, "dashboard.html")
+    response = await _serve_html(request, "dashboard.html")
+    if request.query.get("cast") == "1":
+        # Enforced frame-ancestors takes precedence over HA's default XFO.
+        response.headers["Content-Security-Policy"] = (
+            "frame-ancestors 'self' https://cast.home-assistant.io"
+        )
+    return response
+
+
+async def cast_view(request: web.Request) -> web.Response:
+    """List displays or start a cast using the signed-in HA admin's context."""
+    ctx = _get_ctx(request)
+    if reject_cross_origin(request, ctx.runtime, "cast"):
+        return web.json_response({"error": "forbidden_origin"}, status=403)
+    hass = getattr(ctx.runtime, "hass", None)
+    user = ha_user_for_token(hass, bearer_token(request))
+    if hass is None or user is None:
+        return _unauthorized()
+    tv = hass.data.get("quizify_cast")
+    if not tv or not hass.services.has_service("cast", "show_lovelace_view"):
+        return web.json_response({"status": "unavailable"}, status=503)
+    if request.method == "GET":
+        return web.json_response({"players": tv.players(user.id)})
+    player = request.query.get("entity_id", "")
+    action = request.query.get("action", "start")
+    if action == "select":
+        return web.json_response({"status": await tv.select_player(player, user.id)})
+    if action == "zoom":
+        try:
+            percent = int(request.query.get("percent", ""))
+        except ValueError:
+            return web.json_response({"status": "unsupported"}, status=400)
+        return web.json_response({"status": await tv.set_zoom(player, percent)})
+    if action != "start":
+        return web.json_response({"status": await tv.control(player, action, user.id)})
+    return web.json_response({"status": await tv.launch(player, user.id)})
 
 
 async def analytics_view(request: web.Request) -> web.Response:
@@ -562,9 +597,14 @@ async def status_view(request: web.Request) -> web.Response:
     ``version`` is the version of the code loaded in memory (``ctx.version``).
     Consumer: the host page's restart-pending check (#1341, admin.js) compares
     it with the quizify-version tag stamped into the page from disk. Keep it.
+
+    ``cast`` is True while the TV dashboard is registered (Home Assistant Cast
+    set up); the host page shows its TV button and picker only then.
     """
     ctx = _get_ctx(request)
-    return web.json_response({"version": ctx.version, "status": "ok"})
+    data = getattr(getattr(ctx.runtime, "hass", None), "data", None)
+    cast = bool(data and data.get("quizify_cast"))
+    return web.json_response({"version": ctx.version, "status": "ok", "cast": cast})
 
 
 # Theme → emoji map. Mirrors admin.html data-icon attributes.
@@ -1587,6 +1627,8 @@ ROUTES: list[tuple[str, str, _RouteHandler]] = [
     ("GET", "/quizify/launcher", launcher_view),
     ("GET", "/quizify/player", player_view),
     ("GET", "/quizify/dashboard", dashboard_view),
+    ("GET", "/api/quizify/cast", cast_view),
+    ("POST", "/api/quizify/cast", cast_view),
     ("GET", "/quizify/analytics", analytics_view),
     # Service worker is a Python view (NOT a static file) so the
     # {{VERSION}} placeholder in sw.js gets substituted. Registered

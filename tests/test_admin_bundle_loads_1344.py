@@ -39,6 +39,7 @@ PANELS = {
     "admin/pack-news.js": "QuizifyAdminPackNews",
     "admin/not-host.js": "QuizifyAdminNotHost",
     "admin/setup.js": "QuizifyAdminSetup",
+    "admin/cast.js": "QuizifyAdminCast",
     "admin/house.js": "QuizifyAdminHouse",
     "admin/live-control.js": "QuizifyAdminLiveControl",
     "admin/kick-undo.js": "QuizifyAdminKickUndo",
@@ -59,6 +60,14 @@ def _load() -> dict:
     )
     assert res.returncode == 0, res.stderr
     return json.loads(res.stdout)
+
+
+@_NEEDS_NODE
+def test_cast_cancel_closes_the_tv_dialog():
+    report = _load()
+    assert report.get("castOpened")
+    assert report.get("castClosed")
+    assert report.get("castFocusRestored")
 
 
 def test_every_panel_is_listed_in_the_bundle_before_the_core() -> None:

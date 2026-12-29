@@ -56,6 +56,61 @@
     user-select: all;
 }
 
+#cast-tv-modal .modal-content {
+    max-height: 92vh;
+    overflow-y: auto;
+}
+
+#cast-display {
+    width: 100%;
+    padding: var(--space-sm);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-md);
+    color: var(--color-text-primary);
+    background: var(--color-bg-primary);
+    font: inherit;
+}
+
+#cast-zoom:not([hidden]) {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+#cast-zoom-value {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+#cast-zoom-reset {
+    padding: var(--space-xs) var(--space-sm);
+    font-size: var(--fs-2);
+}
+
+#cast-zoom-range, #cast-zoom small {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+#cast-zoom-range {
+    min-height: 32px;
+    accent-color: var(--coral-ink);
+}
+
+#cast-controls:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-sm);
+    margin: var(--space-md) 0;
+}
+
+#cast-controls .btn {
+    min-height: 44px;
+    padding: var(--space-sm);
+}
+
 .modal-content {
     background: var(--color-bg-card-alt);            /* surface 2 */
     padding: var(--space-lg);
@@ -456,3 +511,13 @@ footer {
 /* #1446: typed number outside 5-300 */
 .timer-custom-input.invalid, .timer-custom-input[aria-invalid="true"] { border-color: var(--color-error); }
 .timer-custom-unit { opacity: 0.7; font-size: var(--fs-2); }
+
+#admin-tv-btn {
+    padding: 0;
+    color: var(--sky-ink);
+}
+
+#admin-tv-btn svg {
+    width: 23px;
+    height: 23px;
+}

@@ -115,7 +115,27 @@ function preload(c) {
 }
 const ctx = makeContext();
 preload(ctx);
+const castDismiss = {};
+const castModal = {classList: {
+    add(name) { if (name === 'hidden') report.castClosed = true; },
+    remove(name) { if (name === 'hidden') report.castOpened = true; }
+}};
+const tvButton = {
+    addEventListener(name, fn) { if (name === 'click') this.click = fn; },
+    focus() { report.castFocusRestored = true; },
+    classList: {toggle() {}}
+};
+const cancel = {addEventListener(name, fn) { castDismiss[name] = fn; }};
+ctx.document.getElementById = id => {
+    if (id === 'admin-tv-btn') return tvButton;
+    if (id === 'native-cast') return null;
+    if (id === 'cast-tv-cancel-btn') return cancel;
+    if (id === 'cast-tv-modal') return castModal;
+    return anything();
+};
 report.error = run(bundlePath, ctx);
+if (tvButton.click) tvButton.click();
+if (castDismiss.click) castDismiss.click();
 report.namespaces = Object.keys(ctx).filter((k) => /^QuizifyAdmin/.test(k)).sort();
 for (const ns of report.namespaces) {
     report.api[ns] = {};

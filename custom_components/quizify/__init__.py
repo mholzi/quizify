@@ -13,7 +13,7 @@ import logging
 from functools import partial
 from typing import TYPE_CHECKING
 
-from .const import DOMAIN
+from .const import DOMAIN, LAST_DISPLAY_STORE, TV_ZOOM_STORE
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -291,6 +291,15 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         # Only a registration this setup made (or confirmed) is undone on unload.
         entry.async_on_unload(partial(async_unregister_card_resource, hass))
 
+    # Optional on older cores and installations without Lovelace. The TV
+    # dashboard only exists while the Home Assistant Cast integration does.
+    try:
+        from .cast import async_setup_tv  # noqa: PLC0415
+
+        await async_setup_tv(hass, entry, ctx.version)
+    except Exception:
+        _LOGGER.warning("Quizify TV registration failed", exc_info=True)
+
     # Register sidebar panel.
     async_register_built_in_panel(
         hass,
@@ -389,6 +398,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
     _LOGGER.info("Quizify integration setup complete")
     return True
+
+
+async def async_remove_entry(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Forget display preferences on uninstall, never on a reload."""
+    from homeassistant.helpers.storage import Store  # noqa: PLC0415
+
+    for key in (TV_ZOOM_STORE, LAST_DISPLAY_STORE):
+        await Store(hass, 1, key).async_remove()
 
 
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:

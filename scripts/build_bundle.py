@@ -80,6 +80,7 @@ ADMIN_MODULES = [
     "admin/pack-news.js",   # window.QuizifyAdminPackNews
     "admin/not-host.js",    # window.QuizifyAdminNotHost (pairing state on the not-host page, #1443)
     "admin/setup.js",       # window.QuizifyAdminSetup (hero pack picker, presets, chips, lobby roster, join modal, start payload)
+    "admin/cast.js",        # window.QuizifyAdminCast
     "admin/house.js",       # window.QuizifyAdminHouse (TTS, house presets, volume, room matrix)
     "admin/live-control.js",  # window.QuizifyAdminLiveControl (phase handlers, lightning, hot seat, scoreboard)
     "admin/kick-undo.js",   # window.QuizifyAdminKickUndo (kick + undo, #1585)

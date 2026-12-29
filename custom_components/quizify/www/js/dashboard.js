@@ -600,6 +600,11 @@
         switch (msg.type || msg.event) {
             case 'game_state':
                 handleGameState(msg);
+                if (window.parent !== window && window.location.search === '?cast=1') {
+                    requestAnimationFrame(function () {
+                        window.parent.postMessage('quizify:rendered', 'https://cast.home-assistant.io');
+                    });
+                }
                 break;
             case 'wager_progress':
                 enterSegment('final');

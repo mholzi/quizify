@@ -192,7 +192,20 @@ Solo play is supported since v1.1.9 — host self-joins, lobby unlocks with one 
 Reset the game at any time (header ⟲ button), end the game cleanly (finale + podium), kick a player out (× next to their name). The admin tab also redirects to the player view on game start, so you play along while staying in control.
 
 **TV Dashboard**
-Cast `/quizify/dashboard` to the TV for a shared spectator screen — large question, three answer tiles that flip green (correct) / red (wrong) at reveal, fun-fact card, top-5 leaderboard with streak markers, and the full podium at the finale. Players watch the TV, tap on their phones. _A live answer-distribution bar chart at reveal is on the roadmap — see [#151](https://github.com/mholzi/quizify/issues/151)._
+
+In Lovelace storage mode, Quizify registers **Quizify TV** at `/quizify-tv/game` and adds the `custom:quizify-tv` card automatically. The TV dashboard is hidden from the sidebar by default. You can still open it directly at that address.
+
+If you manage Lovelace resources in YAML, add `/quizify/static/cards/quizify-tv.js` as a JavaScript module. Quizify leaves manually configured resources in place.
+
+The TV button and the hidden **Quizify TV** dashboard appear only when Home Assistant's [Google Cast integration](https://www.home-assistant.io/integrations/cast/) is set up. Adding it later needs no reinstall; reload the host page. Without it, open `/quizify/dashboard` in the TV's browser.
+
+Sign in as a Home Assistant administrator, open **Quizify** from the sidebar, enter the lobby and select **Open on the TV**. Choose a Google Cast display and press **Start** to show the quiz. **Stop** closes the Home Assistant Cast receiver or stops regular media playback when supported. **On** and **Off** send power commands to the selected Cast device. Depending on the hardware these may only wake or close the receiver. The browser address `/quizify/dashboard` also works without Google Cast.
+
+Quizify remembers the last TV you chose for your Home Assistant account. If it is offline, the picker offers an available display. Opening the popup never starts casting.
+
+Tap the TV icon in the admin header at any point in the game to reopen **Open on the TV**. Use **Zoom** to resize the entire picture before or during a Quizify cast. Home Assistant remembers the percentage per TV. Try 95% if the edges are cut off. Above 100% the picture extends beyond the screen. **Reset** restores 100% for the selected TV.
+
+The host waits for the TV to render game state. After eight seconds it retries once if the Home Assistant receiver is still active. If there is no confirmation within 30 seconds, check that the TV can reach Home Assistant over HTTPS and that the [Cast origin](https://cast.home-assistant.io/faq.html) `https://cast.home-assistant.io` is allowed by your HTTP server's CORS settings. A reverse proxy must also allow that origin to frame `/quizify/dashboard?cast=1`. Leave the other pages' frame protections in place.
 
 ---
 
@@ -443,7 +456,7 @@ Quizify speaks your guests' language.
 
 The UI follows the game language (since v1.1.24) — pick German in the pack-picker and the entire admin / player / dashboard surface switches to German labels, tooltips, error messages, fun-fact labels, and end-game awards. Switch to English, Spanish or French and the whole thing flips.
 
-All five languages share the same 747 i18n keys, validated in CI.
+All five languages share the same 767 i18n keys, validated in CI.
 
 ---
 

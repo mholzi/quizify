@@ -2,7 +2,8 @@
   "domain": "quizify",
   "name": "Quizify",
   "after_dependencies": [
-    "cloud"
+    "cloud",
+    "lovelace"
   ],
   "codeowners": [
     "@mholzi"

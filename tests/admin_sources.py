@@ -64,11 +64,14 @@ var _c = new Proxy({}, {
     set: function (_t, k, v) { (new Function('v', k + ' = v;'))(v); return true; }
 });
 if (typeof window === 'undefined') { global.window = global; }
-window.QuizifyAdminSetup = window.QuizifyAdminHouse =
+window.QuizifyAdminCast = window.QuizifyAdminSetup = window.QuizifyAdminHouse =
     window.QuizifyAdminLiveControl = window.QuizifyAdminKickUndo = _c;
 // #1585: the lobby roster asks the kick-undo panel whether a guest is inside
 // their undo window. No harness kicks anyone unless it lifts the real ones.
 function pendingKickName() { return null; }
 function dropPendingKick() {}
 function flushPendingKick() {}
+// The TV button is only there with Home Assistant Cast; no harness has one.
+function renderCastButton() {}
+function checkCastAvailable() {}
 """
