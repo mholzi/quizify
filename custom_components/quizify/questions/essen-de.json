@@ -1,7 +1,7 @@
 {
   "name": "Essen & Trinken",
   "language": "de",
-  "version": "1.4",
+  "version": "1.5",
   "theme": "food",
   "questions": [
     {
@@ -2694,10 +2694,10 @@
     },
     {
       "id": "essen_de_132",
-      "question": "Was war der ursprüngliche Zweck von Corn Flakes, als sie erfunden wurden?",
+      "question": "In welcher Art von Kost haben Corn Flakes ihren Ursprung?",
       "answers": [
         {
-          "text": "Eine fade Gesundheitskost, die Gelüste dämpfen sollte",
+          "text": "Eine fade Gesundheitskost in einem Sanatorium",
           "correct": true
         },
         {
@@ -2710,7 +2710,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "John Harvey Kellogg entwickelte die Flocken in einem Sanatorium als reizarme Diät — er war überzeugt, dass scharfe und süße Speisen schädliche Triebe weckten. Erst sein Bruder Will fügte gegen Johns Willen Zucker hinzu und machte daraus ein Massenprodukt.",
+      "fun_fact": "John Harvey Kellogg leitete ein Sanatorium mit schlichter Kost, dort entstanden 1894 die ersten Flocken. Sein Bruder Will fügte später Zucker hinzu und machte daraus eine Marke. Dass Corn Flakes gegen Selbstbefriedigung erfunden wurden, ist ein Mythos.",
       "category": "Essen & Trinken"
     },
     {

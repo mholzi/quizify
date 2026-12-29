@@ -1,7 +1,7 @@
 {
   "name": "Pop Culture",
   "language": "en",
-  "version": "1.6",
+  "version": "1.7",
   "theme": "popculture",
   "questions": [
     {
@@ -13,7 +13,7 @@
         {"text": "Titanic", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "James Cameron's Avatar grossed over $2.9 billion, making it the highest-grossing film of all time — Cameron also holds third place with Titanic.",
+      "fun_fact": "James Cameron's Avatar grossed over $2.9 billion, making it the highest-grossing film of all time. His Avatar: The Way of Water and Titanic are also in the top four.",
       "category": "Pop Culture"
     },
     {
@@ -37,7 +37,7 @@
         {"text": "Despacito — Luis Fonsi", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Gangnam Style hit a billion views in 2012 and actually overflowed YouTube's view counter, which could only count up to 2.1 billion at the time.",
+      "fun_fact": "Gangnam Style hit a billion views in 2012. In 2014 it passed about 2.1 billion, the most YouTube's old view counter could show, and YouTube moved to a bigger one.",
       "category": "Pop Culture"
     },
     {
@@ -253,7 +253,7 @@
         {"text": "One Dance — Drake", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Blinding Lights spent over 90 weeks on the Billboard Hot 100 — an absolute record. The Weeknd drew inspiration from 80s synth-pop for the sound.",
+      "fun_fact": "Blinding Lights spent 90 weeks on the Billboard Hot 100, a record at the time. The Weeknd drew inspiration from 80s synth-pop for the sound.",
       "category": "Pop Culture"
     },
     {
@@ -270,14 +270,14 @@
     },
     {
       "id": "pop_en_028",
-      "question": "Which superhero was originally conceived as a villain?",
+      "question": "Which superhero first appeared as an opponent of the Hulk?",
       "answers": [
         {"text": "Wolverine", "correct": true},
         {"text": "Deadpool", "correct": false},
         {"text": "Venom", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Wolverine first appeared in 1974 as an opponent of the Hulk. He was intended as a one-off antagonist but became so popular he turned hero and eventually the most iconic X-Men member.",
+      "fun_fact": "Wolverine debuted in 1974 as a Canadian government agent who takes on the Hulk. He became so popular that he joined the X-Men and is now their best-known member.",
       "category": "Pop Culture"
     },
     {
@@ -306,7 +306,7 @@
     },
     {
       "id": "pop_en_031",
-      "question": "Which actress has appeared in the most episodes of a single TV series?",
+      "question": "Which of these actresses has appeared in the most episodes of a single TV series?",
       "answers": [
         {"text": "Mariska Hargitay (Law & Order: SVU)", "correct": true},
         {"text": "Ellen Pompeo (Grey's Anatomy)", "correct": false},
@@ -342,14 +342,14 @@
     },
     {
       "id": "pop_en_034",
-      "question": "Which Lord of the Rings character was originally scripted to die in the battle at the Black Gate?",
+      "question": "Which Lord of the Rings character was originally going to fight Sauron himself at the Black Gate?",
       "answers": [
         {"text": "Legolas", "correct": false},
         {"text": "Aragorn", "correct": true},
         {"text": "Gimli", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Peter Jackson actually filmed scenes of Aragorn fighting Sauron and dying. The sequence was cut because it deviated too far from Tolkien's story.",
+      "fun_fact": "Peter Jackson shot material for a duel between Aragorn and Sauron. It was dropped because it strayed too far from Tolkien, and Sauron was replaced by a troll in the edit.",
       "category": "Pop Culture"
     },
     {
@@ -409,7 +409,7 @@
         {"text": "Nyan Cat", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Grumpy Cat (real name Tardar Sauce) had feline dwarfism, which caused her permanently grumpy expression. Her owner reportedly earned over $100 million from the cat.",
+      "fun_fact": "Grumpy Cat (real name Tardar Sauce) had feline dwarfism, which caused her permanently grumpy expression. Reports that she had earned $100 million were called inaccurate by her owner.",
       "category": "Pop Culture"
     },
     {
@@ -421,7 +421,7 @@
         {"text": "8", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "J.K. Rowling was rejected by 12 publishers before Bloomsbury published Harry Potter. The editor only agreed because his eight-year-old daughter loved the first chapter.",
+      "fun_fact": "J.K. Rowling was rejected by 12 publishers before Bloomsbury published Harry Potter. The eight-year-old daughter of Bloomsbury's chief executive loved what she read.",
       "category": "Pop Culture"
     },
     {
@@ -433,19 +433,19 @@
         {"text": "Samuel L. Jackson", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "Samuel L. Jackson appeared as Nick Fury in over 11 MCU films. He signed an unprecedented nine-film contract with Marvel — the longest actor contract in Hollywood history.",
+      "fun_fact": "Samuel L. Jackson appeared as Nick Fury in over 11 MCU films. In 2009 he signed a nine-picture deal with Marvel Studios.",
       "category": "Pop Culture"
     },
     {
       "id": "pop_en_042",
-      "question": "What is true about the first emoji ever created?",
+      "question": "What is true about the emoji Shigetaka Kurita designed in 1999?",
       "answers": [
-        {"text": "It was the heart emoji", "correct": false},
-        {"text": "It was the smiley emoji", "correct": false},
-        {"text": "It was part of a set of 176 emojis", "correct": true}
+        {"text": "It was a single heart", "correct": false},
+        {"text": "It was a single smiley", "correct": false},
+        {"text": "It was a set of 176 emojis", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "The first 176 emojis were designed in 1999 by Japanese designer Shigetaka Kurita for mobile carrier NTT DoCoMo. Each emoji was only 12×12 pixels. The originals are now displayed in New York's MoMA.",
+      "fun_fact": "Kurita designed the 176 emojis, each 12×12 pixels, for the Japanese mobile carrier NTT DoCoMo, and they are now in New York's MoMA. SoftBank had released an emoji set of its own in 1997.",
       "category": "Pop Culture"
     },
     {
@@ -570,31 +570,31 @@
     },
     {
       "id": "pop_en_054",
-      "question": "Which famous movie line was almost entirely improvised?",
+      "question": "Which famous movie line did director James Cameron make up on set?",
       "answers": [
         {"text": "'I'm the king of the world!' in Titanic", "correct": true},
         {"text": "'May the Force be with you' in Star Wars", "correct": false},
         {"text": "'Here's looking at you, kid' in Casablanca", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "James Cameron came up with the line on set after shouting it himself in frustration during pre-production. Leonardo DiCaprio thought it was corny but delivered it anyway — it became one of cinema's most quoted lines.",
+      "fun_fact": "The line was not in the Titanic script. Cameron came up with it when other attempts did not work, and Leonardo DiCaprio was not convinced at first. It became one of cinema's most quoted lines.",
       "category": "Pop Culture"
     },
     {
       "id": "pop_en_055",
-      "question": "What was the original ending of the 1982 film Blade Runner that test audiences hated?",
+      "question": "What did the studio add to Blade Runner (1982) after test screenings, only for the 1992 Director's Cut to remove it?",
       "answers": [
         {"text": "Deckard's voice-over narration explaining the plot", "correct": true},
-        {"text": "Deckard being killed by a replicant", "correct": false},
-        {"text": "Rachael being revealed as the villain", "correct": false}
+        {"text": "A scene in which a replicant kills Deckard", "correct": false},
+        {"text": "A reveal that Rachael is the villain", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Harrison Ford reportedly hated the voice-over and tried to deliberately read it badly so the studio would drop it. The Director's Cut released in 1992 removed it entirely.",
+      "fun_fact": "Harrison Ford disliked recording the voice-over, and some say he deliberately read it badly. The Director's Cut removed it entirely.",
       "category": "Pop Culture"
     },
     {
       "id": "pop_en_056",
-      "question": "Which Oscar-winning film was almost titled 'Three Thousand'?",
+      "question": "Which hit film was almost titled 'Three Thousand'?",
       "answers": [
         {"text": "Pretty Woman", "correct": true},
         {"text": "American Beauty", "correct": false},
@@ -625,7 +625,7 @@
         {"text": "Circus performer", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Peter Mayhew was 7'3\" and worked as a porter at a London hospital when Star Wars producers spotted him. He was reportedly hired because he was the only person who could stand up without help when asked during the casting.",
+      "fun_fact": "Peter Mayhew, 7'3\" tall, was working as a hospital orderly when he met George Lucas. He reportedly got the part the moment he stood up to greet him.",
       "category": "Pop Culture"
     },
     {
@@ -690,14 +690,14 @@
     },
     {
       "id": "pop_en_065",
-      "question": "Which long-running TV show's pilot featured a completely different lead actor before being recast?",
+      "question": "Which long-running sitcom had an unaired first pilot with a completely different female lead?",
       "answers": [
         {"text": "The Big Bang Theory", "correct": true},
         {"text": "Friends", "correct": false},
         {"text": "Seinfeld", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "The unaired 2006 pilot had different actresses playing Penny (then called Katie) and an entirely different female lead. CBS rejected it, the creators rewrote, and the recast 2007 pilot launched a 12-season run.",
+      "fun_fact": "The unaired 2006 pilot had no Penny: Amanda Walsh played the female lead, Katie. CBS passed on it, the creators rewrote the show, and the second pilot launched a 12-season run.",
       "category": "Pop Culture"
     },
     {
@@ -726,14 +726,14 @@
     },
     {
       "id": "pop_en_068",
-      "question": "Which famous TV character was never shown from the waist down in their entire run?",
+      "question": "Which TV neighbour's face was almost always partly hidden, usually behind a fence?",
       "answers": [
-        {"text": "Wilson on Home Improvement (always behind a fence)", "correct": true},
+        {"text": "Wilson on Home Improvement", "correct": true},
         {"text": "Maris on Frasier", "correct": false},
         {"text": "Vera on Cheers", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Neighbour Wilson was always shown with his face partially hidden behind the backyard fence. In the series finale, the cast finally revealed his full face during a curtain call — the actor was Earl Hindman.",
+      "fun_fact": "Wilson's face was always partly covered, by the backyard fence or something else. Only at the curtain call after the final episode did viewers see all of actor Earl Hindman's face.",
       "category": "Pop Culture"
     },
     {
@@ -786,7 +786,7 @@
     },
     {
       "id": "pop_en_073",
-      "question": "Which musician played all the instruments on their multi-platinum debut album?",
+      "question": "Which musician played all the instruments on their debut album?",
       "answers": [
         {"text": "Prince — on 1978's For You", "correct": true},
         {"text": "Phil Collins on Face Value", "correct": false},
@@ -877,7 +877,7 @@
         {"text": "GoldenEye 007", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "id Software's Doom built on 1992's Wolfenstein 3D but added textured floors, varied heights and multiplayer 'deathmatch' — a word id co-founder John Romero coined. Within two years it was installed on more PCs than Windows.",
+      "fun_fact": "id Software's Doom built on 1992's Wolfenstein 3D but added textured floors, varied heights and multiplayer 'deathmatch' — a word id co-founder John Romero coined. By late 1995 it was estimated to be installed on more computers than Windows 95.",
       "category": "Pop Culture"
     },
     {
@@ -889,7 +889,7 @@
         {"text": "It crashed every NASA computer of the 1980s", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Made in just six weeks to meet the 1982 Christmas rush, E.T. is often blamed for the 1983 video game crash. The landfill burial was confirmed in 2014 when archaeologists excavated thousands of cartridges in Alamogordo.",
+      "fun_fact": "Made in just six weeks to meet the 1982 Christmas rush, E.T. is often blamed for the 1983 video game crash. The landfill burial was confirmed in 2014 when excavators in Alamogordo recovered about 1,300 cartridges, E.T. among them.",
       "category": "Pop Culture"
     },
     {
@@ -1458,14 +1458,14 @@
     },
     {
       "id": "pop_en_153",
-      "question": "What was the breakfast cereal Corn Flakes originally invented to promote?",
+      "question": "In what kind of food did Corn Flakes originate?",
       "answers": [
-        {"text": "A bland diet meant to discourage unhealthy urges", "correct": true},
+        {"text": "A bland health diet at a sanitarium", "correct": true},
         {"text": "A cheap food for circus animals", "correct": false},
         {"text": "A long-lasting ration for sailors", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "John Harvey Kellogg ran a health sanitarium and believed plain food curbed harmful passions. He and his brother first stumbled on flaked cereal in 1894 while rolling out left-over boiled wheat, and went on to flake corn a few years later. His brother Will then added sugar and built the famous breakfast brand.",
+      "fun_fact": "John Harvey Kellogg ran a health sanitarium that served plain food, and flaked cereal was developed there in 1894. His brother Will later added sugar and built the famous brand. The claim that Corn Flakes were invented to stop masturbation is a myth.",
       "category": "Pop Culture"
     },
     {
@@ -1484,12 +1484,12 @@
       "id": "pop_en_155",
       "question": "Why does the QWERTY keyboard layout scatter common letters instead of placing them in alphabetical order?",
       "answers": [
-        {"text": "To slow typists and stop early typewriter keys jamming", "correct": true},
+        {"text": "To stop early typewriters from jamming", "correct": true},
         {"text": "To match the order of telegraph Morse code", "correct": false},
         {"text": "To make the inventor's surname typeable on the top row", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "The 1870s layout separated frequently paired letters so the mechanical typebars of early machines wouldn't clash and jam. The jamming problem vanished long ago, but the layout was too entrenched to change — and you can still spell 'TYPEWRITER' using only the top row.",
+      "fun_fact": "The 1870s layout separated frequently paired letters so the typebars of early machines would not clash. It was not designed to slow typists down. The jamming problem vanished long ago, but the layout stayed, and you can still spell 'TYPEWRITER' using only the top row.",
       "category": "Pop Culture"
     },
     {
@@ -1624,12 +1624,12 @@
       "id": "pop_en_169",
       "question": "How old was Macaulay Culkin when Home Alone was filmed?",
       "type": "estimate",
-      "answer": 10,
+      "answer": 9,
       "min": 1,
       "max": 40,
       "unit": "years",
       "difficulty": "medium",
-      "fun_fact": "Ten. The film took nearly half a billion dollars worldwide and still holds the record for the highest-grossing live-action comedy.",
+      "fun_fact": "Nine: he was born in August 1980, and the film was shot between February and May 1990. It remained the highest-grossing live-action comedy until 2011.",
       "category": "Pop Culture"
     },
     {
@@ -2066,7 +2066,7 @@
     },
     {
       "id": "pop_en_191",
-      "question": "Which 1979 Atari 2600 game hid one of the first famous video game 'Easter eggs'?",
+      "question": "Which 1980 Atari 2600 game hid one of the first famous video game 'Easter eggs'?",
       "answers": [
         {
           "text": "Pitfall!",
@@ -2145,7 +2145,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Designer Naoto Ohshima reportedly said in a 2009 interview that the shoes took their red-and-white colour scheme from the boots Michael Jackson wore on the cover of his album Bad.",
+      "fun_fact": "Sonic's shoes drew on both Michael Jackson's boots and Santa Claus, with the red inspired by the contrast of colours on Jackson's 1987 album Bad.",
       "category": "Pop Culture"
     }
   ]

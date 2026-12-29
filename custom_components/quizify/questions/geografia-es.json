@@ -1,7 +1,7 @@
 {
   "name": "Geografía",
   "language": "es",
-  "version": "1.2",
+  "version": "1.3",
   "theme": "geography",
   "questions": [
     {
@@ -106,7 +106,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Etiopía derrotó al ejército italiano en la batalla de Adua en 1896 y fue uno de los pocos países africanos que se mantuvo plenamente independiente durante la era colonial.",
+      "fun_fact": "Etiopía derrotó al ejército italiano en la batalla de Adua en 1896. Italia ocupó el país de 1936 a 1941, pero nunca llegó a ser una colonia europea duradera.",
       "category": "Geografía"
     },
     {
@@ -358,7 +358,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "La costa de Canadá se extiende más de 202.000 km. Recorrerla a pie, 8 horas al día, llevaría más de 19 años.",
+      "fun_fact": "La costa de Canadá se extiende más de 202.000 km. Recorrerla a pie a 4 km/h, 8 horas al día, llevaría unos 17 años.",
       "category": "Geografía"
     },
     {
@@ -442,7 +442,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Estados Unidos compró Alaska a Rusia en 1867 por 7,2 millones de dólares, unos 2 centavos por hectárea. Los críticos de la época la llamaban 'la nevera de Seward'.",
+      "fun_fact": "Estados Unidos compró Alaska a Rusia en 1867 por 7,2 millones de dólares, unos 5 centavos por hectárea. Los críticos de la época la llamaban 'la nevera de Seward'.",
       "category": "Geografía"
     },
     {
@@ -573,7 +573,7 @@
     },
     {
       "id": "geo_es_028",
-      "question": "¿Qué país tiene la mayor longitud de norte a sur en su territorio continental?",
+      "question": "¿Qué país mide más de 4.000 km de norte a sur pero tiene una anchura media de menos de 200 km?",
       "answers": [
         {
           "text": "Chile",
@@ -720,7 +720,7 @@
     },
     {
       "id": "geo_es_035",
-      "question": "¿Qué ciudad tiene la mayor población del mundo (área metropolitana)?",
+      "question": "¿Cuál de estas ciudades tiene más habitantes, contando toda su área metropolitana?",
       "answers": [
         {
           "text": "Tokio",
@@ -736,7 +736,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "El Gran Tokio tiene más de 37 millones de habitantes, más que toda Canadá. Su red ferroviaria transporta unos 40 millones de pasajeros al día.",
+      "fun_fact": "En el Gran Tokio viven decenas de millones de personas, aunque desde 2025 la ONU considera aún mayor a Yakarta. La red ferroviaria de Tokio transporta unos 40 millones de pasajeros al día.",
       "category": "Geografía"
     },
     {
@@ -1072,7 +1072,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Gambia es una estrecha franja de tierra que sigue el río Gambia, limitada por Senegal por todos lados salvo una corta costa atlántica. Su forma viene de hasta dónde podían bombardear río arriba las cañoneras británicas en las negociaciones coloniales.",
+      "fun_fact": "Gambia es una estrecha franja de tierra que sigue el río Gambia, limitada por Senegal por todos lados salvo una corta costa atlántica. Según un relato popular, su forma viene del alcance de los cañones de los barcos británicos desde el río, pero no hay pruebas de ello.",
       "category": "Geografía"
     },
     {
@@ -1198,7 +1198,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Alrededor del 26 % de los Países Bajos está por debajo del nivel del mar, y más del 60 % de la población vive en zonas inundables. Siglos de pólderes, diques y bombeo (antes con molinos, ahora eléctrico) los mantienen secos.",
+      "fun_fact": "Alrededor del 26 % de los Países Bajos está por debajo del nivel del mar, y alrededor del 59 % del país es susceptible de inundarse. Siglos de pólderes, diques y bombeo (antes con molinos, ahora eléctrico) los mantienen secos.",
       "category": "Geografía"
     },
     {
@@ -1576,7 +1576,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Cabinda está separada del resto de Angola por una franja de la República Democrática del Congo que llega al Atlántico. El enclave produce la mayor parte del petróleo marítimo de Angola.",
+      "fun_fact": "Cabinda está separada del resto de Angola por una franja de la República Democrática del Congo que llega al Atlántico. El enclave es una de las zonas petroleras importantes de Angola.",
       "category": "Geografía"
     },
     {
@@ -1752,7 +1752,7 @@
       "question": "¿Cuál es el rasgo más llamativo del lago Chad, en el país de Chad?",
       "answers": [
         {
-          "text": "Ha encogido más de un 90 % desde la década de 1960",
+          "text": "Se redujo en torno a un 90 % después de la década de 1960",
           "correct": true
         },
         {
@@ -1765,7 +1765,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "El cambio climático y el regadío han reducido el lago Chad de unos 26.000 km² en los años 60 a menos de 1.500 km², arruinando la pesca para Chad, Níger, Nigeria y Camerún.",
+      "fun_fact": "La sequía y el regadío redujeron el lago Chad de unos 26.000 km² en los años 60 a menos de 2.000 km² en los 80, arruinando la pesca en Chad, Níger, Nigeria y Camerún. Desde entonces se ha recuperado en parte.",
       "category": "Geografía"
     },
     {
@@ -1807,12 +1807,12 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Cerca del 60 % de la selva amazónica está en Brasil, y el resto se reparte entre otros ocho países y un territorio. La selva alberga, según estimaciones, el 10 % de todas las especies conocidas de la Tierra.",
+      "fun_fact": "Cerca del 60 % de la selva amazónica está en Brasil, y el resto se reparte entre otros siete países y un territorio. La selva alberga, según estimaciones, el 10 % de todas las especies conocidas de la Tierra.",
       "category": "Geografía"
     },
     {
       "id": "geo_es_088",
-      "question": "¿Cuál es el único estado de Estados Unidos cuya capital no está conectada con el resto del país por carretera?",
+      "question": "¿Cuál es la única capital de un estado de Estados Unidos en el continente que no está conectada por carretera con el resto del país?",
       "answers": [
         {
           "text": "Alaska (Juneau)",
@@ -1828,7 +1828,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Juneau está rodeada de montañas, campos de hielo y océano. Las únicas formas de entrar o salir son por barco o avión; no hay ninguna carretera que la conecte con el resto de Alaska ni con los 48 estados contiguos.",
+      "fun_fact": "Juneau está rodeada de montañas, campos de hielo y océano, así que solo se puede entrar o salir en barco o avión. A Honolulu tampoco se llega por carretera, pero está en una isla.",
       "category": "Geografía"
     },
     {
@@ -1837,11 +1837,11 @@
       "answers": [
         {
           "text": "Gabón",
-          "correct": true
+          "correct": false
         },
         {
           "text": "Kenia",
-          "correct": false
+          "correct": true
         },
         {
           "text": "Uganda",
@@ -1849,7 +1849,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "El ecuador cruza Gabón justo al norte de su capital, Libreville. Varios países africanos quedan a caballo de la línea, pero Gabón y Santo Tomé y Príncipe son los que están más centrados en ella.",
+      "fun_fact": "Kenia se extiende desde unos 5° de latitud norte hasta unos 5° sur, así que el ecuador pasa cerca de su centro. Gabón y Uganda también quedan a caballo de la línea, pero de forma menos equilibrada.",
       "category": "Geografía"
     },
     {
@@ -1875,7 +1875,7 @@
     },
     {
       "id": "geo_es_091",
-      "question": "¿Qué país europeo alberga la estación de tren subterránea más profunda del mundo?",
+      "question": "¿Qué país europeo alberga la estación de metro más profunda de Europa?",
       "answers": [
         {
           "text": "Ucrania",
@@ -2017,7 +2017,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Desde el cabo de Buena Esperanza, la única masa de tierra directamente al sur cruzando el océano Antártico es la Antártida, a unos 4.000 km. Las latitudes intermedias se apodan los 'Cuarenta Rugientes' por sus feroces vientos del oeste.",
+      "fun_fact": "Desde el cabo de las Agujas, el verdadero extremo sur de África, la única masa de tierra directamente al sur es la Antártida, a unos 3.900 km. Las latitudes intermedias se apodan los 'Cuarenta Rugientes' por sus feroces vientos del oeste.",
       "category": "Geografía"
     },
     {
@@ -2038,7 +2038,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Reno está a unos 119,8° O, mientras que Los Ángeles está cerca de 118,2° O, así que Reno queda unos 160 km más al oeste: la costa de California en realidad se curva de nuevo hacia el este a medida que baja hacia Los Ángeles.",
+      "fun_fact": "Reno está a unos 119,8° O, mientras que Los Ángeles está cerca de 118,2° O, así que Reno queda unos 140 km más al oeste: la costa de California en realidad se curva de nuevo hacia el este a medida que baja hacia Los Ángeles.",
       "category": "Geografía"
     },
     {
@@ -3109,7 +3109,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Rusia abarca unos 17 millones de kilómetros cuadrados, en torno al 11 % de la superficie terrestre del planeta. Ese único país es más grande que toda la superficie del planeta enano Plutón.",
+      "fun_fact": "Rusia abarca unos 17 millones de kilómetros cuadrados, en torno al 11 % de la superficie terrestre del planeta. Es casi tanto como toda la superficie del planeta enano Plutón.",
       "category": "Geografía"
     },
     {
@@ -3130,7 +3130,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "África mide unos 30 millones de kilómetros cuadrados. Estados Unidos, China e India juntos cubren unos 25 millones y aún cabrían dentro de ella; la proyección de Mercator encoge mucho las regiones ecuatoriales e infla los polos.",
+      "fun_fact": "África mide unos 30 millones de kilómetros cuadrados. Estados Unidos, China e India juntos cubren unos 23 millones y aún cabrían dentro de ella; la proyección de Mercator encoge mucho las regiones ecuatoriales e infla los polos.",
       "category": "Geografía"
     },
     {
@@ -3156,7 +3156,7 @@
         {"text": "Filadelfia", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "La Estatua de la Libertad cruzó el Atlántico en 1885 dentro de 214 cajas y se montó ya en la isla. Su piel de cobre tiene apenas dos milímetros de grosor: quien la sostiene es el armazón de hierro que lleva dentro.",
+      "fun_fact": "La Estatua de la Libertad cruzó el Atlántico en 1885 dentro de 214 cajas y se montó ya en la isla. Su piel de cobre tiene unos 2,4 milímetros de grosor: quien la sostiene es el armazón de hierro que lleva dentro.",
       "category": "Geografía",
       "image_url": "/quizify/static/img/packs/geography/statue-of-liberty.webp",
       "reveal_style": "progressive"

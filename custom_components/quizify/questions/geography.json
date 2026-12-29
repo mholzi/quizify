@@ -1,7 +1,7 @@
 {
   "name": "Geography",
   "language": "en",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "geography",
   "questions": [
     {
@@ -106,7 +106,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Ethiopia defeated the Italian army at the Battle of Adwa in 1896 and remained one of the few African countries to stay fully independent throughout the colonial era.",
+      "fun_fact": "Ethiopia defeated the Italian army at the Battle of Adwa in 1896. Italy occupied the country from 1936 to 1941, but it never became a lasting European colony.",
       "category": "Geography"
     },
     {
@@ -358,7 +358,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Canada's coastline stretches over 202,000 km. Walking it at 8 hours per day would take more than 19 years.",
+      "fun_fact": "Canada's coastline stretches over 202,000 km. Walking it at 4 km/h for 8 hours a day would take about 17 years.",
       "category": "Geography"
     },
     {
@@ -442,7 +442,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "The USA bought Alaska from Russia in 1867 for $7.2 million — about 2 cents per hectare. Critics at the time called it 'Seward's Icebox'.",
+      "fun_fact": "The USA bought Alaska from Russia in 1867 for $7.2 million — about 2 cents per acre. Critics at the time called it 'Seward's Icebox'.",
       "category": "Geography"
     },
     {
@@ -573,7 +573,7 @@
     },
     {
       "id": "geo_en_030",
-      "question": "Which country has the greatest north-to-south length on its mainland?",
+      "question": "Which country is more than 4,000 km long from north to south but on average less than 200 km wide?",
       "answers": [
         {
           "text": "Chile",
@@ -720,7 +720,7 @@
     },
     {
       "id": "geo_en_037",
-      "question": "Which city has the largest population in the world (metro area)?",
+      "question": "Which of these cities has the largest population, counting its whole metro area?",
       "answers": [
         {
           "text": "Tokyo",
@@ -736,7 +736,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Greater Tokyo has over 37 million inhabitants — more than all of Canada. Its rail system transports around 40 million passengers per day.",
+      "fun_fact": "Greater Tokyo is home to tens of millions of people, although the UN has ranked Jakarta as even larger since 2025. Tokyo's rail system transports around 40 million passengers per day.",
       "category": "Geography"
     },
     {
@@ -1072,7 +1072,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "The Gambia is a narrow ribbon of land hugging the Gambia River, bordered by Senegal on all sides except for a short Atlantic coastline. Its shape comes from how far British gunboats could shell upriver in colonial negotiations.",
+      "fun_fact": "The Gambia is a narrow ribbon of land hugging the Gambia River, bordered by Senegal on all sides except for a short Atlantic coastline. A popular story says its shape comes from how far British gunboats could fire from the river, but there is no evidence for that.",
       "category": "Geography"
     },
     {
@@ -1198,7 +1198,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "About 26% of the Netherlands lies below sea level, and over 60% of the population lives in flood-prone areas. Centuries of polders, dikes, and pumping — once windmill-powered, now electric — keep them dry.",
+      "fun_fact": "About 26% of the Netherlands lies below sea level, and about 59% of the country is susceptible to flooding. Centuries of polders, dikes, and pumping — once windmill-powered, now electric — keep them dry.",
       "category": "Geography"
     },
     {
@@ -1450,7 +1450,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Veryovkina Cave in Georgia's Abkhazia region has been explored to more than 2,200 m below the surface — deep enough to swallow seven Eiffel Towers stacked on each other.",
+      "fun_fact": "Veryovkina Cave in Georgia's Abkhazia region is more than 2,200 m deep, second only to nearby Krubera Cave. That is almost seven Eiffel Towers stacked on each other.",
       "category": "Geography"
     },
     {
@@ -1576,7 +1576,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Cabinda is separated from the rest of Angola by a strip of the Democratic Republic of the Congo that reaches the Atlantic. The exclave produces the majority of Angola's offshore oil.",
+      "fun_fact": "Cabinda is separated from the rest of Angola by a strip of the Democratic Republic of the Congo that reaches the Atlantic. The exclave is one of Angola's important oil-producing areas.",
       "category": "Geography"
     },
     {
@@ -1752,7 +1752,7 @@
       "question": "What is the most striking feature of the country of Chad's Lake Chad?",
       "answers": [
         {
-          "text": "It has shrunk by more than 90% since the 1960s",
+          "text": "It shrank by about 90% after the 1960s",
           "correct": true
         },
         {
@@ -1765,7 +1765,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Climate change and irrigation have shrunk Lake Chad from around 26,000 km² in the 1960s to under 1,500 km², gutting fisheries for Chad, Niger, Nigeria, and Cameroon.",
+      "fun_fact": "Drought and irrigation shrank Lake Chad from around 26,000 km² in the 1960s to under 2,000 km² in the 1980s, gutting fisheries in Chad, Niger, Nigeria and Cameroon. It has partly recovered since.",
       "category": "Geography"
     },
     {
@@ -1807,12 +1807,12 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "About 60% of the Amazon rainforest lies in Brazil, with the rest spread across eight other countries and one territory. The forest hosts an estimated 10% of all species known on Earth.",
+      "fun_fact": "About 60% of the Amazon rainforest lies in Brazil, with the rest spread across seven other countries and one territory. The forest hosts an estimated 10% of all species known on Earth.",
       "category": "Geography"
     },
     {
       "id": "geo_en_094",
-      "question": "What is the only US state whose capital is not connected to the rest of the country by a road?",
+      "question": "Which is the only US state capital on the mainland that is not connected to the rest of the country by road?",
       "answers": [
         {
           "text": "Alaska (Juneau)",
@@ -1828,7 +1828,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Juneau is surrounded by mountains, icefields, and ocean. The only ways in or out are by boat or plane — there is no highway linking it to the rest of Alaska or the lower 48.",
+      "fun_fact": "Juneau is surrounded by mountains, icefields and ocean, so the only ways in or out are by boat or plane. Honolulu cannot be reached by road either, but it lies on an island.",
       "category": "Geography"
     },
     {
@@ -1837,11 +1837,11 @@
       "answers": [
         {
           "text": "Gabon",
-          "correct": true
+          "correct": false
         },
         {
           "text": "Kenya",
-          "correct": false
+          "correct": true
         },
         {
           "text": "Uganda",
@@ -1849,7 +1849,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "The equator crosses Gabon just north of its capital, Libreville. Several African countries straddle the line, but Gabon and São Tomé and Príncipe sit closest to centred on it.",
+      "fun_fact": "Kenya reaches from about 5° north to about 5° south, so the equator runs close to its middle. Gabon and Uganda straddle the line too, but less evenly.",
       "category": "Geography"
     },
     {
@@ -1875,7 +1875,7 @@
     },
     {
       "id": "geo_en_097",
-      "question": "Which European country is home to the world's deepest underground railway station?",
+      "question": "Which European country is home to Europe's deepest metro station?",
       "answers": [
         {
           "text": "Ukraine",
@@ -2017,7 +2017,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "From the Cape of Good Hope, the only landmass directly south across the Southern Ocean is Antarctica, around 4,000 km away. The latitudes between are nicknamed the 'Roaring Forties' for their fierce westerly winds.",
+      "fun_fact": "From Cape Agulhas, Africa's true southern tip, the only landmass directly south is Antarctica, around 3,900 km away. The latitudes between are nicknamed the 'Roaring Forties' for their fierce westerly winds.",
       "category": "Geography"
     },
     {
@@ -2038,7 +2038,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Reno sits at about 119.8° W while Los Angeles is near 118.2° W, so Reno is roughly 160 km farther west — California's coastline actually curves back eastward as it runs south toward Los Angeles.",
+      "fun_fact": "Reno sits at about 119.8° W while Los Angeles is near 118.2° W, so Reno is roughly 140 km farther west — California's coastline actually curves back eastward as it runs south toward Los Angeles.",
       "category": "Geography"
     },
     {
@@ -3109,7 +3109,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Russia spans about 17 million square kilometres, roughly 11% of Earth's land area. That single country is larger than the entire surface of the dwarf planet Pluto.",
+      "fun_fact": "Russia spans about 17 million square kilometres, roughly 11% of Earth's land area. That is almost as much as the entire surface of the dwarf planet Pluto.",
       "category": "Geography"
     },
     {
@@ -3130,7 +3130,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Africa is about 30 million square kilometres. The USA, China, and India combined cover roughly 25 million and would still fit inside it — the Mercator projection badly shrinks equatorial regions and inflates the poles.",
+      "fun_fact": "Africa is about 30 million square kilometres. The USA, China, and India combined cover roughly 23 million and would still fit inside it — the Mercator projection badly shrinks equatorial regions and inflates the poles.",
       "category": "Geography"
     },
     {
@@ -3156,7 +3156,7 @@
         {"text": "Philadelphia", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "The Statue of Liberty crossed the Atlantic from France in 1885 in 214 crates and was assembled on the island. Its copper skin is barely two millimetres thick — the iron framework inside carries the whole figure.",
+      "fun_fact": "The Statue of Liberty crossed the Atlantic from France in 1885 in 214 crates and was assembled on the island. Its copper skin is about 2.4 millimetres thick — the iron framework inside carries the whole figure.",
       "category": "Geography",
       "image_url": "/quizify/static/img/packs/geography/statue-of-liberty.webp",
       "reveal_style": "progressive"

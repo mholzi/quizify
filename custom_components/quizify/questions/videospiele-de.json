@@ -1,7 +1,7 @@
 {
   "name": "Videospiele",
   "language": "de",
-  "version": "1.1",
+  "version": "1.2",
   "theme": "trivia",
   "icon": "gamepad",
   "questions": [
@@ -371,7 +371,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Als erstes bekanntes Easter Egg gilt das im Atari-Spiel „Adventure“ von 1979: Programmierer Warren Robinett versteckte darin seinen Namen.",
+      "fun_fact": "Als erstes bekanntes Easter Egg gilt das im Atari-Spiel „Adventure“ von 1980: Programmierer Warren Robinett versteckte darin seinen Namen.",
       "category": "Videospiele"
     },
     {
