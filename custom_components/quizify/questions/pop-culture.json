@@ -1,7 +1,7 @@
 {
   "name": "Pop Culture",
   "language": "en",
-  "version": "1.7",
+  "version": "1.8",
   "theme": "popculture",
   "questions": [
     {
@@ -426,14 +426,14 @@
     },
     {
       "id": "pop_en_041",
-      "question": "Which actor has appeared in the most Marvel Cinematic Universe films?",
+      "question": "Who showed up after the end credits of 'Iron Man' (2008) to tell Tony Stark about the Avengers Initiative?",
       "answers": [
         {"text": "Chris Evans", "correct": false},
-        {"text": "Robert Downey Jr.", "correct": false},
+        {"text": "Chris Hemsworth", "correct": false},
         {"text": "Samuel L. Jackson", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "Samuel L. Jackson appeared as Nick Fury in over 11 MCU films. In 2009 he signed a nine-picture deal with Marvel Studios.",
+      "fun_fact": "The short scene was the first hint that Marvel's heroes would share one world. The visitor was Nick Fury, head of S.H.I.E.L.D.",
       "category": "Pop Culture"
     },
     {

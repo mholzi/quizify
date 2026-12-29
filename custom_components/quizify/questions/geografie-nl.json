@@ -2,7 +2,7 @@
   "name": "Geografie",
   "language": "nl",
   "theme": "geography",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "geo_nl_001",
@@ -1009,7 +1009,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Windsor in Ontario ligt pal ten zuiden van Detroit, omdat de Detroit River zo kronkelt dat de Canadese oever daar onder de Amerikaanse ligt.",
+      "fun_fact": "Windsor in Ontario ligt aan de overkant van de Detroit River, tegenover het centrum. Sinds 1930 kun je er met de auto via een tunnel onder het water naartoe.",
       "category": "Geografie"
     },
     {

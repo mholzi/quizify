@@ -1,7 +1,7 @@
 {
   "name": "Geography",
   "language": "en",
-  "version": "1.4",
+  "version": "1.5",
   "theme": "geography",
   "questions": [
     {
@@ -1009,7 +1009,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Windsor, Ontario sits directly south of Detroit because the Detroit River bends so the Canadian shore lies below the US one — the only place along the US-Canada border where this happens.",
+      "fun_fact": "Windsor, Ontario lies across the Detroit River from downtown Detroit. A road tunnel under the water has linked the two cities since 1930.",
       "category": "Geography"
     },
     {

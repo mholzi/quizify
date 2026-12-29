@@ -1,7 +1,7 @@
 {
   "name": "Popkultur",
   "language": "de",
-  "version": "1.4",
+  "version": "1.5",
   "theme": "popculture",
   "questions": [
     {
@@ -426,14 +426,14 @@
     },
     {
       "id": "pop_041",
-      "question": "Welcher Schauspieler hat in den meisten Marvel-Cinematic-Universe-Filmen mitgespielt?",
+      "question": "Wer taucht nach dem Abspann von „Iron Man“ (2008) auf, um Tony Stark von der Avengers-Initiative zu erzählen?",
       "answers": [
         {"text": "Chris Evans", "correct": false},
-        {"text": "Robert Downey Jr.", "correct": false},
+        {"text": "Chris Hemsworth", "correct": false},
         {"text": "Samuel L. Jackson", "correct": true}
       ],
       "difficulty": "medium",
-      "fun_fact": "Samuel L. Jackson erschien als Nick Fury in über 11 MCU-Filmen. 2009 unterschrieb er bei den Marvel Studios einen Vertrag über neun Filme.",
+      "fun_fact": "Die kurze Szene war der erste Hinweis darauf, dass sich Marvels Helden eine gemeinsame Welt teilen. Der Besucher ist Nick Fury, Chef von S.H.I.E.L.D.",
       "category": "Popkultur"
     },
     {
