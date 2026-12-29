@@ -1,7 +1,7 @@
 {
   "name": "Geografía",
   "language": "es",
-  "version": "1.3",
+  "version": "1.4",
   "theme": "geography",
   "questions": [
     {
@@ -1009,7 +1009,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Windsor (Ontario) está justo al sur de Detroit porque el río Detroit se curva de modo que la orilla canadiense queda por debajo de la estadounidense, el único punto de la frontera entre EE. UU. y Canadá donde ocurre esto.",
+      "fun_fact": "Windsor, en Ontario, está al otro lado del río Detroit, frente al centro de la ciudad. Desde 1930 un túnel para coches une ambas orillas por debajo del agua.",
       "category": "Geografía"
     },
     {

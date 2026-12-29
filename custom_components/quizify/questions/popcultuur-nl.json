@@ -2,7 +2,7 @@
   "name": "Popcultuur",
   "language": "nl",
   "theme": "popculture",
-  "version": "1.0",
+  "version": "1.1",
   "questions": [
     {
       "id": "pop_nl_001",
@@ -741,14 +741,14 @@
     },
     {
       "id": "pop_nl_041",
-      "question": "Welke van deze acteurs speelde in de meeste films van het Marvel Cinematic Universe?",
+      "question": "Wie duikt na de aftiteling van ‘Iron Man’ (2008) op om Tony Stark over het Avengers-initiatief te vertellen?",
       "answers": [
         {
           "text": "Chris Evans",
           "correct": false
         },
         {
-          "text": "Robert Downey Jr.",
+          "text": "Chris Hemsworth",
           "correct": false
         },
         {
@@ -757,7 +757,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Samuel L. Jackson is als Nick Fury in meer dan elf MCU-films te zien. Hij tekende bij Marvel een contract voor negen films, toen ongekend lang.",
+      "fun_fact": "Het korte fragment was de eerste hint dat de helden van Marvel in dezelfde wereld leven. De bezoeker is Nick Fury, de baas van S.H.I.E.L.D.",
       "category": "Popcultuur"
     },
     {
