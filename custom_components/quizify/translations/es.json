@@ -79,6 +79,10 @@
         "reload_packs": {
             "name": "Recargar paquetes de preguntas",
             "description": "Vuelve a leer del disco todos los paquetes de preguntas, incluidos los paquetes de la comunidad que están en la carpeta quizify/packs de tu directorio de configuración de Home Assistant. Úsalo después de añadir, editar o borrar un paquete para que aparezca en el selector sin reiniciar Home Assistant. Solo funciona desde la sala de espera."
+        },
+        "grant_powerup": {
+            "name": "Conceder potenciador",
+            "description": "Da a un jugador un potenciador Freeze o Steal durante la pregunta en curso. Es un acceso de prueba: en una partida normal los potenciadores se reparten al azar. Solo para administradores."
         }
     }
 }

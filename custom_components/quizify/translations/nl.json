@@ -79,6 +79,10 @@
         "reload_packs": {
             "name": "Vragenpakketten herladen",
             "description": "Leest alle vragenpakketten opnieuw van schijf, inclusief de community-pakketten in de map quizify/packs van je Home Assistant-configuratiemap. Gebruik het nadat je een pakket hebt toegevoegd, gewijzigd of verwijderd, zodat het in de kiezer verschijnt zonder Home Assistant te herstarten. Werkt alleen vanuit de lobby."
+        },
+        "grant_powerup": {
+            "name": "Power-up geven",
+            "description": "Geeft een speler tijdens de huidige vraag een Freeze- of Steal-power-up. Een testingang: in een gewoon spel worden power-ups willekeurig verdeeld. Alleen voor beheerders."
         }
     }
 }

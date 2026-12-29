@@ -127,3 +127,28 @@ reload_packs:
     in the picker without restarting Home Assistant. Only works from the
     lobby — a running game keeps the packs it started with.
   fields: {}
+
+grant_powerup:
+  name: Grant power-up
+  description: >-
+    Hand a player a Freeze or Steal power-up during the current question. A
+    test hook: in a normal game power-ups are dealt at random. Only works
+    while a question is open, with power-ups on. Only callable by HA admins.
+  fields:
+    player:
+      name: Player
+      description: The player's name, exactly as shown in the game.
+      required: true
+      example: Alex
+      selector:
+        text:
+    type:
+      name: Power-up
+      description: Which targeted power-up to hand out.
+      required: true
+      example: steal
+      selector:
+        select:
+          options:
+            - freeze
+            - steal

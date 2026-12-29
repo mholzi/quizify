@@ -29,9 +29,36 @@ from .powerups import (
 )
 
 if TYPE_CHECKING:  # pragma: no cover - typing only
+    from .player import PlayerSession
     from .state import QuizifyGameState
 
 _LOGGER = logging.getLogger(__name__)
+
+
+def grant_powerup(
+    g: QuizifyGameState, player_name: str, powerup: PowerUpType
+) -> PlayerSession:
+    """Put *powerup* into a player's inventory during a question (#1627).
+
+    The deterministic counterpart of the random round deal, behind the
+    ``quizify.grant_powerup`` service. It replaces a held power-up and counts
+    as this player's one deal of the game (#340). Raises ``ValueError``, with
+    a host-readable reason, whenever the power-up could not be used. The
+    caller tells the player's phone.
+    """
+    question = g._current_question
+    if g.phase != GamePhase.QUESTION_ACTIVE or question is None:
+        raise ValueError("No question is active right now.")
+    if not g._powerups_enabled:
+        raise ValueError("Power-ups are switched off for this game.")
+    player = g.get_player(player_name)
+    if player is None or not player.connected:
+        raise ValueError(f"No connected player called {player_name!r}.")
+    # The same no-op cases the random deal leaves out (#406, #704).
+    if powerup is PowerUpType.STEAL and (g.team_mode or question.is_estimate):
+        raise ValueError("Steal does nothing in team mode or on an estimate question.")
+    g._powerup_manager.assign_random_powerup(player.name, allowed_types=[powerup])
+    return player
 
 
 class PowerUpController:
