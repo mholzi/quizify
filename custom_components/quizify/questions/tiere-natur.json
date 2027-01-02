@@ -1984,7 +1984,7 @@
     },
     {
       "id": "nat_185",
-      "question": "Wie nennt man das Sinnesorgan, mit dem Fische Wasserbewegungen entlang ihrer Körperseiten spüren?",
+      "question": "Wie nennt man das Sinnesorgan, mit dem Fische feinste Wasserbewegungen um sich herum spüren?",
       "answers": [
         {"text": "Schwimmblase", "correct": false},
         {"text": "Seitenlinienorgan", "correct": true},
