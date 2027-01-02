@@ -142,7 +142,7 @@
     },
     {
       "id": "carnaval_nl_007",
-      "question": "Welke plaats wordt met carnaval de Keiebijtersstad genoemd?",
+      "question": "Welke Brabantse stad droeg vroeger de carnavalsnaam Keiebijtersstad?",
       "answers": [
         {
           "text": "Weert",
@@ -158,7 +158,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De inwoners heten dan logischerwijs keiebijters.",
+      "fun_fact": "Tegenwoordig is vooral de naam Keiestad in gebruik.",
       "category": "Carnaval"
     },
     {
@@ -200,7 +200,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Ook buiten de grote steden krijgen veel dorpen een eigen carnavalsnaam.",
+      "fun_fact": "Een strieper is een sigarenmaker; Valkenswaard telde vroeger veel sigarenfabrieken.",
       "category": "Carnaval"
     },
     {
@@ -221,7 +221,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Een rog is een vis, en juist die vis is het zinnebeeld van de Weerter vastelaovend.",
+      "fun_fact": "Volgens de legende verloor een voerman in 1653 een rog, die de Weertenaren voor de duivel aanzagen.",
       "category": "Carnaval"
     },
     {
@@ -268,7 +268,7 @@
     },
     {
       "id": "carnaval_nl_013",
-      "question": "Welke Limburgse stad heeft de carnavalsvereniging De Marot?",
+      "question": "Welke Limburgse stad heeft de carnavalsvereniging De Marotte?",
       "answers": [
         {
           "text": "Sittard",
@@ -284,7 +284,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De verenigingsnaam is ontleend aan een attribuut van de nar.",
+      "fun_fact": "De vereniging dateert uit 1881 en een marotte is een narrenstok.",
       "category": "Carnaval"
     },
     {
@@ -305,7 +305,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Winkbülle betekent zoiets als opscheppers of windbuilen.",
+      "fun_fact": "Winkbülle is ook de bijnaam van de inwoners van deze stad.",
       "category": "Carnaval"
     },
     {
@@ -499,14 +499,14 @@
     },
     {
       "id": "carnaval_nl_024",
-      "question": "Welke zakdoek hoort klassiek bij het carnavalstenue met een blauwe kiel?",
+      "question": "Welke zakdoek hoort klassiek bij het carnavalstenue met een boerenkiel?",
       "answers": [
         {
-          "text": "Een rode met witte stippen of motiefjes",
+          "text": "Een rode boerenzakdoek",
           "correct": true
         },
         {
-          "text": "Een effen zwarte met gouden rand",
+          "text": "Een zwarte met gouden rand",
           "correct": false
         },
         {
@@ -515,7 +515,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De boerenzakdoek wordt meestal om de nek geknoopt.",
+      "fun_fact": "De zakdoek wordt meestal om de nek geknoopt.",
       "category": "Carnaval"
     },
     {
@@ -569,7 +569,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Elf valt net buiten de ordelijke rij van de tien geboden en de twaalf apostelen.",
+      "fun_fact": "Een mogelijke verklaring is dat elf net één minder is dan twaalf, het getal van de volmaaktheid.",
       "category": "Carnaval"
     },
     {
@@ -632,7 +632,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Vanaf zijn wagen bestookt hij het publiek met confetti, sinaasappels en bloemen.",
+      "fun_fact": "De figuur draagt houten klompen en strooit gul met confetti.",
       "category": "Carnaval"
     },
     {
@@ -674,7 +674,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Hij zorgt dat de prins op tijd is en de juiste woorden bij de hand heeft.",
+      "fun_fact": "Samen met de Raad van Elf en soms een hofnar vormt hij het gevolg.",
       "category": "Carnaval"
     },
     {
@@ -695,7 +695,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Het uniform met jasje en kort rokje is geïnspireerd op oude soldatenkleding.",
+      "fun_fact": "Het uniform bestaat meestal uit een jurkje of jasje met minirok en laarsjes.",
       "category": "Carnaval"
     },
     {
@@ -800,7 +800,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "De naam verwijst naar Polen, al lijkt het feestversie weinig op de statige hofdans.",
+      "fun_fact": "Arie Ribbens had er een hit over met 'Polonaise Hollandaise'.",
       "category": "Carnaval"
     },
     {
@@ -826,7 +826,7 @@
     },
     {
       "id": "carnaval_nl_040",
-      "question": "Wat is een 'zaate hermenie'?",
+      "question": "Wat is een 'zaate hermenie' tijdens het Limburgse carnaval?",
       "answers": [
         {
           "text": "Een optocht die alleen 's nachts trekt",
@@ -837,17 +837,17 @@
           "correct": false
         },
         {
-          "text": "Een carnavalsorkestje dat opzettelijk rommelig speelt",
+          "text": "Een carnavalsorkestje dat in cafés en op straat speelt",
           "correct": true
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Letterlijk betekent het een dronken harmonie.",
+      "fun_fact": "In Maastricht strijden deze groepen op carnavalsdinsdag in een concours op het Vrijthof.",
       "category": "Carnaval"
     },
     {
       "id": "carnaval_nl_041",
-      "question": "Welke naam wordt in Limburg veel gebruikt voor een carnavalskapelletje?",
+      "question": "Welke naam wordt in Noord- en Midden-Limburg gebruikt voor een carnavalskapelletje?",
       "answers": [
         {
           "text": "Joekskapel",
@@ -863,7 +863,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Joeks staat voor lol en plezier.",
+      "fun_fact": "Andere namen voor zulke groepen zijn boerenkapel en blaaskapel.",
       "category": "Carnaval"
     },
     {
@@ -905,7 +905,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Vis mocht tijdens de vasten wel, vlees niet.",
+      "fun_fact": "Dit gebruik heet haringhappen.",
       "category": "Carnaval"
     },
     {
@@ -1036,23 +1036,23 @@
     },
     {
       "id": "carnaval_nl_050",
-      "question": "Welke uitleg van het woord carnaval verwijst naar het Latijn?",
+      "question": "Het woord carnaval komt waarschijnlijk van 'carnem levare'. Wat betekent dat?",
       "answers": [
         {
-          "text": "Feest van de maskers",
+          "text": "Het masker opzetten",
           "correct": false
         },
         {
-          "text": "Terugkeer van de lente",
+          "text": "De lente begroeten",
           "correct": false
         },
         {
-          "text": "Vaarwel aan het vlees",
+          "text": "Het vlees wegnemen",
           "correct": true
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Men koppelt het woord aan carne vale of carnem levare, het wegnemen van vlees.",
+      "fun_fact": "De uitdrukking verwijst naar de vasten die na het feest begint.",
       "category": "Carnaval"
     },
     {
@@ -1073,7 +1073,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Historici zijn voorzichtig met een rechtstreekse lijn, maar de omkering van de orde doet sterk aan carnaval denken.",
+      "fun_fact": "De slaven kregen tijdens dit feest veel meer vrijheid dan anders.",
       "category": "Carnaval"
     },
     {
@@ -1085,7 +1085,7 @@
       "max": 2000,
       "unit": "jaar",
       "difficulty": "hard",
-      "fun_fact": "In hetzelfde jaar werd een comité opgericht om het Keulse carnaval in goede banen te leiden.",
+      "fun_fact": "In hetzelfde jaar werd ook een Keuls carnavalsgezelschap opgericht.",
       "category": "Carnaval"
     },
     {
@@ -1106,7 +1106,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Op het volle dorpsplein staat een dikke figuur op een ton tegenover een magere vastenfiguur.",
+      "fun_fact": "Het schilderij dateert uit 1559.",
       "category": "Carnaval"
     },
     {
@@ -1127,7 +1127,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Zijn familie had een winkel waar onder meer maskers werden verkocht.",
+      "fun_fact": "Zijn moeder had een winkel waar ook carnavalsmaskers werden verkocht.",
       "category": "Carnaval"
     },
     {
@@ -1232,7 +1232,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Een kinderwagen, een vogelkooi of een oude lampenkap maken de uitrusting vaak compleet.",
+      "fun_fact": "Een vogelkooi met een haring, een kinderwagen of een kapotte paraplu horen vaak bij de uitrusting.",
       "category": "Carnaval"
     },
     {
@@ -1253,7 +1253,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De inwoners worden naar deze groente Ajoinen genoemd.",
+      "fun_fact": "Bij de jaarlijkse ajuinenworp regent het snoepgoed vanaf het balkon van het stadhuis.",
       "category": "Carnaval"
     },
     {
@@ -1337,7 +1337,7 @@
         }
       ],
       "difficulty": "easy",
-      "fun_fact": "Een sinaasappel weigeren of teruggooien geldt als onbeleefd.",
+      "fun_fact": "Vaak zijn het kleine bloedsinaasappels.",
       "category": "Carnaval"
     },
     {
@@ -1358,7 +1358,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Met het gestamp op het ritme van de trommels zouden ze de winter verjagen.",
+      "fun_fact": "Met het gestamp kondigen ze volgens de traditie de lente aan.",
       "category": "Carnaval"
     },
     {
@@ -1421,7 +1421,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Zonder trommelslag komt een Gille niet in beweging.",
+      "fun_fact": "Een Gille gaat niet op pad zonder minstens één trommelaar.",
       "category": "Carnaval"
     },
     {
@@ -1463,7 +1463,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De Haguète, met een steek vol veren en een lange houten tang, is er een bekende figuur.",
+      "fun_fact": "Het feest duurt vier dagen en eindigt op carnavalsdinsdag om middernacht.",
       "category": "Carnaval"
     },
     {
@@ -1505,7 +1505,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De drager kijkt door een opening in het enorme hoofd.",
+      "fun_fact": "Ze horen sinds 1927 bij het carnaval van die stad.",
       "category": "Carnaval"
     },
     {
@@ -1669,7 +1669,7 @@
     },
     {
       "id": "carnaval_nl_081",
-      "question": "In welke Zuid-Duitse stad is de Narrensprung een beroemde stoet van houten maskers?",
+      "question": "In welke Zuid-Duitse stad is de Narrensprung een beroemde carnavalsoptocht?",
       "answers": [
         {
           "text": "Rottweil",
@@ -1685,7 +1685,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De Zwabisch-Alemannische Fasnet kent veel familiestukken die generaties lang worden doorgegeven.",
+      "fun_fact": "Narrensprung is ook de naam voor de huppelpas van de gemaskerde narren.",
       "category": "Carnaval"
     },
     {
@@ -1748,7 +1748,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De leden oefenen hun marsen het hele jaar door.",
+      "fun_fact": "De piccolospelers lopen op het ritme van de trommels door de binnenstad.",
       "category": "Carnaval"
     },
     {
@@ -1769,7 +1769,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Ze zijn ook in Nederland en België te gast bij dweilfestivals.",
+      "fun_fact": "De muzikanten zijn vaak verkleed en soms gemaskerd.",
       "category": "Carnaval"
     },
     {
@@ -1895,7 +1895,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Een artieste daalt aan een kabel af van de klokkentoren.",
+      "fun_fact": "Het gebruik gaat terug op een halsbrekende koorddansact uit de zestiende eeuw.",
       "category": "Carnaval"
     },
     {
@@ -1979,7 +1979,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Iedereen mag aansluiten, vaak zonder kaartje of kostuum.",
+      "fun_fact": "Deze straatfeesten brengen enorme mensenmassa's op de been.",
       "category": "Carnaval"
     },
     {
@@ -2147,7 +2147,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Een kokosnoot bemachtigen geldt als een bijzondere vangst.",
+      "fun_fact": "De kokosnoten zijn met de hand beschilderd.",
       "category": "Carnaval"
     },
     {
@@ -2222,7 +2222,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "In het carnaval strijden hele orkesten met dit instrument om de titel.",
+      "fun_fact": "Tijdens het carnaval strijden steelbands in de wedstrijd Panorama.",
       "category": "Carnaval"
     },
     {
@@ -2248,7 +2248,7 @@
     },
     {
       "id": "carnaval_nl_109",
-      "question": "Welke muziekstijl komt uit Trinidad en staat bekend om spottende, actuele teksten?",
+      "question": "Welke muziekstijl komt uit Trinidad en staat bekend om teksten over politiek en actualiteit?",
       "answers": [
         {
           "text": "Fado",
@@ -2264,7 +2264,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "De zangers kiezen vaak een opvallende artiestennaam.",
+      "fun_fact": "Vroeger was deze muziek ook een manier om nieuws over het eiland te verspreiden.",
       "category": "Carnaval"
     },
     {
@@ -2272,7 +2272,7 @@
       "question": "Welke pop wordt op Curaçao op de laatste carnavalsavond verbrand?",
       "answers": [
         {
-          "text": "Rey Momo",
+          "text": "Rei Momo",
           "correct": true
         },
         {
@@ -2306,7 +2306,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Het winnende nummer klinkt daarna de hele optocht lang.",
+      "fun_fact": "Het festival wordt gehouden nadat de prinsen en koninginnen van het carnaval zijn gekozen.",
       "category": "Carnaval"
     },
     {
@@ -2416,7 +2416,7 @@
     },
     {
       "id": "carnaval_nl_117",
-      "question": "Hoe heten de zanggroepen met spottende liedjes in het carnaval van Cádiz?",
+      "question": "Hoe heten de zanggroepen met humoristische liedjes in het carnaval van Cádiz?",
       "answers": [
         {
           "text": "Mariachi's",
@@ -2432,7 +2432,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Hun teksten gaan over politiek en het nieuws van het afgelopen jaar.",
+      "fun_fact": "Hun refreinen hebben pakkende muziek en eenvoudige woordspelingen.",
       "category": "Carnaval"
     },
     {
@@ -2521,7 +2521,7 @@
     },
     {
       "id": "carnaval_nl_122",
-      "question": "In welk land trekken de Busó's met houten duivelsmaskers door het stadje Mohács?",
+      "question": "In welk land trekken de gemaskerde Busó's door het stadje Mohács?",
       "answers": [
         {
           "text": "Hongarije",
@@ -2537,7 +2537,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Het gebruik moet winter en onheil verdrijven.",
+      "fun_fact": "Het feest duurt zes dagen, meestal in februari.",
       "category": "Carnaval"
     },
     {
@@ -2663,7 +2663,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Het boek uit het begin van de zestiende eeuw steekt de draak met geleerden en geestelijken.",
+      "fun_fact": "Het boek steekt de draak met onder anderen theologen, geestelijken en vorsten.",
       "category": "Carnaval"
     },
     {
@@ -2717,7 +2717,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Het paneel toont een vrolijk en onbezonnen gezelschap in een klein bootje.",
+      "fun_fact": "Het paneel hangt in het Louvre in Parijs.",
       "category": "Carnaval"
     },
     {
@@ -2780,7 +2780,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Het is een grote pop van een groenteverkoopster die boven het plein uittorent.",
+      "fun_fact": "Het is een grote pop van een ouderwets geklede marktvrouw.",
       "category": "Carnaval"
     },
     {
@@ -2864,7 +2864,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Bij sommige korpsen hoort een houten geweer met een bosje bloemen in de loop.",
+      "fun_fact": "De Keulse Funken persifleren de vroegere soldaten door zich juist heel onmilitair te gedragen.",
       "category": "Carnaval"
     },
     {
@@ -2948,7 +2948,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Een chocoladeoorlog en een nachtelijke parade horen daar bij de tradities.",
+      "fun_fact": "Op zaterdagavond trekt daar een nachtelijke optocht te voet door de stad.",
       "category": "Carnaval"
     },
     {
@@ -2969,7 +2969,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Groepen trommelaars trekken al spelend door oude wijken van de Uruguayaanse hoofdstad.",
+      "fun_fact": "Je hoort het onder meer bij de optochten die llamadas heten.",
       "category": "Carnaval"
     },
     {
@@ -3074,7 +3074,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De figuur geldt van oudsher als een beschermende geest.",
+      "fun_fact": "De figuur wordt in verband gebracht met het verjagen van kwade geesten.",
       "category": "Carnaval"
     },
     {
@@ -3116,7 +3116,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "De poppen torsen boven de menigte uit en worden door één drager rondgedanst.",
+      "fun_fact": "Ook frevo en maracatu klinken er in de historische binnenstad.",
       "category": "Carnaval"
     },
     {
@@ -3158,7 +3158,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Vaak is er voor deze categorie een aparte prijs.",
+      "fun_fact": "Vaak is er ook een prijs voor de leukste individuele act.",
       "category": "Carnaval"
     },
     {
@@ -3179,7 +3179,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Het woord is een verkleinvorm van pak.",
+      "fun_fact": "Je hoort het woord vooral in Brabant.",
       "category": "Carnaval"
     },
     {
@@ -3242,7 +3242,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Een Gille hoort zijn stad op carnavalsdinsdag niet in te ruilen voor een optreden elders.",
+      "fun_fact": "De Gilles van Binche gaan alleen op carnavalsdinsdag in kostuum de straat op.",
       "category": "Carnaval"
     },
     {
@@ -3284,7 +3284,7 @@
         }
       ],
       "difficulty": "hard",
-      "fun_fact": "Ook hier zit in de naam het afscheid van vlees.",
+      "fun_fact": "Andere Tsjechische namen ervoor zijn ostatky en fašank.",
       "category": "Carnaval"
     },
     {
@@ -3326,7 +3326,7 @@
         }
       ],
       "difficulty": "medium",
-      "fun_fact": "Tegenwoordig ligt het al weken eerder in de bakkerij.",
+      "fun_fact": "Het broodje is gekruid met kardemom.",
       "category": "Carnaval"
     }
   ]
