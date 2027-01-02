@@ -1,7 +1,7 @@
 {
   "name": "Tiere & Natur",
   "language": "de",
-  "version": "1.4",
+  "version": "1.5",
   "theme": "nature",
   "questions": [
     {
@@ -437,15 +437,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_045",
-      "question": "Welcher Fisch kann an Land klettern und Bäume erklimmen?",
+      "id": "nat_172",
+      "question": "Welcher Fisch schießt Insekten mit einem gezielten Wasserstrahl von Pflanzen über der Wasseroberfläche?",
       "answers": [
-        {"text": "Schlammspringer", "correct": false},
-        {"text": "Kletterbarsch", "correct": true},
-        {"text": "Lungenfisch", "correct": false}
+        {"text": "Schützenfisch", "correct": true},
+        {"text": "Piranha", "correct": false},
+        {"text": "Kugelfisch", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Der Kletterbarsch (Anabas testudineus) kann mit seinen Kiemendeckeln und Flossen an Land kriechen und sogar Bäume erklimmen. Er atmet dabei über ein spezielles Labyrinthorgan atmosphärische Luft.",
+      "fun_fact": "Der Schützenfisch formt mit Zunge und Gaumen eine Rinne und presst Wasser hindurch. Dabei gleicht er sogar die Lichtbrechung an der Wasseroberfläche aus.",
       "category": "Tiere & Natur"
     },
     {
@@ -545,15 +545,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_055",
-      "question": "Welcher Vogel baut das größte Nest aller Singvögel?",
+      "id": "nat_177",
+      "question": "Wie kommen junge Schnabeltiere an die Muttermilch?",
       "answers": [
-        {"text": "Webervogel", "correct": false},
-        {"text": "Siedelweber", "correct": true},
-        {"text": "Storch", "correct": false}
+        {"text": "Sie saugen an Zitzen in einem Bauchbeutel", "correct": false},
+        {"text": "Sie lecken sie vom Fell der Mutter", "correct": true},
+        {"text": "Die Mutter würgt sie aus dem Schnabel hervor", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Siedelweber in der Kalahari bauen riesige Gemeinschaftsnester mit über 100 Kammern, die mehrere Generationen über mehr als 100 Jahre bewohnen. Die größten wiegen über eine Tonne und können ganze Bäume zum Umstürzen bringen.",
+      "fun_fact": "Schnabeltiere haben keine Zitzen. Die Milch tritt aus Drüsen durch die Haut am Bauch aus und sammelt sich im Fell.",
       "category": "Tiere & Natur"
     },
     {
@@ -569,15 +569,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_057",
-      "question": "Welche Pflanze fängt und verdaut die meisten Insekten pro Pflanze?",
+      "id": "nat_173",
+      "question": "Warum sind die Vorderseiten der Schneidezähne eines Bibers orange?",
       "answers": [
-        {"text": "Venusfliegenfalle", "correct": false},
-        {"text": "Wasserschlauch (Utricularia)", "correct": true},
-        {"text": "Kannenpflanze", "correct": false}
+        {"text": "Rindensaft färbt sie beim Nagen ein", "correct": false},
+        {"text": "Ein Algenbelag aus dem Wasser setzt sich darauf ab", "correct": false},
+        {"text": "Der Zahnschmelz enthält Eisen", "correct": true}
       ],
       "difficulty": "hard",
-      "fun_fact": "Wasserschlauchpflanzen besitzen winzige Saugfallen, die in unter einer Millisekunde zuschnappen — die schnellste Bewegung im Pflanzenreich. Eine einzelne Pflanze kann tausende Mikroorganismen pro Tag verzehren.",
+      "fun_fact": "Der eisenhaltige Schmelz macht die Vorderseite besonders hart. Die weichere Rückseite nutzt sich schneller ab, so schärfen sich die Zähne beim Nagen von selbst.",
       "category": "Tiere & Natur"
     },
     {
@@ -665,15 +665,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_065",
-      "question": "Welche Eigenschaft macht die Färsenfischlinge (Bombardierkäfer) besonders gefährlich?",
+      "id": "nat_171",
+      "question": "Wo sitzen die Augen eines Seesterns?",
       "answers": [
-        {"text": "Sie spritzen 100 °C heißes Wehrsekret", "correct": true},
-        {"text": "Sie können elektrische Schläge austeilen", "correct": false},
-        {"text": "Sie sind hochgiftig bei Berührung", "correct": false}
+        {"text": "Rund um die Mundöffnung in der Körpermitte", "correct": false},
+        {"text": "An den Spitzen seiner Arme", "correct": true},
+        {"text": "Auf der Oberseite der Körpermitte", "correct": false}
       ],
       "difficulty": "hard",
-      "fun_fact": "Bombardierkäfer mischen in einer speziellen Reaktionskammer Hydrochinone mit Wasserstoffperoxid — die explosive Reaktion erzeugt einen Strahl mit fast 100 °C, der mit hörbarem Knall hunderte Male pro Sekunde gepulst wird.",
+      "fun_fact": "Am Ende jedes Arms sitzt ein einfaches Auge. Es liefert nur ein grobes Bild aus Hell und Dunkel, reicht aber, damit der Seestern zu seinem Riff zurückfindet.",
       "category": "Tiere & Natur"
     },
     {
@@ -761,15 +761,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_074",
-      "question": "Welches Insekt hat das komplexeste Farbensehen im Tierreich?",
+      "id": "nat_174",
+      "question": "Wo sitzen bei einer Grille die Ohren?",
       "answers": [
-        {"text": "Libelle", "correct": true},
-        {"text": "Schmetterling", "correct": false},
-        {"text": "Honigbiene", "correct": false}
+        {"text": "Am Kopf neben den Augen", "correct": false},
+        {"text": "An den Vorderbeinen", "correct": true},
+        {"text": "An den Spitzen der Fühler", "correct": false}
       ],
       "difficulty": "medium",
-      "fun_fact": "Libellen besitzen bis zu 30 verschiedene Opsin-Gene für Farbsehen — Menschen haben nur 3. Sie können nicht nur UV-Licht sehen, sondern auch polarisiertes Licht und Farben in einer Auflösung, die wir uns kaum vorstellen können.",
+      "fun_fact": "Grillen haben kleine Trommelfelle an den Vorderbeinen. Damit ortet ein Weibchen das zirpende Männchen, denn nur die Männchen singen.",
       "category": "Tiere & Natur"
     },
     {
@@ -1373,15 +1373,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_126",
-      "question": "Warum schmilzt Streusalz das Eis auf winterlichen Straßen?",
+      "id": "nat_176",
+      "question": "Welche Stechmücken saugen Blut?",
       "answers": [
-        {"text": "Salz senkt den Gefrierpunkt des Wassers unter 0 °C", "correct": true},
-        {"text": "Salzkristalle erzeugen beim Auflösen spürbare Wärme", "correct": false},
-        {"text": "Das Salz reflektiert Sonnenwärme verstärkt auf das Eis", "correct": false}
+        {"text": "Nur die Männchen", "correct": false},
+        {"text": "Männchen und Weibchen gleichermaßen", "correct": false},
+        {"text": "Nur die Weibchen", "correct": true}
       ],
       "difficulty": "easy",
-      "fun_fact": "Gelöstes Salz stört das Gefrieren der Wassermoleküle — Salzwasser gefriert erst weit unter null. Unter etwa −21 °C nützt Kochsalz allerdings nichts mehr; dann braucht man andere Auftaumittel wie Calciumchlorid.",
+      "fun_fact": "Die Weibchen brauchen das Eiweiß aus dem Blut, um Eier zu bilden. Männchen begnügen sich mit Nektar und anderen Pflanzensäften.",
       "category": "Tiere & Natur"
     },
     {
@@ -1409,15 +1409,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_129",
-      "question": "Warum fühlt sich ein Holzgeländer bei gleicher Temperatur wärmer an als ein Metallgeländer?",
+      "id": "nat_175",
+      "question": "Mit welchem Körperteil kann ein Schmetterling schmecken?",
       "answers": [
-        {"text": "Metall leitet Wärme schneller von der Hand weg", "correct": true},
-        {"text": "Metall ist tatsächlich kälter als das Holz daneben", "correct": false},
-        {"text": "Holz erzeugt durch seine Maserung etwas Reibungswärme", "correct": false}
+        {"text": "Mit den Flügeln", "correct": false},
+        {"text": "Mit den Füßen", "correct": true},
+        {"text": "Mit den Augen", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Beide haben dieselbe Temperatur — aber Metall transportiert die Wärme deiner Hand viel schneller ab als Holz. Die Haut meldet diesen schnellen Wärmeverlust als 'kalt'. Wir messen also nicht Temperatur, sondern Wärmefluss.",
+      "fun_fact": "Schmetterlinge haben Geschmackssinneszellen an den Füßen. Ein Weibchen prüft so schon beim Landen, ob die Pflanze als Futter für seine Raupen taugt.",
       "category": "Tiere & Natur"
     },
     {
@@ -1505,15 +1505,15 @@
       "category": "Tiere & Natur"
     },
     {
-      "id": "nat_137",
-      "question": "Der Klettverschluss wurde nach einem Spaziergang erfunden. Welches Naturvorbild lieferte die Idee?",
+      "id": "nat_178",
+      "question": "Wie teilt eine Honigbiene ihrem Volk mit, wo es gutes Futter gibt?",
       "answers": [
-        {"text": "Kletten, die sich im Hundefell verhakten", "correct": true},
-        {"text": "Spinnweben zwischen zwei Sträuchern", "correct": false},
-        {"text": "Efeu, das an einer Mauer haftete", "correct": false}
+        {"text": "Mit einem Tanz auf der Wabe", "correct": true},
+        {"text": "Mit unterschiedlich hohen Pfiffen", "correct": false},
+        {"text": "Mit Zeichen aus Wachs am Flugloch", "correct": false}
       ],
       "difficulty": "easy",
-      "fun_fact": "Der Schweizer Ingenieur George de Mestral untersuchte 1941 unter dem Mikroskop, warum Klettenfrüchte so hartnäckig im Fell seines Hundes klebten: winzige Häkchen. Das kopierte er — der Name 'Velcro' kombiniert die französischen Wörter 'velours' (Samt) und 'crochet' (Haken).",
+      "fun_fact": "Beim Schwänzeltanz verrät die Richtung den Winkel zur Sonne und die Dauer die Entfernung. Karl von Frisch erhielt für die Entschlüsselung 1973 den Nobelpreis.",
       "category": "Tiere & Natur"
     },
     {
@@ -1908,6 +1908,90 @@
       "unit": "Prozent",
       "difficulty": "easy",
       "fun_fact": "Kartiert ist davon nur ein Bruchteil: Den Meeresboden kennen wir weniger genau als die Oberfläche des Mars.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_179",
+      "question": "Welches ist das schwerste Landtier der Erde?",
+      "answers": [
+        {"text": "Breitmaulnashorn", "correct": false},
+        {"text": "Afrikanischer Elefant", "correct": true},
+        {"text": "Nilpferd", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bullen der Savannenelefanten wiegen oft um die 6 Tonnen, Ausnahmetiere über 10. Damit bringen sie mehr auf die Waage als zwei große Nashörner.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_180",
+      "question": "Welcher Vogel legt die größten Eier?",
+      "answers": [
+        {"text": "Strauß", "correct": true},
+        {"text": "Höckerschwan", "correct": false},
+        {"text": "Steinadler", "correct": false}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ein Straußenei wiegt rund anderthalb Kilo, so viel wie etwa zwei Dutzend Hühnereier. Gemessen am riesigen Vogel ist es trotzdem eher klein.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_181",
+      "question": "Wer brütet beim Kaiserpinguin das Ei aus?",
+      "answers": [
+        {"text": "Das Weibchen allein", "correct": false},
+        {"text": "Beide Eltern im täglichen Wechsel", "correct": false},
+        {"text": "Das Männchen", "correct": true}
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Der Vater hält das Ei rund zwei Monate lang auf den Füßen unter einer Bauchfalte warm und frisst dabei nichts. Das Weibchen jagt in dieser Zeit im Meer.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_182",
+      "question": "Wie viele Halswirbel hat eine Giraffe?",
+      "answers": [
+        {"text": "7", "correct": true},
+        {"text": "19", "correct": false},
+        {"text": "33", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Die Giraffe hat genauso viele Halswirbel wie der Mensch und fast alle anderen Säugetiere. Bei ihr ist nur jeder einzelne enorm lang, oft mehr als 25 Zentimeter.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_183",
+      "question": "Was ist der lange, gedrehte Stoßzahn des Narwals anatomisch?",
+      "answers": [
+        {"text": "Ein verknöcherter Fortsatz des Oberkiefers", "correct": false},
+        {"text": "Ein stark verlängerter Eckzahn", "correct": true},
+        {"text": "Ein Horn aus verklebten Haaren", "correct": false}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Meist bricht bei den Männchen der linke Eckzahn durch die Oberlippe und wächst schraubenförmig bis zu rund 3 Meter lang. Er ist voller Nervenenden.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_184",
+      "question": "Warum können viele Eulen nahezu lautlos fliegen?",
+      "answers": [
+        {"text": "Sie bewegen beim Fliegen die Flügel fast gar nicht", "correct": false},
+        {"text": "Ihre Federn sind mit einem dämpfenden Öl überzogen", "correct": false},
+        {"text": "Gezackte und fransige Federkanten brechen die Luftwirbel", "correct": true}
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ein feiner Kamm an der Vorderkante der Schwungfedern und weiche Fransen hinten zerteilen die Luftströmung. So hört die Maus die Eule kaum kommen.",
+      "category": "Tiere & Natur"
+    },
+    {
+      "id": "nat_185",
+      "question": "Wie nennt man das Sinnesorgan, mit dem Fische Wasserbewegungen entlang ihrer Körperseiten spüren?",
+      "answers": [
+        {"text": "Schwimmblase", "correct": false},
+        {"text": "Seitenlinienorgan", "correct": true},
+        {"text": "Labyrinthorgan", "correct": false}
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Feine Sinneszellen in Kanälen unter der Haut registrieren jede Druckwelle. Das hilft Fischen im Schwarm, auch bei schlechter Sicht nicht zusammenzustoßen.",
       "category": "Tiere & Natur"
     }
   ]
