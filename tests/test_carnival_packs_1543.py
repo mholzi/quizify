@@ -1,4 +1,4 @@
-"""Mardi Gras (English) and Carnaval (French) packs (#1543)."""
+"""Mardi Gras (English), Carnaval (French, Dutch) packs (#1543)."""
 
 from __future__ import annotations
 
@@ -20,6 +20,7 @@ QUESTIONS = (
 PACKS = {
     "mardi-gras-en": ("en", "mardi_gras_en_", "Mardi Gras & Carnival"),
     "carnaval-fr": ("fr", "carnaval_fr_", "Carnaval"),
+    "carnaval-nl": ("nl", "carnaval_nl_", "Carnaval"),
 }
 ESTIMATE_POSITIONS = {26, 52, 78, 104, 130}
 
