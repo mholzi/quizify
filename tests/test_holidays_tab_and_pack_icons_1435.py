@@ -37,7 +37,8 @@ EXPECTED = {
         "nouvel-an-lunaire-fr",
     },
     # Carnival got its own mask instead of borrowing the fireworks (#1517).
-    "mask": {"karneval-de", "mardi-gras-en", "carnaval-es", "carnaval-fr"},
+    "mask": {"karneval-de", "mardi-gras-en", "carnaval-es", "carnaval-fr",
+             "carnaval-nl"},
     "trident": {
         "mythologie-sagen-de",
         "mythology-legends-en",

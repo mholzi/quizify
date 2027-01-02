@@ -1,0 +1,3333 @@
+{
+  "name": "Carnaval",
+  "language": "nl",
+  "version": "1.0",
+  "theme": "trivia",
+  "icon": "mask",
+  "season": {
+    "start": "01-29",
+    "end": "03-10",
+    "label": "🎭 Carnaval",
+    "priority_easter": [
+      -52,
+      -46
+    ]
+  },
+  "questions": [
+    {
+      "id": "carnaval_nl_001",
+      "question": "Welke Brabantse hoofdstad verandert met carnaval in Oeteldonk?",
+      "answers": [
+        {
+          "text": "Tilburg",
+          "correct": false
+        },
+        {
+          "text": "'s-Hertogenbosch",
+          "correct": true
+        },
+        {
+          "text": "Eindhoven",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In Oeteldonk speelt de stad drie dagen lang dat ze een boerendorp is.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_002",
+      "question": "Hoe heet Breda tijdens de carnavalsdagen?",
+      "answers": [
+        {
+          "text": "Krabbegat",
+          "correct": false
+        },
+        {
+          "text": "Kruikenstad",
+          "correct": false
+        },
+        {
+          "text": "Kielegat",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam verwijst naar het kledingstuk dat veel feestvierders er dragen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_003",
+      "question": "Welke carnavalsnaam hoort bij Tilburg?",
+      "answers": [
+        {
+          "text": "Keiebijtersstad",
+          "correct": false
+        },
+        {
+          "text": "Kruikenstad",
+          "correct": true
+        },
+        {
+          "text": "Lampegat",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De naam herinnert aan de tijd van de textielindustrie, waarin urine werd gebruikt bij het bewerken van wol.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_004",
+      "question": "Welke stad verandert met carnaval in Lampegat?",
+      "answers": [
+        {
+          "text": "Eindhoven",
+          "correct": true
+        },
+        {
+          "text": "Helmond",
+          "correct": false
+        },
+        {
+          "text": "Roosendaal",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De naam is een knipoog naar de gloeilampenindustrie.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_005",
+      "question": "Welke Brabantse stad heet met carnaval het Krabbegat?",
+      "answers": [
+        {
+          "text": "Roosendaal",
+          "correct": false
+        },
+        {
+          "text": "Oss",
+          "correct": false
+        },
+        {
+          "text": "Bergen op Zoom",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Bergen op Zoom spreekt men niet van carnaval maar van Vastenavend.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_006",
+      "question": "Hoe heet Roosendaal tijdens carnaval?",
+      "answers": [
+        {
+          "text": "Tullepetaonestad",
+          "correct": true
+        },
+        {
+          "text": "Striepersgat",
+          "correct": false
+        },
+        {
+          "text": "Boeskoolstad",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een tullepetaon is een parelhoen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_007",
+      "question": "Welke Brabantse stad droeg vroeger de carnavalsnaam Keiebijtersstad?",
+      "answers": [
+        {
+          "text": "Weert",
+          "correct": false
+        },
+        {
+          "text": "Waalwijk",
+          "correct": false
+        },
+        {
+          "text": "Helmond",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Tegenwoordig is vooral de naam Keiestad in gebruik.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_008",
+      "question": "Welke Twentse stad staat met carnaval bekend als Boeskoolstad?",
+      "answers": [
+        {
+          "text": "Almelo",
+          "correct": false
+        },
+        {
+          "text": "Hengelo",
+          "correct": false
+        },
+        {
+          "text": "Oldenzaal",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Boeskool is het Twentse woord voor witte kool.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_009",
+      "question": "Welke Brabantse plaats heet met carnaval Striepersgat?",
+      "answers": [
+        {
+          "text": "Veghel",
+          "correct": false
+        },
+        {
+          "text": "Valkenswaard",
+          "correct": true
+        },
+        {
+          "text": "Boxtel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Een strieper is een sigarenmaker; Valkenswaard telde vroeger veel sigarenfabrieken.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_010",
+      "question": "In welke Limburgse stad vieren de Rogstaekers carnaval?",
+      "answers": [
+        {
+          "text": "Venray",
+          "correct": false
+        },
+        {
+          "text": "Weert",
+          "correct": true
+        },
+        {
+          "text": "Geleen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Volgens de legende verloor een voerman in 1653 een rog, die de Weertenaren voor de duivel aanzagen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_011",
+      "question": "In welke stad is de carnavalsvereniging Jocus thuis?",
+      "answers": [
+        {
+          "text": "Roermond",
+          "correct": false
+        },
+        {
+          "text": "Heerlen",
+          "correct": false
+        },
+        {
+          "text": "Venlo",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Jocus dateert uit de negentiende eeuw en hoort bij de oudste carnavalsverenigingen van Nederland.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_012",
+      "question": "In welke Limburgse stad organiseren de Tempeleers de vastelaovend?",
+      "answers": [
+        {
+          "text": "Sittard",
+          "correct": false
+        },
+        {
+          "text": "Kerkrade",
+          "correct": false
+        },
+        {
+          "text": "Maastricht",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De vereniging werd kort na de Tweede Wereldoorlog opgericht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_013",
+      "question": "Welke Limburgse stad heeft de carnavalsvereniging De Marotte?",
+      "answers": [
+        {
+          "text": "Sittard",
+          "correct": true
+        },
+        {
+          "text": "Weert",
+          "correct": false
+        },
+        {
+          "text": "Venlo",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De vereniging dateert uit 1881 en een marotte is een narrenstok.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_014",
+      "question": "In welke stad vieren de Winkbülle carnaval?",
+      "answers": [
+        {
+          "text": "Roermond",
+          "correct": false
+        },
+        {
+          "text": "Maastricht",
+          "correct": false
+        },
+        {
+          "text": "Heerlen",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Winkbülle is ook de bijnaam van de inwoners van deze stad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_015",
+      "question": "Welk woord gebruiken Limburgers voor carnaval?",
+      "answers": [
+        {
+          "text": "Vastenbal",
+          "correct": false
+        },
+        {
+          "text": "Zottemis",
+          "correct": false
+        },
+        {
+          "text": "Vastelaovend",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het woord betekent oorspronkelijk de avond vóór de vasten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_016",
+      "question": "Welk dier is het bekendste symbool van Oeteldonk?",
+      "answers": [
+        {
+          "text": "De kikker",
+          "correct": true
+        },
+        {
+          "text": "De uil",
+          "correct": false
+        },
+        {
+          "text": "De haan",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je ziet het dier terug op de emblemen die Oeteldonkers op hun kiel naaien.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_017",
+      "question": "Wat zijn de kleuren van Oeteldonk?",
+      "answers": [
+        {
+          "text": "Groen, geel en paars",
+          "correct": false
+        },
+        {
+          "text": "Blauw, wit en oranje",
+          "correct": false
+        },
+        {
+          "text": "Rood, wit en geel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Bossche sjaals en vlaggen in deze tinten zie je dan in de hele binnenstad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_018",
+      "question": "Welke boerenfiguur wordt in Oeteldonk tijdens carnaval op de Markt onthuld?",
+      "answers": [
+        {
+          "text": "Knillis",
+          "correct": true
+        },
+        {
+          "text": "Driek",
+          "correct": false
+        },
+        {
+          "text": "Graad",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijn standbeeld waakt drie dagen lang over het feest.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_019",
+      "question": "Hoe heet de prins die over Oeteldonk regeert?",
+      "answers": [
+        {
+          "text": "Prins Amadeiro",
+          "correct": true
+        },
+        {
+          "text": "Prins Leutigaard",
+          "correct": false
+        },
+        {
+          "text": "Prins Bacchus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De prins komt traditioneel met de trein aan en wordt feestelijk onthaald.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_020",
+      "question": "Met welk vervoermiddel arriveert de prins van Oeteldonk traditioneel in de stad?",
+      "answers": [
+        {
+          "text": "Met een luchtballon",
+          "correct": false
+        },
+        {
+          "text": "Met de trein",
+          "correct": true
+        },
+        {
+          "text": "Met een trekschuit",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Op het station staat een menigte in boerenkiel hem op te wachten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_021",
+      "question": "Wat betekent de Brabantse uitspraak 'Agge mar leut et'?",
+      "answers": [
+        {
+          "text": "Als je maar plezier hebt",
+          "correct": true
+        },
+        {
+          "text": "Als het maar niet regent",
+          "correct": false
+        },
+        {
+          "text": "Als er maar genoeg bier is",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het is een bekende leus van de Vastenavend in het westen van Brabant.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_022",
+      "question": "Waarmee kleden veel feestvierders in het Krabbegat zich traditioneel?",
+      "answers": [
+        {
+          "text": "Met oude vitrage en gordijnen",
+          "correct": true
+        },
+        {
+          "text": "Met pakken van jute aardappelzakken",
+          "correct": false
+        },
+        {
+          "text": "Met jassen van krantenpapier",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Samen met oude kleren en een beschilderd gezicht is dat al genoeg voor een complete uitdossing.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_023",
+      "question": "Welk kledingstuk is van oudsher het carnavalsuniform in grote delen van Brabant?",
+      "answers": [
+        {
+          "text": "De boerenkiel",
+          "correct": true
+        },
+        {
+          "text": "De overall",
+          "correct": false
+        },
+        {
+          "text": "De regenjas",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vaak is de kiel versierd met emblemen van vorige jaren.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_024",
+      "question": "Welke zakdoek hoort klassiek bij het carnavalstenue met een boerenkiel?",
+      "answers": [
+        {
+          "text": "Een rode boerenzakdoek",
+          "correct": true
+        },
+        {
+          "text": "Een zwarte met gouden rand",
+          "correct": false
+        },
+        {
+          "text": "Een groene met gele strepen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De zakdoek wordt meestal om de nek geknoopt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_025",
+      "question": "Op welk tijdstip wordt op 11 november het nieuwe carnavalsseizoen ingeluid?",
+      "answers": [
+        {
+          "text": "Om twaalf uur precies",
+          "correct": false
+        },
+        {
+          "text": "Om elf over elf",
+          "correct": true
+        },
+        {
+          "text": "Om half tien",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In veel steden verzamelen duizenden mensen zich hiervoor op een plein.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_026",
+      "question": "Hoeveel dagen liggen er tussen Aswoensdag en paaszondag?",
+      "type": "estimate",
+      "answer": 46,
+      "min": 0,
+      "max": 100,
+      "unit": "dagen",
+      "difficulty": "medium",
+      "fun_fact": "Het zijn veertig vastendagen plus zes zondagen, waarop niet gevast wordt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_027",
+      "question": "Hoe wordt het getal elf in de carnavalstraditie ook wel genoemd?",
+      "answers": [
+        {
+          "text": "Het duivelsdozijn",
+          "correct": false
+        },
+        {
+          "text": "Het boerenmaatje",
+          "correct": false
+        },
+        {
+          "text": "Het gekkengetal",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een mogelijke verklaring is dat elf net één minder is dan twaalf, het getal van de volmaaktheid.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_028",
+      "question": "Hoe heet het college dat de prins carnaval bijstaat?",
+      "answers": [
+        {
+          "text": "De Senaat van Zeven",
+          "correct": false
+        },
+        {
+          "text": "De Raad van Elf",
+          "correct": true
+        },
+        {
+          "text": "Het Hof van Negen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De leden zijn vaak te herkennen aan hun steken en onderscheidingen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_029",
+      "question": "Wie overhandigt traditioneel de sleutel van de stad aan Prins Carnaval?",
+      "answers": [
+        {
+          "text": "De burgemeester",
+          "correct": true
+        },
+        {
+          "text": "De pastoor",
+          "correct": false
+        },
+        {
+          "text": "De politiechef",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Tijdens carnaval neemt de prins zogenaamd het bestuur over.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_030",
+      "question": "Hoe heet de Bazelse carnavalsfiguur met een enorme neus, een wilde pruik en klompen?",
+      "answers": [
+        {
+          "text": "Kurent",
+          "correct": false
+        },
+        {
+          "text": "Busó",
+          "correct": false
+        },
+        {
+          "text": "Waggis",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De figuur draagt houten klompen en strooit gul met confetti.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_031",
+      "question": "Welke veren sieren klassiek de steek van een prins carnaval?",
+      "answers": [
+        {
+          "text": "Fazantenveren",
+          "correct": true
+        },
+        {
+          "text": "Ganzenveren",
+          "correct": false
+        },
+        {
+          "text": "Merelveren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De lange staartveren maken de prins al van ver herkenbaar.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_032",
+      "question": "Wie helpt de prins carnaval als zijn persoonlijke rechterhand?",
+      "answers": [
+        {
+          "text": "De koster",
+          "correct": false
+        },
+        {
+          "text": "De adjudant",
+          "correct": true
+        },
+        {
+          "text": "De schildknaap",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Samen met de Raad van Elf en soms een hofnar vormt hij het gevolg.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_033",
+      "question": "Hoe noem je de jonge danseres in uniform die bij carnavalsverenigingen hoge beenzwaaien en spagaten laat zien?",
+      "answers": [
+        {
+          "text": "Buurmeisje",
+          "correct": false
+        },
+        {
+          "text": "Bruidsmeisje",
+          "correct": false
+        },
+        {
+          "text": "Dansmarieke",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het uniform bestaat meestal uit een jurkje of jasje met minirok en laarsjes.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_034",
+      "question": "Hoe heet een komische voordracht vanuit een ton?",
+      "answers": [
+        {
+          "text": "Vatzingen",
+          "correct": false
+        },
+        {
+          "text": "Tonpraten",
+          "correct": true
+        },
+        {
+          "text": "Kuipdichten",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De spreker neemt vaak de actualiteit en dorpsgenoten op de korrel.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_035",
+      "question": "Hoe noemt men in Limburg een carnavalsredenaar?",
+      "answers": [
+        {
+          "text": "Buutereedner",
+          "correct": true
+        },
+        {
+          "text": "Moppentapper",
+          "correct": false
+        },
+        {
+          "text": "Preekheer",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De buut is de ton of het spreekgestoelte waarin hij staat.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_036",
+      "question": "Wat is in Keulen een 'Veedelszoch'?",
+      "answers": [
+        {
+          "text": "Een veiling van oude kostuums",
+          "correct": false
+        },
+        {
+          "text": "Een wedstrijd tonpraten",
+          "correct": false
+        },
+        {
+          "text": "Een optocht van een eigen wijk",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Veedel is het Keulse woord voor wijk.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_037",
+      "question": "Hoe noem je het springerige dansen, schouder aan schouder, op carnavalsmuziek?",
+      "answers": [
+        {
+          "text": "Hossen",
+          "correct": true
+        },
+        {
+          "text": "Schaatsen",
+          "correct": false
+        },
+        {
+          "text": "Schuifelen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Je hoeft er geen danspassen voor te kennen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_038",
+      "question": "In welke dans loop je achter elkaar met je handen op de schouders van je voorganger?",
+      "answers": [
+        {
+          "text": "De polonaise",
+          "correct": true
+        },
+        {
+          "text": "De quadrille",
+          "correct": false
+        },
+        {
+          "text": "De mazurka",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Arie Ribbens had er een hit over met 'Polonaise Hollandaise'.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_039",
+      "question": "Hoe heet een klein muziekkorps dat tijdens carnaval al blazend van café naar café trekt?",
+      "answers": [
+        {
+          "text": "Strijkkwartet",
+          "correct": false
+        },
+        {
+          "text": "Kamerkoor",
+          "correct": false
+        },
+        {
+          "text": "Dweilorkest",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Koperblazers en een grote trom zijn meestal de kern van zo'n gezelschap.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_040",
+      "question": "Wat is een 'zaate hermenie' tijdens het Limburgse carnaval?",
+      "answers": [
+        {
+          "text": "Een optocht die alleen 's nachts trekt",
+          "correct": false
+        },
+        {
+          "text": "Een koor dat uitsluitend kerkliederen zingt",
+          "correct": false
+        },
+        {
+          "text": "Een carnavalsorkestje dat in cafés en op straat speelt",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In Maastricht strijden deze groepen op carnavalsdinsdag in een concours op het Vrijthof.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_041",
+      "question": "Welke naam wordt in Noord- en Midden-Limburg gebruikt voor een carnavalskapelletje?",
+      "answers": [
+        {
+          "text": "Joekskapel",
+          "correct": true
+        },
+        {
+          "text": "Sjoelkapel",
+          "correct": false
+        },
+        {
+          "text": "Dorpsfanfare",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Andere namen voor zulke groepen zijn boerenkapel en blaaskapel.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_042",
+      "question": "Welk schijnhuwelijk wordt in veel dorpen tijdens carnaval gevierd?",
+      "answers": [
+        {
+          "text": "De boerenbruiloft",
+          "correct": true
+        },
+        {
+          "text": "Het molenaarshuwelijk",
+          "correct": false
+        },
+        {
+          "text": "De vissersbruiloft",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het bruidspaar, de familie en de ambtenaar worden allemaal door feestvierders gespeeld.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_043",
+      "question": "Welke vis wordt traditioneel gegeten als het carnaval voorbij is?",
+      "answers": [
+        {
+          "text": "Paling",
+          "correct": false
+        },
+        {
+          "text": "Haring",
+          "correct": true
+        },
+        {
+          "text": "Kibbeling",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Dit gebruik heet haringhappen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_044",
+      "question": "Wat eten Polen massaal op de donderdag vóór Aswoensdag?",
+      "answers": [
+        {
+          "text": "Pierogi",
+          "correct": false
+        },
+        {
+          "text": "Pączki",
+          "correct": true
+        },
+        {
+          "text": "Bigos",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Deze gevulde, gefrituurde bollen zorgen voor lange rijen bij de bakker.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_045",
+      "question": "Wat krijgen katholieken op de eerste dag van de vasten op hun voorhoofd?",
+      "answers": [
+        {
+          "text": "Een askruisje",
+          "correct": true
+        },
+        {
+          "text": "Een oliekruisje",
+          "correct": false
+        },
+        {
+          "text": "Een krijtstreep",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het herinnert eraan dat de mens stof is en tot stof zal terugkeren.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_046",
+      "question": "Waarvan wordt de as voor het askruisje van oudsher gemaakt?",
+      "answers": [
+        {
+          "text": "Van de verbrande carnavalspop",
+          "correct": false
+        },
+        {
+          "text": "Van gewijde palmtakjes van het jaar ervoor",
+          "correct": true
+        },
+        {
+          "text": "Van kaarsstompjes uit de kerk",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De takjes zijn op Palmzondag gezegend en worden later verbrand.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_047",
+      "question": "Welke periode volgt in de kerkelijke kalender op carnaval?",
+      "answers": [
+        {
+          "text": "De advent",
+          "correct": false
+        },
+        {
+          "text": "De pinkstertijd",
+          "correct": false
+        },
+        {
+          "text": "De veertigdagentijd",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het is de tijd van voorbereiding op Pasen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_048",
+      "question": "Naar welk kerkelijk feest wordt de datum van carnaval berekend?",
+      "answers": [
+        {
+          "text": "Pasen",
+          "correct": true
+        },
+        {
+          "text": "Kerstmis",
+          "correct": false
+        },
+        {
+          "text": "Driekoningen",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Daarom valt carnaval elk jaar op een andere datum.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_049",
+      "question": "Op welke drie dagen wordt carnaval van oudsher gevierd?",
+      "answers": [
+        {
+          "text": "Zondag, maandag en dinsdag",
+          "correct": true
+        },
+        {
+          "text": "Donderdag, vrijdag en zaterdag",
+          "correct": false
+        },
+        {
+          "text": "Woensdag, donderdag en vrijdag",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "In de praktijk begint het feest vaak al eerder in het weekend.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_050",
+      "question": "Het woord carnaval komt waarschijnlijk van 'carnem levare'. Wat betekent dat?",
+      "answers": [
+        {
+          "text": "Het masker opzetten",
+          "correct": false
+        },
+        {
+          "text": "De lente begroeten",
+          "correct": false
+        },
+        {
+          "text": "Het vlees wegnemen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De uitdrukking verwijst naar de vasten die na het feest begint.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_051",
+      "question": "Welk Romeins feest, waarbij de rollen van heer en slaaf werden omgedraaid, wordt vaak met carnaval vergeleken?",
+      "answers": [
+        {
+          "text": "De Vestalia",
+          "correct": false
+        },
+        {
+          "text": "De Saturnalia",
+          "correct": true
+        },
+        {
+          "text": "De Parentalia",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De slaven kregen tijdens dit feest veel meer vrijheid dan anders.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_052",
+      "question": "In welk jaar trok in Keulen voor het eerst een georganiseerde carnavalsoptocht op maandag?",
+      "type": "estimate",
+      "answer": 1823,
+      "min": 1700,
+      "max": 2000,
+      "unit": "jaar",
+      "difficulty": "hard",
+      "fun_fact": "In hetzelfde jaar werd ook een Keuls carnavalsgezelschap opgericht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_053",
+      "question": "Welke schilder maakte 'De strijd tussen Carnaval en Vasten'?",
+      "answers": [
+        {
+          "text": "Pieter Bruegel de Oude",
+          "correct": true
+        },
+        {
+          "text": "Jan Steen",
+          "correct": false
+        },
+        {
+          "text": "Frans Hals",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het schilderij dateert uit 1559.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_054",
+      "question": "Welke Belgische kunstenaar uit Oostende schilderde opvallend vaak carnavalsmaskers?",
+      "answers": [
+        {
+          "text": "René Magritte",
+          "correct": false
+        },
+        {
+          "text": "Paul Delvaux",
+          "correct": false
+        },
+        {
+          "text": "James Ensor",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Zijn moeder had een winkel waar ook carnavalsmaskers werden verkocht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_055",
+      "question": "Welke komiek had een carnavalshit met 'Er staat een paard in de gang'?",
+      "answers": [
+        {
+          "text": "Paul de Leeuw",
+          "correct": false
+        },
+        {
+          "text": "André van Duin",
+          "correct": true
+        },
+        {
+          "text": "Toon Hermans",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het lied is nog altijd een vaste meezinger.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_056",
+      "question": "Welke afkorting heeft de Limburgse wedstrijd voor nieuwe vastelaovendliedjes?",
+      "answers": [
+        {
+          "text": "NKV",
+          "correct": false
+        },
+        {
+          "text": "LVK",
+          "correct": true
+        },
+        {
+          "text": "BZV",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De letters staan voor Limburgs Vastelaovesleedjes Konkoer.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_057",
+      "question": "Wat wordt er tijdens een optocht vaak in kleine gekleurde snippers door de lucht gegooid?",
+      "answers": [
+        {
+          "text": "Hagelslag",
+          "correct": false
+        },
+        {
+          "text": "Confetti",
+          "correct": true
+        },
+        {
+          "text": "Zaagsel",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het Italiaanse woord confetti betekent eigenlijk suikergoed.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_058",
+      "question": "Op welke dag van carnaval trekken in Aalst de Voil Jeanetten door de straten?",
+      "answers": [
+        {
+          "text": "Op zondag",
+          "correct": false
+        },
+        {
+          "text": "Op zaterdag",
+          "correct": false
+        },
+        {
+          "text": "Op dinsdag",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het zijn mannen die zich op een slordige manier als vrouw verkleden.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_059",
+      "question": "Wat verbeelden de Voil Jeanetten van Aalst?",
+      "answers": [
+        {
+          "text": "Vissers met netten en lieslaarzen",
+          "correct": false
+        },
+        {
+          "text": "Mannen in vodden en vrouwenkleren",
+          "correct": true
+        },
+        {
+          "text": "Monniken met lange pijen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een vogelkooi met een haring, een kinderwagen of een kapotte paraplu horen vaak bij de uitrusting.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_060",
+      "question": "Welke groente is het bekendste symbool van Aalst en zijn carnaval?",
+      "answers": [
+        {
+          "text": "De prei",
+          "correct": false
+        },
+        {
+          "text": "De ajuin",
+          "correct": true
+        },
+        {
+          "text": "De witloofstronk",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bij de jaarlijkse ajuinenworp regent het snoepgoed vanaf het balkon van het stadhuis.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_061",
+      "question": "Waarmee eindigt Aalst carnaval traditioneel op dinsdagavond?",
+      "answers": [
+        {
+          "text": "Met de verbranding van een pop",
+          "correct": true
+        },
+        {
+          "text": "Met een vlootschouw op de Dender",
+          "correct": false
+        },
+        {
+          "text": "Met een kaarsenprocessie naar de abdij",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het vuur betekent dat het feest voor een jaar voorbij is.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_062",
+      "question": "Waarmee is het pak van een Gille opgevuld tot bochels op rug en borst?",
+      "answers": [
+        {
+          "text": "Met stro",
+          "correct": true
+        },
+        {
+          "text": "Met schapenwol",
+          "correct": false
+        },
+        {
+          "text": "Met schuimrubber",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het pak is versierd met onder meer leeuwen en kronen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_063",
+      "question": "In welke Belgische provincie ligt carnavalsstad Binche?",
+      "answers": [
+        {
+          "text": "Luxemburg",
+          "correct": false
+        },
+        {
+          "text": "Henegouwen",
+          "correct": true
+        },
+        {
+          "text": "Limburg",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De stad heeft ook een museum dat aan carnaval en maskers is gewijd.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_064",
+      "question": "Wat delen de Gilles van Binche op dinsdag uit door ermee te gooien?",
+      "answers": [
+        {
+          "text": "Sinaasappelen",
+          "correct": true
+        },
+        {
+          "text": "Appelen",
+          "correct": false
+        },
+        {
+          "text": "Broodjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vaak zijn het kleine bloedsinaasappels.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_065",
+      "question": "Wat dragen de Gilles van Binche aan hun voeten?",
+      "answers": [
+        {
+          "text": "Leren rijlaarzen",
+          "correct": false
+        },
+        {
+          "text": "Rieten sandalen",
+          "correct": false
+        },
+        {
+          "text": "Houten klompen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Met het gestamp kondigen ze volgens de traditie de lente aan.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_066",
+      "question": "Welke veren zitten op de hoge hoeden van de Gilles?",
+      "answers": [
+        {
+          "text": "Struisvogelveren",
+          "correct": true
+        },
+        {
+          "text": "Pauwenveren",
+          "correct": false
+        },
+        {
+          "text": "Zwanenveren",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De zware hoed wordt alleen op bepaalde momenten van de dinsdag gedragen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_067",
+      "question": "Wat houden de Gilles vaak in hun hand als ze door de straten dansen?",
+      "answers": [
+        {
+          "text": "Een houten zwaard",
+          "correct": false
+        },
+        {
+          "text": "Een bundeltje twijgen",
+          "correct": true
+        },
+        {
+          "text": "Een koperen lantaarn",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dat bosje heet een ramon.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_068",
+      "question": "Welk instrument geeft het ritme aan waarop de Gilles van Binche stappen?",
+      "answers": [
+        {
+          "text": "De trommel",
+          "correct": true
+        },
+        {
+          "text": "De doedelzak",
+          "correct": false
+        },
+        {
+          "text": "De accordeon",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Een Gille gaat niet op pad zonder minstens één trommelaar.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_069",
+      "question": "In welke stad lopen de Blancs Moussis, witte figuren met lange rode neuzen?",
+      "answers": [
+        {
+          "text": "Stavelot",
+          "correct": true
+        },
+        {
+          "text": "Binche",
+          "correct": false
+        },
+        {
+          "text": "Aarlen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze verschijnen op Laetare, halverwege de vasten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_070",
+      "question": "Hoe heet het oude carnaval van het Belgische Malmedy?",
+      "answers": [
+        {
+          "text": "Laetare",
+          "correct": false
+        },
+        {
+          "text": "Cwarmê",
+          "correct": true
+        },
+        {
+          "text": "Doudou",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het feest duurt vier dagen en eindigt op carnavalsdinsdag om middernacht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_071",
+      "question": "In welke Duitse stad is 'Alaaf' de vaste carnavalsgroet?",
+      "answers": [
+        {
+          "text": "Mainz",
+          "correct": false
+        },
+        {
+          "text": "Düsseldorf",
+          "correct": false
+        },
+        {
+          "text": "Keulen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Alaaf is een oude uitroep die zoiets betekent als 'boven alles'.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_072",
+      "question": "Hoe heten de reusachtige papier-maché hoofden die in de optocht van Mainz worden gedragen?",
+      "answers": [
+        {
+          "text": "Dickschädel",
+          "correct": false
+        },
+        {
+          "text": "Schwellköpp",
+          "correct": true
+        },
+        {
+          "text": "Strohbären",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze horen sinds 1927 bij het carnaval van die stad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_073",
+      "question": "Hoe heet de grote optocht in Keulen op carnavalsmaandag?",
+      "answers": [
+        {
+          "text": "Rosenmontagszug",
+          "correct": true
+        },
+        {
+          "text": "Nelkensamstagszug",
+          "correct": false
+        },
+        {
+          "text": "Geisterzug",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De maandag vóór Aswoensdag heet in Duitsland Rosenmontag.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_074",
+      "question": "Welke drie figuren vormen samen het Keulse Dreigestirn?",
+      "answers": [
+        {
+          "text": "Koning, nar en heks",
+          "correct": false
+        },
+        {
+          "text": "Prins, boer en maagd",
+          "correct": true
+        },
+        {
+          "text": "Ridder, monnik en molenaar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Alle drie de rollen worden van oudsher door mannen gespeeld.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_075",
+      "question": "Wat knippen vrouwen op Weiberfastnacht in het Rijnland graag af?",
+      "answers": [
+        {
+          "text": "Baarden",
+          "correct": false
+        },
+        {
+          "text": "Stropdassen",
+          "correct": true
+        },
+        {
+          "text": "Bretels",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Als troost krijgt de gedupeerde man vaak een kusje.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_076",
+      "question": "Hoe heet het snoepgoed dat vanaf de wagens in Keulen naar het publiek wordt gegooid?",
+      "answers": [
+        {
+          "text": "Kamelle",
+          "correct": true
+        },
+        {
+          "text": "Printen",
+          "correct": false
+        },
+        {
+          "text": "Brezel",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Bezoekers roepen het woord luidkeels om de aandacht te trekken.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_077",
+      "question": "Hoe heet de stropop die in Keulen op dinsdagnacht wordt verbrand en de schuld van alle zonden krijgt?",
+      "answers": [
+        {
+          "text": "De Hoppeditz",
+          "correct": false
+        },
+        {
+          "text": "De Butz",
+          "correct": false
+        },
+        {
+          "text": "De Nubbel",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Vóór de verbranding wordt er een spottende aanklacht tegen hem voorgelezen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_078",
+      "question": "In welk jaar riep UNESCO het carnaval van Binche uit tot meesterwerk van het immaterieel erfgoed?",
+      "type": "estimate",
+      "answer": 2003,
+      "min": 1950,
+      "max": 2025,
+      "unit": "jaar",
+      "difficulty": "hard",
+      "fun_fact": "Later kwam het feest ook op de representatieve erfgoedlijst van UNESCO.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_079",
+      "question": "Welke schelm ontwaakt in Düsseldorf op 11 november om het seizoen te openen?",
+      "answers": [
+        {
+          "text": "Tijl Uilenspiegel",
+          "correct": false
+        },
+        {
+          "text": "De Hoppeditz",
+          "correct": true
+        },
+        {
+          "text": "De Nubbel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hij houdt meteen een brutale toespraak tegen de burgemeester.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_080",
+      "question": "Welke Duitse stad reikt met carnaval de 'Orden wider den tierischen Ernst' uit?",
+      "answers": [
+        {
+          "text": "Bonn",
+          "correct": false
+        },
+        {
+          "text": "Trier",
+          "correct": false
+        },
+        {
+          "text": "Aken",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De onderscheiding gaat naar iemand die humor toont in een ernstig ambt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_081",
+      "question": "In welke Zuid-Duitse stad is de Narrensprung een beroemde carnavalsoptocht?",
+      "answers": [
+        {
+          "text": "Rottweil",
+          "correct": true
+        },
+        {
+          "text": "Heidelberg",
+          "correct": false
+        },
+        {
+          "text": "Passau",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Narrensprung is ook de naam voor de huppelpas van de gemaskerde narren.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_082",
+      "question": "Wat gebeurt er met de straatverlichting wanneer in Bazel de Morgestraich begint?",
+      "answers": [
+        {
+          "text": "Die kleurt rood",
+          "correct": false
+        },
+        {
+          "text": "Die gaat uit",
+          "correct": true
+        },
+        {
+          "text": "Die gaat knipperen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Daarna zorgen vooral de beschilderde lantaarns van de groepen voor licht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_083",
+      "question": "Wanneer begint de Fasnacht van Bazel?",
+      "answers": [
+        {
+          "text": "Op de donderdag vóór carnavalszondag",
+          "correct": false
+        },
+        {
+          "text": "Op de eerste zondag van januari",
+          "correct": false
+        },
+        {
+          "text": "Op de maandag na Aswoensdag",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Daarmee viert Bazel feest wanneer het elders al voorbij is.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_084",
+      "question": "Welke twee instrumenten klinken het meest bij de cliques in Bazel?",
+      "answers": [
+        {
+          "text": "Viool en harp",
+          "correct": false
+        },
+        {
+          "text": "Gitaar en mondharmonica",
+          "correct": false
+        },
+        {
+          "text": "Piccolo en trommel",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De piccolospelers lopen op het ritme van de trommels door de binnenstad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_085",
+      "question": "Hoe heten de luide, vaak bewust vals klinkende blaaskapellen uit de Zwitserse Fasnacht?",
+      "answers": [
+        {
+          "text": "Alphornchöre",
+          "correct": false
+        },
+        {
+          "text": "Jodelbands",
+          "correct": false
+        },
+        {
+          "text": "Guggenmusik",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De muzikanten zijn vaak verkleed en soms gemaskerd.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_086",
+      "question": "Welke figuur uit Luzern geeft zijn naam aan een oude Fasnachtstraditie?",
+      "answers": [
+        {
+          "text": "Vader Momo",
+          "correct": false
+        },
+        {
+          "text": "Bruder Fritschi",
+          "correct": true
+        },
+        {
+          "text": "Boer Knillis",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hij wordt al eeuwenlang door een Luzerns gilde in ere gehouden.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_087",
+      "question": "Hoe noemde men in Venetië de ambachtslieden die maskers maakten?",
+      "answers": [
+        {
+          "text": "Gondolieri",
+          "correct": false
+        },
+        {
+          "text": "Mascareri",
+          "correct": true
+        },
+        {
+          "text": "Vetrai",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze hadden al in de middeleeuwen een eigen gildereglement.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_088",
+      "question": "Hoe heet het witte Venetiaanse masker met een vooruitstekende onderkant waaronder je kunt eten en drinken?",
+      "answers": [
+        {
+          "text": "Moretta",
+          "correct": false
+        },
+        {
+          "text": "Colombina",
+          "correct": false
+        },
+        {
+          "text": "Bauta",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Samen met een zwarte mantel en een driekantige hoed maakte het de drager onherkenbaar.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_089",
+      "question": "Welk Venetiaans masker heeft een lange snavel?",
+      "answers": [
+        {
+          "text": "Dat van de harlekijn",
+          "correct": false
+        },
+        {
+          "text": "Dat van de gondelier",
+          "correct": false
+        },
+        {
+          "text": "Dat van de pestdokter",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Artsen stopten vroeger kruiden in de snavel als bescherming tegen vermeend besmette lucht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_090",
+      "question": "Hoe heet het ovale zwarte masker dat Venetiaanse vrouwen met een knoopje tussen de tanden vasthielden?",
+      "answers": [
+        {
+          "text": "Bauta",
+          "correct": false
+        },
+        {
+          "text": "Larva",
+          "correct": false
+        },
+        {
+          "text": "Moretta",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Wie het droeg, kon daardoor niet praten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_091",
+      "question": "Op welk Venetiaans plein vindt de 'Vlucht van de Engel' plaats?",
+      "answers": [
+        {
+          "text": "Het San Marcoplein",
+          "correct": true
+        },
+        {
+          "text": "Het Campo San Polo",
+          "correct": false
+        },
+        {
+          "text": "Het Piazzale Roma",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het gebruik gaat terug op een halsbrekende koorddansact uit de zestiende eeuw.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_092",
+      "question": "Hoe heet de Braziliaanse wrijftrom die in de samba een piepend, lachend geluid maakt?",
+      "answers": [
+        {
+          "text": "Berimbau",
+          "correct": false
+        },
+        {
+          "text": "Cuíca",
+          "correct": true
+        },
+        {
+          "text": "Cajón",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De speler wrijft met een doek over een stokje aan de binnenkant van de trommel.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_093",
+      "question": "Hoe noemt men de verenigingen die in Rio met elkaar strijden in de grote parade?",
+      "answers": [
+        {
+          "text": "Tangoclubs",
+          "correct": false
+        },
+        {
+          "text": "Salsagilden",
+          "correct": false
+        },
+        {
+          "text": "Sambascholen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Een jury beoordeelt onder meer muziek, kostuums en praalwagens.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_094",
+      "question": "Welke architect ontwierp het Sambadrome van Rio de Janeiro?",
+      "answers": [
+        {
+          "text": "Santiago Calatrava",
+          "correct": false
+        },
+        {
+          "text": "Oscar Niemeyer",
+          "correct": true
+        },
+        {
+          "text": "Renzo Piano",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dezelfde architect tekende belangrijke gebouwen in de hoofdstad Brasília.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_095",
+      "question": "Hoe noemen Brazilianen de groepen die al feestend door de straten trekken, met publiek erachteraan?",
+      "answers": [
+        {
+          "text": "Blocos",
+          "correct": true
+        },
+        {
+          "text": "Favelas",
+          "correct": false
+        },
+        {
+          "text": "Fazendas",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Deze straatfeesten brengen enorme mensenmassa's op de been.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_096",
+      "question": "In welke Braziliaanse stad is de frevo, een dans met een kleine kleurige paraplu, typisch voor carnaval?",
+      "answers": [
+        {
+          "text": "Porto Alegre",
+          "correct": false
+        },
+        {
+          "text": "Recife",
+          "correct": true
+        },
+        {
+          "text": "Manaus",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De snelle dans is door UNESCO als erfgoed erkend.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_097",
+      "question": "Wat is een 'trio elétrico' in het carnaval van Salvador?",
+      "answers": [
+        {
+          "text": "Een vrachtwagen met podium en geluidsinstallatie",
+          "correct": true
+        },
+        {
+          "text": "Een dans voor drie personen met lampjes",
+          "correct": false
+        },
+        {
+          "text": "Een jury van drie elektriciens",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Muzikanten spelen bovenop terwijl de menigte meeloopt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_098",
+      "question": "Welke drie kleuren horen bij Mardi Gras in New Orleans?",
+      "answers": [
+        {
+          "text": "Paars, groen en goud",
+          "correct": true
+        },
+        {
+          "text": "Rood, zwart en zilver",
+          "correct": false
+        },
+        {
+          "text": "Blauw, wit en roze",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ze staan doorgaans voor gerechtigheid, geloof en macht.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_099",
+      "question": "Wat vangen toeschouwers massaal tijdens de parades in New Orleans?",
+      "answers": [
+        {
+          "text": "Houten klompen",
+          "correct": false
+        },
+        {
+          "text": "Kralenkettingen",
+          "correct": true
+        },
+        {
+          "text": "Kaasblokjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Na afloop hangen veel mensen vol met de kleurige snoeren.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_100",
+      "question": "Hoe heten de verenigingen die in New Orleans de Mardi Gras-parades organiseren?",
+      "answers": [
+        {
+          "text": "Cliques",
+          "correct": false
+        },
+        {
+          "text": "Krewes",
+          "correct": true
+        },
+        {
+          "text": "Gilden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Veel van deze clubs hebben een eigen koning en een eigen bal.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_101",
+      "question": "Wat wordt er verstopt in de Amerikaanse 'king cake' uit New Orleans?",
+      "answers": [
+        {
+          "text": "Een zilveren ring",
+          "correct": false
+        },
+        {
+          "text": "Een gedroogde boon",
+          "correct": false
+        },
+        {
+          "text": "Een klein babypopje",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wie het vindt, wordt geacht de volgende cake te verzorgen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_102",
+      "question": "Wat betekent 'Mardi Gras' letterlijk?",
+      "answers": [
+        {
+          "text": "Vette dinsdag",
+          "correct": true
+        },
+        {
+          "text": "Grote maart",
+          "correct": false
+        },
+        {
+          "text": "Dikke markt",
+          "correct": false
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het was de laatste dag om rijk te eten vóór de vasten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_103",
+      "question": "Welke kostbare worp delen de leden van de Zulu-parade in New Orleans uit?",
+      "answers": [
+        {
+          "text": "Beschilderde eieren",
+          "correct": false
+        },
+        {
+          "text": "Versierde kokosnoten",
+          "correct": true
+        },
+        {
+          "text": "Geschilderde schelpen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De kokosnoten zijn met de hand beschilderd.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_104",
+      "question": "Om hoe laat 's ochtends gaat in Bazel de Morgestraich van start?",
+      "type": "estimate",
+      "answer": 4,
+      "min": 0,
+      "max": 23,
+      "unit": "uur",
+      "difficulty": "hard",
+      "fun_fact": "Duizenden mensen staan dan al in het donker langs de straten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_105",
+      "question": "In welke stad wordt het Notting Hill Carnival gevierd?",
+      "answers": [
+        {
+          "text": "Liverpool",
+          "correct": false
+        },
+        {
+          "text": "Dublin",
+          "correct": false
+        },
+        {
+          "text": "Londen",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Het straatfeest heeft sterke Caribische wortels.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_106",
+      "question": "In welke maand vindt het Notting Hill Carnival plaats?",
+      "answers": [
+        {
+          "text": "Februari",
+          "correct": false
+        },
+        {
+          "text": "Augustus",
+          "correct": true
+        },
+        {
+          "text": "Mei",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het feest valt in het lange weekend aan het eind van de zomer.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_107",
+      "question": "Welk slaginstrument, gemaakt van olievaten, komt uit Trinidad?",
+      "answers": [
+        {
+          "text": "De djembé",
+          "correct": false
+        },
+        {
+          "text": "De cajón",
+          "correct": false
+        },
+        {
+          "text": "De steelpan",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Tijdens het carnaval strijden steelbands in de wedstrijd Panorama.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_108",
+      "question": "Hoe heet de vroege ochtendopening van het carnaval op Trinidad, vaak met modder en verf?",
+      "answers": [
+        {
+          "text": "J'ouvert",
+          "correct": true
+        },
+        {
+          "text": "Réveillon",
+          "correct": false
+        },
+        {
+          "text": "Siesta",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De naam komt uit het Frans en verwijst naar het aanbreken van de dag.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_109",
+      "question": "Welke muziekstijl komt uit Trinidad en staat bekend om teksten over politiek en actualiteit?",
+      "answers": [
+        {
+          "text": "Fado",
+          "correct": false
+        },
+        {
+          "text": "Calypso",
+          "correct": true
+        },
+        {
+          "text": "Polka",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vroeger was deze muziek ook een manier om nieuws over het eiland te verspreiden.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_110",
+      "question": "Welke pop wordt op Curaçao op de laatste carnavalsavond verbrand?",
+      "answers": [
+        {
+          "text": "Rei Momo",
+          "correct": true
+        },
+        {
+          "text": "Boer Knillis",
+          "correct": false
+        },
+        {
+          "text": "Père Fouettard",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Met zijn einde wordt ook het feest symbolisch begraven.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_111",
+      "question": "Welk muziekgenre staat centraal in het festival voor het carnavalslied van Curaçao?",
+      "answers": [
+        {
+          "text": "Tumba",
+          "correct": true
+        },
+        {
+          "text": "Merengue",
+          "correct": false
+        },
+        {
+          "text": "Reggae",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het festival wordt gehouden nadat de prinsen en koninginnen van het carnaval zijn gekozen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_112",
+      "question": "Welk woord gebruiken ze in München en de rest van Beieren vaak voor carnaval?",
+      "answers": [
+        {
+          "text": "Kirmes",
+          "correct": false
+        },
+        {
+          "text": "Wiesn",
+          "correct": false
+        },
+        {
+          "text": "Fasching",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Ook in Oostenrijk hoor je dit woord veel.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_113",
+      "question": "Welke Italiaanse kustplaats is beroemd om reusachtige praalwagens van papier-maché?",
+      "answers": [
+        {
+          "text": "Sorrento",
+          "correct": false
+        },
+        {
+          "text": "Viareggio",
+          "correct": true
+        },
+        {
+          "text": "Rimini",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De enorme koppen drijven vaak de spot met bekende politici.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_114",
+      "question": "In welke Franse stad is de bloemenslag een vast onderdeel van het carnaval?",
+      "answers": [
+        {
+          "text": "Nice",
+          "correct": true
+        },
+        {
+          "text": "Lille",
+          "correct": false
+        },
+        {
+          "text": "Reims",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vanaf versierde wagens worden bloemen naar het publiek geworpen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_115",
+      "question": "In welke Franse havenstad gooit men tijdens carnaval haringen vanaf het stadhuis naar de menigte?",
+      "answers": [
+        {
+          "text": "Calais",
+          "correct": false
+        },
+        {
+          "text": "Duinkerke",
+          "correct": true
+        },
+        {
+          "text": "Le Havre",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De menigte doet haar uiterste best om er een te vangen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_116",
+      "question": "Op welk Spaans eiland ligt Santa Cruz, beroemd om zijn uitbundige carnaval?",
+      "answers": [
+        {
+          "text": "Tenerife",
+          "correct": true
+        },
+        {
+          "text": "Mallorca",
+          "correct": false
+        },
+        {
+          "text": "Ibiza",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De verkiezing van de carnavalskoningin met enorme jurken is er een hoogtepunt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_117",
+      "question": "Hoe heten de zanggroepen met humoristische liedjes in het carnaval van Cádiz?",
+      "answers": [
+        {
+          "text": "Mariachi's",
+          "correct": false
+        },
+        {
+          "text": "Chirigotas",
+          "correct": true
+        },
+        {
+          "text": "Castellers",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Hun refreinen hebben pakkende muziek en eenvoudige woordspelingen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_118",
+      "question": "In welk Boliviaans carnaval is de 'duivelsdans' met grote gehoornde maskers beroemd?",
+      "answers": [
+        {
+          "text": "Dat van Sucre",
+          "correct": false
+        },
+        {
+          "text": "Dat van Tarija",
+          "correct": false
+        },
+        {
+          "text": "Dat van Oruro",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Diablada verbeeldt de strijd tussen goed en kwaad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_119",
+      "question": "In welk land ligt Barranquilla, bekend om zijn grote carnaval?",
+      "answers": [
+        {
+          "text": "Colombia",
+          "correct": true
+        },
+        {
+          "text": "Venezuela",
+          "correct": false
+        },
+        {
+          "text": "Peru",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het feest mengt inheemse, Afrikaanse en Europese tradities.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_120",
+      "question": "Welke sneeuwpop-achtige figuur is de mascotte van het wintercarnaval van Québec?",
+      "answers": [
+        {
+          "text": "Olaf",
+          "correct": false
+        },
+        {
+          "text": "Père Hiver",
+          "correct": false
+        },
+        {
+          "text": "Bonhomme",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij draagt een rode muts en een kleurige sjerp.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_121",
+      "question": "Uit welk land komen de Kurenti, in schapenvachten gehulde figuren met koeienbellen?",
+      "answers": [
+        {
+          "text": "Slovenië",
+          "correct": true
+        },
+        {
+          "text": "Portugal",
+          "correct": false
+        },
+        {
+          "text": "Denemarken",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze trekken vooral door de stad Ptuj om de winter te verjagen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_122",
+      "question": "In welk land trekken de gemaskerde Busó's door het stadje Mohács?",
+      "answers": [
+        {
+          "text": "Hongarije",
+          "correct": true
+        },
+        {
+          "text": "Oostenrijk",
+          "correct": false
+        },
+        {
+          "text": "Roemenië",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het feest duurt zes dagen, meestal in februari.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_123",
+      "question": "Welke componist schreef het pianowerk 'Carnaval' met muzikale portretten van onder anderen figuren uit de commedia dell'arte?",
+      "answers": [
+        {
+          "text": "Frédéric Chopin",
+          "correct": false
+        },
+        {
+          "text": "Robert Schumann",
+          "correct": true
+        },
+        {
+          "text": "Franz Schubert",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "In de reeks verbergt de componist een motief dat met lettertonen speelt.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_124",
+      "question": "Wie componeerde 'Het carnaval der dieren'?",
+      "answers": [
+        {
+          "text": "Maurice Ravel",
+          "correct": false
+        },
+        {
+          "text": "Camille Saint-Saëns",
+          "correct": true
+        },
+        {
+          "text": "Claude Debussy",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het bekendste deel laat een cello een zwaan verbeelden.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_125",
+      "question": "Welke figuur uit de commedia dell'arte draagt een pak met gekleurde ruiten?",
+      "answers": [
+        {
+          "text": "Arlecchino",
+          "correct": true
+        },
+        {
+          "text": "Pantalone",
+          "correct": false
+        },
+        {
+          "text": "Il Dottore",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "In het Nederlands kennen we hem als harlekijn.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_126",
+      "question": "Welke treurige figuur met een wit gezicht en wijde witte kleren zie je vaak als carnavalskostuum?",
+      "answers": [
+        {
+          "text": "Pulcinella",
+          "correct": false
+        },
+        {
+          "text": "Scaramouche",
+          "correct": false
+        },
+        {
+          "text": "Pierrot",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Hij is van oudsher ongelukkig verliefd op Colombine.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_127",
+      "question": "Wat was de traditionele hoofdbedekking van de hofnar, die nu veel bij carnaval te zien is?",
+      "answers": [
+        {
+          "text": "Een helm met een pluim",
+          "correct": false
+        },
+        {
+          "text": "Een platte baret",
+          "correct": false
+        },
+        {
+          "text": "Een muts met belletjes",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Bij elke beweging hoorde je de nar aankomen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_128",
+      "question": "Wie schreef de 'Lof der Zotheid', waarin de Zotheid zelf aan het woord is?",
+      "answers": [
+        {
+          "text": "Spinoza",
+          "correct": false
+        },
+        {
+          "text": "Hugo de Groot",
+          "correct": false
+        },
+        {
+          "text": "Erasmus",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het boek steekt de draak met onder anderen theologen, geestelijken en vorsten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_129",
+      "question": "Wat verbrandt of begraaft men in veel plaatsen om het einde van carnaval te markeren?",
+      "answers": [
+        {
+          "text": "De steek van het oudste raadslid",
+          "correct": false
+        },
+        {
+          "text": "Een kerstboom van het vorige jaar",
+          "correct": false
+        },
+        {
+          "text": "Een pop of symbolische figuur",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "Vaak hoort daar een spottende rouwstoet bij.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_130",
+      "question": "In welk jaar werd het Sambadrome van Rio de Janeiro geopend?",
+      "type": "estimate",
+      "answer": 1984,
+      "min": 1900,
+      "max": 2020,
+      "unit": "jaar",
+      "difficulty": "hard",
+      "fun_fact": "De lange tribunestraat werd speciaal voor de parades van de sambascholen gebouwd.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_131",
+      "question": "Welke schilder uit de Nederlanden maakte 'Het narrenschip'?",
+      "answers": [
+        {
+          "text": "Rembrandt van Rijn",
+          "correct": false
+        },
+        {
+          "text": "Johannes Vermeer",
+          "correct": false
+        },
+        {
+          "text": "Jheronimus Bosch",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het paneel hangt in het Louvre in Parijs.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_132",
+      "question": "Hoe heet de confetti die tijdens de Bazelse Fasnacht door de lucht vliegt?",
+      "answers": [
+        {
+          "text": "Räppli",
+          "correct": true
+        },
+        {
+          "text": "Flädli",
+          "correct": false
+        },
+        {
+          "text": "Rösti",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Iedere zak bevat van oudsher maar één kleur.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_133",
+      "question": "Welk gebak, rond gefrituurd en vaak met poedersuiker, eet men in Duitsland veel met carnaval?",
+      "answers": [
+        {
+          "text": "Stroopwafel",
+          "correct": false
+        },
+        {
+          "text": "Bossche bol",
+          "correct": false
+        },
+        {
+          "text": "Berliner",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wie pech heeft, treft er bij een grap eentje met mosterd.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_134",
+      "question": "Welke figuur wordt in Maastricht op het Vrijthof omhooggehesen tijdens de vastelaovend?",
+      "answers": [
+        {
+          "text": "De Knillis",
+          "correct": false
+        },
+        {
+          "text": "De Nubbel",
+          "correct": false
+        },
+        {
+          "text": "Het Mooswief",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het is een grote pop van een ouderwets geklede marktvrouw.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_135",
+      "question": "Welke drie kleuren zie je overal tijdens de vastelaovend in Maastricht?",
+      "answers": [
+        {
+          "text": "Oranje, blauw en wit",
+          "correct": false
+        },
+        {
+          "text": "Zwart, geel en rood",
+          "correct": false
+        },
+        {
+          "text": "Rood, geel en groen",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Ook sjaals, steken en gevelversieringen zijn in deze kleuren te zien.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_136",
+      "question": "Hoe heten de van top tot teen vermomde vrouwen in het carnaval van Frans-Guyana?",
+      "answers": [
+        {
+          "text": "Marianas",
+          "correct": false
+        },
+        {
+          "text": "Touloulous",
+          "correct": true
+        },
+        {
+          "text": "Gigantas",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Op de bals vragen zij de mannen ten dans, en die mogen niet weigeren.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_137",
+      "question": "Wat eten veel Britten op de dinsdag vóór Aswoensdag?",
+      "answers": [
+        {
+          "text": "Gevulde speculaas",
+          "correct": false
+        },
+        {
+          "text": "Gerookte paling",
+          "correct": false
+        },
+        {
+          "text": "Pannenkoeken",
+          "correct": true
+        }
+      ],
+      "difficulty": "easy",
+      "fun_fact": "De dag staat er daarom ook bekend als Pancake Day.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_138",
+      "question": "Waar drijven de uniformkorpsen in het Keulse carnaval van oorsprong de spot mee?",
+      "answers": [
+        {
+          "text": "Met bakkers",
+          "correct": false
+        },
+        {
+          "text": "Met soldaten",
+          "correct": true
+        },
+        {
+          "text": "Met zeelieden",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "De Keulse Funken persifleren de vroegere soldaten door zich juist heel onmilitair te gedragen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_139",
+      "question": "Wat zijn 'Strüßjer', die je in de Keulse optocht kunt krijgen?",
+      "answers": [
+        {
+          "text": "Warme worstjes",
+          "correct": false
+        },
+        {
+          "text": "Kleine bosjes bloemen",
+          "correct": true
+        },
+        {
+          "text": "Papieren steekjes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze worden vaak gegeven in ruil voor een kusje op de wang.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_140",
+      "question": "Naar welke bloem is carnavalsdinsdag in delen van Duitsland genoemd?",
+      "answers": [
+        {
+          "text": "Het viooltje",
+          "correct": true
+        },
+        {
+          "text": "De tulp",
+          "correct": false
+        },
+        {
+          "text": "De zonnebloem",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Men spreekt daar van Veilchendienstag.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_141",
+      "question": "In welk land ligt Imst, bekend om de gemaskerde optocht Schemenlaufen?",
+      "answers": [
+        {
+          "text": "Oostenrijk",
+          "correct": true
+        },
+        {
+          "text": "Noorwegen",
+          "correct": false
+        },
+        {
+          "text": "Bulgarije",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Dit gebruik in Tirol vindt maar eens in de paar jaar plaats.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_142",
+      "question": "Welke Griekse stad staat bekend om haar grote carnaval?",
+      "answers": [
+        {
+          "text": "Sparta",
+          "correct": false
+        },
+        {
+          "text": "Volos",
+          "correct": false
+        },
+        {
+          "text": "Patras",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Op zaterdagavond trekt daar een nachtelijke optocht te voet door de stad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_143",
+      "question": "Welke trommelmuziek met Afrikaanse wortels klinkt tijdens carnaval in Montevideo?",
+      "answers": [
+        {
+          "text": "Cumbia",
+          "correct": false
+        },
+        {
+          "text": "Bachata",
+          "correct": false
+        },
+        {
+          "text": "Candombe",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Je hoort het onder meer bij de optochten die llamadas heten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_144",
+      "question": "In welke Italiaanse stad loopt carnaval volgens de Ambrosiaanse traditie door tot en met zaterdag?",
+      "answers": [
+        {
+          "text": "Napels",
+          "correct": false
+        },
+        {
+          "text": "Florence",
+          "correct": false
+        },
+        {
+          "text": "Milaan",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Daar begint de vasten dus een paar dagen later dan in de rest van de katholieke wereld.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_145",
+      "question": "Op welk eiland lopen de Mamuthones, met zwarte houten maskers en zware bellen op hun rug?",
+      "answers": [
+        {
+          "text": "Corsica",
+          "correct": false
+        },
+        {
+          "text": "Kreta",
+          "correct": false
+        },
+        {
+          "text": "Sardinië",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ze stappen in een traag, gezamenlijk ritme door het dorp Mamoiada.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_146",
+      "question": "Hoe heten de fakkeldragers die van oudsher nachtelijke parades in New Orleans verlichten?",
+      "answers": [
+        {
+          "text": "Flambeaux",
+          "correct": true
+        },
+        {
+          "text": "Marabouts",
+          "correct": false
+        },
+        {
+          "text": "Pierrettes",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Toeschouwers gooien hun vaak muntjes toe.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_147",
+      "question": "Welk dier proberen deelnemers aan de Courir de Mardi Gras op het platteland van Louisiana te vangen?",
+      "answers": [
+        {
+          "text": "Een geit",
+          "correct": false
+        },
+        {
+          "text": "Een kip",
+          "correct": true
+        },
+        {
+          "text": "Een varken",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het gevangen beest is bedoeld voor de gezamenlijke pot gumbo.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_148",
+      "question": "Wat is kenmerkend voor een Moko Jumbie in het Caribische carnaval?",
+      "answers": [
+        {
+          "text": "Die draagt een pak van spiegels en schelpen",
+          "correct": false
+        },
+        {
+          "text": "Die loopt op hoge stelten",
+          "correct": true
+        },
+        {
+          "text": "Die spuwt vuur vanaf een kar",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De figuur wordt in verband gebracht met het verjagen van kwade geesten.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_149",
+      "question": "Wat draagt de vrouw die in een Braziliaanse sambaschool samen met de mestre-sala danst?",
+      "answers": [
+        {
+          "text": "Een brandende fakkel",
+          "correct": false
+        },
+        {
+          "text": "De vlag van de school",
+          "correct": true
+        },
+        {
+          "text": "Een gouden trommel",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Het paar krijgt van de jury een eigen beoordeling.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_150",
+      "question": "Waarvoor is het carnaval van het Braziliaanse Olinda vooral bekend?",
+      "answers": [
+        {
+          "text": "Reusachtige poppen",
+          "correct": true
+        },
+        {
+          "text": "Gevechten met bloem en eieren",
+          "correct": false
+        },
+        {
+          "text": "Versierde roeiboten",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Ook frevo en maracatu klinken er in de historische binnenstad.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_151",
+      "question": "Welk zoet gebak hoort bij het carnaval in Venetië?",
+      "answers": [
+        {
+          "text": "Panettone",
+          "correct": false
+        },
+        {
+          "text": "Colomba",
+          "correct": false
+        },
+        {
+          "text": "Frittelle",
+          "correct": true
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het zijn gefrituurde bolletjes, soms gevuld met room.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_152",
+      "question": "Hoe noem je in veel optochten een deelnemer die helemaal in zijn eentje meedoet?",
+      "answers": [
+        {
+          "text": "Een kopman",
+          "correct": false
+        },
+        {
+          "text": "Een einzelgänger",
+          "correct": true
+        },
+        {
+          "text": "Een buitenbeentje",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Vaak is er ook een prijs voor de leukste individuele act.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_153",
+      "question": "Wat bedoelt een carnavalsvierder met een 'pekske'?",
+      "answers": [
+        {
+          "text": "Een verkleedpak",
+          "correct": true
+        },
+        {
+          "text": "Een glaasje bier",
+          "correct": false
+        },
+        {
+          "text": "Een klein cadeau",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Je hoort het woord vooral in Brabant.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_154",
+      "question": "Wat doe je als je 'sjoenkelt'?",
+      "answers": [
+        {
+          "text": "Op één been rondjes draaien",
+          "correct": false
+        },
+        {
+          "text": "Ingehaakt samen heen en weer wiegen",
+          "correct": true
+        },
+        {
+          "text": "Iemand op je schouders tillen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het gaat vooral goed op een rustig nummer in driekwartsmaat.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_155",
+      "question": "Wat is geschilderd op de wasmaskers die de Gilles van Binche dragen?",
+      "answers": [
+        {
+          "text": "Een rode clownsneus",
+          "correct": false
+        },
+        {
+          "text": "Een groene bril",
+          "correct": true
+        },
+        {
+          "text": "Een blauwe traan",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Alle maskers zien er hetzelfde uit, zodat iedereen gelijk is.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_156",
+      "question": "Wie mogen in Binche van oudsher als Gille meelopen?",
+      "answers": [
+        {
+          "text": "Iedereen die een kostuum koopt",
+          "correct": false
+        },
+        {
+          "text": "Alleen mannen uit de stad zelf",
+          "correct": true
+        },
+        {
+          "text": "Alleen ongetrouwde vrouwen",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De Gilles van Binche gaan alleen op carnavalsdinsdag in kostuum de straat op.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_157",
+      "question": "Hoe heet het bekende gemaskerde carnavalsbal van Oostende?",
+      "answers": [
+        {
+          "text": "Bal Rat Mort",
+          "correct": true
+        },
+        {
+          "text": "Bal du Chat Noir",
+          "correct": false
+        },
+        {
+          "text": "Bal du Lion d'Or",
+          "correct": false
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "De naam betekent 'bal van de dode rat'.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_158",
+      "question": "Hoe heet het Tsjechische vastenavondfeest met gemaskerde stoeten?",
+      "answers": [
+        {
+          "text": "Dożynki",
+          "correct": false
+        },
+        {
+          "text": "Koliada",
+          "correct": false
+        },
+        {
+          "text": "Masopust",
+          "correct": true
+        }
+      ],
+      "difficulty": "hard",
+      "fun_fact": "Andere Tsjechische namen ervoor zijn ostatky en fašank.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_159",
+      "question": "Waar slaan Deense kinderen traditioneel op tijdens Fastelavn?",
+      "answers": [
+        {
+          "text": "Op een kerkklok",
+          "correct": false
+        },
+        {
+          "text": "Op een ton met snoep",
+          "correct": true
+        },
+        {
+          "text": "Op een stropop met klompen",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Wie de laatste plank losslaat, mag zich een dag lang koning of koningin voelen.",
+      "category": "Carnaval"
+    },
+    {
+      "id": "carnaval_nl_160",
+      "question": "Welk Zweeds broodje met amandelspijs en slagroom hoort bij de dinsdag vóór Aswoensdag?",
+      "answers": [
+        {
+          "text": "Semla",
+          "correct": true
+        },
+        {
+          "text": "Kanelbulle",
+          "correct": false
+        },
+        {
+          "text": "Smörrebröd",
+          "correct": false
+        }
+      ],
+      "difficulty": "medium",
+      "fun_fact": "Het broodje is gekruid met kardemom.",
+      "category": "Carnaval"
+    }
+  ]
+}

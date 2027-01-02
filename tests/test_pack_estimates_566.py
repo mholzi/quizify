@@ -181,6 +181,7 @@ ESTIMATE_SETS: tuple[EstimateSet, ...] = (
     EstimateSet(theme="mardi-gras-en", packs=("mardi-gras-en",)),
     EstimateSet(theme="carnaval-es", packs=("carnaval-es",)),
     EstimateSet(theme="carnaval-fr", packs=("carnaval-fr",)),
+    EstimateSet(theme="carnaval-nl", packs=("carnaval-nl",)),
     # Lunar New Year (#1629): same five facts in every language.
     EstimateSet(
         theme="lunar-new-year",
