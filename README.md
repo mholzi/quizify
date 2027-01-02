@@ -56,7 +56,7 @@ No apps to download. No accounts to create. Just scan a QR code and play.
 
 **Works on Any Screen** — Dashboard mode for the TV. Players use their phones. Admin runs the show. No extra hardware needed.
 
-**Twenty-Eight Themes, Five Languages** — 15,894 questions across 111 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, Lunar New Year, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-four French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, Lunar New Year, K-Pop) and eleven Dutch packs (Geography, Pop Culture, Film & TV, Music, Sport, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). Mix them, filter them, swap mid-session.
+**Twenty-Eight Themes, Five Languages** — 15,901 questions across 111 themed packs (Geography, Pop Culture, Film & TV, Art & Literature, Mythology & Legends, Video Games, Kids & Family, Animals & Nature, Sport, Music, Science, History, Food & Drink, Technology, World Cup, Estimation, Picture Round, Christmas, New Year's Eve, Halloween, Sankt Martin, Thanksgiving, Valentine's Day, Karneval/Mardi Gras/Carnaval, Lunar New Year, K-Pop, Royal Gossip, Super Bowl) in German, English and Spanish, plus twenty-four French packs (Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, Lunar New Year, K-Pop) and eleven Dutch packs (Geography, Pop Culture, Film & TV, Music, Sport, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family). Mix them, filter them, swap mid-session.
 
 ---
 
@@ -358,12 +358,12 @@ Three ready-made blueprints, one click each:
 
 ## Question Packs
 
-Quizify ships with **15,894 questions across 111 themed packs in 28 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, Lunar New Year and K-Pop packs, and Dutch Geography, Pop Culture, Film & TV, Music, Sport, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family packs.
+Quizify ships with **15,901 questions across 111 themed packs in 28 themes**, in German, English and Spanish, plus French Geography, History, Animals & Nature, Technology, Music, Food & Drink, Science, Film & TV, Kids & Family, Pop Culture, Sport, Art & Literature, Mythology & Legends, Video Games, Estimation, Picture Round, World Cup, Christmas, New Year's Eve, Halloween, Valentine's Day, Carnaval, Lunar New Year and K-Pop packs, and Dutch Geography, Pop Culture, Film & TV, Music, Sport, Animals & Nature, Science, History, Food & Drink, Technology and Kids & Family packs.
 
 | Theme | 🇩🇪 Deutsch | 🇬🇧 English | 🇪🇸 Español | 🇫🇷 Français | 🇳🇱 Nederlands |
 |-------|-------------|-------------|-------------|-------------|-------------|
 | 🌍 **Geographie / Geography / Geografía** | 159 | 159 | 159 | 165 | 159 |
-| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 158 | 160 | 160 | 165 | 160 |
+| 🦋 **Tiere & Natur / Animals & Nature / Naturaleza** | 165 | 160 | 160 | 165 | 160 |
 | 🎬 **Popkultur / Pop Culture / Cultura Pop / Culture pop** | 159 | 160 | 160 | 164 | 160 |
 | ⚽ **Sport / Deportes** | 158 | 160 | 159 | 164 | 160 |
 | 🎵 **Musik / Music / Música** | 158 | 158 | 160 | 165 | 160 |
